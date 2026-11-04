@@ -103,8 +103,10 @@ node tools/validate.mjs
 2. For each report, fix the question/paper (see sections 1, 3, 4 above).
 3. Run the relevant validator(s) — `node tools/validate.mjs` and/or `node tools/validate-pyq.mjs`.
 4. Commit, push, and release (bump `sw.js` `VERSION` only if you touched an app-shell file).
-5. Glance at Cloudflare Web Analytics for the site for anything unusual (traffic drop, spike in
-   errors) — it's anonymous, cookie-less visit data only.
+5. Glance at the Cloudflare dashboard for anything unusual (traffic drop, spike in 4xx/5xx):
+   open the `sirigannada.in` zone → Analytics & Logs → Traffic → Add filter → Host equals
+   `pu.sirigannada.in`. This is server-side request data; the app itself loads no analytics
+   script (Cloudflare Web Analytics / RUM for the zone was disabled on 2026-11-04).
 
 ## 6. Troubleshooting
 
