@@ -18,7 +18,7 @@ Inside:
 Coaching classes and paid apps are out of reach for many students, especially in villages and small towns. Good practice material for KCET exists but is scattered, expensive, or full of ads. This project puts everything a student needs in one place, for free, forever.
 
 - **Non-profit.** No ads, no paid tier, no upsell.
-- **No account, no personal tracking.** Your progress lives only on your own device (you can export a backup from Settings). No analytics script and no cookies; visit totals come from Cloudflare's server-side counts for the zone (the owner reads them in the Cloudflare dashboard under Analytics → Traffic, filtered by Host `pu.sirigannada.in`). Details on the in-app Privacy page (`#/privacy`).
+- **No account. Visit counts only.** Your progress lives only on your own device (you can export a backup from Settings). The live site loads Google Analytics to count visits, which part of the app was opened (not which chapter or question), country and device type; advertising features are off and "Do Not Track" is honoured. Details on the in-app Privacy page (`#/privacy`).
 - **Open source.** Anyone can check the questions, fix mistakes, or run their own copy.
 
 ## How to use it

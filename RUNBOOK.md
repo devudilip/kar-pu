@@ -103,10 +103,11 @@ node tools/validate.mjs
 2. For each report, fix the question/paper (see sections 1, 3, 4 above).
 3. Run the relevant validator(s) — `node tools/validate.mjs` and/or `node tools/validate-pyq.mjs`.
 4. Commit, push, and release (bump `sw.js` `VERSION` only if you touched an app-shell file).
-5. Glance at the Cloudflare dashboard for anything unusual (traffic drop, spike in 4xx/5xx):
-   open the `sirigannada.in` zone → Analytics & Logs → Traffic → Add filter → Host equals
-   `pu.sirigannada.in`. This is server-side request data; the app itself loads no analytics
-   script (Cloudflare Web Analytics / RUM for the zone was disabled on 2026-11-04).
+5. Glance at Google Analytics (GA4 property for pu.sirigannada.in; measurement id in `js/analytics.js`)
+   for users, countries and which in-app pages are used. It loads only on the live host and sends the
+   route name, never chapter slugs or question numbers. If you change what it collects, update
+   `js/views/privacy.js` (and its date), README.md and the family handbook in the same commit.
+   Cloudflare's zone Traffic view (filter Host = `pu.sirigannada.in`) remains as a server-side cross-check.
 
 ## 6. Troubleshooting
 

@@ -1,8 +1,8 @@
 import { el } from '../ui.js';
 
-const UPDATED = '6 October 2026';
+const UPDATED = '3 December 2026';
 
-/** Privacy page: keep every sentence true to what the code does. No analytics script, no cookies, progress only in localStorage. */
+/** Privacy page: keep every sentence true to what the code does. Google Analytics page views only (see js/analytics.js), progress only in localStorage. */
 export default function privacy() {
   return el(`<div>
     <h1>Privacy</h1>
@@ -12,8 +12,8 @@ export default function privacy() {
       <p class="muted">Your progress, test results, streak, flashcard schedule, study plan, bookmarks, mistake tags and settings are saved only in this browser's storage on your phone or computer. They are never sent to us or anyone else. "Export backup" in Settings writes them to a file you keep; clearing the site's data deletes them.</p>
     </div>
     <div class="card">
-      <h3 style="margin-top:0">No account, no tracking</h3>
-      <p class="muted">There is no sign-up, no login, no analytics script and no cookies. Cloudflare, which hosts the site and delivers every page, counts visits from its own server records as totals only: pages requested, country and browser type. Like any web server, it sees your network address in order to send the page.</p>
+      <h3 style="margin-top:0">No account. Visit counts only.</h3>
+      <p class="muted">There is no sign-up and no login. To know how many students use the app and from where, the live site loads Google Analytics. It records that a visit happened, which part of the app was opened (for example "chapter" or "tests", never which chapter, question or search), the country and the type of device and browser. It sets a cookie so that one phone is counted as one visitor rather than once per visit. Advertising features ("Google Signals" and ad personalisation) are switched off, and nothing is sold or used for ads. If your browser sends "Do Not Track", no analytics loads at all. Google processes this data under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. Cloudflare, which hosts the site, also keeps server-side totals of pages requested, country and browser type, and like any web server sees your network address in order to send the page.</p>
     </div>
     <div class="card">
       <h3 style="margin-top:0">Outside services</h3>

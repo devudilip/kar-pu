@@ -1,8 +1,8 @@
 /* KCET Prep service worker: offline-first for app shell, network-first for data with cache fallback. */
-const VERSION = 'kcet-v32';
+const VERSION = 'kcet-v33';
 const SHELL = [
   './', './manifest.webmanifest', './css/style.css',
-  './js/app.js', './js/router.js', './js/store.js', './js/data.js', './js/ui.js',
+  './js/app.js', './js/analytics.js', './js/router.js', './js/store.js', './js/data.js', './js/ui.js',
   './js/views/home.js', './js/views/subject.js', './js/views/chapter.js',
   './js/views/tests.js', './js/views/exam.js', './js/views/result.js',
   './js/views/pyq.js', './js/views/progress.js', './js/views/settings.js', './js/views/today.js', './js/views/flashcards.js', './js/views/speed.js', './js/views/tour.js', './js/views/report.js', './js/views/sheet.js', './js/views/examday.js', './js/views/search.js', './js/views/privacy.js', './js/views/likely.js', './js/views/chapter-pyq.js', './js/theme.js', './css/sheet.css', './js/views/plan.js', './js/views/rank.js', './data/rank-bands.json',

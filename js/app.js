@@ -1,6 +1,7 @@
 import { route, start } from './router.js';
 import { toast } from './ui.js';
 import { store } from './store.js';
+import { initAnalytics, trackPage } from './analytics.js';
 window.__store = store;
 import home from './views/home.js';
 import subject from './views/subject.js';
@@ -62,7 +63,9 @@ let cleanup = null;
 
 if (!store.get().settings.onboarded) setTimeout(showTour, 400);
 
+initAnalytics();
 start(async (build, name) => {
+  trackPage(name);
   if (typeof cleanup === 'function') { try { cleanup(); } catch {} cleanup = null; }
   window.scrollTo(0, 0);
   document.querySelectorAll('.bottomnav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === name || (name === 'subject' || name === 'chapter' || name === 'sheet' || name === 'search') && a.dataset.nav === 'home' || (name === 'exam' || name === 'result' || name === 'speed' || name === 'pyq') && a.dataset.nav === 'tests' || (name === 'plan' || name === 'rank' || name === 'report' || name === 'examday') && a.dataset.nav === 'progress'));
