@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KCET Determinants — Practice Questions, Formulas and Solved Examples | Sirigannada</title>
+<meta name="description" content="Free KCET Determinants (2nd PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 66 real past KCET questions.">
+<link rel="canonical" href="https://pu.sirigannada.in/kcet/maths/determinants/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KCET Prep by Sirigannada">
+<meta property="og:title" content="KCET Determinants — Practice Questions, Formulas and Solved Examples | Sirigannada">
+<meta property="og:description" content="Free KCET Determinants (2nd PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 66 real past KCET questions.">
+<meta property="og:url" content="https://pu.sirigannada.in/kcet/maths/determinants/">
+<meta name="theme-color" content="#fbf1ec">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/kcet/pages.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KCET Prep","item":"https://pu.sirigannada.in/"},{"@type":"ListItem","position":2,"name":"KCET","item":"https://pu.sirigannada.in/kcet/"},{"@type":"ListItem","position":3,"name":"Mathematics","item":"https://pu.sirigannada.in/kcet/maths/"},{"@type":"ListItem","position":4,"name":"Determinants","item":"https://pu.sirigannada.in/kcet/maths/determinants/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"KCET Determinants: practice questions, formulas and solved examples","description":"Free KCET Determinants (2nd PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 66 real past KCET questions.","url":"https://pu.sirigannada.in/kcet/maths/determinants/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":["Practice questions","Notes"],"educationalLevel":"2nd PUC","about":{"@type":"Thing","name":"Mathematics: Determinants"},"teaches":"Determinants","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"KCET Mathematics"},"publisher":{"@type":"Organization","name":"Sirigannada","url":"https://www.sirigannada.in/apps"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">K</span><span>KCET Prep</span></a>
+<a class="by" href="https://www.sirigannada.in/apps" rel="noopener">by Sirigannada</a>
+<a class="open" href="/">Open the app</a>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">KCET Prep</a></li><li><a href="/kcet/">KCET</a></li><li><a href="/kcet/maths/">Mathematics</a></li><li aria-current="page">Determinants</li></ol></nav>
+<h1>KCET Determinants: practice questions, formulas and solved examples</h1>
+<p class="meta">2nd PUC Mathematics · KCET asks about 4 questions a year from this chapter (2022–2026 average) · Asked in 2022 (4), 2023 (3), 2024 (4), 2025 (4), 2026 (5)</p>
+<p><a class="btn" href="/#/chapter/maths/determinants?tab=practice">Practise all 40 questions free →</a></p>
+<p class="links"><a href="/#/chapter/maths/determinants">Notes in the app</a> · <a href="/#/chapter/maths/determinants?tab=pyq">All past KCET questions in the app</a> · <a href="/kcet/maths/">All Mathematics chapters</a></p>
+<section>
+<h2>Determinants: key formulas and notes</h2>
+<div class="notes"><h3>Definition & basic properties</h3><ul><li>For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, $|A|=ad-bc$. For a $3\times3$ matrix, expand along any row/column using cofactors: $|A|=\sum a_{ij}C_{ij}$.</li><li>$|A|=|A^T|$. If two rows/columns are identical or proportional, $|A|=0$. Swapping two rows/columns changes the sign of $|A|$.</li><li>$|kA|=k^n|A|$ for an $n\times n$ matrix (each row scaled by $k$ multiplies $|A|$ by $k$ per row).</li><li>$|AB|=|A||B|$ (product rule). $|A^{-1}|=1/|A|$ (needs $|A|\ne0$).</li></ul><h3>Area of a triangle</h3><ul><li>Vertices $(x_1,y_1),(x_2,y_2),(x_3,y_3)$: Area $=\dfrac12\left|\begin{vmatrix}x_1&y_1&1\\x_2&y_2&1\\x_3&y_3&1\end{vmatrix}\right|$. If this determinant is 0, the points are collinear.</li></ul><h3>Minors, cofactors, adjoint</h3><ul><li>Minor $M_{ij}$ = determinant left after deleting row $i$, column $j$. Cofactor $C_{ij}=(-1)^{i+j}M_{ij}$.</li><li>$\text{adj}(A)$ = transpose of the cofactor matrix. Key identity: $A\cdot\text{adj}(A)=\text{adj}(A)\cdot A=|A|I$.</li><li>$A^{-1}=\dfrac{1}{|A|}\text{adj}(A)$, valid only if $A$ is <b>non-singular</b> ($|A|\ne0$).</li><li>For a $2\times2$ matrix $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, adjoint is $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$.</li></ul><h3>Solving equations: Cramer's rule</h3><table><tr><th>Case</th><th>Condition</th></tr><tr><td>Unique solution</td><td>$\Delta\ne0$; $x=\Delta_x/\Delta$, etc.</td></tr><tr><td>Infinitely many / no solution</td><td>$\Delta=0$ and $\Delta_x=\Delta_y=\Delta_z=0$ (consistent, infinite) or at least one $\Delta_i\ne0$ (inconsistent)</td></tr></table><h3>Special results</h3><ul><li>$|\text{adj}(A)|=|A|^{n-1}$ for $n\times n$ matrix.</li><li>A square matrix is invertible $\iff$ it is non-singular $\iff |A|\ne0$.</li><li>Determinant of a triangular/diagonal matrix = product of diagonal entries.</li></ul><h3>Exam tip</h3><p>KCET usually asks 2-3 questions from this chapter: one direct $2\times2$/$3\times3$ evaluation, one on area of triangle or collinearity, and one on adjoint/inverse or a system of equations via Cramer's rule. Practising cofactor expansion along the row/column with most zeros saves time.</p></div>
+</section>
+<section>
+<h2>What KCET asks here</h2>
+<p class="muted">Topics from this chapter that appeared in past KCET papers (2009–2026), most frequent first.</p>
+<ul class="concepts"><li><b>Determinant scaling/power properties: |kA|, |Aⁿ|, |adjA|, |A⁻¹|</b> <span class="muted">— 2009, 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025, 2026</span><br><span class="muted">Apply properties like |kA|=kⁿ|A|, |Aⁿ|=|A|ⁿ, |adjA|=|A|ⁿ⁻¹, and |A⁻¹|=1/|A|.</span></li><li><b>Simplify a determinant using row/column operations</b> <span class="muted">— 2009, 2010, 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024</span><br><span class="muted">Simplify a symbolic determinant via row/column operations to show it equals zero or a simple result.</span></li><li><b>Area of a triangle using the determinant formula</b> <span class="muted">— 2017, 2018, 2022, 2023, 2026</span><br><span class="muted">Compute a triangle's area, or an unknown vertex coordinate, using the determinant area formula.</span></li><li><b>Test a linear system or matrix for singularity</b> <span class="muted">— 2011, 2015, 2023, 2025, 2026</span><br><span class="muted">Use |A|=0 to test whether a linear system has no/infinite solutions or a matrix is singular.</span></li><li><b>Differentiate or take the limit of a determinant function of x</b> <span class="muted">— 2012, 2013, 2015, 2024</span><br><span class="muted">Differentiate a determinant expressed as a function of x, or find its limit as x→0.</span></li><li><b>Determinant-defined curve, locus, or direct numeric evaluation</b> <span class="muted">— 2010, 2012, 2015</span><br><span class="muted">Evaluate a numeric determinant, or use a determinant expression to define a locus or matrix type.</span></li><li><b>Compute the inverse of a matrix using the adjoint method</b> <span class="muted">— 2014, 2019</span><br><span class="muted">Find the inverse of a 3×3 or diagonal matrix by computing its adjoint and determinant.</span></li></ul>
+</section>
+<section>
+<h2>Practice questions written by Sirigannada</h2>
+<p class="muted">8 of the 40 questions in the app, from easy to hard. Try each one before opening the answer.</p>
+<article class="q" id="p1">
+<p class="qmeta">Practice Q1 <span class="pill easy">easy</span></p>
+<div class="qtext">If $A$ and $B$ are square matrices of order 3 with $|A|=2$ and $|B|=3$, then $|AB|$ is</div>
+<ol class="opts" type="A"><li>$-6$</li><li>$5$</li><li>$6$</li><li>$1$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $6$</p>
+<p class="trick"><b>Trick:</b> $|AB|=|A|\cdot|B|$ — just multiply the two determinants.</p><div>$|AB|=|A||B|=2\times3=6$.</div>
+</div></details>
+</article>
+<article class="q" id="p2">
+<p class="qmeta">Practice Q2 <span class="pill easy">easy</span></p>
+<div class="qtext">If $A$ is a $2\times2$ matrix with $|A|=3$, then $|A^{-1}|$ equals</div>
+<ol class="opts" type="A"><li>$9$</li><li>$-3$</li><li>$3$</li><li>$1/3$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $1/3$</p>
+<p class="trick"><b>Trick:</b> $|A^{-1}|$ is simply the reciprocal of $|A|$.</p><div>$|A^{-1}|=1/|A|=1/3$.</div>
+</div></details>
+</article>
+<article class="q" id="p3">
+<p class="qmeta">Practice Q3 <span class="pill easy">easy</span></p>
+<div class="qtext">By Cramer's rule, the system $2x+y=3$, $x-y=0$ has $x$ equal to</div>
+<ol class="opts" type="A"><li>$1$</li><li>$\dfrac13$</li><li>$2$</li><li>$3$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $1$</p>
+<p class="trick"><b>Trick:</b> Cramer's rule: compute $D$ and $D_x$, then just divide.</p><div>$D=\begin{vmatrix}2&1\\1&-1\end{vmatrix}=-2-1=-3$; $D_x=\begin{vmatrix}3&1\\0&-1\end{vmatrix}=-3-0=-3$; $x=D_x/D=(-3)/(-3)=1$.</div>
+</div></details>
+</article>
+<article class="q" id="p4">
+<p class="qmeta">Practice Q4 <span class="pill medium">medium</span></p>
+<div class="qtext">The cofactor of the element $6$ in the determinant $\begin{vmatrix}1&2&3\\4&5&6\\7&8&9\end{vmatrix}$ is</div>
+<ol class="opts" type="A"><li>$6$</li><li>$-9$</li><li>$-6$</li><li>$9$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $6$</p>
+<p class="trick"><b>Trick:</b> Cofactor $=(-1)^{i+j}\times$minor — watch the sign flip.</p><div>$6$ is at row 2, column 3. $M_{23}=\begin{vmatrix}1&2\\7&8\end{vmatrix}=8-14=-6$. $C_{23}=(-1)^{2+3}M_{23}=(-1)(-6)=6$.</div>
+</div></details>
+</article>
+<article class="q" id="p5">
+<p class="qmeta">Practice Q5 <span class="pill medium">medium</span></p>
+<div class="qtext">If $A$ is a square matrix of order 3 with $|A|=-2$, then $|A^3|$ equals</div>
+<ol class="opts" type="A"><li>$-8$</li><li>$-6$</li><li>$6$</li><li>$8$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $-8$</p>
+<p class="trick"><b>Trick:</b> $|A^n|=|A|^n$ — cube the given determinant directly.</p><div>$|A^3|=|A|^3=(-2)^3=-8$.</div>
+</div></details>
+</article>
+<article class="q" id="p6">
+<p class="qmeta">Practice Q6 <span class="pill medium">medium</span></p>
+<div class="qtext">For a homogeneous system of 3 linear equations in 3 unknowns, a non-trivial (non-zero) solution exists if and only if the determinant of the coefficient matrix is</div>
+<ol class="opts" type="A"><li>negative</li><li>zero</li><li>non-zero</li><li>positive</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> zero</p>
+<p class="trick"><b>Trick:</b> Non-trivial solution to $AX=0$ exists iff $|A|=0$.</p><div>A homogeneous system $AX=0$ has a non-trivial solution exactly when $A$ is singular, i.e. $|A|=0$; otherwise $A^{-1}$ exists and the only solution is the trivial one $X=0$.</div>
+</div></details>
+</article>
+<article class="q" id="p7">
+<p class="qmeta">Practice Q7 <span class="pill hard">hard</span></p>
+<div class="qtext">If the value of the determinant $\begin{vmatrix}1&1&1\\a&b&c\\a^2&b^2&c^2\end{vmatrix}=0$ where $a,b,c$ are distinct, then</div>
+<ol class="opts" type="A"><li>$abc=0$</li><li>$a=b=c$</li><li>this can never happen for distinct $a,b,c$</li><li>$a+b+c=0$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> this can never happen for distinct $a,b,c$</p>
+<p class="trick"><b>Trick:</b> Vandermonde determinant $(a-b)(b-c)(c-a)$ is never $0$ for distinct values.</p><div>This is the Vandermonde determinant $=(a-b)(b-c)(c-a)$, which is nonzero whenever $a,b,c$ are all distinct. So the determinant being 0 is impossible under that condition.</div>
+</div></details>
+</article>
+<article class="q" id="p8">
+<p class="qmeta">Practice Q8 <span class="pill hard">hard</span></p>
+<div class="qtext">The system $x+y+z=6$, $x+2y+3z=14$, $x+4y+7z=30$ is</div>
+<ol class="opts" type="A"><li>inconsistent</li><li>consistent with infinitely many solutions</li><li>consistent with a unique solution</li><li>cannot be determined</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> consistent with infinitely many solutions</p>
+<p class="trick"><b>Trick:</b> $\Delta=0$ but rows aren't proportional $\Rightarrow$ check dependency directly for consistency.</p><div>The coefficient determinant $\begin{vmatrix}1&1&1\\1&2&3\\1&4&7\end{vmatrix}=1(14-12)-1(7-3)+1(4-2)=2-4+2=0$. Checking, the third equation minus the second and the second minus the first both give $y+2z=8$, so the equations are dependent — the system is consistent with infinitely many solutions (e.g. $x=1,y=2,z=3$ is one).</div>
+</div></details>
+</article>
+<p><a class="btn" href="/#/chapter/maths/determinants?tab=practice">Practise all 40 questions free →</a></p>
+</section>
+<section>
+<h2>Official past KCET questions from Determinants</h2>
+<p class="muted">Real questions from KEA's KCET papers, with the official KEA answer key. 5 of 66 shown; <a href="/#/chapter/maths/determinants?tab=pyq">see all 66 in the app</a>.</p>
+<article class="q">
+<p class="qmeta">KCET 2026 Q19 · <a href="/kcet/papers/2026-maths/">full 2026 paper</a></p>
+<div class="qtext">Which of the following is correct?</div>
+<ol class="opts" type="A"><li>Determinant is a square matrix.</li><li>Determinant is a number associated to a matrix.</li><li>Determinant is a unique number associated to a square matrix.</li><li>Determinant is not defined for a square matrix.</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> Determinant is a unique number associated to a square matrix.</p>
+<div>A determinant is a unique real number associated with every square matrix.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2025 Q30 · <a href="/kcet/papers/2025-maths/">full 2025 paper</a></p>
+<div class="qtext">If $A=\begin{bmatrix}k&2\\2&k\end{bmatrix}$ and $|A^3|=125$, then the value of k is</div>
+<ol class="opts" type="A"><li>$\pm 2$</li><li>$\pm 3$</li><li>-5</li><li>-4</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $\pm 3$</p>
+<div>$|A|^3=125 \Rightarrow |A|=5$; $k^2-4=5\Rightarrow k=\pm3$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2024 Q47 · <a href="/kcet/papers/2024-maths/">full 2024 paper</a></p>
+<div class="qtext">Let $f(x)=\begin{vmatrix}\cos x&x&1\\2\sin x&x&2x\\sin x&x&x\end{vmatrix}$. Then $\displaystyle\lim_{x\to0}\dfrac{f(x)}{x^2}=$</div>
+<ol class="opts" type="A"><li>-1</li><li>0</li><li>3</li><li>2</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> 0</p>
+<div>Expanding the determinant gives $f(x)=-x^2\cos x+x\sin x$, so $\dfrac{f(x)}{x^2}=-\cos x+\dfrac{\sin x}{x}\to -1+1=0$ as $x\to0$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2023 Q16 · <a href="/kcet/papers/2023-maths/">full 2023 paper</a></p>
+<div class="qtext">If $A = \begin{bmatrix}2-k & 2\\1 & 3-k\end{bmatrix}$ is a singular matrix, then the value of $5k - k^2$ is equal to</div>
+<ol class="opts" type="A"><li>-4</li><li>4</li><li>6</li><li>-6</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> 4</p>
+<div>$|A|=0 \Rightarrow (2-k)(3-k)-2=0 \Rightarrow k^2-5k+4=0 \Rightarrow k^2-5k=-4$. So $5k-k^2 = 4$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2022 Q3 · <a href="/kcet/papers/2022-maths/">full 2022 paper</a></p>
+<div class="qtext">If A$_n$ = $\begin{bmatrix}1-n & n \\ n & 1-n\end{bmatrix}$ then |A$_1$| + |A$_2$| + ... + |A$_{2021}$| =</div>
+<ol class="opts" type="A"><li>$-2021$</li><li>$(2021)^2$</li><li>$-(2021)^2$</li><li>$4042$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $-(2021)^2$</p>
+<div>|A_n| = (1-n)^2 - n^2 = 1-2n. Summing n=1 to 2021: 2021 - 2\cdot\frac{2021\cdot2022}{2} = 2021 - 2021\cdot2022 = -(2021)^2.</div>
+</div></details>
+</article>
+</section>
+<nav class="pager" aria-label="Chapters">
+<a href="/kcet/maths/matrices/">← Matrices</a>
+<a href="/kcet/maths/">All Mathematics chapters</a>
+<a href="/kcet/maths/continuity-and-differentiability/">Continuity and Differentiability →</a>
+</nav>
+</main>
+<footer class="foot wrap">
+<p>Free, non-profit, no ads. Not affiliated with KEA. Mistakes are possible; <a href="https://forms.gle/YW9CKJa22dX5C2ph8" rel="noopener">report them</a>.</p>
+<p><a href="/kcet/">All KCET pages</a> · <a href="/kcet/papers/">Past papers</a> · <a href="/#/privacy">Privacy</a> · <a href="https://www.sirigannada.in/apps" rel="noopener">More free apps by Sirigannada</a></p>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.renderMathInElement) renderMathInElement(document.body, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'], throwOnError: false }); });</script>
+<script type="module">import { initAnalytics, trackPage } from '/js/analytics.js'; initAnalytics(); trackPage('lesson');</script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KCET Limits and Derivatives — Practice Questions, Formulas and Solved Examples | Sirigannada</title>
+<meta name="description" content="Free KCET Limits and Derivatives (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 25 real past KCET questions.">
+<link rel="canonical" href="https://pu.sirigannada.in/kcet/maths/limits-and-derivatives/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KCET Prep by Sirigannada">
+<meta property="og:title" content="KCET Limits and Derivatives — Practice Questions, Formulas and Solved Examples | Sirigannada">
+<meta property="og:description" content="Free KCET Limits and Derivatives (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 25 real past KCET questions.">
+<meta property="og:url" content="https://pu.sirigannada.in/kcet/maths/limits-and-derivatives/">
+<meta name="theme-color" content="#fbf1ec">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/kcet/pages.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KCET Prep","item":"https://pu.sirigannada.in/"},{"@type":"ListItem","position":2,"name":"KCET","item":"https://pu.sirigannada.in/kcet/"},{"@type":"ListItem","position":3,"name":"Mathematics","item":"https://pu.sirigannada.in/kcet/maths/"},{"@type":"ListItem","position":4,"name":"Limits and Derivatives","item":"https://pu.sirigannada.in/kcet/maths/limits-and-derivatives/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"KCET Limits and Derivatives: practice questions, formulas and solved examples","description":"Free KCET Limits and Derivatives (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 25 real past KCET questions.","url":"https://pu.sirigannada.in/kcet/maths/limits-and-derivatives/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":["Practice questions","Notes"],"educationalLevel":"1st PUC","about":{"@type":"Thing","name":"Mathematics: Limits and Derivatives"},"teaches":"Limits and Derivatives","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"KCET Mathematics"},"publisher":{"@type":"Organization","name":"Sirigannada","url":"https://www.sirigannada.in/apps"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">K</span><span>KCET Prep</span></a>
+<a class="by" href="https://www.sirigannada.in/apps" rel="noopener">by Sirigannada</a>
+<a class="open" href="/">Open the app</a>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">KCET Prep</a></li><li><a href="/kcet/">KCET</a></li><li><a href="/kcet/maths/">Mathematics</a></li><li aria-current="page">Limits and Derivatives</li></ol></nav>
+<h1>KCET Limits and Derivatives: practice questions, formulas and solved examples</h1>
+<p class="meta">1st PUC Mathematics · KCET asks about 1.6 questions a year from this chapter (2022–2026 average) · Asked in 2022 (2), 2023, 2024, 2025, 2026 (3)</p>
+<p><a class="btn" href="/#/chapter/maths/limits-and-derivatives?tab=practice">Practise all 40 questions free →</a></p>
+<p class="links"><a href="/#/chapter/maths/limits-and-derivatives">Notes in the app</a> · <a href="/#/chapter/maths/limits-and-derivatives?tab=pyq">All past KCET questions in the app</a> · <a href="/kcet/maths/">All Mathematics chapters</a></p>
+<section>
+<h2>Limits and Derivatives: key formulas and notes</h2>
+<div class="notes"><h3>Algebra of limits</h3><ul><li>$\lim[f(x)\pm g(x)]=\lim f(x)\pm\lim g(x)$; $\lim[f(x)g(x)]=\lim f(x)\cdot\lim g(x)$; $\lim\dfrac{f(x)}{g(x)}=\dfrac{\lim f(x)}{\lim g(x)}$ provided $\lim g(x)\neq0$.</li></ul><h3>Standard limits</h3><table><tr><th>Limit</th><th>Value</th></tr><tr><td>$\lim\limits_{x\to a}\dfrac{x^n-a^n}{x-a}$</td><td>$na^{n-1}$</td></tr><tr><td>$\lim\limits_{x\to0}\dfrac{\sin x}{x}$</td><td>$1$</td></tr><tr><td>$\lim\limits_{x\to0}\dfrac{\tan x}{x}$</td><td>$1$</td></tr><tr><td>$\lim\limits_{x\to0}\dfrac{1-\cos x}{x}$</td><td>$0$</td></tr><tr><td>$\lim\limits_{x\to0}\dfrac{e^x-1}{x}$</td><td>$1$</td></tr><tr><td>$\lim\limits_{x\to0}\dfrac{\log(1+x)}{x}$</td><td>$1$</td></tr></table><ul><li>For limits at $x\to\infty$ of a ratio of polynomials, divide by the highest power of $x$; the limit is the ratio of leading coefficients if degrees are equal, 0 if numerator's degree is smaller, and $\pm\infty$ if larger.</li><li>Trick: for $\sin(kx)/x$ type forms, write as $k\cdot\dfrac{\sin(kx)}{kx}\to k$; similarly for $\tan$, $e^{kx}-1$, $\log(1+kx)$.</li></ul><h3>Derivative from first principles</h3><ul><li>$f'(x)=\lim\limits_{h\to0}\dfrac{f(x+h)-f(x)}{h}$.</li></ul><h3>Standard derivatives</h3><ul><li>$\dfrac{d}{dx}x^n=nx^{n-1}$; $\dfrac{d}{dx}\sin x=\cos x$; $\dfrac{d}{dx}\cos x=-\sin x$; $\dfrac{d}{dx}\tan x=\sec^2x$; $\dfrac{d}{dx}e^x=e^x$; $\dfrac{d}{dx}\log x=\dfrac1x$; derivative of a constant is 0.</li></ul><h3>Product and quotient rules</h3><ul><li>$(uv)' = u'v+uv'$.</li><li>$\left(\dfrac{u}{v}\right)' = \dfrac{u'v-uv'}{v^2}$.</li></ul><h3>Exam tip</h3><p>KCET typically asks 2-3 questions from this chapter, split between evaluating a standard limit (trig, exponential/log, or algebraic) and finding a derivative by first principles or using product/quotient rule. Simplify the function first (e.g. split a fraction) before differentiating — it is often faster than the full quotient rule.</p></div>
+</section>
+<section>
+<h2>What KCET asks here</h2>
+<p class="muted">Topics from this chapter that appeared in past KCET papers (2009–2026), most frequent first.</p>
+<ul class="concepts"><li><b>Evaluate limits via algebraic simplification or rationalization</b> <span class="muted">— 2011, 2020, 2021, 2022, 2025, 2026</span><br><span class="muted">Evaluate a 0/0 limit by factoring, rationalizing, or simplifying a determinant-valued function.</span></li><li><b>Standard trigonometric limit formulas</b> <span class="muted">— 2012, 2015, 2016, 2017, 2023, 2024</span><br><span class="muted">Apply standard trig limit results like limθ→0 sinθ/θ or (1−cosθ)/θ² to evaluate a limit.</span></li><li><b>Piecewise functions: left-hand vs right-hand limits</b> <span class="muted">— 2018, 2021, 2022, 2026</span><br><span class="muted">Compute left-hand and right-hand limits of a piecewise function and compare or combine them.</span></li><li><b>Limits as n tends to infinity</b> <span class="muted">— 2009, 2010, 2019</span><br><span class="muted">Evaluate a limit as n→∞ using small-angle approximation or dominant-term behaviour.</span></li><li><b>Derivative from first principles / difference quotient</b> <span class="muted">— 2015, 2018, 2021</span><br><span class="muted">Find a derivative using the first-principles definition or a numerical difference quotient.</span></li><li><b>Standard limits involving logarithms and exponentials</b> <span class="muted">— 2013, 2014</span><br><span class="muted">Evaluate a limit as x→0 using standard log or exponential limit results.</span></li></ul>
+</section>
+<section>
+<h2>Practice questions written by Sirigannada</h2>
+<p class="muted">8 of the 40 questions in the app, from easy to hard. Try each one before opening the answer.</p>
+<article class="q" id="p1">
+<p class="qmeta">Practice Q1 <span class="pill easy">easy</span></p>
+<div class="qtext">$\lim\limits_{x\to3}\dfrac{x^3-27}{x-3}$ equals</div>
+<ol class="opts" type="A"><li>9</li><li>3</li><li>81</li><li>27</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> 27</p>
+<p class="trick"><b>Trick:</b> $\lim\dfrac{x^n-a^n}{x-a}=na^{n-1}$ directly.</p><div>Using $\lim\dfrac{x^n-a^n}{x-a}=na^{n-1}$: $3(3)^2=27$.</div>
+</div></details>
+</article>
+<article class="q" id="p2">
+<p class="qmeta">Practice Q2 <span class="pill easy">easy</span></p>
+<div class="qtext">$\lim\limits_{x\to0}\dfrac{1-\cos x}{x^2}$ equals</div>
+<ol class="opts" type="A"><li>2</li><li>0</li><li>1</li><li>$1/2$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $1/2$</p>
+<p class="trick"><b>Trick:</b> $1-\cos x\approx x^2/2$ near 0 — standard small-angle expansion.</p><div>$1-\cos x \approx \dfrac{x^2}{2}$ for small $x$, so the limit is $\dfrac12$.</div>
+</div></details>
+</article>
+<article class="q" id="p3">
+<p class="qmeta">Practice Q3 <span class="pill easy">easy</span></p>
+<div class="qtext">$\dfrac{d}{dx}(x^{-2})$ equals</div>
+<ol class="opts" type="A"><li>$-2x^{-3}$</li><li>$x^{-3}$</li><li>$2x^{-3}$</li><li>$-2x^{-1}$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $-2x^{-3}$</p>
+<p class="trick"><b>Trick:</b> Power rule works for negative exponents too: bring down, subtract 1.</p><div>By the power rule, $\dfrac{d}{dx}x^n=nx^{n-1}$, so $\dfrac{d}{dx}x^{-2}=-2x^{-3}$.</div>
+</div></details>
+</article>
+<article class="q" id="p4">
+<p class="qmeta">Practice Q4 <span class="pill medium">medium</span></p>
+<div class="qtext">$\lim\limits_{x\to\infty}\dfrac{3x^2+2x+1}{5x^2-x+7}$ equals</div>
+<ol class="opts" type="A"><li>0</li><li>$3/5$</li><li>$5/3$</li><li>1</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $3/5$</p>
+<p class="trick"><b>Trick:</b> Equal-degree polynomials at $\infty$: limit = ratio of leading coefficients.</p><div>For equal degree polynomials, the limit is the ratio of leading coefficients: $3/5$.</div>
+</div></details>
+</article>
+<article class="q" id="p5">
+<p class="qmeta">Practice Q5 <span class="pill medium">medium</span></p>
+<div class="qtext">$\lim\limits_{x\to0}\dfrac{\tan3x}{\sin2x}$ equals</div>
+<ol class="opts" type="A"><li>$2/3$</li><li>$3/2$</li><li>6</li><li>1</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $3/2$</p>
+<p class="trick"><b>Trick:</b> Replace $\tan(kx)$ and $\sin(mx)$ by $kx$ and $mx$ for small $x$; take the ratio.</p><div>For small $x$, $\tan3x\approx3x$ and $\sin2x\approx2x$, so the limit is $\dfrac{3x}{2x}=\dfrac32$.</div>
+</div></details>
+</article>
+<article class="q" id="p6">
+<p class="qmeta">Practice Q6 <span class="pill medium">medium</span></p>
+<div class="qtext">If $f(x)=x^2+3x$, the value of $f'(2)$ (using $f'(x)=2x+3$ from first principles) is</div>
+<ol class="opts" type="A"><li>9</li><li>5</li><li>4</li><li>7</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> 7</p>
+<p class="trick"><b>Trick:</b> Differentiate once symbolically, then substitute the point — don't use first principles each time.</p><div>$f'(x)=2x+3$; $f'(2)=2(2)+3=7$.</div>
+</div></details>
+</article>
+<article class="q" id="p7">
+<p class="qmeta">Practice Q7 <span class="pill hard">hard</span></p>
+<div class="qtext">$\lim\limits_{x\to0}\dfrac{\tan x-\sin x}{x^3}$ equals</div>
+<ol class="opts" type="A"><li>1</li><li>2</li><li>0</li><li>$1/2$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $1/2$</p>
+<p class="trick"><b>Trick:</b> $\tan x-\sin x\approx x^3/2$ for small $x$ — recall this standard expansion.</p><div>$\tan x - \sin x = \sin x\left(\dfrac{1-\cos x}{\cos x}\right)\approx x\cdot\dfrac{x^2/2}{1}=\dfrac{x^3}{2}$, so the limit is $1/2$.</div>
+</div></details>
+</article>
+<article class="q" id="p8">
+<p class="qmeta">Practice Q8 <span class="pill hard">hard</span></p>
+<div class="qtext">$\lim\limits_{x\to0}\dfrac{3^x-1}{x}$ equals</div>
+<ol class="opts" type="A"><li>$\ln3$</li><li>$1/3$</li><li>1</li><li>3</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $\ln3$</p>
+<p class="trick"><b>Trick:</b> $(a^x-1)/x\to\ln a$ — generalizes the $e^x$ result.</p><div>Just as $\dfrac{e^x-1}{x}\to1$, in general $\dfrac{a^x-1}{x}\to\ln a$; here $a=3$, giving $\ln3$.</div>
+</div></details>
+</article>
+<p><a class="btn" href="/#/chapter/maths/limits-and-derivatives?tab=practice">Practise all 40 questions free →</a></p>
+</section>
+<section>
+<h2>Official past KCET questions from Limits and Derivatives</h2>
+<p class="muted">Real questions from KEA's KCET papers, with the official KEA answer key. 5 of 25 shown; <a href="/#/chapter/maths/limits-and-derivatives?tab=pyq">see all 25 in the app</a>.</p>
+<article class="q">
+<p class="qmeta">KCET 2025 Q42 · <a href="/kcet/papers/2025-maths/">full 2025 paper</a></p>
+<div class="qtext">$\displaystyle\lim_{x\to1}\dfrac{x^4-\sqrt x}{\sqrt x-1}$ is</div>
+<ol class="opts" type="A"><li>0</li><li>7</li><li>does not exist</li><li>$\dfrac12$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> 7</p>
+<div>Put $t=\sqrt x\to1$: expression becomes $\dfrac{t^8-t}{t-1}=t(t^6+t^5+\cdots+1)\to 7$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2024 Q35 · <a href="/kcet/papers/2024-maths/">full 2024 paper</a></p>
+<div class="qtext">$\displaystyle\lim_{x\to\frac{\pi}{4}}\dfrac{\sqrt2\cos x-1}{\cot x-1}$ is equal to</div>
+<ol class="opts" type="A"><li>2</li><li>$\sqrt2$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{1}{\sqrt2}$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $\dfrac{1}{2}$</p>
+<div>By L'Hopital's rule, the limit reduces to $\dfrac{-\sqrt2\sin x}{-\csc^2x}$ at $x=\pi/4$, giving $\sqrt2\cdot\dfrac{1}{\sqrt2}\cdot\dfrac12=\dfrac12$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2023 Q5 · <a href="/kcet/papers/2023-maths/">full 2023 paper</a></p>
+<div class="qtext">If $\displaystyle\lim_{x \to 0} \dfrac{\sin(2+x) - \sin(2-x)}{x} = A \cos B$, then the values of A and B respectively are</div>
+<ol class="opts" type="A"><li>2, 1</li><li>2, 2</li><li>1, 1</li><li>1, 2</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> 2, 2</p>
+<div>$\sin(2+x)-\sin(2-x) = 2\cos 2 \sin x$, so the limit $= 2\cos2 \cdot \lim \dfrac{\sin x}{x} = 2\cos2$. So $A=2, B=2$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2022 Q43 · <a href="/kcet/papers/2022-maths/">full 2022 paper</a></p>
+<div class="qtext">If f(x) = $\begin{cases}x^2-1, & 0<x<2\\ 2x+3, & 2\le x<3\end{cases}$, the quadratic equation whose roots are $\displaystyle\lim_{x\to2^-}f(x)$ and $\displaystyle\lim_{x\to2^+}f(x)$ is</div>
+<ol class="opts" type="A"><li>$x^2-14x+49=0$</li><li>$x^2-6x+9=0$</li><li>$x^2-10x+21=0$</li><li>$x^2-7x+8=0$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $x^2-10x+21=0$</p>
+<div>$\lim_{x\to2^-}f(x)=4-1=3$ and $\lim_{x\to2^+}f(x)=4+3=7$. Equation with roots 3, 7: $x^2-10x+21=0$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2021 Q12 · <a href="/kcet/papers/2021-maths/">full 2021 paper</a></p>
+<div class="qtext">Consider the following statements: Statement 1: $\displaystyle\lim_{x\to1}\dfrac{ax^2+bx+c}{cx^2+bx+a}$ is 1 (where a+b+c $\ne$ 0). Statement 2: $\displaystyle\lim_{x\to-2}\dfrac{\frac{1}{x}+\frac{1}{2}}{x+2}$ is $\dfrac{1}{4}$</div>
+<ol class="opts" type="A"><li>Only statement 2 is true</li><li>Only statement 1 is true</li><li>Both statements 1 and 2 are true</li><li>Both statements 1 and 2 are false</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> Only statement 1 is true</p>
+<div>Statement 1: substituting x=1 gives (a+b+c)/(c+b+a)=1, true. Statement 2 simplifies to $\frac{1}{2x}$, which at x=$-$2 is $-1/4$, not $1/4$, so false.</div>
+</div></details>
+</article>
+</section>
+<nav class="pager" aria-label="Chapters">
+<a href="/kcet/maths/three-d-geometry-intro/">← Introduction to Three Dimensional Geometry</a>
+<a href="/kcet/maths/">All Mathematics chapters</a>
+<a href="/kcet/maths/statistics/">Statistics →</a>
+</nav>
+</main>
+<footer class="foot wrap">
+<p>Free, non-profit, no ads. Not affiliated with KEA. Mistakes are possible; <a href="https://forms.gle/YW9CKJa22dX5C2ph8" rel="noopener">report them</a>.</p>
+<p><a href="/kcet/">All KCET pages</a> · <a href="/kcet/papers/">Past papers</a> · <a href="/#/privacy">Privacy</a> · <a href="https://www.sirigannada.in/apps" rel="noopener">More free apps by Sirigannada</a></p>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.renderMathInElement) renderMathInElement(document.body, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'], throwOnError: false }); });</script>
+<script type="module">import { initAnalytics, trackPage } from '/js/analytics.js'; initAnalytics(); trackPage('lesson');</script>
+</body>
+</html>

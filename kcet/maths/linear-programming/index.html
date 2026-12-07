@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KCET Linear Programming — Practice Questions, Formulas and Solved Examples | Sirigannada</title>
+<meta name="description" content="Free KCET Linear Programming (2nd PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 17 real past KCET questions.">
+<link rel="canonical" href="https://pu.sirigannada.in/kcet/maths/linear-programming/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KCET Prep by Sirigannada">
+<meta property="og:title" content="KCET Linear Programming — Practice Questions, Formulas and Solved Examples | Sirigannada">
+<meta property="og:description" content="Free KCET Linear Programming (2nd PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 17 real past KCET questions.">
+<meta property="og:url" content="https://pu.sirigannada.in/kcet/maths/linear-programming/">
+<meta name="theme-color" content="#fbf1ec">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/kcet/pages.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KCET Prep","item":"https://pu.sirigannada.in/"},{"@type":"ListItem","position":2,"name":"KCET","item":"https://pu.sirigannada.in/kcet/"},{"@type":"ListItem","position":3,"name":"Mathematics","item":"https://pu.sirigannada.in/kcet/maths/"},{"@type":"ListItem","position":4,"name":"Linear Programming","item":"https://pu.sirigannada.in/kcet/maths/linear-programming/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"KCET Linear Programming: practice questions, formulas and solved examples","description":"Free KCET Linear Programming (2nd PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 17 real past KCET questions.","url":"https://pu.sirigannada.in/kcet/maths/linear-programming/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":["Practice questions","Notes"],"educationalLevel":"2nd PUC","about":{"@type":"Thing","name":"Mathematics: Linear Programming"},"teaches":"Linear Programming","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"KCET Mathematics"},"publisher":{"@type":"Organization","name":"Sirigannada","url":"https://www.sirigannada.in/apps"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">K</span><span>KCET Prep</span></a>
+<a class="by" href="https://www.sirigannada.in/apps" rel="noopener">by Sirigannada</a>
+<a class="open" href="/">Open the app</a>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">KCET Prep</a></li><li><a href="/kcet/">KCET</a></li><li><a href="/kcet/maths/">Mathematics</a></li><li aria-current="page">Linear Programming</li></ol></nav>
+<h1>KCET Linear Programming: practice questions, formulas and solved examples</h1>
+<p class="meta">2nd PUC Mathematics · KCET asks about 1.6 questions a year from this chapter (2022–2026 average) · Asked in 2022 (2), 2023, 2024, 2025 (2), 2026 (2)</p>
+<p><a class="btn" href="/#/chapter/maths/linear-programming?tab=practice">Practise all 40 questions free →</a></p>
+<p class="links"><a href="/#/chapter/maths/linear-programming">Notes in the app</a> · <a href="/#/chapter/maths/linear-programming?tab=pyq">All past KCET questions in the app</a> · <a href="/kcet/maths/">All Mathematics chapters</a></p>
+<section>
+<h2>Linear Programming: key formulas and notes</h2>
+<div class="notes"><h3>Basic Terms</h3><ul><li><b>Objective function</b>: the linear function of the decision variables to be maximised or minimised, e.g. $Z=ax+by$.</li><li><b>Constraints</b>: linear inequalities/equations restricting the variables; together with $x\ge0,\ y\ge0$ (non-negative restrictions) they define the <b>feasible region</b> &mdash; the common region satisfying all constraints.</li><li>A point in the feasible region is a <b>feasible solution</b>; the point(s) that optimise $Z$ give the <b>optimal solution</b>.</li></ul><h3>Corner Point Method</h3><ul><li>The feasible region of an LPP is always a convex region (a convex polygon if bounded).</li><li><b>Corner Point Theorem</b>: if the feasible region is bounded, the objective function attains both its maximum and minimum at corner points (vertices) of the feasible region.</li><li>Steps: (1) sketch the feasible region and find its corner points by solving pairs of boundary equations; (2) evaluate $Z$ at every corner point; (3) the largest/smallest value is the maximum/minimum.</li><li>If the feasible region is unbounded, a maximum or minimum may or may not exist; it must be verified by checking whether the half-plane $ax+by>M$ (or $<m$) has any point in common with the feasible region.</li><li>If two corner points give the same optimal $Z$ and the edge joining them lies on the boundary, then every point of that edge is also optimal &mdash; <b>infinitely many optimal solutions</b>. If the constraints admit no common point in the first quadrant, the LPP has <b>no feasible solution</b>.</li></ul><h3>Types of LPP</h3><ul><li>Manufacturing (maximise profit/output given machine-hours), diet (minimise cost given nutrient requirements), transportation (minimise cost given supply/demand) &mdash; all are modelled the same way: define decision variables, write the objective function, then translate each resource limit into a linear inequality.</li></ul><h3>Exam tip</h3><p>KCET usually asks 2&ndash;3 questions from this chapter, almost always of the form: identify the corner points of a given feasible region and pick the maximum/minimum of $Z$. Sketch quickly, mark every boundary intersection lying in the first quadrant, and evaluate $Z$ at each &mdash; do not try to guess the answer from slopes under time pressure.</p></div>
+</section>
+<section>
+<h2>What KCET asks here</h2>
+<p class="muted">Topics from this chapter that appeared in past KCET papers (2009–2026), most frequent first.</p>
+<ul class="concepts"><li><b>Read a shaded feasible region from a graph</b> <span class="muted">— 2017, 2018, 2019, 2020, 2021, 2023</span><br><span class="muted">Identify the linear inequations or feasible region shown by a shaded graph.</span></li><li><b>Evaluate objective function at given corner points</b> <span class="muted">— 2020, 2022, 2024, 2026</span><br><span class="muted">Evaluate an objective function z=px+qy at given corner points to find max/min or a coefficient condition.</span></li><li><b>Formulate and solve a full LPP word problem</b> <span class="muted">— 2014, 2018, 2022, 2025</span><br><span class="muted">Set up constraints from a word problem and solve the LPP by evaluating corner points.</span></li><li><b>LPP theory: optimal solutions and feasible regions</b> <span class="muted">— 2017, 2025, 2026</span><br><span class="muted">Reason about theory statements on when and where an LPP's optimal solution occurs.</span></li></ul>
+</section>
+<section>
+<h2>Practice questions written by Sirigannada</h2>
+<p class="muted">8 of the 40 questions in the app, from easy to hard. Try each one before opening the answer.</p>
+<article class="q" id="p1">
+<p class="qmeta">Practice Q1 <span class="pill easy">easy</span></p>
+<div class="qtext">A point that satisfies all the constraints of a linear programming problem, including the non-negativity restrictions, is called a</div>
+<ol class="opts" type="A"><li>optimal solution</li><li>basic solution</li><li>feasible solution</li><li>corner solution</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> feasible solution</p>
+<p class="trick"><b>Trick:</b> Any point satisfying every constraint is feasible — corner or not.</p><div>Any point lying in the feasible region is, by definition, a feasible solution.</div>
+</div></details>
+</article>
+<article class="q" id="p2">
+<p class="qmeta">Practice Q2 <span class="pill easy">easy</span></p>
+<div class="qtext">A feasible solution that maximises or minimises the objective function of an LPP is called the</div>
+<ol class="opts" type="A"><li>basic solution</li><li>corner solution</li><li>redundant solution</li><li>optimal solution</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> optimal solution</p>
+<p class="trick"><b>Trick:</b> The best feasible solution (max or min of $Z$) is the optimal solution.</p><div>By definition, the feasible solution that gives the best (maximum or minimum) value of $Z$ is called the optimal solution.</div>
+</div></details>
+</article>
+<article class="q" id="p3">
+<p class="qmeta">Practice Q3 <span class="pill easy">easy</span></p>
+<div class="qtext">Minimise $Z=2x+3y$ subject to $x+y\ge6$, $x,y\ge0$. The minimum value of $Z$ is</div>
+<ol class="opts" type="A"><li>0</li><li>18</li><li>12</li><li>6</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 12</p>
+<p class="trick"><b>Trick:</b> For minimise with $\ge$ constraints, check the boundary vertices nearest the origin.</p><div>The relevant corner points are $(6,0)$ and $(0,6)$ with $Z=12,18$; since $Z$ only increases moving away from $(6,0)$, the minimum is $12$.</div>
+</div></details>
+</article>
+<article class="q" id="p4">
+<p class="qmeta">Practice Q4 <span class="pill medium">medium</span></p>
+<div class="qtext">Minimise $Z = 200x + 500y$ subject to $x+2y\ge10$, $3x+4y\le24$, $x,y\ge0$. The minimum value of $Z$ occurs at the corner point</div>
+<ol class="opts" type="A"><li>$(4,3)$</li><li>$(0,5)$</li><li>$(0,6)$</li><li>$(8,0)$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $(4,3)$</p>
+<p class="trick"><b>Trick:</b> Intersection of two boundary lines often gives the optimal corner — solve simultaneously.</p><div>$(4,3)$ is the intersection of $x+2y=10$ and $3x+4y=24$, and gives $Z=200(4)+500(3)=2300$, the smallest of the corner values.</div>
+</div></details>
+</article>
+<article class="q" id="p5">
+<p class="qmeta">Practice Q5 <span class="pill medium">medium</span></p>
+<div class="qtext">Maximise $Z=50x+40y$ subject to $2x+y\le12$, $x+2y\le14$, $x,y\ge0$. The maximum value of $Z$ is</div>
+<ol class="opts" type="A"><li>280</li><li>300</li><li>380</li><li>360</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 380</p>
+<p class="trick"><b>Trick:</b> Solve two intersecting boundary lines for the interior corner, then compare all $Z$ values.</p><div>Corner points are $(0,0),(6,0),\left(\dfrac{10}{3},\dfrac{16}{3}\right),(0,7)$ with $Z=0,300,380,280$; the maximum is $380$.</div>
+</div></details>
+</article>
+<article class="q" id="p6">
+<p class="qmeta">Practice Q6 <span class="pill medium">medium</span></p>
+<div class="qtext">Maximise $Z=3x+5y$ subject to $x+y\le2$, $3x+y\le3$, $x,y\ge0$. The maximum of $Z$ occurs at the corner point</div>
+<ol class="opts" type="A"><li>$(0,2)$</li><li>$(1,0)$</li><li>$(0.5,1.5)$</li><li>$(0,0)$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $(0,2)$</p>
+<p class="trick"><b>Trick:</b> The corner giving the largest $Z$ is the answer — just compare, no shortcuts.</p><div>$Z(0,2)=10$ is the largest of the corner values $0,3,9,10$.</div>
+</div></details>
+</article>
+<article class="q" id="p7">
+<p class="qmeta">Practice Q7 <span class="pill hard">hard</span></p>
+<div class="qtext">Maximise $Z = 5x + 3y$ subject to $3x+5y\le15$, $5x+2y\le10$, $x,y\ge0$. The maximum of $Z$ occurs at the corner point</div>
+<ol class="opts" type="A"><li>$(0,0)$</li><li>$(20/19, 45/19)$</li><li>$(0,3)$</li><li>$(2,0)$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $(20/19, 45/19)$</p>
+<p class="trick"><b>Trick:</b> Intersection of two lines: solve simultaneously, even if the answer is a fraction.</p><div>Solving $3x+5y=15$ and $5x+2y=10$ simultaneously gives $x=20/19, y=45/19$, which yields the highest $Z$ value among all corners.</div>
+</div></details>
+</article>
+<article class="q" id="p8">
+<p class="qmeta">Practice Q8 <span class="pill hard">hard</span></p>
+<div class="qtext">A firm makes products X and Y; each unit of X needs 3 h on machine A and 1 h on machine B, each unit of Y needs 1 h on A and 2 h on B. Machine A has 12 h and machine B has 8 h available. Profit is Rs 6 per unit of X and Rs 4 per unit of Y. The maximum possible profit is</div>
+<ol class="opts" type="A"><li>28</li><li>16</li><li>144/5</li><li>24</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 144/5</p>
+<p class="trick"><b>Trick:</b> Convert 'hours available' into $\le$ constraints, then treat it like any max-$Z$ corner problem.</p><div>Maximise $Z=6x+4y$ subject to $3x+y\le12$, $x+2y\le8$; corner points give $Z=0,24,16$ and, at $\left(\dfrac{16}{5},\dfrac{12}{5}\right)$, $Z=\dfrac{144}{5}=28.8$, the maximum.</div>
+</div></details>
+</article>
+<p><a class="btn" href="/#/chapter/maths/linear-programming?tab=practice">Practise all 40 questions free →</a></p>
+</section>
+<section>
+<h2>Official past KCET questions from Linear Programming</h2>
+<p class="muted">Real questions from KEA's KCET papers, with the official KEA answer key. 5 of 17 shown; <a href="/#/chapter/maths/linear-programming?tab=pyq">see all 17 in the app</a>.</p>
+<article class="q">
+<p class="qmeta">KCET 2026 Q2 · <a href="/kcet/papers/2026-maths/">full 2026 paper</a></p>
+<div class="qtext">The corner points of the feasible region determined by the system of linear constraints are $(0,10),(5,5),(15,15),(0,20)$. Let $z=px+qy$, where $p,q>0$. The relation between $p$ and $q$, so that the maximum $z$ occurs at both points $(15,15)$ and $(0,20)$ is</div>
+<ol class="opts" type="A"><li>$p=q$</li><li>$p=2q$</li><li>$q=2p$</li><li>$q=3p$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $q=3p$</p>
+<div>Equal $z$ at both points: $15p+15q=0\cdot p+20q \Rightarrow 15p=5q \Rightarrow q=3p$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2025 Q14 · <a href="/kcet/papers/2025-maths/">full 2025 paper</a></p>
+<div class="qtext">Consider the following statements: Statement (I): In a LPP, the objective function is always linear. Statement (II): In a LPP, the linear inequalities on variables are called constraints. Which of the following is correct?</div>
+<ol class="opts" type="A"><li>Statement (I) is true, Statement (II) is true</li><li>Statement (I) is true, Statement (II) is false</li><li>Both Statements (I) and (II) are false</li><li>Statement (I) is false, Statement (II) is true</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> Statement (I) is true, Statement (II) is true</p>
+<div>Both statements are standard definitions in linear programming and are true.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2024 Q19 · <a href="/kcet/papers/2024-maths/">full 2024 paper</a></p>
+<div class="qtext">Corner points of the feasible region for an LPP are (0, 2), (3,0), (6, 0), (6, 8) and (0, 5). Let $z=4x+6y$ be the objective function. The minimum value of $z$ occurs at</div>
+<ol class="opts" type="A"><li>Only (0, 2)</li><li>Only (3, 0)</li><li>The mid-point of the line segment joining the points (0, 2) and (3, 0)</li><li>Any point on the line segment joining the points (0, 2) and (3, 0)</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> Any point on the line segment joining the points (0, 2) and (3, 0)</p>
+<div>$z(0,2)=12$ and $z(3,0)=12$ are equal, so the line $z=12$ is parallel to the edge joining these two corner points; the minimum is attained at every point of that segment.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2022 Q26 · <a href="/kcet/papers/2022-maths/">full 2022 paper</a></p>
+<div class="qtext">A dietician has to develop a special diet using two foods X and Y. Each packet (containing 30 g) of food X contains 12 units of calcium, 4 units of iron, 6 units of cholesterol and 6 units of vitamin A. Each packet of the same quantity of food Y contains 3 units of calcium, 20 units of iron, 4 units of cholesterol and 3 units of vitamin A. The diet requires atleast 240 units of calcium, atleast 460 units of iron and atmost 300 units of cholesterol. The corner points of the feasible region are</div>
+<ol class="opts" type="A"><li>(2, 72), (40, 15), (15, 20)</li><li>(0, 23), (40, 15), (2, 72)</li><li>(2, 72), (15, 20), (0, 23)</li><li>(2, 72), (40, 15), (115, 0)</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> (2, 72), (40, 15), (15, 20)</p>
+<div>Solving the calcium, iron and cholesterol constraints pairwise gives the feasible region's corner points as (2, 72), (40, 15) and (15, 20), the standard result for this diet LPP.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2020 Q48 · <a href="/kcet/papers/2020-maths/">full 2020 paper</a></p>
+<div class="qtext">Corner points of the feasible region determined by the system of linear constraints are $(0, 3)$, $(1, 1)$ and $(3, 0)$. Let $z=px+qy$, where $p, q>0$. Condition on p and q so that the minimum of z occurs at $(3, 0)$ and $(1, 1)$ is</div>
+<ol class="opts" type="A"><li>p = 2q</li><li>$p=\dfrac{q}{2}$</li><li>p = 3q</li><li>p = q</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $p=\dfrac{q}{2}$</p>
+<div>Equal minimum values at both points require $3p=p+q\Rightarrow 2p=q\Rightarrow p=q/2$.</div>
+</div></details>
+</article>
+</section>
+<nav class="pager" aria-label="Chapters">
+<a href="/kcet/maths/three-d-geometry/">← Three Dimensional Geometry</a>
+<a href="/kcet/maths/">All Mathematics chapters</a>
+<a href="/kcet/maths/probability-2/">Probability →</a>
+</nav>
+</main>
+<footer class="foot wrap">
+<p>Free, non-profit, no ads. Not affiliated with KEA. Mistakes are possible; <a href="https://forms.gle/YW9CKJa22dX5C2ph8" rel="noopener">report them</a>.</p>
+<p><a href="/kcet/">All KCET pages</a> · <a href="/kcet/papers/">Past papers</a> · <a href="/#/privacy">Privacy</a> · <a href="https://www.sirigannada.in/apps" rel="noopener">More free apps by Sirigannada</a></p>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.renderMathInElement) renderMathInElement(document.body, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'], throwOnError: false }); });</script>
+<script type="module">import { initAnalytics, trackPage } from '/js/analytics.js'; initAnalytics(); trackPage('lesson');</script>
+</body>
+</html>

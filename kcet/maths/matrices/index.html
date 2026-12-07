@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KCET Matrices — Practice Questions, Formulas and Solved Examples | Sirigannada</title>
+<meta name="description" content="Free KCET Matrices (2nd PUC Mathematics) preparation: formulas and notes, 39 practice questions with answers, tricks and solutions, and 45 real past KCET questions.">
+<link rel="canonical" href="https://pu.sirigannada.in/kcet/maths/matrices/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KCET Prep by Sirigannada">
+<meta property="og:title" content="KCET Matrices — Practice Questions, Formulas and Solved Examples | Sirigannada">
+<meta property="og:description" content="Free KCET Matrices (2nd PUC Mathematics) preparation: formulas and notes, 39 practice questions with answers, tricks and solutions, and 45 real past KCET questions.">
+<meta property="og:url" content="https://pu.sirigannada.in/kcet/maths/matrices/">
+<meta name="theme-color" content="#fbf1ec">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/kcet/pages.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KCET Prep","item":"https://pu.sirigannada.in/"},{"@type":"ListItem","position":2,"name":"KCET","item":"https://pu.sirigannada.in/kcet/"},{"@type":"ListItem","position":3,"name":"Mathematics","item":"https://pu.sirigannada.in/kcet/maths/"},{"@type":"ListItem","position":4,"name":"Matrices","item":"https://pu.sirigannada.in/kcet/maths/matrices/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"KCET Matrices: practice questions, formulas and solved examples","description":"Free KCET Matrices (2nd PUC Mathematics) preparation: formulas and notes, 39 practice questions with answers, tricks and solutions, and 45 real past KCET questions.","url":"https://pu.sirigannada.in/kcet/maths/matrices/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":["Practice questions","Notes"],"educationalLevel":"2nd PUC","about":{"@type":"Thing","name":"Mathematics: Matrices"},"teaches":"Matrices","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"KCET Mathematics"},"publisher":{"@type":"Organization","name":"Sirigannada","url":"https://www.sirigannada.in/apps"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">K</span><span>KCET Prep</span></a>
+<a class="by" href="https://www.sirigannada.in/apps" rel="noopener">by Sirigannada</a>
+<a class="open" href="/">Open the app</a>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">KCET Prep</a></li><li><a href="/kcet/">KCET</a></li><li><a href="/kcet/maths/">Mathematics</a></li><li aria-current="page">Matrices</li></ol></nav>
+<h1>KCET Matrices: practice questions, formulas and solved examples</h1>
+<p class="meta">2nd PUC Mathematics · KCET asks about 3.6 questions a year from this chapter (2022–2026 average) · Asked in 2022 (4), 2023 (3), 2024 (2), 2025 (5), 2026 (4)</p>
+<p><a class="btn" href="/#/chapter/maths/matrices?tab=practice">Practise all 39 questions free →</a></p>
+<p class="links"><a href="/#/chapter/maths/matrices">Notes in the app</a> · <a href="/#/chapter/maths/matrices?tab=pyq">All past KCET questions in the app</a> · <a href="/kcet/maths/">All Mathematics chapters</a></p>
+<section>
+<h2>Matrices: key formulas and notes</h2>
+<div class="notes"><h3>Types</h3><ul><li>Order $m\times n$: $m$ rows, $n$ columns. Number of matrices of order $m\times n$ with entries from $k$ values $= k^{mn}$.</li><li>Diagonal, scalar, identity $I$, zero matrix; upper/lower triangular.</li><li>Symmetric: $A' = A$; skew-symmetric: $A' = -A$ (diagonal entries zero). Any square $A = \tfrac12(A + A') + \tfrac12(A - A')$.</li></ul><h3>Operations</h3><ul><li>$AB$ exists when columns of $A$ = rows of $B$; $(m\times n)(n\times p) = m\times p$. $AB \ne BA$ in general; $AB = 0$ does not imply $A = 0$ or $B = 0$.</li><li>$(AB)' = B'A'$, $(A')' = A$, $(kA)' = kA'$, $(A+B)' = A' + B'$.</li><li>$(AB)^{-1} = B^{-1}A^{-1}$, $(A')^{-1} = (A^{-1})'$, $(A^{-1})^{-1} = A$.</li></ul><h3>Special matrices</h3><ul><li>Idempotent: $A^2 = A$. Nilpotent: $A^k = 0$. Involutory: $A^2 = I$. Orthogonal: $AA' = I$ (e.g. rotation matrix $\begin{pmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{pmatrix}$, and $A(\alpha)A(\beta) = A(\alpha+\beta)$).</li><li>Diagonal matrix powers: $\text{diag}(a,b)^n = \text{diag}(a^n, b^n)$.</li></ul><h3>Inverse (2×2)</h3><p>$A = \begin{pmatrix}a & b\\ c & d\end{pmatrix}$, $A^{-1} = \dfrac{1}{ad - bc}\begin{pmatrix}d & -b\\ -c & a\end{pmatrix}$. Exists iff $|A| \ne 0$.</p><h3>Adjoint & determinant facts (for $n\times n$)</h3><ul><li>$A(\text{adj}A) = (\text{adj}A)A = |A|I$; $|\text{adj}A| = |A|^{n-1}$; $|kA| = k^n|A|$; $|A^{-1}| = 1/|A|$; $|AB| = |A||B|$; $|A'| = |A|$.</li><li>$\text{adj}(AB) = \text{adj}B\cdot\text{adj}A$; $\text{adj}(\text{adj}A) = |A|^{n-2}A$.</li></ul><h3>Exam tip</h3><p>2 questions: usually a property (transpose/inverse of product, $|\text{adj}A|$), or a short computation with a 2×2 matrix. Learn the rotation matrix and $A^n$ patterns.</p></div>
+</section>
+<section>
+<h2>What KCET asks here</h2>
+<p class="muted">Topics from this chapter that appeared in past KCET papers (2009–2026), most frequent first.</p>
+<ul class="concepts"><li><b>Powers, inverses, and Cayley–Hamilton relations of a matrix</b> <span class="muted">— 2010, 2015, 2016, 2018, 2019, 2020, 2022, 2024, 2025</span><br><span class="muted">Compute a matrix power or inverse, or use a relation like A²=cA+dI (Cayley–Hamilton) to simplify.</span></li><li><b>Symmetric and skew-symmetric matrix properties</b> <span class="muted">— 2011, 2013, 2014, 2017, 2019, 2020, 2021, 2022, 2026</span><br><span class="muted">Prove or apply properties of symmetric/skew-symmetric matrices, including A = symmetric + skew.</span></li><li><b>Solve matrix equations for unknown entries or matrices</b> <span class="muted">— 2017, 2018, 2019, 2020, 2023</span><br><span class="muted">Solve a matrix equation (AX=B or componentwise) for unknown scalars or an unknown matrix.</span></li><li><b>Order rules for matrix addition and multiplication</b> <span class="muted">— 2014, 2016, 2021, 2025, 2026</span><br><span class="muted">Determine the order of a resulting matrix from addition, multiplication, or a compatibility condition.</span></li><li><b>Commuting matrix identities (AB=B, BA=A)</b> <span class="muted">— 2009, 2010, 2013, 2023</span><br><span class="muted">Use given matrix relations like AB=B and BA=A to derive A²+B² or similar identities.</span></li><li><b>Rotation-type matrices with trig entries</b> <span class="muted">— 2011, 2016, 2018</span><br><span class="muted">Use trig-entry rotation matrices to verify AA'=I or A+Aᵀ=I and solve for the angle.</span></li><li><b>Basic matrix type definitions and terminology</b> <span class="muted">— 2025, 2026</span><br><span class="muted">Recall the definition of a row matrix or identify a correct/incorrect basic matrix statement.</span></li></ul>
+</section>
+<section>
+<h2>Practice questions written by Sirigannada</h2>
+<p class="muted">8 of the 39 questions in the app, from easy to hard. Try each one before opening the answer.</p>
+<article class="q" id="p1">
+<p class="qmeta">Practice Q1 <span class="pill easy">easy</span></p>
+<div class="qtext">$(AB)'$ is equal to</div>
+<ol class="opts" type="A"><li>$A'B'$</li><li>$AB$</li><li>$BA$</li><li>$B'A'$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $B'A'$</p>
+<p class="trick"><b>Trick:</b> Reversal law: $(AB)'=B'A'$ — order flips on transpose of a product.</p><div>Reversal law for transpose of a product.</div>
+</div></details>
+</article>
+<article class="q" id="p2">
+<p class="qmeta">Practice Q2 <span class="pill easy">easy</span></p>
+<div class="qtext">If $A$ and $B$ are invertible matrices of the same order, then $(AB)^{-1}$ is</div>
+<ol class="opts" type="A"><li>$BA$</li><li>$AB$</li><li>$B^{-1}A^{-1}$</li><li>$A^{-1}B^{-1}$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $B^{-1}A^{-1}$</p>
+<p class="trick"><b>Trick:</b> $(AB)^{-1}=B^{-1}A^{-1}$ — order reverses, just like transpose.</p><div>$(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = I$.</div>
+</div></details>
+</article>
+<article class="q" id="p3">
+<p class="qmeta">Practice Q3 <span class="pill easy">easy</span></p>
+<div class="qtext">If $A$ is a square matrix of order 2 and $|A|=4$, then $|A^{-1}|$ equals</div>
+<ol class="opts" type="A"><li>$4$</li><li>$-4$</li><li>$16$</li><li>$\dfrac{1}{4}$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $\dfrac{1}{4}$</p>
+<p class="trick"><b>Trick:</b> $|A^{-1}|=1/|A|$ — reciprocal, no matrix computation needed.</p><div>$|A^{-1}|=\dfrac{1}{|A|}=\dfrac{1}{4}$.</div>
+</div></details>
+</article>
+<article class="q" id="p4">
+<p class="qmeta">Practice Q4 <span class="pill medium">medium</span></p>
+<div class="qtext">If $\begin{pmatrix}x + y & 2\\ 5 & xy\end{pmatrix} = \begin{pmatrix}6 & 2\\ 5 & 8\end{pmatrix}$, then $x^2 + y^2$ is</div>
+<ol class="opts" type="A"><li>52</li><li>36</li><li>20</li><li>16</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 20</p>
+<p class="trick"><b>Trick:</b> Use $(x+y)^2-2xy=x^2+y^2$ instead of solving for $x,y$ separately.</p><div>$x + y = 6$, $xy = 8$ → $x^2 + y^2 = (x+y)^2 - 2xy = 36 - 16 = 20$.</div>
+</div></details>
+</article>
+<article class="q" id="p5">
+<p class="qmeta">Practice Q5 <span class="pill medium">medium</span></p>
+<div class="qtext">If $A$ is a $2\times3$ matrix and $B$ is a $3\times2$ matrix, then the order of $BA$ is</div>
+<ol class="opts" type="A"><li>$2\times3$</li><li>$3\times3$</li><li>$2\times2$</li><li>$3\times2$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $3\times3$</p>
+<p class="trick"><b>Trick:</b> $BA$'s order $=$ rows of $B$ $\times$ cols of $A$ — opposite of $AB$'s order.</p><div>$B$ is $3\times2$ and $A$ is $2\times3$; the product $BA$ has order (rows of $B$) $\times$ (columns of $A$) $=3\times3$.</div>
+</div></details>
+</article>
+<article class="q" id="p6">
+<p class="qmeta">Practice Q6 <span class="pill medium">medium</span></p>
+<div class="qtext">Assertion (A): The matrix $\begin{pmatrix}0&2\\-2&0\end{pmatrix}$ is skew-symmetric. Reason (R): For a skew-symmetric matrix, $A'=-A$.</div>
+<ol class="opts" type="A"><li>Both A and R are true and R correctly explains A</li><li>Both A and R are true but R does not explain A</li><li>A is true, R is false</li><li>A is false, R is true</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> Both A and R are true and R correctly explains A</p>
+<p class="trick"><b>Trick:</b> Transpose the given matrix and compare to $-A$ to confirm skew-symmetry.</p><div>The transpose of $\begin{pmatrix}0&2\\-2&0\end{pmatrix}$ is $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$, which equals $-A$, confirming both the definition (R) and the assertion (A).</div>
+</div></details>
+</article>
+<article class="q" id="p7">
+<p class="qmeta">Practice Q7 <span class="pill hard">hard</span></p>
+<div class="qtext">If $A$ and $B$ are symmetric matrices of the same order, then $AB-BA$ is always</div>
+<ol class="opts" type="A"><li>a diagonal matrix</li><li>the zero matrix</li><li>symmetric</li><li>skew-symmetric</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> skew-symmetric</p>
+<p class="trick"><b>Trick:</b> For symmetric $A,B$: $AB-BA$ is always skew-symmetric (transpose flips its sign).</p><div>$(AB-BA)'=B'A'-A'B'=BA-AB=-(AB-BA)$, so $AB-BA$ is skew-symmetric.</div>
+</div></details>
+</article>
+<article class="q" id="p8">
+<p class="qmeta">Practice Q8 <span class="pill hard">hard</span></p>
+<div class="qtext">If $A=\begin{pmatrix}1&-1\\2&-1\end{pmatrix}$, then $A^2$ equals</div>
+<ol class="opts" type="A"><li>$\begin{pmatrix}1&0\\0&1\end{pmatrix}$</li><li>$\begin{pmatrix}-1&0\\0&-1\end{pmatrix}$</li><li>$\begin{pmatrix}3&-2\\4&-3\end{pmatrix}$</li><li>$\begin{pmatrix}-1&1\\-2&1\end{pmatrix}$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $\begin{pmatrix}-1&0\\0&-1\end{pmatrix}$</p>
+<p class="trick"><b>Trick:</b> Multiply row-by-column carefully; here it collapses neatly to $-I$.</p><div>$A^2=\begin{pmatrix}1\cdot1+(-1)\cdot2 & 1\cdot(-1)+(-1)\cdot(-1)\\2\cdot1+(-1)\cdot2 & 2\cdot(-1)+(-1)\cdot(-1)\end{pmatrix}=\begin{pmatrix}1-2&-1+1\\2-2&-2+1\end{pmatrix}=\begin{pmatrix}-1&0\\0&-1\end{pmatrix}$.</div>
+</div></details>
+</article>
+<p><a class="btn" href="/#/chapter/maths/matrices?tab=practice">Practise all 39 questions free →</a></p>
+</section>
+<section>
+<h2>Official past KCET questions from Matrices</h2>
+<p class="muted">Real questions from KEA's KCET papers, with the official KEA answer key. 5 of 45 shown; <a href="/#/chapter/maths/matrices?tab=pyq">see all 45 in the app</a>.</p>
+<article class="q">
+<p class="qmeta">KCET 2026 Q16 · <a href="/kcet/papers/2026-maths/">full 2026 paper</a></p>
+<div class="qtext">Consider the following statements:
+Statement I : If $A$ is a non-singular matrix, then $A^{-1}$ exists.
+Statement II : If $A$ and $B$ are symmetric matrices of same order, then $(AB-BA)$ is a skew symmetric matrix.
+Choose the correct option.</div>
+<ol class="opts" type="A"><li>Statement I is true and Statement II is false</li><li>Statement I is false and Statement II is false</li><li>Statement I is true and Statement II is true</li><li>Statement I is false and Statement II is true</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> Statement I is true and Statement II is true</p>
+<div>A non-singular matrix always has an inverse (Statement I true). For symmetric $A,B$: $(AB-BA)'=B'A'-A'B'=BA-AB=-(AB-BA)$, so it is skew symmetric (Statement II true).</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2025 Q26 · <a href="/kcet/papers/2025-maths/">full 2025 paper</a></p>
+<div class="qtext">If A is a square matrix such that $A^2=A$, then $(I-A)^3$ is</div>
+<ol class="opts" type="A"><li>I - A</li><li>A - I</li><li>I + A</li><li>-I - A</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> I - A</p>
+<div>$(I-A)^2=I-2A+A^2=I-A$, which is idempotent, so $(I-A)^3=(I-A)(I-A)^2=(I-A)(I-A)=I-A$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2024 Q44 · <a href="/kcet/papers/2024-maths/">full 2024 paper</a></p>
+<div class="qtext">If A is square matrix such that $A^2=A$, then $(I+A)^3$ is equal to</div>
+<ol class="opts" type="A"><li>7A-I</li><li>7A</li><li>7A+I</li><li>I-7A</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 7A+I</p>
+<div>$(I+A)^3=I+3A+3A^2+A^3$. Since $A^2=A$ (and hence $A^3=A$), this equals $I+3A+3A+A=I+7A$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2023 Q14 · <a href="/kcet/papers/2023-maths/">full 2023 paper</a></p>
+<div class="qtext">If $x\begin{bmatrix}3\\2\end{bmatrix} + y\begin{bmatrix}1\\-1\end{bmatrix} = \begin{bmatrix}15\\5\end{bmatrix}$ then the value of x and y are</div>
+<ol class="opts" type="A"><li>x = -4, y = -3</li><li>x = 4, y = 3</li><li>x = -4, y = 3</li><li>x = 4, y = -3</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> x = 4, y = 3</p>
+<div>$3x+y=15$ and $2x-y=5$. Adding: $5x=20 \Rightarrow x=4$, then $y=15-12=3$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2022 Q53 · <a href="/kcet/papers/2022-maths/">full 2022 paper</a></p>
+<div class="qtext">If A = $\begin{bmatrix}0 & 1\\0 & 0\end{bmatrix}$ then (aI + bA)$^n$ is (where I is the identity matrix of order 2)</div>
+<ol class="opts" type="A"><li>$a^2I + a^{n-1}b\,A$</li><li>$a^nI + na^nb\,A$</li><li>$a^nI + n\cdot a^{n-1}b\cdot A$</li><li>$a^nI + b^nA$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $a^nI + n\cdot a^{n-1}b\cdot A$</p>
+<div>Since $A^2=0$, the binomial expansion of $(aI+bA)^n$ truncates after the linear term: $a^nI + na^{n-1}bA$.</div>
+</div></details>
+</article>
+</section>
+<nav class="pager" aria-label="Chapters">
+<a href="/kcet/maths/inverse-trigonometric-functions/">← Inverse Trigonometric Functions</a>
+<a href="/kcet/maths/">All Mathematics chapters</a>
+<a href="/kcet/maths/determinants/">Determinants →</a>
+</nav>
+</main>
+<footer class="foot wrap">
+<p>Free, non-profit, no ads. Not affiliated with KEA. Mistakes are possible; <a href="https://forms.gle/YW9CKJa22dX5C2ph8" rel="noopener">report them</a>.</p>
+<p><a href="/kcet/">All KCET pages</a> · <a href="/kcet/papers/">Past papers</a> · <a href="/#/privacy">Privacy</a> · <a href="https://www.sirigannada.in/apps" rel="noopener">More free apps by Sirigannada</a></p>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.renderMathInElement) renderMathInElement(document.body, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'], throwOnError: false }); });</script>
+<script type="module">import { initAnalytics, trackPage } from '/js/analytics.js'; initAnalytics(); trackPage('lesson');</script>
+</body>
+</html>

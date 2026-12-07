@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KCET Sets — Practice Questions, Formulas and Solved Examples | Sirigannada</title>
+<meta name="description" content="Free KCET Sets (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 16 real past KCET questions.">
+<link rel="canonical" href="https://pu.sirigannada.in/kcet/maths/sets/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KCET Prep by Sirigannada">
+<meta property="og:title" content="KCET Sets — Practice Questions, Formulas and Solved Examples | Sirigannada">
+<meta property="og:description" content="Free KCET Sets (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 16 real past KCET questions.">
+<meta property="og:url" content="https://pu.sirigannada.in/kcet/maths/sets/">
+<meta name="theme-color" content="#fbf1ec">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/kcet/pages.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KCET Prep","item":"https://pu.sirigannada.in/"},{"@type":"ListItem","position":2,"name":"KCET","item":"https://pu.sirigannada.in/kcet/"},{"@type":"ListItem","position":3,"name":"Mathematics","item":"https://pu.sirigannada.in/kcet/maths/"},{"@type":"ListItem","position":4,"name":"Sets","item":"https://pu.sirigannada.in/kcet/maths/sets/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"KCET Sets: practice questions, formulas and solved examples","description":"Free KCET Sets (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 16 real past KCET questions.","url":"https://pu.sirigannada.in/kcet/maths/sets/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":["Practice questions","Notes"],"educationalLevel":"1st PUC","about":{"@type":"Thing","name":"Mathematics: Sets"},"teaches":"Sets","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"KCET Mathematics"},"publisher":{"@type":"Organization","name":"Sirigannada","url":"https://www.sirigannada.in/apps"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">K</span><span>KCET Prep</span></a>
+<a class="by" href="https://www.sirigannada.in/apps" rel="noopener">by Sirigannada</a>
+<a class="open" href="/">Open the app</a>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">KCET Prep</a></li><li><a href="/kcet/">KCET</a></li><li><a href="/kcet/maths/">Mathematics</a></li><li aria-current="page">Sets</li></ol></nav>
+<h1>KCET Sets: practice questions, formulas and solved examples</h1>
+<p class="meta">1st PUC Mathematics · KCET asks about 1.6 questions a year from this chapter (2022–2026 average) · Asked in 2022 (2), 2023, 2024, 2025 (2), 2026 (2)</p>
+<p><a class="btn" href="/#/chapter/maths/sets?tab=practice">Practise all 40 questions free →</a></p>
+<p class="links"><a href="/#/chapter/maths/sets">Notes in the app</a> · <a href="/#/chapter/maths/sets?tab=pyq">All past KCET questions in the app</a> · <a href="/kcet/maths/">All Mathematics chapters</a></p>
+<section>
+<h2>Sets: key formulas and notes</h2>
+<div class="notes"><h3>Basics</h3><ul><li>Set: well-defined collection. Roster form $\{1,2,3\}$; set-builder $\{x : x \in \mathbb N, x < 4\}$.</li><li>Empty set $\phi$; singleton; finite/infinite; equal sets; subset $A \subseteq B$; proper subset $A \subset B$.</li><li>Set with $n$ elements has $2^n$ subsets, $2^n - 1$ proper subsets, and $|P(A)| = 2^n$. $P(\phi) = \{\phi\}$ has 1 element.</li><li>Intervals: $(a,b)$ open, $[a,b]$ closed, $(a,b]$, $[a,b)$.</li></ul><h3>Operations</h3><ul><li>$A \cup B$, $A \cap B$, $A - B = \{x : x\in A, x\notin B\}$, complement $A' = U - A$, symmetric difference $A\,\Delta\,B = (A-B)\cup(B-A)$.</li><li>If $A \subseteq B$: $A \cup B = B$, $A \cap B = A$.</li><li>De Morgan: $(A\cup B)' = A'\cap B'$, $(A\cap B)' = A'\cup B'$.</li><li>$A - B = A \cap B'$; $A \cap A' = \phi$; $A \cup A' = U$.</li></ul><h3>Counting</h3><ul><li>$n(A\cup B) = n(A) + n(B) - n(A\cap B)$.</li><li>$n(A\cup B\cup C) = n(A)+n(B)+n(C) - n(A\cap B) - n(B\cap C) - n(A\cap C) + n(A\cap B\cap C)$.</li><li>Neither $= n(U) - n(A\cup B)$. Only $A = n(A) - n(A\cap B)$.</li><li>$n(A\times B) = n(A)\,n(B)$; number of relations from $A$ to $B$ $= 2^{n(A)n(B)}$.</li></ul><h3>Exam tip</h3><p>Usually 1 question, almost always on counting (union/intersection word problem) or number of subsets. Quick marks — never lose them.</p></div>
+</section>
+<section>
+<h2>What KCET asks here</h2>
+<p class="muted">Topics from this chapter that appeared in past KCET papers (2009–2026), most frequent first.</p>
+<ul class="concepts"><li><b>Counting subsets with a given condition</b> <span class="muted">— 2020, 2022, 2024, 2026</span><br><span class="muted">Count subsets of a set that satisfy a size or element-parity condition.</span></li><li><b>Venn diagrams and set cardinality</b> <span class="muted">— 2012, 2014, 2019, 2021, 2025</span><br><span class="muted">Use n(A union B) = n(A) + n(B) minus n(A intersect B) to solve word problems.</span></li><li><b>Set operations, notation, and builder form</b> <span class="muted">— 2015, 2017, 2023, 2025</span><br><span class="muted">Evaluate set operations like union, intersection, or difference, or write a set in builder form.</span></li><li><b>Cartesian product of two sets</b> <span class="muted">— 2021, 2022</span><br><span class="muted">Relate the sizes of two sets to the size of their Cartesian product.</span></li></ul>
+</section>
+<section>
+<h2>Practice questions written by Sirigannada</h2>
+<p class="muted">8 of the 40 questions in the app, from easy to hard. Try each one before opening the answer.</p>
+<article class="q" id="p1">
+<p class="qmeta">Practice Q1 <span class="pill easy">easy</span></p>
+<div class="qtext">$(A \cup B)'$ is equal to</div>
+<ol class="opts" type="A"><li>$A \cap B$</li><li>$A' \cap B'$</li><li>$A' - B'$</li><li>$A' \cup B'$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> $A' \cap B'$</p>
+<p class="trick"><b>Trick:</b> De Morgan: complement of union = intersection of complements.</p><div>De Morgan's law.</div>
+</div></details>
+</article>
+<article class="q" id="p2">
+<p class="qmeta">Practice Q2 <span class="pill easy">easy</span></p>
+<div class="qtext">If $A=\{1,2,3\}$, $B=\{2,3,4\}$ and $C=\{3,4,5\}$, then $n(A\cup B\cup C)$ is</div>
+<ol class="opts" type="A"><li>3</li><li>4</li><li>5</li><li>6</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 5</p>
+<p class="trick"><b>Trick:</b> List all distinct elements once; that count is $n(A\cup B\cup C)$.</p><div>$A\cup B\cup C = \{1,2,3,4,5\}$, which has 5 elements.</div>
+</div></details>
+</article>
+<article class="q" id="p3">
+<p class="qmeta">Practice Q3 <span class="pill easy">easy</span></p>
+<div class="qtext">If $n(A) = 5$ and $n(B) = 8$, the maximum possible value of $n(A\cup B)$ is</div>
+<ol class="opts" type="A"><li>8</li><li>5</li><li>40</li><li>13</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> 13</p>
+<p class="trick"><b>Trick:</b> Union is largest when the sets are disjoint — just add.</p><div>The union is largest when $A$ and $B$ are disjoint: $n(A\cup B) = 5 + 8 = 13$.</div>
+</div></details>
+</article>
+<article class="q" id="p4">
+<p class="qmeta">Practice Q4 <span class="pill medium">medium</span></p>
+<div class="qtext">If a set has 4 elements, the number of subsets containing a particular fixed element of the set is</div>
+<ol class="opts" type="A"><li>4</li><li>15</li><li>16</li><li>8</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> 8</p>
+<p class="trick"><b>Trick:</b> Fix one element; remaining $n-1$ are free $\Rightarrow 2^{n-1}$ subsets.</p><div>Fix that element; the remaining 3 elements can each be included or not, giving $2^3 = 8$ such subsets.</div>
+</div></details>
+</article>
+<article class="q" id="p5">
+<p class="qmeta">Practice Q5 <span class="pill medium">medium</span></p>
+<div class="qtext">Which pair of sets is disjoint?</div>
+<ol class="opts" type="A"><li>$\{x : x \text{ is even}\}$ and $\{2,4,6\}$</li><li>$\{1,2,3\}$ and $\{3,4,5\}$</li><li>$\{2,4,6\}$ and $\{1,3,5\}$</li><li>$\mathbb N$ and $\mathbb Z$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $\{2,4,6\}$ and $\{1,3,5\}$</p>
+<p class="trick"><b>Trick:</b> Evens and odds share nothing — the classic disjoint pair.</p><div>$\{2,4,6\}$ (even numbers) and $\{1,3,5\}$ (odd numbers) share no common element; the other pairs all overlap.</div>
+</div></details>
+</article>
+<article class="q" id="p6">
+<p class="qmeta">Practice Q6 <span class="pill medium">medium</span></p>
+<div class="qtext">If $n(A) = 5$ and $n(B) = 8$, the minimum possible value of $n(A\cup B)$ is</div>
+<ol class="opts" type="A"><li>3</li><li>5</li><li>8</li><li>13</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 8</p>
+<p class="trick"><b>Trick:</b> Union is smallest when the smaller set sits inside the bigger one.</p><div>The union is smallest when $A \subseteq B$, giving $n(A\cup B) = n(B) = 8$.</div>
+</div></details>
+</article>
+<article class="q" id="p7">
+<p class="qmeta">Practice Q7 <span class="pill hard">hard</span></p>
+<div class="qtext">In a survey of 100 students, 40 study Physics, 30 study Chemistry, 30 study Mathematics, 10 study both Physics and Chemistry, 8 study both Chemistry and Mathematics, 6 study both Physics and Mathematics, and 5 study all three subjects. How many students study none of the three subjects?</div>
+<ol class="opts" type="A"><li>5</li><li>81</li><li>24</li><li>19</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> 19</p>
+<p class="trick"><b>Trick:</b> Inclusion-exclusion: $+$singles $-$pairs$+$triple, then subtract from total.</p><div>$n(P\cup C\cup M) = 40+30+30-10-8-6+5 = 81$. Students studying none $= 100 - 81 = 19$.</div>
+</div></details>
+</article>
+<article class="q" id="p8">
+<p class="qmeta">Practice Q8 <span class="pill hard">hard</span></p>
+<div class="qtext">For two sets $A$ and $B$ with $n(A) = p$ and $n(B) = q$ where $p < q$, which of the following is always true?</div>
+<ol class="opts" type="A"><li>$n(A\cup B) \le q$</li><li>$n(A\cap B) \ge p$</li><li>$n(A\cap B) = 0$</li><li>$n(A\cap B) \le p$ and $n(A\cup B) \ge q$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $n(A\cap B) \le p$ and $n(A\cup B) \ge q$</p>
+<p class="trick"><b>Trick:</b> $A\cap B\subseteq$ smaller set; $A\cup B\supseteq$ bigger set, always.</p><div>Since $A\cap B \subseteq A$, $n(A\cap B) \le n(A) = p$; since $B \subseteq A\cup B$, $n(A\cup B) \ge n(B) = q$. These hold regardless of how $A$ and $B$ overlap.</div>
+</div></details>
+</article>
+<p><a class="btn" href="/#/chapter/maths/sets?tab=practice">Practise all 40 questions free →</a></p>
+</section>
+<section>
+<h2>Official past KCET questions from Sets</h2>
+<p class="muted">Real questions from KEA's KCET papers, with the official KEA answer key. 5 of 16 shown; <a href="/#/chapter/maths/sets?tab=pyq">see all 16 in the app</a>.</p>
+<article class="q">
+<p class="qmeta">KCET 2026 Q49 · <a href="/kcet/papers/2026-maths/">full 2026 paper</a></p>
+<div class="qtext">If $A=\{a,b,c,d,e,f\}$, then the number of subsets of A which contains at least 2 elements is</div>
+<ol class="opts" type="A"><li>64</li><li>65</li><li>57</li><li>59</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 57</p>
+<div>Total subsets $=2^6=64$. Removing the empty set (1) and singletons (6) leaves $64-1-6=57$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2025 Q1 · <a href="/kcet/papers/2025-maths/">full 2025 paper</a></p>
+<div class="qtext">If A = {x: x is an integer and $x^2 - 9 = 0$}, B = {x: x is a natural number and $2 \leq x < 5$}, C = {x: x is a prime number $\leq 4$}. Then $(B - C) \cup A$ is,</div>
+<ol class="opts" type="A"><li>{-3, 3, 4}</li><li>{2, 3, 4}</li><li>{3, 4, 5}</li><li>{2, 3, 5}</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> {-3, 3, 4}</p>
+<div>A = {-3, 3}, B = {2, 3, 4}, C = {2, 3}, so B - C = {4}; union with A gives {-3, 3, 4}.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2024 Q23 · <a href="/kcet/papers/2024-maths/">full 2024 paper</a></p>
+<div class="qtext">Two finite sets have $m$ and $n$ elements respectively. The total number of subsets of the first set is 56 more than the total number of subsets of the second set. The values of $m$ and $n$ respectively are</div>
+<ol class="opts" type="A"><li>7, 6</li><li>5, 1</li><li>6, 3</li><li>8, 7</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 6, 3</p>
+<div>$2^m-2^n=56=2^3(2^3-1)$. Taking $n=3$ gives $2^m=64=2^6$, so $m=6,n=3$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2023 Q60 · <a href="/kcet/papers/2023-maths/">full 2023 paper</a></p>
+<div class="qtext">Which of the following is an empty set?</div>
+<ol class="opts" type="A"><li>$\{x : x^2 - 9 = 0, x \in R\}$</li><li>$\{x : x^2 - 1 = 0, x \in R\}$</li><li>$\{x : x^2 = x + 2, x \in R\}$</li><li>$\{x : x^2 + 1 = 0, x \in R\}$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $\{x : x^2 + 1 = 0, x \in R\}$</p>
+<div>$x^2+1=0$ has no real solutions, so this set is empty; the others each have real solutions ($\pm3$, $\pm1$, and $2,-1$ respectively).</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2022 Q38 · <a href="/kcet/papers/2022-maths/">full 2022 paper</a></p>
+<div class="qtext">If A = {1, 2, 3, ...... 10} then number of subsets of A containing only odd numbers is</div>
+<ol class="opts" type="A"><li>31</li><li>32</li><li>27</li><li>30</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> 31</p>
+<div>The odd numbers {1,3,5,7,9} form a 5-element set, which has $2^5=32$ subsets; excluding the empty subset gives 31 non-empty subsets containing only odd numbers.</div>
+</div></details>
+</article>
+</section>
+<nav class="pager" aria-label="Chapters">
+<span></span>
+<a href="/kcet/maths/">All Mathematics chapters</a>
+<a href="/kcet/maths/relations-and-functions-1/">Relations and Functions →</a>
+</nav>
+</main>
+<footer class="foot wrap">
+<p>Free, non-profit, no ads. Not affiliated with KEA. Mistakes are possible; <a href="https://forms.gle/YW9CKJa22dX5C2ph8" rel="noopener">report them</a>.</p>
+<p><a href="/kcet/">All KCET pages</a> · <a href="/kcet/papers/">Past papers</a> · <a href="/#/privacy">Privacy</a> · <a href="https://www.sirigannada.in/apps" rel="noopener">More free apps by Sirigannada</a></p>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.renderMathInElement) renderMathInElement(document.body, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'], throwOnError: false }); });</script>
+<script type="module">import { initAnalytics, trackPage } from '/js/analytics.js'; initAnalytics(); trackPage('lesson');</script>
+</body>
+</html>

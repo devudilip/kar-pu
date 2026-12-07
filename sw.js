@@ -1,5 +1,5 @@
 /* KCET Prep service worker: offline-first for app shell, network-first for data with cache fallback. */
-const VERSION = 'kcet-v35';
+const VERSION = 'kcet-v36';
 const SHELL = [
   './', './manifest.webmanifest', './css/style.css',
   './js/app.js', './js/analytics.js', './js/router.js', './js/store.js', './js/data.js', './js/ui.js',
@@ -43,6 +43,10 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+
+  // The static lesson and paper pages under /kcet/ are ordinary web pages: leave them to the browser,
+  // so they are never served a stale stylesheet or the app shell at the wrong address.
+  if (url.origin === location.origin && (url.pathname.startsWith('/kcet/') || url.pathname === '/sitemap.xml')) return;
 
   // Page navigations: network first, app shell from cache when offline.
   if (req.mode === 'navigate') {

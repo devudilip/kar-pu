@@ -133,3 +133,6 @@ node tools/validate.mjs
 
 ## Most likely questions page
 `node tools/predict-backtest.mjs --predict <nextYear>` then `node tools/build-likely.mjs <nextYear>` regenerates data/likely/<subject>.json from the labelled past papers (research/prediction). Re-run after adding a new year's papers and labelling them.
+
+## Public lesson and paper pages (for search engines and sharing)
+`node tools/build-pages.mjs` regenerates `kcet/**` (one static page per chapter and per past paper) and `sitemap.xml` from the same data the app uses. Run it after any change under `data/` and commit the result; `node tools/build-pages.mjs --check` fails if the pages are out of date. The service worker ignores `/kcet/`. Submit `https://pu.sirigannada.in/sitemap.xml` in Google Search Console once.

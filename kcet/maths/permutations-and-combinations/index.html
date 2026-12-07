@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KCET Permutations and Combinations — Practice Questions, Formulas and Solved Examples | Sirigannada</title>
+<meta name="description" content="Free KCET Permutations and Combinations (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 17 real past KCET questions.">
+<link rel="canonical" href="https://pu.sirigannada.in/kcet/maths/permutations-and-combinations/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KCET Prep by Sirigannada">
+<meta property="og:title" content="KCET Permutations and Combinations — Practice Questions, Formulas and Solved Examples | Sirigannada">
+<meta property="og:description" content="Free KCET Permutations and Combinations (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 17 real past KCET questions.">
+<meta property="og:url" content="https://pu.sirigannada.in/kcet/maths/permutations-and-combinations/">
+<meta name="theme-color" content="#fbf1ec">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/kcet/pages.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KCET Prep","item":"https://pu.sirigannada.in/"},{"@type":"ListItem","position":2,"name":"KCET","item":"https://pu.sirigannada.in/kcet/"},{"@type":"ListItem","position":3,"name":"Mathematics","item":"https://pu.sirigannada.in/kcet/maths/"},{"@type":"ListItem","position":4,"name":"Permutations and Combinations","item":"https://pu.sirigannada.in/kcet/maths/permutations-and-combinations/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"KCET Permutations and Combinations: practice questions, formulas and solved examples","description":"Free KCET Permutations and Combinations (1st PUC Mathematics) preparation: formulas and notes, 40 practice questions with answers, tricks and solutions, and 17 real past KCET questions.","url":"https://pu.sirigannada.in/kcet/maths/permutations-and-combinations/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":["Practice questions","Notes"],"educationalLevel":"1st PUC","about":{"@type":"Thing","name":"Mathematics: Permutations and Combinations"},"teaches":"Permutations and Combinations","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"KCET Mathematics"},"publisher":{"@type":"Organization","name":"Sirigannada","url":"https://www.sirigannada.in/apps"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">K</span><span>KCET Prep</span></a>
+<a class="by" href="https://www.sirigannada.in/apps" rel="noopener">by Sirigannada</a>
+<a class="open" href="/">Open the app</a>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">KCET Prep</a></li><li><a href="/kcet/">KCET</a></li><li><a href="/kcet/maths/">Mathematics</a></li><li aria-current="page">Permutations and Combinations</li></ol></nav>
+<h1>KCET Permutations and Combinations: practice questions, formulas and solved examples</h1>
+<p class="meta">1st PUC Mathematics · KCET asks about 1.6 questions a year from this chapter (2022–2026 average) · Asked in 2022, 2023, 2024, 2025 (2), 2026 (3)</p>
+<p><a class="btn" href="/#/chapter/maths/permutations-and-combinations?tab=practice">Practise all 40 questions free →</a></p>
+<p class="links"><a href="/#/chapter/maths/permutations-and-combinations">Notes in the app</a> · <a href="/#/chapter/maths/permutations-and-combinations?tab=pyq">All past KCET questions in the app</a> · <a href="/kcet/maths/">All Mathematics chapters</a></p>
+<section>
+<h2>Permutations and Combinations: key formulas and notes</h2>
+<div class="notes"><h3>Fundamental Principle of Counting</h3><ul><li>If one event can occur in $m$ ways and another (independent) event in $n$ ways, both together can occur in $m\times n$ ways (multiplication principle); either/or uses addition.</li></ul><h3>Factorial</h3><ul><li>$n! = n(n-1)(n-2)\cdots2\cdot1$; $0! = 1$; $n! = n\cdot(n-1)!$.</li></ul><h3>Permutations (order matters)</h3><table><tr><th>Formula</th><th>Meaning</th></tr><tr><td>$^nP_r = \dfrac{n!}{(n-r)!}$</td><td>arrangements of $r$ from $n$ distinct objects</td></tr><tr><td>$^nP_n = n!$</td><td>arrange all $n$ objects</td></tr><tr><td>Circular</td><td>$(n-1)!$ (clockwise/anticlockwise distinct); $(n-1)!/2$ if not</td></tr><tr><td>Repetition allowed</td><td>$n^r$ (each of $r$ places has $n$ choices)</td></tr><tr><td>Objects not all distinct</td><td>$\dfrac{n!}{p!\,q!\,r!\cdots}$ ($p,q,r$ = repetition counts)</td></tr></table><h3>Combinations (order does not matter)</h3><ul><li>$^nC_r = \dfrac{n!}{r!(n-r)!} = \dfrac{^nP_r}{r!}$.</li><li>$^nC_r = {}^nC_{n-r}$; $^nC_0 = {}^nC_n = 1$; $^nC_1 = n$.</li><li>Pascal's rule: $^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$.</li><li>If $^nC_x = {}^nC_y$ then $x=y$ or $x+y=n$.</li><li>Number of diagonals of an $n$-sided polygon: $^nC_2 - n$.</li></ul><h3>Key distinctions</h3><ul><li>Use permutation when arrangement/order matters (seating, ranks, words); use combination for selection/grouping (committees, teams).</li><li>Word problems with vowels/consonants together: treat the group as one unit, multiply by internal arrangements.</li></ul><h3>Exam tip</h3><p>KCET typically asks 2–3 questions from this chapter, mixing direct formula application ($^nP_r$, $^nC_r$), word-arrangement problems (letters together/apart, distinct letters), and committee-selection problems. Always double check whether the problem needs permutation (arrangement) or combination (selection) before applying a formula.</p></div>
+</section>
+<section>
+<h2>What KCET asks here</h2>
+<p class="muted">Topics from this chapter that appeared in past KCET papers (2009–2026), most frequent first.</p>
+<ul class="concepts"><li><b>Arrangements with positional or grouping restrictions</b> <span class="muted">— 2014, 2018, 2019, 2022, 2023, 2025, 2026</span><br><span class="muted">Count permutations of letters/digits/people with fixed positions, grouping, or no-two-together rules.</span></li><li><b>Combination identities and nCr simplification</b> <span class="muted">— 2017, 2018, 2020, 2024, 2025</span><br><span class="muted">Simplify or solve nCr expressions using Pascal's rule, handshake counts, or polygon diagonals.</span></li><li><b>Series/summation and divisibility identities involving factorials</b> <span class="muted">— 2010, 2015, 2026</span><br><span class="muted">Evaluate a factorial-based sum's remainder or value, or a divisibility property of a product.</span></li><li><b>Selection with case-based or minimum-count restrictions</b> <span class="muted">— 2021, 2026</span><br><span class="muted">Count selections from grouped points/parts where a minimum number must come from each group.</span></li></ul>
+</section>
+<section>
+<h2>Practice questions written by Sirigannada</h2>
+<p class="muted">8 of the 40 questions in the app, from easy to hard. Try each one before opening the answer.</p>
+<article class="q" id="p1">
+<p class="qmeta">Practice Q1 <span class="pill easy">easy</span></p>
+<div class="qtext">How many 3-digit numbers can be formed using digits $1,2,3,4,5$ without repetition?</div>
+<ol class="opts" type="A"><li>20</li><li>60</li><li>125</li><li>10</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> 60</p>
+<p class="trick"><b>Trick:</b> No repetition, order matters $\Rightarrow$ use $^nP_r$.</p><div>$^5P_3 = 5\times4\times3 = 60$.</div>
+</div></details>
+</article>
+<article class="q" id="p2">
+<p class="qmeta">Practice Q2 <span class="pill easy">easy</span></p>
+<div class="qtext">The number of ways to distribute 5 distinct books to 5 students, one each, is</div>
+<ol class="opts" type="A"><li>120</li><li>25</li><li>3125</li><li>5</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> 120</p>
+<p class="trick"><b>Trick:</b> Distributing $n$ distinct items to $n$ people, one each, is just $n!$.</p><div>This is arranging 5 distinct books among 5 students: $5! = 120$.</div>
+</div></details>
+</article>
+<article class="q" id="p3">
+<p class="qmeta">Practice Q3 <span class="pill easy">easy</span></p>
+<div class="qtext">If a task can be completed by method 1 in $m$ ways or by method 2 in $n$ ways, and the two methods cannot be used together, the total number of ways to complete the task is</div>
+<ol class="opts" type="A"><li>$m+n$</li><li>$m/n$</li><li>$m\times n$</li><li>$m-n$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> $m+n$</p>
+<p class="trick"><b>Trick:</b> Mutually exclusive methods: add the ways ('or' rule).</p><div>This is the fundamental principle of addition (sum rule): the two sets of ways are mutually exclusive, so they add.</div>
+</div></details>
+</article>
+<article class="q" id="p4">
+<p class="qmeta">Practice Q4 <span class="pill medium">medium</span></p>
+<div class="qtext">If $^nC_8 = {}^nC_6$, the value of $n$ is</div>
+<ol class="opts" type="A"><li>48</li><li>2</li><li>8</li><li>14</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> 14</p>
+<p class="trick"><b>Trick:</b> $^nC_r={}^nC_{n-r} \Rightarrow$ the two lower indices add to $n$.</p><div>$^nC_r = {}^nC_{n-r}$ with $r\ne n-r$ implies $8+6=n \Rightarrow n=14$.</div>
+</div></details>
+</article>
+<article class="q" id="p5">
+<p class="qmeta">Practice Q5 <span class="pill medium">medium</span></p>
+<div class="qtext">How many words can be formed from the letters of 'APPLE' (5 letters with P repeated twice)?</div>
+<ol class="opts" type="A"><li>30</li><li>20</li><li>120</li><li>60</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> 60</p>
+<p class="trick"><b>Trick:</b> Divide $n!$ by the factorial of the repeated letter's count.</p><div>Total arrangements $= \dfrac{5!}{2!} = \dfrac{120}{2} = 60$ (dividing by $2!$ for the repeated P).</div>
+</div></details>
+</article>
+<article class="q" id="p6">
+<p class="qmeta">Practice Q6 <span class="pill medium">medium</span></p>
+<div class="qtext">The number of ways to select a team of 2 boys and 3 girls from 4 boys and 5 girls is</div>
+<ol class="opts" type="A"><li>120</li><li>60</li><li>24</li><li>10</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> 60</p>
+<p class="trick"><b>Trick:</b> Choose each group independently with $^nC_r$, then multiply.</p><div>$^4C_2 \times {}^5C_3 = 6\times10 = 60$.</div>
+</div></details>
+</article>
+<article class="q" id="p7">
+<p class="qmeta">Practice Q7 <span class="pill hard">hard</span></p>
+<div class="qtext">In how many ways can 8 people be seated in a row if 4 particular people must always sit together?</div>
+<ol class="opts" type="A"><li>120</li><li>40320</li><li>2880</li><li>5760</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 2880</p>
+<p class="trick"><b>Trick:</b> Glue the 'together' group into one block: arrange blocks $\times$ internal order.</p><div>Treat the 4 people as one block: this gives 5 units to arrange in $5!$ ways, and the block internally in $4!$ ways: $5!\times4! = 120\times24 = 2880$.</div>
+</div></details>
+</article>
+<article class="q" id="p8">
+<p class="qmeta">Practice Q8 <span class="pill hard">hard</span></p>
+<div class="qtext">The number of distinct arrangements of the letters of the word 'STATISTICS' is</div>
+<ol class="opts" type="A"><li>50400</li><li>604800</li><li>25200</li><li>3628800</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> 50400</p>
+<p class="trick"><b>Trick:</b> Divide $n!$ by the factorial of each letter's repeat count.</p><div>'STATISTICS' has 10 letters with S repeated 3 times, T repeated 3 times and I repeated 2 times: $\dfrac{10!}{3!\,3!\,2!} = \dfrac{3628800}{72} = 50400$.</div>
+</div></details>
+</article>
+<p><a class="btn" href="/#/chapter/maths/permutations-and-combinations?tab=practice">Practise all 40 questions free →</a></p>
+</section>
+<section>
+<h2>Official past KCET questions from Permutations and Combinations</h2>
+<p class="muted">Real questions from KEA's KCET papers, with the official KEA answer key. 5 of 17 shown; <a href="/#/chapter/maths/permutations-and-combinations?tab=pyq">see all 17 in the app</a>.</p>
+<article class="q">
+<p class="qmeta">KCET 2026 Q9 · <a href="/kcet/papers/2026-maths/">full 2026 paper</a></p>
+<div class="qtext">$\sum_{r=1}^{n}(r\cdot r!)=$ ________</div>
+<ol class="opts" type="A"><li>1</li><li>$n$</li><li>$(n+1)!-1$</li><li>0</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> $(n+1)!-1$</p>
+<div>Since $r\cdot r!=(r+1)!-r!$, the sum telescopes: $\sum_{r=1}^n \left[(r+1)!-r!\right]=(n+1)!-1$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2025 Q22 · <a href="/kcet/papers/2025-maths/">full 2025 paper</a></p>
+<div class="qtext">The number of four digit even number that can be formed using the digits 0, 1, 2 and 3 without repetition is</div>
+<ol class="opts" type="A"><li>6</li><li>10</li><li>4</li><li>12</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: B.</b> 10</p>
+<div>Last digit 0: remaining 3 digits arranged in 3! = 6 ways; last digit 2: first digit ≠ 0 gives 2×2! = 4 ways; total 6+4 = 10.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2024 Q29 · <a href="/kcet/papers/2024-maths/">full 2024 paper</a></p>
+<div class="qtext">The value of ${}^{49}C_3+{}^{48}C_3+{}^{47}C_3+{}^{46}C_3+{}^{45}C_3+{}^{45}C_4$ is</div>
+<ol class="opts" type="A"><li>${}^{50}C_4$</li><li>${}^{50}C_3$</li><li>${}^{50}C_2$</li><li>${}^{50}C_1$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: A.</b> ${}^{50}C_4$</p>
+<div>Using ${}^nC_r+{}^nC_{r-1}={}^{n+1}C_r$ repeatedly on ${}^{45}C_3+{}^{45}C_4,{}^{46}C_3,\dots$ collapses the sum telescopically to ${}^{50}C_4$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2023 Q59 · <a href="/kcet/papers/2023-maths/">full 2023 paper</a></p>
+<div class="qtext">Ten chairs are numbered as 1 to 10. Three women and two men wish to occupy one chair each. First the women choose the chairs marked 1 to 6, then the men choose the chairs from the remaining. The number of possible ways is</div>
+<ol class="opts" type="A"><li>$^6C_3 \times {}^4P_2$</li><li>$^6C_3 \times {}^4C_2$</li><li>$^6P_3 \times {}^4C_2$</li><li>$^6P_3 \times {}^4P_2$</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: D.</b> $^6P_3 \times {}^4P_2$</p>
+<div>Women arrange in 3 of the 6 chairs: $^6P_3$ ways; men then arrange in 2 of the remaining 4 chairs (7-10): $^4P_2$ ways. Total $=\,{}^6P_3\times{}^4P_2$.</div>
+</div></details>
+</article>
+<article class="q">
+<p class="qmeta">KCET 2021 Q8 · <a href="/kcet/papers/2021-maths/">full 2021 paper</a></p>
+<div class="qtext">A student has to answer 10 questions, choosing at least 4 from each of the parts A and B. If there are 6 questions in part A and 7 in part B, then the number of ways the student can choose 10 questions is</div>
+<ol class="opts" type="A"><li>256</li><li>352</li><li>266</li><li>426</li></ol>
+<details><summary>Show answer and explanation</summary><div class="ans">
+<p><b>Answer: C.</b> 266</p>
+<div>Summing valid splits: $^6C_4{}^7C_6+{}^6C_5{}^7C_5+{}^6C_6{}^7C_4$ = 105+126+35 = 266.</div>
+</div></details>
+</article>
+</section>
+<nav class="pager" aria-label="Chapters">
+<a href="/kcet/maths/linear-inequalities/">← Linear Inequalities</a>
+<a href="/kcet/maths/">All Mathematics chapters</a>
+<a href="/kcet/maths/binomial-theorem/">Binomial Theorem →</a>
+</nav>
+</main>
+<footer class="foot wrap">
+<p>Free, non-profit, no ads. Not affiliated with KEA. Mistakes are possible; <a href="https://forms.gle/YW9CKJa22dX5C2ph8" rel="noopener">report them</a>.</p>
+<p><a href="/kcet/">All KCET pages</a> · <a href="/kcet/papers/">Past papers</a> · <a href="/#/privacy">Privacy</a> · <a href="https://www.sirigannada.in/apps" rel="noopener">More free apps by Sirigannada</a></p>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.renderMathInElement) renderMathInElement(document.body, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'], throwOnError: false }); });</script>
+<script type="module">import { initAnalytics, trackPage } from '/js/analytics.js'; initAnalytics(); trackPage('lesson');</script>
+</body>
+</html>

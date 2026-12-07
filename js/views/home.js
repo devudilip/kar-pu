@@ -97,7 +97,7 @@ export default async function home() {
     </div>
     </details>
     ${attempted ? '<p class="muted" style="text-align:center">✓ Your progress is saved on this phone. <a href="#/settings">Back it up</a></p>' : ''}
-    <p class="muted" style="text-align:center">Free · non-profit · no ads · not affiliated with KEA · <a href="${FEEDBACK}" target="_blank" rel="noopener">Report a mistake</a> · <a href="#/settings">About & settings</a></p>
+    <p class="muted" style="text-align:center">Free · non-profit · no ads · not affiliated with KEA · <a href="${FEEDBACK}" target="_blank" rel="noopener">Report a mistake</a> · <a href="/kcet/">All lessons and papers</a> · <a href="#/settings">About & settings</a></p>
   </div>`);
 
   bindSearchBox(node);
