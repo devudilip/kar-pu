@@ -1,9 +1,10 @@
-import { SUBJECTS, PFX, syllabus, KCET } from '../data.js';
+import { syllabus } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, fmtDate, toast, fmtTime } from '../ui.js';
 import { buildPlan, taskLink, hoursOptions, defaultExam, fmtH } from './plan.js';
 import { weekStats } from './report.js';
 import { searchBox, bindSearchBox } from './search.js';
+import { subjectCards } from './chapters.js';
 import { savedExam, timeLeft } from './exam.js';
 
 const FEEDBACK = 'https://forms.gle/YW9CKJa22dX5C2ph8';
@@ -72,13 +73,10 @@ export default async function home() {
 ` : ''}
     <div style="margin:14px 0 4px">${searchBox('Search a chapter or topic, e.g. Doppler, pH, integrals')}</div>
     <h2 id="subjects">Subjects</h2>
-    ${SUBJECTS.map((s) => { const ch = syl[s.id]; const tot = ch.reduce((a, c) => a + (c.count || 0), 0); const done = Object.keys(st.attempts).filter((id) => id.startsWith(PFX[s.id] + '-')).length; const ico = { physics: '⚛️', chemistry: '🧪', maths: '📐' }[s.id]; return `<a class="card link subject-card" data-s="${s.id}" href="#/subject/${s.id}">
-      <div class="row" style="align-items:center"><span class="sub-ico ${s.id}">${ico}</span><span style="flex:1"><b style="font-size:1.1rem">${s.name}</b><div class="muted">${ch.length} chapters · ${tot} questions · ${done} done</div></span><span class="go" style="color:var(--primary);font-weight:700">Open →</span></div>
-      <div class="progress" style="margin-top:8px"><span style="width:${Math.min(100, 100 * done / Math.max(1, tot))}%"></span></div>
-    </a>`; }).join('')}
+    ${subjectCards(syl, st)}
 
-    <h2>More tools</h2>
-    <div class="grid two">
+    <details class="more"><summary class="btn secondary block" style="margin-top:10px">More: past papers, tests, plan, rank ▾</summary>
+    <div class="grid two" style="margin-top:10px">
       <a class="card link" href="#/pyq"><b>📚 Past papers</b><div class="muted">KCET 2009 to 2026, timed, with answers.</div></a>
       <a class="card link" href="#/tests"><b>📝 Mock tests</b><div class="muted">Full 60-question papers, exam pattern.</div></a>
       <a class="card link" href="#/speed"><b>⏱ Speed training</b><div class="muted">60-second drills. Learn to skip and return.</div></a>
@@ -93,10 +91,11 @@ export default async function home() {
     <div class="card">
       <b>Remember</b>
       <ul class="muted" style="padding-left:1.2rem;margin:6px 0 0">
-        <li>60 questions per subject, 80 minutes, 1 mark each. <b>No negative marking</b> — answer everything.</li>
+        <li>60 questions per subject, 80 minutes, 1 mark each. <b>No negative marking</b>, so answer everything.</li>
         <li>Rank = 50% board PCM marks + 50% CET marks. The board exam matters just as much.</li>
       </ul>
     </div>
+    </details>
     ${attempted ? '<p class="muted" style="text-align:center">✓ Your progress is saved on this phone. <a href="#/settings">Back it up</a></p>' : ''}
     <p class="muted" style="text-align:center">Free · non-profit · no ads · not affiliated with KEA · <a href="${FEEDBACK}" target="_blank" rel="noopener">Report a mistake</a> · <a href="#/settings">About & settings</a></p>
   </div>`);

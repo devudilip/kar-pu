@@ -1,5 +1,5 @@
 import { SUBJECTS, chapter, shuffle, seededRandom, seededShuffle, concepts, board } from '../data.js';
-import { store } from '../store.js';
+import { store, emit } from '../store.js';
 import { launchExam } from './tests.js';
 import { renderChapterPyq } from './chapter-pyq.js';
 import { el, esc, math, toast, optionButton, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks, quiz, clarityButtons, bindClarity } from '../ui.js';
@@ -12,14 +12,28 @@ export default async function chapterView([subject, slug], query) {
   const stats = store.chapterStats(qs.map((q) => q.id));
   // Deep link: ?q=<nnn> (1-based id suffix, e.g. 012) opens Practice at that question.
   const sharedQi = query.q ? qs.findIndex((q) => qNum(q.id) === parseInt(query.q, 10)) : -1;
-  const tab = query.q ? 'practice' : query.tab;
+  const tab = query.q ? 'practice' : (query.tab || 'choose');
+  const startPos = store.pos(`${subject}/${slug}`);
 
   const node = el(`<div>
     <div class="breadcrumb"><a href="#/">Home</a> › <a href="#/subject/${subject}">${s.name}</a> › ${ch.puc === 1 ? '1st' : '2nd'} PUC</div>
     <h1>${esc(ch.title)}</h1>
     <div class="row muted"><span class="pill">~${ch.weight} questions in KCET</span><span>${qs.length} practice questions · ${stats.attempted} attempted · ${stats.correct} correct</span></div>
-    <div class="tabs"><button data-t="notes" class="${!['practice', 'pyq', 'board'].includes(tab) ? 'active' : ''}">Notes</button><button data-t="practice" class="${tab === 'practice' ? 'active' : ''}">Practice</button><button data-t="pyq" class="${tab === 'pyq' ? 'active' : ''}">Past KCET</button>${ch.puc === 2 ? `<button data-t="board" class="${tab === 'board' ? 'active' : ''}">Board</button>` : ''}</div>
-    <div id="notes" class="${['practice', 'pyq', 'board'].includes(tab) ? 'hidden' : ''}"></div>
+    <div class="tabs"><button data-t="notes" class="${tab === 'notes' ? 'active' : ''}">Notes</button><button data-t="practice" class="${tab === 'practice' ? 'active' : ''}">Practice</button><button data-t="pyq" class="${tab === 'pyq' ? 'active' : ''}">Past KCET</button>${ch.puc === 2 ? `<button data-t="board" class="${tab === 'board' ? 'active' : ''}">Board</button>` : ''}</div>
+    <div id="choose" class="${tab !== 'choose' ? 'hidden' : ''}">
+      <div class="card" style="border-color:var(--primary)">
+        <button class="btn block" data-go="practice" style="font-size:1.1rem;padding:14px 18px">${startPos && startPos.i > 0 && startPos.i < qs.length ? `Continue practice · question ${startPos.i + 1} of ${qs.length}` : `Practise ${qs.length} questions`}</button>
+        <button class="btn secondary block" data-go="notes" style="margin-top:8px;font-size:1.05rem;padding:12px 18px">Read the notes first</button>
+        <div class="muted" id="offlineBadge" style="margin-top:10px;font-size:.9rem;text-align:center"></div>
+      </div>
+      <div class="grid two">
+        <button class="card link" data-go="pyq" style="text-align:left"><b>📚 Real KCET questions</b><div class="muted">Asked from this chapter in past papers.</div></button>
+        ${ch.puc === 2 ? '<button class="card link" data-go="board" style="text-align:left"><b>🏫 Board exam questions</b><div class="muted">With model answers.</div></button>' : ''}
+        <a class="card link" href="#/flashcards/${subject}/${slug}"><b>🃏 Flashcards</b><div class="muted">Formulas, one tap to flip.</div></a>
+        <a class="card link" href="#/sheet/${subject}/${slug}"><b>🖨 Formula sheet</b><div class="muted">One page to print or save.</div></a>
+      </div>
+    </div>
+    <div id="notes" class="${tab !== 'notes' ? 'hidden' : ''}"></div>
     <div id="practice" class="${tab !== 'practice' ? 'hidden' : ''}"></div>
     <div id="pyq" class="${tab !== 'pyq' ? 'hidden' : ''}"></div>
     <div id="board" class="${tab !== 'board' ? 'hidden' : ''}"></div>
@@ -86,6 +100,7 @@ export default async function chapterView([subject, slug], query) {
     if (!qs.length) { practice.innerHTML = '<div class="card empty">No questions yet for this chapter.</div>'; return; }
     savePos();
     if (idx >= order.length) {
+      if (session.done >= 10 && !session.sent) { session.sent = true; emit('set_complete', { kind: 'chapter' }); }
       practice.innerHTML = `<div class="card" style="text-align:center">
         <h2>Chapter done</h2><div class="score-big">${session.correct}/${session.done}</div>
         <p class="muted">${session.correct === session.done ? 'Perfect! Move to the next chapter.' : 'Review the wrong ones in Progress → Mistakes.'}</p>
@@ -185,12 +200,15 @@ export default async function chapterView([subject, slug], query) {
 
   function switchTab(t) {
     node.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('active', x.dataset.t === t));
-    notes.classList.toggle('hidden', t !== 'notes'); practice.classList.toggle('hidden', t !== 'practice'); boardBox.classList.toggle('hidden', t !== 'board'); pyqBox.classList.toggle('hidden', t !== 'pyq');
+    node.querySelector('#choose').classList.add('hidden'); notes.classList.toggle('hidden', t !== 'notes'); practice.classList.toggle('hidden', t !== 'practice'); boardBox.classList.toggle('hidden', t !== 'board'); pyqBox.classList.toggle('hidden', t !== 'pyq');
     if (t === 'board') renderBoard();
     if (t === 'pyq') renderPyq();
     window.scrollTo(0, 0);
   }
   node.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.t)));
+  node.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.go)));
+  // Tell the student, truthfully, whether this chapter is already stored on the phone.
+  (async () => { try { const hit = 'caches' in window && await caches.match(new URL(`data/questions/${subject}/${ch.file || slug + '.json'}`, location.href).href, { ignoreSearch: true }); const b = node.querySelector('#offlineBadge'); if (b) b.textContent = hit ? '✓ Saved on this phone. Works without internet.' : (navigator.onLine ? '' : 'You are offline.'); } catch {} })();
   return node;
 }
 

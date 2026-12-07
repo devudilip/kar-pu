@@ -1,6 +1,6 @@
 import { el } from '../ui.js';
 
-const UPDATED = '3 December 2026';
+const UPDATED = '8 December 2026';
 
 /** Privacy page: keep every sentence true to what the code does. Google Analytics page views only (see js/analytics.js), progress only in localStorage. */
 export default function privacy() {
@@ -13,7 +13,7 @@ export default function privacy() {
     </div>
     <div class="card">
       <h3 style="margin-top:0">No account. Visit counts only.</h3>
-      <p class="muted">There is no sign-up and no login. To know how many students use the app and from where, the live site loads Google Analytics. It records that a visit happened, which part of the app was opened (for example "chapter" or "tests", never which chapter, question or search), the country and the type of device and browser. It sets a cookie so that one phone is counted as one visitor rather than once per visit. Advertising features ("Google Signals" and ad personalisation) are switched off, and nothing is sold or used for ads. If your browser sends "Do Not Track", no analytics loads at all. Google processes this data under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. Cloudflare, which hosts the site, also keeps server-side totals of pages requested, country and browser type, and like any web server sees your network address in order to send the page.</p>
+      <p class="muted">There is no sign-up and no login. To know how many students use the app and from where, the live site loads Google Analytics. It records that a visit happened, which part of the app was opened (for example "chapter" or "tests", never which chapter, question or search), the country and the type of device and browser. It also records two milestones: that a first question was answered on this phone, and that a practice set or test was finished (daily, chapter or test, never the score or the subject). It sets a cookie so that one phone is counted as one visitor rather than once per visit. Advertising features ("Google Signals" and ad personalisation) are switched off, and nothing is sold or used for ads. If your browser sends "Do Not Track", no analytics loads at all. Google processes this data under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. Cloudflare, which hosts the site, also keeps server-side totals of pages requested, country and browser type, and like any web server sees your network address in order to send the page.</p>
     </div>
     <div class="card">
       <h3 style="margin-top:0">Outside services</h3>

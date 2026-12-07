@@ -16,17 +16,28 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <link rel="modulepreload" href="js/app.js" />
+  <link rel="modulepreload" href="js/router.js" />
+  <link rel="modulepreload" href="js/store.js" />
+  <link rel="modulepreload" href="js/data.js" />
+  <link rel="modulepreload" href="js/ui.js" />
+  <link rel="modulepreload" href="js/analytics.js" />
+  <link rel="modulepreload" href="js/theme.js" />
+  <link rel="modulepreload" href="js/views/home.js" />
+  <link rel="modulepreload" href="js/views/chapters.js" />
+  <link rel="modulepreload" href="js/views/search.js" />
+  <link rel="modulepreload" href="js/views/plan.js" />
+  <link rel="modulepreload" href="js/views/report.js" />
+  <link rel="modulepreload" href="js/views/exam.js" />
 </head>
 <body>
   <header class="topbar">
     <div class="brand"><a href="#/" class="brand-home"><span class="logo">K</span><span>KCET Prep</span></a><a href="https://www.sirigannada.in/apps" class="brand-by" rel="noopener" title="More free apps by Sirigannada">BY SIRIGANNADA</a></div>
     <nav class="topnav">
       <a href="#/">Home</a>
-      <a href="#/today">Today</a>
+      <a href="#/chapters">Chapters</a>
       <a href="#/tests">Tests</a>
       <a href="#/pyq">Past papers</a>
-      <a href="#/flashcards">Flashcards</a>
-      <a href="#/plan">Plan</a>
       <a href="#/progress">Progress</a>
       <a href="https://forms.gle/YW9CKJa22dX5C2ph8" target="_blank" rel="noopener">Feedback</a>
     </nav>
@@ -39,9 +50,8 @@
 
   <nav class="bottomnav" aria-label="Main">
     <a href="#/" data-nav="home"><span class="ico">🏠</span>Home</a>
-    <a href="#/today" data-nav="today"><span class="ico">📅</span>Today</a>
+    <a href="#/chapters" data-nav="chapters"><span class="ico">📖</span>Chapters</a>
     <a href="#/tests" data-nav="tests"><span class="ico">📝</span>Tests</a>
-    <a href="#/flashcards" data-nav="flashcards"><span class="ico">🃏</span>Cards</a>
     <a href="#/progress" data-nav="progress"><span class="ico">📈</span>Progress</a>
   </nav>
 

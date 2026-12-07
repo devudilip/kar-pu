@@ -32,11 +32,13 @@ const dkey = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2,
 // first answer, so it is tied to real use. Browsers that do not support it simply ignore this.
 let asked = false;
 function keepStorage() { if (asked) return; asked = true; try { if (typeof navigator !== 'undefined' && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch {} }
+export function emit(name, params) { try { window.dispatchEvent(new CustomEvent('kcet:event', { detail: { name, params } })); } catch {} }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } }
 
 export const store = {
   get() { return state; },
   recordAttempt(qid, correct, ms) {
+    if (!Object.keys(state.attempts).length) emit('first_answer');
     const a = state.attempts[qid] || { c: 0, w: 0, last: 0, t: 0 };
     if (correct) a.c++; else a.w++;
     a.last = correct ? 1 : 0; a.t = Date.now();
@@ -91,7 +93,7 @@ export const store = {
     save(); return i < 0;
   },
   isBookmarked(qid) { return state.bookmarks.includes(qid); },
-  saveTest(t) { state.tests.unshift(t); state.tests = state.tests.slice(0, 50); save(); },
+  saveTest(t) { emit('set_complete', { kind: 'test' }); state.tests.unshift(t); state.tests = state.tests.slice(0, 50); save(); },
   test(id) { return state.tests.find((t) => t.id === id); },
   touchChapter(key) { state.chapterSeen[key] = Date.now(); save(); },
   setSetting(k, v) { state.settings[k] = v; save(); },
@@ -109,7 +111,7 @@ export const store = {
   wrongQids() { return Object.entries(state.attempts).filter(([, a]) => a.last === 0).map(([id]) => id); },
   today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); },
   daily(date) { return state.daily[date]; },
-  setDaily(date, v) { state.daily[date] = v; save(); if (date === this.today()) this.syncDay(); },
+  setDaily(date, v) { if (!state.daily[date]) emit('set_complete', { kind: 'daily' }); state.daily[date] = v; save(); if (date === this.today()) this.syncDay(); },
   streak() { // consecutive completed days ending today (if complete) or yesterday; any missed day resets to 0
     let n = 0; const d = new Date();
     if (!state.doneDays[dkey(d)]) d.setDate(d.getDate() - 1);

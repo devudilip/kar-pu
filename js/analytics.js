@@ -27,3 +27,12 @@ export function trackPage(name) {
   if (!enabled) return;
   window.gtag('event', 'page_view', { page_title: name, page_location: `https://${LIVE_HOST}/${name}`, page_path: `/${name}` });
 }
+
+// Two milestones, so we can tell whether new students actually get to practise: 'first_answer' (once per phone)
+// and 'set_complete' with kind = daily | chapter | test. No score, no chapter, no question is sent.
+const EVENTS = { first_answer: [], set_complete: ['kind'] };
+export function trackEvent(name, params = {}) {
+  if (!enabled || !EVENTS[name]) return;
+  const clean = {}; for (const k of EVENTS[name]) if (params[k] != null) clean[k] = String(params[k]).slice(0, 20);
+  window.gtag('event', name, clean);
+}
