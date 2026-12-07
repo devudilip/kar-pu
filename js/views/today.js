@@ -1,9 +1,9 @@
 import { SUBJECTS, syllabus, chapter, seededRandom, seededShuffle, shuffle, sampleQuestions } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, math, quiz, toast } from '../ui.js';
-import { taskLink } from './plan.js';
+import { taskLink, fmtH } from './plan.js';
 
-export default async function today() {
+export default async function today(_parts, query = {}) {
   const dateKey = store.today();
   const seed = parseInt(dateKey.replace(/-/g, ''), 10);
   const rnd = seededRandom(seed);
@@ -24,22 +24,23 @@ export default async function today() {
   ];
 
   const done = store.daily(dateKey);
+  const run = done ? null : store.dailyRun(dateKey); // Daily 10 started earlier today and not finished
   const streak = store.streak();
   const last7 = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - (6 - i)); const k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); return { k, on: store.dayDone(k), label: 'SMTWTFS'[d.getDay()] }; });
   const tasks = store.todayTasks(); const tasksDone = tasks.filter((t) => t.done).length; const atRisk = store.streakAtRisk(); const best = store.bestStreak();
 
   const node = el(`<div>
-    <div class="row spread"><h1>Today</h1><span class="pill ${streak ? 'ok' : ''}">🔥 ${streak}-day streak</span></div>
+    <div class="row spread"><h1>Today</h1>${streak ? `<span class="pill ok" id="streakPill">🔥 ${streak}-day streak</span>` : '<span id="streakPill"></span>'}</div>
     ${atRisk ? `<div class="card" style="border-color:var(--bad);background:var(--bad-bg)"><b>🔥 Your ${streak}-day streak ends at midnight.</b> <span class="muted">Finish today's tasks to keep it.</span></div>` : ''}
-    <div class="row" style="gap:6px;margin-bottom:4px">${last7.map((d) => `<span title="${d.k}" style="width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:600;background:${d.on ? 'var(--ok)' : '#e2e8f0'};color:${d.on ? '#fff' : 'var(--muted)'}">${d.label}</span>`).join('')}</div>
-    <div class="muted" style="margin-bottom:8px;font-size:.85rem"><b>${tasksDone} of ${tasks.length}</b> of today's tasks done${best ? ` · best streak ${best} days` : ''}. A day counts only when <b>all</b> of today's tasks are finished. Miss a day and the streak goes back to 0.</div>
+    <div class="card" id="dailyCard" style="border-color:var(--primary)">
+      <div class="row spread"><h2 style="margin:0">Daily 10</h2>${done ? `<span class="pill ok">Done · ${done.correct}/${done.done}</span>` : '<span class="pill">~8 min</span>'}</div>
+      <p class="muted" id="dailyIntro">Ten mixed questions (4 Physics, 3 Chemistry, 3 Maths). Everyone gets the same set today.</p>
+      <div id="dailyBox">${done ? '<button class="btn secondary" id="redo">Practise again</button>' : `<button class="btn block" id="startDaily">${run ? `Continue · question ${run.i + 1} of 10` : 'Start 10 questions'}</button>`}</div>
+    </div>
+    ${streak || best ? `<div class="row" style="gap:6px;margin-bottom:4px">${last7.map((d) => `<span title="${d.k}" style="width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:600;background:${d.on ? 'var(--ok)' : 'var(--soft-2)'};color:${d.on ? 'var(--on-ok)' : 'var(--muted)'}">${d.label}</span>`).join('')}</div>
+    <div class="muted" style="margin-bottom:8px;font-size:.85rem"><b>${tasksDone} of ${tasks.length}</b> of today's tasks done${best ? ` · best streak ${best} days` : ''}. A day counts when all of today's tasks are finished.</div>` : ''}
 
     ${planBlock()}
-    <div class="card">
-      <div class="row spread"><h2 style="margin:0">Daily 10</h2>${done ? `<span class="pill ok">Done · ${done.correct}/${done.done}</span>` : '<span class="pill">~8 min</span>'}</div>
-      <p class="muted">Ten mixed questions (4 Physics, 3 Chemistry, 3 Maths). Everyone gets the same set today — compare with friends.</p>
-      <div id="dailyBox">${done ? '<button class="btn secondary" id="redo">Practise again</button>' : '<button class="btn" id="startDaily">Start Daily 10</button>'}</div>
-    </div>
 
     <div class="card">
       <div class="row spread"><h2 style="margin:0">Topic of the day</h2><span class="pill">~${pick.c.weight} Q in KCET</span></div>
@@ -54,22 +55,26 @@ export default async function today() {
     </div>
   </div>`);
 
-  node.querySelectorAll('.plan-task').forEach((c) => c.addEventListener('change', () => { store.togglePlanTask(c.dataset.d, c.dataset.k); const done = store.todayComplete(); node.querySelector('.pill').textContent = `🔥 ${store.streak()}-day streak`; if (done) toast(`All tasks done! Streak: ${store.streak()} days 🔥`); }));
+  node.querySelectorAll('.plan-task').forEach((c) => c.addEventListener('change', () => { store.togglePlanTask(c.dataset.d, c.dataset.k); const done = store.todayComplete(); { const sp = node.querySelector('#streakPill'); if (sp && store.streak()) { sp.className = 'pill ok'; sp.textContent = `🔥 ${store.streak()}-day streak`; } } if (done) toast(`All tasks done! Streak: ${store.streak()} days 🔥`); }));
   const dailyBox = node.querySelector('#dailyBox');
-  const runDaily = () => {
-    dailyBox.innerHTML = '<div id="dq"></div>';
+  const runDaily = (resume) => {
+    dailyBox.innerHTML = '<div id="dq"></div>'; node.querySelector('#dailyIntro')?.remove();
+    const firstTime = !store.daily(dateKey);
     quiz(dailyBox.querySelector('#dq'), daily, {
+      start: resume && firstTime ? store.dailyRun(dateKey) : null,
+      onProgress: (pr) => { if (firstTime) store.setDailyRun({ date: dateKey, ...pr }); },
       record: (q, ok) => store.recordAttempt(q.id, ok),
       onDone: (r) => {
+        store.setDailyRun(null);
         if (!store.daily(dateKey)) { store.setDaily(dateKey, r); store.completePlanTask('daily'); toast(`Daily done! Streak: ${store.streak()} days`); }
-        dailyBox.innerHTML = `<div style="text-align:center"><div class="score-big">${r.correct}/${r.done}</div><div class="muted">${r.correct >= 8 ? 'Excellent. Keep the streak alive tomorrow.' : r.correct >= 5 ? 'Good. Revise the ones you missed in Progress → Mistakes.' : 'Tough day. Open the chapter notes for the questions you missed.'}</div><div class="row" style="justify-content:center;margin-top:8px"><a class="btn secondary" href="#/progress">See mistakes</a><a class="btn" href="#/tests">Take a full test</a></div></div>`;
-        node.querySelector('.pill').textContent = `🔥 ${store.streak()}-day streak`;
-        setTimeout(() => { if (location.hash.startsWith('#/today')) location.reload(); }, 1200);
+        dailyBox.innerHTML = `<div style="text-align:center"><div class="score-big">${r.correct}/${r.done}</div><div class="muted">${r.correct >= 8 ? 'Excellent. Keep the streak alive tomorrow.' : r.correct >= 5 ? 'Good. Revise the ones you missed in Progress → Mistakes.' : 'Tough day. Open the chapter notes for the questions you missed.'}</div><div class="row" style="justify-content:center;margin-top:8px">${r.correct < r.done ? '<a class="btn" href="#/progress">Revise the ones you missed</a>' : '<a class="btn" href="#/">Choose a chapter</a>'}<a class="btn secondary" href="#/">Home</a></div></div>`;
+        { const sp = node.querySelector('#streakPill'); if (sp && store.streak()) { sp.className = 'pill ok'; sp.textContent = `🔥 ${store.streak()}-day streak`; } }
       }
     });
   };
-  node.querySelector('#startDaily')?.addEventListener('click', runDaily);
-  node.querySelector('#redo')?.addEventListener('click', runDaily);
+  node.querySelector('#startDaily')?.addEventListener('click', () => runDaily(true));
+  node.querySelector('#redo')?.addEventListener('click', () => runDaily(false));
+  if (query.start && !done) runDaily(true); // home page's one-tap start: open question 1 (or the saved question) directly
 
   node.querySelector('#startTopic').addEventListener('click', (e) => {
     e.target.disabled = true;
@@ -94,5 +99,5 @@ function planBlock() {
   if (!d) return `<div class="card"><div class="row spread"><b>Plan ended</b><a class="btn small" href="#/plan">Regenerate</a></div></div>`;
   const left = p.days.filter((x) => x.date >= store.today()).length;
   return `<div class="card"><div class="row spread"><h2 style="margin:0">Today's plan</h2><a class="pill" href="#/plan">${left} days to exam</a></div>
-    ${d.tasks.map((t) => `<label class="row" style="margin:6px 0;align-items:flex-start"><input type="checkbox" class="plan-task" data-d="${d.date}" data-k="${t.key}" ${t.done ? 'checked' : ''}> <span>${taskLink(t)} <span class="muted">· ${t.hours} h</span></span></label>`).join('')}</div>`;
+    ${d.tasks.map((t) => `<label class="row" style="margin:6px 0;align-items:flex-start"><input type="checkbox" class="plan-task" data-d="${d.date}" data-k="${t.key}" ${t.done ? 'checked' : ''}> <span>${taskLink(t)} <span class="muted">· ${fmtH(t.hours)}</span></span></label>`).join('')}</div>`;
 }

@@ -34,8 +34,8 @@ export function optionButton(text, i, cls = '', disabled = false) {
 export function bar(pct, color) { return `<div class="progress"><span style="width:${Math.min(100, pct)}%;${color ? 'background:' + color : ''}"></span></div>`; }
 
 // Small inline quiz: immediate feedback, calls onDone({done, correct}) at the end.
-export function quiz(container, questions, { onDone, record } = {}) {
-  let i = 0, correct = 0;
+export function quiz(container, questions, { onDone, record, start, onProgress } = {}) {
+  let i = Math.min(start?.i || 0, questions.length - 1), correct = start?.correct || 0;
   const step = () => {
     if (i >= questions.length) { container.innerHTML = ''; onDone?.({ done: questions.length, correct }); return; }
     const q = questions[i];
@@ -49,6 +49,7 @@ export function quiz(container, questions, { onDone, record } = {}) {
       const j = +b.dataset.i, ok = j === q.answer;
       if (ok) correct++;
       record?.(q, ok);
+      onProgress?.({ i: i + 1, correct });
       container.querySelectorAll('.option').forEach((x) => { x.disabled = true; const k = +x.dataset.i; if (k === q.answer) x.classList.add('correct'); else if (k === j) x.classList.add('wrong'); });
       const e = container.querySelector('.exp');
       e.innerHTML = `<div class="explain"><b>${ok ? 'Correct!' : 'Wrong.'} Answer: ${LETTERS[q.answer]}</b>${q.trick ? `<div class="trick">⚡ ${q.trick}</div>` : ''}${q.explanation ? (q.trick ? `<details ${ok ? '' : 'open'}><summary class="muted">Full working</summary><div>${q.explanation}</div></details>` : `<div>${q.explanation}</div>`) : ''}</div>${ok ? '' : reasonChips(q.id)}`;

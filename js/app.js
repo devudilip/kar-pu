@@ -17,7 +17,6 @@ import flashcards from './views/flashcards.js';
 import speed from './views/speed.js';
 import plan from './views/plan.js';
 import rank from './views/rank.js';
-import { showTour } from './views/tour.js';
 import report from './views/report.js';
 import sheet from './views/sheet.js';
 import examday from './views/examday.js';
@@ -61,7 +60,8 @@ window.addEventListener('kcet:loading', (e) => {
 });
 let cleanup = null;
 
-if (!store.get().settings.onboarded) setTimeout(showTour, 400);
+// The welcome tour no longer opens by itself: a first-time student should reach a question in one tap.
+// It can still be replayed from Settings.
 
 initAnalytics();
 start(async (build, name) => {

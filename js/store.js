@@ -12,6 +12,8 @@ const defaults = () => ({
   quick: {},         // 'subject/slug' -> { score, of, t }
   likely: {},        // question-type id -> true when the student has practised it (Most likely questions page)
   last: null,        // { type, href, title, sub, t } — continue where you left off
+  pos: {},           // 'subject/slug' -> { i, o? } practice position in a chapter (o = shuffled order, if any)
+  dailyRun: null,    // { date, i, correct } — Daily 10 in progress, so a phone call does not lose it
   plan: null,        // study plan { examDate, hoursPerDay, created, days:[{date, tasks:[{key,type,subject,slug,title,hours,done}]}] }
   cards: {},         // cardKey -> { lvl, next }
   settings: { showExplanationInPractice: true, name: '', lang: 'en', onboarded: false }
@@ -26,6 +28,10 @@ function load() {
   return st;
 }
 const dkey = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+// Ask the browser not to evict this site's storage when the phone runs low on space. Asked once, after the
+// first answer, so it is tied to real use. Browsers that do not support it simply ignore this.
+let asked = false;
+function keepStorage() { if (asked) return; asked = true; try { if (typeof navigator !== 'undefined' && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch {} }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } }
 
 export const store = {
@@ -36,7 +42,7 @@ export const store = {
     a.last = correct ? 1 : 0; a.t = Date.now();
     if (ms) a.ms = Math.round(ms);
     if (correct) delete a.reason;
-    state.attempts[qid] = a; save();
+    state.attempts[qid] = a; save(); keepStorage();
   },
   setReason(qid, reason) { const a = state.attempts[qid]; if (a) { a.reason = reason; save(); } },
   reasonStats() { const r = {}; for (const a of Object.values(state.attempts)) if (a.last === 0 && a.reason) r[a.reason] = (r[a.reason] || 0) + 1; return r; },
@@ -48,6 +54,10 @@ export const store = {
   toggleLikely(id) { state.likely ||= {}; if (state.likely[id]) delete state.likely[id]; else state.likely[id] = true; save(); return !!state.likely[id]; },
   likelyCount() { return Object.keys(state.likely || {}).length; },
   clarityList() { return Object.entries(state.clarity); },
+  pos(key) { return (state.pos || {})[key] || null; },
+  setPos(key, v) { state.pos ||= {}; if (v) state.pos[key] = v; else delete state.pos[key]; save(); },
+  dailyRun(date) { const r = state.dailyRun; return r && r.date === date ? r : null; },
+  setDailyRun(v) { state.dailyRun = v; save(); },
   setLast(o) { state.last = { ...o, t: Date.now() }; save(); },
   last() { return state.last; },
   setPlan(p) { state.plan = p; save(); this.syncDay(); },

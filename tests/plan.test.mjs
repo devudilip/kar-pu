@@ -83,4 +83,26 @@ await t('a chapter answered 10/10 correct gets fewer hours than for a fresh stud
   assert.ok(after < before, `expected fewer hours after 10/10 correct: before ${before}, after ${after}`);
 });
 
+for (const h of [0.25, 0.5, 1]) {
+  await t(`${h} h/day: plan builds, no task longer than the day, no 2-hour mock, every day has Daily 10`, async () => {
+    const p = await buildPlan(examIn(90), h);
+    assert.equal(p.days.length, 90);
+    for (const d of p.days) {
+      assert.ok(d.tasks.some((x) => x.type === 'daily'), 'day without Daily 10');
+      assert.ok(!d.tasks.some((x) => x.type === 'mock'), 'short-time student got a 2-hour mock');
+      for (const x of d.tasks) assert.ok(x.hours > 0 && x.hours <= h + 1e-9, `task ${x.key} is ${x.hours} h on a ${h} h day`);
+      assert.ok(dayHours(d) <= h + 1e-9, `day ${d.date} totals ${dayHours(d)} h, more than ${h}`);
+    }
+    if (h >= 0.5) assert.ok(p.days.some((d) => d.tasks.some((x) => x.type === 'chapter')), 'no chapter study scheduled');
+  });
+}
+await t('practice position and Daily 10 progress are saved and restored', () => {
+  store.setPos('physics/current-electricity', { i: 7 }); assert.equal(store.pos('physics/current-electricity').i, 7);
+  store.setPos('physics/current-electricity', null); assert.equal(store.pos('physics/current-electricity'), null);
+  store.setDailyRun({ date: '2027-01-10', i: 6, correct: 4 });
+  assert.deepEqual(store.dailyRun('2027-01-10'), { date: '2027-01-10', i: 6, correct: 4 });
+  assert.equal(store.dailyRun('2027-01-11'), null, 'yesterday\'s unfinished Daily must not resume today');
+  assert.ok(JSON.parse(localStorage.getItem('kcet.prep.v1')).dailyRun, 'not written to storage');
+});
+
 console.log(`\n${passed} tests passed${known ? `, ${known} skipped (KNOWN BUG)` : ''}`);

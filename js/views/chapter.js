@@ -72,9 +72,19 @@ export default async function chapterView([subject, slug], query) {
   let session = { done: 0, correct: 0, run: 0 };
   let shared = query.q != null; // show the "Shared question" line until dismissed
   if (sharedQi >= 0) idx = Math.max(0, order.indexOf(sharedQi));
+  // Resume where the student stopped (position, and the shuffled order if they had reshuffled).
+  const posKey = `${subject}/${slug}`; let resumed = false;
+  const savedPos = store.pos(posKey);
+  if (sharedQi < 0 && savedPos && savedPos.i > 0 && savedPos.i < qs.length) {
+    if (Array.isArray(savedPos.o) && savedPos.o.length === qs.length) order = savedPos.o.slice();
+    idx = savedPos.i; resumed = true;
+  }
+  let shuffled = Array.isArray(savedPos?.o) && resumed;
+  const savePos = () => { if (!shared) store.setPos(posKey, idx > 0 && idx < order.length ? { i: idx, ...(shuffled ? { o: order } : {}) } : null); };
 
   function renderPractice() {
     if (!qs.length) { practice.innerHTML = '<div class="card empty">No questions yet for this chapter.</div>'; return; }
+    savePos();
     if (idx >= order.length) {
       practice.innerHTML = `<div class="card" style="text-align:center">
         <h2>Chapter done</h2><div class="score-big">${session.correct}/${session.done}</div>
@@ -82,7 +92,7 @@ export default async function chapterView([subject, slug], query) {
         <div class="row" style="justify-content:center"><button class="btn" id="toPyq">Next: real KCET questions from this chapter →</button><button class="btn secondary" id="again">Practise again (shuffled)</button><a class="btn ghost" href="#/subject/${subject}">Back to chapters</a></div>
       </div>`;
       practice.querySelector('#toPyq').addEventListener('click', () => switchTab('pyq'));
-      practice.querySelector('#again').addEventListener('click', () => { order = shuffle(order); idx = 0; shared = false; session = { done: 0, correct: 0 }; renderPractice(); });
+      practice.querySelector('#again').addEventListener('click', () => { order = shuffle(order); shuffled = true; idx = 0; shared = false; session = { done: 0, correct: 0 }; renderPractice(); });
       return;
     }
     const q = qs[order[idx]];
@@ -91,7 +101,7 @@ export default async function chapterView([subject, slug], query) {
     practice.innerHTML = `${shared ? `<div class="row spread muted" id="sharedLine" style="font-size:.85rem;margin-bottom:6px;align-items:center">
         <span>Shared question · ${esc(ch.title)} · <a href="#" id="fromStart">Start chapter from the beginning</a></span>
         <button class="btn small ghost" id="sharedX" aria-label="Dismiss">✕</button>
-      </div>` : ''}<div class="card">
+      </div>` : ''}${resumed ? `<div class="muted" id="resumedLine" style="font-size:.9rem;margin-bottom:6px">Continuing from question ${idx + 1}. <a href="#" id="restart">Start from question 1</a></div>` : ''}<div class="card">
       <div class="row spread muted" style="margin-bottom:8px">
         <span>Q ${idx + 1} of ${order.length} ${q.difficulty ? `<span class="pill ${q.difficulty}">${q.difficulty}</span>` : ''}</span>
         <span>${prev ? (prev.last ? '✅ got right before' : '❌ got wrong before') : ''} <button class="btn small ghost" id="bm">${store.isBookmarked(q.id) ? '★ Saved' : '☆ Save'}</button> <button class="btn small ghost" id="share">↗ Share</button></span>
@@ -110,8 +120,9 @@ export default async function chapterView([subject, slug], query) {
     practice.querySelector('#share').addEventListener('click', () => shareQuestion(q));
     practice.querySelector('#sharedX')?.addEventListener('click', () => { shared = false; practice.querySelector('#sharedLine').remove(); });
     practice.querySelector('#fromStart')?.addEventListener('click', (e) => { e.preventDefault(); shared = false; idx = 0; session = { done: 0, correct: 0, run: 0 }; renderPractice(); window.scrollTo(0, 0); });
-    practice.querySelector('#skip').addEventListener('click', () => { idx++; renderPractice(); });
-    practice.querySelector('#next').addEventListener('click', () => { idx++; renderPractice(); });
+    practice.querySelector('#restart')?.addEventListener('click', (e) => { e.preventDefault(); resumed = false; idx = 0; session = { done: 0, correct: 0, run: 0 }; renderPractice(); window.scrollTo(0, 0); });
+    practice.querySelector('#skip').addEventListener('click', () => { resumed = false; idx++; renderPractice(); });
+    practice.querySelector('#next').addEventListener('click', () => { resumed = false; idx++; renderPractice(); });
     practice.querySelectorAll('.option').forEach((b) => b.addEventListener('click', () => {
       const i = +b.dataset.i; const ok = i === q.answer;
       store.recordAttempt(q.id, ok); session.done++;

@@ -38,14 +38,16 @@ export async function buildPlan(examDate, hoursPerDay) {
     const isRevision = d >= learnDays;
     const weekly = d > 0 && d % 7 === 6;
     let budget = hoursPerDay;
-    tasks.push({ key: 'daily', type: 'daily', title: 'Daily 10 + flashcards due', hours: 0.3 }); budget = Math.round((budget - 0.3) * 10) / 10;
-    if (weekly || (isRevision && d % 2 === 1)) {
+    const dailyH = Math.min(0.3, hoursPerDay);
+    tasks.push({ key: 'daily', type: 'daily', title: 'Daily 10 + flashcards due', hours: dailyH }); budget = Math.round((budget - dailyH) * 10) / 10;
+    const minChunk = hoursPerDay < 1 ? 0.2 : 0.5; // students with under an hour still get a short chapter slot
+    if (hoursPerDay >= 2 && (weekly || (isRevision && d % 2 === 1))) {
       const s = SUBJECTS[si % 3]; si++;
       tasks.push({ key: 'mock-' + s.id, type: 'mock', subject: s.id, title: `Full mock — ${s.name} (80 min) + review mistakes`, hours: 2 }); budget -= 2;
     }
     if (!isRevision) {
       let guard = 0;
-      while (budget >= 0.5 && guard++ < 12) {
+      while (budget >= minChunk && guard++ < 12) {
         const s = SUBJECTS[(d + guard) % 3].id;
         const q = queues[s].find((c) => c.left > 0) || SUBJECTS.map((x) => queues[x.id].find((c) => c.left > 0)).find(Boolean);
         if (!q) break;
@@ -59,7 +61,7 @@ export async function buildPlan(examDate, hoursPerDay) {
       const nRev = budget < 3 ? 1 : 2;
       const start = ((d - learnDays) * nRev) % Math.max(1, weak.length);
       const pick = weak.slice(start, start + nRev);
-      for (const c of pick) if (budget >= 0.5) { const h = Math.round(Math.min(1, budget) * 10) / 10; tasks.push({ key: `rev-${c.subject}-${c.slug}`, type: 'revise', subject: c.subject, slug: c.slug, title: `Revise ${c.title} — mistakes + flashcards`, hours: h }); budget = Math.round((budget - h) * 10) / 10; }
+      for (const c of pick) if (budget >= minChunk) { const h = Math.round(Math.min(1, budget) * 10) / 10; tasks.push({ key: `rev-${c.subject}-${c.slug}`, type: 'revise', subject: c.subject, slug: c.slug, title: `Revise ${c.title} — mistakes + flashcards`, hours: h }); budget = Math.round((budget - h) * 10) / 10; }
       if (budget >= 0.5) { tasks.push({ key: 'pyq', type: 'pyq', title: 'Previous year paper (timed) + review', hours: Math.round(Math.min(budget, 1.5) * 10) / 10 }); }
     }
     days.push({ date: dkey(date), tasks });
@@ -75,7 +77,8 @@ export default async function planView() {
       <p class="muted">Tell me your exam date and daily study hours. The plan covers every chapter in KCET-weight order, gives extra time to chapters you are weak in, adds a weekly full mock, and keeps the last weeks for revision and previous-year papers. Regenerate any time — it re-reads your progress.</p>
       <div class="stack">
         <label class="field">KCET exam date <input type="date" id="date" value="${plan?.examDate || defaultExam()}"></label>
-        <label class="field">Study hours per day <input type="number" id="hours" value="${plan?.hoursPerDay || 3}" min="1" max="12" step="0.5"></label>
+        <label class="row" style="gap:8px"><input type="checkbox" id="noDate" ${plan?.estimated ? 'checked' : ''}> I don't know my exam date yet (plan for about 3 months)</label>
+        <label class="field">Time you can study each day <select id="hours">${hoursOptions(plan?.hoursPerDay || 1)}</select></label>
         <button class="btn block" id="gen">${plan ? 'Regenerate plan' : 'Build my plan'}</button>
       </div>
     </div>
@@ -86,22 +89,24 @@ export default async function planView() {
     const p = store.plan(); if (!p) return;
     const today = store.today();
     const total = p.days.reduce((a, d) => a + d.tasks.length, 0), done = p.days.reduce((a, d) => a + d.tasks.filter((t) => t.done).length, 0);
-    out.innerHTML = `<div class="card"><div class="row spread"><b>${p.totalDays} days to exam</b><span class="pill">${p.learnDays} learning · ${p.revisionDays} revision</span></div><div class="muted">${done}/${total} tasks done · 🔥 ${store.streak()}-day streak (a day counts when all its tasks are done)</div><div class="progress" style="margin-top:6px"><span style="width:${100 * done / Math.max(1, total)}%"></span></div></div>
+    out.innerHTML = `${p.estimated ? '<div class="card" style="border-color:var(--accent)"><b>Exam date is only an estimate.</b> <span class="muted">Set the real date above when KEA announces it and tap Regenerate.</span></div>' : ''}<div class="card"><div class="row spread"><b>${p.totalDays} days to exam</b><span class="pill">${p.learnDays} learning · ${p.revisionDays} revision</span></div><div class="muted">${done}/${total} tasks done · 🔥 ${store.streak()}-day streak (a day counts when all its tasks are done)</div><div class="progress" style="margin-top:6px"><span style="width:${100 * done / Math.max(1, total)}%"></span></div></div>
       ${p.days.filter((d) => d.date >= today).slice(0, 28).map((d) => `<div class="card" ${d.date === today ? 'style="border-color:var(--primary-2)"' : ''}>
         <div class="row spread"><b>${d.date === today ? 'Today' : fmtDate(new Date(d.date + 'T00:00:00'))}</b><span class="muted">${d.tasks.reduce((a, t) => a + t.hours, 0).toFixed(1)} h</span></div>
-        ${d.tasks.map((t) => `<label class="row" style="margin:6px 0;align-items:flex-start"><input type="checkbox" data-d="${d.date}" data-k="${t.key}" ${t.done ? 'checked' : ''}> <span>${taskLink(t)} <span class="muted">· ${t.hours} h</span></span></label>`).join('')}
+        ${d.tasks.map((t) => `<label class="row" style="margin:6px 0;align-items:flex-start"><input type="checkbox" data-d="${d.date}" data-k="${t.key}" ${t.done ? 'checked' : ''}> <span>${taskLink(t)} <span class="muted">· ${fmtH(t.hours)}</span></span></label>`).join('')}
       </div>`).join('')}
       <p class="muted">Showing the next 4 weeks.</p>`;
     out.querySelectorAll('input[type=checkbox]').forEach((c) => c.addEventListener('change', () => store.togglePlanTask(c.dataset.d, c.dataset.k)));
   };
   node.querySelector('#gen').addEventListener('click', async () => {
-    const date = node.querySelector('#date').value, hours = +node.querySelector('#hours').value;
+    const est = node.querySelector('#noDate').checked;
+    const date = est ? defaultExam() : node.querySelector('#date').value, hours = +node.querySelector('#hours').value;
     if (!date || new Date(date) <= new Date()) return alert('Pick a future exam date');
-    store.setPlan(await buildPlan(date, hours)); render(); window.scrollTo(0, 300);
+    store.setPlan({ ...(await buildPlan(date, hours)), estimated: est }); render(); window.scrollTo(0, 300);
   });
   render();
   return node;
 }
+export function fmtH(h) { return h < 1 ? `${Math.round(h * 60)} min` : `${h} h`; }
 export function taskLink(t) {
   if (t.type === 'chapter') return `<a href="#/chapter/${t.subject}/${t.slug}">${esc(t.title)}</a>`;
   if (t.type === 'revise') return `<a href="#/flashcards/${t.subject}/${t.slug}">${esc(t.title)}</a>`;
@@ -110,4 +115,6 @@ export function taskLink(t) {
   if (t.type === 'daily') return `<a href="#/today">${esc(t.title)}</a>`;
   return esc(t.title);
 }
-function defaultExam() { const d = new Date(); d.setMonth(d.getMonth() + 3); return dkey(d); }
+export const HOURS = [[0.25, '15 minutes (Daily 10 only)'], [0.5, '30 minutes'], [1, '1 hour'], [2, '2 hours'], [3, '3 hours'], [4, '4 hours'], [6, '6 hours']];
+export function hoursOptions(cur) { return HOURS.map(([v, l]) => `<option value="${v}" ${+cur === v ? 'selected' : ''}>${l}</option>`).join(''); }
+export function defaultExam() { const d = new Date(); d.setMonth(d.getMonth() + 3); return dkey(d); }

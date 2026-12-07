@@ -196,3 +196,9 @@ input[type=checkbox], input[type=radio], input[type=range], progress { accent-co
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; padding: 3px; background: var(--soft); gap: 2px; }
 .seg button { border: 0; background: transparent; color: var(--muted); font-weight: 600; font-size: .9rem; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
 .seg button[aria-pressed="true"] { background: var(--card); color: var(--text); box-shadow: var(--shadow); }
+
+/* Tap targets: every button is easy to hit on a small or cracked screen. */
+.btn, .tabs button, .tabs a { min-height: 44px; }
+.btn.small { padding: 8px 14px; }
+.stack > select, .stack > input[type=date] { font-size: 1rem; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); min-height: 44px; }
+[id="subjects"] { scroll-margin-top: 72px; }
