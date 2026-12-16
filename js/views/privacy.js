@@ -1,6 +1,6 @@
 import { el } from '../ui.js';
 
-const UPDATED = '8 December 2026';
+const UPDATED = '16 December 2026';
 
 /** Privacy page: keep every sentence true to what the code does. Google Analytics page views only (see js/analytics.js), progress only in localStorage. */
 export default function privacy() {
@@ -18,6 +18,13 @@ export default function privacy() {
     <div class="card">
       <h3 style="margin-top:0">Outside services</h3>
       <p class="muted">The maths formula renderer (KaTeX) and the Archivo font load from public CDNs; those servers see the same request any web page makes. The feedback form is on Google Forms and the source code is on GitHub, each under its own privacy policy. Give an email in the form only if you want a reply.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">The KCET cut-off assistant (the "Ask KCET cut-offs (beta)" button)</h3>
+      <p class="muted">The button opens an assistant called Nikhara. It is run by Revelation Software Labs (RSL) on its own server at nikhara.sirigannada.in, not by this site. Every page of this site loads the button's small script from that server, so that server sees your network address, as any server does when a page loads a file from it. The chat itself loads only when you press the button. What you type into it goes to RSL's server. This site cannot see what you type into the chat, and the chat cannot see your progress here.</p>
+      <p class="muted">No account and no cookie: you do not sign in, and the chat keeps nothing in your browser. Reloading the page starts a new conversation.</p>
+      <p class="muted">To answer, RSL's server sends your question to Anthropic's Claude service, together with up to eight earlier messages from the same conversation (for example a rank or category you gave) and the matching rows of KEA's published cut-off lists. Claude writes the wording of the reply. Every rank and cut-off figure in a reply is taken from KEA's lists and checked by RSL's software before you see it; a reply whose figures do not match the lists is not shown. Anthropic handles this text under its own privacy policy. On busy days, or if the service is unavailable, a simpler reply made without Claude is shown instead.</p>
+      <p class="muted">What is kept: each question you type and the assistant's reply are saved on RSL's server in Sweden (EU), with the time and the details read from them (such as a rank or category). No name, email or network address is saved with them. They are kept for 90 days and then deleted; the server's backup copies hold them for up to 14 days longer. RSL uses them to check that the answers are correct and to improve the assistant. Please do not type your name, phone number, application number or other personal details into the chat; it does not need them.</p>
     </div>
     <div class="card">
       <h3 style="margin-top:0">Other Sirigannada apps</h3>
