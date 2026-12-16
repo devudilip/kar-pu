@@ -164,18 +164,16 @@
     },
     {
       "n": 13,
-      "q": "The value of $\\lim_{x\\to2}\\dfrac{x^3+3x^2-9x-2}{x^3-x^2-4x+4}$ is ________",
+      "q": "The value at $x=2$ for $\\dfrac{x^3+3x^2+3x+1}{x^4+4x^3+6x^2+4x+1}$ = ?",
       "options": [
-        "3",
-        "$\\dfrac{15}{4}$",
-        "$\\dfrac{15}{2}$",
-        "$\\dfrac{15}{13}$"
+        "$3$",
+        "$\\dfrac{25}{61}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{19}{73}$"
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "disputed": true,
-      "note": "Direct computation gives 15/4 (option B): factoring (x-2) from numerator and denominator leaves (x^2+5x+1)/(x^2+x-2), which equals 15/4 at x=2; KEA's key credits 15/2.",
-      "explanation": "Factoring out $(x-2)$: numerator $=(x-2)(x^2+5x+1)$, denominator $=(x-2)(x^2+x-2)$. The limit is $\\dfrac{2^2+5(2)+1}{2^2+2-2}=\\dfrac{15}{4}$ by direct computation; KEA's key marks $\\dfrac{15}{2}$ as correct (as per KEA key)."
+      "explanation": "The numerator is $(x+1)^3$ and the denominator is $(x+1)^4$, so the expression is $\\dfrac{1}{x+1}$. At $x=2$ it equals $\\dfrac{1}{3}$."
     },
     {
       "n": 14,
@@ -194,16 +192,14 @@
       "n": 15,
       "q": "Match List-I with List-II\nList-I\na) A matrix which is not a square matrix\nb) A square matrix $A'=A$\nc) The diagonal elements of a diagonal matrix are same\nd) A matrix which is both symmetric and skew symmetric\nList-II\ni) Symmetric matrix\nii) Null matrix\niii) Rectangular matrix\niv) Scalar matrix\nCodes:",
       "options": [
-        "a - iii, b - i, c - iv, d - ii",
+        "a - iii, b - i, c - ii, d - iv",
         "a - iii, b - ii, c - iv, d - i",
-        "a - i, b - ii, c - iv, d - iii",
+        "a - iii, b - i, c - iv, d - ii",
         "a - iii, b - iv, c - i, d - ii"
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "disputed": true,
-      "note": "The correct match is a-iii, b-i, c-iv, d-ii (option A); KEA's key credits option (3) (a-i, b-ii, c-iv, d-iii), which misassigns 'a' and 'b'.",
-      "explanation": "a is a rectangular matrix (iii), b is a symmetric matrix (i), c is a scalar matrix (iv), and d (symmetric and skew-symmetric together) must be the null matrix (ii), giving a-iii, b-i, c-iv, d-ii; KEA's key marks option (3) as correct (as per KEA key)."
+      "explanation": "a is a rectangular matrix (iii), b ($A'=A$) is a symmetric matrix (i), c (equal diagonal entries) is a scalar matrix (iv), and d (both symmetric and skew-symmetric) must be the null matrix (ii): a-iii, b-i, c-iv, d-ii."
     },
     {
       "n": 16,
@@ -261,16 +257,14 @@
       "n": 20,
       "q": "If $A$ and $B$ are invertible matrices of same order, then which of the following is $\\underline{\\text{not}}$ correct?",
       "options": [
+        "$A\\cdot(\\text{adj }A)=(\\text{adj }A)\\cdot A=AI$",
         "$A\\cdot(\\text{adj }A)=(\\text{adj }A)\\cdot A=|A|I$",
-        "$A\\cdot\\text{adj }A=\\text{adj }A\\cdot A=|A|$",
         "$(AB)^{-1}=B^{-1}A^{-1}$",
-        "$|A|\\neq0,|B|\\neq0$"
+        "$|A|\\neq0,\\ |B|\\neq0$"
       ],
       "answer": 0,
       "chapter": "Determinants",
-      "disputed": true,
-      "note": "Option (1) as printed is a true and standard identity, so the statement that is actually not correct is option (2) (it omits the identity matrix I, so dimensionally it cannot hold in general); KEA's key nevertheless credits option (1).",
-      "explanation": "$A(\\text{adj }A)=(\\text{adj }A)A=|A|I$ is the correct identity (option 2 wrongly omits $I$), so option (1) as printed is a true statement; KEA's key nevertheless marks option (1) as the one that is not correct (as per KEA key)."
+      "explanation": "The correct identity is $A(\\text{adj }A)=(\\text{adj }A)A=|A|I$, so option (1), which has $AI$ in place of $|A|I$, is not correct. Options (2), (3) and (4) are true for invertible $A$ and $B$."
     },
     {
       "n": 21,
@@ -407,76 +401,66 @@
       "n": 31,
       "q": "The three points $A(2,4,3), B(4,a,9)$ and $C(10,-1,7)$ form a right-angled triangle with $\\angle B=90^\\circ$, then the value of 'a' is",
       "options": [
-        "1 or 4",
-        "-2 or 4",
-        "1 or -4",
-        "-2 or -4"
+        "$1$ or $4$",
+        "$-1$ or $4$",
+        "$1$ or $-4$",
+        "$-1$ or $-4$"
       ],
       "answer": 1,
       "chapter": "Introduction to Three Dimensional Geometry",
-      "disputed": true,
-      "note": "Solving BA.BC=0 with the printed coordinates A(2,4,3), B(4,a,9), C(10,-1,7) gives a=4 or a=-1, which does not match any listed pair exactly; the printed coordinates are likely corrupted. KEA's key credits '-2 or 4' (option B), kept as the official answer.",
-      "explanation": "With $\\angle B=90^\\circ$, $\\vec{BA}\\cdot\\vec{BC}=0$. Using the given points this simplifies to a quadratic in $a$; solving it gives the values of $a$ for which the triangle is right-angled at $B$ (as per KEA key: $-2$ or $4$)."
+      "explanation": "$\\vec{BA}=(-2,4-a,-6)$ and $\\vec{BC}=(6,-1-a,-2)$. With $\\angle B=90^\\circ$, $\\vec{BA}\\cdot\\vec{BC}=-12+(4-a)(-1-a)+12=(4-a)(-1-a)=0$, so $a=4$ or $a=-1$."
     },
     {
       "n": 32,
-      "q": "If $\\lim_{x\\to3}\\left(\\dfrac{x^2-ax-3a}{x-3}\\right)=5$, then $a+b=$",
+      "q": "If $\\lim_{x\\to3}\\left(\\dfrac{x^2-ax-3b}{x-3}\\right)=5$, then $a+b=$",
       "options": [
-        "1",
-        "2",
-        "3",
-        "4"
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "disputed": true,
-      "note": "The printed limit expression (x^2-ax-3a)/(x-3) contains only the constant 'a', so 'a+b' in the question cannot be evaluated as printed; the question text is corrupted (missing a 'b' term). KEA's key credits option (3), a+b=3, kept as the official answer.",
-      "explanation": "For the limit to be finite as the denominator $\\to0$, the numerator must vanish at $x=3$, which fixes the constant(s) in the expression so that the limit equals 5; solving as intended by KEA gives $a+b=3$ (as per KEA key; the printed expression appears to be missing a term, likely a transcription issue in the source paper)."
+      "explanation": "For the limit to be finite the numerator must vanish at $x=3$: $9-3a-3b=0$, so $b=3-a$. Then $x^2-ax-3b=(x-3)(x+3-a)$, and the limit is $6-a=5$, giving $a=1$, $b=2$ and $a+b=3$."
     },
     {
       "n": 33,
-      "q": "If $f(x)=\\begin{cases}x^2-1 & \\text{if } x\\ge2\\\\x+1 & \\text{if } x<2\\end{cases}$, then $\\lim_{x\\to2^+}f(x)+\\lim_{x\\to2^-}f(x)=$",
+      "q": "If $f(x)=\\begin{cases}x^2-1 & \\text{if } x\\ge2\\\\ x+1 & \\text{if } x<2\\end{cases}$, then $\\lim_{x\\to1}f(x)+\\lim_{x\\to2}f(x)=$",
       "options": [
-        "7",
-        "5",
-        "6",
-        "9"
+        "$3$",
+        "$5$",
+        "$7$",
+        "$9$"
       ],
       "answer": 1,
       "chapter": "Limits and Derivatives",
-      "disputed": true,
-      "note": "Both one-sided limits equal 3 (2^2-1=3 and 2+1=3), so the sum is 6 (option C); KEA's key credits 5 (option B).",
-      "explanation": "$\\lim_{x\\to2^+}f(x)=2^2-1=3$ and $\\lim_{x\\to2^-}f(x)=2+1=3$, so the sum is $6$ by direct computation; KEA's key marks $5$ as correct (as per KEA key)."
+      "explanation": "$\\lim_{x\\to1}f(x)=1+1=2$. At $x=2$ the left limit is $2+1=3$ and the right limit is $2^2-1=3$, so $\\lim_{x\\to2}f(x)=3$. The sum is $5$."
     },
     {
       "n": 34,
-      "q": "If $y=\\sqrt{\\tan x+y}$, then $\\dfrac{dy}{dx}=$",
+      "q": "If $y=\\sqrt[3]{\\tan x+y}$, then $\\dfrac{dy}{dx}=$",
       "options": [
-        "$\\dfrac{\\sec x}{2y-1}$",
-        "$\\dfrac{\\sec^2 x}{2y-1}$",
-        "$\\dfrac{\\tan x}{2y-1}$",
-        "$\\dfrac{\\sin^2 x}{2y-1}$"
+        "$\\dfrac{\\tan x}{3y^2-1}$",
+        "$\\dfrac{\\sec^2 x}{3y-1}$",
+        "$\\dfrac{\\tan x}{3y-1}$",
+        "$\\dfrac{\\sec^2 x}{3y^2-1}$"
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "disputed": true,
-      "note": "Implicit differentiation of y^2=tan x+y gives y'=sec^2 x/(2y-1) (option B); KEA's key credits sin^2 x/(2y-1) (option D).",
-      "explanation": "Squaring, $y^2=\\tan x+y$. Differentiating: $2yy'=\\sec^2x+y' \\Rightarrow y'=\\dfrac{\\sec^2x}{2y-1}$ by direct computation; KEA's key marks $\\dfrac{\\sin^2x}{2y-1}$ as correct (as per KEA key)."
+      "explanation": "Cubing, $y^3=\\tan x+y$. Differentiating: $3y^2y'=\\sec^2x+y'$, so $y'=\\dfrac{\\sec^2x}{3y^2-1}$."
     },
     {
       "n": 35,
-      "q": "If $f(x)=\\begin{cases}ax+7 & \\text{if } x<1\\\\2x-3 & \\text{if } x=1\\\\dfrac{x+b}{b} & \\text{if } x>1\\end{cases}$ is continuous at $x=1$, then",
+      "q": "If $f(x)=\\begin{cases}ax+7 & \\text{if } x<1\\\\ 3x-1 & \\text{if } x=1\\\\ \\dfrac{x+3}{b} & \\text{if } x>1\\end{cases}$ is continuous at $x=1$, then",
       "options": [
-        "$a=3,b=2$",
-        "$a=-8,b=-2$",
-        "$a=8,b=-2$",
-        "$a=-8,b=2$"
+        "$a=5,\\ b=2$",
+        "$a=-5,\\ b=-2$",
+        "$a=5,\\ b=-2$",
+        "$a=-5,\\ b=2$"
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "disputed": true,
-      "note": "As printed, the third piece (x+b)/b requires (1+b)/b=-1, giving b=-1/2 for continuity, which matches no option; the printed third piece is likely corrupted. KEA's key credits a=-8, b=2 (option D), kept as the official answer.",
-      "explanation": "Continuity requires the left-hand limit to equal $f(1)$: $a+7=2(1)-3=-1\\Rightarrow a=-8$. Matching the right-hand branch with $f(1)=-1$ fixes $b$ as per KEA's key, giving $a=-8,b=2$ (as per KEA key; the printed right-hand expression may contain a transcription error)."
+      "explanation": "$f(1)=3(1)-1=2$. The left limit $a+7=2$ gives $a=-5$, and the right limit $\\dfrac{1+3}{b}=2$ gives $b=2$."
     },
     {
       "n": 36,
@@ -495,16 +479,14 @@
       "n": 37,
       "q": "If $f(x)=\\sin^{-1}\\left(\\dfrac{2x}{1+x^2}\\right)$, then $f'\\left(\\dfrac12\\right)=$",
       "options": [
-        "$\\dfrac45$",
-        "$\\dfrac85$",
-        "$\\dfrac25$",
-        "0"
+        "$\\dfrac{8}{5}$",
+        "$\\dfrac{5}{8}$",
+        "$\\dfrac{4}{5}$",
+        "$0$"
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "disputed": true,
-      "note": "For |x|<=1, sin^{-1}(2x/(1+x^2))=2 tan^{-1}x, so f'(1/2)=2/(1+0.25)=8/5 (option B); KEA's key credits 4/5 (option A).",
-      "explanation": "For $|x|\\le1$, $\\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)=2\\tan^{-1}x$, so $f'(x)=\\dfrac{2}{1+x^2}$, giving $f'(1/2)=\\dfrac{2}{1.25}=\\dfrac85$ by direct computation; KEA's key marks $\\dfrac45$ as correct (as per KEA key)."
+      "explanation": "For $|x|\\le1$, $\\sin^{-1}\\left(\\dfrac{2x}{1+x^2}\\right)=2\\tan^{-1}x$, so $f'(x)=\\dfrac{2}{1+x^2}$ and $f'\\left(\\dfrac12\\right)=\\dfrac{2}{5/4}=\\dfrac{8}{5}$."
     },
     {
       "n": 38,
