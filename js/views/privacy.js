@@ -1,6 +1,6 @@
 import { el } from '../ui.js';
 
-const UPDATED = '23 December 2026';
+const UPDATED = '24 December 2026';
 
 /** Privacy page: keep every sentence true to what the code does. Google Analytics page views only (see js/analytics.js), progress only in localStorage. */
 export default function privacy() {
@@ -17,7 +17,7 @@ export default function privacy() {
     </div>
     <div class="card">
       <h3 style="margin-top:0">Outside services</h3>
-      <p class="muted">The maths formula renderer (KaTeX) and the Archivo font load from public CDNs; those servers see the same request any web page makes. The feedback form is on Google Forms and the source code is on GitHub, each under its own privacy policy. Give an email in the form only if you want a reply.</p>
+      <p class="muted">The maths formula renderer (KaTeX) and the Archivo font load from public CDNs; those servers see the same request any web page makes. The feedback form is on Google Forms and the source code is on GitHub, each under its own privacy policy. Give an email in the form only if you want a reply. The optional daily reminder in Settings is an event you add to your own calendar (Google Calendar or a calendar file). We do not see it or your calendar, and it holds only the reminder text and a link to this app.</p>
     </div>
     <div class="card">
       <h3 style="margin-top:0">The KCET cut-off assistant (the "Ask KCET cut-offs (beta)" button)</h3>

@@ -2,10 +2,11 @@ import { store } from '../store.js';
 import { mySubjects, syllabus, pyqIndex } from '../data.js';
 import { showTour } from './tour.js';
 import { el, toast } from '../ui.js';
+import { googleCalendarUrl, icsFile } from '../reminder.js';
 import { themeControlHtml, bindThemeControl } from '../theme.js';
 import { streamControlHtml, bindStreamControl } from './chapters.js';
 
-export default async function settings() {
+export default async function settings(_parts, query = {}) {
   const st = store.get();
   const node = el(`<div>
     <h1>Settings</h1>
@@ -25,6 +26,16 @@ export default async function settings() {
         <label class="btn secondary" for="impFile">Import backup</label><input type="file" id="impFile" accept="application/json" class="hidden">
         <button class="btn danger" id="reset">Reset all progress</button>
       </div>
+    </div>
+    <div class="card" id="remindCard">
+      <h3 style="margin-top:0">Daily reminder</h3>
+      <p class="muted">Pick a time. Your phone's calendar will remind you every day${store.plan()?.examDate ? ' until your exam' : ''}, even when this app is closed. The reminder is saved in your own calendar, not with us.</p>
+      <label class="field">Remind me at <input type="time" id="remindTime" value="${store.get().settings.remindTime || '19:00'}"></label>
+      <div class="row" style="margin-top:8px">
+        <a class="btn" id="remindGoogle" target="_blank" rel="noopener" href="#">Add to Google Calendar</a>
+        <button class="btn secondary" id="remindIcs">Other calendar</button>
+      </div>
+      <p class="muted" style="margin:8px 0 0">Tap Save in the calendar that opens. To stop the reminder, delete that event from your calendar.</p>
     </div>
     <div class="card">
       <h3 style="margin-top:0">Offline use</h3>
@@ -57,6 +68,18 @@ export default async function settings() {
   const cl = store.clarityList(); const unclear = cl.filter(([, v]) => v === -1).map(([id]) => id);
   if (cl.length) { const box = node.querySelector('#clarityBox'); box.innerHTML = `You rated ${cl.length} explanations: ${cl.length - unclear.length} clear, ${unclear.length} unclear.${unclear.length ? ' <button class="btn small secondary" id="copyUnclear">Copy unclear question IDs</button>' : ''}`; box.querySelector('#copyUnclear')?.addEventListener('click', async () => { try { await navigator.clipboard.writeText(unclear.join(', ')); toast('Copied. Paste into the feedback form.'); } catch { prompt('Copy these IDs:', unclear.join(', ')); } }); }
   node.querySelector('#tourBtn').addEventListener('click', () => showTour());
+  // Daily reminder: a repeating event in the student's own calendar (js/reminder.js explains why).
+  const rt = node.querySelector('#remindTime'), rg = node.querySelector('#remindGoogle');
+  const until = () => store.plan()?.examDate || null;
+  const setLink = () => { rg.href = googleCalendarUrl(rt.value, until()); };
+  setLink();
+  rt.addEventListener('change', () => { store.setSetting('remindTime', rt.value); setLink(); });
+  rg.addEventListener('click', () => store.setSetting('remindTime', rt.value));
+  node.querySelector('#remindIcs').addEventListener('click', () => {
+    store.setSetting('remindTime', rt.value);
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsFile(rt.value, until())], { type: 'text/calendar' })); a.download = 'kcet-prep-daily-reminder.ics'; a.click();
+    toast('Open the downloaded file to add the reminder to your calendar');
+  });
   node.querySelector('#saveAll').addEventListener('click', async (e) => {
     const btn = e.target, status = node.querySelector('#saveStatus');
     btn.disabled = true;
@@ -85,5 +108,6 @@ export default async function settings() {
   node.querySelector('#reset').addEventListener('click', () => { if (confirm('Delete all your progress, tests and bookmarks on this device?')) { store.reset(); toast('Progress cleared'); location.hash = '#/'; } });
   bindStreamControl(node, () => window.dispatchEvent(new HashChangeEvent('hashchange')));
   bindThemeControl(node.querySelector('#themeCard'));
+  if (query.remind) setTimeout(() => node.querySelector('#remindCard')?.scrollIntoView({ block: 'start' }), 50);
   return node;
 }
