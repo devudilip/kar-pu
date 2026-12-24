@@ -83,7 +83,7 @@ export default async function exam() {
     node.querySelector('#counter').textContent = `Question ${i + 1} of ${qs.length}${q.subject ? ' · ' + SUBJECTS.find((s) => s.id === q.subject)?.name : ''}`;
     qBox.innerHTML = `<div class="card" style="position:relative">
       ${p ? `<div id="pausedOverlay" style="position:absolute;inset:0;z-index:5;background:var(--card);border-radius:var(--radius);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;text-align:center">
-        <div style="font-size:1.15rem"><b>Paused — your time is saved</b></div>
+        <div style="font-size:1.15rem"><b>Paused. Your time is saved</b></div>
         <button class="btn" id="resume" style="font-size:1.1rem;padding:14px 36px">▶ Resume</button>
       </div>` : ''}
       ${state.review[i] ? '<div style="margin-bottom:8px"><span class="badge-review">🔖 Marked for review</span></div>' : ''}
@@ -106,7 +106,7 @@ export default async function exam() {
     qBox.querySelector('#prev').addEventListener('click', () => { state.idx--; persist(); renderQ(); renderPal(); });
     qBox.querySelector('#next').addEventListener('click', () => { if (i === qs.length - 1) return confirmSubmit(); state.idx++; persist(); renderQ(); renderPal(); });
     qBox.querySelector('#clear').addEventListener('click', () => { state.answers[i] = null; persist(); renderQ(); renderPal(); });
-    qBox.querySelector('#mark').addEventListener('click', () => { const was = state.review[i]; state.review[i] = !was; if (!was && i < qs.length - 1) { toast('Marked for review — come back to it from the palette'); state.idx++; } persist(); renderQ(); renderPal(); window.scrollTo(0, 0); });
+    qBox.querySelector('#mark').addEventListener('click', () => { const was = state.review[i]; state.review[i] = !was; if (!was && i < qs.length - 1) { toast('Marked for review. Come back to it from the palette'); state.idx++; } persist(); renderQ(); renderPal(); window.scrollTo(0, 0); });
   }
   const palBox = node.querySelector('#palette');
   function renderPal() {
@@ -121,7 +121,7 @@ export default async function exam() {
     const left = timeLeft(state, Date.now());
     timerEl.textContent = fmtTime(left);
     timerEl.classList.toggle('low', left < 300);
-    if (left <= 0 && !submitted && !state.paused) { toast('Time is up! Submitting…'); finish(); }
+    if (left <= 0 && !submitted && !state.paused) { toast('Time is up. Submitting…'); finish(); }
   };
   const interval = setInterval(tick, 1000); tick();
 
@@ -140,7 +140,7 @@ export default async function exam() {
 
   function confirmSubmit() {
     const unanswered = state.answers.filter((a) => a === null).length;
-    if (confirm(`Submit test?${unanswered ? `\n\n${unanswered} question(s) unanswered. There is no negative marking in KCET — attempt everything!` : ''}`)) finish();
+    if (confirm(`Submit test?${unanswered ? `\n\n${unanswered} question(s) unanswered. There is no negative marking in KCET, so answer every question.` : ''}`)) finish();
   }
   node.querySelector('#submit').addEventListener('click', confirmSubmit);
 

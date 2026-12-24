@@ -11,9 +11,9 @@ const defaults = () => ({
   clarity: {},       // qid -> 1 (clear) | -1 (unclear)
   quick: {},         // 'subject/slug' -> { score, of, t }
   likely: {},        // question-type id -> true when the student has practised it (Most likely questions page)
-  last: null,        // { type, href, title, sub, t } — continue where you left off
+  last: null,        // { type, href, title, sub, t }: continue where you left off
   pos: {},           // 'subject/slug' -> { i, o? } practice position in a chapter (o = shuffled order, if any)
-  dailyRun: null,    // { date, i, correct } — Daily 10 in progress, so a phone call does not lose it
+  dailyRun: null,    // { date, i, correct }: Daily 10 in progress, so a phone call does not lose it
   plan: null,        // study plan { examDate, hoursPerDay, created, days:[{date, tasks:[{key,type,subject,slug,title,hours,done}]}] }
   cards: {},         // cardKey -> { lvl, next }
   settings: { showExplanationInPractice: true, name: '', lang: 'en', onboarded: false }

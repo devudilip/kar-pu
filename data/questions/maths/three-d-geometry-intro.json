@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Coordinate axes and octants</h3><ul><li>Space is divided by the three coordinate planes ($xy,yz,zx$) into 8 octants. All three planes meet at the origin $(0,0,0)$.</li><li>In the first octant all of $x,y,z$ are positive.</li></ul><h3>Distance formula</h3><ul><li>Distance between $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$: $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$.</li><li>Distance from origin to $(x,y,z)$: $\\sqrt{x^2+y^2+z^2}$.</li></ul><h3>Section formula</h3><ul><li>Point dividing $AB$ internally in ratio $m:n$: $\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n},\\dfrac{mz_2+nz_1}{m+n}\\right)$.</li><li>Midpoint: average of corresponding coordinates. A negative ratio (e.g. $-2:3$) means external division.</li></ul><h3>Direction cosines (dc's) and direction ratios (dr's)</h3><ul><li>If a line makes angles $\\alpha,\\beta,\\gamma$ with the $x,y,z$ axes, its dc's are $l=\\cos\\alpha, m=\\cos\\beta, n=\\cos\\gamma$, and always $l^2+m^2+n^2=1$.</li><li>Any numbers $a,b,c$ proportional to $l,m,n$ are direction ratios; dc's are recovered by $l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$ (similarly for $m,n$).</li><li>Direction ratios of the line joining $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ are $(x_2-x_1, y_2-y_1, z_2-z_1)$.</li><li>A line making equal angles with all three axes has $l=m=n=\\pm\\dfrac{1}{\\sqrt3}$.</li></ul><h3>Angle between two lines</h3><ul><li>Using dr's $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$: $\\cos\\theta = \\dfrac{a_1a_2+b_1b_2+c_1c_2}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$.</li><li>Parallel lines: dr's proportional. Perpendicular lines: $a_1a_2+b_1b_2+c_1c_2=0$.</li></ul><h3>Exam tip</h3><p>KCET usually asks 1-2 questions from this introductory chapter — typically the distance formula, section formula (including external division), or checking whether two lines (given by direction ratios) are parallel/perpendicular. Do not confuse direction ratios (any proportional triple) with direction cosines (must satisfy $l^2+m^2+n^2=1$).</p>",
+  "notes": "<h3>Coordinate axes and octants</h3><ul><li>Space is divided by the three coordinate planes ($xy,yz,zx$) into 8 octants. All three planes meet at the origin $(0,0,0)$.</li><li>In the first octant all of $x,y,z$ are positive.</li></ul><h3>Distance formula</h3><ul><li>Distance between $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$: $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$.</li><li>Distance from origin to $(x,y,z)$: $\\sqrt{x^2+y^2+z^2}$.</li></ul><h3>Section formula</h3><ul><li>Point dividing $AB$ internally in ratio $m:n$: $\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n},\\dfrac{mz_2+nz_1}{m+n}\\right)$.</li><li>Midpoint: average of corresponding coordinates. A negative ratio (e.g. $-2:3$) means external division.</li></ul><h3>Direction cosines (dc's) and direction ratios (dr's)</h3><ul><li>If a line makes angles $\\alpha,\\beta,\\gamma$ with the $x,y,z$ axes, its dc's are $l=\\cos\\alpha, m=\\cos\\beta, n=\\cos\\gamma$, and always $l^2+m^2+n^2=1$.</li><li>Any numbers $a,b,c$ proportional to $l,m,n$ are direction ratios; dc's are recovered by $l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$ (similarly for $m,n$).</li><li>Direction ratios of the line joining $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ are $(x_2-x_1, y_2-y_1, z_2-z_1)$.</li><li>A line making equal angles with all three axes has $l=m=n=\\pm\\dfrac{1}{\\sqrt3}$.</li></ul><h3>Angle between two lines</h3><ul><li>Using dr's $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$: $\\cos\\theta = \\dfrac{a_1a_2+b_1b_2+c_1c_2}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$.</li><li>Parallel lines: dr's proportional. Perpendicular lines: $a_1a_2+b_1b_2+c_1c_2=0$.</li></ul><h3>Exam tip</h3><p>KCET usually asks 1-2 questions from this introductory chapter: typically the distance formula, section formula (including external division), or checking whether two lines (given by direction ratios) are parallel/perpendicular. Do not confuse direction ratios (any proportional triple) with direction cosines (must satisfy $l^2+m^2+n^2=1$).</p>",
   "questions": [
     {
       "id": "mat-three-d-geometry-intro-001",
@@ -13,7 +13,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$d=\\sqrt{3^2+4^2+0^2}=\\sqrt{25}=5$.",
-      "trick": "$d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2+(\\Delta z)^2}$ — just extend Pythagoras to 3D."
+      "trick": "$d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2+(\\Delta z)^2}$. Just extend Pythagoras to 3D."
     },
     {
       "id": "mat-three-d-geometry-intro-002",
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$(2,4,-6) = 2\\times(1,2,-3)$, so the direction ratios are proportional — the lines are parallel.",
+      "explanation": "$(2,4,-6) = 2\\times(1,2,-3)$, so the direction ratios are proportional: the lines are parallel.",
       "trick": "Parallel check: one triple is a scalar multiple of the other."
     },
     {
@@ -167,7 +167,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$k^2+k^2+k^2=1 \\Rightarrow 3k^2=1 \\Rightarrow k=\\pm\\dfrac{1}{\\sqrt3}$ (negative dc's represent the opposite direction).",
-      "trick": "$3k^2=1\\Rightarrow k=\\pm1/\\sqrt3$ — don't forget both signs."
+      "trick": "$3k^2=1\\Rightarrow k=\\pm1/\\sqrt3$. Don't forget both signs."
     },
     {
       "id": "mat-three-d-geometry-intro-013",
@@ -237,7 +237,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "Direction cosines are the direction ratios divided by the magnitude $\\sqrt{a^2+b^2+c^2}$.",
-      "trick": "$l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$ — dr divided by magnitude."
+      "trick": "$l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$ (dr divided by magnitude)."
     },
     {
       "id": "mat-three-d-geometry-intro-018",
@@ -335,7 +335,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$l=\\cos90^\\circ=0$, $m=\\cos60^\\circ=0.5$, $n=\\cos30^\\circ=\\sqrt3/2$.",
-      "trick": "$l=\\cos\\alpha,\\ m=\\cos\\beta,\\ n=\\cos\\gamma$ — plug angles in directly."
+      "trick": "$l=\\cos\\alpha,\\ m=\\cos\\beta,\\ n=\\cos\\gamma$. Plug angles in directly."
     },
     {
       "id": "mat-three-d-geometry-intro-025",
@@ -461,7 +461,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "Direction cosines must satisfy $l^2+m^2+n^2=1$. Only $\\left(-\\dfrac1{\\sqrt3},-\\dfrac1{\\sqrt3},-\\dfrac1{\\sqrt3}\\right)$ gives $3\\times\\dfrac13=1$; the others do not.",
-      "trick": "Check $l^2+m^2+n^2=1$ for each option — only one satisfies it."
+      "trick": "Check $l^2+m^2+n^2=1$ for each option. Only one satisfies it."
     },
     {
       "id": "mat-three-d-geometry-intro-034",
@@ -475,7 +475,7 @@
       "answer": 2,
       "difficulty": "hard",
       "explanation": "$\\cos\\theta=\\dfrac{1(2)+2(2)+(-2)(1)}{\\sqrt{1+4+4}\\sqrt{4+4+1}}=\\dfrac{4}{3\\times3}=\\dfrac49$.",
-      "trick": "$\\cos\\theta=\\dfrac{a_1a_2+b_1b_2+c_1c_2}{|\\vec{d_1}||\\vec{d_2}|}$ — dot product over magnitudes."
+      "trick": "$\\cos\\theta=\\dfrac{a_1a_2+b_1b_2+c_1c_2}{|\\vec{d_1}||\\vec{d_2}|}$ (dot product over magnitudes)."
     },
     {
       "id": "mat-three-d-geometry-intro-035",
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Dr's $=(2-2,3-3,4-(-1))=(0,0,5)$, proportional to $(0,0,1)$ — the line is parallel to the $z$-axis.",
+      "explanation": "Dr's $=(2-2,3-3,4-(-1))=(0,0,5)$, proportional to $(0,0,1)$: the line is parallel to the $z$-axis.",
       "trick": "Only $z$ changes between the points $\\Rightarrow$ line is parallel to $z$-axis."
     },
     {

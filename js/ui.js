@@ -97,7 +97,7 @@ export function reportUrl(id) {
 export function reportLink(id) { return `<a href="${esc(reportUrl(id))}" target="_blank" rel="noopener" class="muted report" data-id="${esc(id)}" style="font-size:.78rem">⚠️ Report a mistake</a>`; }
 export function bindReportLinks(root) { root.querySelectorAll('a.report').forEach((a) => a.addEventListener('click', () => { try { navigator.clipboard?.writeText(a.dataset.id); } catch {} toast('The form opens with this question filled in. Just say what is wrong.'); })); }
 
-// "Was this explanation clear?" — stored locally; unclear ids can be copied from Settings into the feedback form.
+// "Was this explanation clear?" Stored locally; unclear ids can be copied from Settings into the feedback form.
 export function clarityButtons(id) {
   const cur = window.__store?.clarity(id) || 0;
   return `<span class="clarity" data-id="${id}" style="font-size:.8rem"><span class="muted">Explanation clear?</span> <button type="button" class="btn small ${cur === 1 ? '' : 'ghost'}" data-v="1" style="padding:2px 10px">👍</button> <button type="button" class="btn small ${cur === -1 ? '' : 'ghost'}" data-v="-1" style="padding:2px 10px">👎</button></span>`;

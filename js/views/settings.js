@@ -13,7 +13,7 @@ export default async function settings() {
     <div class="card" id="themeCard"><h3 style="margin-top:0">Appearance</h3><p class="muted">Dark mode is easier on the eyes at night and saves battery on many phones. Auto follows your phone's setting.</p>${themeControlHtml()}</div>
     <div class="card" style="border-color:var(--primary)">
       <h3 style="margin-top:0">Feedback</h3>
-      <p class="muted">Found a wrong answer, a typo, or have an idea? It takes one minute and helps every student after you.</p>
+      <p class="muted">Found a wrong answer or a typo, or have an idea? Tell us. It takes one minute.</p>
       <a class="btn" href="https://forms.gle/YW9CKJa22dX5C2ph8" target="_blank" rel="noopener">Open feedback form →</a>
       <div id="clarityBox" class="muted" style="margin-top:10px"></div>
     </div>
@@ -45,7 +45,7 @@ export default async function settings() {
     </div>
     <div class="card">
       <h3 style="margin-top:0">About this app</h3>
-      <p class="muted">Free, non-profit and open source. No ads, no account, no tracking script, no cookies — your progress stays on this device only. See <a href="#/privacy">Privacy</a>. Built to help Karnataka students, especially those far from coaching centres, prepare for KCET.</p>
+      <p class="muted">Free, non-profit and open source. No ads and no account. Your progress stays on this device only. We only count visits with Google Analytics. See <a href="#/privacy">Privacy</a>. Built to help Karnataka students, especially those far from coaching centres, prepare for KCET.</p>
       <p class="muted"><b>Not official.</b> This app is not affiliated with KEA or the PU Board. Past-paper answers follow the official KEA keys; other questions were written and checked by volunteers and AI assistants and <b>may contain mistakes</b>. Use "Report a mistake" under any question.</p>
       <p class="muted">Want to contribute questions, corrections or translations? <a href="https://github.com/devudilip/kar-pu" target="_blank" rel="noopener">github.com/devudilip/kar-pu</a></p>
     </div>

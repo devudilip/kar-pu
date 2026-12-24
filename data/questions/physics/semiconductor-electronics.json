@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Energy Bands</h3><table><tr><th>Material</th><th>Energy gap $E_g$</th><th>Conductivity</th></tr><tr><td>Conductor</td><td>overlapping/no gap</td><td>high</td></tr><tr><td>Semiconductor</td><td>~1 eV (Si: 1.1 eV, Ge: 0.7 eV)</td><td>moderate, increases with temperature</td></tr><tr><td>Insulator</td><td>&gt;3 eV (e.g. diamond ~6 eV)</td><td>very low</td></tr></table><h3>Doping</h3><ul><li>n-type: pentavalent dopant (P, As, Sb) added to Si/Ge; donates extra electron (majority carrier: electrons). p-type: trivalent dopant (B, Al, In); creates a hole (majority carrier: holes).</li><li>In an intrinsic semiconductor, electron and hole concentrations are equal; doping increases one type (majority) while the other (minority) decreases, keeping $n_en_h = n_i^2$ constant at a given temperature.</li></ul><h3>p-n Junction Diode</h3><ul><li>Formation creates a depletion region and a built-in potential barrier (~0.7 V for Si, ~0.2 V for Ge).</li><li>Forward bias (p to +ve, n to -ve): barrier reduces, current flows easily (mA range) once knee voltage is crossed.</li><li>Reverse bias: barrier increases, only a small reverse saturation current flows (µA), until breakdown.</li><li>Diode as rectifier: half-wave uses 1 diode (output only in half cycle); full-wave (centre-tap: 2 diodes; bridge: 4 diodes) uses both halves — bridge rectifier doesn't need a centre-tapped transformer.</li><li>Special diodes: Zener diode — operated in reverse breakdown for voltage regulation (constant $V_z$ regardless of current, provided $I &gt; I_{z,min}$). LED — forward-biased, emits light ($E_g = hc/\\lambda$ roughly, depends on band gap/material). Photodiode — reverse-biased, current increases with light intensity. Solar cell — generates emf from light, no external bias, operates in the fourth quadrant of I-V.</li></ul><h3>Transistor (n-p-n / p-n-p)</h3><ul><li>Three regions: emitter (heavily doped), base (thin, lightly doped), collector (moderately doped, largest). $I_E = I_B + I_C$.</li><li>Current gain: $\\alpha = I_C/I_E$ (common base, $&lt;1$, close to 1); $\\beta = I_C/I_B$ (common emitter, large, typically 20–500). Relation: $\\beta = \\dfrac{\\alpha}{1-\\alpha}$.</li><li>In CE configuration, transistor as amplifier: voltage gain $A_v = \\beta\\dfrac{R_C}{R_{in}}$; output is 180° out of phase with input (for CE).</li><li>Transistor as a switch: operates in cutoff (both junctions reverse biased, off, $V_{out}$ high) or saturation (both forward biased, on, $V_{out}$ low), not in the active region.</li></ul><h3>Logic Gates</h3><table><tr><th>Gate</th><th>Symbol rule</th></tr><tr><td>OR</td><td>$Y=A+B$</td></tr><tr><td>AND</td><td>$Y=A\\cdot B$</td></tr><tr><td>NOT</td><td>$Y=\\overline{A}$</td></tr><tr><td>NAND</td><td>$Y=\\overline{A\\cdot B}$ (universal gate)</td></tr><tr><td>NOR</td><td>$Y=\\overline{A+B}$ (universal gate)</td></tr></table><h3>Exam tip</h3><p>Highest-weightage topic after current electricity for many years (3 questions typical): expect one on diode I-V/rectifier, one transistor (gain/switch/amplifier phase), and one logic gate truth table.</p>",
+  "notes": "<h3>Energy Bands</h3><table><tr><th>Material</th><th>Energy gap $E_g$</th><th>Conductivity</th></tr><tr><td>Conductor</td><td>overlapping/no gap</td><td>high</td></tr><tr><td>Semiconductor</td><td>~1 eV (Si: 1.1 eV, Ge: 0.7 eV)</td><td>moderate, increases with temperature</td></tr><tr><td>Insulator</td><td>&gt;3 eV (e.g. diamond ~6 eV)</td><td>very low</td></tr></table><h3>Doping</h3><ul><li>n-type: pentavalent dopant (P, As, Sb) added to Si/Ge; donates extra electron (majority carrier: electrons). p-type: trivalent dopant (B, Al, In); creates a hole (majority carrier: holes).</li><li>In an intrinsic semiconductor, electron and hole concentrations are equal; doping increases one type (majority) while the other (minority) decreases, keeping $n_en_h = n_i^2$ constant at a given temperature.</li></ul><h3>p-n Junction Diode</h3><ul><li>Formation creates a depletion region and a built-in potential barrier (~0.7 V for Si, ~0.2 V for Ge).</li><li>Forward bias (p to +ve, n to -ve): barrier reduces, current flows easily (mA range) once knee voltage is crossed.</li><li>Reverse bias: barrier increases, only a small reverse saturation current flows (µA), until breakdown.</li><li>Diode as rectifier: half-wave uses 1 diode (output only in half cycle); full-wave (centre-tap: 2 diodes; bridge: 4 diodes) uses both halves. Bridge rectifier doesn't need a centre-tapped transformer.</li><li>Special diodes: Zener diode, operated in reverse breakdown for voltage regulation (constant $V_z$ regardless of current, provided $I &gt; I_{z,min}$). LED: forward-biased, emits light ($E_g = hc/\\lambda$ roughly, depends on band gap/material). Photodiode: reverse-biased, current increases with light intensity. Solar cell: generates emf from light, no external bias, operates in the fourth quadrant of I-V.</li></ul><h3>Transistor (n-p-n / p-n-p)</h3><ul><li>Three regions: emitter (heavily doped), base (thin, lightly doped), collector (moderately doped, largest). $I_E = I_B + I_C$.</li><li>Current gain: $\\alpha = I_C/I_E$ (common base, $&lt;1$, close to 1); $\\beta = I_C/I_B$ (common emitter, large, typically 20–500). Relation: $\\beta = \\dfrac{\\alpha}{1-\\alpha}$.</li><li>In CE configuration, transistor as amplifier: voltage gain $A_v = \\beta\\dfrac{R_C}{R_{in}}$; output is 180° out of phase with input (for CE).</li><li>Transistor as a switch: operates in cutoff (both junctions reverse biased, off, $V_{out}$ high) or saturation (both forward biased, on, $V_{out}$ low), not in the active region.</li></ul><h3>Logic Gates</h3><table><tr><th>Gate</th><th>Symbol rule</th></tr><tr><td>OR</td><td>$Y=A+B$</td></tr><tr><td>AND</td><td>$Y=A\\cdot B$</td></tr><tr><td>NOT</td><td>$Y=\\overline{A}$</td></tr><tr><td>NAND</td><td>$Y=\\overline{A\\cdot B}$ (universal gate)</td></tr><tr><td>NOR</td><td>$Y=\\overline{A+B}$ (universal gate)</td></tr></table><h3>Exam tip</h3><p>Highest-weightage topic after current electricity for many years (3 questions typical): expect one on diode I-V/rectifier, one transistor (gain/switch/amplifier phase), and one logic gate truth table.</p>",
   "questions": [
     {
       "id": "phy-semiconductor-electronics-001",
@@ -13,7 +13,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "Silicon has $E_g \\approx 1.1$ eV; germanium has $E_g \\approx 0.7$ eV. Both are semiconductors, unlike insulators with $E_g > 3$ eV.",
-      "trick": "Si: 1.1 eV, Ge: 0.7 eV — memorise both exact energy gap values."
+      "trick": "Si: 1.1 eV, Ge: 0.7 eV. Memorise both exact energy gap values."
     },
     {
       "id": "phy-semiconductor-electronics-002",
@@ -27,7 +27,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "Phosphorus has 5 valence electrons; 4 bond with silicon, leaving one extra loosely bound electron, giving an n-type semiconductor with electrons as majority carriers.",
-      "trick": "Pentavalent dopant gives an extra electron — n-type, majority carrier electrons."
+      "trick": "Pentavalent dopant gives an extra electron: n-type, majority carrier electrons."
     },
     {
       "id": "phy-semiconductor-electronics-003",
@@ -41,7 +41,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "Forward bias opposes the built-in potential barrier, pushing majority carriers into the junction and narrowing the depletion region, allowing current to flow easily.",
-      "trick": "Forward bias narrows the depletion region — barrier opposed, carriers pushed in."
+      "trick": "Forward bias narrows the depletion region: barrier opposed, carriers pushed in."
     },
     {
       "id": "phy-semiconductor-electronics-004",
@@ -55,7 +55,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "A bridge rectifier uses 4 diodes arranged so that current flows through the load in the same direction during both halves of the AC cycle, without needing a centre-tapped transformer.",
-      "trick": "Bridge rectifier uses 4 diodes, no centre-tap needed — memorise the count."
+      "trick": "Bridge rectifier uses 4 diodes, no centre-tap needed. Memorise the count."
     },
     {
       "id": "phy-semiconductor-electronics-005",
@@ -69,7 +69,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "A Zener diode is designed to be operated in reverse breakdown, where the voltage across it stays nearly constant ($V_z$) over a range of currents, making it useful as a voltage regulator.",
-      "trick": "Zener diode works in reverse BREAKDOWN — that's the whole point, not before it."
+      "trick": "Zener diode works in reverse BREAKDOWN. That's the whole point, not before it."
     },
     {
       "id": "phy-semiconductor-electronics-006",
@@ -83,7 +83,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "By Kirchhoff's current law applied to the transistor, the emitter current splits into base and collector currents: $I_E = I_B + I_C$.",
-      "trick": "$I_E=I_B+I_C$ — emitter current always splits into base plus collector."
+      "trick": "$I_E=I_B+I_C$: emitter current always splits into base plus collector."
     },
     {
       "id": "phy-semiconductor-electronics-007",
@@ -97,7 +97,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$\\beta = \\dfrac{\\alpha}{1-\\alpha} = \\dfrac{0.98}{0.02} = 49$.",
-      "trick": "$\\beta=\\alpha/(1-\\alpha)$ — plug $\\alpha$ directly, don't derive from scratch."
+      "trick": "$\\beta=\\alpha/(1-\\alpha)$. Plug $\\alpha$ directly, don't derive from scratch."
     },
     {
       "id": "phy-semiconductor-electronics-008",
@@ -111,7 +111,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "NAND: $Y = \\overline{A\\cdot B} = \\overline{1\\cdot0} = \\overline{0} = 1$.",
-      "trick": "NAND: $Y=\\overline{A\\cdot B}$ — AND first, then invert the result."
+      "trick": "NAND: $Y=\\overline{A\\cdot B}$. AND first, then invert the result."
     },
     {
       "id": "phy-semiconductor-electronics-009",
@@ -124,8 +124,8 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "NAND (and NOR) gates are universal — any logic function, including AND, OR, and NOT, can be built using only NAND gates.",
-      "trick": "NAND and NOR are the two universal gates — memorise both, not just one."
+      "explanation": "NAND (and NOR) gates are universal: any logic function, including AND, OR, and NOT, can be built using only NAND gates.",
+      "trick": "NAND and NOR are the two universal gates. Memorise both, not just one."
     },
     {
       "id": "phy-semiconductor-electronics-010",
@@ -139,7 +139,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "In a CE amplifier, an increase in base current increases collector current, increasing voltage drop across $R_C$ and hence decreasing $V_{out}$; so output and input are 180° out of phase.",
-      "trick": "CE amplifier: the 180° phase flip is a fixed signature — no calculation needed."
+      "trick": "CE amplifier: the 180° phase flip is a fixed signature, no calculation needed."
     },
     {
       "id": "phy-semiconductor-electronics-011",
@@ -181,7 +181,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "As a switch, the transistor is either fully OFF (cutoff, both junctions reverse biased, negligible current) or fully ON (saturation, both junctions forward biased, maximum current), not in the linear active region used for amplification.",
-      "trick": "Switch operation means cutoff OR saturation only — never the active/linear region."
+      "trick": "Switch operation means cutoff OR saturation only, never the active/linear region."
     },
     {
       "id": "phy-semiconductor-electronics-014",
@@ -195,7 +195,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "Silicon diodes have a knee voltage of about 0.7 V, beyond which forward current rises sharply; germanium diodes have a lower knee voltage of about 0.2 V.",
-      "trick": "Si knee voltage is 0.7 V, Ge knee voltage is about 0.2 V — pair them, don't mix up."
+      "trick": "Si knee voltage is 0.7 V, Ge knee voltage is about 0.2 V. Pair them, don't mix up."
     },
     {
       "id": "phy-semiconductor-electronics-015",
@@ -209,7 +209,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "A solar cell is a p-n junction that generates an emf (photovoltaic effect) when light falls on it, requiring no external bias, and operates in the fourth quadrant of its I-V characteristic (delivering power).",
-      "trick": "Solar cell needs NO external bias — it generates its own emf from light."
+      "trick": "Solar cell needs NO external bias: it generates its own emf from light."
     },
     {
       "id": "phy-semiconductor-electronics-016",
@@ -223,7 +223,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$A_v = \\beta\\dfrac{R_C}{R_{in}} = 100\\times\\dfrac{4}{1} = 400$.",
-      "trick": "$A_v=\\beta\\times R_C/R_{in}$ — multiply the gain by the resistor ratio directly."
+      "trick": "$A_v=\\beta\\times R_C/R_{in}$. Multiply the gain by the resistor ratio directly."
     },
     {
       "id": "phy-semiconductor-electronics-017",
@@ -237,7 +237,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "NOR: $Y = \\overline{A+B}$, which is HIGH (1) only when $A+B = 0$, i.e. both inputs are LOW.",
-      "trick": "NOR is HIGH only when BOTH inputs are LOW — the strictest gate."
+      "trick": "NOR is HIGH only when BOTH inputs are LOW, the strictest gate."
     },
     {
       "id": "phy-semiconductor-electronics-018",
@@ -251,7 +251,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "In forward bias, electrons and holes are injected across the junction and recombine, releasing energy roughly equal to the band gap as photons of light (visible for suitable compound semiconductors).",
-      "trick": "LED: forward bias plus recombination releases photons — opposite mechanism to a photodiode."
+      "trick": "LED: forward bias plus recombination releases photons, opposite mechanism to a photodiode."
     },
     {
       "id": "phy-semiconductor-electronics-019",
@@ -293,7 +293,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "A half-wave rectifier uses a single diode, which conducts during only one half of the AC input cycle, blocking the other half.",
-      "trick": "Half-wave uses 1 diode, only ONE half-cycle conducts — the other is wasted."
+      "trick": "Half-wave uses 1 diode, only ONE half-cycle conducts. The other is wasted."
     },
     {
       "id": "phy-semiconductor-electronics-022",
@@ -307,7 +307,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "Boron has only 3 valence electrons; it can form only 3 covalent bonds with silicon, leaving a hole in the fourth bond, giving a p-type semiconductor with holes as majority carriers.",
-      "trick": "Trivalent dopant creates a missing electron (hole) — p-type, majority carrier holes."
+      "trick": "Trivalent dopant creates a missing electron (hole): p-type, majority carrier holes."
     },
     {
       "id": "phy-semiconductor-electronics-023",
@@ -377,7 +377,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$\\lambda \\approx hc/E_g = 1240/1.9 \\approx 653$ nm, which lies in the red region of the visible spectrum.",
-      "trick": "LED wavelength: $\\lambda\\approx hc/E_g=1240/E_g(\\text{eV})$ nm — same formula as photon energy."
+      "trick": "LED wavelength: $\\lambda\\approx hc/E_g=1240/E_g(\\text{eV})$ nm, same formula as photon energy."
     },
     {
       "id": "phy-semiconductor-electronics-028",
@@ -433,7 +433,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "An OR gate gives HIGH output if either or both inputs are HIGH, represented as $Y = A+B$.",
-      "trick": "OR gate: $Y=A+B$ — HIGH if EITHER input is HIGH."
+      "trick": "OR gate: $Y=A+B$. HIGH if EITHER input is HIGH."
     },
     {
       "id": "phy-semiconductor-electronics-032",
@@ -447,7 +447,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "An XOR gate outputs HIGH only when its inputs differ. Since both inputs are 1 (same), the output is 0.",
-      "trick": "XOR is HIGH only when inputs DIFFER — same inputs always give 0."
+      "trick": "XOR is HIGH only when inputs DIFFER: same inputs always give 0."
     },
     {
       "id": "phy-semiconductor-electronics-033",
@@ -461,7 +461,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "If both inputs of a NAND gate are tied together and driven by the same signal $A$, the output becomes $Y = \\overline{A\\cdot A} = \\overline{A}$, i.e. it behaves as a NOT gate.",
-      "trick": "Tie both NAND inputs together for an instant NOT gate — a classic conversion trick."
+      "trick": "Tie both NAND inputs together for an instant NOT gate, a classic conversion trick."
     },
     {
       "id": "phy-semiconductor-electronics-034",
@@ -475,7 +475,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "AND gate: $Y = A\\cdot B = 0\\cdot1 = 0$.",
-      "trick": "AND gate: $Y=A\\cdot B$ — needs BOTH inputs HIGH, else 0."
+      "trick": "AND gate: $Y=A\\cdot B$. Needs BOTH inputs HIGH, else 0."
     },
     {
       "id": "phy-semiconductor-electronics-035",
@@ -489,7 +489,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "A full-wave rectifier produces one output pulse for each half-cycle of the input, so the output repeats twice per input cycle, giving a ripple frequency of $2f$.",
-      "trick": "Full-wave rectifier ripple frequency is $2f$ — double the input frequency."
+      "trick": "Full-wave rectifier ripple frequency is $2f$, double the input frequency."
     },
     {
       "id": "phy-semiconductor-electronics-036",
@@ -503,7 +503,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "A half-wave rectifier produces one output pulse per full input cycle (conducting during only one half-cycle), so the ripple repeats at the same frequency $f$ as the input.",
-      "trick": "Half-wave rectifier ripple frequency is $f$ — same as input, only one half used."
+      "trick": "Half-wave rectifier ripple frequency is $f$, same as input, only one half used."
     },
     {
       "id": "phy-semiconductor-electronics-037",
@@ -517,7 +517,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "A forward-biased diode conducts appreciable current, typically in the milliampere range, while a reverse-biased diode carries only a tiny leakage current, typically in the microampere range.",
-      "trick": "Forward diode current is in mA; reverse is in µA — three orders of magnitude apart."
+      "trick": "Forward diode current is in mA; reverse is in µA, three orders of magnitude apart."
     },
     {
       "id": "phy-semiconductor-electronics-038",
@@ -545,7 +545,7 @@
       "answer": 2,
       "difficulty": "hard",
       "explanation": "$I_C = \\beta I_B = 99\\times20 = 1980\\ \\mu\\text{A}$; $I_E = I_B+I_C = 20+1980 = 2000\\ \\mu\\text{A} = 2$ mA.",
-      "trick": "$I_C=\\beta I_B$ first, then add $I_B$ to get $I_E$ — two steps, don't skip $I_B$."
+      "trick": "$I_C=\\beta I_B$ first, then add $I_B$ to get $I_E$. Two steps, don't skip $I_B$."
     },
     {
       "id": "phy-semiconductor-electronics-040",
@@ -559,7 +559,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "The SUM of a half adder equals 1 only when exactly one of $A$, $B$ is 1, which is precisely the truth table of an XOR gate; the CARRY output is given by an AND gate.",
-      "trick": "Half adder: SUM comes from XOR, CARRY comes from AND — memorise the pair."
+      "trick": "Half adder: SUM comes from XOR, CARRY comes from AND. Memorise the pair."
     },
     {
       "id": "phy-semiconductor-electronics-041",

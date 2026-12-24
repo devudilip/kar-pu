@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Faraday's & Lenz's Laws</h3><ul><li>Magnetic flux: $\\phi = BA\\cos\\theta$; induced emf $\\varepsilon = -\\dfrac{d\\phi}{dt}$ (Faraday's law); for $N$ turns, $\\varepsilon = -N\\dfrac{d\\phi}{dt}$.</li><li>Lenz's law: induced current opposes the change in flux that produces it — a statement of conservation of energy.</li></ul><h3>Motional EMF</h3><ul><li>Rod of length $l$ moving with velocity $v$ perpendicular to field $B$: $\\varepsilon = Bvl$; induced current $I=Bvl/R$; force needed to keep rod moving at constant $v$: $F = BIl = B^2l^2v/R$; power delivered = power dissipated $= B^2l^2v^2/R$.</li><li>Rotating rod/disc of length $l$, angular speed $\\omega$: $\\varepsilon = \\dfrac12B\\omega l^2$.</li></ul><h3>Self and Mutual Inductance</h3><ul><li>Self-induced emf: $\\varepsilon = -L\\dfrac{dI}{dt}$; energy stored $U=\\dfrac12LI^2$.</li><li>Solenoid: $L = \\mu_0n^2Al = \\mu_0N^2A/l$ (n = turns/length).</li><li>Mutual inductance: $\\varepsilon_2 = -M\\dfrac{dI_1}{dt}$; for two solenoids, $M = \\mu_0n_1n_2A l$ (coaxial, same length/area).</li><li>Series inductors (no coupling): $L=L_1+L_2$; combining coefficient of coupling $k=M/\\sqrt{L_1L_2}$, $0\\le k\\le1$.</li></ul><h3>AC Generator</h3><ul><li>Coil of $N$ turns, area $A$, rotating with angular speed $\\omega$ in field $B$: $\\varepsilon = NBA\\omega\\sin\\omega t = \\varepsilon_0\\sin\\omega t$, where $\\varepsilon_0=NBA\\omega$.</li><li>Converts mechanical energy to electrical energy; based on Faraday's law of EM induction.</li></ul><h3>Eddy Currents</h3><ul><li>Induced circulating currents in bulk conductors due to changing flux; cause heating losses (reduced in transformer/motor cores by laminating with thin insulated sheets); used usefully in induction furnaces, electromagnetic braking, and speedometers.</li></ul><h3>Key Comparisons</h3><table><tr><th>Effect</th><th>Cause</th></tr><tr><td>Motional emf</td><td>conductor moving in a field (magnetic force on free charges)</td></tr><tr><td>Faraday emf (stationary conductor)</td><td>changing $B$ in time — induced non-electrostatic electric field</td></tr></table><h3>Exam tip</h3><p>KCET sets around 2–3 questions here: a Faraday's-law flux-change numerical, a motional emf/rod-on-rails problem, and one on self/mutual inductance formula or Lenz's law direction. The rod-on-rails ($F=B^2l^2v/R$) is a favourite recurring numerical.</p>",
+  "notes": "<h3>Faraday's & Lenz's Laws</h3><ul><li>Magnetic flux: $\\phi = BA\\cos\\theta$; induced emf $\\varepsilon = -\\dfrac{d\\phi}{dt}$ (Faraday's law); for $N$ turns, $\\varepsilon = -N\\dfrac{d\\phi}{dt}$.</li><li>Lenz's law: induced current opposes the change in flux that produces it, a statement of conservation of energy.</li></ul><h3>Motional EMF</h3><ul><li>Rod of length $l$ moving with velocity $v$ perpendicular to field $B$: $\\varepsilon = Bvl$; induced current $I=Bvl/R$; force needed to keep rod moving at constant $v$: $F = BIl = B^2l^2v/R$; power delivered = power dissipated $= B^2l^2v^2/R$.</li><li>Rotating rod/disc of length $l$, angular speed $\\omega$: $\\varepsilon = \\dfrac12B\\omega l^2$.</li></ul><h3>Self and Mutual Inductance</h3><ul><li>Self-induced emf: $\\varepsilon = -L\\dfrac{dI}{dt}$; energy stored $U=\\dfrac12LI^2$.</li><li>Solenoid: $L = \\mu_0n^2Al = \\mu_0N^2A/l$ (n = turns/length).</li><li>Mutual inductance: $\\varepsilon_2 = -M\\dfrac{dI_1}{dt}$; for two solenoids, $M = \\mu_0n_1n_2A l$ (coaxial, same length/area).</li><li>Series inductors (no coupling): $L=L_1+L_2$; combining coefficient of coupling $k=M/\\sqrt{L_1L_2}$, $0\\le k\\le1$.</li></ul><h3>AC Generator</h3><ul><li>Coil of $N$ turns, area $A$, rotating with angular speed $\\omega$ in field $B$: $\\varepsilon = NBA\\omega\\sin\\omega t = \\varepsilon_0\\sin\\omega t$, where $\\varepsilon_0=NBA\\omega$.</li><li>Converts mechanical energy to electrical energy; based on Faraday's law of EM induction.</li></ul><h3>Eddy Currents</h3><ul><li>Induced circulating currents in bulk conductors due to changing flux; cause heating losses (reduced in transformer/motor cores by laminating with thin insulated sheets); used usefully in induction furnaces, electromagnetic braking, and speedometers.</li></ul><h3>Key Comparisons</h3><table><tr><th>Effect</th><th>Cause</th></tr><tr><td>Motional emf</td><td>conductor moving in a field (magnetic force on free charges)</td></tr><tr><td>Faraday emf (stationary conductor)</td><td>changing $B$ in time: induced non-electrostatic electric field</td></tr></table><h3>Exam tip</h3><p>KCET sets around 2–3 questions here: a Faraday's-law flux-change numerical, a motional emf/rod-on-rails problem, and one on self/mutual inductance formula or Lenz's law direction. The rod-on-rails ($F=B^2l^2v/R$) is a favourite recurring numerical.</p>",
   "questions": [
     {
       "id": "phy-electromagnetic-induction-001",
@@ -13,7 +13,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$\\varepsilon = N\\Delta\\phi/\\Delta t = 100\\times(0.06-0.02)/0.4 = 100\\times0.1 = 10$ V.",
-      "trick": "$\\varepsilon=N\\Delta\\phi/\\Delta t$ — multiply by turns, use the flux CHANGE not final value."
+      "trick": "$\\varepsilon=N\\Delta\\phi/\\Delta t$. Multiply by turns, use the flux CHANGE not final value."
     },
     {
       "id": "phy-electromagnetic-induction-002",
@@ -27,7 +27,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$\\varepsilon = Bvl = 0.4\\times4\\times0.5 = 0.8$ V.",
-      "trick": "Motional emf: $\\varepsilon=Bvl$ — straight multiplication, no angle needed here."
+      "trick": "Motional emf: $\\varepsilon=Bvl$. Straight multiplication, no angle needed here."
     },
     {
       "id": "phy-electromagnetic-induction-003",
@@ -55,7 +55,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "Induced current $I = Bvl/R$; opposing force on rod $F=BIl = B^2l^2v/R$, which an external agent must supply to maintain constant $v$.",
-      "trick": "Rod-on-rails: force to sustain constant $v$ is always $B^2l^2v/R$ — memorise this formula."
+      "trick": "Rod-on-rails: force to sustain constant $v$ is always $B^2l^2v/R$. Memorise this formula."
     },
     {
       "id": "phy-electromagnetic-induction-005",
@@ -69,7 +69,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "$P = F v = (B^2l^2v/R)\\times v = B^2l^2v^2/R = 0.25\\times1\\times4/2 = 0.5$ W, equal to $I^2R$ dissipated.",
-      "trick": "Power by external agent = power dissipated = $B^2l^2v^2/R$ — extra factor of $v$ over force."
+      "trick": "Power by external agent = power dissipated = $B^2l^2v^2/R$, extra factor of $v$ over force."
     },
     {
       "id": "phy-electromagnetic-induction-006",
@@ -83,7 +83,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$L = \\mu_0N^2A/l = 4\\pi\\times10^{-7}\\times500^2\\times10^{-3}/1 = 4\\pi\\times10^{-7}\\times2.5\\times10^5\\times10^{-3} = 10\\pi\\times10^{-5} \\approx 3.14\\times10^{-4}$ H.",
-      "trick": "Solenoid inductance $L=\\mu_0N^2A/l$ — turns are SQUARED, easy to miss."
+      "trick": "Solenoid inductance $L=\\mu_0N^2A/l$. Turns are SQUARED, easy to miss."
     },
     {
       "id": "phy-electromagnetic-induction-007",
@@ -97,7 +97,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "$U = \\dfrac12LI^2 = \\dfrac12\\times2\\times25 = 25$ J.",
-      "trick": "$U=\\frac12LI^2$ — same $\\frac12$ pattern as capacitor and kinetic energy."
+      "trick": "$U=\\frac12LI^2$, same $\\frac12$ pattern as capacitor and kinetic energy."
     },
     {
       "id": "phy-electromagnetic-induction-008",
@@ -111,7 +111,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$\\varepsilon_0 = NBA\\omega = 100\\times0.2\\times0.1\\times50 = 100$ V.",
-      "trick": "AC generator peak emf: $\\varepsilon_0=NBA\\omega$ — multiply all four factors directly."
+      "trick": "AC generator peak emf: $\\varepsilon_0=NBA\\omega$. Multiply all four factors directly."
     },
     {
       "id": "phy-electromagnetic-induction-009",
@@ -125,7 +125,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "As the magnet approaches, downward flux through the loop increases; by Lenz's law the induced current flows anticlockwise (viewed from above the falling magnet's side) to create an opposing upward field.",
-      "trick": "Approaching magnet increases flux; induced current always opposes — apply Lenz's law, then right-hand rule."
+      "trick": "Approaching magnet increases flux; induced current always opposes. Apply Lenz's law, then right-hand rule."
     },
     {
       "id": "phy-electromagnetic-induction-010",
@@ -153,7 +153,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "$\\varepsilon_2 = M\\dfrac{dI_1}{dt} = 0.5\\times4 = 2$ V.",
-      "trick": "$\\varepsilon_2=M\\,dI_1/dt$ — direct multiplication, ignore turns in secondary explicitly."
+      "trick": "$\\varepsilon_2=M\\,dI_1/dt$. Direct multiplication, ignore turns in secondary explicitly."
     },
     {
       "id": "phy-electromagnetic-induction-012",
@@ -167,7 +167,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$\\varepsilon = \\Delta\\phi/\\Delta t = (BA)/\\Delta t = (0.5\\times0.02)/0.1 = 0.01/0.1 = 0.1$ V.",
-      "trick": "$\\varepsilon=\\Delta(BA)/\\Delta t$ when area is fixed and field changes — same formula, swapped variable."
+      "trick": "$\\varepsilon=\\Delta(BA)/\\Delta t$ when area is fixed and field changes. Same formula, swapped variable."
     },
     {
       "id": "phy-electromagnetic-induction-013",
@@ -181,7 +181,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "Lenz's law specifies the direction: the induced current opposes the change in flux causing it.",
-      "trick": "Direction of induced current = Lenz's law; magnitude = Faraday's law — know which does what."
+      "trick": "Direction of induced current = Lenz's law; magnitude = Faraday's law. Know which does what."
     },
     {
       "id": "phy-electromagnetic-induction-014",
@@ -194,8 +194,8 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\varepsilon = -d\\phi/dt = NBA\\omega\\sin\\omega t$ is maximum when $\\sin\\omega t=1$, i.e. when flux $\\phi=NBA\\cos\\omega t$ is zero — which happens when the coil plane is parallel to the field (flux through it is zero but changing fastest).",
-      "trick": "Emf max when flux is ZERO but changing fastest — coil plane parallel to field, not perpendicular."
+      "explanation": "$\\varepsilon = -d\\phi/dt = NBA\\omega\\sin\\omega t$ is maximum when $\\sin\\omega t=1$, i.e. when flux $\\phi=NBA\\cos\\omega t$ is zero, which happens when the coil plane is parallel to the field (flux through it is zero but changing fastest).",
+      "trick": "Emf max when flux is ZERO but changing fastest: coil plane parallel to field, not perpendicular."
     },
     {
       "id": "phy-electromagnetic-induction-015",
@@ -209,7 +209,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$M = k\\sqrt{L_1L_2}$; for perfect coupling $k=1$, $M=\\sqrt{L_1L_2}$.",
-      "trick": "Perfect coupling ($k=1$): $M=\\sqrt{L_1L_2}$ — geometric mean of the two inductances."
+      "trick": "Perfect coupling ($k=1$): $M=\\sqrt{L_1L_2}$, geometric mean of the two inductances."
     },
     {
       "id": "phy-electromagnetic-induction-016",
@@ -223,7 +223,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "As the disc enters/exits the field, changing flux induces eddy currents in it; the opposing force (Lenz's law) does negative work, converting kinetic energy to heat and slowing the disc.",
-      "trick": "Swinging disc into a field slows via eddy currents converting KE to heat — Lenz's law braking."
+      "trick": "Swinging disc into a field slows via eddy currents converting KE to heat: Lenz's law braking."
     },
     {
       "id": "phy-electromagnetic-induction-017",
@@ -237,7 +237,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "From $\\varepsilon=-L\\,dI/dt$, $L$ has unit V/(A/s) = V s/A, defined as the henry.",
-      "trick": "Henry $=$ V$\\cdot$s/A, from $\\varepsilon=-L\\,dI/dt$ — rearrange units directly."
+      "trick": "Henry $=$ V$\\cdot$s/A, from $\\varepsilon=-L\\,dI/dt$. Rearrange units directly."
     },
     {
       "id": "phy-electromagnetic-induction-018",
@@ -293,7 +293,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "An induced electric field forms closed loops around the region of changing flux and does non-zero work around a closed path, unlike the conservative, radial electrostatic field of charges.",
-      "trick": "Induced E-field forms closed loops (non-conservative) — unlike electrostatic field's open radial lines."
+      "trick": "Induced E-field forms closed loops (non-conservative), unlike electrostatic field's open radial lines."
     },
     {
       "id": "phy-electromagnetic-induction-022",
@@ -307,7 +307,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "Time constant $\\tau=L/R=2/4=0.5$ s; steady current $i_{max}=\\varepsilon/R=12/4=3$ A.",
-      "trick": "LR circuit: $\\tau=L/R$ and steady current $=\\varepsilon/R$ — two separate, simple formulas."
+      "trick": "LR circuit: $\\tau=L/R$ and steady current $=\\varepsilon/R$. Two separate, simple formulas."
     },
     {
       "id": "phy-electromagnetic-induction-023",
@@ -321,7 +321,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$\\varepsilon=\\dfrac12B\\omega l^2=\\dfrac12\\times0.5\\times10\\times1^2=2.5$ V.",
-      "trick": "Rotating rod: $\\varepsilon=\\frac12B\\omega l^2$ — the extra $\\frac12$ distinguishes it from linear motional emf."
+      "trick": "Rotating rod: $\\varepsilon=\\frac12B\\omega l^2$. The extra $\\frac12$ distinguishes it from linear motional emf."
     },
     {
       "id": "phy-electromagnetic-induction-024",
@@ -335,7 +335,7 @@
       "answer": 2,
       "difficulty": "hard",
       "explanation": "$\\varepsilon = B\\dfrac{dA}{dt} = B\\times2\\pi r\\dfrac{dr}{dt} = 0.2\\times2\\pi\\times0.1\\times0.02 \\approx 2.5\\times10^{-3}$ V.",
-      "trick": "Expanding loop: $\\varepsilon=B\\,dA/dt=B\\times2\\pi r\\,(dr/dt)$ — differentiate area, not radius directly."
+      "trick": "Expanding loop: $\\varepsilon=B\\,dA/dt=B\\times2\\pi r\\,(dr/dt)$. Differentiate area, not radius directly."
     },
     {
       "id": "phy-electromagnetic-induction-025",
@@ -349,7 +349,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "The rotating armature coil generates a back emf $\\varepsilon_b$ opposing the applied voltage; as speed increases $\\varepsilon_b$ increases, so the net current $i=(V-\\varepsilon_b)/R$ decreases.",
-      "trick": "Back emf rises with motor speed, always REDUCING net current drawn — self-regulating mechanism."
+      "trick": "Back emf rises with motor speed, always REDUCING net current drawn: self-regulating mechanism."
     },
     {
       "id": "phy-electromagnetic-induction-026",
@@ -363,7 +363,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$M=\\mu_0n_1n_2Al = 4\\pi\\times10^{-7}\\times1000\\times2000\\times2\\times10^{-3}\\times0.5 \\approx 2.5\\times10^{-3}$ H.",
-      "trick": "Coaxial solenoids: $M=\\mu_0n_1n_2Al$ — use turn densities ($n=N/l$), not total turns."
+      "trick": "Coaxial solenoids: $M=\\mu_0n_1n_2Al$. Use turn densities ($n=N/l$), not total turns."
     },
     {
       "id": "phy-electromagnetic-induction-027",
@@ -433,7 +433,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "$i=i_{max}(1-e^{-t/\\tau})$; at $t=\\tau$, $i=i_{max}(1-e^{-1})\\approx0.63\\,i_{max}$, i.e. 63%.",
-      "trick": "LR growth: 63% of final current after one time constant — memorise $1-e^{-1}\\approx0.63$."
+      "trick": "LR growth: 63% of final current after one time constant. Memorise $1-e^{-1}\\approx0.63$."
     },
     {
       "id": "phy-electromagnetic-induction-032",
@@ -475,7 +475,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "Initial flux $\\phi_1=BA=0.4\\times0.1=0.04$ Wb, final flux $\\phi_2=0$; average emf $=\\Delta\\phi/\\Delta t=0.04/0.2=0.2$ V.",
-      "trick": "Perpendicular-to-parallel rotation: flux goes from $BA$ to zero — use $\\Delta\\phi/\\Delta t$ directly."
+      "trick": "Perpendicular-to-parallel rotation: flux goes from $BA$ to zero. Use $\\Delta\\phi/\\Delta t$ directly."
     },
     {
       "id": "phy-electromagnetic-induction-035",
@@ -489,7 +489,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "The negative sign encodes Lenz's law: the induced emf drives a current whose effects oppose the very change in flux that caused it, consistent with energy conservation.",
-      "trick": "Negative sign in Faraday's law IS Lenz's law — opposition to the flux change, always."
+      "trick": "Negative sign in Faraday's law IS Lenz's law: opposition to the flux change, always."
     },
     {
       "id": "phy-electromagnetic-induction-036",
@@ -503,7 +503,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "Since only the relative motion between magnet and coil determines the rate of change of flux, the induced emf is identical in both cases for the same relative speed.",
-      "trick": "Only relative velocity between magnet and coil matters — emf is the same either way."
+      "trick": "Only relative velocity between magnet and coil matters: emf is the same either way."
     },
     {
       "id": "phy-electromagnetic-induction-037",
@@ -530,8 +530,8 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Faraday's law, $\\varepsilon=-Nd\\phi/dt$, is completely general — it covers emf from a conductor moving through a field as well as emf from a purely time-varying field with a stationary coil.",
-      "trick": "Faraday's law covers BOTH motional emf and changing-field emf — fully general, no restriction."
+      "explanation": "Faraday's law, $\\varepsilon=-Nd\\phi/dt$, is completely general: it covers emf from a conductor moving through a field as well as emf from a purely time-varying field with a stationary coil.",
+      "trick": "Faraday's law covers BOTH motional emf and changing-field emf: fully general, no restriction."
     },
     {
       "id": "phy-electromagnetic-induction-039",
@@ -559,7 +559,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "As the moving conductor enters/exits a magnetic field, induced eddy currents oppose the motion (Lenz's law) and convert kinetic energy into heat, giving smooth braking without mechanical contact.",
-      "trick": "Eddy currents brake by converting KE to heat via Lenz's law — contact-free, smooth deceleration."
+      "trick": "Eddy currents brake by converting KE to heat via Lenz's law: contact-free, smooth deceleration."
     }
   ]
 }

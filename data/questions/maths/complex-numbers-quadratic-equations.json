@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Basics</h3><ul><li>$i = \\sqrt{-1}$, $i^2=-1$, $i^3=-i$, $i^4=1$; powers of $i$ cycle with period 4. $i^{4k}=1$.</li><li>A complex number $z = a+ib$ has real part $\\text{Re}(z)=a$, imaginary part $\\text{Im}(z)=b$.</li></ul><h3>Algebra of complex numbers</h3><ul><li>$(a+ib)+(c+id) = (a+c)+i(b+d)$; $(a+ib)(c+id) = (ac-bd)+i(ad+bc)$.</li><li>Conjugate $\\bar z = a-ib$; $z\\bar z = a^2+b^2 = |z|^2$.</li><li>Division: multiply numerator & denominator by conjugate of denominator.</li><li>Modulus $|z| = \\sqrt{a^2+b^2}$; Argument $\\theta = \\tan^{-1}(b/a)$ (adjusted for quadrant).</li></ul><h3>Polar / Euler form</h3><ul><li>$z = r(\\cos\\theta+i\\sin\\theta) = re^{i\\theta}$, $r=|z|$.</li><li>$|z_1z_2| = |z_1||z_2|$; $\\arg(z_1z_2) = \\arg z_1+\\arg z_2$.</li><li>$|z_1+z_2| \\le |z_1|+|z_2|$ (triangle inequality).</li></ul><table><tr><th>Property</th><th>Formula</th></tr><tr><td>$\\overline{z_1+z_2}$</td><td>$\\bar z_1+\\bar z_2$</td></tr><tr><td>$\\overline{z_1z_2}$</td><td>$\\bar z_1\\bar z_2$</td></tr><tr><td>$z^{-1}$</td><td>$\\bar z/|z|^2$</td></tr></table><h3>Quadratic Equations</h3><ul><li>For $ax^2+bx+c=0$ ($a\\ne0$): roots $x = \\dfrac{-b\\pm\\sqrt{D}}{2a}$, $D=b^2-4ac$ is the discriminant.</li><li>$D>0$: real, distinct roots (perfect square $\\Rightarrow$ rational); $D=0$: real, equal roots; $D<0$: complex conjugate roots $\\dfrac{-b\\pm i\\sqrt{|D|}}{2a}$.</li><li>Sum of roots $\\alpha+\\beta = -b/a$; product $\\alpha\\beta = c/a$.</li><li>Equation with given roots: $x^2-(\\alpha+\\beta)x+\\alpha\\beta = 0$.</li></ul><h3>Exam tip</h3><p>KCET typically asks 2 questions from this chapter — one on complex number algebra/modulus-argument, one on quadratic roots (nature of roots or forming an equation from roots). Practice rationalising complex fractions and computing $D$ quickly; sign errors in $D=b^2-4ac$ are the most common mistake.</p>",
+  "notes": "<h3>Basics</h3><ul><li>$i = \\sqrt{-1}$, $i^2=-1$, $i^3=-i$, $i^4=1$; powers of $i$ cycle with period 4. $i^{4k}=1$.</li><li>A complex number $z = a+ib$ has real part $\\text{Re}(z)=a$, imaginary part $\\text{Im}(z)=b$.</li></ul><h3>Algebra of complex numbers</h3><ul><li>$(a+ib)+(c+id) = (a+c)+i(b+d)$; $(a+ib)(c+id) = (ac-bd)+i(ad+bc)$.</li><li>Conjugate $\\bar z = a-ib$; $z\\bar z = a^2+b^2 = |z|^2$.</li><li>Division: multiply numerator & denominator by conjugate of denominator.</li><li>Modulus $|z| = \\sqrt{a^2+b^2}$; Argument $\\theta = \\tan^{-1}(b/a)$ (adjusted for quadrant).</li></ul><h3>Polar / Euler form</h3><ul><li>$z = r(\\cos\\theta+i\\sin\\theta) = re^{i\\theta}$, $r=|z|$.</li><li>$|z_1z_2| = |z_1||z_2|$; $\\arg(z_1z_2) = \\arg z_1+\\arg z_2$.</li><li>$|z_1+z_2| \\le |z_1|+|z_2|$ (triangle inequality).</li></ul><table><tr><th>Property</th><th>Formula</th></tr><tr><td>$\\overline{z_1+z_2}$</td><td>$\\bar z_1+\\bar z_2$</td></tr><tr><td>$\\overline{z_1z_2}$</td><td>$\\bar z_1\\bar z_2$</td></tr><tr><td>$z^{-1}$</td><td>$\\bar z/|z|^2$</td></tr></table><h3>Quadratic Equations</h3><ul><li>For $ax^2+bx+c=0$ ($a\\ne0$): roots $x = \\dfrac{-b\\pm\\sqrt{D}}{2a}$, $D=b^2-4ac$ is the discriminant.</li><li>$D>0$: real, distinct roots (perfect square $\\Rightarrow$ rational); $D=0$: real, equal roots; $D<0$: complex conjugate roots $\\dfrac{-b\\pm i\\sqrt{|D|}}{2a}$.</li><li>Sum of roots $\\alpha+\\beta = -b/a$; product $\\alpha\\beta = c/a$.</li><li>Equation with given roots: $x^2-(\\alpha+\\beta)x+\\alpha\\beta = 0$.</li></ul><h3>Exam tip</h3><p>KCET typically asks 2 questions from this chapter: one on complex number algebra/modulus-argument, one on quadratic roots (nature of roots or forming an equation from roots). Practice rationalising complex fractions and computing $D$ quickly; sign errors in $D=b^2-4ac$ are the most common mistake.</p>",
   "questions": [
     {
       "id": "mat-complex-numbers-quadratic-equations-001",
@@ -55,7 +55,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "$(1+i)(1-i) = 1^2-i^2 = 1-(-1) = 2$.",
-      "trick": "$(a+ib)(a-ib)=a^2+b^2$ — a real number, no $i$ left."
+      "trick": "$(a+ib)(a-ib)=a^2+b^2$, a real number, no $i$ left."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-005",
@@ -83,7 +83,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$D = b^2-4ac = 25 - 4(2)(3) = 25-24 = 1$.",
-      "trick": "$D=b^2-4ac$ — plug in carefully, watch signs."
+      "trick": "$D=b^2-4ac$. Plug in carefully, watch signs."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-007",
@@ -111,7 +111,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "Sum of roots $=-b/a=6$; product $=c/a=8$.",
-      "trick": "Sum $=-b/a$, product $=c/a$ — read straight off the coefficients."
+      "trick": "Sum $=-b/a$, product $=c/a$. Read straight off the coefficients."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-009",
@@ -265,7 +265,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$|z_1|=\\sqrt2$, $|z_2|=\\sqrt2$, so $|z_1z_2|=|z_1||z_2|=2$.",
-      "trick": "$|z_1z_2|=|z_1||z_2|$ — multiply moduli, skip expanding the product."
+      "trick": "$|z_1z_2|=|z_1||z_2|$. Multiply moduli, skip expanding the product."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-020",
@@ -279,7 +279,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "Complex roots of a real-coefficient quadratic occur in conjugate pairs: other root $2+3i$. Sum $=4$, product $=4+9=13$. Equation: $x^2-4x+13=0$.",
-      "trick": "Real-coefficient quadratic: complex roots come in conjugate pairs — build from both."
+      "trick": "Real-coefficient quadratic: complex roots come in conjugate pairs. Build from both."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-021",
@@ -293,7 +293,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "The conjugate of $a+bi$ is $a-bi$; flipping the sign of the imaginary part of $3-4i$ gives $3+4i$.",
-      "trick": "Conjugate of $a+bi$ is $a-bi$ — just flip the imaginary sign."
+      "trick": "Conjugate of $a+bi$ is $a-bi$. Just flip the imaginary sign."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-022",
@@ -363,7 +363,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "For $ax^2+bx+c=0$, sum of roots $= -\\dfrac{b}{a}$.",
-      "trick": "Sum of roots $=-b/a$ — read the sign carefully."
+      "trick": "Sum of roots $=-b/a$. Read the sign carefully."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-027",
@@ -517,7 +517,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$(1+i)^2 = 1+2i+i^2 = 1+2i-1 = 2i$.",
-      "trick": "$(1+i)^2 = 1+2i+i^2 = 2i$ — a quick identity to memorise."
+      "trick": "$(1+i)^2 = 1+2i+i^2 = 2i$, a quick identity to memorise."
     },
     {
       "id": "mat-complex-numbers-quadratic-equations-038",

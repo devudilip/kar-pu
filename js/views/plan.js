@@ -44,7 +44,7 @@ export async function buildPlan(examDate, hoursPerDay) {
     const minChunk = hoursPerDay < 1 ? 0.2 : 0.5; // students with under an hour still get a short chapter slot
     if (hoursPerDay >= 2 && (weekly || (isRevision && d % 2 === 1))) {
       const s = SUBJECTS[si % SUBJECTS.length]; si++;
-      tasks.push({ key: 'mock-' + s.id, type: 'mock', subject: s.id, title: `Full mock — ${s.name} (80 min) + review mistakes`, hours: 2 }); budget -= 2;
+      tasks.push({ key: 'mock-' + s.id, type: 'mock', subject: s.id, title: `Full mock: ${s.name} (80 min) + review mistakes`, hours: 2 }); budget -= 2;
     }
     if (!isRevision) {
       let guard = 0;
@@ -55,14 +55,14 @@ export async function buildPlan(examDate, hoursPerDay) {
         const h = Math.round(Math.min(q.left, budget, 2) * 10) / 10;
         if (h <= 0) break;
         q.left = Math.round((q.left - h) * 10) / 10; budget = Math.round((budget - h) * 10) / 10;
-        tasks.push({ key: `ch-${q.subject}-${q.slug}`, type: 'chapter', subject: q.subject, slug: q.slug, title: `${q.title} — ${q.left > 0 ? 'notes + practice (part)' : 'finish practice'}`, hours: h });
+        tasks.push({ key: `ch-${q.subject}-${q.slug}`, type: 'chapter', subject: q.subject, slug: q.slug, title: `${q.title}: ${q.left > 0 ? 'notes + practice (part)' : 'finish practice'}`, hours: h });
       }
     } else {
       const weak = chapters.filter((c) => !c.done).sort((a, b) => b.demand - a.demand);
       const nRev = budget < 3 ? 1 : 2;
       const start = ((d - learnDays) * nRev) % Math.max(1, weak.length);
       const pick = weak.slice(start, start + nRev);
-      for (const c of pick) if (budget >= minChunk) { const h = Math.round(Math.min(1, budget) * 10) / 10; tasks.push({ key: `rev-${c.subject}-${c.slug}`, type: 'revise', subject: c.subject, slug: c.slug, title: `Revise ${c.title} — mistakes + flashcards`, hours: h }); budget = Math.round((budget - h) * 10) / 10; }
+      for (const c of pick) if (budget >= minChunk) { const h = Math.round(Math.min(1, budget) * 10) / 10; tasks.push({ key: `rev-${c.subject}-${c.slug}`, type: 'revise', subject: c.subject, slug: c.slug, title: `Revise ${c.title}: mistakes + flashcards`, hours: h }); budget = Math.round((budget - h) * 10) / 10; }
       if (budget >= 0.5) { tasks.push({ key: 'pyq', type: 'pyq', title: 'Previous year paper (timed) + review', hours: Math.round(Math.min(budget, 1.5) * 10) / 10 }); }
     }
     days.push({ date: dkey(date), tasks });
@@ -75,7 +75,7 @@ export default async function planView() {
   const node = el(`<div>
     <h1>Study planner</h1>
     <div class="card" id="form">
-      <p class="muted">Tell me your exam date and daily study hours. The plan covers every chapter in KCET-weight order, gives extra time to chapters you are weak in, adds a weekly full mock, and keeps the last weeks for revision and previous-year papers. Regenerate any time — it re-reads your progress.</p>
+      <p class="muted">Tell me your exam date and daily study hours. The plan covers every chapter in KCET-weight order, gives extra time to chapters you are weak in, adds a weekly full mock, and keeps the last weeks for revision and previous-year papers. Regenerate any time. It re-reads your progress.</p>
       <div class="stack">
         <label class="field">KCET exam date <input type="date" id="date" value="${plan?.examDate || defaultExam()}"></label>
         <label class="row" style="gap:8px"><input type="checkbox" id="noDate" ${plan?.estimated ? 'checked' : ''}> I don't know my exam date yet (plan for about 3 months)</label>

@@ -34,7 +34,7 @@ export function showTour() {
       if (!date || new Date(date) <= new Date()) return alert('Please pick a future exam date');
       const b = box.querySelector('#tNext'); b.disabled = true; b.textContent = 'Building…';
       store.setPlan(await buildPlan(date, hours));
-      toast('Your plan is ready. Start with Daily 10!');
+      toast('Your plan is ready. Start with Daily 10.');
       finish();
     });
   };

@@ -13,7 +13,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$ad-bc = 2\\times5-3\\times4=10-12=-2$.",
-      "trick": "2×2 determinant: $ad-bc$ — mind the sign."
+      "trick": "2×2 determinant: $ad-bc$. Mind the sign."
     },
     {
       "id": "mat-determinants-002",
@@ -41,7 +41,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$|kA|=k^n|A|$ for $n\\times n$; here $n=3$, so $|3A|=3^3\\times5=27\\times5=135$.",
-      "trick": "$|kA|=k^n|A|$ — cube the scalar for a $3\\times3$ matrix."
+      "trick": "$|kA|=k^n|A|$. Cube the scalar for a $3\\times3$ matrix."
     },
     {
       "id": "mat-determinants-004",
@@ -55,7 +55,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$|AB|=|A||B|=2\\times3=6$.",
-      "trick": "$|AB|=|A|\\cdot|B|$ — just multiply the two determinants."
+      "trick": "$|AB|=|A|\\cdot|B|$. Just multiply the two determinants."
     },
     {
       "id": "mat-determinants-005",
@@ -111,7 +111,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$|\\text{adj}\\,A|=|A|^{n-1}=4^{3-1}=4^2=16$.",
-      "trick": "$|\\text{adj}\\,A|=|A|^{n-1}$ — plug $n$ and $|A|$ in directly."
+      "trick": "$|\\text{adj}\\,A|=|A|^{n-1}$. Plug $n$ and $|A|$ in directly."
     },
     {
       "id": "mat-determinants-009",
@@ -125,7 +125,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$6$ is at row 2, column 3. $M_{23}=\\begin{vmatrix}1&2\\\\7&8\\end{vmatrix}=8-14=-6$. $C_{23}=(-1)^{2+3}M_{23}=(-1)(-6)=6$.",
-      "trick": "Cofactor $=(-1)^{i+j}\\times$minor — watch the sign flip."
+      "trick": "Cofactor $=(-1)^{i+j}\\times$minor. Watch the sign flip."
     },
     {
       "id": "mat-determinants-010",
@@ -139,7 +139,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "For $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, adjoint is $\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}=\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}$.",
-      "trick": "$\\text{adj}\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$ — swap and negate."
+      "trick": "$\\text{adj}\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$. Swap and negate."
     },
     {
       "id": "mat-determinants-011",
@@ -265,7 +265,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$\\Delta=\\begin{vmatrix}1&1\\\\2&-1\\end{vmatrix}=-1-2=-3$. $\\Delta_x=\\begin{vmatrix}5&1\\\\1&-1\\end{vmatrix}=-5-1=-6$. $x=\\Delta_x/\\Delta=-6/-3=2$.",
-      "trick": "Cramer's rule: $x=\\Delta_x/\\Delta$ — replace the first column with the RHS for $\\Delta_x$."
+      "trick": "Cramer's rule: $x=\\Delta_x/\\Delta$. Replace the first column with the RHS for $\\Delta_x$."
     },
     {
       "id": "mat-determinants-020",
@@ -307,7 +307,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$|A^3|=|A|^3=(-2)^3=-8$.",
-      "trick": "$|A^n|=|A|^n$ — cube the given determinant directly."
+      "trick": "$|A^n|=|A|^n$. Cube the given determinant directly."
     },
     {
       "id": "mat-determinants-023",
@@ -349,7 +349,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "For an $n\\times n$ matrix, $|kA|=k^n|A|$; here $n=3$, so $|kA|=k^3|A|$.",
-      "trick": "$|kA|=k^n|A|$ — same rule, $n=3$ here too."
+      "trick": "$|kA|=k^n|A|$. Same rule, $n=3$ here too."
     },
     {
       "id": "mat-determinants-026",
@@ -391,7 +391,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "The standard identity is $A\\cdot\\text{adj}(A)=\\text{adj}(A)\\cdot A=|A|I$.",
-      "trick": "$A\\cdot\\text{adj}(A)$ always equals $|A|\\cdot I$ — a standard identity."
+      "trick": "$A\\cdot\\text{adj}(A)$ always equals $|A|\\cdot I$, a standard identity."
     },
     {
       "id": "mat-determinants-029",
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "The coefficient determinant $\\begin{vmatrix}1&1&1\\\\1&2&3\\\\1&4&7\\end{vmatrix}=1(14-12)-1(7-3)+1(4-2)=2-4+2=0$. Checking, the third equation minus the second and the second minus the first both give $y+2z=8$, so the equations are dependent — the system is consistent with infinitely many solutions (e.g. $x=1,y=2,z=3$ is one).",
+      "explanation": "The coefficient determinant $\\begin{vmatrix}1&1&1\\\\1&2&3\\\\1&4&7\\end{vmatrix}=1(14-12)-1(7-3)+1(4-2)=2-4+2=0$. Checking, the third equation minus the second and the second minus the first both give $y+2z=8$, so the equations are dependent. The system is consistent with infinitely many solutions (e.g. $x=1,y=2,z=3$ is one).",
       "trick": "$\\Delta=0$ but rows aren't proportional $\\Rightarrow$ check dependency directly for consistency."
     },
     {
@@ -447,7 +447,7 @@
       "answer": 3,
       "difficulty": "hard",
       "explanation": "This is a skew-symmetric determinant of odd order (3); such determinants always equal $0$.",
-      "trick": "Skew-symmetric odd-order determinant is always $0$ — no computation needed."
+      "trick": "Skew-symmetric odd-order determinant is always $0$. No computation needed."
     },
     {
       "id": "mat-determinants-033",

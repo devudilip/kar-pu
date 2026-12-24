@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Continuity</h3><ul><li>$f$ is continuous at $x=a$ if $\\displaystyle\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)$.</li><li>Sum, difference, product, quotient (denominator $\\ne0$) and composition of continuous functions are continuous.</li><li>Polynomial, $\\sin x$, $\\cos x$, $e^x$ are continuous everywhere; $\\tan x$ is discontinuous where $\\cos x=0$; $|x|$ is continuous everywhere but not differentiable at $0$.</li></ul><h3>Differentiability</h3><ul><li>$f$ is differentiable at $a$ if $\\displaystyle\\lim_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}$ exists (left derivative = right derivative).</li><li>Differentiability $\\Rightarrow$ continuity, but not conversely (e.g. $|x|$ at $0$).</li></ul><h3>Differentiation rules</h3><table><tr><th>Function</th><th>Derivative</th></tr><tr><td>$x^n$</td><td>$nx^{n-1}$</td></tr><tr><td>$\\sin x,\\ \\cos x$</td><td>$\\cos x,\\ -\\sin x$</td></tr><tr><td>$\\tan x$</td><td>$\\sec^2x$</td></tr><tr><td>$e^x,\\ a^x$</td><td>$e^x,\\ a^x\\ln a$</td></tr><tr><td>$\\ln x$</td><td>$1/x$</td></tr><tr><td>$\\sin^{-1}x$</td><td>$1/\\sqrt{1-x^2}$</td></tr><tr><td>$\\tan^{-1}x$</td><td>$1/(1+x^2)$</td></tr></table><ul><li><b>Product rule</b>: $(uv)'=u'v+uv'$. <b>Quotient rule</b>: $\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^2}$.</li><li><b>Chain rule</b>: $\\dfrac{dy}{dx}=\\dfrac{dy}{dt}\\cdot\\dfrac{dt}{dx}$.</li><li><b>Implicit differentiation</b>: differentiate both sides w.r.t. $x$, treating $y$ as a function of $x$ (use chain rule for $y$ terms).</li><li><b>Logarithmic differentiation</b>: for $y=f(x)^{g(x)}$, take $\\ln$ both sides then differentiate: $\\dfrac{y'}{y}=g'(x)\\ln f(x)+g(x)\\dfrac{f'(x)}{f(x)}$.</li><li><b>Parametric</b>: if $x=f(t),\\,y=g(t)$, then $\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$.</li></ul><h3>Higher order derivatives & key theorems</h3><ul><li>$\\dfrac{d^2y}{dx^2}$ is the derivative of $\\dfrac{dy}{dx}$ w.r.t. $x$.</li><li><b>Rolle's theorem</b>: if $f$ is continuous on $[a,b]$, differentiable on $(a,b)$ and $f(a)=f(b)$, then $\\exists\\,c\\in(a,b)$ with $f'(c)=0$.</li><li><b>Mean Value Theorem</b>: under the same continuity/differentiability conditions, $\\exists\\,c\\in(a,b)$ with $f'(c)=\\dfrac{f(b)-f(a)}{b-a}$.</li></ul><h3>Exam tip</h3><p>KCET usually asks 3-4 questions from this chapter — checking continuity/differentiability at a point, standard derivative rules (chain, product, implicit, parametric, logarithmic), and occasionally Rolle's/MVT value of $c$. Master differentiating $\\sin^{-1},\\cos^{-1},\\tan^{-1}$ composite forms — they appear often.</p>",
+  "notes": "<h3>Continuity</h3><ul><li>$f$ is continuous at $x=a$ if $\\displaystyle\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)$.</li><li>Sum, difference, product, quotient (denominator $\\ne0$) and composition of continuous functions are continuous.</li><li>Polynomial, $\\sin x$, $\\cos x$, $e^x$ are continuous everywhere; $\\tan x$ is discontinuous where $\\cos x=0$; $|x|$ is continuous everywhere but not differentiable at $0$.</li></ul><h3>Differentiability</h3><ul><li>$f$ is differentiable at $a$ if $\\displaystyle\\lim_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}$ exists (left derivative = right derivative).</li><li>Differentiability $\\Rightarrow$ continuity, but not conversely (e.g. $|x|$ at $0$).</li></ul><h3>Differentiation rules</h3><table><tr><th>Function</th><th>Derivative</th></tr><tr><td>$x^n$</td><td>$nx^{n-1}$</td></tr><tr><td>$\\sin x,\\ \\cos x$</td><td>$\\cos x,\\ -\\sin x$</td></tr><tr><td>$\\tan x$</td><td>$\\sec^2x$</td></tr><tr><td>$e^x,\\ a^x$</td><td>$e^x,\\ a^x\\ln a$</td></tr><tr><td>$\\ln x$</td><td>$1/x$</td></tr><tr><td>$\\sin^{-1}x$</td><td>$1/\\sqrt{1-x^2}$</td></tr><tr><td>$\\tan^{-1}x$</td><td>$1/(1+x^2)$</td></tr></table><ul><li><b>Product rule</b>: $(uv)'=u'v+uv'$. <b>Quotient rule</b>: $\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^2}$.</li><li><b>Chain rule</b>: $\\dfrac{dy}{dx}=\\dfrac{dy}{dt}\\cdot\\dfrac{dt}{dx}$.</li><li><b>Implicit differentiation</b>: differentiate both sides w.r.t. $x$, treating $y$ as a function of $x$ (use chain rule for $y$ terms).</li><li><b>Logarithmic differentiation</b>: for $y=f(x)^{g(x)}$, take $\\ln$ both sides then differentiate: $\\dfrac{y'}{y}=g'(x)\\ln f(x)+g(x)\\dfrac{f'(x)}{f(x)}$.</li><li><b>Parametric</b>: if $x=f(t),\\,y=g(t)$, then $\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$.</li></ul><h3>Higher order derivatives & key theorems</h3><ul><li>$\\dfrac{d^2y}{dx^2}$ is the derivative of $\\dfrac{dy}{dx}$ w.r.t. $x$.</li><li><b>Rolle's theorem</b>: if $f$ is continuous on $[a,b]$, differentiable on $(a,b)$ and $f(a)=f(b)$, then $\\exists\\,c\\in(a,b)$ with $f'(c)=0$.</li><li><b>Mean Value Theorem</b>: under the same continuity/differentiability conditions, $\\exists\\,c\\in(a,b)$ with $f'(c)=\\dfrac{f(b)-f(a)}{b-a}$.</li></ul><h3>Exam tip</h3><p>KCET usually asks 3-4 questions from this chapter: checking continuity/differentiability at a point, standard derivative rules (chain, product, implicit, parametric, logarithmic), and occasionally Rolle's/MVT value of $c$. Master differentiating $\\sin^{-1},\\cos^{-1},\\tan^{-1}$ composite forms. They appear often.</p>",
   "questions": [
     {
       "id": "mat-continuity-and-differentiability-001",
@@ -335,7 +335,7 @@
       "answer": 0,
       "difficulty": "hard",
       "explanation": "$\\dfrac{dy}{dx}=\\dfrac{1+\\frac{x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}=\\dfrac{\\frac{\\sqrt{x^2+1}+x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}=\\dfrac{1}{\\sqrt{x^2+1}}$.",
-      "trick": "This is essentially $\\sinh^{-1}x$ — its derivative simplifies to $1/\\sqrt{x^2+1}$."
+      "trick": "This is essentially $\\sinh^{-1}x$. Its derivative simplifies to $1/\\sqrt{x^2+1}$."
     },
     {
       "id": "mat-continuity-and-differentiability-025",
@@ -377,7 +377,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "Since $\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$ (a constant) for all $x\\in[-1,1]$, its derivative is $0$.",
-      "trick": "Constant function ($\\pi/2$) has derivative $0$ — no computation needed."
+      "trick": "Constant function ($\\pi/2$) has derivative $0$. No computation needed."
     },
     {
       "id": "mat-continuity-and-differentiability-028",
@@ -489,7 +489,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "For $y=a^x$, $\\dfrac{dy}{dx}=a^x\\ln a$; here $a=3$, giving $3^x\\ln3$.",
-      "trick": "$\\dfrac{d}{dx}a^x=a^x\\ln a$ — don't forget the $\\ln a$ factor."
+      "trick": "$\\dfrac{d}{dx}a^x=a^x\\ln a$. Don't forget the $\\ln a$ factor."
     },
     {
       "id": "mat-continuity-and-differentiability-036",
@@ -628,7 +628,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$|x|$ is continuous on $[-2,2]$ and $f(-2)=f(2)$, but it has a corner at $x=0$, an interior point, so $f$ fails to be differentiable on $(-2,2)$ — this violates Rolle's hypothesis.",
+      "explanation": "$|x|$ is continuous on $[-2,2]$ and $f(-2)=f(2)$, but it has a corner at $x=0$, an interior point, so $f$ fails to be differentiable on $(-2,2)$. This violates Rolle's hypothesis.",
       "trick": "A corner point inside $(a,b)$ blocks Rolle's theorem even if endpoints match."
     },
     {
@@ -643,7 +643,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "$\\cot x=\\cos x/\\sin x$ is undefined wherever $\\sin x=0$, i.e. at $x=n\\pi$, $n\\in\\mathbb Z$.",
-      "trick": "$\\cot x$ blows up where $\\sin x=0$ — integer multiples of $\\pi$."
+      "trick": "$\\cot x$ blows up where $\\sin x=0$: integer multiples of $\\pi$."
     },
     {
       "id": "mat-continuity-and-differentiability-047",
@@ -783,7 +783,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "By the product rule, $y'=e^{x^2}\\cdot2x\\ln x+e^{x^2}\\cdot\\dfrac1x$. At $x=1$, $\\ln1=0$, so $y'=e^1(0+1)=e$.",
-      "trick": "At $x=1$, $\\ln x=0$ kills the first term — only $1/x$ survives."
+      "trick": "At $x=1$, $\\ln x=0$ kills the first term. Only $1/x$ survives."
     },
     {
       "id": "mat-continuity-and-differentiability-057",
@@ -797,7 +797,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "$y'=4x^3-4x$, $y''=12x^2-4$. At $x=1$: $12-4=8$.",
-      "trick": "Differentiate twice, substitute last — watch the constant $-4$."
+      "trick": "Differentiate twice, substitute last. Watch the constant $-4$."
     },
     {
       "id": "mat-continuity-and-differentiability-058",
@@ -825,7 +825,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$g'(x)=x^3+x^2+x+1$. At $x=0$, $g'(0)=1$.",
-      "trick": "Differentiate term by term — only the linear term 'x' survives at $x=0$."
+      "trick": "Differentiate term by term. Only the linear term 'x' survives at $x=0$."
     },
     {
       "id": "mat-continuity-and-differentiability-060",
@@ -838,7 +838,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Differentiating $f(-x)=f(x)$ using the chain rule gives $-f'(-x)=f'(x)$, i.e. $f'(-x)=-f'(x)$ — the definition of an odd function.",
+      "explanation": "Differentiating $f(-x)=f(x)$ using the chain rule gives $-f'(-x)=f'(x)$, i.e. $f'(-x)=-f'(x)$, the definition of an odd function.",
       "trick": "Differentiate the even-function identity $f(-x)=f(x)$ to see the sign flip."
     },
     {

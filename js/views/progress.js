@@ -23,7 +23,7 @@ export default async function progress() {
   const node = el(`<div>
     <div class="row spread"><h1>Progress</h1><a class="btn small secondary" href="#/report">Weekly report</a></div>
     <div class="grid three">${perSub.map((s) => `<div class="card"><b>${s.name}</b><div class="muted">${s.att}/${s.tot} attempted · ${s.att ? Math.round(100 * s.cor / s.att) : 0}% correct</div>${bar(s.tot ? 100 * s.att / s.tot : 0, `var(--${s.id === 'physics' ? 'phy' : s.id === 'chemistry' ? 'chem' : 'math'})`)}</div>`).join('')}</div>
-    ${weak.length ? `<div class="card"><h3 style="margin-top:0">Weakest chapters — revise these first</h3>${weak.map((r) => `<div class="row spread"><a href="#/chapter/${r.s}/${r.slug}?tab=practice">${esc(r.title)}</a><span class="pill ${r.acc >= .7 ? 'ok' : r.acc >= .4 ? 'warn' : 'bad'}">${Math.round(100 * r.acc)}%</span></div>`).join('')}</div>` : ''}
+    ${weak.length ? `<div class="card"><h3 style="margin-top:0">Weakest chapters: revise these first</h3>${weak.map((r) => `<div class="row spread"><a href="#/chapter/${r.s}/${r.slug}?tab=practice">${esc(r.title)}</a><span class="pill ${r.acc >= .7 ? 'ok' : r.acc >= .4 ? 'warn' : 'bad'}">${Math.round(100 * r.acc)}%</span></div>`).join('')}</div>` : ''}
     ${untouched.length ? `<div class="card"><h3 style="margin-top:0">High-weightage chapters not started</h3>${untouched.map((r) => `<div class="row spread"><a href="#/chapter/${r.s}/${r.slug}">${esc(r.title)}</a><span class="pill">~${r.weight} Q</span></div>`).join('')}</div>` : ''}
     <div class="tabs"><button class="active" data-t="tests">Tests (${st.tests.length})</button><button data-t="mistakes">Mistakes (${wrong.length})</button><button data-t="bookmarks">Bookmarks (${st.bookmarks.length})</button><button data-t="chapters">All chapters</button></div>
     <div id="tests">${st.tests.length ? `<table class="table"><thead><tr><th>Test</th><th>Score</th><th>Date</th></tr></thead><tbody>${st.tests.map((t) => `<tr><td><a href="#/result/${t.id}">${esc(t.title)}</a></td><td>${t.correct}/${t.total} (${Math.round(100 * t.correct / t.total)}%)</td><td class="muted">${fmtDate(t.date)}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">No tests yet. <a href="#/tests">Take one</a>.</div>'}</div>
@@ -33,7 +33,7 @@ export default async function progress() {
       <div id="mlist"><div class="loading">Loading…</div></div>
     </div>
     <div id="bookmarks" class="hidden"><div class="loading">Loading…</div></div>
-    <div id="chapters" class="hidden"><table class="table"><thead><tr><th>Chapter</th><th>Done</th><th>Acc.</th></tr></thead><tbody>${rows.map((r) => `<tr><td><a href="#/chapter/${r.s}/${r.slug}">${esc(r.title)}</a><div class="muted">${SUBJECTS.find((x) => x.id === r.s).short}</div></td><td>${r.attempted}/${r.total}</td><td>${r.acc === null ? '—' : Math.round(100 * r.acc) + '%'}</td></tr>`).join('')}</tbody></table></div>
+    <div id="chapters" class="hidden"><table class="table"><thead><tr><th>Chapter</th><th>Done</th><th>Acc.</th></tr></thead><tbody>${rows.map((r) => `<tr><td><a href="#/chapter/${r.s}/${r.slug}">${esc(r.title)}</a><div class="muted">${SUBJECTS.find((x) => x.id === r.s).short}</div></td><td>${r.attempted}/${r.total}</td><td>${r.acc === null ? '-' : Math.round(100 * r.acc) + '%'}</td></tr>`).join('')}</tbody></table></div>
   </div>`);
 
   async function qList(ids, target, emptyMsg, withReasons) {

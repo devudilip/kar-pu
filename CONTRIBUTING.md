@@ -4,7 +4,7 @@ Thank you. The most valuable contribution is a **correct answer**: one wrong key
 
 ## Run it locally
 
-Any static server works — there is no build step.
+Any static server works. There is no build step.
 
 ```bash
 python3 -m http.server 8080

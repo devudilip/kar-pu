@@ -1,10 +1,10 @@
-# KCET Prep — free Karnataka CET practice
+# KCET Prep: free Karnataka CET practice
 
 **Live app:** https://pu.sirigannada.in · **By:** [Sirigannada](https://www.sirigannada.in/apps) · **Feedback:** https://forms.gle/YW9CKJa22dX5C2ph8
 
 ## What is this?
 
-A free, offline-first web app for students preparing for **KCET (Karnataka Common Entrance Test)** — Physics, Chemistry, Mathematics and Biology. Open it on any phone, tablet or laptop; you can "install" it to your home screen and it keeps working without internet.
+A free, offline-first web app for students preparing for **KCET (Karnataka Common Entrance Test)**: Physics, Chemistry, Mathematics and Biology. Open it on any phone, tablet or laptop; you can "install" it to your home screen and it keeps working without internet.
 
 Inside:
 
@@ -15,9 +15,9 @@ Inside:
 
 ## Why?
 
-Coaching classes and paid apps are out of reach for many students, especially in villages and small towns. Good practice material for KCET exists but is scattered, expensive, or full of ads. This project puts everything a student needs in one place, for free, forever.
+Coaching classes and paid apps are out of reach for many students, especially in villages and small towns. Good practice material for KCET exists but is scattered, expensive, or full of ads. This project puts everything a student needs in one place, for free.
 
-- **Non-profit.** No ads, no paid tier, no upsell.
+- **Non-profit.** No ads and no paid tier.
 - **No account. Visit counts only.** Your progress lives only on your own device (you can export a backup from Settings). The live site loads Google Analytics to count visits, which part of the app was opened (not which chapter or question), country and device type; advertising features are off and "Do Not Track" is honoured. Details on the in-app Privacy page (`#/privacy`).
 - **Open source.** Anyone can check the questions, fix mistakes, or run their own copy.
 
@@ -28,7 +28,7 @@ Coaching classes and paid apps are out of reach for many students, especially in
 3. Every day, do the **three things** on the home page: Daily 10, one chapter, and flashcards or a test.
 4. Before a chapter, take the 2-minute **quick check**. Score 4/5 or more and you can skip the notes.
 5. Read every explanation, even when you were right. Tag your mistakes so the app can show you your pattern.
-6. In the last weeks, solve the **past papers** under time. There is no negative marking in KCET — never leave a question blank.
+6. In the last weeks, solve the **past papers** under time. There is no negative marking in KCET, so never leave a question blank.
 7. On Wi-Fi once, open Settings → **Save everything for offline** (chapters and all past papers).
 
 ## Not official. Mistakes are possible.
@@ -37,7 +37,7 @@ This app is **not affiliated with the Karnataka Examinations Authority (KEA)** o
 
 ## Contributing
 
-Everything is plain JSON and vanilla JavaScript — no build step. See [CONTRIBUTING.md](CONTRIBUTING.md) for:
+Everything is plain JSON and vanilla JavaScript, with no build step. See [CONTRIBUTING.md](CONTRIBUTING.md) for:
 
 - fixing or adding questions and notes,
 - adding a past paper,
@@ -46,4 +46,4 @@ Everything is plain JSON and vanilla JavaScript — no build step. See [CONTRIBU
 
 ## Licence
 
-Code is released under the [MIT Licence](LICENSE). Original notes, questions, explanations and flashcards are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — reuse them, credit "KCET Prep by Sirigannada". Past question papers and answer keys are public documents published by KEA and are reproduced here for non-commercial educational use.
+Code is released under the [MIT Licence](LICENSE). Original notes, questions, explanations and flashcards are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them, credit "KCET Prep by Sirigannada". Past question papers and answer keys are public documents published by KEA and are reproduced here for non-commercial educational use.

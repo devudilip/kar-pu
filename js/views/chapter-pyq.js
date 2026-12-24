@@ -25,7 +25,7 @@ export async function renderChapterPyq(box, { subject, slug, title }) {
     const s = stats();
     return `<div class="card" style="border-left:5px solid var(--accent)">
       <div class="kicker">Real KCET questions · ${from}–${to}</div>
-      <p style="margin:6px 0">KCET asked <b>${qs.length} questions</b> from this chapter in ${allYears.length} years — about <b>${perYear} a year</b>. KCET repeats the same ideas, numbers and even options. After the notes and practice, solve every one of these.</p>
+      <p style="margin:6px 0">KCET asked <b>${qs.length} questions</b> from this chapter in ${allYears.length} years, about <b>${perYear} a year</b>. KCET repeats the same ideas, numbers and even options. After the notes and practice, solve every one of these.</p>
       <div class="muted">${s.a} of ${qs.length} done · ${s.ok} correct${s.a ? ` (${Math.round(100 * s.ok / s.a)}%)` : ''}</div>
       ${bar(100 * s.a / qs.length, 'var(--accent)')}
       <div class="row" style="margin-top:10px">${qs.length > 20 ? `<button class="btn" data-n="20">⏱ Latest 20 as a timed test</button>` : ''}<button class="btn ${qs.length > 20 ? 'secondary' : ''}" data-n="0">⏱ All ${qs.length} as a timed test (${testMins(qs.length)} min)</button></div>
@@ -60,7 +60,7 @@ export async function renderChapterPyq(box, { subject, slug, title }) {
   function bind() {
     box.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', () => {
       const n = +b.dataset.n || qs.length;
-      launchExam({ title: `${title} — KCET ${n === qs.length ? 'all past' : 'latest ' + n} questions`, pyqChapter: { subject, slug }, count: +b.dataset.n || 0, minutes: testMins(n) });
+      launchExam({ title: `${title}: KCET ${n === qs.length ? 'all past' : 'latest ' + n} questions`, pyqChapter: { subject, slug }, count: +b.dataset.n || 0, minutes: testMins(n) });
     }));
     box.querySelectorAll('#pf button').forEach((b) => b.addEventListener('click', () => { filter = b.dataset.f; shown = PAGE; render(); }));
     box.querySelector('#more')?.addEventListener('click', () => { shown += PAGE; const l = box.querySelector('#plist'); l.innerHTML = list(); math(l); bind(); });

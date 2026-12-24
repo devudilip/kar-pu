@@ -52,7 +52,7 @@ export default async function today(_parts, query = {}) {
     </div>
   </div>`);
 
-  node.querySelectorAll('.plan-task').forEach((c) => c.addEventListener('change', () => { store.togglePlanTask(c.dataset.d, c.dataset.k); const done = store.todayComplete(); { const sp = node.querySelector('#streakPill'); if (sp && store.streak()) { sp.className = 'pill ok'; sp.textContent = `🔥 ${store.streak()}-day streak`; } } if (done) toast(`All tasks done! Streak: ${store.streak()} days 🔥`); }));
+  node.querySelectorAll('.plan-task').forEach((c) => c.addEventListener('change', () => { store.togglePlanTask(c.dataset.d, c.dataset.k); const done = store.todayComplete(); { const sp = node.querySelector('#streakPill'); if (sp && store.streak()) { sp.className = 'pill ok'; sp.textContent = `🔥 ${store.streak()}-day streak`; } } if (done) toast(`All tasks done. Streak: ${store.streak()} days 🔥`); }));
   const dailyBox = node.querySelector('#dailyBox');
   const runDaily = (resume) => {
     dailyBox.innerHTML = '<div id="dq"></div>'; node.querySelector('#dailyIntro')?.remove();
@@ -63,8 +63,8 @@ export default async function today(_parts, query = {}) {
       record: (q, ok) => store.recordAttempt(q.id, ok),
       onDone: (r) => {
         store.setDailyRun(null);
-        if (!store.daily(dateKey)) { store.setDaily(dateKey, r); store.completePlanTask('daily'); toast(`Daily done! Streak: ${store.streak()} days`); }
-        dailyBox.innerHTML = `<div style="text-align:center"><div class="score-big">${r.correct}/${r.done}</div><div class="muted">${r.correct >= 8 ? 'Excellent. Keep the streak alive tomorrow.' : r.correct >= 5 ? 'Good. Revise the ones you missed in Progress → Mistakes.' : 'Tough day. Open the chapter notes for the questions you missed.'}</div><div class="row" style="justify-content:center;margin-top:8px">${r.correct < r.done ? '<a class="btn" href="#/progress">Revise the ones you missed</a>' : '<a class="btn" href="#/">Choose a chapter</a>'}<a class="btn secondary" href="#/">Home</a></div></div>`;
+        if (!store.daily(dateKey)) { store.setDaily(dateKey, r); store.completePlanTask('daily'); toast(`Daily 10 done. Streak: ${store.streak()} days`); }
+        dailyBox.innerHTML = `<div style="text-align:center"><div class="score-big">${r.correct}/${r.done}</div><div class="muted">${r.correct >= 8 ? 'Very good. Come back tomorrow to keep your streak.' : r.correct >= 5 ? 'Good. Revise the ones you missed in Progress → Mistakes.' : 'Open the chapter notes for the questions you missed.'}</div><div class="row" style="justify-content:center;margin-top:8px">${r.correct < r.done ? '<a class="btn" href="#/progress">Revise the ones you missed</a>' : '<a class="btn" href="#/">Choose a chapter</a>'}<a class="btn secondary" href="#/">Home</a></div></div>`;
         { const sp = node.querySelector('#streakPill'); if (sp && store.streak()) { sp.className = 'pill ok'; sp.textContent = `🔥 ${store.streak()}-day streak`; } }
       }
     });
@@ -76,7 +76,7 @@ export default async function today(_parts, query = {}) {
   node.querySelector('#startTopic').addEventListener('click', (e) => {
     e.target.disabled = true;
     const box = node.querySelector('#topicBox');
-    quiz(box, topicQs, { record: (q, ok) => store.recordAttempt(q.id, ok), onDone: (r) => { box.innerHTML = `<div class="explain"><b>${r.correct}/${r.done}</b> — <a href="#/chapter/${pick.s}/${pick.c.slug}?tab=practice">practise the full chapter (${topic.questions.length} Qs)</a></div>`; } });
+    quiz(box, topicQs, { record: (q, ok) => store.recordAttempt(q.id, ok), onDone: (r) => { box.innerHTML = `<div class="explain"><b>${r.correct}/${r.done}</b>: <a href="#/chapter/${pick.s}/${pick.c.slug}?tab=practice">practise the full chapter (${topic.questions.length} Qs)</a></div>`; } });
   });
 
   node.querySelector('#surprise').addEventListener('click', async () => {

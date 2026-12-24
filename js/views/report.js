@@ -30,19 +30,19 @@ export default async function report() {
   const w = weekStats();
   const title = (k) => { const [s, slug] = k.split('/'); return syl[s]?.find((c) => c.slug === slug)?.title || slug; };
   const acc = w.n ? Math.round(100 * w.c / w.n) : 0;
-  const grade = !w.n ? '—' : acc >= 80 ? 'A' : acc >= 65 ? 'B' : acc >= 50 ? 'C' : 'D';
+  const grade = !w.n ? '-' : acc >= 80 ? 'A' : acc >= 65 ? 'B' : acc >= 50 ? 'C' : 'D';
   const advice = !w.n ? 'No practice recorded this week. Start with Daily 10 today.' : acc >= 80 ? 'Strong week. Push speed: try 45-second drills.' : acc >= 65 ? 'Good. Re-do the mistakes from your weakest chapter before moving on.' : acc >= 50 ? 'Accuracy is the priority. Read notes, then practise slowly; speed comes later.' : 'Go back to basics: notes + flashcards for the three chapters below, then re-attempt.';
   const node = el(`<div>
     <div class="row spread"><h1>Weekly report</h1><span class="muted">${fmtDate(Date.now() - 6 * 86400000)} – ${fmtDate(Date.now())}</span></div>
     <div class="card" id="cardBox" style="border-top:6px solid var(--accent)">
       <div class="row spread" style="align-items:center"><div><div class="kicker">This week</div><div class="score-big">${grade}</div></div>
-        <div class="grid three" style="flex:1;margin-left:12px"><div class="stat"><b>${w.n}</b><span class="muted">questions</span></div><div class="stat"><b>${acc}%</b><span class="muted">correct</span></div><div class="stat"><b>${w.secPerQ ?? '—'}${w.secPerQ ? 's' : ''}</b><span class="muted">per Q in tests</span></div></div></div>
+        <div class="grid three" style="flex:1;margin-left:12px"><div class="stat"><b>${w.n}</b><span class="muted">questions</span></div><div class="stat"><b>${acc}%</b><span class="muted">correct</span></div><div class="stat"><b>${w.secPerQ ?? '-'}${w.secPerQ ? 's' : ''}</b><span class="muted">per Q in tests</span></div></div></div>
       <div class="row" style="gap:6px;margin:10px 0">${w.days.map((on, i) => `<span style="width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:700;background:${on ? 'var(--ok)' : '#efe0d8'};color:${on ? '#fff' : 'var(--muted)'}">${'SMTWTFS'[(new Date().getDay() - 6 + i + 7) % 7]}</span>`).join('')}<span class="muted" style="margin-left:6px">${w.activeDays}/7 days · 🔥 ${w.streak}-day streak</span></div>
       <h3 style="margin:8px 0 4px">By subject</h3>
       ${mySubjects().map((s) => { const b = w.bySub[s.id]; const p = b.n ? Math.round(100 * b.c / b.n) : 0; return `<div class="row spread" style="margin:4px 0"><span>${s.name}</span><span class="muted">${b.c}/${b.n}</span></div><div class="progress"><span style="width:${p}%;background:var(--${s.id === 'physics' ? 'phy' : s.id === 'chemistry' ? 'chem' : s.id === 'biology' ? 'bio' : 'math'})"></span></div>`; }).join('')}
       <h3 style="margin:12px 0 4px">Fix these next week</h3>
       ${w.weak.length ? w.weak.map(([k, v]) => { const [s, slug] = k.split('/'); return `<div class="row spread"><a href="#/chapter/${s}/${slug}?tab=practice">${esc(title(k))}</a><span class="pill bad">${v} wrong</span></div>`; }).join('') : '<div class="muted">No wrong answers recorded this week.</div>'}
-      ${w.bestTest ? `<p class="muted" style="margin-top:10px">Best test: ${esc(w.bestTest.title)} — ${w.bestTest.correct}/${w.bestTest.total}</p>` : ''}
+      ${w.bestTest ? `<p class="muted" style="margin-top:10px">Best test: ${esc(w.bestTest.title)}: ${w.bestTest.correct}/${w.bestTest.total}</p>` : ''}
       <div class="explain" style="margin-top:10px"><b>Coach says:</b> ${advice}</div>
     </div>
     <div class="row"><button class="btn" id="share">Share as image</button><button class="btn secondary" id="save">Save image</button><a class="btn ghost" href="#/progress">Full progress</a></div>
@@ -53,7 +53,7 @@ export default async function report() {
   node.querySelector('#share').addEventListener('click', async () => {
     const blob = await draw(); const file = new File([blob], 'kcet-weekly-report.png', { type: 'image/png' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: 'My KCET weekly report', text: 'My KCET Prep weekly report card' }); } catch {} }
-    else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'kcet-weekly-report.png'; a.click(); toast('Image saved — share it from your gallery'); }
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'kcet-weekly-report.png'; a.click(); toast('Image saved. Share it from your gallery'); }
   });
   return node;
 }

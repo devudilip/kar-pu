@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Standard integrals</h3><table><tr><td>$\\int x^n dx = \\dfrac{x^{n+1}}{n+1}$</td><td>$\\int \\dfrac{dx}{x} = \\ln|x|$</td><td>$\\int e^x dx = e^x$</td><td>$\\int a^x dx = \\dfrac{a^x}{\\ln a}$</td></tr><tr><td>$\\int \\tan x\\,dx = \\ln|\\sec x|$</td><td>$\\int \\cot x\\,dx = \\ln|\\sin x|$</td><td>$\\int \\sec x\\,dx = \\ln|\\sec x + \\tan x|$</td><td>$\\int \\text{cosec}\\,x\\,dx = \\ln|\\text{cosec}\\,x - \\cot x|$</td></tr><tr><td>$\\int \\dfrac{dx}{x^2 + a^2} = \\dfrac1a\\tan^{-1}\\dfrac xa$</td><td>$\\int \\dfrac{dx}{x^2 - a^2} = \\dfrac1{2a}\\ln\\left|\\dfrac{x-a}{x+a}\\right|$</td><td>$\\int \\dfrac{dx}{a^2 - x^2} = \\dfrac1{2a}\\ln\\left|\\dfrac{a+x}{a-x}\\right|$</td><td>$\\int \\dfrac{dx}{\\sqrt{a^2 - x^2}} = \\sin^{-1}\\dfrac xa$</td></tr><tr><td>$\\int \\dfrac{dx}{\\sqrt{x^2 \\pm a^2}} = \\ln|x + \\sqrt{x^2 \\pm a^2}|$</td><td>$\\int \\sqrt{a^2 - x^2}\\,dx = \\dfrac x2\\sqrt{a^2-x^2} + \\dfrac{a^2}{2}\\sin^{-1}\\dfrac xa$</td><td colspan=2>$\\int e^x[f(x) + f'(x)]dx = e^x f(x)$</td></tr></table><h3>Methods</h3><ul><li>Substitution; $\\int \\dfrac{f'(x)}{f(x)}dx = \\ln|f(x)|$.</li><li>By parts (ILATE order for $u$): $\\int uv\\,dx = u\\int v - \\int u'\\left(\\int v\\right)$. $\\int x e^x dx = (x-1)e^x$, $\\int \\ln x\\,dx = x\\ln x - x$.</li><li>Partial fractions for rational functions; complete the square for quadratics.</li></ul><h3>Definite integral properties</h3><ul><li>$\\int_a^b f(x)dx = \\int_a^b f(a + b - x)dx$; in particular $\\int_0^a f(x)dx = \\int_0^a f(a-x)dx$ (King's rule — use for $\\int_0^{\\pi/2}\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}dx = \\dfrac\\pi4$).</li><li>$\\int_{-a}^a f(x)dx = 2\\int_0^a f(x)dx$ if $f$ even; $= 0$ if $f$ odd.</li><li>$\\int_0^{2a} f(x)dx = 2\\int_0^a f(x)dx$ if $f(2a-x) = f(x)$; $= 0$ if $f(2a-x) = -f(x)$.</li><li>$\\int_0^{\\pi/2}\\ln\\sin x\\,dx = -\\dfrac\\pi2\\ln2$; $\\int_0^{\\pi/2}\\sin^2x\\,dx = \\int_0^{\\pi/2}\\cos^2x\\,dx = \\dfrac\\pi4$; $\\int_0^{\\pi/2}\\dfrac{\\sin^n x}{\\sin^n x + \\cos^n x}dx = \\dfrac\\pi4$.</li></ul><h3>Exam tip</h3><p>The single highest-weightage maths chapter (4–5 questions). At least two are on definite-integral properties (odd/even, King's rule); one on a standard form; one on by-parts or $e^x[f + f']$.</p>",
+  "notes": "<h3>Standard integrals</h3><table><tr><td>$\\int x^n dx = \\dfrac{x^{n+1}}{n+1}$</td><td>$\\int \\dfrac{dx}{x} = \\ln|x|$</td><td>$\\int e^x dx = e^x$</td><td>$\\int a^x dx = \\dfrac{a^x}{\\ln a}$</td></tr><tr><td>$\\int \\tan x\\,dx = \\ln|\\sec x|$</td><td>$\\int \\cot x\\,dx = \\ln|\\sin x|$</td><td>$\\int \\sec x\\,dx = \\ln|\\sec x + \\tan x|$</td><td>$\\int \\text{cosec}\\,x\\,dx = \\ln|\\text{cosec}\\,x - \\cot x|$</td></tr><tr><td>$\\int \\dfrac{dx}{x^2 + a^2} = \\dfrac1a\\tan^{-1}\\dfrac xa$</td><td>$\\int \\dfrac{dx}{x^2 - a^2} = \\dfrac1{2a}\\ln\\left|\\dfrac{x-a}{x+a}\\right|$</td><td>$\\int \\dfrac{dx}{a^2 - x^2} = \\dfrac1{2a}\\ln\\left|\\dfrac{a+x}{a-x}\\right|$</td><td>$\\int \\dfrac{dx}{\\sqrt{a^2 - x^2}} = \\sin^{-1}\\dfrac xa$</td></tr><tr><td>$\\int \\dfrac{dx}{\\sqrt{x^2 \\pm a^2}} = \\ln|x + \\sqrt{x^2 \\pm a^2}|$</td><td>$\\int \\sqrt{a^2 - x^2}\\,dx = \\dfrac x2\\sqrt{a^2-x^2} + \\dfrac{a^2}{2}\\sin^{-1}\\dfrac xa$</td><td colspan=2>$\\int e^x[f(x) + f'(x)]dx = e^x f(x)$</td></tr></table><h3>Methods</h3><ul><li>Substitution; $\\int \\dfrac{f'(x)}{f(x)}dx = \\ln|f(x)|$.</li><li>By parts (ILATE order for $u$): $\\int uv\\,dx = u\\int v - \\int u'\\left(\\int v\\right)$. $\\int x e^x dx = (x-1)e^x$, $\\int \\ln x\\,dx = x\\ln x - x$.</li><li>Partial fractions for rational functions; complete the square for quadratics.</li></ul><h3>Definite integral properties</h3><ul><li>$\\int_a^b f(x)dx = \\int_a^b f(a + b - x)dx$; in particular $\\int_0^a f(x)dx = \\int_0^a f(a-x)dx$ (King's rule: use for $\\int_0^{\\pi/2}\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}dx = \\dfrac\\pi4$).</li><li>$\\int_{-a}^a f(x)dx = 2\\int_0^a f(x)dx$ if $f$ even; $= 0$ if $f$ odd.</li><li>$\\int_0^{2a} f(x)dx = 2\\int_0^a f(x)dx$ if $f(2a-x) = f(x)$; $= 0$ if $f(2a-x) = -f(x)$.</li><li>$\\int_0^{\\pi/2}\\ln\\sin x\\,dx = -\\dfrac\\pi2\\ln2$; $\\int_0^{\\pi/2}\\sin^2x\\,dx = \\int_0^{\\pi/2}\\cos^2x\\,dx = \\dfrac\\pi4$; $\\int_0^{\\pi/2}\\dfrac{\\sin^n x}{\\sin^n x + \\cos^n x}dx = \\dfrac\\pi4$.</li></ul><h3>Exam tip</h3><p>The single highest-weightage maths chapter (4–5 questions). At least two are on definite-integral properties (odd/even, King's rule); one on a standard form; one on by-parts or $e^x[f + f']$.</p>",
   "questions": [
     {
       "id": "mat-integrals-001",
@@ -83,7 +83,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "$\\int\\dfrac{dx}{\\sqrt{a^2 - x^2}} = \\sin^{-1}\\dfrac xa$ with $a = 3$ (no $1/a$ factor here).",
-      "trick": "$\\int dx/\\sqrt{a^2-x^2}=\\sin^{-1}(x/a)$ — no $1/a$ factor, unlike the $\\tan^{-1}$ form."
+      "trick": "$\\int dx/\\sqrt{a^2-x^2}=\\sin^{-1}(x/a)$. No $1/a$ factor, unlike the $\\tan^{-1}$ form."
     },
     {
       "id": "mat-integrals-007",
@@ -97,7 +97,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "Let $I$ be the integral. By $\\int_0^a f(x)dx = \\int_0^a f(a-x)dx$, $I = \\int_0^{\\pi/2}\\dfrac{\\sqrt{\\cos x}}{\\sqrt{\\cos x}+\\sqrt{\\sin x}}dx$. Adding, $2I = \\pi/2$.",
-      "trick": "Add $I$ to its $(a-x)$-mirror to cancel the messy roots — King's rule classic."
+      "trick": "Add $I$ to its $(a-x)$-mirror to cancel the messy roots (King's rule classic)."
     },
     {
       "id": "mat-integrals-008",
@@ -111,7 +111,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "By parts with $u = x$, $dv = e^x dx$: $xe^x - \\int e^x dx = (x-1)e^x$.",
-      "trick": "By-parts shortcut: $\\int xe^x dx=(x-1)e^x$ — memorize directly."
+      "trick": "By-parts shortcut: $\\int xe^x dx=(x-1)e^x$. Memorize directly."
     },
     {
       "id": "mat-integrals-009",
@@ -251,7 +251,7 @@
       "answer": 1,
       "difficulty": "hard",
       "explanation": "A standard result: $I = \\int_0^{\\pi/2}\\ln\\sin x\\,dx = \\int_0^{\\pi/2}\\ln\\cos x\\,dx$; adding gives $2I = \\int_0^{\\pi/2}\\ln\\dfrac{\\sin2x}{2}dx = I - \\dfrac\\pi2\\ln2$.",
-      "trick": "Standard result: $\\int_0^{\\pi/2}\\ln(\\sin x)dx=-\\dfrac\\pi2\\ln2$ — just recall it."
+      "trick": "Standard result: $\\int_0^{\\pi/2}\\ln(\\sin x)dx=-\\dfrac\\pi2\\ln2$. Just recall it."
     },
     {
       "id": "mat-integrals-019",
@@ -391,7 +391,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "Using $\\int\\dfrac{dx}{a^2+x^2}=\\dfrac1a\\tan^{-1}\\dfrac xa+C$ with $a=2$: $\\dfrac12\\tan^{-1}\\left(\\dfrac x2\\right)+C$.",
-      "trick": "$\\int dx/(a^2+x^2)=(1/a)\\tan^{-1}(x/a)$ — plug $a=2$."
+      "trick": "$\\int dx/(a^2+x^2)=(1/a)\\tan^{-1}(x/a)$. Plug $a=2$."
     },
     {
       "id": "mat-integrals-029",
@@ -405,7 +405,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "By parts with $u=\\ln x, dv=x\\,dx$: $\\int x\\ln x\\,dx=\\dfrac{x^2}2\\ln x-\\int\\dfrac{x^2}2\\cdot\\dfrac1x\\,dx=\\dfrac{x^2}2\\ln x-\\dfrac{x^2}4+C$.",
-      "trick": "By parts with $u=\\ln x,\\,dv=x\\,dx$ — a standard combo, memorize the result form."
+      "trick": "By parts with $u=\\ln x,\\,dv=x\\,dx$: a standard combo, memorize the result form."
     },
     {
       "id": "mat-integrals-030",
@@ -419,7 +419,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "Standard result: $\\int\\dfrac{dx}{a^2-x^2}=\\dfrac{1}{2a}\\ln\\left|\\dfrac{a+x}{a-x}\\right|+C$; with $a=1$: $\\dfrac12\\ln\\left|\\dfrac{1+x}{1-x}\\right|+C$.",
-      "trick": "$\\int dx/(a^2-x^2)=(1/2a)\\ln|(a+x)/(a-x)|$ — plug $a=1$."
+      "trick": "$\\int dx/(a^2-x^2)=(1/2a)\\ln|(a+x)/(a-x)|$. Plug $a=1$."
     },
     {
       "id": "mat-integrals-031",
@@ -433,7 +433,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "$y=\\sqrt{16-x^2}$ is the upper half of the circle $x^2+y^2=16$ (radius 4); integrating from $x=0$ to $x=4$ gives the area of one quarter of this circle.",
-      "trick": "$\\sqrt{a^2-x^2}$ integral from $0$ to $a$ is a quarter-circle area — no real computation needed."
+      "trick": "$\\sqrt{a^2-x^2}$ integral from $0$ to $a$ is a quarter-circle area. No real computation needed."
     },
     {
       "id": "mat-integrals-032",
@@ -489,7 +489,7 @@
       "answer": 1,
       "difficulty": "hard",
       "explanation": "Let $I=\\int_0^{\\pi/2}\\dfrac{\\cos x}{\\sin x+\\cos x}dx$. By the property, $I=\\int_0^{\\pi/2}\\dfrac{\\sin x}{\\sin x+\\cos x}dx$ too (replacing $x\\to\\pi/2-x$ swaps sin and cos). Adding, $2I=\\int_0^{\\pi/2}1\\,dx=\\dfrac{\\pi}{2}$, so $I=\\dfrac{\\pi}{4}$.",
-      "trick": "Add $I$ to its sin-cos-swapped twin — the sum becomes $\\int1\\,dx$, then halve it."
+      "trick": "Add $I$ to its sin-cos-swapped twin. The sum becomes $\\int1\\,dx$, then halve it."
     },
     {
       "id": "mat-integrals-036",
@@ -503,7 +503,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "$\\int e^{2x}dx=\\dfrac{e^{2x}}{2}+C$ by the standard formula $\\int e^{ax}dx=\\dfrac{e^{ax}}{a}+C$.",
-      "trick": "$\\int e^{ax}dx=e^{ax}/a$ — divide by the coefficient of $x$."
+      "trick": "$\\int e^{ax}dx=e^{ax}/a$. Divide by the coefficient of $x$."
     },
     {
       "id": "mat-integrals-037",
@@ -545,7 +545,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "Using $\\int\\dfrac{dx}{x^2-a^2}=\\dfrac{1}{2a}\\ln\\left|\\dfrac{x-a}{x+a}\\right|+C$ with $a=2$: $\\dfrac14\\ln\\left|\\dfrac{x-2}{x+2}\\right|+C$.",
-      "trick": "$\\int dx/(x^2-a^2)$ standard log form — plug $a=2$, keep the $1/(2a)$ factor."
+      "trick": "$\\int dx/(x^2-a^2)$ standard log form. Plug $a=2$, keep the $1/(2a)$ factor."
     },
     {
       "id": "mat-integrals-040",
@@ -573,7 +573,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "The limit-of-sum definition gives the same value as direct integration: $\\int_1^3(2x+1)dx=[x^2+x]_1^3=(9+3)-(1+1)=10$.",
-      "trick": "Limit-of-sum value always matches the plain antiderivative evaluation — use whichever is faster."
+      "trick": "Limit-of-sum value always matches the plain antiderivative evaluation. Use whichever is faster."
     },
     {
       "id": "mat-integrals-042",
@@ -587,7 +587,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "$e^{x\\ln3}=3^x$, so the integrand simplifies to $3^x\\cdot3^{-x}=1$, giving $\\int 1\\,dx=x+C$.",
-      "trick": "Rewrite $e^{x\\ln a}$ as $a^x$ first — it often cancels neatly."
+      "trick": "Rewrite $e^{x\\ln a}$ as $a^x$ first. It often cancels neatly."
     },
     {
       "id": "mat-integrals-043",
@@ -601,7 +601,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "Substitute $u=x+5$; the limits become $u=2$ and $u=9$, matching the given integral exactly, so the value is unchanged at $11$.",
-      "trick": "A shift $x\\to x+c$ inside $f$ just shifts the limits by $c$ — value unchanged."
+      "trick": "A shift $x\\to x+c$ inside $f$ just shifts the limits by $c$. Value unchanged."
     },
     {
       "id": "mat-integrals-044",
@@ -657,7 +657,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "With $f(x)=\\tan(x/2)$, $f'(x)=\\tfrac12\\sec^2(x/2)$, and $\\dfrac{1+\\sin x}{1+\\cos x}=\\tan\\dfrac x2+\\tfrac12\\sec^2\\dfrac x2=f(x)+f'(x)$, so the integral is $e^xf(x)=e^x\\tan(x/2)+C$.",
-      "trick": "Rewrite $(1+\\sin x)/(1+\\cos x)$ as $\\tan(x/2)+\\tfrac12\\sec^2(x/2)$ — matches $e^x[f+f']$."
+      "trick": "Rewrite $(1+\\sin x)/(1+\\cos x)$ as $\\tan(x/2)+\\tfrac12\\sec^2(x/2)$ (matches $e^x[f+f']$)."
     },
     {
       "id": "mat-integrals-048",
@@ -671,7 +671,7 @@
       "answer": 1,
       "difficulty": "hard",
       "explanation": "Take $f(x)=\\dfrac{e^x}{x+1}$; then $f'(x)=\\dfrac{e^x(x+1)-e^x}{(x+1)^2}=\\dfrac{xe^x}{(x+1)^2}$, exactly the integrand, so the integral is $f(x)=\\dfrac{e^x}{x+1}+C$.",
-      "trick": "Guess $f=e^x/(x+1)$ and differentiate to confirm — a classic disguised $e^xf'$ form."
+      "trick": "Guess $f=e^x/(x+1)$ and differentiate to confirm: a classic disguised $e^xf'$ form."
     },
     {
       "id": "mat-integrals-049",
@@ -699,7 +699,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "$x^5$, $4x^3$ and $x\\cos x$ (odd × even) are all odd functions and vanish over $[-1,1]$; only the constant $2$ contributes: $\\int_{-1}^1 2\\,dx=4$.",
-      "trick": "Strip out odd terms first — only the constant survives symmetric-limit integration."
+      "trick": "Strip out odd terms first. Only the constant survives symmetric-limit integration."
     },
     {
       "id": "mat-integrals-051",
@@ -741,7 +741,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "Using $\\sin3x=3\\sin x-4\\sin^3x$, $\\dfrac{\\sin3x}{\\sin x}=3-4\\sin^2x=1+2\\cos2x$, so the integral is $\\int(1+2\\cos2x)dx=x+\\sin2x+C$.",
-      "trick": "$\\sin3x/\\sin x$ always simplifies to $1+2\\cos2x$ — memorize this identity."
+      "trick": "$\\sin3x/\\sin x$ always simplifies to $1+2\\cos2x$. Memorize this identity."
     },
     {
       "id": "mat-integrals-054",
@@ -839,7 +839,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$x^3$ is odd and $\\cos x$ is even, so $x^3\\cos x$ is an odd function; an odd function's integral over an interval symmetric about $0$ is always zero. In $x^2+\\sin x$ the odd part $\\sin x$ gives $0$ but $x^2$ gives $18$; $e^{-x^2}$ and $|x|+1$ are always positive. So the other three integrals are nonzero.",
-      "trick": "odd × even = odd ⇒ integral over $[-a,a]$ is $0$ — check parity, not values."
+      "trick": "odd × even = odd ⇒ integral over $[-a,a]$ is $0$. Check parity, not values."
     },
     {
       "id": "mat-integrals-061",

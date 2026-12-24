@@ -218,12 +218,12 @@ for (const s of SUBJECTS) {
     const askedIn = years.length ? ` · Asked in ${years.map((y) => `${y}${c.pyqYears[y] > 1 ? ` (${c.pyqYears[y]})` : ''}`).join(', ')}` : '';
     const prev = list[idx - 1]; const next = list[idx + 1];
     const appBase = `/#/chapter/${c.subject}/${c.slug}`;
-    const title = `KCET ${c.name} — Practice Questions, Formulas and Solved Examples | Sirigannada`;
+    const title = `KCET ${c.name}: Practice Questions, Formulas and Solved Examples | Sirigannada`;
     const description = `Free KCET ${c.name} (${pucLabel(c.puc)} ${s.name}) preparation: formulas and notes, ${n} practice questions with answers, tricks and solutions${allPyq.length ? `, and ${allPyq.length} real past KCET questions` : ''}.`;
     const conceptsHtml = c.concepts.length ? `<section>
 <h2>What KCET asks here</h2>
 <p class="muted">Topics from this chapter that appeared in past KCET papers (2009–${papers.reduce((m, p) => Math.max(m, p.year), 0)}), most frequent first.</p>
-<ul class="concepts">${c.concepts.map((k) => `<li><b>${k.name}</b>${k.years?.length ? ` <span class="muted">— ${k.years.join(', ')}</span>` : ''}${k.master ? `<br><span class="muted">${k.master}</span>` : ''}</li>`).join('')}</ul>
+<ul class="concepts">${c.concepts.map((k) => `<li><b>${k.name}</b>${k.years?.length ? `<span class="muted">: ${k.years.join(', ')}</span>` : ''}${k.master ? `<br><span class="muted">${k.master}</span>` : ''}</li>`).join('')}</ul>
 </section>` : '';
     const body = `<h1>KCET ${esc(c.name)}: practice questions, formulas and solved examples</h1>
 <p class="meta">${pucLabel(c.puc)} ${s.name} · ${freq}${askedIn}</p>

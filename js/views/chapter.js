@@ -54,7 +54,7 @@ export default async function chapterView([subject, slug], query) {
       <p class="muted">Answer 5 questions. Score 4 or more and you can skip the notes and go straight to practice.</p>
       <div class="row"><button class="btn" id="qcStart">Start quick check</button><button class="btn secondary" id="qcSkip">Read notes first</button></div>
       <div id="qcBox" style="margin-top:10px"></div>
-    </div>` : qc ? `<div class="card" style="background:${qc.score >= 4 ? 'var(--ok-bg)' : 'var(--warn-bg)'}"><b>Quick check: ${qc.score}/${qc.of}.</b> <span class="muted">${qc.score >= 4 ? 'You know the basics — go to Practice; use the notes only for revision.' : 'Read the notes below first, then practise.'}</span></div>` : '';
+    </div>` : qc ? `<div class="card" style="background:${qc.score >= 4 ? 'var(--ok-bg)' : 'var(--warn-bg)'}"><b>Quick check: ${qc.score}/${qc.of}.</b> <span class="muted">${qc.score >= 4 ? 'You know the basics. Go to Practice. Use the notes only for revision.' : 'Read the notes below first, then practise.'}</span></div>` : '';
   notes.innerHTML = quickHtml + conceptsHtml + (ch.notes
     ? `<div class="card notes">${ch.notes}</div>${ch.kn && ch.notes_en ? `<details class="card"><summary>Show English notes</summary><div class="notes">${ch.notes_en}</div></details>` : ''}<div class="row"><button class="btn" id="startP" style="flex:1">Start practice (${qs.length} Qs)</button><a class="btn secondary" href="#/flashcards/${subject}/${slug}">Flashcards</a><a class="btn ghost" href="#/flashcards/${subject}/${slug}?mode=questions">Revise as cards</a><a class="btn ghost" href="#/sheet/${subject}/${slug}">🖨 Formula sheet</a><button class="btn ghost" data-goto="pyq">📚 Past KCET questions</button></div>
       ${qs.length >= 20 ? `<div class="card" style="margin-top:10px"><div class="row spread" style="align-items:center"><span><b>⏱ Timed chapter test</b><div class="muted">20 questions · 25 minutes · exam conditions, answers at the end</div></span><button class="btn small" id="timedTest">Start</button></div></div>` : ''}`
@@ -70,14 +70,14 @@ export default async function chapterView([subject, slug], query) {
       quiz(notes.querySelector('#qcBox'), five, { record: (q, ok) => store.recordAttempt(q.id, ok), onDone: (r) => {
         store.setQuickCheck(qkey, { score: r.correct, of: r.done });
         const box = notes.querySelector('#qcBox');
-        box.innerHTML = r.correct >= 4 ? `<div class="explain"><b>${r.correct}/${r.done} — you know this chapter!</b> Skip the notes and go to practice. <div style="margin-top:8px"><button class="btn" id="qcGo">Go to practice →</button></div></div>` : `<div class="explain"><b>${r.correct}/${r.done}.</b> Read the notes below, then practise. Most students need this — no shame in it.</div>`;
+        box.innerHTML = r.correct >= 4 ? `<div class="explain"><b>${r.correct}/${r.done}. You know this chapter.</b> Skip the notes and go to practice. <div style="margin-top:8px"><button class="btn" id="qcGo">Go to practice →</button></div></div>` : `<div class="explain"><b>${r.correct}/${r.done}.</b> Read the notes below, then practise. Most students need this.</div>`;
         box.querySelector('#qcGo')?.addEventListener('click', () => switchTab('practice'));
       } });
     });
   }
   notes.querySelector('#startP')?.addEventListener('click', () => switchTab('practice'));
   notes.querySelectorAll('[data-goto]').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.goto)));
-  notes.querySelector('#timedTest')?.addEventListener('click', () => launchExam({ title: `${ch.title} — timed test`, chapter: { subject, slug }, subjects: [subject], count: 20, minutes: 25 }));
+  notes.querySelector('#timedTest')?.addEventListener('click', () => launchExam({ title: `${ch.title}: timed test`, chapter: { subject, slug }, subjects: [subject], count: 20, minutes: 25 }));
 
   // Practice
   const practice = node.querySelector('#practice');
@@ -103,7 +103,7 @@ export default async function chapterView([subject, slug], query) {
       if (session.done >= 10 && !session.sent) { session.sent = true; emit('set_complete', { kind: 'chapter' }); }
       practice.innerHTML = `<div class="card" style="text-align:center">
         <h2>Chapter done</h2><div class="score-big">${session.correct}/${session.done}</div>
-        <p class="muted">${session.correct === session.done ? 'Perfect! Move to the next chapter.' : 'Review the wrong ones in Progress → Mistakes.'}</p>
+        <p class="muted">${session.correct === session.done ? 'All correct. Move to the next chapter.' : 'Review the wrong ones in Progress → Mistakes.'}</p>
         <div class="row" style="justify-content:center"><button class="btn" id="toPyq">Next: real KCET questions from this chapter →</button><button class="btn secondary" id="again">Practise again (shuffled)</button><a class="btn ghost" href="#/subject/${subject}">Back to chapters</a></div>
       </div>`;
       practice.querySelector('#toPyq').addEventListener('click', () => switchTab('pyq'));
@@ -141,7 +141,7 @@ export default async function chapterView([subject, slug], query) {
     practice.querySelectorAll('.option').forEach((b) => b.addEventListener('click', () => {
       const i = +b.dataset.i; const ok = i === q.answer;
       store.recordAttempt(q.id, ok); session.done++;
-      if (session.done === 15 && (store.completePlanTask(`ch-${subject}-${slug}`) || store.completePlanTask(`rev-${subject}-${slug}`))) toast('✅ Today\'s plan task done!'); if (ok) { session.correct++; session.run++; if (session.run === 3 || session.run === 5 || session.run % 10 === 0) pop(`🔥 ${session.run} in a row!`); } else session.run = 0;
+      if (session.done === 15 && (store.completePlanTask(`ch-${subject}-${slug}`) || store.completePlanTask(`rev-${subject}-${slug}`))) toast('✅ Today\'s plan task done.'); if (ok) { session.correct++; session.run++; if (session.run === 3 || session.run === 5 || session.run % 10 === 0) pop(`🔥 ${session.run} in a row`); } else session.run = 0;
       practice.querySelectorAll('.option').forEach((x) => { x.disabled = true; const j = +x.dataset.i; if (j === q.answer) x.classList.add('correct'); else if (j === i) x.classList.add('wrong'); });
       const exp = practice.querySelector('#exp');
       exp.innerHTML = `<div class="explain"><b>${ok ? 'Correct!' : 'Wrong.'} Answer: ${LETTERS[q.answer]}</b>${q.trick ? `<div class="trick">⚡ ${q.trick}</div>` : ''}${q.explanation ? (q.trick ? `<details ${ok ? '' : 'open'}><summary class="muted">Full working</summary><div>${q.explanation}</div></details>` : `<div>${q.explanation}</div>`) : ''}${q.explanation_en ? `<details><summary class="muted">English</summary>${q.explanation_en}</details>` : ''}${q.tip ? `<div class="muted" style="margin-top:6px">💡 ${q.tip}</div>` : ''}</div>${ok ? '' : reasonChips(q.id)}<div class="row spread" style="margin-top:6px">${clarityButtons(q.id)}${reportLink(q.id)}</div>`;
@@ -174,7 +174,7 @@ export default async function chapterView([subject, slug], query) {
     const freqPill = (f) => f === 'very often' ? '<span class="pill bad">asked very often</span>' : f === 'often' ? '<span class="pill warn">asked often</span>' : '<span class="pill">sometimes</span>';
     boardBox.innerHTML = `
       <div class="card" style="border-left:5px solid var(--math)"><div class="kicker">2nd PUC board exam · why it matters</div>
-        <p style="margin:6px 0">Your KCET rank is <b>50% board marks + 50% CET marks</b>. These are the questions this chapter keeps giving in the Karnataka board paper, with model answers written the way examiners award marks.</p>
+        <p style="margin:6px 0">Your KCET rank is <b>50% board marks + 50% CET marks</b>. These are the questions this chapter keeps giving in the Karnataka board paper, with model answers that show the points examiners give marks for.</p>
         <p class="muted" style="margin:0">${b.pattern || ''}</p></div>
       <div class="card" style="border-left:5px solid var(--warn-text, #b45309)"><div class="kicker">Please read before you use this</div>
         <ul style="margin:6px 0 0;padding-left:18px">
@@ -195,7 +195,7 @@ export default async function chapterView([subject, slug], query) {
 
   // Past KCET tab: real questions from 18 years of papers for this chapter (js/views/chapter-pyq.js)
   const pyqBox = node.querySelector('#pyq'); let pyqLoaded = false;
-  function renderPyq() { if (pyqLoaded) return; pyqLoaded = true; renderChapterPyq(pyqBox, { subject, slug, title: ch.title }).catch((e) => { pyqLoaded = false; pyqBox.innerHTML = `<div class="card empty">Could not load past questions. ${navigator.onLine ? '' : 'You are offline — open this tab once with internet, or use Settings → Save all for offline.'}</div>`; console.warn(e); }); }
+  function renderPyq() { if (pyqLoaded) return; pyqLoaded = true; renderChapterPyq(pyqBox, { subject, slug, title: ch.title }).catch((e) => { pyqLoaded = false; pyqBox.innerHTML = `<div class="card empty">Could not load past questions. ${navigator.onLine ? '' : 'You are offline. Open this tab once with internet, or use Settings → Save all for offline.'}</div>`; console.warn(e); }); }
   if (tab === 'pyq') renderPyq();
 
   function switchTab(t) {

@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Basics</h3><ul><li>Set: well-defined collection. Roster form $\\{1,2,3\\}$; set-builder $\\{x : x \\in \\mathbb N, x < 4\\}$.</li><li>Empty set $\\phi$; singleton; finite/infinite; equal sets; subset $A \\subseteq B$; proper subset $A \\subset B$.</li><li>Set with $n$ elements has $2^n$ subsets, $2^n - 1$ proper subsets, and $|P(A)| = 2^n$. $P(\\phi) = \\{\\phi\\}$ has 1 element.</li><li>Intervals: $(a,b)$ open, $[a,b]$ closed, $(a,b]$, $[a,b)$.</li></ul><h3>Operations</h3><ul><li>$A \\cup B$, $A \\cap B$, $A - B = \\{x : x\\in A, x\\notin B\\}$, complement $A' = U - A$, symmetric difference $A\\,\\Delta\\,B = (A-B)\\cup(B-A)$.</li><li>If $A \\subseteq B$: $A \\cup B = B$, $A \\cap B = A$.</li><li>De Morgan: $(A\\cup B)' = A'\\cap B'$, $(A\\cap B)' = A'\\cup B'$.</li><li>$A - B = A \\cap B'$; $A \\cap A' = \\phi$; $A \\cup A' = U$.</li></ul><h3>Counting</h3><ul><li>$n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$.</li><li>$n(A\\cup B\\cup C) = n(A)+n(B)+n(C) - n(A\\cap B) - n(B\\cap C) - n(A\\cap C) + n(A\\cap B\\cap C)$.</li><li>Neither $= n(U) - n(A\\cup B)$. Only $A = n(A) - n(A\\cap B)$.</li><li>$n(A\\times B) = n(A)\\,n(B)$; number of relations from $A$ to $B$ $= 2^{n(A)n(B)}$.</li></ul><h3>Exam tip</h3><p>Usually 1 question, almost always on counting (union/intersection word problem) or number of subsets. Quick marks — never lose them.</p>",
+  "notes": "<h3>Basics</h3><ul><li>Set: well-defined collection. Roster form $\\{1,2,3\\}$; set-builder $\\{x : x \\in \\mathbb N, x < 4\\}$.</li><li>Empty set $\\phi$; singleton; finite/infinite; equal sets; subset $A \\subseteq B$; proper subset $A \\subset B$.</li><li>Set with $n$ elements has $2^n$ subsets, $2^n - 1$ proper subsets, and $|P(A)| = 2^n$. $P(\\phi) = \\{\\phi\\}$ has 1 element.</li><li>Intervals: $(a,b)$ open, $[a,b]$ closed, $(a,b]$, $[a,b)$.</li></ul><h3>Operations</h3><ul><li>$A \\cup B$, $A \\cap B$, $A - B = \\{x : x\\in A, x\\notin B\\}$, complement $A' = U - A$, symmetric difference $A\\,\\Delta\\,B = (A-B)\\cup(B-A)$.</li><li>If $A \\subseteq B$: $A \\cup B = B$, $A \\cap B = A$.</li><li>De Morgan: $(A\\cup B)' = A'\\cap B'$, $(A\\cap B)' = A'\\cup B'$.</li><li>$A - B = A \\cap B'$; $A \\cap A' = \\phi$; $A \\cup A' = U$.</li></ul><h3>Counting</h3><ul><li>$n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$.</li><li>$n(A\\cup B\\cup C) = n(A)+n(B)+n(C) - n(A\\cap B) - n(B\\cap C) - n(A\\cap C) + n(A\\cap B\\cap C)$.</li><li>Neither $= n(U) - n(A\\cup B)$. Only $A = n(A) - n(A\\cap B)$.</li><li>$n(A\\times B) = n(A)\\,n(B)$; number of relations from $A$ to $B$ $= 2^{n(A)n(B)}$.</li></ul><h3>Exam tip</h3><p>Usually 1 question, almost always on counting (union/intersection word problem) or number of subsets. Quick marks: never lose them.</p>",
   "questions": [
     {
       "id": "mat-sets-001",
@@ -125,7 +125,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "2 is the only even prime, so there is no even prime greater than 2. The others give $\\{2\\}$, $\\{0\\}$ and $\\{2\\}$ in order.",
-      "trick": "2 is the only even prime — check that edge case first."
+      "trick": "2 is the only even prime. Check that edge case first."
     },
     {
       "id": "mat-sets-010",
@@ -293,7 +293,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$A \\cap A' = \\phi$, not $U$; the other three statements are standard set identities.",
-      "trick": "$A\\cap A'$ is always $\\phi$, never $U$ — spot the fake identity."
+      "trick": "$A\\cap A'$ is always $\\phi$, never $U$. Spot the fake identity."
     },
     {
       "id": "mat-sets-022",
@@ -349,7 +349,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$\\{2,4,6\\}$ (even numbers) and $\\{1,3,5\\}$ (odd numbers) share no common element; the other pairs all overlap.",
-      "trick": "Evens and odds share nothing — the classic disjoint pair."
+      "trick": "Evens and odds share nothing: the classic disjoint pair."
     },
     {
       "id": "mat-sets-026",
@@ -391,7 +391,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$\\{0\\}$ is a set containing the element $0$, so it has one element, while $\\phi$ has none; hence $\\phi \\ne \\{0\\}$.",
-      "trick": "$\\phi$ has zero elements; $\\{0\\}$ has one — never equate them."
+      "trick": "$\\phi$ has zero elements; $\\{0\\}$ has one. Never equate them."
     },
     {
       "id": "mat-sets-029",
@@ -447,7 +447,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "The union is largest when $A$ and $B$ are disjoint: $n(A\\cup B) = 5 + 8 = 13$.",
-      "trick": "Union is largest when the sets are disjoint — just add."
+      "trick": "Union is largest when the sets are disjoint. Just add."
     },
     {
       "id": "mat-sets-033",
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The distinct letters are A, L, O, W, E, D — 6 elements (the repeated L is counted once).",
+      "explanation": "The distinct letters are A, L, O, W, E, D: 6 elements (the repeated L is counted once).",
       "trick": "Count each repeated letter only once."
     },
     {
@@ -503,7 +503,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "Both statements are standard facts about finite sets and the null set.",
-      "trick": "The empty set is a subset of every set — always true."
+      "trick": "The empty set is a subset of every set (always true)."
     },
     {
       "id": "mat-sets-037",

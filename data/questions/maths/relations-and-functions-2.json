@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Relations</h3><ul><li>A relation $R$ on set $A$ is a subset of $A\\times A$.</li><li><b>Reflexive</b>: $(a,a)\\in R\\ \\forall a\\in A$. <b>Symmetric</b>: $(a,b)\\in R\\Rightarrow(b,a)\\in R$. <b>Transitive</b>: $(a,b),(b,c)\\in R\\Rightarrow(a,c)\\in R$.</li><li><b>Equivalence relation</b>: reflexive + symmetric + transitive. It partitions $A$ into disjoint <b>equivalence classes</b>.</li></ul><h3>Functions: one-one, onto</h3><ul><li><b>One-one (injective)</b>: distinct inputs give distinct outputs, i.e. $f(x_1)=f(x_2)\\Rightarrow x_1=x_2$.</li><li><b>Onto (surjective)</b>: every element of codomain has a pre-image, i.e. range = codomain.</li><li><b>Bijective</b>: one-one and onto — only bijections are invertible.</li><li>If $f:A\\to B$ with $n(A)=m$, $n(B)=n$: number of one-one functions $=\\ ^nP_m$ (needs $m\\le n$); number of functions $=n^m$.</li></ul><table><tr><th>Type</th><th>Test</th></tr><tr><td>One-one</td><td>Horizontal line cuts graph at most once</td></tr><tr><td>Onto</td><td>Every horizontal line (within codomain) cuts graph at least once</td></tr></table><h3>Composition of functions</h3><ul><li>$(gof)(x)=g(f(x))$. Composition is associative but generally not commutative.</li><li>If $f,g$ are both one-one (onto), $gof$ is one-one (onto).</li></ul><h3>Invertible functions</h3><ul><li>$f$ is invertible $\\iff$ $f$ is bijective. Then $f^{-1}of=I_A$ and $fof^{-1}=I_B$.</li><li>If $f:A\\to B,\\ g:B\\to C$ are invertible, then $(gof)^{-1}=f^{-1}og^{-1}$.</li></ul><h3>Binary operations</h3><ul><li>A binary operation $*$ on set $A$ is a function $*:A\\times A\\to A$, i.e. $A$ is <b>closed</b> under $*$.</li><li><b>Commutative</b>: $a*b=b*a$. <b>Associative</b>: $(a*b)*c=a*(b*c)$.</li><li><b>Identity element</b> $e$: $a*e=e*a=a$ (unique if it exists).</li><li><b>Inverse</b> of $a$: element $b$ with $a*b=b*a=e$.</li><li>Usual $+,\\times$ on $\\mathbb{R}$ are commutative & associative; identity $0$ and $1$ respectively. Subtraction and division are neither commutative nor associative.</li></ul><h3>Exam tip</h3><p>KCET usually asks 2 questions from this chapter — one on identifying reflexive/symmetric/transitive or counting equivalence relations, and one on checking one-one/onto or evaluating a binary operation's identity/inverse. Learn to test properties on small finite sets quickly by writing out ordered pairs.</p>",
+  "notes": "<h3>Relations</h3><ul><li>A relation $R$ on set $A$ is a subset of $A\\times A$.</li><li><b>Reflexive</b>: $(a,a)\\in R\\ \\forall a\\in A$. <b>Symmetric</b>: $(a,b)\\in R\\Rightarrow(b,a)\\in R$. <b>Transitive</b>: $(a,b),(b,c)\\in R\\Rightarrow(a,c)\\in R$.</li><li><b>Equivalence relation</b>: reflexive + symmetric + transitive. It partitions $A$ into disjoint <b>equivalence classes</b>.</li></ul><h3>Functions: one-one, onto</h3><ul><li><b>One-one (injective)</b>: distinct inputs give distinct outputs, i.e. $f(x_1)=f(x_2)\\Rightarrow x_1=x_2$.</li><li><b>Onto (surjective)</b>: every element of codomain has a pre-image, i.e. range = codomain.</li><li><b>Bijective</b>: one-one and onto. Only bijections are invertible.</li><li>If $f:A\\to B$ with $n(A)=m$, $n(B)=n$: number of one-one functions $=\\ ^nP_m$ (needs $m\\le n$); number of functions $=n^m$.</li></ul><table><tr><th>Type</th><th>Test</th></tr><tr><td>One-one</td><td>Horizontal line cuts graph at most once</td></tr><tr><td>Onto</td><td>Every horizontal line (within codomain) cuts graph at least once</td></tr></table><h3>Composition of functions</h3><ul><li>$(gof)(x)=g(f(x))$. Composition is associative but generally not commutative.</li><li>If $f,g$ are both one-one (onto), $gof$ is one-one (onto).</li></ul><h3>Invertible functions</h3><ul><li>$f$ is invertible $\\iff$ $f$ is bijective. Then $f^{-1}of=I_A$ and $fof^{-1}=I_B$.</li><li>If $f:A\\to B,\\ g:B\\to C$ are invertible, then $(gof)^{-1}=f^{-1}og^{-1}$.</li></ul><h3>Binary operations</h3><ul><li>A binary operation $*$ on set $A$ is a function $*:A\\times A\\to A$, i.e. $A$ is <b>closed</b> under $*$.</li><li><b>Commutative</b>: $a*b=b*a$. <b>Associative</b>: $(a*b)*c=a*(b*c)$.</li><li><b>Identity element</b> $e$: $a*e=e*a=a$ (unique if it exists).</li><li><b>Inverse</b> of $a$: element $b$ with $a*b=b*a=e$.</li><li>Usual $+,\\times$ on $\\mathbb{R}$ are commutative & associative; identity $0$ and $1$ respectively. Subtraction and division are neither commutative nor associative.</li></ul><h3>Exam tip</h3><p>KCET usually asks 2 questions from this chapter: one on identifying reflexive/symmetric/transitive or counting equivalence relations, and one on checking one-one/onto or evaluating a binary operation's identity/inverse. Learn to test properties on small finite sets quickly by writing out ordered pairs.</p>",
   "questions": [
     {
       "id": "mat-relations-and-functions-2-001",
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Since $1$ and $2$ must be in the same class, the partitions are $\\{1,2,3\\}$ (all together) or $\\{1,2\\},\\{3\\}$ — exactly 2 equivalence relations.",
+      "explanation": "Since $1$ and $2$ must be in the same class, the partitions are $\\{1,2,3\\}$ (all together) or $\\{1,2\\},\\{3\\}$: exactly 2 equivalence relations.",
       "trick": "Fixing $1\\sim2$ leaves only two possible partitions of the set."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "On a finite set, an onto function to itself is automatically one-one and hence bijective, so it IS invertible — making option C (which claims it need not be invertible) the false statement.",
+      "explanation": "On a finite set, an onto function to itself is automatically one-one and hence bijective, so it IS invertible, making option C (which claims it need not be invertible) the false statement.",
       "trick": "On a finite set: one-one $\\iff$ onto $\\iff$ bijective $\\iff$ invertible."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For any integers $a,b$, $a-b$ is always an integer, so every pair is related — this makes $R=\\mathbb{Z}\\times\\mathbb{Z}$, which is trivially reflexive, symmetric and transitive.",
+      "explanation": "For any integers $a,b$, $a-b$ is always an integer, so every pair is related. This makes $R=\\mathbb{Z}\\times\\mathbb{Z}$, which is trivially reflexive, symmetric and transitive.",
       "trick": "If every pair satisfies the condition, $R=A\\times A$, trivially an equivalence."
     },
     {
@@ -503,7 +503,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "The identity relation $\\{(a,a):a\\in A\\}$ trivially satisfies all three properties, so both A and R are true and R correctly explains A.",
-      "trick": "Identity relation $\\{(a,a)\\}$ trivially satisfies R, S, T — always equivalence."
+      "trick": "Identity relation $\\{(a,a)\\}$ trivially satisfies R, S, T: always equivalence."
     },
     {
       "id": "mat-relations-and-functions-2-037",
@@ -530,8 +530,8 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "On $\\left[-\\pi/2,\\pi/2\\right]$, $\\sin x$ is strictly increasing (one-one) and its range is exactly $[-1,1]$ (onto), so it is a bijection — this is the basis for defining $\\sin^{-1}x$.",
-      "trick": "$\\sin x$ on $[-\\pi/2,\\pi/2]$ is strictly increasing with range $[-1,1]$ — a bijection."
+      "explanation": "On $\\left[-\\pi/2,\\pi/2\\right]$, $\\sin x$ is strictly increasing (one-one) and its range is exactly $[-1,1]$ (onto), so it is a bijection. This is the basis for defining $\\sin^{-1}x$.",
+      "trick": "$\\sin x$ on $[-\\pi/2,\\pi/2]$ is strictly increasing with range $[-1,1]$, a bijection."
     },
     {
       "id": "mat-relations-and-functions-2-039",

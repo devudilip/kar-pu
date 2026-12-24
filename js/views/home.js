@@ -9,6 +9,10 @@ import { savedExam, timeLeft } from './exam.js';
 
 const FEEDBACK = 'https://forms.gle/YW9CKJa22dX5C2ph8';
 
+// Chapter name from a plan task title. Only the known endings are removed, because chapter names can contain ': '.
+// Plans saved on phones before December 2026 use a long dash (\u2014) in place of the colon.
+const planTaskName = (title) => title.replace(/(?: \u2014|:) (?:notes \+ practice \(part\)|finish practice|mistakes \+ flashcards)$/, '');
+
 export default async function home() {
   const syl = await syllabus();
   const st = store.get();
@@ -39,7 +43,7 @@ export default async function home() {
     ${isNew ? `<div class="card hero" style="text-align:center">
       <div class="kicker">Free for every Karnataka student</div>
       <h1 style="margin:6px 0">Practise for KCET free.</h1>
-      <p class="muted" style="margin:0 0 14px">No login. No fees. Works on any phone.</p>
+      <p class="muted" style="margin:0 0 14px">No login and no fees. Works on any phone.</p>
       ${streamControlHtml(true)}
       <a class="btn block" href="#/today?start=1" style="font-size:1.15rem;padding:16px 18px">Start 10 questions · 8 min</a>
       <div class="row" style="margin-top:10px;gap:8px"><a class="btn secondary" href="#/" data-scroll="subjects" style="flex:1">Choose a chapter</a><a class="btn secondary" href="#/pyq" style="flex:1">Solve a past paper</a></div>
@@ -64,8 +68,8 @@ export default async function home() {
 
     ${plan ? `    <div class="kicker" style="margin:14px 0 6px">Today's plan</div>
     <div class="steps">
-      <a class="step ${dailyDone ? 'done' : ''}" href="#/today"><span class="num">${dailyDone ? '✓' : '1'}</span><span><b>Daily 10</b><span class="muted">${dailyDone ? 'Done for today. Come back tomorrow to keep the streak.' : 'Ten quick questions. Takes 8 minutes. Keeps your streak alive.'}</span></span><span class="go">Go →</span></a>
-      ${chapterTask ? `<a class="step ${chapterTask.done ? 'done' : ''}" href="${linkOf(chapterTask)}"><span class="num">${chapterTask.done ? '✓' : '2'}</span><span><b>${esc(chapterTask.title.split(' — ')[0])}</b><span class="muted">${chapterTask.type === 'revise' ? 'Revise: mistakes + flashcards' : 'Read the notes, then practise the questions'} · ${fmtH(chapterTask.hours)}</span></span><span class="go">Open →</span></a>`
+      <a class="step ${dailyDone ? 'done' : ''}" href="#/today"><span class="num">${dailyDone ? '✓' : '1'}</span><span><b>Daily 10</b><span class="muted">${dailyDone ? 'Done for today. Come back tomorrow to keep the streak.' : 'Ten questions. Takes 8 minutes and keeps your streak.'}</span></span><span class="go">Go →</span></a>
+      ${chapterTask ? `<a class="step ${chapterTask.done ? 'done' : ''}" href="${linkOf(chapterTask)}"><span class="num">${chapterTask.done ? '✓' : '2'}</span><span><b>${esc(planTaskName(chapterTask.title))}</b><span class="muted">${chapterTask.type === 'revise' ? 'Revise: mistakes + flashcards' : 'Read the notes, then practise the questions'} · ${fmtH(chapterTask.hours)}</span></span><span class="go">Open →</span></a>`
                      : ''}
       ${mockTask ? `<a class="step ${mockTask.done ? 'done' : ''}" href="${linkOf(mockTask)}"><span class="num">${mockTask.done ? '✓' : '3'}</span><span><b>${esc(mockTask.title.split(' (')[0])}</b><span class="muted">Timed like the real exam · ${fmtH(mockTask.hours)}</span></span><span class="go">Start →</span></a>`
                   : (due ? `<a class="step" href="#/flashcards"><span class="num">3</span><span><b>Revise flashcards</b><span class="muted">${due} cards are due for review today.</span></span><span class="go">Revise →</span></a>` : '')}
@@ -102,7 +106,7 @@ export default async function home() {
   </div>`);
 
   bindSearchBox(node);
-  node.querySelector('#installNow')?.addEventListener('click', async () => { const p = window.__installPrompt; if (!p) return; p.prompt(); const { outcome } = await p.userChoice; if (outcome === 'accepted') { toast('Installed! Open it from your home screen.'); node.querySelector('#installBanner')?.remove(); } });
+  node.querySelector('#installNow')?.addEventListener('click', async () => { const p = window.__installPrompt; if (!p) return; p.prompt(); const { outcome } = await p.userChoice; if (outcome === 'accepted') { toast('Installed. Open it from your home screen.'); node.querySelector('#installBanner')?.remove(); } });
   node.querySelector('#installLater')?.addEventListener('click', () => { localStorage.setItem('kcet.installDismissed', String(Date.now())); node.querySelector('#installBanner')?.remove(); });
   window.addEventListener('kcet:installable', () => { const b = node.querySelector('#installBanner'); if (b) { b.querySelector('#installNow')?.classList.remove('hidden'); b.querySelector('.install-how')?.classList.add('hidden'); } }, { once: true });
   node.querySelectorAll('[data-scroll]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); node.querySelector('#' + a.dataset.scroll)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
@@ -112,7 +116,7 @@ export default async function home() {
     if (!date || new Date(date) <= new Date()) return alert('Please pick a future exam date');
     e.target.disabled = true; e.target.textContent = 'Building…';
     store.setPlan({ ...(await buildPlan(date, hours)), estimated: est });
-    toast('Your plan is ready!');
+    toast('Your plan is ready.');
     location.reload();
   });
   bindStreamControl(node, () => window.dispatchEvent(new HashChangeEvent('hashchange')));

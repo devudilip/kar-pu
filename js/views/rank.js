@@ -31,7 +31,7 @@ export default async function rank(_parts, query = {}) {
     ${eng ? `<div class="card">
       <h3 style="margin-top:0">Target a college</h3>
       <p class="muted">Approximate General Merit closing ranks for CSE from recent rounds. Other branches close at higher ranks. Verify on the KEA cutoff PDF.</p>
-      <table class="table"><thead><tr><th>College</th><th>CSE rank ≈</th><th>Needs</th></tr></thead><tbody id="colleges">${data.colleges.map((c) => `<tr><td>${esc(c.name)}</td><td>${c.cse.toLocaleString('en-IN')}</td><td class="need" data-r="${c.cse}">—</td></tr>`).join('')}</tbody></table>
+      <table class="table"><thead><tr><th>College</th><th>CSE rank ≈</th><th>Needs</th></tr></thead><tbody id="colleges">${data.colleges.map((c) => `<tr><td>${esc(c.name)}</td><td>${c.cse.toLocaleString('en-IN')}</td><td class="need" data-r="${c.cse}">-</td></tr>`).join('')}</tbody></table>
     </div>
     <p class="muted">${esc(data.note)}</p>` : `<div class="card"><h3 style="margin-top:0">Why there is no rank number here</h3><p class="muted" style="margin:0">We only have reliable closing ranks for engineering. For ${esc(L.low)}, this page gives your merit score, which is what KEA ranks you on. Compare it with last year's cut-offs in the KEA information bulletin, and check the bulletin for the exact rule for your course and category.</p></div>`}
   </div>`);

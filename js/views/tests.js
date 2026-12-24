@@ -48,14 +48,14 @@ export default async function tests([], query) {
         <button class="btn secondary" id="bmTest">Bookmarked (${st.bookmarks.length})</button>
       </div>
     </div>
-    <div class="card"><h2 style="margin-top:0">Speed training</h2><p class="muted">60-second forced-pace drills and two-pass (skip-and-return) practice with time per question.</p><a class="btn secondary" href="#/speed">Open speed training</a></div>
-    <div class="card"><h2 style="margin-top:0">Previous year papers</h2><p class="muted">Solve real KCET papers year by year, timed like the exam, with instant answer review.</p><a class="btn secondary" href="#/pyq">Open PYQ papers</a></div>
+    <div class="card"><h2 style="margin-top:0">Speed training</h2><p class="muted">60-second drills and two-pass practice (skip and come back), with the time you took on each question.</p><a class="btn secondary" href="#/speed">Open speed training</a></div>
+    <div class="card"><h2 style="margin-top:0">Previous year papers</h2><p class="muted">Solve real KCET papers year by year, timed like the exam, with the answer and explanation for every question.</p><a class="btn secondary" href="#/pyq">Open PYQ papers</a></div>
     ${history ? `<div class="card"><h2 style="margin-top:0">Recent results</h2><table class="table"><thead><tr><th>Test</th><th>Score</th><th>Time</th></tr></thead><tbody>${history}</tbody></table></div>` : ''}
   </div>`);
 
   node.querySelectorAll('[data-full]').forEach((b) => b.addEventListener('click', () => {
     const s = b.dataset.full;
-    launchExam({ title: `KCET Mock — ${SUBJECTS.find((x) => x.id === s).name}`, subjects: [s], puc: 0, count: KCET.questionsPerSubject, minutes: KCET.minutesPerSubject, weighted: true });
+    launchExam({ title: `KCET Mock: ${SUBJECTS.find((x) => x.id === s).name}`, subjects: [s], puc: 0, count: KCET.questionsPerSubject, minutes: KCET.minutesPerSubject, weighted: true });
   }));
   node.querySelector('#startCustom').addEventListener('click', () => {
     const subjects = [...node.querySelectorAll('input[name=sub]:checked')].map((x) => x.value);
@@ -64,11 +64,11 @@ export default async function tests([], query) {
   });
   node.querySelector('#wrongTest').addEventListener('click', () => {
     const ids = store.wrongQids(); if (!ids.length) return alert('No mistakes recorded yet. Practise some chapters first.');
-    launchExam({ title: 'Revision — my mistakes', ids, minutes: Math.max(5, Math.ceil(ids.length * 1.3)) });
+    launchExam({ title: 'Revision: my mistakes', ids, minutes: Math.max(5, Math.ceil(ids.length * 1.3)) });
   });
   node.querySelector('#bmTest').addEventListener('click', () => {
     const ids = store.get().bookmarks; if (!ids.length) return alert('No bookmarks yet. Save questions while practising.');
-    launchExam({ title: 'Revision — bookmarks', ids, minutes: Math.max(5, Math.ceil(ids.length * 1.3)) });
+    launchExam({ title: 'Revision: bookmarks', ids, minutes: Math.max(5, Math.ceil(ids.length * 1.3)) });
   });
   return node;
 }

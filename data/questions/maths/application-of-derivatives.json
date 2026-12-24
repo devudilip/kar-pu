@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Rate of change</h3><ul><li>If $y=f(x)$, $\\dfrac{dy}{dx}$ gives the instantaneous rate of change of $y$ w.r.t. $x$. For related quantities (e.g. radius and volume of a sphere), use chain rule: $\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\cdot\\dfrac{dr}{dt}$.</li></ul><h3>Increasing / decreasing functions</h3><ul><li>$f$ is <b>strictly increasing</b> on an interval if $f'(x)>0$ there; <b>strictly decreasing</b> if $f'(x)<0$.</li><li>To find intervals: find $f'(x)$, solve $f'(x)=0$ for critical points, then test the sign of $f'(x)$ in each sub-interval.</li></ul><h3>Tangents and normals</h3><table><tr><th>Line</th><th>Equation at $(x_1,y_1)$</th></tr><tr><td>Tangent</td><td>$y-y_1=f'(x_1)(x-x_1)$</td></tr><tr><td>Normal</td><td>$y-y_1=-\\dfrac{1}{f'(x_1)}(x-x_1)$</td></tr></table><ul><li>Tangent is horizontal where $f'(x_1)=0$; vertical (normal horizontal) where $f'(x_1)$ is undefined/infinite.</li></ul><h3>Approximations</h3><ul><li>$\\Delta y\\approx f'(x)\\Delta x$; so $f(x+\\Delta x)\\approx f(x)+f'(x)\\Delta x$. Used for approximate values like $\\sqrt{26}$, $(3.02)^2$, etc.</li></ul><h3>Maxima and minima</h3><ul><li><b>First derivative test</b>: at a critical point $c$ (where $f'(c)=0$), if $f'$ changes $+\\to-$, local max; $-\\to+$, local min; no sign change, neither.</li><li><b>Second derivative test</b>: if $f'(c)=0$ and $f''(c)<0$ then local max; $f''(c)>0$ then local min; $f''(c)=0$ then test fails (use first derivative test).</li><li><b>Absolute max/min</b> on $[a,b]$: compare $f$ at critical points and at endpoints $a,b$.</li><li>Standard optimisation: for fixed perimeter/area/volume constraints, express one variable in terms of the other, differentiate, and set derivative to zero.</li></ul><table><tr><th>Word</th><th>Meaning</th></tr><tr><td>Critical point</td><td>$f'(x)=0$ or $f'(x)$ undefined</td></tr><tr><td>Point of inflection</td><td>$f''(x)=0$ and sign of $f''$ changes</td></tr></table><h3>Exam tip</h3><p>KCET typically asks 3-4 questions here — one rate-of-change numerical, one increasing/decreasing interval, one tangent/normal equation, and one maxima/minima (often an optimisation word problem like maximum area/volume). Keep the sign chart method for $f'(x)$ ready; it is the fastest way to nail increasing/decreasing and extremum questions.</p>",
+  "notes": "<h3>Rate of change</h3><ul><li>If $y=f(x)$, $\\dfrac{dy}{dx}$ gives the instantaneous rate of change of $y$ w.r.t. $x$. For related quantities (e.g. radius and volume of a sphere), use chain rule: $\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\cdot\\dfrac{dr}{dt}$.</li></ul><h3>Increasing / decreasing functions</h3><ul><li>$f$ is <b>strictly increasing</b> on an interval if $f'(x)>0$ there; <b>strictly decreasing</b> if $f'(x)<0$.</li><li>To find intervals: find $f'(x)$, solve $f'(x)=0$ for critical points, then test the sign of $f'(x)$ in each sub-interval.</li></ul><h3>Tangents and normals</h3><table><tr><th>Line</th><th>Equation at $(x_1,y_1)$</th></tr><tr><td>Tangent</td><td>$y-y_1=f'(x_1)(x-x_1)$</td></tr><tr><td>Normal</td><td>$y-y_1=-\\dfrac{1}{f'(x_1)}(x-x_1)$</td></tr></table><ul><li>Tangent is horizontal where $f'(x_1)=0$; vertical (normal horizontal) where $f'(x_1)$ is undefined/infinite.</li></ul><h3>Approximations</h3><ul><li>$\\Delta y\\approx f'(x)\\Delta x$; so $f(x+\\Delta x)\\approx f(x)+f'(x)\\Delta x$. Used for approximate values like $\\sqrt{26}$, $(3.02)^2$, etc.</li></ul><h3>Maxima and minima</h3><ul><li><b>First derivative test</b>: at a critical point $c$ (where $f'(c)=0$), if $f'$ changes $+\\to-$, local max; $-\\to+$, local min; no sign change, neither.</li><li><b>Second derivative test</b>: if $f'(c)=0$ and $f''(c)<0$ then local max; $f''(c)>0$ then local min; $f''(c)=0$ then test fails (use first derivative test).</li><li><b>Absolute max/min</b> on $[a,b]$: compare $f$ at critical points and at endpoints $a,b$.</li><li>Standard optimisation: for fixed perimeter/area/volume constraints, express one variable in terms of the other, differentiate, and set derivative to zero.</li></ul><table><tr><th>Word</th><th>Meaning</th></tr><tr><td>Critical point</td><td>$f'(x)=0$ or $f'(x)$ undefined</td></tr><tr><td>Point of inflection</td><td>$f''(x)=0$ and sign of $f''$ changes</td></tr></table><h3>Exam tip</h3><p>KCET typically asks 3-4 questions here: one rate-of-change numerical, one increasing/decreasing interval, one tangent/normal equation, and one maxima/minima (often an optimisation word problem like maximum area/volume). Keep the sign chart method for $f'(x)$ ready; it is the fastest way to nail increasing/decreasing and extremum questions.</p>",
   "questions": [
     {
       "id": "mat-application-of-derivatives-001",
@@ -13,7 +13,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$A=\\pi r^2\\Rightarrow \\dfrac{dA}{dr}=2\\pi r=2\\pi(5)=10\\pi$.",
-      "trick": "$dA/dr=2\\pi r$ — just plug in $r$."
+      "trick": "$dA/dr=2\\pi r$. Just plug in $r$."
     },
     {
       "id": "mat-application-of-derivatives-002",
@@ -41,7 +41,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$f'(x)=2x-4>0\\Rightarrow x>2$.",
-      "trick": "$f'(x)>0$ gives the increasing interval — solve the linear inequality."
+      "trick": "$f'(x)>0$ gives the increasing interval. Solve the linear inequality."
     },
     {
       "id": "mat-application-of-derivatives-004",
@@ -111,7 +111,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$f(x)=\\sqrt x$, $x=25,\\Delta x=0.2$. $f'(x)=1/(2\\sqrt x)=1/10$. $\\Delta y\\approx0.1\\times0.2=0.02$. $\\sqrt{25.2}\\approx5+0.02=5.02$.",
-      "trick": "$\\Delta y\\approx f'(x)\\Delta x$ — pick the nearest perfect square/cube as the base point."
+      "trick": "$\\Delta y\\approx f'(x)\\Delta x$. Pick the nearest perfect square/cube as the base point."
     },
     {
       "id": "mat-application-of-derivatives-009",
@@ -125,7 +125,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$f'(x)=-2x+4=0\\Rightarrow x=2$; $f''(x)=-2<0$ (max). $f(2)=-4+8+1=5$.",
-      "trick": "Downward parabola: vertex is the max — set $f'(x)=0$, confirm $f''<0$."
+      "trick": "Downward parabola: vertex is the max. Set $f'(x)=0$, confirm $f''<0$."
     },
     {
       "id": "mat-application-of-derivatives-010",
@@ -152,8 +152,8 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For fixed perimeter, area $A=x(P/2-x)$ is maximised at $x=P/4$, giving equal sides — a square.",
-      "trick": "Fixed perimeter always maximizes rectangle area at equal sides — a square."
+      "explanation": "For fixed perimeter, area $A=x(P/2-x)$ is maximised at $x=P/4$, giving equal sides, a square.",
+      "trick": "Fixed perimeter always maximizes rectangle area at equal sides, a square."
     },
     {
       "id": "mat-application-of-derivatives-012",
@@ -265,7 +265,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$V=x^3\\Rightarrow dV=3x^2\\,dx=3(100)(0.1)=30\\,\\text{cm}^3$.",
-      "trick": "$dV=3x^2\\,dx$ for a cube — linear approximation of the volume change."
+      "trick": "$dV=3x^2\\,dx$ for a cube: linear approximation of the volume change."
     },
     {
       "id": "mat-application-of-derivatives-020",
@@ -293,7 +293,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$V=\\dfrac43\\pi r^3\\Rightarrow \\dfrac{dV}{dr}=4\\pi r^2$; at $r=3$: $4\\pi(9)=36\\pi$.",
-      "trick": "$dV/dr=4\\pi r^2$ — plug in $r$ directly."
+      "trick": "$dV/dr=4\\pi r^2$. Plug in $r$ directly."
     },
     {
       "id": "mat-application-of-derivatives-022",
@@ -433,7 +433,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$\\sin x+\\cos x=\\sqrt2\\sin\\left(x+\\dfrac{\\pi}{4}\\right)$, whose maximum value is $\\sqrt2$.",
-      "trick": "$a\\sin x+b\\cos x$ has max value $\\sqrt{a^2+b^2}$ — here $\\sqrt2$."
+      "trick": "$a\\sin x+b\\cos x$ has max value $\\sqrt{a^2+b^2}$, here $\\sqrt2$."
     },
     {
       "id": "mat-application-of-derivatives-032",
@@ -447,7 +447,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$A=s^2\\Rightarrow\\dfrac{dA}{dt}=2s\\dfrac{ds}{dt}=2(10)(3)=60\\,\\text{cm}^2/\\text{s}$.",
-      "trick": "$dA/dt=2s\\cdot ds/dt$ for a square — chain rule on $A=s^2$."
+      "trick": "$dA/dt=2s\\cdot ds/dt$ for a square: chain rule on $A=s^2$."
     },
     {
       "id": "mat-application-of-derivatives-033",
@@ -559,7 +559,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "$C=2\\pi r\\Rightarrow\\dfrac{dC}{dt}=2\\pi\\dfrac{dr}{dt}=2\\pi(0.7)=1.4\\pi\\,\\text{cm/s}$.",
-      "trick": "$dC/dt=2\\pi\\,dr/dt$ — direct proportionality, radius value not even needed."
+      "trick": "$dC/dt=2\\pi\\,dr/dt$: direct proportionality, radius value not even needed."
     },
     {
       "id": "mat-application-of-derivatives-041",

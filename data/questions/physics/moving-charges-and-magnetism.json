@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Force on Moving Charge & Current</h3><ul><li>Lorentz force: $\\vec{F} = q(\\vec{E}+\\vec{v}\\times\\vec{B})$; magnetic force alone $F = qvB\\sin\\theta$, direction by right-hand rule, does no work (always $\\perp v$).</li><li>Force on a current-carrying conductor: $F = BIl\\sin\\theta$; force per unit length between two long parallel wires carrying $I_1$, $I_2$ at separation $d$: $\\dfrac{F}{l} = \\dfrac{\\mu_0I_1I_2}{2\\pi d}$ — like currents attract, unlike repel. This defines the SI ampere.</li></ul><h3>Biot–Savart Law & Field due to Currents</h3><table><tr><th>Source</th><th>Field</th></tr><tr><td>Infinite straight wire</td><td>$B=\\dfrac{\\mu_0I}{2\\pi r}$</td></tr><tr><td>Centre of circular loop ($N$ turns, radius $R$)</td><td>$B=\\dfrac{\\mu_0NI}{2R}$</td></tr><tr><td>On axis of circular loop, distance $x$</td><td>$B=\\dfrac{\\mu_0NIR^2}{2(R^2+x^2)^{3/2}}$</td></tr><tr><td>Ideal solenoid (n = turns/length)</td><td>$B=\\mu_0nI$</td></tr><tr><td>Toroid</td><td>$B=\\mu_0nI$ (n = turns per unit circumference)</td></tr></table><ul><li>Ampere's circuital law: $\\oint\\vec{B}\\cdot d\\vec{l} = \\mu_0I_{enc}$.</li></ul><h3>Circular Motion & Cyclotron</h3><ul><li>Charge in a magnetic field alone moves in a circle: $r = \\dfrac{mv}{qB}$, period $T=\\dfrac{2\\pi m}{qB}$ (independent of speed) — basis of the cyclotron. Cyclotron frequency $f=\\dfrac{qB}{2\\pi m}$.</li><li>Velocity selector: undeflected when $qE = qvB \\Rightarrow v = E/B$.</li></ul><h3>Torque on a Current Loop & Moving Coil Galvanometer</h3><ul><li>Magnetic moment of a loop: $m = NIA$; torque in field $\\vec{\\tau} = \\vec{m}\\times\\vec{B}$, magnitude $\\tau = NIAB\\sin\\theta$.</li><li>Galvanometer: current sensitivity $= NAB/k$ ($k$= torsional constant); converted to ammeter by a low shunt resistance in parallel, to voltmeter by a high resistance in series.</li><li>Shunt for ammeter of range $n$ times $I_g$: $S = \\dfrac{I_gG}{(n-1)I_g} = \\dfrac{G}{n-1}$. Series resistance for voltmeter: $R = \\dfrac{V}{I_g}-G$.</li></ul><h3>Exam tip</h3><p>One of the highest-weightage chapters (3–4 KCET questions): expect a force-between-wires or force-on-conductor numerical, a Biot–Savart/solenoid field calculation, and a galvanometer-to-ammeter/voltmeter conversion problem. Get comfortable with the right-hand rule for direction-based questions.</p>",
+  "notes": "<h3>Force on Moving Charge & Current</h3><ul><li>Lorentz force: $\\vec{F} = q(\\vec{E}+\\vec{v}\\times\\vec{B})$; magnetic force alone $F = qvB\\sin\\theta$, direction by right-hand rule, does no work (always $\\perp v$).</li><li>Force on a current-carrying conductor: $F = BIl\\sin\\theta$; force per unit length between two long parallel wires carrying $I_1$, $I_2$ at separation $d$: $\\dfrac{F}{l} = \\dfrac{\\mu_0I_1I_2}{2\\pi d}$. Like currents attract, unlike repel. This defines the SI ampere.</li></ul><h3>Biot–Savart Law & Field due to Currents</h3><table><tr><th>Source</th><th>Field</th></tr><tr><td>Infinite straight wire</td><td>$B=\\dfrac{\\mu_0I}{2\\pi r}$</td></tr><tr><td>Centre of circular loop ($N$ turns, radius $R$)</td><td>$B=\\dfrac{\\mu_0NI}{2R}$</td></tr><tr><td>On axis of circular loop, distance $x$</td><td>$B=\\dfrac{\\mu_0NIR^2}{2(R^2+x^2)^{3/2}}$</td></tr><tr><td>Ideal solenoid (n = turns/length)</td><td>$B=\\mu_0nI$</td></tr><tr><td>Toroid</td><td>$B=\\mu_0nI$ (n = turns per unit circumference)</td></tr></table><ul><li>Ampere's circuital law: $\\oint\\vec{B}\\cdot d\\vec{l} = \\mu_0I_{enc}$.</li></ul><h3>Circular Motion & Cyclotron</h3><ul><li>Charge in a magnetic field alone moves in a circle: $r = \\dfrac{mv}{qB}$, period $T=\\dfrac{2\\pi m}{qB}$ (independent of speed), basis of the cyclotron. Cyclotron frequency $f=\\dfrac{qB}{2\\pi m}$.</li><li>Velocity selector: undeflected when $qE = qvB \\Rightarrow v = E/B$.</li></ul><h3>Torque on a Current Loop & Moving Coil Galvanometer</h3><ul><li>Magnetic moment of a loop: $m = NIA$; torque in field $\\vec{\\tau} = \\vec{m}\\times\\vec{B}$, magnitude $\\tau = NIAB\\sin\\theta$.</li><li>Galvanometer: current sensitivity $= NAB/k$ ($k$= torsional constant); converted to ammeter by a low shunt resistance in parallel, to voltmeter by a high resistance in series.</li><li>Shunt for ammeter of range $n$ times $I_g$: $S = \\dfrac{I_gG}{(n-1)I_g} = \\dfrac{G}{n-1}$. Series resistance for voltmeter: $R = \\dfrac{V}{I_g}-G$.</li></ul><h3>Exam tip</h3><p>One of the highest-weightage chapters (3–4 KCET questions): expect a force-between-wires or force-on-conductor numerical, a Biot–Savart/solenoid field calculation, and a galvanometer-to-ammeter/voltmeter conversion problem. Get comfortable with the right-hand rule for direction-based questions.</p>",
   "questions": [
     {
       "id": "phy-moving-charges-and-magnetism-001",
@@ -13,7 +13,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$qvB = \\dfrac{mv^2}{r} \\Rightarrow r = \\dfrac{mv}{qB}$.",
-      "trick": "$qvB=mv^2/r$ gives $r=mv/qB$ — memorise this one formula cold."
+      "trick": "$qvB=mv^2/r$ gives $r=mv/qB$. Memorise this one formula cold."
     },
     {
       "id": "phy-moving-charges-and-magnetism-002",
@@ -27,7 +27,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$T = 2\\pi m/(qB)$ has no $v$ or $r$ dependence, which is why a fixed-frequency oscillator can accelerate the particle throughout.",
-      "trick": "Cyclotron period $T=2\\pi m/qB$ has no $v$ — always independent of speed."
+      "trick": "Cyclotron period $T=2\\pi m/qB$ has no $v$: always independent of speed."
     },
     {
       "id": "phy-moving-charges-and-magnetism-003",
@@ -55,7 +55,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "$F = BIl = 0.2\\times4\\times0.5 = 0.4$ N.",
-      "trick": "$F=BIl$ — perpendicular case, no $\\sin\\theta$ factor needed."
+      "trick": "$F=BIl$: perpendicular case, no $\\sin\\theta$ factor needed."
     },
     {
       "id": "phy-moving-charges-and-magnetism-005",
@@ -69,7 +69,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$B = \\mu_0NI/(2R) = (4\\pi\\times10^{-7}\\times20\\times5)/(2\\times0.1) = (1.2566\\times10^{-4})/0.2 = 6.28\\times10^{-4}$ T.",
-      "trick": "$B=\\mu_0NI/2R$ at coil centre — multiply by turns, don't forget."
+      "trick": "$B=\\mu_0NI/2R$ at coil centre. Multiply by turns, don't forget."
     },
     {
       "id": "phy-moving-charges-and-magnetism-006",
@@ -125,7 +125,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "$S = \\dfrac{I_gG}{I-I_g} = \\dfrac{10^{-3}\\times100}{1-10^{-3}} \\approx \\dfrac{0.1}{1} = 0.1\\,\\Omega$.",
-      "trick": "Shunt $S=I_gG/(I-I_g)$ — always much smaller than $G$ for ammeter conversion."
+      "trick": "Shunt $S=I_gG/(I-I_g)$, always much smaller than $G$ for ammeter conversion."
     },
     {
       "id": "phy-moving-charges-and-magnetism-010",
@@ -139,7 +139,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$R = V/I_g - G = 10/(2\\times10^{-3}) - 50 = 5000-50 = 4950\\,\\Omega$.",
-      "trick": "Series resistance $R=V/I_g-G$ — always much bigger than $G$ for voltmeter conversion."
+      "trick": "Series resistance $R=V/I_g-G$, always much bigger than $G$ for voltmeter conversion."
     },
     {
       "id": "phy-moving-charges-and-magnetism-011",
@@ -181,7 +181,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$B = \\mu_0NI/(2\\pi r) = (4\\pi\\times10^{-7}\\times1000\\times2)/(2\\pi\\times0.2) = (8\\pi\\times10^{-4})/(0.4\\pi) = 2\\times10^{-3}$ T.",
-      "trick": "Toroid: $B=\\mu_0NI/2\\pi r$ — same form as straight wire but with total turns $N$."
+      "trick": "Toroid: $B=\\mu_0NI/2\\pi r$, same form as straight wire but with total turns $N$."
     },
     {
       "id": "phy-moving-charges-and-magnetism-014",
@@ -195,7 +195,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$B = \\mu_0NIR^2/[2(R^2+x^2)^{3/2}]$; for $x\\gg R$, this reduces to $B \\propto R^2/x^3$, i.e. $1/x^3$, similar to a magnetic dipole field.",
-      "trick": "Far axial field of a loop falls as $1/x^3$ — dipole-like, remember the cube."
+      "trick": "Far axial field of a loop falls as $1/x^3$. Dipole-like, remember the cube."
     },
     {
       "id": "phy-moving-charges-and-magnetism-015",
@@ -251,7 +251,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "The SI unit of $B$ is the tesla (T), equal to Wb/m$^2$; gauss is a CGS unit ($1\\,\\text{T}=10^4$ G).",
-      "trick": "SI unit of $B$ is tesla; gauss is CGS ($1\\,T=10^4\\,G$) — don't confuse."
+      "trick": "SI unit of $B$ is tesla; gauss is CGS ($1\\,T=10^4\\,G$). Don't confuse."
     },
     {
       "id": "phy-moving-charges-and-magnetism-019",
@@ -307,7 +307,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "The Biot-Savart law gives $dB\\propto\\dfrac{Idl\\sin\\theta}{r^2}$, forming the basis for calculating fields due to current distributions.",
-      "trick": "Biot-Savart: $dB\\propto Idl\\sin\\theta/r^2$ — same $\\sin\\theta$ pattern as force law."
+      "trick": "Biot-Savart: $dB\\propto Idl\\sin\\theta/r^2$, same $\\sin\\theta$ pattern as force law."
     },
     {
       "id": "phy-moving-charges-and-magnetism-023",
@@ -335,7 +335,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$r=mv/(qB)$; with the same $v$, $B$, and charge magnitude, $r\\propto m$, so the much heavier proton follows a much larger radius.",
-      "trick": "$r\\propto m$ (same $v,B,q$) — heavier particle always curves in a bigger circle."
+      "trick": "$r\\propto m$ (same $v,B,q$): heavier particle always curves in a bigger circle."
     },
     {
       "id": "phy-moving-charges-and-magnetism-025",
@@ -461,7 +461,7 @@
       "answer": 3,
       "difficulty": "hard",
       "explanation": "$B=\\dfrac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}$; at $x=R$, $B=\\dfrac{\\mu_0IR^2}{2(2R^2)^{3/2}}=\\dfrac{\\mu_0I}{2\\times2^{3/2}R}=\\dfrac{B_0}{2^{3/2}}\\approx0.354B_0$, since $B_0=\\mu_0I/2R$.",
-      "trick": "At $x=R$ on axis, field drops to $B_0/2^{3/2}\\approx0.354B_0$ — a value worth remembering."
+      "trick": "At $x=R$ on axis, field drops to $B_0/2^{3/2}\\approx0.354B_0$, a value worth remembering."
     },
     {
       "id": "phy-moving-charges-and-magnetism-034",
@@ -475,7 +475,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "Magnetic flux is measured in weber (Wb); tesla (Wb/m$^2$) is the unit of magnetic field.",
-      "trick": "Magnetic flux unit is weber; tesla is flux PER AREA — don't swap them."
+      "trick": "Magnetic flux unit is weber; tesla is flux PER AREA. Don't swap them."
     },
     {
       "id": "phy-moving-charges-and-magnetism-035",
@@ -489,7 +489,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "The winding confines the field entirely within the toroid's core; an Amperian loop drawn outside encloses zero net current, so $B=0$ outside an ideal toroid.",
-      "trick": "Ideal toroid: all field is confined inside the core — zero outside, always."
+      "trick": "Ideal toroid: all field is confined inside the core, zero outside, always."
     },
     {
       "id": "phy-moving-charges-and-magnetism-036",
@@ -503,7 +503,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "Using $F/l=\\mu_0I_1I_2/(2\\pi d)$ with $I_1=I_2=1$ A and $d=1$ m gives $F/l=2\\times10^{-7}$ N/m, which defines the ampere.",
-      "trick": "Ampere's definition: $2\\times10^{-7}$ N/m per amp-pair at 1 m — the defining number."
+      "trick": "Ampere's definition: $2\\times10^{-7}$ N/m per amp-pair at 1 m, the defining number."
     },
     {
       "id": "phy-moving-charges-and-magnetism-037",

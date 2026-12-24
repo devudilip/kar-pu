@@ -26,7 +26,7 @@ Fix anything the validator flags, then commit and push:
 git add data/... && git commit -m "Fix answer on <id or paper Q>" && git push
 ```
 
-This is a data-only change — see "Releasing" below for why no `sw.js` bump is needed.
+This is a data-only change. See "Releasing" below for why no `sw.js` bump is needed.
 
 ## 2. Releasing
 
@@ -35,7 +35,7 @@ This is a data-only change — see "Releasing" below for why no `sw.js` bump is 
   worker re-fetches every shell file with `?v=VERSION` to bypass Cloudflare's edge cache, and
   already-installed apps detect the new service worker and reload themselves automatically
   (see `js/app.js`'s update-check / `sw.js`'s `message` listener for `SKIP_WAITING`).
-- **Data-only changes** (anything under `data/`) need **no** version bump — the service worker
+- **Data-only changes** (anything under `data/`) need **no** version bump: the service worker
   fetches `/data/*` network-first, so users get the new JSON within Cloudflare's cache TTL (about
   5 minutes) without reinstalling anything.
 - **Check the live version:**
@@ -57,7 +57,7 @@ curl -s "https://pu.sirigannada.in/sw.js?b=$RANDOM" | grep -o "kcet-v[0-9]*"
 2. Transcribe question by question into `data/pyq/<year>-<subject>.json` (or build a CSV and run
    `node tools/csv2json.mjs paper.csv --pyq "KCET <year> <Subject>" --subject <subject> > data/pyq/<year>-<subject>.json`).
    Tag each question's `chapter` with the syllabus chapter title, and use the **official KEA key
-   for that paper's version code** — not a coaching site's key. Mark disputed questions with
+   for that paper's version code**, not a coaching site's key. Mark disputed questions with
    `disputed: true`.
 3. Fix common KaTeX mistakes mechanically:
    ```bash
@@ -83,7 +83,7 @@ curl -s "https://pu.sirigannada.in/sw.js?b=$RANDOM" | grep -o "kcet-v[0-9]*"
 Edit `data/questions/<subject>/<slug>.json`. Each question needs `id`, `q`, `options` (4, non-empty),
 `answer` (0-3), `explanation`, and ideally a one-line exam `trick`. Rules:
 
-- `id` is `<phy|che|mat>-<slug>-<nnn>` — the app derives per-chapter progress from this prefix.
+- `id` is `<phy|che|mat>-<slug>-<nnn>`. The app derives per-chapter progress from this prefix.
 - **Never renumber existing ids.** Append new questions at the end and continue the `nnn` sequence.
 - Maths in `$...$` (KaTeX); backslashes doubled inside JSON strings (`\\frac`).
 - Vary which option (A/B/C/D) is correct; don't write "see previous question".
@@ -101,7 +101,7 @@ node tools/validate.mjs
 
 1. Read the feedback form: https://forms.gle/YW9CKJa22dX5C2ph8
 2. For each report, fix the question/paper (see sections 1, 3, 4 above).
-3. Run the relevant validator(s) — `node tools/validate.mjs` and/or `node tools/validate-pyq.mjs`.
+3. Run the relevant validator(s): `node tools/validate.mjs` and/or `node tools/validate-pyq.mjs`.
 4. Commit, push, and release (bump `sw.js` `VERSION` only if you touched an app-shell file).
 5. Glance at Google Analytics (GA4 property for pu.sirigannada.in; measurement id in `js/analytics.js`)
    for users, countries and which in-app pages are used. It loads only on the live host and sends the
@@ -113,14 +113,14 @@ node tools/validate.mjs
 
 - **Student says the app looks old / a fix isn't showing.** Data-only fixes reach everyone within
   ~5 minutes automatically (network-first fetch). For shell changes, tell them to just reopen the
-  app — the service worker checks for updates and reloads itself once the new version is cached.
+  app. The service worker checks for updates and reloads itself once the new version is cached.
 - **iOS Safari: "Response served by service worker has redirections."** Caused by caching a
   response that was itself a redirect. `sw.js` already guards every cache write with
-  `!res.redirected` (see the `cacheable()` helper and the install handler) — if this recurs after
+  `!res.redirected` (see the `cacheable()` helper and the install handler). If this recurs after
   editing `sw.js`, check that guard wasn't removed on a new fetch path.
 - **KaTeX not rendering / garbled formula.** Common causes: `\,^` or `\,_` needing a `{}` before
   the superscript/subscript, or double-escaped backslashes from a copy-paste. Run
-  `node tools/fix-katex.mjs [file]` — it fixes these mechanically for `data/pyq/*` — then re-check
+  `node tools/fix-katex.mjs [file]` (it fixes these mechanically for `data/pyq/*`), then re-check
   by eye. For `data/questions/*`, apply the same fix by hand (the script only targets `data/pyq/`).
 - **Run the app locally:**
   ```bash

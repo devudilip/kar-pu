@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>AC Basics</h3><ul><li>$v = v_0\\sin\\omega t$, $i = i_0\\sin(\\omega t-\\phi)$. RMS value: $v_{rms}=v_0/\\sqrt2$, $i_{rms}=i_0/\\sqrt2$ (for sinusoidal ac); average over a full cycle is zero, average of $\\sin^2$ over a cycle is $1/2$.</li><li>AC voltmeters/ammeters read rms values. Power: $P_{avg} = v_{rms}i_{rms}\\cos\\phi$ ($\\cos\\phi$ = power factor).</li></ul><h3>Circuit Elements</h3><table><tr><th>Element</th><th>Reactance</th><th>Current vs voltage</th><th>Power factor</th></tr><tr><td>Resistor $R$</td><td>$R$</td><td>in phase</td><td>1</td></tr><tr><td>Inductor $L$</td><td>$X_L=\\omega L$</td><td>current lags by $90^\\circ$</td><td>0</td></tr><tr><td>Capacitor $C$</td><td>$X_C=1/\\omega C$</td><td>current leads by $90^\\circ$</td><td>0</td></tr></table><h3>Series LCR Circuit</h3><ul><li>Impedance $Z=\\sqrt{R^2+(X_L-X_C)^2}$; $\\tan\\phi = \\dfrac{X_L-X_C}{R}$.</li><li>Resonance: $X_L=X_C \\Rightarrow \\omega_0 = \\dfrac{1}{\\sqrt{LC}}$; at resonance $Z=R$ (minimum), current is maximum, circuit behaves purely resistive, power factor $=1$.</li><li>Sharpness of resonance measured by Q-factor: $Q = \\dfrac{\\omega_0L}{R} = \\dfrac1R\\sqrt{\\dfrac{L}{C}} = \\dfrac{\\omega_0}{\\text{bandwidth}}$.</li><li>Power dissipated only in $R$: $P = i_{rms}^2R = v_{rms}i_{rms}\\cos\\phi$. Purely inductive/capacitive circuits: average power over a cycle is zero — called wattless current.</li></ul><h3>Transformer</h3><ul><li>$\\dfrac{V_s}{V_p} = \\dfrac{N_s}{N_p} = \\dfrac{I_p}{I_s}$ (ideal, no losses). Step-up: $N_s>N_p$, increases voltage decreases current. Step-down: opposite.</li><li>Losses: copper loss ($I^2R$ in windings, reduced by thick wire), eddy current loss (reduced by lamination), hysteresis loss (reduced by soft iron core), flux leakage.</li><li>Long-distance transmission uses high voltage, low current (via step-up transformers) to minimise $I^2R$ line losses.</li></ul><h3>LC Oscillations</h3><ul><li>Charged capacitor connected to inductor: energy oscillates between electric ($\\dfrac{Q^2}{2C}$) and magnetic ($\\dfrac12LI^2$) forms, analogous to SHM; angular frequency $\\omega=1/\\sqrt{LC}$, undamped only in the ideal (resistance-free) case.</li></ul><h3>Exam tip</h3><p>KCET typically asks 2–3 questions: an rms/peak-value or power-factor numerical, a resonance frequency ($\\omega_0=1/\\sqrt{LC}$) calculation, and a transformer turns-ratio problem. Remember pure L or C draws current but consumes zero average power (wattless).</p>",
+  "notes": "<h3>AC Basics</h3><ul><li>$v = v_0\\sin\\omega t$, $i = i_0\\sin(\\omega t-\\phi)$. RMS value: $v_{rms}=v_0/\\sqrt2$, $i_{rms}=i_0/\\sqrt2$ (for sinusoidal ac); average over a full cycle is zero, average of $\\sin^2$ over a cycle is $1/2$.</li><li>AC voltmeters/ammeters read rms values. Power: $P_{avg} = v_{rms}i_{rms}\\cos\\phi$ ($\\cos\\phi$ = power factor).</li></ul><h3>Circuit Elements</h3><table><tr><th>Element</th><th>Reactance</th><th>Current vs voltage</th><th>Power factor</th></tr><tr><td>Resistor $R$</td><td>$R$</td><td>in phase</td><td>1</td></tr><tr><td>Inductor $L$</td><td>$X_L=\\omega L$</td><td>current lags by $90^\\circ$</td><td>0</td></tr><tr><td>Capacitor $C$</td><td>$X_C=1/\\omega C$</td><td>current leads by $90^\\circ$</td><td>0</td></tr></table><h3>Series LCR Circuit</h3><ul><li>Impedance $Z=\\sqrt{R^2+(X_L-X_C)^2}$; $\\tan\\phi = \\dfrac{X_L-X_C}{R}$.</li><li>Resonance: $X_L=X_C \\Rightarrow \\omega_0 = \\dfrac{1}{\\sqrt{LC}}$; at resonance $Z=R$ (minimum), current is maximum, circuit behaves purely resistive, power factor $=1$.</li><li>Sharpness of resonance measured by Q-factor: $Q = \\dfrac{\\omega_0L}{R} = \\dfrac1R\\sqrt{\\dfrac{L}{C}} = \\dfrac{\\omega_0}{\\text{bandwidth}}$.</li><li>Power dissipated only in $R$: $P = i_{rms}^2R = v_{rms}i_{rms}\\cos\\phi$. Purely inductive/capacitive circuits: average power over a cycle is zero, called wattless current.</li></ul><h3>Transformer</h3><ul><li>$\\dfrac{V_s}{V_p} = \\dfrac{N_s}{N_p} = \\dfrac{I_p}{I_s}$ (ideal, no losses). Step-up: $N_s>N_p$, increases voltage decreases current. Step-down: opposite.</li><li>Losses: copper loss ($I^2R$ in windings, reduced by thick wire), eddy current loss (reduced by lamination), hysteresis loss (reduced by soft iron core), flux leakage.</li><li>Long-distance transmission uses high voltage, low current (via step-up transformers) to minimise $I^2R$ line losses.</li></ul><h3>LC Oscillations</h3><ul><li>Charged capacitor connected to inductor: energy oscillates between electric ($\\dfrac{Q^2}{2C}$) and magnetic ($\\dfrac12LI^2$) forms, analogous to SHM; angular frequency $\\omega=1/\\sqrt{LC}$, undamped only in the ideal (resistance-free) case.</li></ul><h3>Exam tip</h3><p>KCET typically asks 2–3 questions: an rms/peak-value or power-factor numerical, a resonance frequency ($\\omega_0=1/\\sqrt{LC}$) calculation, and a transformer turns-ratio problem. Remember pure L or C draws current but consumes zero average power (wattless).</p>",
   "questions": [
     {
       "id": "phy-alternating-current-001",
@@ -13,7 +13,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "$i_{rms} = i_0/\\sqrt2 = 10/1.414 = 7.07$ A.",
-      "trick": "$i_{rms}=i_0/\\sqrt2\\approx0.707\\,i_0$ — memorise the 0.707 factor directly."
+      "trick": "$i_{rms}=i_0/\\sqrt2\\approx0.707\\,i_0$. Memorise the 0.707 factor directly."
     },
     {
       "id": "phy-alternating-current-002",
@@ -41,7 +41,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "For an inductor, $V=L\\,di/dt$ makes the current lag the voltage by $90^\\circ$ ('ELI').",
-      "trick": "Remember 'ELI': in an inductor, EMF leads current — current LAGS by 90°."
+      "trick": "Remember 'ELI': in an inductor, EMF leads current. Current LAGS by 90°."
     },
     {
       "id": "phy-alternating-current-004",
@@ -69,7 +69,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$X_L = \\omega L = 2\\pi fL = 2\\pi\\times50\\times0.5 = 157\\,\\Omega$.",
-      "trick": "$X_L=2\\pi fL$ — plug in directly, don't forget the $2\\pi$."
+      "trick": "$X_L=2\\pi fL$. Plug in directly, don't forget the $2\\pi$."
     },
     {
       "id": "phy-alternating-current-006",
@@ -83,7 +83,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$X_C = 1/(2\\pi fC) = 1/(2\\pi\\times50\\times10\\times10^{-6}) = 1/(3.14\\times10^{-3}) \\approx 318\\,\\Omega$.",
-      "trick": "$X_C=1/(2\\pi fC)$ — reciprocal relation, larger $C$ means smaller $X_C$."
+      "trick": "$X_C=1/(2\\pi fC)$: reciprocal relation, larger $C$ means smaller $X_C$."
     },
     {
       "id": "phy-alternating-current-007",
@@ -97,7 +97,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$Z=\\sqrt{R^2+(X_L-X_C)^2}=\\sqrt{30^2+40^2}=\\sqrt{900+1600}=\\sqrt{2500}=50\\,\\Omega$.",
-      "trick": "$Z=\\sqrt{R^2+(X_L-X_C)^2}$ — subtract reactances first, then Pythagoras."
+      "trick": "$Z=\\sqrt{R^2+(X_L-X_C)^2}$. Subtract reactances first, then Pythagoras."
     },
     {
       "id": "phy-alternating-current-008",
@@ -111,7 +111,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "At resonance $X_L=X_C$, so $Z=R$ (minimum possible value), the circuit is purely resistive and current is maximum.",
-      "trick": "Resonance: $Z=R$ minimum, current maximum, purely resistive — the three facts to recall."
+      "trick": "Resonance: $Z=R$ minimum, current maximum, purely resistive. The three facts to recall."
     },
     {
       "id": "phy-alternating-current-009",
@@ -125,7 +125,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$f_0 = \\dfrac{1}{2\\pi\\sqrt{LC}} = \\dfrac{1}{2\\pi\\sqrt{1\\times10^{-6}}} = \\dfrac{1}{2\\pi\\times10^{-3}} \\approx 159$ Hz.",
-      "trick": "$f_0=1/(2\\pi\\sqrt{LC})$ — same shape as $\\omega_0$, just divide by $2\\pi$."
+      "trick": "$f_0=1/(2\\pi\\sqrt{LC})$. Same shape as $\\omega_0$, just divide by $2\\pi$."
     },
     {
       "id": "phy-alternating-current-010",
@@ -139,7 +139,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$N_s/N_p = V_s/V_p \\Rightarrow N_s = 1000\\times(22/220) = 100$.",
-      "trick": "$N_s/N_p=V_s/V_p$ — turns ratio equals voltage ratio directly."
+      "trick": "$N_s/N_p=V_s/V_p$: turns ratio equals voltage ratio directly."
     },
     {
       "id": "phy-alternating-current-011",
@@ -153,7 +153,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "For an ideal transformer, input power = output power: $V_pI_p = V_sI_s \\Rightarrow I_s = 100\\times10/1000 = 1$ A.",
-      "trick": "Ideal transformer: $V_pI_p=V_sI_s$ — power conserved, so current ratio is inverse of voltage ratio."
+      "trick": "Ideal transformer: $V_pI_p=V_sI_s$. Power conserved, so current ratio is inverse of voltage ratio."
     },
     {
       "id": "phy-alternating-current-012",
@@ -181,7 +181,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "At resonance the circuit is purely resistive ($\\phi=0$), so $\\cos\\phi = 1$.",
-      "trick": "At resonance power factor is always exactly 1 — purely resistive behaviour."
+      "trick": "At resonance power factor is always exactly 1: purely resistive behaviour."
     },
     {
       "id": "phy-alternating-current-014",
@@ -209,7 +209,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "An ideal inductor (choke) has power factor $\\approx 0$, so it limits ac current via reactance while dissipating almost no power, unlike a resistor which wastes energy as heat.",
-      "trick": "Choke coil: reactance limits current with near-zero power loss — that's the whole advantage over a resistor."
+      "trick": "Choke coil: reactance limits current with near-zero power loss. That's the whole advantage over a resistor."
     },
     {
       "id": "phy-alternating-current-016",
@@ -237,7 +237,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$Q = \\omega_0L/R = \\dfrac1R\\sqrt{L/C}$; a higher $Q$ means a sharper resonance curve.",
-      "trick": "$Q=\\frac1R\\sqrt{L/C}$ — higher $Q$ means sharper resonance peak."
+      "trick": "$Q=\\frac1R\\sqrt{L/C}$. Higher $Q$ means sharper resonance peak."
     },
     {
       "id": "phy-alternating-current-018",
@@ -251,7 +251,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "$Z=\\sqrt{R^2+X_L^2}=\\sqrt{1600+900}=\\sqrt{2500}=50\\,\\Omega$; $I=V/Z=100/50=2$ A.",
-      "trick": "RL circuit (no C): $Z=\\sqrt{R^2+X_L^2}$ then $I=V/Z$ — standard two-step."
+      "trick": "RL circuit (no C): $Z=\\sqrt{R^2+X_L^2}$ then $I=V/Z$, standard two-step."
     },
     {
       "id": "phy-alternating-current-019",
@@ -265,7 +265,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$\\cos\\phi = R/Z = 40/50 = 0.8$.",
-      "trick": "Power factor $=R/Z$ always — the resistive fraction of total impedance."
+      "trick": "Power factor $=R/Z$ always: the resistive fraction of total impedance."
     },
     {
       "id": "phy-alternating-current-020",
@@ -279,7 +279,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "A transformer relies on a continuously changing flux linking the primary and secondary coils (mutual induction), which requires alternating current; it cannot step dc voltage and never creates extra power (ideal efficiency = 100%, real transformers have losses).",
-      "trick": "Transformer works ONLY on ac — needs continuously changing flux via mutual induction."
+      "trick": "Transformer works ONLY on ac: needs continuously changing flux via mutual induction."
     },
     {
       "id": "phy-alternating-current-021",
@@ -293,7 +293,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "Averaging $i_0\\sin\\omega t$ over a half cycle gives $i_{avg}=\\dfrac{2i_0}{\\pi}\\approx0.637i_0$, while the average over a full cycle is zero.",
-      "trick": "Half-cycle average of sine is $2i_0/\\pi\\approx0.637i_0$ — different from rms's 0.707."
+      "trick": "Half-cycle average of sine is $2i_0/\\pi\\approx0.637i_0$, different from rms's 0.707."
     },
     {
       "id": "phy-alternating-current-022",
@@ -321,7 +321,7 @@
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$\\cos\\phi=R/Z=30/50=0.6$; in a series RC circuit, the current leads the applied voltage.",
-      "trick": "In RC circuits, current always LEADS the voltage — opposite phase behaviour to RL."
+      "trick": "In RC circuits, current always LEADS the voltage, opposite phase behaviour to RL."
     },
     {
       "id": "phy-alternating-current-024",
@@ -349,7 +349,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "Unlike series resonance, a parallel LCR/LC circuit at resonance offers maximum impedance to the source, so the line current drawn is minimum, even though large circulating currents exist in the L and C branches.",
-      "trick": "Parallel LC (tank) at resonance: impedance is MAXIMUM, current MINIMUM — opposite of series."
+      "trick": "Parallel LC (tank) at resonance: impedance is MAXIMUM, current MINIMUM. Opposite of series."
     },
     {
       "id": "phy-alternating-current-026",
@@ -363,7 +363,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "$\\Delta\\omega = R/L = 10/0.5 = 20$ rad/s.",
-      "trick": "Bandwidth $\\Delta\\omega=R/L$ — simple ratio, no square roots involved."
+      "trick": "Bandwidth $\\Delta\\omega=R/L$: simple ratio, no square roots involved."
     },
     {
       "id": "phy-alternating-current-027",
@@ -377,7 +377,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$Q=\\omega_0/\\Delta\\omega=1000/20=50$; a larger $Q$ means a sharper resonance curve.",
-      "trick": "$Q=\\omega_0/\\Delta\\omega$ — resonant frequency divided by bandwidth, straightforward."
+      "trick": "$Q=\\omega_0/\\Delta\\omega$: resonant frequency divided by bandwidth, straightforward."
     },
     {
       "id": "phy-alternating-current-028",
@@ -391,7 +391,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "Form factor $=\\dfrac{i_{rms}}{i_{avg}}=\\dfrac{i_0/\\sqrt2}{2i_0/\\pi}=\\dfrac{\\pi}{2\\sqrt2}\\approx1.11$.",
-      "trick": "Form factor $=\\pi/(2\\sqrt2)\\approx1.11$ — a fixed number worth memorising for sine waves."
+      "trick": "Form factor $=\\pi/(2\\sqrt2)\\approx1.11$, a fixed number worth memorising for sine waves."
     },
     {
       "id": "phy-alternating-current-029",
@@ -405,7 +405,7 @@
       "answer": 0,
       "difficulty": "easy",
       "explanation": "Efficiency $=\\dfrac{\\text{output}}{\\text{input}}\\times100=\\dfrac{2000-100}{2000}\\times100=95\\%$.",
-      "trick": "Transformer efficiency $=(\\text{input}-\\text{loss})/\\text{input}\\times100$ — subtract loss from input first."
+      "trick": "Transformer efficiency $=(\\text{input}-\\text{loss})/\\text{input}\\times100$. Subtract loss from input first."
     },
     {
       "id": "phy-alternating-current-030",
@@ -433,7 +433,7 @@
       "answer": 2,
       "difficulty": "easy",
       "explanation": "$V_0=V_{rms}\\times\\sqrt2=220\\times1.414\\approx311$ V.",
-      "trick": "$V_0=V_{rms}\\times\\sqrt2$ — for 220 V mains this gives the classic 311 V peak."
+      "trick": "$V_0=V_{rms}\\times\\sqrt2$. For 220 V mains this gives the classic 311 V peak."
     },
     {
       "id": "phy-alternating-current-032",
@@ -461,7 +461,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$P_{avg}=V_{rms}I_{rms}\\cos\\phi=100\\times2\\times\\cos60^\\circ=100\\times2\\times0.5=100$ W.",
-      "trick": "$P_{avg}=V_{rms}I_{rms}\\cos\\phi$ — plug in the given phase angle's cosine directly."
+      "trick": "$P_{avg}=V_{rms}I_{rms}\\cos\\phi$. Plug in the given phase angle's cosine directly."
     },
     {
       "id": "phy-alternating-current-034",
@@ -475,7 +475,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "A material with a thin (narrow-area) hysteresis loop, like soft iron, dissipates little energy per magnetisation cycle, minimising hysteresis loss.",
-      "trick": "Narrow hysteresis loop (soft iron) minimises hysteresis loss — same idea as electromagnet cores."
+      "trick": "Narrow hysteresis loop (soft iron) minimises hysteresis loss, same idea as electromagnet cores."
     },
     {
       "id": "phy-alternating-current-035",
@@ -489,7 +489,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "$\\omega=\\dfrac{1}{\\sqrt{LC}}=\\dfrac{1}{\\sqrt{0.01\\times10^{-6}}}=\\dfrac{1}{\\sqrt{10^{-8}}}=\\dfrac{1}{10^{-4}}=10^4$ rad/s.",
-      "trick": "$\\omega=1/\\sqrt{LC}$ — same formula whether asked as $f_0$ or $\\omega$, watch which is wanted."
+      "trick": "$\\omega=1/\\sqrt{LC}$. Same formula whether asked as $f_0$ or $\\omega$, watch which is wanted."
     },
     {
       "id": "phy-alternating-current-036",
@@ -503,7 +503,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "At resonance, $V_L=V_C=Q\\times V_{source}$; a high-$Q$ circuit can develop voltages across $L$ and $C$ far exceeding the applied voltage, even though they cancel in the total impedance.",
-      "trick": "At resonance, $V_L=V_C=Q\\times V_{source}$ — high Q means voltage magnification across L, C."
+      "trick": "At resonance, $V_L=V_C=Q\\times V_{source}$. High Q means voltage magnification across L, C."
     },
     {
       "id": "phy-alternating-current-037",
@@ -517,7 +517,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "Impedance is minimum ($Z=R$) at resonance, so current is maximum there; it is smaller both below and above resonance, giving a peaked current-frequency graph.",
-      "trick": "Current-frequency graph always peaks at resonance — rises then falls, never monotonic."
+      "trick": "Current-frequency graph always peaks at resonance: rises then falls, never monotonic."
     },
     {
       "id": "phy-alternating-current-038",
@@ -545,7 +545,7 @@
       "answer": 2,
       "difficulty": "medium",
       "explanation": "$Z=\\sqrt{80^2+60^2}=100\\,\\Omega$, $I=200/100=2$ A, $\\cos\\phi=R/Z=0.8$; $P=VI\\cos\\phi=200\\times2\\times0.8=320$ W.",
-      "trick": "$P=VI\\cos\\phi$ with $\\cos\\phi=R/Z$ — find $Z$, then $I$, then multiply all three."
+      "trick": "$P=VI\\cos\\phi$ with $\\cos\\phi=R/Z$. Find $Z$, then $I$, then multiply all three."
     },
     {
       "id": "phy-alternating-current-040",
@@ -559,7 +559,7 @@
       "answer": 0,
       "difficulty": "medium",
       "explanation": "At resonance $Z=R$, so $P=V_{rms}^2/R=100^2/25=400$ W.",
-      "trick": "At resonance $Z=R$, so power is simply $V_{rms}^2/R$ — skip finding $Z$ separately."
+      "trick": "At resonance $Z=R$, so power is simply $V_{rms}^2/R$. Skip finding $Z$ separately."
     },
     {
       "id": "phy-alternating-current-041",

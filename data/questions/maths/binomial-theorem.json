@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Binomial Theorem for a positive integer $n$</h3><ul><li>$(a+b)^n = \\displaystyle\\sum_{r=0}^{n} {}^nC_r\\,a^{n-r}b^r = {}^nC_0a^n + {}^nC_1a^{n-1}b + \\cdots + {}^nC_nb^n$.</li><li>Total number of terms in the expansion $= n+1$.</li><li>Sum of all binomial coefficients: $^nC_0+{}^nC_1+\\cdots+{}^nC_n = 2^n$ (put $a=b=1$).</li><li>Sum of coefficients at odd positions = sum at even positions $= 2^{n-1}$ (put $a=1,b=-1$).</li></ul><h3>General term</h3><ul><li>$T_{r+1} = {}^nC_r\\,a^{n-r}b^r$ (the $(r+1)$th term, so $r=0$ gives the first term).</li><li>To find a specific term (e.g. term containing $x^k$), set the power of the variable in $T_{r+1}$ equal to $k$ and solve for $r$.</li></ul><h3>Middle term(s)</h3><table><tr><th>Case</th><th>Middle term(s)</th></tr><tr><td>$n$ even</td><td>single middle term $= T_{(n/2)+1}$</td></tr><tr><td>$n$ odd</td><td>two middle terms $= T_{(n+1)/2}$ and $T_{(n+3)/2}$</td></tr></table><h3>Useful expansions</h3><ul><li>$(1+x)^n = 1+nx+\\dfrac{n(n-1)}{2!}x^2+\\cdots$ (for small $x$, $(1+x)^n \\approx 1+nx$).</li><li>$(a+b)^n + (a-b)^n = 2[T_1+T_3+T_5+\\cdots]$ (odd-position terms, i.e. even $r$); $(a+b)^n - (a-b)^n = 2[T_2+T_4+\\cdots]$.</li></ul><h3>Pascal's triangle</h3><ul><li>Row $n$ gives coefficients $^nC_0, {}^nC_1,\\ldots,{}^nC_n$; each entry is the sum of the two entries above it (Pascal's rule).</li></ul><h3>Common tricks</h3><ul><li>Greatest binomial coefficient: for even $n$, it is $^nC_{n/2}$; for odd $n$, the two equal largest are $^nC_{(n-1)/2}$ and $^nC_{(n+1)/2}$.</li><li>To find the term independent of $x$, set the net power of $x$ in $T_{r+1}$ to 0.</li></ul><h3>Exam tip</h3><p>KCET typically asks 1–2 questions from this chapter, usually finding a general/middle term, the term independent of $x$, or using $a=1,b=\\pm1$ to evaluate a sum of binomial coefficients. Always write the general term formula first and substitute carefully — sign and power errors are the most common mistakes.</p>",
+  "notes": "<h3>Binomial Theorem for a positive integer $n$</h3><ul><li>$(a+b)^n = \\displaystyle\\sum_{r=0}^{n} {}^nC_r\\,a^{n-r}b^r = {}^nC_0a^n + {}^nC_1a^{n-1}b + \\cdots + {}^nC_nb^n$.</li><li>Total number of terms in the expansion $= n+1$.</li><li>Sum of all binomial coefficients: $^nC_0+{}^nC_1+\\cdots+{}^nC_n = 2^n$ (put $a=b=1$).</li><li>Sum of coefficients at odd positions = sum at even positions $= 2^{n-1}$ (put $a=1,b=-1$).</li></ul><h3>General term</h3><ul><li>$T_{r+1} = {}^nC_r\\,a^{n-r}b^r$ (the $(r+1)$th term, so $r=0$ gives the first term).</li><li>To find a specific term (e.g. term containing $x^k$), set the power of the variable in $T_{r+1}$ equal to $k$ and solve for $r$.</li></ul><h3>Middle term(s)</h3><table><tr><th>Case</th><th>Middle term(s)</th></tr><tr><td>$n$ even</td><td>single middle term $= T_{(n/2)+1}$</td></tr><tr><td>$n$ odd</td><td>two middle terms $= T_{(n+1)/2}$ and $T_{(n+3)/2}$</td></tr></table><h3>Useful expansions</h3><ul><li>$(1+x)^n = 1+nx+\\dfrac{n(n-1)}{2!}x^2+\\cdots$ (for small $x$, $(1+x)^n \\approx 1+nx$).</li><li>$(a+b)^n + (a-b)^n = 2[T_1+T_3+T_5+\\cdots]$ (odd-position terms, i.e. even $r$); $(a+b)^n - (a-b)^n = 2[T_2+T_4+\\cdots]$.</li></ul><h3>Pascal's triangle</h3><ul><li>Row $n$ gives coefficients $^nC_0, {}^nC_1,\\ldots,{}^nC_n$; each entry is the sum of the two entries above it (Pascal's rule).</li></ul><h3>Common tricks</h3><ul><li>Greatest binomial coefficient: for even $n$, it is $^nC_{n/2}$; for odd $n$, the two equal largest are $^nC_{(n-1)/2}$ and $^nC_{(n+1)/2}$.</li><li>To find the term independent of $x$, set the net power of $x$ in $T_{r+1}$ to 0.</li></ul><h3>Exam tip</h3><p>KCET typically asks 1–2 questions from this chapter, usually finding a general/middle term, the term independent of $x$, or using $a=1,b=\\pm1$ to evaluate a sum of binomial coefficients. Always write the general term formula first and substitute carefully. Sign and power errors are the most common mistakes.</p>",
   "questions": [
     {
       "id": "mat-binomial-theorem-001",
@@ -41,7 +41,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "The $(r+1)$th term is $T_{r+1} = {}^nC_r a^{n-r}b^r$.",
-      "trick": "General term: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$ — powers of $a,b$ swap with $r$."
+      "trick": "General term: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$. Powers of $a,b$ swap with $r$."
     },
     {
       "id": "mat-binomial-theorem-004",
@@ -153,7 +153,7 @@
       "answer": 1,
       "difficulty": "easy",
       "explanation": "This is $T_4 = {}^6C_3x^3y^3$, and $^6C_3 = \\dfrac{6!}{3!3!} = 20$.",
-      "trick": "Coefficient of $a^{n-r}b^r$ is $^nC_r$ — read $r$ off the target term."
+      "trick": "Coefficient of $a^{n-r}b^r$ is $^nC_r$. Read $r$ off the target term."
     },
     {
       "id": "mat-binomial-theorem-012",
@@ -224,7 +224,7 @@
       "answer": 1,
       "difficulty": "hard",
       "explanation": "$(1+0.02)^{10} \\approx 1+10(0.02)+\\dfrac{10\\times9}{2}(0.02)^2 = 1+0.2+0.018 = 1.218 \\approx 1.219$ with the next small term.",
-      "trick": "$(1+x)^n\\approx 1+nx+\\binom{n}{2}x^2$ for small $x$ — stop after 2-3 terms."
+      "trick": "$(1+x)^n\\approx 1+nx+\\binom{n}{2}x^2$ for small $x$. Stop after 2-3 terms."
     },
     {
       "id": "mat-binomial-theorem-017",
@@ -336,7 +336,7 @@
       "answer": 3,
       "difficulty": "medium",
       "explanation": "$\\dfrac{^nC_r}{^nC_{r-1}} = \\dfrac{n-r+1}{r}$, a standard result used to compare consecutive binomial coefficients.",
-      "trick": "Ratio $^nC_r/{}^nC_{r-1} = (n-r+1)/r$ — memorise this shortcut."
+      "trick": "Ratio $^nC_r/{}^nC_{r-1} = (n-r+1)/r$. Memorise this shortcut."
     },
     {
       "id": "mat-binomial-theorem-025",
@@ -391,8 +391,8 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Odd-power terms cancel and even-power terms double, leaving powers $0,2,4,6,8,10$ — a total of 6 terms.",
-      "trick": "$(1+x)^n+(1-x)^n$: odd powers cancel, only even powers survive — count them."
+      "explanation": "Odd-power terms cancel and even-power terms double, leaving powers $0,2,4,6,8,10$, a total of 6 terms.",
+      "trick": "$(1+x)^n+(1-x)^n$: odd powers cancel, only even powers survive. Count them."
     },
     {
       "id": "mat-binomial-theorem-029",
@@ -406,7 +406,7 @@
       "answer": 3,
       "difficulty": "hard",
       "explanation": "We need $^nC_1, {}^nC_2, {}^nC_3$ in AP, i.e. $2\\,{}^nC_2 = {}^nC_1+{}^nC_3$. For $n=7$: $7, 21, 35$, which indeed form an AP (common difference 14).",
-      "trick": "AP condition: $2\\,{}^nC_2 = {}^nC_1+{}^nC_3$ — solve for $n$."
+      "trick": "AP condition: $2\\,{}^nC_2 = {}^nC_1+{}^nC_3$. Solve for $n$."
     },
     {
       "id": "mat-binomial-theorem-030",
@@ -546,7 +546,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "The symmetry property $^nC_r = {}^nC_{n-r}$ always holds; the other statements are false in general (e.g. $^nC_0=1$, not $n$).",
-      "trick": "$^nC_r={}^nC_{n-r}$ is the one universally true symmetry — check that first."
+      "trick": "$^nC_r={}^nC_{n-r}$ is the one universally true symmetry. Check that first."
     },
     {
       "id": "mat-binomial-theorem-040",
