@@ -4,7 +4,7 @@ import fs from 'node:fs';
 const root = new URL('../', import.meta.url).pathname;
 const syl = JSON.parse(fs.readFileSync(root + 'data/syllabus.json', 'utf8'));
 let problems = 0, files = 0, qs = 0; const missing = [];
-for (const s of ['physics', 'chemistry', 'maths']) for (const c of syl[s]) {
+for (const s of ['physics', 'chemistry', 'maths', 'biology']) for (const c of syl[s] || []) {
   if (c.puc !== 2) continue;
   const p = `${root}data/board/${s}/${c.slug}.json`;
   if (!fs.existsSync(p)) { missing.push(`${s}/${c.slug}`); continue; }

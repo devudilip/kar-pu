@@ -19,7 +19,7 @@ export default async function chapterView([subject, slug], query) {
     <div class="breadcrumb"><a href="#/">Home</a> › <a href="#/subject/${subject}">${s.name}</a> › ${ch.puc === 1 ? '1st' : '2nd'} PUC</div>
     <h1>${esc(ch.title)}</h1>
     <div class="row muted"><span class="pill">~${ch.weight} questions in KCET</span><span>${qs.length} practice questions · ${stats.attempted} attempted · ${stats.correct} correct</span></div>
-    <div class="tabs"><button data-t="notes" class="${tab === 'notes' ? 'active' : ''}">Notes</button><button data-t="practice" class="${tab === 'practice' ? 'active' : ''}">Practice</button><button data-t="pyq" class="${tab === 'pyq' ? 'active' : ''}">Past KCET</button>${ch.puc === 2 && subject !== 'biology' ? `<button data-t="board" class="${tab === 'board' ? 'active' : ''}">Board</button>` : ''}</div>
+    <div class="tabs"><button data-t="notes" class="${tab === 'notes' ? 'active' : ''}">Notes</button><button data-t="practice" class="${tab === 'practice' ? 'active' : ''}">Practice</button><button data-t="pyq" class="${tab === 'pyq' ? 'active' : ''}">Past KCET</button>${ch.puc === 2 ? `<button data-t="board" class="${tab === 'board' ? 'active' : ''}">Board</button>` : ''}</div>
     <div id="choose" class="${tab !== 'choose' ? 'hidden' : ''}">
       <div class="card" style="border-color:var(--primary)">
         <button class="btn block" data-go="practice" style="font-size:1.1rem;padding:14px 18px">${startPos && startPos.i > 0 && startPos.i < qs.length ? `Continue practice · question ${startPos.i + 1} of ${qs.length}` : `Practise ${qs.length} questions`}</button>

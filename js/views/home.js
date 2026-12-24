@@ -40,6 +40,7 @@ export default async function home() {
       <div class="kicker">Free for every Karnataka student</div>
       <h1 style="margin:6px 0">Practise for KCET free.</h1>
       <p class="muted" style="margin:0 0 14px">No login. No fees. Works on any phone.</p>
+      ${streamControlHtml(true)}
       <a class="btn block" href="#/today?start=1" style="font-size:1.15rem;padding:16px 18px">Start 10 questions · 8 min</a>
       <div class="row" style="margin-top:10px;gap:8px"><a class="btn secondary" href="#/" data-scroll="subjects" style="flex:1">Choose a chapter</a><a class="btn secondary" href="#/pyq" style="flex:1">Solve a past paper</a></div>
     </div>` : `

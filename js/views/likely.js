@@ -1,12 +1,11 @@
 // Most likely questions: the question types KCET keeps asking, per chapter, built from all past papers
 // (research/prediction, tools/build-likely.mjs). Students tick off a type once they have practised its sample question.
-import { SUBJECTS as ALL_SUBJECTS, likely } from '../data.js';
-// Built from past papers, which the app has for Physics, Chemistry and Maths only.
-const SUBJECTS = ALL_SUBJECTS.filter((s) => s.id !== 'biology');
+import { mySubjects, likely } from '../data.js';
 import { store } from '../store.js';
 import { el, esc } from '../ui.js';
 
 export default async function likelyView([subjectId], query = {}) {
+  const SUBJECTS = mySubjects(); // the student's subjects (PCM, PCB or all four)
   const subject = SUBJECTS.find((s) => s.id === subjectId) || SUBJECTS[0];
   const d = await likely(subject.id);
   const node = el(`<div>
@@ -14,9 +13,10 @@ export default async function likelyView([subjectId], query = {}) {
     <p class="muted">We studied every KCET paper from 2009 to 2026. These are the question types that come back again and again, chapter by chapter. Practise the sample question of each type, then tick it off.</p>
     <div class="tabs">${SUBJECTS.map((s) => `<a href="#/likely/${s.id}" class="${s.id === subject.id ? 'active' : ''}" style="text-decoration:none">${s.name}</a>`).join('')}</div>
     ${!d ? '<div class="card empty">Not available yet for this subject.</div>' : `
-    <div class="card" style="border-left:5px solid var(--${subject.id === 'maths' ? 'math' : subject.id === 'chemistry' ? 'chem' : 'phy'})">
+    <div class="card" style="border-left:5px solid var(--${subject.id === 'maths' ? 'math' : subject.id === 'chemistry' ? 'chem' : subject.id === 'biology' ? 'bio' : 'phy'})">
       <div class="kicker">How much of the paper this covers</div>
-      <p style="margin:6px 0">In past years, the <b>top 60</b> types matched about <b>1 in 4</b> questions of the real paper, the top 120 about <b>half</b>, and all ${d.total} here about <b>3 in 4</b>. No one can predict the exact paper, so treat this as a priority list, not a guarantee.</p>
+      ${d.topics ? `<p style="margin:6px 0">For Biology these are <b>topics</b>. KCET returns to the same topic but usually asks a different fact from it, so learn the whole topic, not one answer. In past years the <b>top 60</b> topics covered about <b>${d.coverage[60]}%</b> of the real paper, the top 120 about <b>${d.coverage[120]}%</b>, and all ${d.total} here about <b>${d.coverage[200]}%</b>. Treat this as a priority list, not a guarantee.</p>`
+      : `<p style="margin:6px 0">In past years, the <b>top 60</b> types matched about <b>1 in 4</b> questions of the real paper, the top 120 about <b>half</b>, and all ${d.total} here about <b>3 in 4</b>. No one can predict the exact paper, so treat this as a priority list, not a guarantee.</p>`}
       <div class="muted" style="font-size:.9rem">"Chance" is how often this type reappeared in the following year's paper. "Expected" is the usual number of questions the chapter gets.</div>
       <div id="progress" style="margin-top:10px"></div>
     </div>

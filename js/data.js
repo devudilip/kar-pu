@@ -18,9 +18,9 @@ export const PFX = { physics: 'phy', chemistry: 'che', maths: 'mat', biology: 'b
 export const SUB_OF = Object.fromEntries(Object.entries(PFX).map(([s, p]) => [p, s]));
 // A student studies PCM (engineering), PCB (medical, agriculture, pharmacy) or all four. Saved in settings; PCM by default.
 export const STREAMS = {
-  pcm: { name: 'PCM', long: 'Physics, Chemistry, Maths', ids: ['physics', 'chemistry', 'maths'], daily: { physics: 4, chemistry: 3, maths: 3 } },
-  pcb: { name: 'PCB', long: 'Physics, Chemistry, Biology', ids: ['physics', 'chemistry', 'biology'], daily: { physics: 3, chemistry: 3, biology: 4 } },
-  pcmb: { name: 'PCMB', long: 'All four subjects', ids: ['physics', 'chemistry', 'maths', 'biology'], daily: { physics: 3, chemistry: 2, maths: 2, biology: 3 } }
+  pcm: { name: 'PCM', ask: 'PCM (Maths)', long: 'Physics, Chemistry, Maths', ids: ['physics', 'chemistry', 'maths'], daily: { physics: 4, chemistry: 3, maths: 3 } },
+  pcb: { name: 'PCB', ask: 'PCB (Biology)', long: 'Physics, Chemistry, Biology', ids: ['physics', 'chemistry', 'biology'], daily: { physics: 3, chemistry: 3, biology: 4 } },
+  pcmb: { name: 'PCMB', ask: 'PCMB (both)', long: 'All four subjects', ids: ['physics', 'chemistry', 'maths', 'biology'], daily: { physics: 3, chemistry: 2, maths: 2, biology: 3 } }
 };
 export const stream = () => STREAMS[store.get().settings.stream] ? store.get().settings.stream : 'pcm';
 export const mySubjects = () => SUBJECTS.filter((s) => STREAMS[stream()].ids.includes(s.id));

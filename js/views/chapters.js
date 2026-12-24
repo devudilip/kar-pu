@@ -7,9 +7,12 @@ import { searchBox, bindSearchBox } from './search.js';
 const ICO = { physics: '⚛️', chemistry: '🧪', maths: '📐', biology: '🧬' };
 
 // "My subjects" switch: PCM, PCB or all four. Daily 10, the planner, tests and progress follow it.
-export function streamControlHtml() {
+export function streamControlHtml(first = false) {
   const cur = stream();
-  return `<div class="row" style="align-items:center;gap:8px;flex-wrap:wrap"><span class="muted">My subjects</span><div class="seg" role="group" aria-label="My subjects">${Object.entries(STREAMS).map(([k, v]) => `<button type="button" data-stream="${k}" aria-pressed="${cur === k}" title="${v.long}">${v.name}</button>`).join('')}</div></div>`;
+  const seg = `<div class="seg" role="group" aria-label="My subjects">${Object.entries(STREAMS).map(([k, v]) => `<button type="button" data-stream="${k}" aria-pressed="${cur === k}" title="${v.long}">${first ? v.ask : v.name}</button>`).join('')}</div>`;
+  // First visit: asked once, in words, right above the Start button.
+  if (first) return `<div style="margin:0 0 14px"><div style="font-weight:600;margin-bottom:6px">What are you studying?</div>${seg}</div>`;
+  return `<div class="row" style="align-items:center;gap:8px;flex-wrap:wrap"><span class="muted">My subjects</span>${seg}</div>`;
 }
 export function bindStreamControl(root, onChange) {
   root.querySelectorAll('[data-stream]').forEach((b) => b.addEventListener('click', () => {

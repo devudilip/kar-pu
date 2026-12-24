@@ -124,7 +124,7 @@ function loadIndex() {
   if (!indexPromise) {
     indexPromise = (async () => {
       const syl = await syllabus();
-      const subs = Object.keys(syl);
+      const subs = Object.keys(syl).filter((k) => Array.isArray(syl[k])); // syllabus.json also holds pyqYears
       const cs = await Promise.all(subs.map((s) => concepts(s)));
       return searchIndexFrom(syl, Object.fromEntries(subs.map((s, i) => [s, cs[i]])));
     })();

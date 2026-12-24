@@ -63,7 +63,7 @@ export default async function settings() {
     try {
       const syl = await syllabus();
       const files = [];
-      const SUBJECTS = mySubjects(); const hasExtras = (s) => s.id !== 'biology'; // Biology has no board answers, concept lists or question-type lists yet
+      const SUBJECTS = mySubjects(); const hasExtras = () => true;
       for (const s of SUBJECTS) for (const c of syl[s.id] || []) { if (c.count) { files.push(`data/questions/${s.id}/${c.file}`); if (c.puc === 2 && hasExtras(s)) files.push(`data/board/${s.id}/${c.file}`); } files.push(`data/pyq/chapters/${s.id}/${c.slug}.json`); }
       for (const p of (await pyqIndex()).papers) if (SUBJECTS.some((s) => s.id === p.subject)) files.push(`data/pyq/${p.file}`);
       for (const s of SUBJECTS) { files.push(`data/flashcards/${s.id}.json`); files.push(`data/pools/${s.id}.json`); if (hasExtras(s)) { files.push(`data/concepts/${s.id}.json`); files.push(`data/likely/${s.id}.json`); } }
