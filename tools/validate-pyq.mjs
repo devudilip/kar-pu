@@ -26,6 +26,8 @@ for (const f of files) {
     if (!q.chapter) bad.push('no chapter'); else if (!titles.has(String(q.chapter).toLowerCase()) && !/^old syllabus:/i.test(q.chapter)) bad.push('chapter not in syllabus: ' + q.chapter);
     if (nums.has(q.n)) bad.push('duplicate n'); nums.add(q.n);
     const all = [q.q, ...(q.options || []), q.explanation].join(' '); if ((all.match(/\$/g) || []).length % 2) bad.push('odd $');
+    if (/<(?=[A-Za-z])(?!(?:i|b|sub|sup|br|u|em|strong)\s*\/?>)/.test(all)) bad.push('"<" before a letter is read as an HTML tag and hides text: use \\lt inside $...$ or &lt; outside');
+    if (/\\[A-Za-z]{2,}/.test(all.replace(/\$[^$]*\$/g, ''))) bad.push('LaTeX command outside $...$');
     if (q.img && (q.img !== `data/pyq/fig/${year}-${subject}-q${q.n}.webp` || !fs.existsSync(root + q.img))) bad.push('img missing or misnamed');
     if (bad.length) { console.log(`${f} Q${q.n}: ${bad.join(', ')}`); problems++; }
   }

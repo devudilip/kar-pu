@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Rules for solving inequalities</h3><ul><li>Adding/subtracting the same number to both sides preserves the inequality direction.</li><li>Multiplying/dividing both sides by a <b>positive</b> number preserves the direction; by a <b>negative</b> number <b>reverses</b> it.</li><li>Taking reciprocals of both (same-sign) sides reverses the inequality: if $a<b$ and both positive, $1/a > 1/b$.</li></ul><h3>Algebraic (one variable)</h3><ul><li>Solve like an equation but flip the sign when multiplying/dividing by a negative.</li><li>Solution of $ax+b < 0$ ($a>0$): $x < -b/a$; represented on number line with open circle (strict) or closed circle ($\\le,\\ge$).</li><li>Compound inequality $a < px+q < b$: solve both parts, take intersection.</li></ul><h3>Modulus inequalities</h3><table><tr><th>Inequality</th><th>Solution</th></tr><tr><td>$|x| < a$ ($a>0$)</td><td>$-a<x<a$</td></tr><tr><td>$|x| > a$ ($a>0$)</td><td>$x<-a$ or $x>a$</td></tr><tr><td>$|x| \\le a$</td><td>$-a\\le x\\le a$</td></tr></table><h3>Graphical solution of a system in two variables</h3><ul><li>A linear inequality $ax+by \\le c$ divides the plane into two half-planes by the line $ax+by=c$; the solution region is one half-plane (test with origin if it does not lie on the line).</li><li>Solid line for $\\le, \\ge$ (boundary included); dashed line for $<, >$ (boundary excluded).</li><li>The feasible region of a system is the intersection of all individual half-planes (common shaded region), often a bounded/unbounded polygon.</li></ul><h3>Word problems</h3><ul><li>Translate 'at least' as $\\ge$, 'at most' as $\\le$, 'more than' as $>$, 'less than' as $<$.</li></ul><h3>Exam tip</h3><p>KCET typically asks 1 question from this chapter, usually on solving a linear inequality in one variable or identifying the correct graphical region for a system of two inequalities. The most common trap is forgetting to flip the inequality sign when multiplying/dividing by a negative number.</p>",
+  "notes": "<h3>Rules for solving inequalities</h3><ul><li>Adding/subtracting the same number to both sides preserves the inequality direction.</li><li>Multiplying/dividing both sides by a <b>positive</b> number preserves the direction; by a <b>negative</b> number <b>reverses</b> it.</li><li>Taking reciprocals of both (same-sign) sides reverses the inequality: if $a\\lt b$ and both positive, $1/a > 1/b$.</li></ul><h3>Algebraic (one variable)</h3><ul><li>Solve like an equation but flip the sign when multiplying/dividing by a negative.</li><li>Solution of $ax+b < 0$ ($a>0$): $x < -b/a$; represented on number line with open circle (strict) or closed circle ($\\le,\\ge$).</li><li>Compound inequality $a < px+q < b$: solve both parts, take intersection.</li></ul><h3>Modulus inequalities</h3><table><tr><th>Inequality</th><th>Solution</th></tr><tr><td>$|x| < a$ ($a>0$)</td><td>$-a\\lt x\\lt a$</td></tr><tr><td>$|x| > a$ ($a>0$)</td><td>$x<-a$ or $x>a$</td></tr><tr><td>$|x| \\le a$</td><td>$-a\\le x\\le a$</td></tr></table><h3>Graphical solution of a system in two variables</h3><ul><li>A linear inequality $ax+by \\le c$ divides the plane into two half-planes by the line $ax+by=c$; the solution region is one half-plane (test with origin if it does not lie on the line).</li><li>Solid line for $\\le, \\ge$ (boundary included); dashed line for $<, >$ (boundary excluded).</li><li>The feasible region of a system is the intersection of all individual half-planes (common shaded region), often a bounded/unbounded polygon.</li></ul><h3>Word problems</h3><ul><li>Translate 'at least' as $\\ge$, 'at most' as $\\le$, 'more than' as $>$, 'less than' as $<$.</li></ul><h3>Exam tip</h3><p>KCET typically asks 1 question from this chapter, usually on solving a linear inequality in one variable or identifying the correct graphical region for a system of two inequalities. The most common trap is forgetting to flip the inequality sign when multiplying/dividing by a negative number.</p>",
   "questions": [
     {
       "id": "mat-linear-inequalities-001",
@@ -54,8 +54,8 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$|x-2|<3 \\Rightarrow -3<x-2<3 \\Rightarrow -1<x<5$.",
-      "trick": "$|x-a|<r \\Rightarrow a-r<x<a+r$."
+      "explanation": "$|x-2|<3 \\Rightarrow -3\\lt x-2<3 \\Rightarrow -1\\lt x<5$.",
+      "trick": "$|x-a|\\lt r \\Rightarrow a-r\\lt x\\lt a+r$."
     },
     {
       "id": "mat-linear-inequalities-005",
@@ -101,7 +101,7 @@
     },
     {
       "id": "mat-linear-inequalities-008",
-      "q": "For $a<b$ with $a,b$ both negative, which is true?",
+      "q": "For $a\\lt b$ with $a,b$ both negative, which is true?",
       "options": [
         "$1/a > 1/b$",
         "$1/a = 1/b$",
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "For same-sign numbers, taking reciprocals reverses the inequality: $a<b \\Rightarrow 1/a>1/b$ (e.g. $a=-3,b=-1$: $1/a=-1/3 > 1/b=-1$).",
+      "explanation": "For same-sign numbers, taking reciprocals reverses the inequality: $a\\lt b \\Rightarrow 1/a>1/b$ (e.g. $a=-3,b=-1$: $1/a=-1/3 > 1/b=-1$).",
       "trick": "Same-sign reciprocals flip the inequality direction."
     },
     {
@@ -343,13 +343,13 @@
       "options": [
         "$x<2$",
         "$x>2$ or $x<-8$",
-        "$-8<x<2$",
+        "$-8\\lt x<2$",
         "$x>8$ or $x<-2$"
       ],
       "answer": 1,
       "difficulty": "medium",
       "explanation": "$|x+3|>5$ means $x+3>5$ or $x+3<-5$, giving $x>2$ or $x<-8$.",
-      "trick": "$|x-a|>r \\Rightarrow x>a+r$ or $x<a-r$."
+      "trick": "$|x-a|>r \\Rightarrow x>a+r$ or $x\\lt a-r$."
     },
     {
       "id": "mat-linear-inequalities-026",
@@ -357,7 +357,7 @@
       "options": [
         "$x<-a$ or $x>a$",
         "$x \\ge a$",
-        "$-a<x<a$",
+        "$-a\\lt x\\lt a$",
         "$x \\le -a$"
       ],
       "answer": 0,
@@ -425,14 +425,14 @@
       "id": "mat-linear-inequalities-031",
       "q": "If $a > b$ and $c < 0$, then",
       "options": [
-        "$ac<bc$",
+        "$ac\\lt bc$",
         "$ac\\le bc$",
         "$ac=bc$",
         "$ac>bc$"
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Multiplying an inequality by a negative number reverses it, so $a>b$ gives $ac<bc$ when $c<0$.",
+      "explanation": "Multiplying an inequality by a negative number reverses it, so $a>b$ gives $ac\\lt bc$ when $c<0$.",
       "trick": "Multiplying by a negative $c$ flips $>$ to $<$."
     },
     {
