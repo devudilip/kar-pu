@@ -161,7 +161,7 @@
     },
     {
       "n": 12,
-      "q": "In the circuit shown, the end A is at potential $V_0$ and end B is grounded. The electric current I indicated in the circuit is [a repeating ladder network of resistors: series R, then rungs of R, then 2R sections with rungs of 2R, ending at grounded B]",
+      "q": "In the circuit shown, the end A is at potential $V_0$ and end B is grounded. The electric current I indicated in the circuit is [two resistor networks in series between A and B, with I marked on the wire joining them. In the first, three resistors R are in a row, a fourth R joins the start of the row to the point between the second and third, and a fifth R joins the point between the first and second to the end of the row. The second network has the same arrangement with five resistors of 2R, and ends at grounded B]",
       "options": [
         "$\\dfrac{V_0}{R}$",
         "$\\dfrac{2V_0}{R}$",
@@ -170,8 +170,9 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "The repeating ladder network reduces to an effective resistance $R_{eff}=R+2R=3R$, so $I=\\dfrac{V_0}{3R}$.",
-      "figure": true
+      "explanation": "Each group of five resistors is a balanced Wheatstone bridge, with the middle resistor of the row as the bridge arm. No current flows through that resistor, so it can be removed. The first group is then two branches of $R+R=2R$ in parallel, which gives $R$. In the same way, the second group is two branches of $4R$ in parallel, which gives $2R$. The two groups are in series, so $R_{eff}=R+2R=3R$ and $I=\\dfrac{V_0}{3R}$.",
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q12.webp"
     },
     {
       "n": 13,
@@ -185,7 +186,8 @@
       "answer": 0,
       "chapter": "Current Electricity",
       "explanation": "The charge $Q=ne$ equals the area under the I-t graph from 0 to 20 s: $\\dfrac{0.1+0.3}{2}\\times10+0.3\\times10=2+3=5\\,C$; so $n=\\dfrac{5}{1.6\\times10^{-19}}=3.125\\times10^{19}$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q13.webp"
     },
     {
       "n": 14,
@@ -199,7 +201,8 @@
       "answer": 0,
       "chapter": "Current Electricity",
       "explanation": "$R_1=\\cot45^\\circ=1$, $R_2=\\cot30^\\circ=\\sqrt3$; $\\alpha=\\dfrac{R_2-R_1}{R_1t_2-R_2t_1}\\approx3\\times10^{-3}\\,/^\\circ C$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q14.webp"
     },
     {
       "n": 15,
@@ -279,7 +282,8 @@
       "chapter": "Magnetism and Matter",
       "explanation": "By Gauss's law for magnetism the net flux through any closed surface is zero, so the flux entering through one curved part must equal the flux leaving the other; using $\\Phi=B\\pi R^2=20\\mu Wb$ gives $\\Phi_{S_1}=-20\\mu Wb,\\Phi_{S_2}=+20\\mu Wb$ (this question was ambiguous and KEA awarded a grace mark to all candidates).",
       "grace": true,
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q23.webp"
     },
     {
       "n": 24,
@@ -293,7 +297,8 @@
       "answer": 2,
       "chapter": "Electromagnetic Induction",
       "explanation": "As the ring falls closer to the wire, the flux linking it increases, so by Lenz's law the induced current flows clockwise to oppose the increasing flux.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q24.webp"
     },
     {
       "n": 25,
@@ -320,7 +325,9 @@
       "answer": 0,
       "chapter": "Electromagnetic Induction",
       "explanation": "$M=\\dfrac{\\mu_0a}{2\\pi}\\ln\\!\\left(\\dfrac{x+a}{x}\\right)$ with $x=x_0+vt$; this decreases in a convex, non-linear way and asymptotically approaches zero as t increases.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q26.webp",
+      "imgOpts": true
     },
     {
       "n": 28,
@@ -334,7 +341,9 @@
       "answer": 2,
       "chapter": "Alternating Current",
       "explanation": "$f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}\\propto\\dfrac{1}{\\sqrt C}$, which is a monotonically decreasing curve as C increases.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q28.webp",
+      "imgOpts": true
     },
     {
       "n": 29,
@@ -348,7 +357,8 @@
       "answer": 2,
       "chapter": "Alternating Current",
       "explanation": "The circuit is capacitive when $X_C>X_L$, i.e. at frequencies below resonance. Resonance ($X_L=X_C$) is at point B, so only point A lies in the capacitive region; at C and D, $X_L>X_C$ and the circuit is inductive.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q29.webp"
     },
     {
       "n": 31,
@@ -388,7 +398,8 @@
       "answer": 0,
       "chapter": "Ray Optics and Optical Instruments",
       "explanation": "Using $\\dfrac{n_2}{v}-\\dfrac{n_1}{u}=\\dfrac{n_2-n_1}{R}$ with $u=-2R=-20$cm: $\\dfrac{3/2}{v}-\\dfrac{4/3}{-20}=\\dfrac{3/2-4/3}{10}$ gives $v=-30$cm, i.e. 30 cm on the same (rarer, $n_1$) side.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q33.webp"
     },
     {
       "n": 34,
@@ -402,7 +413,8 @@
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
       "explanation": "Each half acts as a thin plano-convex lens with $\\dfrac1f=\\dfrac{\\mu-1}{R}$; the two halves in contact give $\\dfrac1f=\\dfrac{0.5}{14}+\\dfrac{0.2}{14}=\\dfrac1{20}$, i.e. an effective focal length of 20 cm, and $\\dfrac1v-\\dfrac1u=\\dfrac1f$ with $u=-40$cm gives $v=40$cm.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q34.webp"
     },
     {
       "n": 36,
@@ -416,7 +428,8 @@
       "answer": 1,
       "chapter": "Wave Optics",
       "explanation": "Intensity after sheet 1 is $I_0/2$; applying Malus's law through sheets 2 and 3 (at $30^\\circ$ and then $60^\\circ$) gives $I=\\dfrac{I_0}{2}\\cos^230^\\circ\\sin^230^\\circ=\\dfrac{3I_0}{32}$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q36.webp"
     },
     {
       "n": 38,
@@ -586,7 +599,8 @@
       "answer": 2,
       "chapter": "Work, Energy and Power",
       "explanation": "Work done = area under the P-t graph $=\\dfrac{2+8}{2}\\times5=25\\,J=\\dfrac{p^2}{2m}$; with $m=0.5$kg, $p=5\\,kg\\,m/s$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q52.webp"
     },
     {
       "n": 53,
@@ -613,7 +627,8 @@
       "answer": 3,
       "chapter": "System of Particles and Rotational Motion",
       "explanation": "By the right-hand rule applied to the fan's sense of rotation as shown, the angular velocity vector points along the negative z-axis.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q54.webp"
     },
     {
       "n": 55,
@@ -632,7 +647,8 @@
       ],
       "disputed": true,
       "note": "The textbook answer is D (4 m/s) alone, because the falling mass also has to turn the 2 kg pulley. Option C (4√2 m/s) holds only if the pulley does not rotate. The official key accepts both C and D.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q55.webp"
     },
     {
       "n": 56,
@@ -698,7 +714,8 @@
       "answer": 3,
       "chapter": "Thermodynamics",
       "explanation": "Work done equals the area of the triangular cycle $=\\dfrac12\\times(3V_0-V_0)\\times(3P_0-P_0)=2P_0V_0$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2024-physics-q60.webp"
     }
   ]
 }

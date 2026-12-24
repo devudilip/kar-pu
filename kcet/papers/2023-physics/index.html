@@ -53,12 +53,13 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q3 · <a href="/kcet/physics/semiconductor-electronics/">Semiconductor Electronics</a> <span class="pill warn">figure in original paper (not shown)</span></p>
-<div class="qtext">The truth table for the given circuit is [A and B feed a top gate that is XNOR (a curved-input gate with an output bubble) and a bottom gate that is XOR (curved-input gate, no bubble); both outputs feed a final NAND gate (AND-shape with output bubble) whose output is Y]</div>
+<p class="qmeta">KCET 2023 Q3 · <a href="/kcet/physics/semiconductor-electronics/">Semiconductor Electronics</a></p>
+<div class="qtext">The truth table for the given circuit is [A and B feed a top gate that is NOR (curved input side, output bubble) and a bottom gate that is AND (flat input side, no bubble); both outputs feed a final NAND gate (AND-shape with output bubble) whose output is Y]</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q3.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>A,B→Y: (1,1)→1, (1,0)→0, (0,1)→1, (0,0)→1</li><li>A,B→Y: (1,1)→1, (1,0)→1, (0,1)→1, (0,0)→1</li><li>A,B→Y: (1,1)→1, (1,0)→1, (0,1)→1, (0,0)→0</li><li>A,B→Y: (1,1)→1, (1,0)→1, (0,1)→0, (0,0)→1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> A,B→Y: (1,1)→1, (1,0)→1, (0,1)→1, (0,0)→1</p>
-<div>XOR(A,B) and XNOR(A,B) are always complements of each other, so NAND of the two outputs is $\overline{X\cdot\overline{X}}=\overline{0}=1$ for every input combination, giving Y = 1 always, which is option B.</div>
+<div>The top gate gives $\overline{A+B}$ (NOR), which is 1 only when A = B = 0. The bottom gate gives $A\cdot B$ (AND), which is 1 only when A = B = 1. The two outputs are never 1 together, so their product is always 0 and the final NAND gives $Y=\overline{0}=1$ for every input combination, which is option B.</div>
 </div></details>
 </article>
 <article class="q">
@@ -125,8 +126,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q11 · <a href="/kcet/physics/system-of-particles-rotational-motion/">System of Particles and Rotational Motion</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q11 · <a href="/kcet/physics/system-of-particles-rotational-motion/">System of Particles and Rotational Motion</a></p>
 <div class="qtext">Seven identical discs are arranged in a planar pattern, so as to touch each other as shown in the figure [six discs arranged in a ring, each touching its two neighbours and the seventh disc at the centre]. Each disc has mass 'm' radius R. What is the moment of inertia of system of six discs about an axis passing through the centre of central disc and normal to plane of all discs?</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q11.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>100 mR$^2$</li><li>55 $\dfrac{mR^2}{2}$</li><li>85 $\dfrac{mR^2}{2}$</li><li>27 mR$^2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 55 $\dfrac{mR^2}{2}$ <span class="muted">(KEA also accepted D)</span></p>
@@ -170,8 +172,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q16 · <a href="/kcet/physics/thermodynamics/">Thermodynamics</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q16 · <a href="/kcet/physics/thermodynamics/">Thermodynamics</a></p>
 <div class="qtext">The P-V diagram of a Carnot's engine is shown in the graph below [P(kPa) vs V(cm$^3$): a cycle A$\to$B$\to$C$\to$D$\to$A with A at V = 2.5, P = 1600; B at V $\approx$ 3.75, P a little above 1200; C at V = 6.25, P = 400; D at V a little above 2.5, P $\approx$ 1000 (midway between 800 and 1200)]. The engine uses 1 mole of an ideal gas as working substance. From the graph, the area enclosed by the P-V diagram is [The heat supplied to the gas is 8000 J]</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q16.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>2000 J</li><li>3000 J</li><li>1000 J</li><li>1200 J</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 3000 J</p>
@@ -215,8 +218,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q21 · <a href="/kcet/physics/electric-charges-and-fields/">Electric Charges and Fields</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q21 · <a href="/kcet/physics/electric-charges-and-fields/">Electric Charges and Fields</a></p>
 <div class="qtext">In the situation shown in the diagram [a dipole with charge −Q at A and +Q at B, separated by 2a with midpoint O; a small charge −q is at point p directly above O at perpendicular distance r], magnitude of q $\ll$ |Q| and r $\gg$ a. The net force on the free charge −q and net torque on it about O at the instant shown are respectively [p = 2aQ is the dipole moment]</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q21.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>$\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^2}\hat k, \dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^3}\hat i$</li><li>$-\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^2}\hat k, -\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^3}\hat i$</li><li>$\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^3}\hat i,+\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^2}\hat k$</li><li>$\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^3}\hat i,-\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^2}\hat k$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^3}\hat i,-\dfrac{1}{4\pi\varepsilon_0}\dfrac{pq}{r^2}\hat k$</p>
@@ -270,8 +274,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q27 · <a href="/kcet/physics/electric-charges-and-fields/">Electric Charges and Fields</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q27 · <a href="/kcet/physics/electric-charges-and-fields/">Electric Charges and Fields</a></p>
 <div class="qtext">A cubical Gaussian surface has side of length a = 10 cm. Electric field lines are parallel to x-axis as shown [cube with faces ABCD and EFGH normal to the x-axis]. The magnitudes of electric fields through surfaces ABCD and EFGH are 6kNC$^{-1}$ and 9kNC$^{-1}$ respectively. Then the total charge enclosed by the cube is [Take $\varepsilon_0=9\times10^{-12}$ Fm$^{-1}$]</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q27.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>1.35 nC</li><li>−1.35 nC</li><li>0.27 nC</li><li>−0.27 nC</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0.27 nC</p>
@@ -288,8 +293,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q29 · <a href="/kcet/physics/electrostatic-potential-and-capacitance/">Electrostatic Potential and Capacitance</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q29 · <a href="/kcet/physics/electrostatic-potential-and-capacitance/">Electrostatic Potential and Capacitance</a></p>
 <div class="qtext">Five capacitors each of value 1 μF are connected as shown in the figure [two 1μF capacitors in series from A form the top and bottom arms of a bridge, one 1μF capacitor bridges the midpoints, and two more 1μF capacitors in series form the arms leading to B, symmetric about the bridging capacitor]. The equivalent capacitance between A and B is</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q29.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>1 μF</li><li>2 μF</li><li>5 μF</li><li>3 μF</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 1 μF</p>
@@ -315,17 +321,19 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q32 · <a href="/kcet/physics/current-electricity/">Current Electricity</a> <span class="pill warn">figure in original paper (not shown)</span></p>
-<div class="qtext">The equivalent resistance between the points A and B in the following circuit is [a ladder network: A connects through three 2Ω resistors in series along the top (open at the far end), B connects through three 2Ω resistors in series along the bottom (open at the far end), with three 2Ω resistors as vertical rungs joining the top and bottom rails at each junction]</div>
+<p class="qmeta">KCET 2023 Q32 · <a href="/kcet/physics/current-electricity/">Current Electricity</a></p>
+<div class="qtext">The equivalent resistance between the points A and B in the following circuit is [an infinite ladder network: each section has a 2Ω resistor in the top rail, a 2Ω resistor in the bottom rail and then a 2Ω vertical rung joining the rails; A and B are the left ends of the top and bottom rails; three sections are drawn and dotted lines show that the ladder continues indefinitely to the right]</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q32.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>5.5 Ω</li><li>0.05 Ω</li><li>5 Ω</li><li>0.5 Ω</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 5.5 Ω</p>
-<div>Reducing from the open (right) end: the rightmost rung (2Ω) in series with the top and bottom 2Ω segments (2+2Ω) forms a 6Ω path in parallel with the middle rung's 2Ω, giving 1.5Ω; that combines with the next 2Ω top+bottom segments (2+2Ω) to form a 5.5Ω path in parallel with the left rung's 2Ω, giving 22/15Ω; adding the outer 2Ω top and bottom segments gives 2+22/15+2 = 82/15 ≈ 5.5 Ω between A and B.</div>
+<div>The dotted lines mean the ladder goes on without end, so removing the first section leaves the same resistance R. The first section is 2 Ω (top) and 2 Ω (bottom) in series with the 2 Ω rung in parallel with R: $R=4+\frac{2R}{2+R}$. This gives $R^2-4R-8=0$, so $R=2+2\sqrt{3}\approx 5.46$ Ω, which is about 5.5 Ω (the negative root is rejected).</div>
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q33 · <a href="/kcet/physics/moving-charges-and-magnetism/">Moving Charges and Magnetism</a> <span class="pill warn">figure in original paper (not shown)</span></p>
-<div class="qtext">A charged particle is subjected to acceleration in a cyclotron as shown [two D-shaped dees D$_1$, D$_2$ with an oscillator RFO connected across the gap, magnetic field $\vec B$ into the plane, particle spiralling outward]. The charged particle undergoes increase in its speed</div>
+<p class="qmeta">KCET 2023 Q33 · <a href="/kcet/physics/moving-charges-and-magnetism/">Moving Charges and Magnetism</a></p>
+<div class="qtext">A charged particle is subjected to acceleration in a cyclotron as shown [two D-shaped dees D$_1$, D$_2$ with an oscillator RFO connected across the gap, magnetic field $\vec B$ out of the plane (shown by dots), particle spiralling outward]. The charged particle undergoes increase in its speed</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q33.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>Only inside D$_2$</li><li>Inside D$_1$, D$_2$ and the gaps</li><li>Only inside D$_1$</li><li>Only in the gap between D$_1$ and D$_2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> Only in the gap between D$_1$ and D$_2$</p>
@@ -451,8 +459,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q47 · <a href="/kcet/physics/electromagnetic-induction/">Electromagnetic Induction</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q47 · <a href="/kcet/physics/electromagnetic-induction/">Electromagnetic Induction</a></p>
 <div class="qtext">A square loop of side 2 cm enters a magnetic field with a constant speed of 2 cm s$^{-1}$ as shown [square loop of side 2 cm moving right with speed 2 cm/s into a field region of width 10 cm, B=0.5 T into the page]. The front edge enters the field at t = 0s. Which of the following graph correctly depicts the induced emf in the loop? (Take clockwise direction positive)</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q47.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>Triangular rise to 2×10$^{-4}$ V from t=0 to 1s, zero from 1 to 5s, negative triangular dip from 5 to 6s</li><li>Negative triangular dip from t=0 to 1s, zero from 1 to 5s, positive triangular rise to 2×10$^{-4}$ V from 5 to 6s</li><li>Constant −2×10$^{-4}$ V step from t=0 to 1s, zero from 1 to 5s, constant +2×10$^{-4}$ V step from 5 to 6s</li><li>Constant +2×10$^{-4}$ V step from t=0 to 1s, zero from 1 to 5s, constant −2×10$^{-4}$ V step from 5 to 6s</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Constant −2×10$^{-4}$ V step from t=0 to 1s, zero from 1 to 5s, constant +2×10$^{-4}$ V step from 5 to 6s</p>
@@ -496,8 +505,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q52 · <a href="/kcet/physics/alternating-current/">Alternating Current</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q52 · <a href="/kcet/physics/alternating-current/">Alternating Current</a></p>
 <div class="qtext">Total impedance of a series LCR circuit varies with angular frequency of the AC source connected to it as shown in the graph [Z vs ω curve, minimum Z$_{min}$ near ω=500 rad/s, with Z=√2 Z$_{min}$ at ω=400 and ω=600 rad/s]. The quality factor Q of the series LCR circuit is</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q52.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>2.5</li><li>5</li><li>1</li><li>0.4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 2.5</p>
@@ -523,8 +533,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q55 · <a href="/kcet/physics/dual-nature-of-radiation-and-matter/">Dual Nature of Radiation and Matter</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q55 · <a href="/kcet/physics/dual-nature-of-radiation-and-matter/">Dual Nature of Radiation and Matter</a></p>
 <div class="qtext">In an experiment to study photo-electric effect the observed variation of stopping potential with frequency of incident radiation is as shown in the figure [straight line graph of stopping potential V$_0$ vs frequency $\nu$, cutting the frequency axis at $\nu_0$ and rising linearly beyond it]. The slope and y-intercept respectively are</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q55.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>$\dfrac{h\nu}{e},\nu_0$</li><li>$\dfrac{h\nu}{e},-\dfrac{h}{e}$</li><li>$h\nu,-h\nu_0$</li><li>$\dfrac{h}{e},-\dfrac{h\nu_0}{e}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{h}{e},-\dfrac{h\nu_0}{e}$</p>
@@ -541,8 +552,9 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2023 Q57 · <a href="/kcet/physics/atoms/">Atoms</a> <span class="pill warn">figure in original paper (not shown)</span></p>
+<p class="qmeta">KCET 2023 Q57 · <a href="/kcet/physics/atoms/">Atoms</a></p>
 <div class="qtext">Three energy levels of hydrogen atom and the corresponding wavelength of the emitted radiation due to different electron transition are as shown [E$_3$ at top, E$_2$ middle, E$_1$ bottom; $\lambda_3$ is the E$_3\to$E$_2$ transition, $\lambda_1$ is the E$_2\to$E$_1$ transition, $\lambda_2$ is the direct E$_3\to$E$_1$ transition]. Then</div>
+<figure class="qfig"><img src="/data/pyq/fig/2023-physics-q57.webp" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>
 <ol class="opts" type="A"><li>$\lambda_1=\dfrac{\lambda_2\lambda_3}{\lambda_2+\lambda_3}$</li><li>$\lambda_2=\lambda_1+\lambda_3$</li><li>$\lambda_2=\dfrac{\lambda_1\lambda_3}{\lambda_1+\lambda_3}$</li><li>$\lambda_3=\dfrac{\lambda_1\lambda_2}{\lambda_1+\lambda_2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\lambda_2=\dfrac{\lambda_1\lambda_3}{\lambda_1+\lambda_3}$</p>

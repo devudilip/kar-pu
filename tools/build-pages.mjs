@@ -123,7 +123,7 @@ function practiceQuestion(q, i) {
   return `<article class="q" id="p${i + 1}">
 <p class="qmeta">Practice Q${i + 1} ${diff}</p>
 <div class="qtext">${q.q}</div>
-${optionsHtml(q)}
+${q.img ? `<figure class="qfig"><img src="/${q.img}" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>\n` : ''}${optionsHtml(q)}
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: ${LETTERS[q.answer]}.</b> ${q.options[q.answer]}</p>
 ${trick ? `<p class="trick"><b>Trick:</b> ${trick}</p>` : ''}${q.explanation ? `<div>${q.explanation}</div>` : ''}
@@ -134,16 +134,16 @@ ${trick ? `<p class="trick"><b>Trick:</b> ${trick}</p>` : ''}${q.explanation ? `
 function pyqAnswer(q) {
   const also = (q.alsoCorrect || []).filter((k) => k !== q.answer);
   return `<details><summary>Show answer${q.explanation ? ' and explanation' : ''}</summary><div class="ans">
-<p><b>${q.disputed ? 'Official KEA key' : 'Answer'}: ${LETTERS[q.answer]}.</b> ${q.options[q.answer]}${also.length ? ` <span class="muted">(KEA also accepted ${also.map((k) => LETTERS[k]).join(', ')})</span>` : ''}</p>
+<p>${q.noKey ? '<b>No option is correct.</b>' : `<b>${q.disputed && !q.grace ? 'Official KEA key' : 'Answer'}: ${LETTERS[q.answer]}.</b> ${q.options[q.answer]}`}${also.length ? ` <span class="muted">(KEA also accepted ${also.map((k) => LETTERS[k]).join(', ')})</span>` : ''}</p>
 ${q.grace ? '<p class="muted">KEA awarded grace marks for this question (any answer counted).</p>\n' : ''}${q.explanation ? `<div>${q.explanation}</div>\n` : ''}${q.disputed ? `<p class="warn"><b>Official key disputed:</b> ${esc(q.note || 'the KEA key differs from the standard textbook answer.')}</p>\n` : q.note ? `<p class="muted">Note: ${esc(q.note)}</p>\n` : ''}</div></details>`;
 }
 
 function pyqQuestion(q, label, extra = '') {
-  const flags = `${q.figure ? ' <span class="pill warn">figure in original paper (not shown)</span>' : ''}${q.disputed ? ' <span class="pill warn">key disputed</span>' : ''}${q.grace ? ' <span class="pill warn">grace</span>' : ''}`;
+  const flags = `${q.figure && !q.img ? ' <span class="pill warn">figure in original paper (not shown)</span>' : ''}${q.disputed ? ' <span class="pill warn">key disputed</span>' : ''}${q.grace ? ' <span class="pill warn">grace</span>' : ''}`;
   return `<article class="q">
 <p class="qmeta">${label}${extra}${flags}</p>
 <div class="qtext">${q.q}</div>
-${optionsHtml(q)}
+${q.img ? `<figure class="qfig"><img src="/${q.img}" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>\n` : ''}${optionsHtml(q)}
 ${pyqAnswer(q)}
 </article>`;
 }
@@ -374,6 +374,7 @@ p { margin: .5rem 0; }
 .qmeta { font-size: .85rem; color: var(--muted); margin: 0 0 6px; }
 .qmeta a { display: inline-block; padding: 8px 0; }
 .qtext { font-size: 1.05rem; white-space: pre-line; }
+.qfig { margin: .6rem 0; } .qfig img { display: block; max-width: 100%; height: auto; background: #fff; border: 1px solid var(--border, #ddd); border-radius: 8px; padding: 4px; } .qfig figcaption { font-size: .8rem; opacity: .75; }
 .opts { padding-left: 1.8rem; margin: .5rem 0; }
 .opts li { margin: .3rem 0; padding-left: .2rem; }
 details { margin-top: 8px; }

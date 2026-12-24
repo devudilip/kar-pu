@@ -83,7 +83,8 @@
       "answer": 0,
       "chapter": "Nuclei",
       "explanation": "A steeper initial fall means a larger decay constant $\\lambda$, and mean life $= 1/\\lambda$, so the curve that decays fastest (A) has the shortest mean life.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q6.webp"
     },
     {
       "n": 7,
@@ -123,7 +124,8 @@
       "answer": 2,
       "chapter": "Semiconductor Electronics",
       "explanation": "This is a NOR-gate SR latch: with inputs 1 and 0 applied as shown, the top NOR gate (input 1 present) outputs P = 0, and the bottom NOR gate (both its inputs 0) outputs Q = 1.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q9.webp"
     },
     {
       "n": 10,
@@ -156,14 +158,16 @@
       "q": "[Graph shows velocity v (y-axis) versus position x (x-axis) for a particle moving along a straight line: v decreases linearly from a positive value at x = 0 to zero at some x] The given graph shows the variation of velocity (v) with position (x) for a particle moving along a straight line. Which of the following graphs shows the variation of acceleration (a) with position (x) ? [Options A-D are small graphs of acceleration a versus position x with different linear shapes]",
       "options": [
         "a decreases linearly from a positive value at x = 0 to zero, all in the positive-a region",
-        "a is constant (a horizontal line) for x > 0",
+        "a is constant and negative (a horizontal line below the x-axis)",
         "a is a straight line that starts at its most negative value at x = 0 and rises linearly to zero at the same x where v becomes zero",
-        "a is a straight line rising from zero at x = 0 to a positive value, then continuing to rise"
+        "a is a straight line that starts at a small negative value at x = 0 and falls further, becoming more negative as x increases"
       ],
       "answer": 2,
       "chapter": "Motion in a Straight Line",
       "explanation": "Since v is linear in x, $v = v_0(1-x/x_m)$, so $dv/dx$ is a negative constant; then $a = v\\,dv/dx$ is linear in x, starting at its most negative value at x = 0 and rising to zero at $x=x_m$, matching the KEA key's chosen graph.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q12.webp",
+      "imgOpts": true
     },
     {
       "n": 13,
@@ -281,7 +285,8 @@
       "answer": 2,
       "chapter": "Wave Optics",
       "explanation": "The graph slope gives $\\sin r/\\sin i = \\tan30^\\circ$, so refractive index $n = \\sin i/\\sin r = \\cot30^\\circ = \\sqrt3$; Brewster's angle satisfies $\\tan i_p = n = \\sqrt3 \\Rightarrow i_p = 60^\\circ$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q21.webp"
     },
     {
       "n": 22,
@@ -374,7 +379,8 @@
       "answer": 1,
       "chapter": "Electromagnetic Induction",
       "explanation": "The induced EMF depends only on the rate of change of the enclosed area, which is set by the perpendicular separation of the rails (effective length), not the shape of the sliding wire, so the current stays the same.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q28.webp"
     },
     {
       "n": 29,
@@ -401,7 +407,8 @@
       "answer": 3,
       "chapter": "Alternating Current",
       "explanation": "Since V$_L$ = V$_C$, they cancel at resonance and the entire supply voltage appears across R: I = 220/100 = 2.2 A, and the voltmeter across R reads the full 220 V.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q30.webp"
     },
     {
       "n": 31,
@@ -418,7 +425,7 @@
     },
     {
       "n": 32,
-      "q": "[Figure shows the x and y axes with a straight line passing through the origin O; points A and B lie on this line with a point P between them, and the particle moves uniformly along this line from A to B] A particle is moving uniformly along a straight line as shown in the figure. During the motion of the particle from A to B, the angular momentum of the particle about 'O'",
+      "q": "[Figure shows the x and y axes with origin O and a sloping straight line that does not pass through O: it cuts the x-axis to the left of O and the y-axis above O. A is on the line to the left of the y-axis, P and B are to its right, and the particle moves from A through P to B] A particle is moving uniformly along a straight line as shown in the figure. During the motion of the particle from A to B, the angular momentum of the particle about 'O'",
       "options": [
         "increases",
         "decreases",
@@ -427,8 +434,9 @@
       ],
       "answer": 2,
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "Since the line of motion passes through O, the position vector of the particle relative to O is always along its velocity direction, so the angular momentum about O is zero throughout and hence constant.",
-      "figure": true
+      "explanation": "The angular momentum about O is $L = mvd$, where $d$ is the perpendicular distance from O to the line of motion. The particle stays on the same straight line, so $d$ does not change, and $m$ and $v$ are also constant. So $L$ remains constant (and is not zero, because the line does not pass through O).",
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q32.webp"
     },
     {
       "n": 33,
@@ -470,7 +478,8 @@
       "answer": 0,
       "chapter": "Mechanical Properties of Fluids",
       "explanation": "Efflux speed $v=\\sqrt{2gh}$ with h = 2 cm, and time to fall height H = 8 cm is $t=\\sqrt{2H/g}$; range $x = vt = 2\\sqrt{hH} = 2\\sqrt{2\\times8} = 8$ cm.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q35.webp"
     },
     {
       "n": 36,
@@ -523,7 +532,8 @@
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
       "explanation": "At t = 0, u = 50 cm = 2f, so the image is also at 50 cm; at t = 0.25 s the object has moved 25 cm to u = 25 cm = f, placing the image at infinity, so the average velocity of the image over this interval is infinite.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q39.webp"
     },
     {
       "n": 40,
@@ -563,7 +573,8 @@
       "answer": 2,
       "chapter": "Thermodynamics",
       "explanation": "A to B: no work (constant V). B to C: $W=100\\times(10-5)=500$ J. C to A: $W=-\\dfrac{(100+400)}{2}\\times(10-5)=-1250$ J. Net work per cycle $=500-1250=-750$ J.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q42.webp"
     },
     {
       "n": 43,
@@ -616,7 +627,8 @@
       "answer": 2,
       "chapter": "Current Electricity",
       "explanation": "The plain wire from B to E joins the top rail to the bottom rail, so A, B, D and E are all at the same potential. This short circuits the 3$\\Omega$ resistor, the diagonal 1$\\Omega$ resistor from D to B, and the whole network to the right of BE, so none of them carries any current. Only the 1$\\Omega$ and 2$\\Omega$ resistors next to the battery remain, in series: $I = \\dfrac{1.2}{1+2} = 0.4$ A. This is the current through the 2$\\Omega$ resistor.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q46.webp"
     },
     {
       "n": 47,
@@ -643,7 +655,8 @@
       "answer": 1,
       "chapter": "Current Electricity",
       "explanation": "The y-intercept gives EMF = 3 V, and internal resistance is the magnitude of the slope: $r = 3/6 = 0.5\\Omega$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q48.webp"
     },
     {
       "n": 49,
@@ -670,7 +683,8 @@
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
       "explanation": "The current-carrying arc spans $360^\\circ-60^\\circ=300^\\circ = \\dfrac{5}{6}$ of a full circle, so $B = \\dfrac{5}{6}\\times\\dfrac{\\mu_0I}{2R} = \\dfrac{5}{12}\\dfrac{\\mu_0I}{R}$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q50.webp"
     },
     {
       "n": 51,
@@ -697,7 +711,8 @@
       "answer": 1,
       "chapter": "Electrostatic Potential and Capacitance",
       "explanation": "The two 100 pF capacitors in series give 50 pF, which combines in parallel with the top 50 pF branch to give 100 pF; this 100 pF is then in series with the bottom 50 pF, giving $\\dfrac{100\\times50}{150} = \\dfrac{100}{3}$ pF.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2019-physics-q52.webp"
     },
     {
       "n": 53,

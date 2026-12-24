@@ -447,7 +447,8 @@
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
       "explanation": "Upper branch: $6\\mu F$ and $12\\mu F$ in series give $\\dfrac{6\\times12}{18}=4\\mu F$. In parallel with $4\\mu F$ this is $8\\mu F$, and in series with $2\\mu F$ it gives $\\dfrac{2\\times8}{10}=1.6\\mu F$. Lower branch: $2\\mu F$ and $2\\mu F$ in series give $1\\mu F$. In parallel with $1\\mu F$ this is $2\\mu F$, and in series with $8\\mu F$ it gives $\\dfrac{2\\times8}{10}=1.6\\mu F$. The two branches are in parallel, so the capacitance between $P$ and $B$ is $1.6+1.6=3.2\\mu F$. This is in series with $C$, so $\\dfrac{1}{C}=\\dfrac{1}{3}-\\dfrac{1}{3.2}=\\dfrac{0.2}{9.6}=\\dfrac{1}{48}$, which gives $C=48\\mu F$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2011-physics-q34.webp"
     },
     {
       "n": 35,
@@ -734,21 +735,25 @@
       "answer": 1,
       "chapter": "Semiconductor Electronics",
       "explanation": "In an n-p-n transistor the base is p-type while emitter and collector are n-type; a diode arrow points from p to n, so both the base-emitter and base-collector equivalent diodes have arrows pointing away from the base B towards E and C.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2011-physics-q56.webp",
+      "imgOpts": true
     },
     {
       "n": 57,
-      "q": "In the case of forward biasing of a p-n junction diode, which one of the following figures correctly depicts the direction of conventional current (indicated by an arrow mark)? [Each option shows a battery connected to a p-n junction diode with an arrow indicating the current direction, differing in arrow direction relative to the p and n regions]",
+      "q": "In the case of forward biasing of a p-n junction diode, which one of the following figures correctly depicts the direction of conventional current (indicated by an arrow mark)? [Each option shows the same circuit: a p-n junction diode with p on the left and n on the right, the battery's positive terminal joined to p and its negative terminal to n. One arrow is drawn in the p-region and one in the n-region; only the arrow directions differ]",
       "options": [
-        "Current arrow points from the n-region towards the battery's negative terminal",
-        "Current arrow points from the n-region towards the battery's positive terminal",
-        "Current arrows point towards the junction from both the p and n sides",
-        "Current flows from the p-terminal through the external circuit to the n-terminal"
+        "Both arrows point left, from the n-region to the p-region",
+        "Both arrows point away from the junction (left in the p-region, right in the n-region)",
+        "Both arrows point towards the junction (right in the p-region, left in the n-region)",
+        "Both arrows point right, from the p-region to the n-region"
       ],
       "answer": 3,
       "chapter": "Semiconductor Electronics",
-      "explanation": "In forward bias, conventional current flows from the p-side to the n-side inside the diode, and correspondingly in the external circuit it flows out of the p-terminal, through the circuit, and into the n-terminal (as per KEA key).",
-      "figure": true
+      "explanation": "In forward bias the battery's positive terminal is joined to p and its negative terminal to n. Conventional current leaves the positive terminal, enters the diode at the p-side, crosses the junction and leaves from the n-side to return to the negative terminal. Holes moving from p to n and electrons moving from n to p both give a current from p to n. So the arrows in both regions point from p to n, as in figure 4.",
+      "figure": true,
+      "img": "data/pyq/fig/2011-physics-q57.webp",
+      "imgOpts": true
     },
     {
       "n": 58,

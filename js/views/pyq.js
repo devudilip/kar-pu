@@ -1,7 +1,7 @@
 import { SUBJECTS, mySubjects, pyqIndex, pyqPaper, pyqId, KCET } from '../data.js';
 import { store } from '../store.js';
 import { launchExam } from './tests.js';
-import { el, esc, math, optionButton, LETTERS, reportLink, bindReportLinks } from '../ui.js';
+import { el, esc, math, optionButton, figureHtml, figurePill, LETTERS, reportLink, bindReportLinks } from '../ui.js';
 
 export default async function pyq([file], query = {}) {
   if (file) return browse(file, query);
@@ -32,8 +32,8 @@ async function browse(file, query = {}) {
     <h1>${esc(p.title || file)}</h1>
     <p class="muted">${p.questions.length} questions. Tap an option to check. ${p.source ? 'Source: ' + esc(p.source) : ''}</p>
     <div id="list">${p.questions.map((q, i) => `<div class="card" data-i="${i}">
-      <div class="muted">Q${q.n || i + 1}${q.chapter ? ' · ' + esc(q.chapter) : ''}${q.figure ? ' · <span class="pill warn">figure in original</span>' : ''}${q.disputed ? ' · <span class="pill warn" title="' + esc(q.note || '') + '">key disputed</span>' : ''}</div>
-      <div class="question">${q.q}</div>
+      <div class="muted">Q${q.n || i + 1}${q.chapter ? ' · ' + esc(q.chapter) : ''}${figurePill(q) ? ' · ' + figurePill(q) : ''}${q.disputed ? ' · <span class="pill warn" title="' + esc(q.note || '') + '">key disputed</span>' : ''}</div>
+      <div class="question">${q.q}</div>${figureHtml(q)}
       <div class="options">${q.options.map((o, j) => optionButton(o, j)).join('')}</div>
       <div class="exp"></div>
     </div>`).join('')}</div>
@@ -45,9 +45,9 @@ async function browse(file, query = {}) {
     card.querySelectorAll('.option').forEach((b) => b.addEventListener('click', () => {
       const j = +b.dataset.i;
       const also = q.alsoCorrect || [];
-      if (q.n) store.recordAttempt(pyqId(p.year || +file.slice(0, 4), p.subject, q.n), j === q.answer || also.includes(j));
-      card.querySelectorAll('.option').forEach((x) => { x.disabled = true; const k = +x.dataset.i; if (k === q.answer || also.includes(k)) x.classList.add('correct'); else if (k === j) x.classList.add('wrong'); });
-      const e = card.querySelector('.exp'); e.innerHTML = `<div class="explain"><b>Answer: ${LETTERS[q.answer]}${also.length ? ' (KEA also accepted ' + also.map((k) => LETTERS[k]).join(', ') + ')' : ''}${q.grace ? ' · KEA awarded grace marks (any answer counted)' : ''}</b>${q.explanation ? `<div>${q.explanation}</div>` : ''}${q.disputed ? `<div class="muted" style="margin-top:6px">⚠️ Official key is disputed: ${esc(q.note || '')}</div>` : ''}</div><div style="margin-top:6px">${reportLink(file + ' Q' + (q.n || i + 1))}</div>`; math(e); bindReportLinks(e);
+      if (q.n) store.recordAttempt(pyqId(p.year || +file.slice(0, 4), p.subject, q.n), q.noKey || j === q.answer || also.includes(j)); // noKey: no option is right, KEA gave everyone the mark
+      card.querySelectorAll('.option').forEach((x) => { x.disabled = true; const k = +x.dataset.i; if (q.noKey) return; if (k === q.answer || also.includes(k)) x.classList.add('correct'); else if (k === j) x.classList.add('wrong'); });
+      const e = card.querySelector('.exp'); e.innerHTML = `<div class="explain"><b>${q.noKey ? 'No option is correct' : 'Answer: ' + LETTERS[q.answer]}${also.length ? ' (KEA also accepted ' + also.map((k) => LETTERS[k]).join(', ') + ')' : ''}${q.grace ? ' · KEA awarded grace marks (any answer counted)' : ''}</b>${q.explanation ? `<div>${q.explanation}</div>` : ''}${q.disputed ? `<div class="muted" style="margin-top:6px">⚠️ Official key is disputed: ${esc(q.note || '')}</div>` : ''}</div><div style="margin-top:6px">${reportLink(file + ' Q' + (q.n || i + 1))}</div>`; math(e); bindReportLinks(e);
     }));
   });
   return node;

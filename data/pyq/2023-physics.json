@@ -35,7 +35,9 @@
     {
       "n": 3,
       "figure": true,
-      "q": "The truth table for the given circuit is [A and B feed a top gate that is XNOR (a curved-input gate with an output bubble) and a bottom gate that is XOR (curved-input gate, no bubble); both outputs feed a final NAND gate (AND-shape with output bubble) whose output is Y]",
+      "img": "data/pyq/fig/2023-physics-q3.webp",
+      "imgOpts": true,
+      "q": "The truth table for the given circuit is [A and B feed a top gate that is NOR (curved input side, output bubble) and a bottom gate that is AND (flat input side, no bubble); both outputs feed a final NAND gate (AND-shape with output bubble) whose output is Y]",
       "options": [
         "A,B→Y: (1,1)→1, (1,0)→0, (0,1)→1, (0,0)→1",
         "A,B→Y: (1,1)→1, (1,0)→1, (0,1)→1, (0,0)→1",
@@ -44,7 +46,7 @@
       ],
       "answer": 1,
       "chapter": "Semiconductor Electronics",
-      "explanation": "XOR(A,B) and XNOR(A,B) are always complements of each other, so NAND of the two outputs is $\\overline{X\\cdot\\overline{X}}=\\overline{0}=1$ for every input combination, giving Y = 1 always, which is option B."
+      "explanation": "The top gate gives $\\overline{A+B}$ (NOR), which is 1 only when A = B = 0. The bottom gate gives $A\\cdot B$ (AND), which is 1 only when A = B = 1. The two outputs are never 1 together, so their product is always 0 and the final NAND gives $Y=\\overline{0}=1$ for every input combination, which is option B."
     },
     {
       "n": 4,
@@ -140,6 +142,7 @@
     {
       "n": 11,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q11.webp",
       "q": "Seven identical discs are arranged in a planar pattern, so as to touch each other as shown in the figure [six discs arranged in a ring, each touching its two neighbours and the seventh disc at the centre]. Each disc has mass 'm' radius R. What is the moment of inertia of system of six discs about an axis passing through the centre of central disc and normal to plane of all discs?",
       "options": [
         "100 mR$^2$",
@@ -209,6 +212,7 @@
     {
       "n": 16,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q16.webp",
       "q": "The P-V diagram of a Carnot's engine is shown in the graph below [P(kPa) vs V(cm$^3$): a cycle A$\\to$B$\\to$C$\\to$D$\\to$A with A at V = 2.5, P = 1600; B at V $\\approx$ 3.75, P a little above 1200; C at V = 6.25, P = 400; D at V a little above 2.5, P $\\approx$ 1000 (midway between 800 and 1200)]. The engine uses 1 mole of an ideal gas as working substance. From the graph, the area enclosed by the P-V diagram is [The heat supplied to the gas is 8000 J]",
       "options": [
         "2000 J",
@@ -275,6 +279,7 @@
     {
       "n": 21,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q21.webp",
       "q": "In the situation shown in the diagram [a dipole with charge −Q at A and +Q at B, separated by 2a with midpoint O; a small charge −q is at point p directly above O at perpendicular distance r], magnitude of q $\\ll$ |Q| and r $\\gg$ a. The net force on the free charge −q and net torque on it about O at the instant shown are respectively [p = 2aQ is the dipole moment]",
       "options": [
         "$\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{pq}{r^2}\\hat k, \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{pq}{r^3}\\hat i$",
@@ -357,6 +362,7 @@
     {
       "n": 27,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q27.webp",
       "q": "A cubical Gaussian surface has side of length a = 10 cm. Electric field lines are parallel to x-axis as shown [cube with faces ABCD and EFGH normal to the x-axis]. The magnitudes of electric fields through surfaces ABCD and EFGH are 6kNC$^{-1}$ and 9kNC$^{-1}$ respectively. Then the total charge enclosed by the cube is [Take $\\varepsilon_0=9\\times10^{-12}$ Fm$^{-1}$]",
       "options": [
         "1.35 nC",
@@ -384,6 +390,7 @@
     {
       "n": 29,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q29.webp",
       "q": "Five capacitors each of value 1 μF are connected as shown in the figure [two 1μF capacitors in series from A form the top and bottom arms of a bridge, one 1μF capacitor bridges the midpoints, and two more 1μF capacitors in series form the arms leading to B, symmetric about the bridging capacitor]. The equivalent capacitance between A and B is",
       "options": [
         "1 μF",
@@ -424,7 +431,8 @@
     {
       "n": 32,
       "figure": true,
-      "q": "The equivalent resistance between the points A and B in the following circuit is [a ladder network: A connects through three 2Ω resistors in series along the top (open at the far end), B connects through three 2Ω resistors in series along the bottom (open at the far end), with three 2Ω resistors as vertical rungs joining the top and bottom rails at each junction]",
+      "img": "data/pyq/fig/2023-physics-q32.webp",
+      "q": "The equivalent resistance between the points A and B in the following circuit is [an infinite ladder network: each section has a 2Ω resistor in the top rail, a 2Ω resistor in the bottom rail and then a 2Ω vertical rung joining the rails; A and B are the left ends of the top and bottom rails; three sections are drawn and dotted lines show that the ladder continues indefinitely to the right]",
       "options": [
         "5.5 Ω",
         "0.05 Ω",
@@ -433,12 +441,13 @@
       ],
       "answer": 0,
       "chapter": "Current Electricity",
-      "explanation": "Reducing from the open (right) end: the rightmost rung (2Ω) in series with the top and bottom 2Ω segments (2+2Ω) forms a 6Ω path in parallel with the middle rung's 2Ω, giving 1.5Ω; that combines with the next 2Ω top+bottom segments (2+2Ω) to form a 5.5Ω path in parallel with the left rung's 2Ω, giving 22/15Ω; adding the outer 2Ω top and bottom segments gives 2+22/15+2 = 82/15 ≈ 5.5 Ω between A and B."
+      "explanation": "The dotted lines mean the ladder goes on without end, so removing the first section leaves the same resistance R. The first section is 2 Ω (top) and 2 Ω (bottom) in series with the 2 Ω rung in parallel with R: $R=4+\\frac{2R}{2+R}$. This gives $R^2-4R-8=0$, so $R=2+2\\sqrt{3}\\approx 5.46$ Ω, which is about 5.5 Ω (the negative root is rejected)."
     },
     {
       "n": 33,
       "figure": true,
-      "q": "A charged particle is subjected to acceleration in a cyclotron as shown [two D-shaped dees D$_1$, D$_2$ with an oscillator RFO connected across the gap, magnetic field $\\vec B$ into the plane, particle spiralling outward]. The charged particle undergoes increase in its speed",
+      "img": "data/pyq/fig/2023-physics-q33.webp",
+      "q": "A charged particle is subjected to acceleration in a cyclotron as shown [two D-shaped dees D$_1$, D$_2$ with an oscillator RFO connected across the gap, magnetic field $\\vec B$ out of the plane (shown by dots), particle spiralling outward]. The charged particle undergoes increase in its speed",
       "options": [
         "Only inside D$_2$",
         "Inside D$_1$, D$_2$ and the gaps",
@@ -622,6 +631,8 @@
     {
       "n": 47,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q47.webp",
+      "imgOpts": true,
       "q": "A square loop of side 2 cm enters a magnetic field with a constant speed of 2 cm s$^{-1}$ as shown [square loop of side 2 cm moving right with speed 2 cm/s into a field region of width 10 cm, B=0.5 T into the page]. The front edge enters the field at t = 0s. Which of the following graph correctly depicts the induced emf in the loop? (Take clockwise direction positive)",
       "options": [
         "Triangular rise to 2×10$^{-4}$ V from t=0 to 1s, zero from 1 to 5s, negative triangular dip from 5 to 6s",
@@ -688,6 +699,7 @@
     {
       "n": 52,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q52.webp",
       "q": "Total impedance of a series LCR circuit varies with angular frequency of the AC source connected to it as shown in the graph [Z vs ω curve, minimum Z$_{min}$ near ω=500 rad/s, with Z=√2 Z$_{min}$ at ω=400 and ω=600 rad/s]. The quality factor Q of the series LCR circuit is",
       "options": [
         "2.5",
@@ -728,6 +740,7 @@
     {
       "n": 55,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q55.webp",
       "q": "In an experiment to study photo-electric effect the observed variation of stopping potential with frequency of incident radiation is as shown in the figure [straight line graph of stopping potential V$_0$ vs frequency $\\nu$, cutting the frequency axis at $\\nu_0$ and rising linearly beyond it]. The slope and y-intercept respectively are",
       "options": [
         "$\\dfrac{h\\nu}{e},\\nu_0$",
@@ -755,6 +768,7 @@
     {
       "n": 57,
       "figure": true,
+      "img": "data/pyq/fig/2023-physics-q57.webp",
       "q": "Three energy levels of hydrogen atom and the corresponding wavelength of the emitted radiation due to different electron transition are as shown [E$_3$ at top, E$_2$ middle, E$_1$ bottom; $\\lambda_3$ is the E$_3\\to$E$_2$ transition, $\\lambda_1$ is the E$_2\\to$E$_1$ transition, $\\lambda_2$ is the direct E$_3\\to$E$_1$ transition]. Then",
       "options": [
         "$\\lambda_1=\\dfrac{\\lambda_2\\lambda_3}{\\lambda_2+\\lambda_3}$",

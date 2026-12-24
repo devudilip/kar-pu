@@ -28,6 +28,13 @@ export function fmtTime(sec) {
 export function fmtDate(ts) { return new Date(ts).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }); }
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
+// Past-paper diagram, cut from the original KEA paper (q.img). Tap to open it full size.
+export function figureHtml(q) {
+  if (!q.img) return '';
+  return `<figure class="qfig"><a href="${q.img}" target="_blank" rel="noopener"><img src="${q.img}" alt="Diagram from the original KCET paper" loading="lazy" decoding="async"></a><figcaption>From the original paper. Tap to enlarge.${q.imgOpts ? ' The options in the picture are in the same order as the buttons below.' : ''}</figcaption></figure>`;
+}
+export const figurePill = (q) => (q.figure && !q.img ? '<span class="pill warn">figure in original</span>' : '');
+
 export function optionButton(text, i, cls = '', disabled = false) {
   return `<button type="button" class="option ${cls}" data-i="${i}" ${disabled ? 'disabled' : ''}><span class="key">${LETTERS[i]}</span><span>${text}</span></button>`;
 }

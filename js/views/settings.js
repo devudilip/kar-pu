@@ -65,11 +65,11 @@ export default async function settings() {
       const files = [];
       const SUBJECTS = mySubjects(); const hasExtras = () => true;
       for (const s of SUBJECTS) for (const c of syl[s.id] || []) { if (c.count) { files.push(`data/questions/${s.id}/${c.file}`); if (c.puc === 2 && hasExtras(s)) files.push(`data/board/${s.id}/${c.file}`); } files.push(`data/pyq/chapters/${s.id}/${c.slug}.json`); }
-      for (const p of (await pyqIndex()).papers) if (SUBJECTS.some((s) => s.id === p.subject)) files.push(`data/pyq/${p.file}`);
+      for (const p of (await pyqIndex()).papers) if (SUBJECTS.some((s) => s.id === p.subject)) { files.push(`data/pyq/${p.file}`); for (const f of p.figs || []) files.push(f); } // figs: diagram pictures of that paper
       for (const s of SUBJECTS) { files.push(`data/flashcards/${s.id}.json`); files.push(`data/pools/${s.id}.json`); if (hasExtras(s)) { files.push(`data/concepts/${s.id}.json`); files.push(`data/likely/${s.id}.json`); } }
       let done = 0, failed = 0;
       for (const f of files) { try { const r = await fetch(f, { cache: 'reload' }); if (!r.ok) failed++; } catch { failed++; } done++; status.textContent = `Saving ${done}/${files.length}…`; }
-      status.textContent = failed ? `${files.length - failed} of ${files.length} files saved; ${failed} failed. Tap again on a steady connection.` : `All ${files.length} files saved: chapters, past papers and flashcards. You can use the app offline now.`;
+      status.textContent = failed ? `${files.length - failed} of ${files.length} files saved; ${failed} failed. Tap again on a steady connection.` : `All ${files.length} files saved: chapters, past papers with their diagrams, and flashcards. You can use the app offline now.`;
       toast(failed ? 'Some files did not save' : 'Saved for offline');
     } catch (err) { status.textContent = 'Could not save: ' + err.message; }
     btn.disabled = false;

@@ -26,6 +26,7 @@ for (const f of files) {
     if (!q.chapter) bad.push('no chapter'); else if (!titles.has(String(q.chapter).toLowerCase()) && !/^old syllabus:/i.test(q.chapter)) bad.push('chapter not in syllabus: ' + q.chapter);
     if (nums.has(q.n)) bad.push('duplicate n'); nums.add(q.n);
     const all = [q.q, ...(q.options || []), q.explanation].join(' '); if ((all.match(/\$/g) || []).length % 2) bad.push('odd $');
+    if (q.img && (q.img !== `data/pyq/fig/${year}-${subject}-q${q.n}.webp` || !fs.existsSync(root + q.img))) bad.push('img missing or misnamed');
     if (bad.length) { console.log(`${f} Q${q.n}: ${bad.join(', ')}`); problems++; }
   }
   const n = (p.questions || []).length;
@@ -33,7 +34,8 @@ for (const f of files) {
   if (!p.code) console.log(`WARN ${f}: no paper code recorded`);
   const pv = prov[`${year}-${subject}`] || {};
   const disputed = (p.questions || []).filter((q) => q.disputed).length;
-  papers.push({ year: +year, subject, file: f, count: n, code: p.code || '', disputed, keyProvenance: pv.key_provenance || '', keyFinality: pv.key_finality || '', note: [p.excluded?.length ? `${p.excluded.length} excluded by KEA` : '', p.missing?.length ? `${p.missing.length} missing in source` : ''].filter(Boolean).join(' · ') });
+  const figs = (p.questions || []).filter((q) => q.img).map((q) => q.img);
+  papers.push({ year: +year, subject, file: f, count: n, ...(figs.length ? { figs } : {}), code: p.code || '', disputed, keyProvenance: pv.key_provenance || '', keyFinality: pv.key_finality || '', note: [p.excluded?.length ? `${p.excluded.length} excluded by KEA` : '', p.missing?.length ? `${p.missing.length} missing in source` : ''].filter(Boolean).join(' · ') });
 }
 if (!only) {
   const idx = JSON.parse(fs.readFileSync(dir + 'index.json', 'utf8'));

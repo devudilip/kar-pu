@@ -1,7 +1,7 @@
 import { pyqIndex, getChapterPyq } from '../data.js';
 import { store } from '../store.js';
 import { launchExam } from './tests.js';
-import { esc, math, toast, optionButton, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks } from '../ui.js';
+import { esc, math, toast, optionButton, figureHtml, figurePill, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks } from '../ui.js';
 
 const PAGE = 15;
 
@@ -36,10 +36,10 @@ export async function renderChapterPyq(box, { subject, slug, title }) {
 
   function card(q) {
     const prev = store.attempt(q.id);
-    const pills = [q.figure ? '<span class="pill warn">figure in original</span>' : '', q.disputed ? `<span class="pill warn" title="${esc(q.note || '')}">key disputed</span>` : '', q.grace ? '<span class="pill">grace mark</span>' : ''].filter(Boolean).join(' ');
+    const pills = [figurePill(q), q.disputed ? `<span class="pill warn" title="${esc(q.note || '')}">key disputed</span>` : '', q.grace ? '<span class="pill">grace mark</span>' : ''].filter(Boolean).join(' ');
     return `<div class="card" data-id="${q.id}">
       <div class="row spread muted" style="margin-bottom:6px"><span><b>KCET ${q.year}</b> · Q${q.n} ${pills}</span><span>${prev ? (prev.last ? '✅' : '❌') : ''} <button class="btn small ghost bm">${store.isBookmarked(q.id) ? '★ Saved' : '☆ Save'}</button></span></div>
-      <div class="question">${q.q}</div>
+      <div class="question">${q.q}</div>${figureHtml(q)}
       <div class="options">${q.options.map((o, j) => optionButton(o, j)).join('')}</div>
       <div class="exp"></div>
     </div>`;
@@ -69,11 +69,11 @@ export async function renderChapterPyq(box, { subject, slug, title }) {
       el.querySelector('.bm').addEventListener('click', (e) => { const on = store.toggleBookmark(q.id); e.target.textContent = on ? '★ Saved' : '☆ Save'; toast(on ? 'Saved to bookmarks' : 'Removed bookmark'); });
       el.querySelectorAll('.option').forEach((b) => b.addEventListener('click', () => {
         const j = +b.dataset.i, also = q.alsoCorrect || [];
-        const ok = j === q.answer || also.includes(j); // grace marks scored any answer in the exam, but practice checks the key
+        const ok = q.noKey || j === q.answer || also.includes(j); // noKey: no option is right, KEA gave everyone the mark; // grace marks scored any answer in the exam, but practice checks the key
         store.recordAttempt(q.id, ok);
-        el.querySelectorAll('.option').forEach((x) => { x.disabled = true; const k = +x.dataset.i; if (k === q.answer || also.includes(k)) x.classList.add('correct'); else if (k === j) x.classList.add('wrong'); });
+        el.querySelectorAll('.option').forEach((x) => { x.disabled = true; const k = +x.dataset.i; if (q.noKey) return; if (k === q.answer || also.includes(k)) x.classList.add('correct'); else if (k === j) x.classList.add('wrong'); });
         const e = el.querySelector('.exp');
-        e.innerHTML = `<div class="explain"><b>${ok ? 'Correct!' : 'Wrong.'} Answer: ${LETTERS[q.answer]}${also.length ? ' (KEA also accepted ' + also.map((k) => LETTERS[k]).join(', ') + ')' : ''}${q.grace ? ' · KEA gave grace marks for this question' : ''}</b>${q.explanation ? `<div>${q.explanation}</div>` : ''}${q.disputed ? `<div class="muted" style="margin-top:6px">⚠️ Official key is disputed: ${esc(q.note || '')}</div>` : ''}</div>${ok ? '' : reasonChips(q.id)}<div style="margin-top:6px">${reportLink(q.file + ' Q' + q.n)}</div>`;
+        e.innerHTML = `<div class="explain"><b>${q.noKey ? 'No option is correct' : (ok ? 'Correct!' : 'Wrong.') + ' Answer: ' + LETTERS[q.answer]}${also.length ? ' (KEA also accepted ' + also.map((k) => LETTERS[k]).join(', ') + ')' : ''}${q.grace ? ' · KEA gave grace marks for this question' : ''}</b>${q.explanation ? `<div>${q.explanation}</div>` : ''}${q.disputed ? `<div class="muted" style="margin-top:6px">⚠️ Official key is disputed: ${esc(q.note || '')}</div>` : ''}</div>${ok ? '' : reasonChips(q.id)}<div style="margin-top:6px">${reportLink(q.file + ' Q' + q.n)}</div>`;
         math(e); bindReasonChips(e); bindReportLinks(e);
       }));
     });

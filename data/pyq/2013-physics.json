@@ -63,7 +63,8 @@
       "alsoCorrect": [
         2
       ],
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q4.webp"
     },
     {
       "n": 5,
@@ -80,7 +81,7 @@
     },
     {
       "n": 6,
-      "q": "Earth is moving around the Sun in elliptical orbit as shown. The ratio of OB and OA is R. Then the ratio of speed of Earth at A and B is [an ellipse with the Sun at its centre O; A is the topmost point (end of the minor axis) and B is the rightmost point (end of the major axis); OB/OA = R]",
+      "q": "Earth is moving around the Sun in elliptical orbit as shown. The ratio of OB and OA is R. Then the ratio of speed of Earth at A and B is [an ellipse with the Sun (O) at the left focus; A is the point on the orbit directly above the Sun, so OA is vertical; B is the far right end of the major axis; OB/OA = R]",
       "options": [
         "R$^{-1}$",
         "$\\sqrt{R}$",
@@ -89,9 +90,12 @@
       ],
       "answer": 2,
       "chapter": "Gravitation",
-      "explanation": "By conservation of angular momentum (areal velocity) about O, speed is inversely proportional to distance from O, so the ratio of speeds at A and B equals OB:OA = R. KEA awarded grace marks for this question, likely because of the ambiguous figure (the Sun should really be at a focus, not the centre, of the ellipse).",
+      "explanation": "The Earth's angular momentum about the Sun (O) is conserved, so $v\\,r\\sin\\phi$ is the same everywhere, where $\\phi$ is the angle between the velocity and the line from the Sun. At B, the farthest point, $\\phi=90^\\circ$. If the velocity at A is also taken as perpendicular to OA, then $v_A\\cdot OA=v_B\\cdot OB$, so $\\dfrac{v_A}{v_B}=\\dfrac{OB}{OA}=R$, which is the intended answer. Strictly, the velocity at A in this figure is not perpendicular to OA, so the exact ratio is $\\dfrac{R}{\\sin\\phi_A}$, a little more than R. KEA gave a grace mark for this question.",
       "grace": true,
-      "figure": true
+      "disputed": true,
+      "note": "KEA gave a grace mark and named no correct option. Option 3 (R) is the intended answer, but it is exact only if the velocity at A is perpendicular to OA, which is not so in the figure. The paper also printed \"ratio of Earth at A and B\"; the word \"speed\" was missing and has been added here.",
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q6.webp"
     },
     {
       "n": 7,
@@ -225,7 +229,8 @@
       "alsoCorrect": [
         3
       ],
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q16.webp"
     },
     {
       "n": 17,
@@ -320,7 +325,7 @@
     },
     {
       "n": 24,
-      "q": "A uniform electric field in the plane of the paper as shown. Here A, B, C, D are the points on the circle. V$_1$, V$_2$, V$_3$, V$_4$ are the potentials at those points respectively. Then [horizontal field lines pass through a circle; A is the topmost point and B the bottommost point of the circle (both on the vertical diameter), while C and D lie on the horizontal diameter, C on the left and D on the right]",
+      "q": "A uniform electric field in the plane of the paper as shown. Here A, B, C, D are the points on the circle. V$_1$, V$_2$, V$_3$, V$_4$ are the potentials at those points respectively. Then [four horizontal field lines E pointing right, with a circle drawn across them; A is the topmost point of the circle on the first line and B the bottommost point on the fourth line; C is on the left side of the circle on the second line, a little above the centre; D is on the right side on the third line, a little below the centre]",
       "options": [
         "V$_A$ = V$_C$, V$_B$ = V$_D$",
         "V$_A$ = V$_C$, V$_B$ > V$_D$",
@@ -329,9 +334,13 @@
       ],
       "answer": 3,
       "chapter": "Electric Charges and Fields",
-      "explanation": "The circle represents a conductor placed in the uniform field; in electrostatic equilibrium its entire surface is one equipotential, so all four points share the same potential (in particular V_A = V_B and V_C = V_D). KEA marked this question for grace marks.",
+      "explanation": "In a uniform field, points on the same line perpendicular to the field are at the same potential, and the potential falls along the direction of the field. A and B lie on the same vertical line, so $V_A=V_B$. C is to the left of this line and D is to the right, so $V_C>V_A=V_B>V_D$. So none of the four options is correct for this figure. KEA gave every student the mark for this question.",
       "grace": true,
-      "figure": true
+      "disputed": true,
+      "note": "KEA gave a grace mark and named no correct option. For the printed figure C is at a higher potential than D, so none of the four options is correct.",
+ "noKey": true,
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q24.webp"
     },
     {
       "n": 25,
@@ -384,7 +393,8 @@
       "answer": 1,
       "chapter": "Electrostatic Potential and Capacitance",
       "explanation": "Writing charge-conservation (node) equations for this capacitor bridge with the given source and requiring the total charge drawn to equal 0.75 mC gives C = 2 $\\mu$F.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q28.webp"
     },
     {
       "n": 29,
@@ -398,7 +408,8 @@
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
       "explanation": "The charge on the isolated middle plate Q splits between its two faces inversely with distance (since both P and R are grounded): the face towards P (gap $d$) carries $\\dfrac23$ of the total charge. $V_Q=\\dfrac{q_{top}\\,d}{\\epsilon_0 A}=\\dfrac{(2/3)(8.85\\times10^{-8})(2\\times10^{-3})}{8.85\\times10^{-12}\\times2}\\approx6.67$ V.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q29.webp"
     },
     {
       "n": 30,
@@ -427,7 +438,8 @@
       "chapter": "Current Electricity",
       "explanation": "The second parallel branch's resistance value is not legible/printed on this scanned copy, so the circuit cannot be solved exactly as given; taking that resistor as 10 $\\Omega$ reproduces E = 120 V, R$_1$ = 60 $\\Omega$ (option 2). KEA granted grace marks for this question, most likely because of a missing value in the original figure.",
       "grace": true,
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q31.webp"
     },
     {
       "n": 32,
@@ -493,7 +505,8 @@
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
       "explanation": "Field at O due to the loop $=\\dfrac{\\mu_0I_1}{2R}$; field at O due to the wire (at distance $2R$) $=\\dfrac{\\mu_0I_2}{2\\pi(2R)}=\\dfrac{\\mu_0I_2}{4\\pi R}$. Equating (opposing directions) gives $I_1/I_2=\\dfrac{1}{2\\pi}$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q36.webp"
     },
     {
       "n": 37,
@@ -561,7 +574,8 @@
       "answer": 1,
       "chapter": "Current Electricity",
       "explanation": "Current splits as $I_R:I_{2R}=2:1$ (inversely as resistance). Heat $\\propto I^2R$: $H_R:H_{2R}=\\left(\\dfrac{2I}{3}\\right)^2R:\\left(\\dfrac{I}{3}\\right)^2(2R)=4:2$; with $H_{1.5R}=I^2(1.5R)$, overall $H_R:H_{2R}:H_{1.5R}=\\dfrac49:\\dfrac29:\\dfrac32=8:4:27$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q41.webp"
     },
     {
       "n": 42,
@@ -644,7 +658,8 @@
       "answer": 0,
       "chapter": "Atoms",
       "explanation": "$\\lambda\\propto1/\\Delta E$. $\\Delta E(3E\\to E)=2E$ gives $\\lambda$; $\\Delta E(5E/3\\to E)=2E/3$, one-third as much, so its wavelength is three times as long: $3\\lambda$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2013-physics-q47.webp"
     },
     {
       "n": 48,

@@ -59,7 +59,9 @@
       "answer": 0,
       "chapter": "Motion in a Plane",
       "explanation": "At $X$ the ball moves up and forward, so gravity acts vertically down while air drag acts opposite to the velocity (backward along the path); these two forces (drag down-and-to-left, gravity straight down) match option 1 (as per KEA key).",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q4.webp",
+      "imgOpts": true
     },
     {
       "n": 5,
@@ -76,7 +78,7 @@
     },
     {
       "n": 6,
-      "q": "The moment of inertia of a circular disc of radius 2 m and mass 1 kg about an axis passing through the centre of mass but perpendicular to the plane of the disc is 2 kg m$^2$. Its moment of inertia about an axis parallel to this axis but passing through the edge of the disc is ........................ (See the given figure) [three views of the disc: the central perpendicular axis $x$-$y$, and the parallel edge axis $x_1$-$y_1$].",
+      "q": "The moment of inertia of a circular disc of radius 2 m and mass 1 kg about an axis passing through the centre of mass but perpendicular to the plane of the disc is 2 kg m$^2$. Its moment of inertia about an axis parallel to this axis but passing through the edge of the disc is ........................ (See the given figure) [two drawings of the disc: the first shows only the central axis $x$-$y$; the second shows the central axis $x$-$y$ and a parallel axis $x$-$y_1$ touching the edge of the disc].",
       "options": [
         "10 kg m$^2$",
         "6 kg m$^2$",
@@ -86,7 +88,8 @@
       "answer": 1,
       "chapter": "System of Particles and Rotational Motion",
       "explanation": "By the parallel axis theorem, $I_{edge}=I_{cm}+MR^2=2+(1)(2)^2=6$ kg m$^2$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q6.webp"
     },
     {
       "n": 7,
@@ -259,7 +262,7 @@
     },
     {
       "n": 20,
-      "q": "Two small spheres of masses $M_1$ and $M_2$ are suspended by weightless insulating threads of lengths $L_1$ and $L_2$. The spheres carry charges of $Q_1$ and $Q_2$ respectively. The spheres are suspended such that they are in level with one another and the threads are inclined to the vertical at angles of $\\theta_1$ and $\\theta_2$ as shown [both threads hang from a common support level, spheres with charges $+Q_1$ and $+Q_2$ facing each other]. Which one of the following conditions is essential, if $\\theta_1=\\theta_2$?",
+      "q": "Two small spheres of masses $M_1$ and $M_2$ are suspended by weightless insulating threads of lengths $L_1$ and $L_2$. The spheres carry charges of $Q_1$ and $Q_2$ respectively. The spheres are suspended such that they are in level with one another and the threads are inclined to the vertical at angles of $\\theta_1$ and $\\theta_2$ as shown [the threads hang from two separate supports, the support of $L_2$ being higher than that of $L_1$; the spheres, with charges $+Q_1$ and $+Q_2$, are at the same level and the threads lean away from each other]. Which one of the following conditions is essential, if $\\theta_1=\\theta_2$?",
       "options": [
         "$Q_1=Q_2$",
         "$L_1=L_2$",
@@ -269,7 +272,8 @@
       "answer": 3,
       "chapter": "Electric Charges and Fields",
       "explanation": "Each sphere is in equilibrium under gravity, tension and the same mutual Coulomb force $F$ (Newton's third law); $\\tan\\theta=F/(Mg)$. Equal angles require $M_1=M_2$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q20.webp"
     },
     {
       "n": 21,
@@ -283,7 +287,8 @@
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
       "explanation": "Using $\\dfrac{n_2}{v}-\\dfrac{n_1}{u}=\\dfrac{n_2-n_1}{R}$ with the sign convention, checking both stated conditions shows the image is virtual in each case, so both (a) and (b) are correct (as per KEA key).",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q21.webp"
     },
     {
       "n": 22,
@@ -297,7 +302,8 @@
       "answer": 2,
       "chapter": "Ray Optics and Optical Instruments",
       "explanation": "Since the interfaces are parallel, the angle of refraction into $B$ equals the angle of incidence at the $B$–$C$ surface. Applying Snell's law: $n_1\\sin\\theta=n_2\\sin r$ at $A$–$B$, and the grazing condition at $B$–$C$ gives $n_2\\sin r=n_3$. Hence $n_1\\sin\\theta=n_3$, so $\\sin\\theta=n_3/n_1$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q22.webp"
     },
     {
       "n": 23,
@@ -376,7 +382,8 @@
       "answer": 3,
       "chapter": "Electrostatic Potential and Capacitance",
       "explanation": "Equipotential surfaces are perpendicular to $E$, i.e. vertical lines here; so all points in the same column as the shaded point are at the same potential — that column has 3 other points.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q28.webp"
     },
     {
       "n": 29,
@@ -406,7 +413,7 @@
     },
     {
       "n": 31,
-      "q": "All capacitors used in the diagram are identical and each is of capacitance $C$ [three parallel branches connect $A$ to $B$; each branch contains two capacitors in series]. Then the effective capacitance between the points $A$ and $B$ is .....................",
+      "q": "All capacitors used in the diagram are identical and each is of capacitance $C$ [six capacitors in a row from $A$ to $B$; connecting wires put the first three in parallel between $A$ and the middle junction, and the last three in parallel between the middle junction and $B$]. Then the effective capacitance between the points $A$ and $B$ is .....................",
       "options": [
         "$C$",
         "$3C$",
@@ -415,8 +422,9 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Each branch (two capacitors in series) has capacitance $C/2$; three such branches in parallel give $3\\times C/2=1.5C$.",
-      "figure": true
+      "explanation": "Call the junction between the third and fourth capacitors $M$. The connecting wires place each of the first three capacitors directly between $A$ and $M$, so they are in parallel: $C+C+C=3C$. In the same way the last three are in parallel between $M$ and $B$: $3C$. These two groups are in series, so $C_{AB}=\\dfrac{3C\\times 3C}{3C+3C}=1.5C$.",
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q31.webp"
     },
     {
       "n": 32,
@@ -471,7 +479,8 @@
       "answer": 2,
       "chapter": "Current Electricity",
       "explanation": "$B$ and $C$ in parallel give $R_{BC}=\\dfrac{1.5R\\times3R}{4.5R}=R$, equal to $R_A$. The same current flows through $A$ and through the $B$–$C$ combination, and since their resistances are equal, $V_1=V_2=V_3$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q35.webp"
     },
     {
       "n": 36,
@@ -484,13 +493,15 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "Applying KCL at $D$: $(70-V_D)/10=V_D/20+(V_D-10)/30\\Rightarrow V_D=40$ V. Currents: $I_{AD}=3$ A, $I_{DB}=2$ A, $I_{DC}=1$ A, ratio $3:2:1$. (KEA awarded grace marks for this question, possibly due to the option printed as 'AB' instead of 'AD'.)",
+      "explanation": "Applying KCL at $D$: $(70-V_D)/10=V_D/20+(V_D-10)/30\\Rightarrow V_D=40$ V. Currents: $I_{AD}=3$ A, $I_{DB}=2$ A, $I_{DC}=1$ A, ratio $3:2:1$. (The paper printed 'AB' instead of 'AD' in option 2, which looks like a misprint and is corrected here. KEA awarded a grace mark for this question.)",
       "grace": true,
-      "figure": true
+      "note": "KEA gave a grace mark. The paper printed option 2 as 'currents in the paths AB, DB and DC', which looks like a misprint for AD, DB and DC. It is corrected here, and option 2 is then the right answer.",
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q36.webp"
     },
     {
       "n": 37,
-      "q": "$B_1$, $B_2$ and $B_3$ are the three identical bulbs connected to a battery of steady e.m.f. with key $K$ closed [$B_1$ in series with $K$; $B_2$ and $B_3$ in parallel with each other, this combination in series with $B_1$]. What happens to the brightness of the bulbs $B_1$ and $B_2$ when the key is opened?",
+      "q": "$B_1$, $B_2$ and $B_3$ are the three identical bulbs connected to a battery of steady e.m.f. with key $K$ closed [$B_1$ is in the main line from the battery; $K$ is in series with $B_3$, and this branch is in parallel with $B_2$]. What happens to the brightness of the bulbs $B_1$ and $B_2$ when the key is opened?",
       "options": [
         "Brightness of the bulb, $B_1$ decreases and that of $B_2$ increases.",
         "Brightness of the bulbs $B_1$ and $B_2$ decreases.",
@@ -500,7 +511,8 @@
       "answer": 0,
       "chapter": "Current Electricity",
       "explanation": "With $K$ closed, $B_1$ carries the full circuit current while $B_2$ and $B_3$ share it equally. Opening $K$ (which controls the $B_3$ branch) increases the total resistance, so the current through $B_1$ decreases (dimmer); this reduced current now flows entirely through $B_2$, which is more than $B_2$'s earlier share, so $B_2$ brightens.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q37.webp"
     },
     {
       "n": 38,
@@ -527,7 +539,8 @@
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
       "explanation": "The net field at the centre vanishes only when the thick (low-resistance) and thin (high-resistance) sides are arranged symmetrically about the centre, as in $P$ and $R$, so that contributions from opposite sides cancel exactly; the arrangement in $Q$ is asymmetric and leaves a net field.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q39.webp"
     },
     {
       "n": 40,
@@ -554,7 +567,8 @@
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
       "explanation": "At $M$, the fields due to the two (oppositely directed, since $M$ lies between them) wires give $B=k(2-1)=k$, where $k=\\mu_0/2\\pi d$. Switching off the 2A wire leaves only the 1A wire's field at $M$, again of magnitude $k$ (though reversed in direction) — the same magnitude $B$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q41.webp"
     },
     {
       "n": 42,
@@ -568,7 +582,8 @@
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
       "explanation": "For the electron to travel undeflected, $qE=qvB\\Rightarrow v=E/B$. With $E=\\sigma/\\epsilon_0$, time $t=l/v=\\dfrac{\\epsilon_0lB}{\\sigma}$.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q42.webp"
     },
     {
       "n": 43,
@@ -621,7 +636,8 @@
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
       "explanation": "An arc that is a fraction $f$ of a circle of radius $r$ gives $B=f\\,\\dfrac{\\mu_0I}{2r}$ at its centre. The three-quarter arc of radius $R$ gives $\\dfrac34\\cdot\\dfrac{\\mu_0I}{2R}=\\dfrac{3}{8}\\dfrac{\\mu_0I}{R}$. The quarter arc of radius $2R$ gives $\\dfrac14\\cdot\\dfrac{\\mu_0I}{2(2R)}=\\dfrac{1}{16}\\dfrac{\\mu_0I}{R}$. The straight parts $AB$ and $CD$ point along lines through $M$, so they give no field there. The current is clockwise in both arcs, so both fields point into the plane of the paper and add: $\\dfrac38+\\dfrac1{16}=\\dfrac{7}{16}$. The field is $\\dfrac{7}{16}\\dfrac{\\mu_0I}{R}$, into the plane of the paper.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q46.webp"
     },
     {
       "n": 47,
@@ -700,7 +716,8 @@
       "answer": 3,
       "chapter": "Nuclei",
       "explanation": "Fusing two nuclei of mass number 51–100 (lower binding energy per nucleon, per the graph) into one nucleus of mass number 100–200 (higher binding energy per nucleon) releases energy.",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q52.webp"
     },
     {
       "n": 53,
@@ -793,7 +810,8 @@
       "answer": 2,
       "chapter": "Semiconductor Electronics",
       "explanation": "Working out the truth table of the given two-gate cascade shows it reproduces the OR operation on the inputs (as per KEA key).",
-      "figure": true
+      "figure": true,
+      "img": "data/pyq/fig/2010-physics-q59.webp"
     },
     {
       "n": 60,
