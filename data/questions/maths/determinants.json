@@ -1,5 +1,5 @@
 {
-  "notes": "<h3>Definition & basic properties</h3><ul><li>For $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, $|A|=ad-bc$. For a $3\\times3$ matrix, expand along any row/column using cofactors: $|A|=\\sum a_{ij}C_{ij}$.</li><li>$|A|=|A^T|$. If two rows/columns are identical or proportional, $|A|=0$. Swapping two rows/columns changes the sign of $|A|$.</li><li>$|kA|=k^n|A|$ for an $n\\times n$ matrix (each row scaled by $k$ multiplies $|A|$ by $k$ per row).</li><li>$|AB|=|A||B|$ (product rule). $|A^{-1}|=1/|A|$ (needs $|A|\\ne0$).</li></ul><h3>Area of a triangle</h3><ul><li>Vertices $(x_1,y_1),(x_2,y_2),(x_3,y_3)$: Area $=\\dfrac12\\left|\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\right|$. If this determinant is 0, the points are collinear.</li></ul><h3>Minors, cofactors, adjoint</h3><ul><li>Minor $M_{ij}$ = determinant left after deleting row $i$, column $j$. Cofactor $C_{ij}=(-1)^{i+j}M_{ij}$.</li><li>$\\text{adj}(A)$ = transpose of the cofactor matrix. Key identity: $A\\cdot\\text{adj}(A)=\\text{adj}(A)\\cdot A=|A|I$.</li><li>$A^{-1}=\\dfrac{1}{|A|}\\text{adj}(A)$, valid only if $A$ is <b>non-singular</b> ($|A|\\ne0$).</li><li>For a $2\\times2$ matrix $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, adjoint is $\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.</li></ul><h3>Solving equations: Cramer's rule</h3><table><tr><th>Case</th><th>Condition</th></tr><tr><td>Unique solution</td><td>$\\Delta\\ne0$; $x=\\Delta_x/\\Delta$, etc.</td></tr><tr><td>Infinitely many / no solution</td><td>$\\Delta=0$ and $\\Delta_x=\\Delta_y=\\Delta_z=0$ (consistent, infinite) or at least one $\\Delta_i\\ne0$ (inconsistent)</td></tr></table><h3>Special results</h3><ul><li>$|\\text{adj}(A)|=|A|^{n-1}$ for $n\\times n$ matrix.</li><li>A square matrix is invertible $\\iff$ it is non-singular $\\iff |A|\\ne0$.</li><li>Determinant of a triangular/diagonal matrix = product of diagonal entries.</li></ul><h3>Exam tip</h3><p>KCET usually asks 2-3 questions from this chapter: one direct $2\\times2$/$3\\times3$ evaluation, one on area of triangle or collinearity, and one on adjoint/inverse or a system of equations via Cramer's rule. Practising cofactor expansion along the row/column with most zeros saves time.</p>",
+  "notes": "<h3>Definition & basic properties</h3><ul><li>For $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, $|A|=ad-bc$. For a $3\\times3$ matrix, expand along any row/column using cofactors: $|A|=\\sum a_{ij}C_{ij}$.</li><li>$|A|=|A^T|$. If two rows/columns are identical or proportional, $|A|=0$. Swapping two rows/columns changes the sign of $|A|$.</li><li>$|kA|=k^n|A|$ for an $n\\times n$ matrix (each row scaled by $k$ multiplies $|A|$ by $k$ per row).</li><li>$|AB|=|A||B|$ (product rule). $|A^{-1}|=1/|A|$ (needs $|A|\\ne0$).</li></ul><h3>Area of a triangle</h3><ul><li>Vertices $(x_1,y_1),(x_2,y_2),(x_3,y_3)$: Area $=\\dfrac12\\left|\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\right|$. If this determinant is 0, the points are collinear.</li></ul><h3>Minors, cofactors, adjoint</h3><ul><li>Minor $M_{ij}$ = determinant left after deleting row $i$, column $j$. Cofactor $C_{ij}=(-1)^{i+j}M_{ij}$.</li><li>$\\text{adj}(A)$ = transpose of the cofactor matrix. Key identity: $A\\cdot\\text{adj}(A)=\\text{adj}(A)\\cdot A=|A|I$.</li><li>$A^{-1}=\\dfrac{1}{|A|}\\text{adj}(A)$, valid only if $A$ is <b>non-singular</b> ($|A|\\ne0$).</li><li>For a $2\\times2$ matrix $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, adjoint is $\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.</li></ul><h3>Solving equations: Cramer's rule</h3><table><tr><th>Case</th><th>Condition</th></tr><tr><td>Unique solution</td><td>$\\Delta\\ne0$; $x=\\Delta_x/\\Delta$, etc.</td></tr><tr><td>Infinitely many / no solution</td><td>$\\Delta=0$ and at least one $\\Delta_i\\ne0$: no solution (inconsistent). $\\Delta=0$ and $\\Delta_x=\\Delta_y=\\Delta_z=0$: infinitely many solutions or no solution, so check the equations directly</td></tr></table><h3>Special results</h3><ul><li>$|\\text{adj}(A)|=|A|^{n-1}$ for $n\\times n$ matrix.</li><li>A square matrix is invertible $\\iff$ it is non-singular $\\iff |A|\\ne0$.</li><li>Determinant of a triangular/diagonal matrix = product of diagonal entries.</li></ul><h3>Exam tip</h3><p>KCET usually asks 2-3 questions from this chapter: one direct $2\\times2$/$3\\times3$ evaluation, one on area of triangle or collinearity, and one on adjoint/inverse or a system of equations via Cramer's rule. Practising cofactor expansion along the row/column with most zeros saves time.</p>",
   "questions": [
     {
       "id": "mat-determinants-001",
@@ -199,7 +199,7 @@
     },
     {
       "id": "mat-determinants-015",
-      "q": "For what value of $k$ are the points $(k,2)$, $(2,4)$ and $(3,2)$ collinear?",
+      "q": "For what value of $k$ are the points $(k,2)$, $(2,4)$ and $(1,6)$ collinear?",
       "options": [
         "$k=1$",
         "$k=3$",
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Collinear $\\Rightarrow \\begin{vmatrix}k&2&1\\\\2&4&1\\\\3&2&1\\end{vmatrix}=0$. Expanding: $k(4-2)-2(2-3)+1(4-12)=2k+2-8=2k-6=0\\Rightarrow k=3$.",
+      "explanation": "Collinear $\\Rightarrow \\begin{vmatrix}k&2&1\\\\2&4&1\\\\1&6&1\\end{vmatrix}=0$. Expanding: $k(4-6)-2(2-1)+1(12-4)=-2k-2+8=6-2k=0\\Rightarrow k=3$.",
       "trick": "Set the area (collinearity) determinant to $0$ and solve the linear equation."
     },
     {
@@ -549,7 +549,7 @@
     },
     {
       "id": "mat-determinants-040",
-      "q": "The determinant $\\begin{vmatrix}102&18&36\\\\1&3&4\\\\17&3&6\\end{vmatrix}$ can be simplified by first taking out a common factor of",
+      "q": "To simplify the determinant $\\begin{vmatrix}102&18&36\\\\1&3&4\\\\17&3&6\\end{vmatrix}$, the greatest common factor that can be taken out of row 1 is",
       "options": [
         "$2$ from row 1",
         "$18$ from row 1",
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Row 1 entries $102,18,36$ are all divisible by $6$ ($=17\\times6,3\\times6,6\\times6$), so $6$ can be factored out of row 1 to simplify the calculation.",
+      "explanation": "Row 1 entries $102,18,36$ are $17\\times6,3\\times6,6\\times6$, and $17,3,6$ have no common factor, so the greatest common factor is $6$. Taking it out makes row 1 the same as row 3, so the determinant is $0$.",
       "trick": "Spot the GCD of a row's entries and factor it out before expanding."
     }
   ]

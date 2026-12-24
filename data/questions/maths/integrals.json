@@ -195,7 +195,7 @@
       "answer": 3,
       "difficulty": "easy",
       "explanation": "$\\sin^7x$ is an odd function, so the integral over $[-a, a]$ is zero.",
-      "trick": "Odd power of $\\sin$/$\\cos$ over symmetric limits $\\to$ integral is $0$ instantly."
+      "trick": "An odd power of $\\sin x$ is an odd function, so its integral over symmetric limits is $0$ instantly. This does not work for $\\cos x$, whose powers are all even functions."
     },
     {
       "id": "mat-integrals-015",
@@ -329,7 +329,7 @@
       "options": [
         "$\\tan^2x+C$",
         "$\\sec^2x+C$",
-        "$\\dfrac12\\sec^2x+C$",
+        "$\\dfrac12\\sec x\\tan x+C$",
         "$\\dfrac12\\tan^2x+C$"
       ],
       "answer": 3,
@@ -838,7 +838,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$x^3$ is odd and $\\cos x$ is even, so $x^3\\cos x$ is an odd function; an odd function's integral over an interval symmetric about $0$ is always zero. The other options are even or non-negative, giving nonzero integrals.",
+      "explanation": "$x^3$ is odd and $\\cos x$ is even, so $x^3\\cos x$ is an odd function; an odd function's integral over an interval symmetric about $0$ is always zero. In $x^2+\\sin x$ the odd part $\\sin x$ gives $0$ but $x^2$ gives $18$; $e^{-x^2}$ and $|x|+1$ are always positive. So the other three integrals are nonzero.",
       "trick": "odd × even = odd ⇒ integral over $[-a,a]$ is $0$ — check parity, not values."
     }
   ]
