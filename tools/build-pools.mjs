@@ -19,7 +19,7 @@ function shuffle(arr, rnd) { const a = arr.slice(); for (let i = a.length - 1; i
 const syl = JSON.parse(readFileSync(join(root, 'data/syllabus.json'), 'utf8'));
 mkdirSync(join(root, 'data/pools'), { recursive: true });
 console.log(`Pools built ${built}`);
-for (const subject of ['physics', 'chemistry', 'maths']) {
+for (const subject of ['physics', 'chemistry', 'maths', 'biology']) {
   const rnd = seededRandom(hash(`${built}:${subject}`));
   const chapters = [];
   for (const c of syl[subject] || []) {

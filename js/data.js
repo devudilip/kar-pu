@@ -11,9 +11,19 @@ async function getJSON(url) {
 export const SUBJECTS = [
   { id: 'physics', name: 'Physics', short: 'PHY' },
   { id: 'chemistry', name: 'Chemistry', short: 'CHE' },
-  { id: 'maths', name: 'Mathematics', short: 'MAT' }
+  { id: 'maths', name: 'Mathematics', short: 'MAT' },
+  { id: 'biology', name: 'Biology', short: 'BIO' }
 ];
-export const PFX = { physics: 'phy', chemistry: 'che', maths: 'mat' };
+export const PFX = { physics: 'phy', chemistry: 'che', maths: 'mat', biology: 'bio' };
+export const SUB_OF = Object.fromEntries(Object.entries(PFX).map(([s, p]) => [p, s]));
+// A student studies PCM (engineering), PCB (medical, agriculture, pharmacy) or all four. Saved in settings; PCM by default.
+export const STREAMS = {
+  pcm: { name: 'PCM', long: 'Physics, Chemistry, Maths', ids: ['physics', 'chemistry', 'maths'], daily: { physics: 4, chemistry: 3, maths: 3 } },
+  pcb: { name: 'PCB', long: 'Physics, Chemistry, Biology', ids: ['physics', 'chemistry', 'biology'], daily: { physics: 3, chemistry: 3, biology: 4 } },
+  pcmb: { name: 'PCMB', long: 'All four subjects', ids: ['physics', 'chemistry', 'maths', 'biology'], daily: { physics: 3, chemistry: 2, maths: 2, biology: 3 } }
+};
+export const stream = () => STREAMS[store.get().settings.stream] ? store.get().settings.stream : 'pcm';
+export const mySubjects = () => SUBJECTS.filter((s) => STREAMS[stream()].ids.includes(s.id));
 export const KCET = { questionsPerSubject: 60, minutesPerSubject: 80, marksPerQuestion: 1, negative: 0 };
 
 export async function syllabus() { return getJSON('data/syllabus.json'); }
@@ -58,11 +68,11 @@ function slugForTitle(syl, subject, title) {
 }
 // Load only the files needed for a list of question ids: chapter files for <pfx>-<slug>-<nnn>, paper files for kcet-<year>-<pfx>-<nn>.
 export async function questionsByIds(ids) {
-  const bySub = { phy: 'physics', che: 'chemistry', mat: 'maths' };
+  const bySub = SUB_OF;
   const groups = {};
   for (const id of ids) {
-    let m = /^(phy|che|mat)-(.+)-\d{3}$/.exec(id); if (m) { (groups[bySub[m[1]] + '/' + m[2]] ||= []).push(id); continue; }
-    m = /^kcet-(\d{4})-(phy|che|mat)-\d+$/.exec(id); if (m) (groups['pyq:' + m[1] + '-' + bySub[m[2]] + '.json'] ||= []).push(id);
+    let m = /^(phy|che|mat|bio)-(.+)-\d{3}$/.exec(id); if (m) { (groups[bySub[m[1]] + '/' + m[2]] ||= []).push(id); continue; }
+    m = /^kcet-(\d{4})-(phy|che|mat|bio)-\d+$/.exec(id); if (m) (groups['pyq:' + m[1] + '-' + bySub[m[2]] + '.json'] ||= []).push(id);
   }
   const out = {}; const keys = Object.keys(groups); let done = 0;
   progress(0, keys.length, 'Loading questions');
@@ -79,7 +89,7 @@ export async function questionsByIds(ids) {
 export async function sampleQuestions({ subjects, count, puc = 0, difficulty = '', rnd = Math.random }) {
   const syl = await syllabus();
   const chapters = [];
-  for (const s of subjects) for (const c of syl[s]) if (c.count && (!puc || c.puc === puc)) chapters.push({ s, c, w: c.weight || 1 });
+  for (const s of subjects) for (const c of syl[s] || []) if (c.count && (!puc || c.puc === puc)) chapters.push({ s, c, w: c.weight || 1 });
   const totalW = chapters.reduce((a, x) => a + x.w, 0);
   // allocate counts: expected share, then distribute remainder randomly
   let alloc = chapters.map((x) => ({ x, n: Math.floor(count * x.w / totalW), frac: (count * x.w / totalW) % 1 }));
@@ -138,7 +148,7 @@ export function shuffle(arr) { const a = arr.slice(); for (let i = a.length - 1;
 export async function pyqWeights() {
   const idx = await pyqIndex();
   const syl = await syllabus();
-  const out = { physics: {}, chemistry: {}, maths: {}, years: [] };
+  const out = { physics: {}, chemistry: {}, maths: {}, biology: {}, years: [] };
   for (const p of idx.papers) {
     let paper; try { paper = await pyqPaper(p.file); } catch { continue; }
     if (!out.years.includes(p.year)) out.years.push(p.year);

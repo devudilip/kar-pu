@@ -1,4 +1,4 @@
-import { SUBJECTS, syllabus, KCET } from '../data.js';
+import { SUBJECTS, mySubjects, syllabus, KCET } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, fmtDate, fmtTime, toast } from '../ui.js';
 import { savedExam, clearExam, timeLeft, CONFIG_KEY } from './exam.js';
@@ -19,7 +19,7 @@ export default async function tests([], query) {
   const syl = await syllabus();
   const st = store.get();
   const counts = {};
-  for (const s of SUBJECTS) counts[s.id] = syl[s.id].filter((c) => c.count).length;
+  for (const s of mySubjects()) counts[s.id] = (syl[s.id] || []).filter((c) => c.count).length;
 
   const history = st.tests.slice(0, 10).map((t) => `<tr><td><a href="#/result/${t.id}">${esc(t.title)}</a><div class="muted">${fmtDate(t.date)}</div></td><td>${t.correct}/${t.total}</td><td>${fmtTime(t.timeTaken)}</td></tr>`).join('');
 
@@ -28,12 +28,12 @@ export default async function tests([], query) {
     <div class="card">
       <h2 style="margin-top:0">Full KCET mock</h2>
       <p class="muted">Exact exam pattern: ${KCET.questionsPerSubject} questions, ${KCET.minutesPerSubject} minutes, one subject per paper, no negative marking. Questions are drawn from every chapter in proportion to KCET weightage.</p>
-      <div class="row">${SUBJECTS.map((s) => `<button class="btn" data-full="${s.id}">${s.name}</button>`).join('')}</div>
+      <div class="row">${mySubjects().map((s) => `<button class="btn" data-full="${s.id}">${s.name}</button>`).join('')}</div>
     </div>
     <div class="card">
       <h2 style="margin-top:0">Custom test</h2>
       <div class="stack">
-        <div class="checks">${SUBJECTS.map((s) => `<label><input type="checkbox" name="sub" value="${s.id}" ${(!query.subject || query.subject === s.id) ? 'checked' : ''}> ${s.name}</label>`).join('')}</div>
+        <div class="checks">${mySubjects().map((s) => `<label><input type="checkbox" name="sub" value="${s.id}" ${(!query.subject || query.subject === s.id) ? 'checked' : ''}> ${s.name}</label>`).join('')}</div>
         <label class="field">PUC year <select id="puc"><option value="0">Both</option><option value="1">1st PUC only</option><option value="2">2nd PUC only</option></select></label>
         <label class="field">Number of questions <input type="number" id="count" value="30" min="5" max="180"></label>
         <label class="field">Time (minutes) <input type="number" id="mins" value="40" min="1" max="240"></label>

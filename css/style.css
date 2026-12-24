@@ -4,8 +4,8 @@
   --bg: #fbf1ec; --card: #fffdf8; --text: #2a1a16; --muted: #6f534b; --border: #e6d6cf;
   --primary: #b8301c; --primary-2: #b8301c; --accent: #d9a441; --on-primary: #fff; --on-ok: #fff;
   --ok: #2f7d4f; --ok-bg: #e4f2e8; --bad: #b8301c; --bad-bg: #fbe3de; --warn-bg: #fbeed2; --warn-text: #92400e;
-  --phy: #b8301c; --chem: #2f7d4f; --math: #7a4b8f;
-  --phy-bg: #fbe3de; --chem-bg: #e4f2e8; --math-bg: #ede4f2;
+  --phy: #b8301c; --chem: #2f7d4f; --math: #7a4b8f; --bio: #1f6f8b;
+  --phy-bg: #fbe3de; --chem-bg: #e4f2e8; --math-bg: #ede4f2; --bio-bg: #dff0f5;
   --soft: #f1e3dc; --soft-2: #efe0d8; --selected-bg: #fbe9e4; --explain-bg: #f6ece6; --trick-bg: #fff7e6;
   --review-bg: #ede9fe; --review-border: #7c3aed; --review-border-soft: #c4b5fd; --review-text: #5b21b6;
   --toast-bg: #2a1a16; --toast-text: #fff; --scrim: rgba(251,241,236,.85); --shadow-rgb: 42,26,22;
@@ -19,8 +19,8 @@
   --bg: #1b1512; --card: #241c18; --text: #f3e9e3; --muted: #b8a39a; --border: #3a2d27;
   --primary: #e0634b; --primary-2: #e0634b; --accent: #e2b35a; --on-primary: #fff; --on-ok: #10241a;
   --ok: #5cb57e; --ok-bg: #1f3327; --bad: #e0634b; --bad-bg: #3a2320; --warn-bg: #3a301c; --warn-text: #f0c674;
-  --phy: #ec7a62; --chem: #6cc392; --math: #b58ad0;
-  --phy-bg: #3a2320; --chem-bg: #1f3327; --math-bg: #2e2238;
+  --phy: #ec7a62; --chem: #6cc392; --math: #b58ad0; --bio: #62b8d4;
+  --phy-bg: #3a2320; --chem-bg: #1f3327; --math-bg: #2e2238; --bio-bg: #1c3038;
   --soft: #33261f; --soft-2: #3a2d27; --selected-bg: #3a2420; --explain-bg: #2c221d; --trick-bg: #33291a;
   --review-bg: #2a2240; --review-border: #a78bfa; --review-border-soft: #6d5bb0; --review-text: #c4b5fd;
   --toast-bg: #f3e9e3; --toast-text: #1b1512; --scrim: rgba(27,21,18,.85); --shadow-rgb: 0,0,0;
@@ -80,6 +80,7 @@ p { margin: .5rem 0; }
 .subject-card { border-left: 6px solid var(--phy); }
 .subject-card[data-s="chemistry"] { border-left-color: var(--chem); }
 .subject-card[data-s="maths"] { border-left-color: var(--math); }
+.subject-card[data-s="biology"] { border-left-color: var(--bio); }
 .pill { display: inline-block; font-size: .75rem; padding: 2px 9px; border-radius: 999px; background: var(--soft); color: var(--primary); font-weight: 600; }
 .pill.ok { background: var(--ok-bg); color: var(--ok); } .pill.bad { background: var(--bad-bg); color: var(--bad); } .pill.warn { background: var(--warn-bg); color: var(--warn-text); }
 .pill.easy { background: var(--ok-bg); color: var(--ok); } .pill.medium { background: var(--warn-bg); color: var(--warn-text); } .pill.hard { background: var(--bad-bg); color: var(--bad); }
@@ -157,8 +158,8 @@ kbd { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: 
 .loader-text { font-weight: 700; margin-bottom: 8px; }
 /* Subject colours */
 .sub-ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 1.4rem; flex: 0 0 44px; }
-.sub-ico.physics { background: var(--phy-bg); } .sub-ico.chemistry { background: var(--chem-bg); } .sub-ico.maths { background: var(--math-bg); }
-.subject-card[data-s="physics"] .progress > span { background: var(--phy); } .subject-card[data-s="chemistry"] .progress > span { background: var(--chem); } .subject-card[data-s="maths"] .progress > span { background: var(--math); }
+.sub-ico.physics { background: var(--phy-bg); } .sub-ico.chemistry { background: var(--chem-bg); } .sub-ico.maths { background: var(--math-bg); } .sub-ico.biology { background: var(--bio-bg); }
+.subject-card[data-s="physics"] .progress > span { background: var(--phy); } .subject-card[data-s="chemistry"] .progress > span { background: var(--chem); } .subject-card[data-s="maths"] .progress > span { background: var(--math); } .subject-card[data-s="biology"] .progress > span { background: var(--bio); }
 .badge-review { display: inline-block; background: var(--review-bg); color: var(--review-text); border: 1px solid var(--review-border-soft); border-radius: 999px; padding: 2px 10px; font-size: .8rem; font-weight: 700; }
 .cta { font-size: 1.1rem; padding: 14px 22px; width: 100%; }
 .streak-pop { position: fixed; left: 50%; top: 30%; transform: translateX(-50%); background: var(--card); border: 2px solid var(--accent); border-radius: 16px; color: var(--text); padding: 14px 22px; font-size: 1.3rem; font-weight: 800; z-index: 55; animation: pop .9s ease-out forwards; pointer-events: none; }

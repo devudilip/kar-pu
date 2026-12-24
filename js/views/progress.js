@@ -1,4 +1,4 @@
-import { SUBJECTS, PFX, syllabus, questionsByIds } from '../data.js';
+import { mySubjects, PFX, syllabus, questionsByIds } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, bar, fmtDate, math, LETTERS, REASONS, reasonChips, bindReasonChips } from '../ui.js';
 
@@ -6,7 +6,8 @@ export default async function progress() {
   const syl = await syllabus();
   const st = store.get();
   const rows = [];
-  for (const s of SUBJECTS) for (const c of syl[s.id]) {
+  const SUBJECTS = mySubjects();
+  for (const s of SUBJECTS) for (const c of syl[s.id] || []) {
     if (!c.count) continue;
     const cs = store.prefixStats(`${PFX[s.id]}-${c.slug}-`, c.count);
     rows.push({ s: s.id, slug: c.slug, title: c.title, weight: c.weight, ...cs, acc: cs.attempted ? cs.correct / cs.attempted : null });

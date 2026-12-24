@@ -20,7 +20,7 @@ const data = await import('../js/data.js');
 let passed = 0; const t = async (name, fn) => { fetched.length = 0; events.length = 0; await fn(); passed++; console.log('ok  ', name); };
 const chapterFetches = () => fetched.filter((u) => u.startsWith('data/questions/'));
 
-for (const subject of ['physics', 'chemistry', 'maths']) {
+for (const subject of ['physics', 'chemistry', 'maths', 'biology']) {
   await t(`${subject}: 60-question mock uses the pool, 1 file, 60 unique ids, >=15 chapters`, async () => {
     const qs = await data.sampleQuestions({ subjects: [subject], count: 60, rnd: data.seededRandom(42) });
     assert.equal(qs.length, 60);

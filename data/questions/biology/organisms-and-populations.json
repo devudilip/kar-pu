@@ -1,0 +1,565 @@
+{
+  "notes": "<h3>Population attributes</h3><ul><li>Ecology studies interactions among organisms and with the physical environment. Four levels: <b>organisms, populations, communities, biomes</b>. Ramdeo Misra is the Father of Ecology in India.</li><li><b>Population</b>: individuals of a species in a well defined area that share or compete for similar resources and potentially interbreed. Natural selection acts at this level to evolve traits.</li><li>An individual has birth and death. A population has <b>birth rate and death rate</b> (per capita), <b>sex ratio</b> and <b>age distribution</b>.</li><li>Lotus: 20 plants gain 8 new ones in a year. Birth rate = 8/20 = 0.4 per lotus per year. Fruit flies: 4 of 40 die in a week. Death rate = 0.1 per fly per week.</li><li><b>Age pyramids</b>: expanding (broad base, many young), stable, declining (narrow base, few young).</li><li><b>Density (N)</b> need not be a count. Use per cent cover or biomass for a huge banyan among 200 Parthenium plants, fish caught per trap in a lake, and pug marks and faecal pellets for tigers.</li></ul><h3>Population growth</h3><ul><li>Natality (B) and immigration (I) increase density. Mortality (D) and emigration (E) decrease it.</li><li>$N_{t+1} = N_t + [(B + I) - (D + E)]$</li><li><b>r</b> = b − d = intrinsic rate of natural increase. Norway rat 0.015, flour beetle 0.12, human population of India in 1981: 0.0205.</li></ul><table><tr><th>Point</th><th>Exponential</th><th>Logistic (Verhulst-Pearl)</th></tr><tr><td>Resources</td><td>Unlimited</td><td>Limited</td></tr><tr><td>Equation</td><td>$dN/dt = rN$; $N_t = N_0e^{rt}$</td><td>$dN/dt = rN\\left(\\frac{K-N}{K}\\right)$</td></tr><tr><td>Curve</td><td>J shaped</td><td>Sigmoid (S shaped)</td></tr><tr><td>Phases</td><td>Keeps rising</td><td>Lag, acceleration, deceleration, asymptote at K</td></tr></table><ul><li><b>K = carrying capacity</b>, the largest number a habitat can support. The logistic model is more realistic.</li></ul><h3>Life history variation</h3><ul><li>Populations evolve to maximise reproductive fitness (<b>Darwinian fitness</b>, high r).</li><li>Breed once: Pacific salmon, bamboo. Breed many times: most birds and mammals.</li><li>Many small offspring: oysters, pelagic fishes. Few large offspring: birds, mammals.</li></ul><h3>Population interactions</h3><table><tr><th>Interaction</th><th>Species A</th><th>Species B</th></tr><tr><td>Mutualism</td><td>+</td><td>+</td></tr><tr><td>Competition</td><td>−</td><td>−</td></tr><tr><td>Predation</td><td>+</td><td>−</td></tr><tr><td>Parasitism</td><td>+</td><td>−</td></tr><tr><td>Commensalism</td><td>+</td><td>0</td></tr><tr><td>Amensalism</td><td>−</td><td>0</td></tr></table><ul><li><b>Predation</b> transfers energy, controls prey and keeps species diversity. A moth controlled the prickly pear cactus in Australia. When the starfish Pisaster was removed, more than 10 invertebrate species became extinct within a year.</li><li>Prey defences: camouflage (some insects, frogs); distasteful Monarch butterfly (chemical got as a caterpillar from a poisonous weed).</li><li>Plant defences: thorns (Acacia, cactus); cardiac glycosides (Calotropis); nicotine, caffeine, quinine, strychnine, opium. Nearly 25 per cent of insects are phytophagous.</li><li><b>Competition</b> can occur between unrelated species: flamingoes and fishes for zooplankton in South American lakes. The Abingdon tortoise (Galapagos) died out within a decade after goats came.</li><li><b>Competitive release</b>: a species spreads when its superior competitor is removed. Connell: larger barnacle Balanus excludes Chathamalus from the intertidal area (Scotland).</li><li><b>Gause's competitive exclusion principle</b>: two closely related species competing for the same resources cannot co-exist indefinitely. <b>Resource partitioning</b> avoids this: MacArthur's five warbler species.</li><li><b>Parasitism</b>: ectoparasites (lice, ticks, copepods, Cuscuta); endoparasites (liver fluke, with snail and fish as intermediate hosts). Parasites lose unneeded sense organs and digestive system, and gain suckers and high reproductive capacity.</li><li><b>Brood parasitism</b>: cuckoo (koel) lays eggs in the nest of the crow.</li><li><b>Commensalism</b>: orchid on mango, barnacles on whale, cattle egret and cattle, clown fish and sea anemone.</li><li><b>Mutualism</b>: lichen (fungus with alga or cyanobacterium), mycorrhiza (fungus with roots of higher plants), fig and wasp.</li><li>Orchid Ophrys: one petal looks like a female bee. The male bee tries to mate (<b>pseudocopulation</b>) and pollinates it.</li></ul>",
+  "questions": [
+    {
+      "id": "bio-organisms-and-populations-001",
+      "q": "Which of these is an attribute of a population but not of an individual organism?",
+      "options": [
+        "Sex ratio",
+        "Birth",
+        "Death",
+        "Age"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "An individual is either male or female. Only a group of individuals can have a sex ratio.",
+      "trick": "Rates and ratios belong to populations, not to individuals."
+    },
+    {
+      "id": "bio-organisms-and-populations-002",
+      "q": "A pond had 20 lotus plants last year. Reproduction added 8 new plants this year. What is the birth rate per lotus per year?",
+      "options": [
+        "0.28",
+        "2.5",
+        "0.4",
+        "8"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Birth rate = new individuals ÷ original number = $\\frac{8}{20} = 0.4$ offspring per lotus per year.",
+      "trick": "Per capita rate = change in number ÷ starting number."
+    },
+    {
+      "id": "bio-organisms-and-populations-003",
+      "q": "In a laboratory population of 80 fruit flies, 12 flies died in one week. What is the death rate?",
+      "options": [
+        "0.12 per fruit fly per week",
+        "0.15 per fruit fly per week",
+        "0.18 per fruit fly per week",
+        "6.7 per fruit fly per week"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Death rate = deaths ÷ starting number = $\\frac{12}{80} = 0.15$ per fruit fly per week.",
+      "trick": "Divide deaths by the starting number, not by the survivors."
+    },
+    {
+      "id": "bio-organisms-and-populations-004",
+      "q": "An age pyramid with a very broad base and a narrow top shows a population that is",
+      "options": [
+        "stable",
+        "declining",
+        "extinct",
+        "expanding"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "A broad base means many pre-reproductive individuals. They will soon reproduce, so the population is expanding.",
+      "trick": "Broad base means many young, so the population grows."
+    },
+    {
+      "id": "bio-organisms-and-populations-005",
+      "q": "An area has 200 Parthenium plants and one huge banyan tree with a large canopy. Which measure best shows the importance of the banyan in this community?",
+      "options": [
+        "Per cent cover or biomass",
+        "Number of individuals",
+        "Birth rate per year",
+        "Sex ratio"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "By number the banyan looks unimportant. Its large canopy is shown properly only by per cent cover or biomass.",
+      "trick": "For few but huge organisms, use cover or biomass instead of a count."
+    },
+    {
+      "id": "bio-organisms-and-populations-006",
+      "q": "The tiger census in our national parks and tiger reserves is often based on",
+      "options": [
+        "number caught per trap",
+        "per cent cover",
+        "pug marks and faecal pellets",
+        "total biomass"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Tigers are hard to count directly. Their number is estimated from pug marks and faecal pellets.",
+      "trick": "Tigers are counted by the signs they leave behind."
+    },
+    {
+      "id": "bio-organisms-and-populations-007",
+      "q": "Which pair of processes increases the density of a population?",
+      "options": [
+        "Natality and emigration",
+        "Natality and immigration",
+        "Mortality and immigration",
+        "Mortality and emigration"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Natality adds newborns and immigration adds individuals that come in from elsewhere. Mortality and emigration remove individuals.",
+      "trick": "Immigration is In. Emigration is Exit."
+    },
+    {
+      "id": "bio-organisms-and-populations-008",
+      "q": "A population has 500 individuals. In one year there are 90 births, 40 deaths, 25 immigrants and 35 emigrants. What is the population size at the end of the year?",
+      "options": [
+        "560",
+        "520",
+        "610",
+        "540"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$N_{t+1} = N_t + [(B+I)-(D+E)] = 500 + [(90+25)-(40+35)] = 500 + 40 = 540$.",
+      "trick": "Add births and immigrants. Subtract deaths and emigrants."
+    },
+    {
+      "id": "bio-organisms-and-populations-009",
+      "q": "When a new habitat is just being colonised, which process may contribute more to population growth than birth rate?",
+      "options": [
+        "Immigration",
+        "Emigration",
+        "Mortality",
+        "Competition"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "In a newly colonised habitat few individuals are present to breed. Individuals coming in from elsewhere may add more than births.",
+      "trick": "A new habitat is first filled by arrivals."
+    },
+    {
+      "id": "bio-organisms-and-populations-010",
+      "q": "Which equation describes exponential growth of a population?",
+      "options": [
+        "$\\frac{dN}{dt} = rN\\left(\\frac{K-N}{K}\\right)$",
+        "$\\frac{dN}{dt} = \\frac{r}{N}$",
+        "$\\frac{dN}{dt} = rN$",
+        "$\\frac{dN}{dt} = rK$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "With unlimited resources, the growth rate depends only on r and N, so $\\frac{dN}{dt} = rN$.",
+      "trick": "Exponential growth has no limit, so its equation has no K."
+    },
+    {
+      "id": "bio-organisms-and-populations-011",
+      "q": "In the logistic growth equation, the letter K stands for",
+      "options": [
+        "intrinsic rate of natural increase",
+        "carrying capacity",
+        "population density at time zero",
+        "death rate"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "K is the carrying capacity. It is the maximum number of individuals that the habitat can support.",
+      "trick": "K is the upper limit set by the habitat."
+    },
+    {
+      "id": "bio-organisms-and-populations-012",
+      "q": "The value of r for the human population of India in 1981 was",
+      "options": [
+        "0.015",
+        "0.12",
+        "0.205",
+        "0.0205"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "NCERT gives r = 0.0205 for India in 1981. The value 0.015 is for the Norway rat and 0.12 is for the flour beetle.",
+      "trick": "Rat 0.015, India 0.0205, flour beetle 0.12: smallest to largest."
+    },
+    {
+      "id": "bio-organisms-and-populations-013",
+      "q": "A population growing exponentially doubles in size in 3 years. What is its intrinsic rate of increase (r) per year? (Take $\\ln 2 = 0.693$)",
+      "options": [
+        "0.693",
+        "0.231",
+        "2.079",
+        "0.333"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "$N_t = N_0e^{rt}$ gives $2 = e^{3r}$. So $r = \\frac{0.693}{3} = 0.231$ per year.",
+      "trick": "In exponential growth, $r = \\frac{0.693}{\\text{doubling time}}$."
+    },
+    {
+      "id": "bio-organisms-and-populations-014",
+      "q": "A population shows logistic growth with $r = 0.1$ per year, $K = 1000$ and $N = 200$. What is the growth rate $\\frac{dN}{dt}$?",
+      "options": [
+        "16 individuals per year",
+        "20 individuals per year",
+        "80 individuals per year",
+        "4 individuals per year"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "$\\frac{dN}{dt} = rN\\left(\\frac{K-N}{K}\\right) = 0.1 \\times 200 \\times \\frac{800}{1000} = 16$.",
+      "trick": "Logistic rate = exponential rate × fraction of K still unused."
+    },
+    {
+      "id": "bio-organisms-and-populations-015",
+      "q": "What is the correct sequence of phases in logistic growth of a population in a habitat with limited resources?",
+      "options": [
+        "Lag, deceleration, acceleration, asymptote",
+        "Acceleration, lag, asymptote, deceleration",
+        "Lag, acceleration, deceleration, asymptote",
+        "Asymptote, lag, acceleration, deceleration"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Growth is slow at first (lag). It then speeds up, slows down as resources fall, and levels off at the carrying capacity (asymptote).",
+      "trick": "S curve: slow, fast, slowing, flat."
+    },
+    {
+      "id": "bio-organisms-and-populations-016",
+      "q": "Assertion (A): The logistic growth model is considered more realistic than the exponential model. Reason (R): Resources for growth of most animal populations are finite and become limiting sooner or later. Choose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "No natural population has unlimited resources for ever. Limited resources slow the growth, which is what the logistic model shows. So R explains A.",
+      "trick": "Finite resources lead to logistic growth."
+    },
+    {
+      "id": "bio-organisms-and-populations-017",
+      "q": "In the logistic growth equation, what happens to $\\frac{dN}{dt}$ when $N = K$?",
+      "options": [
+        "It becomes maximum",
+        "It becomes equal to rN",
+        "It becomes negative",
+        "It becomes zero"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "When $N = K$, $\\frac{K-N}{K} = 0$. So $\\frac{dN}{dt} = 0$ and the population stops growing.",
+      "trick": "At the carrying capacity, net growth is zero."
+    },
+    {
+      "id": "bio-organisms-and-populations-018",
+      "q": "The Verhulst-Pearl logistic growth curve has the shape of",
+      "options": [
+        "a J shaped curve",
+        "a straight line",
+        "a sigmoid curve",
+        "a bell shaped curve"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "A plot of N against time in logistic growth gives a sigmoid (S shaped) curve.",
+      "trick": "Logistic is S shaped. Exponential is J shaped."
+    },
+    {
+      "id": "bio-organisms-and-populations-019",
+      "q": "Which organism breeds only once in its lifetime?",
+      "options": [
+        "Most birds",
+        "Pacific salmon fish",
+        "Most mammals",
+        "Banyan tree"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Pacific salmon fish and bamboo breed only once in their lifetime. Most birds and mammals breed many times.",
+      "trick": "Salmon and bamboo breed once."
+    },
+    {
+      "id": "bio-organisms-and-populations-020",
+      "q": "Which organisms produce a large number of small sized offspring?",
+      "options": [
+        "Birds and mammals",
+        "Oysters and mammals",
+        "Pelagic fishes and birds",
+        "Oysters and pelagic fishes"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Oysters and pelagic fishes produce many small offspring. Birds and mammals produce a small number of large offspring.",
+      "trick": "Oysters and open sea fishes: many and small."
+    },
+    {
+      "id": "bio-organisms-and-populations-021",
+      "q": "An interaction in which one species is harmed and the other is unaffected is called",
+      "options": [
+        "amensalism",
+        "commensalism",
+        "parasitism",
+        "competition"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "In amensalism one species is harmed (−) and the other is neither benefitted nor harmed (0).",
+      "trick": "Amensalism is (−, 0). Commensalism is (+, 0)."
+    },
+    {
+      "id": "bio-organisms-and-populations-022",
+      "q": "Match the interactions with their effects on two species. P. Mutualism, Q. Competition, R. Commensalism, S. Predation. Effects: 1. (+, −), 2. (+, +), 3. (−, −), 4. (+, 0).",
+      "options": [
+        "P-2, Q-1, R-4, S-3",
+        "P-4, Q-3, R-2, S-1",
+        "P-2, Q-3, R-4, S-1",
+        "P-3, Q-2, R-1, S-4"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Mutualism helps both (+, +). Competition harms both (−, −). Commensalism is (+, 0). Predation is (+, −).",
+      "trick": "Mutualism has two plus signs. Competition has two minus signs."
+    },
+    {
+      "id": "bio-organisms-and-populations-023",
+      "q": "The prickly pear cactus introduced into Australia in the early 1920s was brought under control by",
+      "options": [
+        "a goat population",
+        "a cactus-feeding moth",
+        "a parasitic fungus",
+        "a starfish"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "The cactus spread rapidly over rangeland. It was controlled only after a cactus-feeding predator, a moth, was introduced from its natural habitat.",
+      "trick": "Biological control uses a natural predator of the pest."
+    },
+    {
+      "id": "bio-organisms-and-populations-024",
+      "q": "All the starfish Pisaster were removed from an enclosed intertidal area on the American Pacific Coast. What happened within a year?",
+      "options": [
+        "The number of invertebrate species doubled there",
+        "The invertebrate species there showed no change",
+        "All barnacle species there formed new predators",
+        "More than 10 invertebrate species became extinct there"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "Pisaster is a predator that reduces competition among prey species. Without it, interspecific competition removed more than 10 species of invertebrates.",
+      "trick": "Predators help to maintain species diversity among prey."
+    },
+    {
+      "id": "bio-organisms-and-populations-025",
+      "q": "The Monarch butterfly is highly distasteful to its bird predator. It gets the special chemical",
+      "options": [
+        "during its caterpillar stage, by feeding on a poisonous weed",
+        "as an adult, by feeding on flower nectar",
+        "from bacteria that live on its wings",
+        "from its eggs, by feeding on egg shells"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "The caterpillar feeds on a poisonous weed and acquires the chemical. The adult butterfly stays distasteful to birds.",
+      "trick": "Monarch: the caterpillar eats the poison and the adult is protected."
+    },
+    {
+      "id": "bio-organisms-and-populations-026",
+      "q": "Cattle and goats do not browse on Calotropis because the plant produces",
+      "options": [
+        "sharp thorns",
+        "nicotine",
+        "highly poisonous cardiac glycosides",
+        "quinine"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Calotropis produces highly poisonous cardiac glycosides, so grazing animals avoid it.",
+      "trick": "Calotropis: C for cardiac glycosides."
+    },
+    {
+      "id": "bio-organisms-and-populations-027",
+      "q": "Match the following. P. Acacia, Q. Calotropis, R. Frog, S. Monarch butterfly. Defences: 1. Cardiac glycosides, 2. Thorns, 3. Distasteful body chemical, 4. Cryptic colour (camouflage).",
+      "options": [
+        "P-1, Q-2, R-4, S-3",
+        "P-2, Q-1, R-4, S-3",
+        "P-2, Q-1, R-3, S-4",
+        "P-4, Q-3, R-2, S-1"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Acacia has thorns. Calotropis has cardiac glycosides. Some frogs are cryptically coloured. The Monarch butterfly is distasteful.",
+      "trick": "Thorns are a morphological defence. Glycosides are a chemical defence."
+    },
+    {
+      "id": "bio-organisms-and-populations-028",
+      "q": "Visiting flamingoes and resident fishes in some shallow South American lakes compete for",
+      "options": [
+        "phytoplankton",
+        "small snails",
+        "nesting space",
+        "zooplankton"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Both feed on zooplankton in the lake. This shows that totally unrelated species can also compete for the same resource.",
+      "trick": "Competition needs a shared resource, not a close relationship."
+    },
+    {
+      "id": "bio-organisms-and-populations-029",
+      "q": "The Abingdon tortoise in the Galapagos Islands became extinct within a decade after the introduction of",
+      "options": [
+        "rabbits",
+        "goats",
+        "rats",
+        "pigs"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "The goats had greater browsing efficiency than the tortoise. The tortoise lost the competition for food and became extinct.",
+      "trick": "Goats browse better than tortoises."
+    },
+    {
+      "id": "bio-organisms-and-populations-030",
+      "q": "Two closely related species competing for the same resources cannot co-exist indefinitely. This principle was given by",
+      "options": [
+        "Gause",
+        "Connell",
+        "MacArthur",
+        "Darwin"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "This is Gause's competitive exclusion principle. The competitively inferior species is eventually eliminated.",
+      "trick": "Gause: exclusion. Connell: barnacles. MacArthur: warblers."
+    },
+    {
+      "id": "bio-organisms-and-populations-031",
+      "q": "In Connell's field experiments on the rocky sea coasts of Scotland, which statement is correct?",
+      "options": [
+        "Chathamalus excludes Balanus from the intertidal area",
+        "Both barnacles share the intertidal area equally",
+        "Balanus excludes Chathamalus from the intertidal area",
+        "Both barnacles are removed by a starfish"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "The larger and competitively superior barnacle Balanus dominates the intertidal area. It excludes the smaller barnacle Chathamalus from that zone.",
+      "trick": "Balanus is the Bigger Barnacle and wins."
+    },
+    {
+      "id": "bio-organisms-and-populations-032",
+      "q": "Assertion (A): Five closely related species of warblers living on the same tree were able to avoid competition and co-exist. Reason (R): They showed behavioural differences in their foraging activities. Choose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "MacArthur showed that the five warblers used different foraging patterns. This is resource partitioning, and it explains their co-existence. So R explains A.",
+      "trick": "Resource partitioning allows competitors to live together."
+    },
+    {
+      "id": "bio-organisms-and-populations-033",
+      "q": "A species is restricted to a small area by a superior competitor. Its range expands greatly when that competitor is removed. This is called",
+      "options": [
+        "competitive exclusion",
+        "resource partitioning",
+        "interference competition",
+        "competitive release"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The removal of the superior competitor releases the species from competition. Its distribution then expands, which is competitive release.",
+      "trick": "Release means the rival is gone, so the range grows."
+    },
+    {
+      "id": "bio-organisms-and-populations-034",
+      "q": "Cuscuta, commonly found growing on hedge plants, is a",
+      "options": [
+        "commensal plant with green leaves",
+        "mutualist that supplies minerals to the host",
+        "predator that kills the host quickly",
+        "parasitic plant without chlorophyll and leaves"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "Cuscuta has lost its chlorophyll and leaves during evolution. It gets its nutrition from the host plant, so it is a parasite.",
+      "trick": "Cuscuta has no chlorophyll, so it must take food from a host."
+    },
+    {
+      "id": "bio-organisms-and-populations-035",
+      "q": "Which statement about parasites is incorrect?",
+      "options": [
+        "Parasites may lose unnecessary sense organs",
+        "Parasites usually have low reproductive capacity",
+        "Many parasites have adhesive organs or suckers",
+        "Parasites may lose their digestive system"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Parasites have high reproductive capacity. The other three statements are adaptations to the parasitic way of life.",
+      "trick": "Parasites reproduce a lot because few offspring reach a host."
+    },
+    {
+      "id": "bio-organisms-and-populations-036",
+      "q": "The human liver fluke needs two intermediate hosts to complete its life cycle. They are",
+      "options": [
+        "a snail and a fish",
+        "a snail and a mosquito",
+        "a fish and a pig",
+        "a mosquito and a fish"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The human liver fluke is a trematode parasite. It depends on a snail and a fish as intermediate hosts.",
+      "trick": "Liver fluke: snail and fish, both linked to water."
+    },
+    {
+      "id": "bio-organisms-and-populations-037",
+      "q": "The cuckoo (koel) lays its eggs in the nest of the crow. This is an example of",
+      "options": [
+        "commensalism",
+        "mutualism",
+        "brood parasitism",
+        "predation"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "The parasitic bird lays its eggs in the nest of its host and lets the host incubate them. This is brood parasitism.",
+      "trick": "Brood means young ones. The host bird cares for the young of the parasite."
+    },
+    {
+      "id": "bio-organisms-and-populations-038",
+      "q": "Which of these is an example of commensalism?",
+      "options": [
+        "A fungus living with the roots of higher plants",
+        "An orchid growing as an epiphyte on a mango branch",
+        "A wasp pollinating a fig tree",
+        "Lice living on humans"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "The orchid gets support and the mango tree gets no apparent benefit or harm. So the interaction is (+, 0).",
+      "trick": "An epiphyte uses a tree only for support and takes no food from it."
+    },
+    {
+      "id": "bio-organisms-and-populations-039",
+      "q": "Consider these statements. I. The fig is pollinated only by its partner wasp species. II. The female wasp uses the fig fruit as an egg laying site. III. The wasp larvae feed on the developing seeds of the fig. IV. The fig and wasp interaction is commensalism. Which statements are correct?",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, III and IV only"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "The wasp pollinates the fig. In return, its larvae feed on some of the developing seeds. Both partners benefit, so it is mutualism and IV is wrong.",
+      "trick": "Fig gives a nursery and food. Wasp gives pollination."
+    },
+    {
+      "id": "bio-organisms-and-populations-040",
+      "q": "The Mediterranean orchid Ophrys is pollinated by bees through pseudocopulation. Which statement explains this correctly?",
+      "options": [
+        "One petal resembles the male bee, and the female bee tries to mate with it",
+        "The flower gives plenty of nectar, and male bees gather to drink it",
+        "The bee lays eggs in the ovary, and its larvae feed on the seeds",
+        "One petal resembles the female bee, and the male bee tries to mate with it"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "One petal looks like the female bee in size, colour and markings. The male bee pseudocopulates, gets dusted with pollen and carries it to another flower.",
+      "trick": "Ophrys uses sexual deceit: a petal copies the female bee."
+    }
+  ]
+}

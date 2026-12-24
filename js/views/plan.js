@@ -1,4 +1,4 @@
-import { SUBJECTS, PFX, syllabus } from '../data.js';
+import { mySubjects, PFX, syllabus } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, fmtDate } from '../ui.js';
 
@@ -15,8 +15,9 @@ export async function buildPlan(examDate, hoursPerDay) {
   const learnDays = Math.max(1, totalDays - revisionDays);
 
   // Chapter demand: weight × (1 + weakness). Weakness from accuracy so far; untouched chapters = 1.
+  const SUBJECTS = mySubjects();
   const chapters = [];
-  for (const s of SUBJECTS) for (const c of syl[s.id]) {
+  for (const s of SUBJECTS) for (const c of syl[s.id] || []) {
     const st = c.count ? store.prefixStats(`${PFX[s.id]}-${c.slug}-`, c.count) : { attempted: 0, correct: 0, total: 0 };
     const acc = st.attempted >= 5 ? st.correct / st.attempted : null;
     const weakness = acc === null ? 1 : acc >= 0.8 ? 0.2 : acc >= 0.6 ? 0.6 : 1.3;
@@ -42,13 +43,13 @@ export async function buildPlan(examDate, hoursPerDay) {
     tasks.push({ key: 'daily', type: 'daily', title: 'Daily 10 + flashcards due', hours: dailyH }); budget = Math.round((budget - dailyH) * 10) / 10;
     const minChunk = hoursPerDay < 1 ? 0.2 : 0.5; // students with under an hour still get a short chapter slot
     if (hoursPerDay >= 2 && (weekly || (isRevision && d % 2 === 1))) {
-      const s = SUBJECTS[si % 3]; si++;
+      const s = SUBJECTS[si % SUBJECTS.length]; si++;
       tasks.push({ key: 'mock-' + s.id, type: 'mock', subject: s.id, title: `Full mock — ${s.name} (80 min) + review mistakes`, hours: 2 }); budget -= 2;
     }
     if (!isRevision) {
       let guard = 0;
       while (budget >= minChunk && guard++ < 12) {
-        const s = SUBJECTS[(d + guard) % 3].id;
+        const s = SUBJECTS[(d + guard) % SUBJECTS.length].id;
         const q = queues[s].find((c) => c.left > 0) || SUBJECTS.map((x) => queues[x.id].find((c) => c.left > 0)).find(Boolean);
         if (!q) break;
         const h = Math.round(Math.min(q.left, budget, 2) * 10) / 10;

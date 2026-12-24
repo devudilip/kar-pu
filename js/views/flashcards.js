@@ -1,4 +1,4 @@
-import { SUBJECTS, syllabus, flashcards, chapter, shuffle } from '../data.js';
+import { SUBJECTS, mySubjects, syllabus, flashcards, chapter, shuffle } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, math, LETTERS, toast } from '../ui.js';
 
@@ -78,14 +78,14 @@ export default async function flashcardsView([subject, slug], query) {
 }
 
 async function picker(syl) {
-  const decks = await Promise.all(SUBJECTS.map(async (s) => ({ s, fc: await flashcards(s.id) })));
+  const decks = await Promise.all(mySubjects().map(async (s) => ({ s, fc: await flashcards(s.id) })));
   let totalDue = 0;
   const rows = decks.map(({ s, fc }) => {
     const total = fc.chapters.reduce((a, c) => a + c.cards.length, 0);
     let due = 0, seen = 0; fc.chapters.forEach((c) => c.cards.forEach((_, i) => { const k = store.card(`${s.id}/${c.slug}/${i}`); if (k.lvl > 0) { seen++; if (k.next <= Date.now()) due++; } }));
     totalDue += due; return { s, fc, total, due, seen };
   });
-  const ico = { physics: '⚛️', chemistry: '🧪', maths: '📐' };
+  const ico = { physics: '⚛️', chemistry: '🧪', maths: '📐', biology: '🧬' };
   const node = el(`<div>
     <h1>Flashcards</h1>
     <p class="muted">One formula or fact per card. Read the front, tap <b>Show answer</b>, then say honestly if you knew it. Cards you miss come back sooner. 5 minutes a day is enough.</p>

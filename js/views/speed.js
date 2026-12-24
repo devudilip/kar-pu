@@ -1,4 +1,4 @@
-import { SUBJECTS, sampleQuestions } from '../data.js';
+import { mySubjects, sampleQuestions } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, math, optionButton, LETTERS, fmtTime, bar } from '../ui.js';
 import { reasonChips } from '../ui.js';
@@ -15,7 +15,7 @@ export default async function speed([], query) {
             <option value="speed">60-second mode — the question moves on when time is up</option>
             <option value="twopass">Two-pass — 30 s quick pass, then unlimited time on skipped ones</option>
           </select></label>
-        <div class="checks">${SUBJECTS.map((s) => `<label><input type="checkbox" name="sub" value="${s.id}" checked> ${s.name}</label>`).join('')}</div>
+        <div class="checks">${mySubjects().map((s) => `<label><input type="checkbox" name="sub" value="${s.id}" checked> ${s.name}</label>`).join('')}</div>
         <label class="field">Questions <input type="number" id="count" value="20" min="5" max="60"></label>
         <label class="field" id="secField">Seconds per question <select id="secs"><option value="45">45 (ranker pace)</option><option value="60" selected>60</option><option value="80">80 (exam pace)</option></select></label>
         <button class="btn block" id="start">Start</button>

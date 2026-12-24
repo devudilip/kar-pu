@@ -1,4 +1,4 @@
-import { SUBJECTS, PFX, syllabus } from '../data.js';
+import { SUBJECTS, mySubjects, PFX, syllabus } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, toast, fmtDate } from '../ui.js';
 
@@ -11,8 +11,8 @@ export function weekStats() {
   let n = 0, c = 0;
   for (const [id, a] of Object.entries(st.attempts)) {
     if (!a.t || a.t < since) continue;
-    const m = /^(phy|che|mat)-(.+)-\d{3}$/.exec(id); if (!m) continue;
-    const sub = { phy: 'physics', che: 'chemistry', mat: 'maths' }[m[1]];
+    const m = /^(phy|che|mat|bio)-(.+)-\d{3}$/.exec(id); if (!m) continue;
+    const sub = { phy: 'physics', che: 'chemistry', mat: 'maths', bio: 'biology' }[m[1]];
     n++; bySub[sub].n++; if (a.last) { c++; bySub[sub].c++; } else wrongByCh[sub + '/' + m[2]] = (wrongByCh[sub + '/' + m[2]] || 0) + 1;
   }
   const tests = st.tests.filter((t) => t.date >= since);
@@ -39,7 +39,7 @@ export default async function report() {
         <div class="grid three" style="flex:1;margin-left:12px"><div class="stat"><b>${w.n}</b><span class="muted">questions</span></div><div class="stat"><b>${acc}%</b><span class="muted">correct</span></div><div class="stat"><b>${w.secPerQ ?? '—'}${w.secPerQ ? 's' : ''}</b><span class="muted">per Q in tests</span></div></div></div>
       <div class="row" style="gap:6px;margin:10px 0">${w.days.map((on, i) => `<span style="width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:700;background:${on ? 'var(--ok)' : '#efe0d8'};color:${on ? '#fff' : 'var(--muted)'}">${'SMTWTFS'[(new Date().getDay() - 6 + i + 7) % 7]}</span>`).join('')}<span class="muted" style="margin-left:6px">${w.activeDays}/7 days · 🔥 ${w.streak}-day streak</span></div>
       <h3 style="margin:8px 0 4px">By subject</h3>
-      ${SUBJECTS.map((s) => { const b = w.bySub[s.id]; const p = b.n ? Math.round(100 * b.c / b.n) : 0; return `<div class="row spread" style="margin:4px 0"><span>${s.name}</span><span class="muted">${b.c}/${b.n}</span></div><div class="progress"><span style="width:${p}%;background:var(--${s.id === 'physics' ? 'phy' : s.id === 'chemistry' ? 'chem' : 'math'})"></span></div>`; }).join('')}
+      ${mySubjects().map((s) => { const b = w.bySub[s.id]; const p = b.n ? Math.round(100 * b.c / b.n) : 0; return `<div class="row spread" style="margin:4px 0"><span>${s.name}</span><span class="muted">${b.c}/${b.n}</span></div><div class="progress"><span style="width:${p}%;background:var(--${s.id === 'physics' ? 'phy' : s.id === 'chemistry' ? 'chem' : s.id === 'biology' ? 'bio' : 'math'})"></span></div>`; }).join('')}
       <h3 style="margin:12px 0 4px">Fix these next week</h3>
       ${w.weak.length ? w.weak.map(([k, v]) => { const [s, slug] = k.split('/'); return `<div class="row spread"><a href="#/chapter/${s}/${slug}?tab=practice">${esc(title(k))}</a><span class="pill bad">${v} wrong</span></div>`; }).join('') : '<div class="muted">No wrong answers recorded this week.</div>'}
       ${w.bestTest ? `<p class="muted" style="margin-top:10px">Best test: ${esc(w.bestTest.title)} — ${w.bestTest.correct}/${w.bestTest.total}</p>` : ''}
@@ -70,8 +70,8 @@ async function drawCard(d) {
   x.fillText(d.secPerQ ? `${d.secPerQ} s per question` : 'No timed test yet', 420, 420);
   x.fillStyle = '#b8301c'; x.font = 'bold 40px Archivo, sans-serif'; x.fillText(`🔥 ${d.streak}-day streak · ${d.activeDays}/7 days active`, 110, 520);
   let y = 610; x.fillStyle = '#2a1a16'; x.font = 'bold 38px Archivo, sans-serif'; x.fillText('By subject', 110, y); y += 30;
-  const cols = { physics: '#b8301c', chemistry: '#2f7d4f', maths: '#7a4b8f' };
-  for (const s of ['physics', 'chemistry', 'maths']) { const b = d.bySub[s]; const p = b.n ? b.c / b.n : 0; y += 60; x.fillStyle = '#2a1a16'; x.font = '34px Archivo, sans-serif'; x.fillText(s[0].toUpperCase() + s.slice(1), 110, y); x.fillText(`${b.c}/${b.n}`, 860, y); x.fillStyle = '#efe0d8'; roundRect(x, 110, y + 14, 860, 18, 9); x.fill(); x.fillStyle = cols[s]; roundRect(x, 110, y + 14, Math.max(18, 860 * p), 18, 9); x.fill(); y += 20; }
+  const cols = { physics: '#b8301c', chemistry: '#2f7d4f', maths: '#7a4b8f', biology: '#1f6f8b' };
+  for (const s of mySubjects().map((x) => x.id)) { const b = d.bySub[s]; const p = b.n ? b.c / b.n : 0; y += 60; x.fillStyle = '#2a1a16'; x.font = '34px Archivo, sans-serif'; x.fillText(s[0].toUpperCase() + s.slice(1), 110, y); x.fillText(`${b.c}/${b.n}`, 860, y); x.fillStyle = '#efe0d8'; roundRect(x, 110, y + 14, 860, 18, 9); x.fill(); x.fillStyle = cols[s]; roundRect(x, 110, y + 14, Math.max(18, 860 * p), 18, 9); x.fill(); y += 20; }
   y += 80; x.fillStyle = '#2a1a16'; x.font = 'bold 38px Archivo, sans-serif'; x.fillText('Fix next week', 110, y);
   x.font = '34px Archivo, sans-serif'; if (!d.weak.length) { y += 55; x.fillStyle = '#6f534b'; x.fillText('No wrong answers recorded', 110, y); }
   for (const [t, v] of d.weak) { y += 55; x.fillStyle = '#2a1a16'; x.fillText(`• ${t}`.slice(0, 44), 110, y); x.fillStyle = '#b8301c'; x.fillText(`${v} wrong`, 860, y); }

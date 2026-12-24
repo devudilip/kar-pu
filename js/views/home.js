@@ -4,7 +4,7 @@ import { el, esc, fmtDate, toast, fmtTime } from '../ui.js';
 import { buildPlan, taskLink, hoursOptions, defaultExam, fmtH } from './plan.js';
 import { weekStats } from './report.js';
 import { searchBox, bindSearchBox } from './search.js';
-import { subjectCards } from './chapters.js';
+import { subjectCards, streamControlHtml, bindStreamControl } from './chapters.js';
 import { savedExam, timeLeft } from './exam.js';
 
 const FEEDBACK = 'https://forms.gle/YW9CKJa22dX5C2ph8';
@@ -72,8 +72,8 @@ export default async function home() {
 
 ` : ''}
     <div style="margin:14px 0 4px">${searchBox('Search a chapter or topic, e.g. Doppler, pH, integrals')}</div>
-    <h2 id="subjects">Subjects</h2>
-    ${subjectCards(syl, st)}
+    <div class="row spread" style="align-items:center;flex-wrap:wrap"><h2 id="subjects">Subjects</h2>${streamControlHtml()}</div>
+    <div id="subjectList">${subjectCards(syl, st)}</div>
 
     <details class="more"><summary class="btn secondary block" style="margin-top:10px">More: past papers, tests, plan, rank ▾</summary>
     <div class="grid two" style="margin-top:10px">
@@ -114,6 +114,7 @@ export default async function home() {
     toast('Your plan is ready!');
     location.reload();
   });
+  bindStreamControl(node, () => window.dispatchEvent(new HashChangeEvent('hashchange')));
   return node;
 }
 function linkOf(t) { return t.type === 'chapter' ? `#/chapter/${t.subject}/${t.slug}` : t.type === 'revise' ? `#/flashcards/${t.subject}/${t.slug}` : t.type === 'mock' ? '#/tests' : t.type === 'pyq' ? '#/pyq' : '#/today'; }

@@ -18,7 +18,8 @@ const examIn = (days) => { const d = new RealDate(now); d.setDate(d.getDate() + 
 
 const { buildPlan } = await import('../js/views/plan.js');
 const { store } = await import('../js/store.js');
-const { syllabus, SUBJECTS, PFX } = await import('../js/data.js');
+const { syllabus, mySubjects, PFX } = await import('../js/data.js');
+const SUBJECTS = mySubjects(); // the planner follows the student's subjects (PCM unless they chose Biology)
 const syl = await syllabus();
 
 // KNOWN_BUGS: test names whose failure is a confirmed bug in js/views/plan.js (not fixed here). Remove once plan.js is fixed.

@@ -18,7 +18,8 @@ const FONTS = 'https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700
 const SUBJECTS = [
   { id: 'physics', name: 'Physics' },
   { id: 'chemistry', name: 'Chemistry' },
-  { id: 'maths', name: 'Mathematics' }
+  { id: 'maths', name: 'Mathematics' },
+  { id: 'biology', name: 'Biology' }
 ];
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 const PRACTICE_MIX = [['easy', 3], ['medium', 3], ['hard', 2]]; // 8 practice questions per chapter page
@@ -327,13 +328,13 @@ ${pyqIndex.note ? `<p class="muted">${esc(pyqIndex.note)}</p>` : ''}`;
 {
   const path = '/kcet/';
   const body = `<h1>KCET preparation: free chapter-wise practice, notes and past papers</h1>
-<p class="meta">Physics, Chemistry and Mathematics for the Karnataka Common Entrance Test (engineering), 1st and 2nd PUC syllabus.</p>
+<p class="meta">Physics, Chemistry, Mathematics and Biology for the Karnataka Common Entrance Test, 1st and 2nd PUC syllabus.</p>
 <p><a class="btn" href="/">Open the free app →</a></p>
 <ul class="list">${SUBJECTS.map((s) => `<li><a href="/kcet/${s.id}/"><span>KCET ${s.name}</span><span class="muted">${plural(chapters[s.id].length, 'chapter')} · ${chapters[s.id].reduce((a, c) => a + c.questions.length, 0)} questions</span></a></li>`).join('')}
 <li><a href="/kcet/papers/"><span>KCET past papers with answers</span><span class="muted">${papers.length} papers</span></a></li></ul>`;
   add(path, page({ path, track: 'lesson',
     title: 'KCET Preparation: Free Chapter-wise Practice, Notes and Past Papers | Sirigannada',
-    description: 'Free KCET engineering preparation: chapter-wise notes and practice questions for Physics, Chemistry and Mathematics, and past KCET papers with official answer keys.',
+    description: 'Free KCET preparation: chapter-wise notes and practice questions for Physics, Chemistry, Mathematics and Biology, and past KCET papers with official answer keys.',
     crumbs: [homeCrumb, kcetCrumb], body }));
 }
 

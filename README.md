@@ -4,7 +4,7 @@
 
 ## What is this?
 
-A free, offline-first web app for students preparing for **KCET (Karnataka Common Entrance Test), Engineering stream** — Physics, Chemistry and Mathematics. Open it on any phone, tablet or laptop; you can "install" it to your home screen and it keeps working without internet.
+A free, offline-first web app for students preparing for **KCET (Karnataka Common Entrance Test)** — Physics, Chemistry, Mathematics and Biology (Biology has notes, practice and mock tests; no past papers yet). Open it on any phone, tablet or laptop; you can "install" it to your home screen and it keeps working without internet.
 
 Inside:
 

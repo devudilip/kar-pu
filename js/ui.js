@@ -80,9 +80,9 @@ export const FEEDBACK_URL = 'https://forms.gle/YW9CKJa22dX5C2ph8';
 const FORM_PREFILL = 'https://docs.google.com/forms/d/e/1FAIpQLSforprA1qkVTzraX7qd3QbEsUWz0zit0xwf-UnLHJVeHJAdiQ/viewform?usp=pp_url';
 export function reportUrl(id) {
   if (!id) return FEEDBACK_URL;
-  const m = /^(phy|che|mat)-(.+)-\d{3}$/.exec(id);
+  const m = /^(phy|che|mat|bio)-(.+)-\d{3}$/.exec(id);
   const p = /^(\d{4}-[a-z]+\.json) Q(\d+)$/.exec(id);
-  const sub = m && { phy: 'physics', che: 'chemistry', mat: 'maths' }[m[1]];
+  const sub = m && { phy: 'physics', che: 'chemistry', mat: 'maths', bio: 'biology' }[m[1]];
   const link = m ? `https://pu.sirigannada.in/#/chapter/${sub}/${m[2]}?q=${id.slice(-3)}` : p ? `https://pu.sirigannada.in/#/pyq/${p[1]}?q=${p[2]}` : '';
   const f = (k, v) => `&entry.${k}=${encodeURIComponent(v)}`;
   return FORM_PREFILL + f(2120290045, 'Issue/Error/Problem') + f(1404217761, `Question ${id}\nWhat is wrong: `) + (link ? f(1141914021, link) : '');

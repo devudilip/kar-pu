@@ -1,6 +1,8 @@
 // Most likely questions: the question types KCET keeps asking, per chapter, built from all past papers
 // (research/prediction, tools/build-likely.mjs). Students tick off a type once they have practised its sample question.
-import { SUBJECTS, likely } from '../data.js';
+import { SUBJECTS as ALL_SUBJECTS, likely } from '../data.js';
+// Built from past papers, which the app has for Physics, Chemistry and Maths only.
+const SUBJECTS = ALL_SUBJECTS.filter((s) => s.id !== 'biology');
 import { store } from '../store.js';
 import { el, esc } from '../ui.js';
 

@@ -45,7 +45,7 @@ Each question looks like:
 
 - `answer` is the 0-based index (0 = A … 3 = D).
 - Maths goes in `$...$` (KaTeX). Inside JSON, backslashes are doubled (`\\frac`). Chemical formulas as `H$_2$O`.
-- `id` must be `<phy|che|mat>-<chapter-slug>-<nnn>`; the app computes progress from that prefix. Append new questions at the end and continue the numbering; never renumber existing ones.
+- `id` must be `<phy|che|mat|bio>-<chapter-slug>-<nnn>`; the app computes progress from that prefix. Append new questions at the end and continue the numbering; never renumber existing ones.
 - Keep the correct option position varied. Never reference "the previous question".
 
 Then run:
