@@ -52,8 +52,8 @@ export function quiz(container, questions, { onDone, record, start, onProgress }
       onProgress?.({ i: i + 1, correct });
       container.querySelectorAll('.option').forEach((x) => { x.disabled = true; const k = +x.dataset.i; if (k === q.answer) x.classList.add('correct'); else if (k === j) x.classList.add('wrong'); });
       const e = container.querySelector('.exp');
-      e.innerHTML = `<div class="explain"><b>${ok ? 'Correct!' : 'Wrong.'} Answer: ${LETTERS[q.answer]}</b>${q.trick ? `<div class="trick">⚡ ${q.trick}</div>` : ''}${q.explanation ? (q.trick ? `<details ${ok ? '' : 'open'}><summary class="muted">Full working</summary><div>${q.explanation}</div></details>` : `<div>${q.explanation}</div>`) : ''}</div>${ok ? '' : reasonChips(q.id)}`;
-      math(e); bindReasonChips(e);
+      e.innerHTML = `<div class="explain"><b>${ok ? 'Correct!' : 'Wrong.'} Answer: ${LETTERS[q.answer]}</b>${q.trick ? `<div class="trick">⚡ ${q.trick}</div>` : ''}${q.explanation ? (q.trick ? `<details ${ok ? '' : 'open'}><summary class="muted">Full working</summary><div>${q.explanation}</div></details>` : `<div>${q.explanation}</div>`) : ''}</div>${ok ? '' : reasonChips(q.id)}<div style="margin-top:6px">${reportLink(q.id)}</div>`;
+      math(e); bindReasonChips(e); bindReportLinks(e);
       container.querySelector('.next').classList.remove('hidden');
     }));
     container.querySelector('.next').addEventListener('click', () => { i++; step(); window.scrollTo(0, 0); });
@@ -75,8 +75,20 @@ export function bindReasonChips(root) {
 }
 
 export const FEEDBACK_URL = 'https://forms.gle/YW9CKJa22dX5C2ph8';
-export function reportLink(id) { return `<a href="${FEEDBACK_URL}" target="_blank" rel="noopener" class="muted report" data-id="${id}" style="font-size:.78rem">⚠️ Report a mistake</a>`; }
-export function bindReportLinks(root) { root.querySelectorAll('a.report').forEach((a) => a.addEventListener('click', () => { try { navigator.clipboard?.writeText(a.dataset.id); toast('Question ID copied — paste it in the form'); } catch {} })); }
+// The feedback form opens with "Issue/Error/Problem" chosen and the question already named,
+// so a student only has to say what looks wrong. Nothing is sent until they press Submit in the form.
+const FORM_PREFILL = 'https://docs.google.com/forms/d/e/1FAIpQLSforprA1qkVTzraX7qd3QbEsUWz0zit0xwf-UnLHJVeHJAdiQ/viewform?usp=pp_url';
+export function reportUrl(id) {
+  if (!id) return FEEDBACK_URL;
+  const m = /^(phy|che|mat)-(.+)-\d{3}$/.exec(id);
+  const p = /^(\d{4}-[a-z]+\.json) Q(\d+)$/.exec(id);
+  const sub = m && { phy: 'physics', che: 'chemistry', mat: 'maths' }[m[1]];
+  const link = m ? `https://pu.sirigannada.in/#/chapter/${sub}/${m[2]}?q=${id.slice(-3)}` : p ? `https://pu.sirigannada.in/#/pyq/${p[1]}?q=${p[2]}` : '';
+  const f = (k, v) => `&entry.${k}=${encodeURIComponent(v)}`;
+  return FORM_PREFILL + f(2120290045, 'Issue/Error/Problem') + f(1404217761, `Question ${id}\nWhat is wrong: `) + (link ? f(1141914021, link) : '');
+}
+export function reportLink(id) { return `<a href="${esc(reportUrl(id))}" target="_blank" rel="noopener" class="muted report" data-id="${esc(id)}" style="font-size:.78rem">⚠️ Report a mistake</a>`; }
+export function bindReportLinks(root) { root.querySelectorAll('a.report').forEach((a) => a.addEventListener('click', () => { try { navigator.clipboard?.writeText(a.dataset.id); } catch {} toast('The form opens with this question filled in. Just say what is wrong.'); })); }
 
 // "Was this explanation clear?" — stored locally; unclear ids can be copied from Settings into the feedback form.
 export function clarityButtons(id) {
