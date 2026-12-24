@@ -125,7 +125,7 @@
     },
     {
       "n": 10,
-      "q": "A monochromatic beam of light is travelling from medium A of refractive index n$_1$ to medium B of refractive index n$_2$. In the medium A, there are x number of waves in a certain distance. In the medium B, there are y number of waves in the same distance. Then, refractive index of medium A with respect to medium B is....",
+      "q": "A monochromatic beam of light is travelling from medium A of refractive index n$_1$ to a medium B of refractive index n$_2$. In the medium A, there are x number of waves in certain distance. In the medium B, there are y number of waves in the same distance. Then, refractive index of medium A with respect to medium B is....",
       "options": [
         "y/x",
         "$\\sqrt{x/y}$",
@@ -134,7 +134,7 @@
       ],
       "answer": 3,
       "chapter": "Wave Optics",
-      "explanation": "Wavelength in A is (distance)/x and in B is (distance)/y; since $_An_B = v_B/v_A = \\lambda_B/\\lambda_A$ (same frequency), $_An_B$ = x/y."
+      "explanation": "Let the distance be d. The wavelength in A is $\\lambda_A = d/x$ and in B is $\\lambda_B = d/y$. The frequency is the same in both media, so the refractive index of A with respect to B is $\\dfrac{n_1}{n_2} = \\dfrac{v_B}{v_A} = \\dfrac{\\lambda_B}{\\lambda_A} = \\dfrac{d/y}{d/x} = \\dfrac{x}{y}$."
     },
     {
       "n": 11,
@@ -502,18 +502,16 @@
     },
     {
       "n": 39,
-      "q": "Two thin plano-convex lenses each of focal length f are placed as shown in the figure [three configurations of the two lenses touching each other in different orientations]. The ratio of their effective focal lengths in the three cases is",
+      "q": "Two thin plano-convex lenses each of focal length f are placed as shown in the figure [figure: three arrangements of the two lenses placed side by side on a common axis. (i) both lenses face the same way, flat side on the left and curved side on the right, so the curved side of the first faces the flat side of the second; (ii) the two flat sides are joined together, forming a biconvex shape; (iii) the two curved sides face each other, with the flat sides outside]. The ratio of their effective focal lengths in the three cases is",
       "options": [
         "1:2:3",
         "1:2:1",
         "1:1:1",
         "3:2:1"
       ],
-      "answer": 1,
+      "answer": 2,
       "chapter": "Ray Optics and Optical Instruments",
-      "disputed": true,
-      "note": "Since both lenses are thin and touching, the equivalent power is simply P1+P2=2/f in all three orientations (thin-lens combination is orientation-independent), so the correct ratio is 1:1:1 (option C); KEA's key credits 1:2:1 (option B), and a grace mark was awarded to all candidates.",
-      "explanation": "KEA awarded grace marks for this question, likely due to the ambiguity of the lens-orientation figure. For thin lenses in contact $1/F = 1/f + 1/f$, so $F = f/2$ in every orientation and the ratio works out to 1:1:1; the KEA key lists 1:2:1.",
+      "explanation": "For thin lenses placed close together, $\\dfrac{1}{F} = \\dfrac{1}{f} + \\dfrac{1}{f} = \\dfrac{2}{f}$, so $F = \\dfrac{f}{2}$. Turning a thin lens around does not change its focal length, so this holds in all three cases and the ratio is 1:1:1. The official key does not credit any single option here: it marks the question G, which means one grace mark was awarded.",
       "grace": true,
       "figure": true
     },
@@ -662,7 +660,7 @@
     },
     {
       "n": 51,
-      "q": "An ideal resistance R, ideal inductance L, ideal capacitance C and AC volt meters V$_1$, V$_2$, V$_3$ and V$_4$ are connected to an AC source as shown [figure: R, L, C in parallel branches with V$_1$ across R, V$_2$ across L, V$_3$ across C, V$_4$ across the source]. At resonance,",
+      "q": "An ideal resistance R, ideal inductance L, ideal capacitance C and AC volt meters V$_1$, V$_2$, V$_3$ and V$_4$ are connected to an AC source as shown [figure: R, L and C are connected in series across the AC source, with V$_1$ across R, V$_2$ across L, V$_3$ across C, and V$_4$ across the whole series combination of R, L and C]. At resonance,",
       "options": [
         "reading in V$_3$ = reading in V$_1$",
         "reading in V$_1$ = reading in V$_2$",
@@ -671,7 +669,7 @@
       ],
       "answer": 3,
       "chapter": "Alternating Current",
-      "explanation": "At resonance $X_L=X_C$, so the voltage across the inductor equals the voltage across the capacitor in magnitude: V$_2$ = V$_3$."
+      "explanation": "R, L and C are in series, so the same current I flows through each. At resonance $X_L = X_C$, so $I X_L = I X_C$ and the voltage across the inductor equals the voltage across the capacitor in magnitude: V$_2$ = V$_3$. These two voltages are opposite in phase and cancel, so V$_4$ = V$_1$."
     },
     {
       "n": 52,

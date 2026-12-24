@@ -454,9 +454,9 @@
       ],
       "answer": 1,
       "chapter": "Mechanical Properties of Solids",
-      "explanation": "The KEA key marks option B ($-$0.50) as correct.",
+      "explanation": "For a wire of length $L$ and radius $r$, $V = \\pi r^2 L$. If the volume is constant, $\\dfrac{\\Delta V}{V} = \\dfrac{\\Delta L}{L} + 2\\dfrac{\\Delta r}{r} = 0$, so $\\dfrac{\\Delta r}{r} = -\\dfrac{1}{2}\\dfrac{\\Delta L}{L}$. Poisson's ratio is $\\sigma = -\\dfrac{\\Delta r/r}{\\Delta L/L} = +0.50$, which is option A. The official KEA key credits option B ($-$0.50), which matches the ratio only if the minus sign in the definition is left out.",
       "disputed": true,
-      "note": "Volume conservation under stretching (isotropic wire) requires Poisson's ratio $\\sigma = 0.5$ (i.e. 1-2\\sigma=0), so the standard answer is option A (0.50), not B."
+      "note": "The textbook answer is option A (0.50). Constant volume requires $1 - 2\\sigma = 0$, so $\\sigma = 0.5$ with the standard definition of Poisson's ratio. The official KEA key credits option B ($-$0.50)."
     },
     {
       "n": 35,
@@ -606,7 +606,7 @@
     },
     {
       "n": 46,
-      "q": "[Figure shows a resistor network with a 1.2 V battery connected to two identical bridge-like sections in series, each made of 1$\\Omega$ resistors, together with a 3$\\Omega$ resistor and a 2$\\Omega$ resistor in the first section] In the given circuit, the current through 2$\\Omega$ resistor is",
+      "q": "[Figure: a ladder circuit fed by a 1.2 V battery at the left. Top rail, left to right: a 1$\\Omega$ resistor from the battery to point A, a plain wire from A to B, then a 1$\\Omega$ resistor from B to C. Bottom rail, left to right: a 2$\\Omega$ resistor from the battery to point D, a plain wire from D to E, then a 1$\\Omega$ resistor from E to F. Between the rails: 3$\\Omega$ from A to D, 1$\\Omega$ on the diagonal from D to B, a plain wire with no resistor from B to E, 1$\\Omega$ on the diagonal from E to C, and 1$\\Omega$ from C to F] In the given circuit, the current through 2$\\Omega$ resistor is",
       "options": [
         "0.2A",
         "0.3A",
@@ -615,7 +615,7 @@
       ],
       "answer": 2,
       "chapter": "Current Electricity",
-      "explanation": "Reducing the symmetric network of 1$\\Omega$ resistors combined with the 3$\\Omega$ and 2$\\Omega$ resistors to an equivalent series-parallel circuit and applying Ohm's law across the 1.2 V source gives a current of 0.4 A through the 2$\\Omega$ resistor, matching the KEA key.",
+      "explanation": "The plain wire from B to E joins the top rail to the bottom rail, so A, B, D and E are all at the same potential. This short circuits the 3$\\Omega$ resistor, the diagonal 1$\\Omega$ resistor from D to B, and the whole network to the right of BE, so none of them carries any current. Only the 1$\\Omega$ and 2$\\Omega$ resistors next to the battery remain, in series: $I = \\dfrac{1.2}{1+2} = 0.4$ A. This is the current through the 2$\\Omega$ resistor.",
       "figure": true
     },
     {

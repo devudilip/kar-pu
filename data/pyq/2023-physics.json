@@ -209,7 +209,7 @@
     {
       "n": 16,
       "figure": true,
-      "q": "The P-V diagram of a Carnot's engine is shown in the graph below [P(kPa) vs V(cm$^3$): a cycle A$\\to$B$\\to$C$\\to$D$\\to$A with A at V=2.5, P=1600; B at V=3.75, P=1200; C at V=6.25, P=400; D at V$\\approx$3, P=1000, joined in sequence tracing the cycle]. The engine uses 1 mole of an ideal gas as working substance. From the graph, the area enclosed by the P-V diagram is [The heat supplied to the gas is 8000 J]",
+      "q": "The P-V diagram of a Carnot's engine is shown in the graph below [P(kPa) vs V(cm$^3$): a cycle A$\\to$B$\\to$C$\\to$D$\\to$A with A at V = 2.5, P = 1600; B at V $\\approx$ 3.75, P a little above 1200; C at V = 6.25, P = 400; D at V a little above 2.5, P $\\approx$ 1000 (midway between 800 and 1200)]. The engine uses 1 mole of an ideal gas as working substance. From the graph, the area enclosed by the P-V diagram is [The heat supplied to the gas is 8000 J]",
       "options": [
         "2000 J",
         "3000 J",
@@ -218,7 +218,7 @@
       ],
       "answer": 1,
       "chapter": "Thermodynamics",
-      "explanation": "The enclosed area is the work done per cycle, W = ηQ$_1$. A lies on the hot isotherm and C on the cold one, and T ∝ PV, so $\\dfrac{T_2}{T_1}=\\dfrac{P_CV_C}{P_AV_A}=\\dfrac{400\\times6.25}{1600\\times2.5}=\\dfrac{5}{8}$. Then η = 1 − 5/8 = 3/8 and W = (3/8)×8000 = 3000 J."
+      "explanation": "The enclosed area is the work done per cycle, $W=\\eta Q_1$. A lies on the hot isotherm and C on the cold one, and $T\\propto PV$, so $\\dfrac{T_2}{T_1}=\\dfrac{P_CV_C}{P_AV_A}=\\dfrac{400\\times6.25}{1600\\times2.5}=\\dfrac{5}{8}$. Then $\\eta=1-\\dfrac{5}{8}=\\dfrac{3}{8}$ and $W=\\dfrac{3}{8}\\times8000=3000$ J. Do not try to measure the area from the graph: the printed scale (kPa and cm$^3$) would give only about 1 J, which does not fit the stated 8000 J of heat. The efficiency method is the intended one and gives the official answer."
     },
     {
       "n": 17,
@@ -297,7 +297,9 @@
       ],
       "answer": 1,
       "chapter": "Kinetic Theory",
-      "explanation": "From kinetic theory, PV = (2/3)E where E is the total translational kinetic energy of the gas molecules, so at constant V, P is proportional to the total energy of the gas."
+      "explanation": "From kinetic theory, $PV=\\dfrac{2}{3}E$, where E is the total translational kinetic energy of the gas molecules (an ideal gas has no potential energy). So at constant V, P is proportional to the total energy of the gas, which is the option the official key credits. For a fixed number of molecules N, $E=N\\times$ (average kinetic energy), so P is also proportional to the average kinetic energy of the molecules, and option C is correct physics too.",
+      "disputed": true,
+      "note": "Options B and C are both defensible. $P=\\dfrac{2}{3}\\dfrac{N}{V}\\times$ (average kinetic energy), so for a fixed amount of gas at constant volume the pressure is proportional to the average kinetic energy of the molecules as well as to the total energy. The official key credits only B."
     },
     {
       "n": 23,
@@ -553,7 +555,7 @@
     },
     {
       "n": 42,
-      "q": "A positively charged particle of mass m is passed through a velocity selector. It moves horizontally rightward without deviation along the line $y=\\dfrac{2mv}{qB}$ with a speed v. The electric field is vertically downwards and the magnetic field is into the plane of the paper. Now, the electric field is switched off at t = 0. The angular momentum of the charged particle about origin O at $t=\\dfrac{\\pi m}{qB}$ is [figure: axes with the particle's line of motion at height $y_0=2mv/(qB)$ above O, $\\vec v$ rightward, $\\vec E$ downward, $\\vec B$ into the page]",
+      "q": "A positively charged particle of mass m is passed through a velocity selector. It moves horizontally rightward without deviation along the line $y=\\dfrac{2mv}{qB}$ with a speed v. The electric field is vertically downwards and magnetic field is into the plane of the paper. Now, the electric field is switched off at t = 0. The angular momentum of the charged particle about origin O at $t=\\dfrac{\\pi m}{qB}$ is [figure: x axis to the right and y axis upward with origin O; the charge q is on the y axis above O with $\\vec v$ to the right; $\\vec E$ points downward and $\\vec B$ is into the page everywhere]",
       "options": [
         "$\\dfrac{2mE^2}{qB^3}$",
         "zero",
@@ -562,7 +564,7 @@
       ],
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "With E off, the particle moves in a circle of radius r=mv/(qB) under B alone. Direct calculation of L about O at t=πm/(qB) (half a revolution) gives 4m²v²/(qB) = 4m²E²/(qB³), which does not exactly match any option; KEA awarded a grace mark for this question in this version, so option D (the standard-form answer closest to this type of problem) is kept here as the best estimate.",
+      "explanation": "No option is correct, and KEA gave a grace mark. With no deviation, $qE=qvB$, so $v=\\dfrac{E}{B}$. When E is switched off, the magnetic force on the positive charge is upward, so it moves in a circle of radius $r=\\dfrac{mv}{qB}$ whose centre is r above the starting point. The time $t=\\dfrac{\\pi m}{qB}$ is half a period, so the particle is then 2r above its starting point and moving left. Its height above O is $\\dfrac{2mv}{qB}+\\dfrac{2mv}{qB}=\\dfrac{4mv}{qB}$. So $L=mv\\times\\dfrac{4mv}{qB}=\\dfrac{4m^2v^2}{qB}=\\dfrac{4m^2E^2}{qB^3}$. This is not among the options, and the official key names no correct option, so the option marked here is only a placeholder.",
       "grace": true
     },
     {

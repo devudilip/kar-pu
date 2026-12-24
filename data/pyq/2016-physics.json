@@ -37,7 +37,7 @@
    "q": "The component of a vector $\\vec r$ along x-axis will have a maximum value if",
    "options": [
     "$\\vec r$ is along +ve x axis",
-    "$\\vec r$ is along -ve y-axis",
+    "$\\vec r$ is along +ve y-axis",
     "$\\vec r$ is along -ve y-axis",
     "$\\vec r$ makes an angle of 45° with the x-axis"
    ],
@@ -236,12 +236,12 @@
    "options": [
     "$\\vec E_{ax} = \\vec E_{eq}$",
     "$\\vec E_{ax} = -\\vec E_{eq}$",
-    "$\\vec E_{ax} = 2\\vec E_{eq}$",
+    "$\\vec E_{ax} = -2\\vec E_{eq}$",
     "$\\vec E_{eq} = 2\\vec E_{ax}$"
    ],
    "answer": 2,
    "chapter": "Electric Charges and Fields",
-   "explanation": "$E_{ax}=\\dfrac{2kp}{r^3}$ and $E_{eq}=\\dfrac{kp}{r^3}$, so $E_{ax}=2E_{eq}$."
+   "explanation": "For $r \\gg a$, the axial field is $\\vec E_{ax}=\\dfrac{2k\\vec p}{r^3}$, along the dipole moment $\\vec p$. The equatorial field is $\\vec E_{eq}=-\\dfrac{k\\vec p}{r^3}$, opposite to $\\vec p$. So the axial field is twice as large and points the opposite way: $\\vec E_{ax}=-2\\vec E_{eq}$."
   },
   {
    "n": 19,
@@ -349,7 +349,7 @@
   },
   {
    "n": 27,
-   "q": "Effective resistance between A and B in the following circuit [Figure: a symmetric network of six 10 Ω resistors forming two triangular meshes joined by three connecting resistors, with A and B being the two adjacent nodes on the middle connecting rung]",
+   "q": "Effective resistance between A and B in the following circuit [Figure: a network with four junctions A, B, P (left) and T (top), joined by six 10 Ω resistors. Between P and T there are two 10 Ω resistors in series. One 10 Ω resistor joins each of these pairs: P and A, T and A, T and B, P and B. There is no resistor directly between A and B]",
    "options": [
     "10 Ω",
     "20 Ω",
@@ -358,7 +358,7 @@
    ],
    "answer": 0,
    "chapter": "Current Electricity",
-   "explanation": "Injecting a current at A and extracting it at B and solving the node equations for this network of six 10 Ω resistors shows the two top-corner and left nodes all settle to the same potential by symmetry, and the effective resistance between A and B works out to 10 Ω."
+   "explanation": "From A to B there are two similar paths: A to T to B and A to P to B, each made of two 10 Ω resistors. The branch joining P and T (10 + 10 = 20 Ω) is the bridge arm. Since $\\dfrac{R_{AT}}{R_{TB}}=\\dfrac{R_{AP}}{R_{PB}}=\\dfrac{10}{10}=1$, the Wheatstone bridge is balanced, so P and T are at the same potential and no current flows between them. The two paths of $10+10=20$ Ω are then in parallel: $R_{AB}=\\dfrac{20\\times 20}{20+20}=10$ Ω."
   },
   {
    "n": 28,

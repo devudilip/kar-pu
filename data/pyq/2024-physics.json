@@ -175,7 +175,7 @@
     },
     {
       "n": 13,
-      "q": "The electric current flowing through a given conductor varies with time as shown in the graph below [current I rises linearly from about 100 mA at t=0 to 400 mA at t=10s, then stays constant at 400 mA up to t=20s]. The number of free electrons which flow through a given cross-section of the conductor in the time interval $0\\le t\\le20s$ is",
+      "q": "The electric current flowing through a given conductor varies with time as shown in the graph below [current I rises linearly from 100 mA at t=0 to 300 mA at t=10s, then stays constant at 300 mA beyond t=20s]. The number of free electrons which flow through a given cross-section of the conductor in the time interval $0\\le t\\le20s$ is",
       "options": [
         "$3.125\\times10^{19}$",
         "$1.6\\times10^{19}$",
@@ -184,7 +184,7 @@
       ],
       "answer": 0,
       "chapter": "Current Electricity",
-      "explanation": "The charge $Q=ne$ equals the area under the I-t graph, which works out to $5\\,C$; so $n=\\dfrac{5}{1.6\\times10^{-19}}=3.125\\times10^{19}$.",
+      "explanation": "The charge $Q=ne$ equals the area under the I-t graph from 0 to 20 s: $\\dfrac{0.1+0.3}{2}\\times10+0.3\\times10=2+3=5\\,C$; so $n=\\dfrac{5}{1.6\\times10^{-19}}=3.125\\times10^{19}$.",
       "figure": true
     },
     {
@@ -324,12 +324,12 @@
     },
     {
       "n": 28,
-      "q": "In an LCR series circuit, the value of only capacitance C is varied. The resulting variation of resonance frequency $f_0$ as a function of C can be represented as [four candidate f0-vs-C graphs: (A) rises then falls, (B) straight line rising, (C) decreasing convex curve, (D) decreasing then rising]",
+      "q": "In an LCR series circuit, the value of only capacitance C is varied. The resulting variation of resonance frequency $f_0$ as a function of C can be represented as [four candidate f0-vs-C graphs: (A) rises then falls, (B) straight line rising, (C) decreasing convex curve, (D) curve rising from the origin and gradually flattening]",
       "options": [
         "a curve that rises and then falls",
         "a straight line increasing with C",
         "a decreasing convex curve approaching the C-axis",
-        "a curve that falls and then rises"
+        "a curve that rises from the origin and gradually flattens"
       ],
       "answer": 2,
       "chapter": "Alternating Current",
@@ -338,7 +338,7 @@
     },
     {
       "n": 29,
-      "q": "The figure shows variation of R, $X_L$ and $X_C$ with frequency 'f' in a series LCR circuit [XC falls with frequency, XL rises with frequency, R is a constant horizontal line; points A, B, C, D are marked on the frequency axis in increasing order, with the XL-XC crossing near C/D]. Then for what frequency point is the circuit capacitive?",
+      "q": "The figure shows variation of R, $X_L$ and $X_C$ with frequency 'f' in a series LCR circuit [XC falls with frequency, XL rises with frequency, R is a constant horizontal line; points A, B, C, D are marked on the frequency axis in increasing order: A is where XL crosses R, B is where XL crosses XC, C is where XC crosses R, and D is further to the right]. Then for what frequency point is the circuit capacitive?",
       "options": [
         "B",
         "D",
@@ -347,7 +347,7 @@
       ],
       "answer": 2,
       "chapter": "Alternating Current",
-      "explanation": "The circuit is capacitive when $X_C>X_L$, i.e. at frequencies below the resonance (crossing) point; among the marked points this is point A.",
+      "explanation": "The circuit is capacitive when $X_C>X_L$, i.e. at frequencies below resonance. Resonance ($X_L=X_C$) is at point B, so only point A lies in the capacitive region; at C and D, $X_L>X_C$ and the circuit is inductive.",
       "figure": true
     },
     {
@@ -617,7 +617,7 @@
     },
     {
       "n": 55,
-      "q": "A body of mass 1 kg is suspended by a weightless string which passes over a frictionless pulley of mass 2 kg as shown in the figure. The mass is released from a height of 1.6m from the ground. With what velocity does it strike the ground? [a solid pulley of mass 2kg fixed at the top; a string over it holds a 1kg mass 1.6m above the ground]",
+      "q": "A body of mass 1 kg is suspended by a weightless string which passes over a frictionless pulley of mass 2 kg as shown in the figure. The mass is released from a height of 1.6m from the ground. With what velocity does it strike the ground? [a disc shaped pulley of mass 2 kg is mounted on a wall support; the string hangs from one side of its rim and holds a 1 kg mass 1.6 m above the ground]",
       "options": [
         "16 ms$^{-1}$",
         "8 ms$^{-1}$",
@@ -626,10 +626,12 @@
       ],
       "answer": 2,
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "By energy conservation, $m_1gh=\\dfrac12m_1V^2+\\dfrac12I\\omega^2$ with the pulley as a disk ($I=\\dfrac12m_2r^2$), giving $1\\times10\\times1.6=\\left(\\dfrac12\\times1+\\dfrac14\\times2\\right)V^2=V^2$, so $V=4\\,ms^{-1}$ (option D); the KEA key accepted both options C and D for this question.",
+      "explanation": "By energy conservation, $m_1gh=\\dfrac12m_1V^2+\\dfrac12I\\omega^2$ with the pulley as a disk ($I=\\dfrac12m_2r^2$), giving $1\\times10\\times1.6=\\left(\\dfrac12\\times1+\\dfrac14\\times2\\right)V^2=V^2$, so $V=4\\,ms^{-1}$ (option D). Option C, $\\sqrt{2gh}=\\sqrt{32}=4\\sqrt2\\,ms^{-1}$, is the free fall speed, which ignores the rotation of the pulley. The official KEA key credits both options C and D.",
       "alsoCorrect": [
         3
       ],
+      "disputed": true,
+      "note": "The textbook answer is D (4 m/s) alone, because the falling mass also has to turn the 2 kg pulley. Option C (4√2 m/s) holds only if the pulley does not rotate. The official key accepts both C and D.",
       "figure": true
     },
     {

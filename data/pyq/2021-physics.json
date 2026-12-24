@@ -413,7 +413,7 @@
     },
     {
       "n": 32,
-      "q": "A toroid with thick windings of N turns has inner and outer radii R$_1$ and R$_2$ respectively. If it carries certain steady current I, the variation of the magnetic field due to the toroid with radial distance is correctly graphed in: (A) B falling from $\\mu_0NI/2R_1$ to $\\mu_0NI/2R_2$ between R$_1$ and R$_2$. (B) B curving down from $\\mu_0NI/2\\pi R_1$ towards $\\mu_0NI/2\\pi R_1$ (hyperbolic fall) between R$_1$ and R$_2$. (C) B rising from 0 to $\\mu_0NI/2\\pi R_2$ between R$_1$ and R$_2$. (D) B constant at $\\mu_0NI/\\pi(R_1+R_2)$ between R$_1$ and R$_2$, and zero outside.",
+      "q": "A toroid with thick windings of N turns has inner and outer radii R$_1$ and R$_2$ respectively. If it carries certain steady current I, the variation of the magnetic field due to the toroid with radial distance is correctly graphed in [four graphs of B against r. (A) B rises in a straight line from 0 at r = 0 to $\\mu_0NI/2R_1$ at R$_1$, then falls along a curve to $\\mu_0NI/2R_2$ at R$_2$, then drops to zero. (B) B rises in a straight line from 0 at r = 0 to $\\mu_0NI/2\\pi R_1$ at R$_1$, then falls along a curve to $\\mu_0NI/2\\pi R_2$ at R$_2$, then drops to zero. (C) B is zero up to R$_1$, jumps to $\\mu_0NI/2\\pi R_1$ at R$_1$, rises along a curve to $\\mu_0NI/2\\pi R_2$ at R$_2$, then drops to zero. (D) B is zero up to R$_1$, stays constant at $\\mu_0NI/\\pi(R_1+R_2)$ from R$_1$ to R$_2$, then drops to zero.]",
       "options": [
         "Graph (A)",
         "Graph (B)",
@@ -422,7 +422,9 @@
       ],
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "For a toroid with thick windings, treating the effective mean radius $(R_1+R_2)/2$, the field between the radii is approximately constant, $B\\approx\\dfrac{\\mu_0NI}{2\\pi\\cdot\\frac{R_1+R_2}{2}}=\\dfrac{\\mu_0NI}{\\pi(R_1+R_2)}$, zero outside — matching graph (D)."
+      "explanation": "By Ampere's law, a circle of radius $r<R_1$ encloses no current, so $B=0$ in the open space inside the toroid. For $r>R_2$ the net enclosed current is zero, so $B=0$ there too. This rules out graphs (A) and (B), which show a field rising from $r=0$ to $R_1$. Between $R_1$ and $R_2$, $B\\cdot2\\pi r=\\mu_0NI$ gives $B=\\dfrac{\\mu_0NI}{2\\pi r}$, which falls as $r$ increases, so the rising graph (C) is wrong. Graph (D) has zero field inside and outside, and uses the field at the mean radius $\\dfrac{R_1+R_2}{2}$ for the whole winding: $B\\approx\\dfrac{\\mu_0NI}{2\\pi\\left(\\frac{R_1+R_2}{2}\\right)}=\\dfrac{\\mu_0NI}{\\pi(R_1+R_2)}$. The official key credits (D). It is the best of the four, although the exact field in a thick toroid is not constant.",
+      "disputed": true,
+      "note": "No graph is exactly right. By Ampere's law B is zero for r less than R₁, falls as 1/r from μ₀NI/2πR₁ to μ₀NI/2πR₂ inside the winding, and is zero outside. Graph (B) shows the correct fall but wrongly shows a field for r less than R₁. Graph (D) has the correct zero regions but treats the field in the winding as constant at its mean radius value."
     },
     {
       "n": 33,
@@ -467,7 +469,7 @@
     },
     {
       "n": 36,
-      "q": "The current flowing through an inductance coil of self inductance 6 mH at different time instants is as shown: current rises from 0 at t = 0 to about 4 A near t = 20 s, then decreases through about 2 A near t = 40 s, continuing to fall towards zero afterward. The emf induced between t = 20s and t = 40s is nearly",
+      "q": "The current flowing through an inductance coil of self inductance 6 mH at different time instants is as shown. The emf induced between t = 20s and t = 40s is nearly [graph of I in A against t in s: the current rises in a straight line from 0 at t = 0 to about 4.6 A at t = 20 s, falls in a straight line to about 3.6 A at t = 40 s, then falls in a straight line to 0 at about t = 60 s]",
       "options": [
         "2 $\\times$ 10$^{-2}$ V",
         "3 $\\times$ 10$^{-2}$ V",
@@ -476,7 +478,7 @@
       ],
       "answer": 2,
       "chapter": "Electromagnetic Induction",
-      "explanation": "Using $|\\varepsilon|=L\\left|\\dfrac{\\Delta I}{\\Delta t}\\right|=6\\times10^{-3}\\times\\dfrac{2}{20}=6\\times10^{-4}$ V; readings of the current values off the graph are imprecise, which is likely why the KEA gave grace marks for this question. Option (C) is closest in order of magnitude and is taken as the answer per the KEA key.",
+      "explanation": "From the graph, the current falls from about 4.6 A to about 3.6 A between 20 s and 40 s, so $|\\Delta I|\\approx1$ A and $\\Delta t=20$ s. Then $|\\varepsilon|=L\\left|\\dfrac{\\Delta I}{\\Delta t}\\right|=6\\times10^{-3}\\times\\dfrac{1}{20}=3\\times10^{-4}$ V. None of the four options has this value, and the official key gives grace marks to everyone for this question. Option (C) is marked here only because it is the nearest in size. It is not a correct answer.",
       "grace": true
     },
     {
@@ -729,7 +731,7 @@
     },
     {
       "n": 56,
-      "q": "Which graph in the following diagrams correctly represents the potential energy of a pair of nucleons as a function of their separation? (Four U vs r graphs with axes labelled (A) U(MeV) vs r(fm), (B) U(keV) vs r(fm), (C) U(eV) vs r(m), (D) U(MeV) vs r(fm) — each showing a sharp repulsive rise at very small r, a negative minimum (potential well) at r around 1 fm, and U approaching zero at large r.)",
+      "q": "Which graph in the following diagrams correctly represents the potential energy of a pair of nucleons as a function of their separation? [Four graphs of U against r. (A) U in MeV, r in fm: U is large and negative at very small r, rises steeply through zero to a positive peak, then falls towards zero as r increases. (B) U in keV, r in fm: U is large and positive at very small r, falls steeply through zero to a negative minimum, then rises towards zero as r increases. (C) U in eV, r in m: same shape as (B). (D) U in MeV, r in fm: same shape as (B).]",
       "options": [
         "Graph (A)",
         "Graph (B)",
@@ -738,7 +740,7 @@
       ],
       "answer": 3,
       "chapter": "Nuclei",
-      "explanation": "The nuclear force potential well is of the order of 100 MeV deep and acts over femtometre range, so the correct axes are U in MeV and r in fm, matching graph (D)."
+      "explanation": "Two nucleons repel strongly when they are closer than about 0.8 fm, so $U$ is large and positive at very small $r$. Beyond that they attract, so $U$ is negative with a minimum near 0.8 fm, and it rises to zero after a few fm. Graph (A) is upside down, so it is wrong. Graphs (B), (C) and (D) have the correct shape, so the units decide. The well is about 100 MeV deep and the separation is measured in femtometres, so $U$ must be in MeV and $r$ in fm. This is graph (D)."
     },
     {
       "n": 57,
