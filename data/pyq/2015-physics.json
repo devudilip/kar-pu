@@ -740,7 +740,7 @@
     },
     {
       "n": 57,
-      "q": "The circuit has two oppositely connected ideal diodes in parallel. What is the current flowing in the circuit? [Circuit: a 12 V battery in series with a 4Ω resistor; two parallel branches between the remaining nodes — one with diode D2 in series with a 2Ω resistor, another with diode D1 in series with a 3Ω resistor, the diodes oriented oppositely.]",
+      "q": "The circuit has two oppositely connected ideal diodes in parallel. What is the current flowing in the circuit? [Circuit: three branches joined between a left node and a right node. Bottom branch: a 4Ω resistor in series with a 12 V battery, its + terminal towards the left node and its − terminal towards the right node. Middle branch: diode D1 in series with a 3Ω resistor, D1 pointing from left to right. Top branch: a 2Ω resistor in series with diode D2, D2 pointing from right to left.]",
       "options": [
         "1.71 A",
         "2.0 A",
@@ -749,7 +749,7 @@
       ],
       "answer": 0,
       "chapter": "Semiconductor Electronics",
-      "explanation": "Only the diode forward-biased by the battery's polarity conducts; the 2Ω branch (with D2) is reverse-biased and blocked, leaving the 4Ω and 3Ω resistors in series: I = 12/(4+3) ≈ 1.71 A."
+      "explanation": "The battery's + terminal is on the left, so the left node is at the higher potential. D1 points from left to right, so it is forward-biased and conducts (an ideal diode has no resistance). D2 points from right to left, so it is reverse-biased and no current flows through the 2Ω branch. That leaves the 4Ω and 3Ω resistors in series: I = 12/(4+3) ≈ 1.71 A."
     },
     {
       "n": 58,

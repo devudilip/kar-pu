@@ -8,7 +8,7 @@
   "questions": [
     {
       "n": 1,
-      "q": "For a body moving along a straight line, the following v-t graph is obtained: velocity rises linearly from an initial value to a higher value during a time interval (uniform acceleration), then stays constant at that higher value for an equal time interval (uniform motion). According to the graph, the displacement during",
+      "q": "For a body moving along a straight line, the following v-t graph is obtained: velocity rises linearly from an initial value to a higher value during a time interval (uniform acceleration), then stays constant at that higher value for a longer time interval, drawn about twice as long (uniform motion). According to the graph, the displacement during",
       "options": [
         "Uniform acceleration is greater than that during uniform motion.",
         "Uniform acceleration is less than that during uniform motion.",
@@ -17,7 +17,7 @@
       ],
       "answer": 1,
       "chapter": "Motion in a Straight Line",
-      "explanation": "Displacement = area under v-t graph. During uniform acceleration the velocity is lower on average (rising from a lower value) than during the following uniform-motion phase at the higher constant velocity, over the same time interval, so the displacement is less."
+      "explanation": "Displacement = area under v-t graph. During uniform acceleration the velocity is lower on average (rising from a lower value) than during the following uniform-motion phase at the higher constant velocity, and the accelerating part also lasts for a shorter time on the graph. So the area, and hence the displacement, is less during uniform acceleration."
     },
     {
       "n": 2,
@@ -177,7 +177,7 @@
     },
     {
       "n": 14,
-      "q": "A number of Carnot engines are operated at identical cold reservoir temperatures (T$_L$). However, their hot reservoir temperatures are kept different. A graph of the efficiency of the engines versus hot reservoir temperature (T$_H$) is plotted. (A) rises from T$_L$ to a peak then falls back to zero. (B) rises from T$_L$ and keeps increasing, concave down, flattening out at large T$_H$. (C) increases linearly with T$_H$ from T$_L$. (D) falls from a peak near T$_L$ down to zero as T$_H$ increases. The correct graphical representation is",
+      "q": "A number of Carnot engines are operated at identical cold reservoir temperatures (T$_L$). However, their hot reservoir temperatures are kept different. A graph of the efficiency of the engines versus hot reservoir temperature (T$_H$) is plotted. (A) is highest at T$_L$ and falls along a curve to zero as T$_H$ increases. (B) rises from T$_L$ and keeps increasing, concave down, flattening out at large T$_H$. (C) increases linearly with T$_H$ from T$_L$. (D) starts high on the efficiency axis and falls along a curve to zero at T$_L$, so the whole curve lies to the left of T$_L$. The correct graphical representation is",
       "options": [
         "Graph (A)",
         "Graph (B)",
@@ -587,10 +587,10 @@
     },
     {
       "n": 45,
-      "q": "Two thin biconvex lenses have focal lengths f$_1$ and f$_2$. A third thin biconcave lens has focal length of f$_3$. If the two biconvex lenses are in contact, the total power of the lenses is P$_1$. If the first convex lens is in contact with the third lens, the total power is P$_2$. If the second convex lens is in contact with the third lens, the total power is P$_3$ then",
+      "q": "Two thin biconvex lenses have focal lengths f$_1$ and f$_2$. A third thin biconcave lens has focal length of f$_3$. If the two biconvex lenses are in contact, the total power of the lenses is P$_1$. If the first convex lens is in contact with the third lens, the total power is P$_2$. If the second lens is in contact with the third lens, the total power is P$_3$ then",
       "options": [
         "$P_1=\\dfrac{f_1f_2}{f_1-f_2}$, $P_2=\\dfrac{f_1f_3}{f_3-f_1}$ and $P_3=\\dfrac{f_2f_3}{f_3-f_2}$",
-        "$P_1=\\dfrac{f_1-f_2}{f_1f_2}$, $P_2=\\dfrac{f_3-f_1}{f_3+f_1}$ and $P_3=\\dfrac{f_3-f_1}{f_2f_3}$",
+        "$P_1=\\dfrac{f_1-f_2}{f_1f_2}$, $P_2=\\dfrac{f_3-f_1}{f_3+f_1}$ and $P_3=\\dfrac{f_3-f_2}{f_2f_3}$",
         "$P_1=\\dfrac{f_1-f_2}{f_1f_2}$, $P_2=\\dfrac{f_3-f_1}{f_1f_3}$ and $P_3=\\dfrac{f_3-f_2}{f_2f_3}$",
         "$P_1=\\dfrac{f_1+f_2}{f_1f_2}$, $P_2=\\dfrac{f_3-f_1}{f_1f_3}$ and $P_3=\\dfrac{f_3-f_2}{f_2f_3}$"
       ],
@@ -704,7 +704,7 @@
     },
     {
       "n": 54,
-      "q": "The figure shows standing de Broglie waves due to the revolution of electron in a certain orbit of hydrogen atom (the loops shown correspond to the orbit's quantum number n = 4). Then the expression for the orbit radius is (all notations have their usual meanings)",
+      "q": "The figure shows standing de Broglie waves due to the revolution of electron in a certain orbit of hydrogen atom [figure: a standing wave drawn around a dotted circle of radius r and centre O, with 12 loops in all]. Then the expression for the orbit radius is (all notations have their usual meanings)",
       "options": [
         "$\\dfrac{h^2\\epsilon_0}{\\pi me^2}$",
         "$\\dfrac{4h^2\\epsilon_0}{\\pi me^2}$",
@@ -713,8 +713,11 @@
       ],
       "answer": 3,
       "chapter": "Atoms",
-      "explanation": "Bohr radius $r_n=\\dfrac{n^2h^2\\epsilon_0}{\\pi me^2}$. The exact number of standing-wave loops in the figure is hard to read precisely, which is likely why the KEA awarded grace marks; taking n = 4 (as per the option matching the key) gives $r_4=\\dfrac{16h^2\\epsilon_0}{\\pi me^2}$.",
-      "grace": true
+      "explanation": "Bohr radius $r_n=\\dfrac{n^2h^2\\epsilon_0}{\\pi me^2}$. For a standing wave around the orbit, $2\\pi r=n\\lambda$. Each wavelength has 2 loops, so the 12 loops in the printed figure make 6 full wavelengths and $n=6$. This gives $r_6=\\dfrac{36h^2\\epsilon_0}{\\pi me^2}$, which is not among the options (they are for n = 1, 2, 3 and 4). So none of the four options is correct for this figure. KEA gave every student the mark for this question.",
+      "grace": true,
+      "disputed": true,
+      "note": "KEA gave a grace mark and named no correct option. The printed figure has 12 loops, which means n = 6, and none of the four options is for n = 6.",
+      "noKey": true
     },
     {
       "n": 55,
