@@ -561,6 +561,286 @@
       "difficulty": "hard",
       "explanation": "$10k=1\\Rightarrow k=0.1$. $E(X)=3$, $E(X^2)=10$, so variance $=10-9=1$.",
       "trick": "Sum of $k$-multiples $=1$ gives $k$; then variance is $E(X^2)-[E(X)]^2$ as usual."
+    },
+    {
+      "id": "mat-probability-2-041",
+      "q": "If $P(A\\cap B) = \\dfrac{3}{10}$ and $P(B) = \\dfrac{2}{5}$, then $P(A'|B)$ is",
+      "options": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{7}{10}$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "$P(A|B) = \\dfrac{3/10}{2/5} = \\dfrac34$. So $P(A'|B) = 1 - \\dfrac34 = \\dfrac14$.",
+      "trick": "$P(A'|B) = 1 - P(A|B)$. The given event $B$ stays the same."
+    },
+    {
+      "id": "mat-probability-2-042",
+      "q": "$A$ and $B$ are events with $A \\subset B$, $P(A) = 0.3$ and $P(B) = 0.6$. Then $P(B|A)$ is",
+      "options": [
+        "1",
+        "0.5",
+        "0.6",
+        "0.18"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Since $A \\subset B$, $A\\cap B = A$. So $P(B|A) = \\dfrac{P(A\\cap B)}{P(A)} = \\dfrac{0.3}{0.3} = 1$.",
+      "trick": "If $A \\subset B$ and $P(A) \\ne 0$, then $P(B|A) = 1$, because $B$ happens every time $A$ happens."
+    },
+    {
+      "id": "mat-probability-2-043",
+      "q": "A random variable $X$ has $P(X=0) = 0.1$, $P(X=1) = k$, $P(X=2) = 2k$, $P(X=3) = 3k$ and no other values. Then $P(X \\ge 2)$ is",
+      "options": [
+        "0.45",
+        "0.3",
+        "0.15",
+        "0.75"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The sum of all probabilities is 1. So $0.1 + 6k = 1$ and $k = 0.15$. Then $P(X\\ge2) = 2k + 3k = 5k = 0.75$.",
+      "trick": "First use total probability $= 1$ to find $k$. Then add only the terms asked for."
+    },
+    {
+      "id": "mat-probability-2-044",
+      "q": "A fair die has the number 1 on two faces, the number 2 on three faces and the number 3 on one face. It is rolled once. The mean of the number obtained is",
+      "options": [
+        "2",
+        "$\\dfrac{11}{6}$",
+        "$\\dfrac{13}{6}$",
+        "$\\dfrac{7}{2}$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$P(1) = \\dfrac26$, $P(2) = \\dfrac36$, $P(3) = \\dfrac16$. Mean $= \\dfrac{1(2) + 2(3) + 3(1)}{6} = \\dfrac{11}{6}$.",
+      "trick": "Mean $= \\sum x_ip_i$. Give each number its own weight, do not just average the different numbers."
+    },
+    {
+      "id": "mat-probability-2-045",
+      "q": "A fair die is thrown twice. The probability of getting a 6 at least once is",
+      "options": [
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{25}{36}$",
+        "$\\dfrac{11}{36}$",
+        "$\\dfrac{1}{36}$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "$P(\\text{no 6 in two throws}) = \\dfrac56 \\times \\dfrac56 = \\dfrac{25}{36}$. So the required probability is $1 - \\dfrac{25}{36} = \\dfrac{11}{36}$.",
+      "trick": "$P(\\text{at least one}) = 1 - P(\\text{none})$."
+    },
+    {
+      "id": "mat-probability-2-046",
+      "q": "A family has two children. Each child is equally likely to be a boy or a girl. Given that at least one child is a boy, the probability that both are boys is",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{2}{3}$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "The possible cases with at least one boy are BB, BG and GB. Only BB is favourable. So the probability is $\\dfrac13$.",
+      "trick": "The given condition cuts down the sample space. Count only the cases that satisfy it."
+    },
+    {
+      "id": "mat-probability-2-047",
+      "q": "$A$ and $B$ are independent events with $P(A') = 0.6$ and $P(A\\cup B) = 0.7$. Then $P(B)$ is",
+      "options": [
+        "0.3",
+        "0.1",
+        "0.42",
+        "0.5"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$P(A) = 0.4$. For independent events, $P(A'\\cap B') = P(A')P(B')$. So $1 - 0.7 = 0.6 \\times P(B')$, $P(B') = 0.5$ and $P(B) = 0.5$.",
+      "trick": "For independent events, $1 - P(A\\cup B) = P(A')P(B')$. This is faster than the addition formula."
+    },
+    {
+      "id": "mat-probability-2-048",
+      "q": "Three students solve a problem independently with probabilities $\\dfrac12$, $\\dfrac13$ and $\\dfrac14$. The probability that exactly one of them solves it is",
+      "options": [
+        "$\\dfrac{11}{24}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{1}{24}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34 + \\dfrac12\\cdot\\dfrac13\\cdot\\dfrac34 + \\dfrac12\\cdot\\dfrac23\\cdot\\dfrac14 = \\dfrac{6+3+2}{24} = \\dfrac{11}{24}$.",
+      "trick": "For exactly one, add three products. In each product one person succeeds and the other two fail."
+    },
+    {
+      "id": "mat-probability-2-049",
+      "q": "An urn contains 4 red and 6 black balls. A ball is drawn at random. It is put back along with 2 more balls of the same colour. Then a second ball is drawn. The probability that the second ball is red is",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{2}{5}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{3}{5}$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "First red: $\\dfrac{4}{10}\\cdot\\dfrac{6}{12} = \\dfrac15$. First black: $\\dfrac{6}{10}\\cdot\\dfrac{4}{12} = \\dfrac15$. Total $= \\dfrac25$.",
+      "trick": "When the drawn ball goes back with extra balls of its own colour, the chance of red on the second draw is the same as on the first draw."
+    },
+    {
+      "id": "mat-probability-2-050",
+      "q": "A man speaks the truth 3 out of 4 times. He throws a fair die and reports that it is a six. The probability that it is actually a six is",
+      "options": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{5}{8}$",
+        "$\\dfrac{1}{8}$",
+        "$\\dfrac{3}{8}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "By Bayes' theorem, $\\dfrac{\\frac16\\cdot\\frac34}{\\frac16\\cdot\\frac34 + \\frac56\\cdot\\frac14} = \\dfrac{3}{3+5} = \\dfrac38$. Here he reports a six when he tells the truth about a six or lies about a non six.",
+      "trick": "In Bayes problems, write (chance of case) $\\times$ (chance of report) for each case. Then divide the wanted one by the total."
+    },
+    {
+      "id": "mat-probability-2-051",
+      "q": "There are three coins. The first has heads on both sides. The second is biased and shows heads 75% of the time. The third is fair. One coin is chosen at random and tossed, and it shows heads. The probability that it is the two headed coin is",
+      "options": [
+        "$\\dfrac{4}{9}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{2}{9}$",
+        "$\\dfrac{3}{4}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Each coin has chance $\\dfrac13$, which cancels. So $P = \\dfrac{1}{1 + \\frac34 + \\frac12} = \\dfrac{1}{9/4} = \\dfrac49$.",
+      "trick": "If all cases are equally likely, the prior probabilities cancel in Bayes' theorem. Use only $P(A|E_i)$ divided by their sum."
+    },
+    {
+      "id": "mat-probability-2-052",
+      "q": "Two cards are drawn one after another with replacement from a well shuffled pack of 52 cards. If $X$ is the number of aces drawn, then $P(X=1)$ is",
+      "options": [
+        "$\\dfrac{12}{169}$",
+        "$\\dfrac{144}{169}$",
+        "$\\dfrac{24}{169}$",
+        "$\\dfrac{1}{169}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$P(\\text{ace}) = \\dfrac{4}{52} = \\dfrac1{13}$. One ace can come first or second. So $P(X=1) = 2\\cdot\\dfrac1{13}\\cdot\\dfrac{12}{13} = \\dfrac{24}{169}$.",
+      "trick": "For exactly one success in two independent trials, use $2pq$. Do not forget the 2."
+    },
+    {
+      "id": "mat-probability-2-053",
+      "q": "A random variable $X$ takes the values $0, 1, 2, 3$ with probabilities $0.1, a, b, 0.2$ respectively. If $E(X) = 1.7$, then",
+      "options": [
+        "$a = 0.4, b = 0.3$",
+        "$a = 0.3, b = 0.4$",
+        "$a = 0.2, b = 0.5$",
+        "$a = 0.5, b = 0.2$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Sum of probabilities: $a + b = 0.7$. Mean: $a + 2b + 0.6 = 1.7$, so $a + 2b = 1.1$. Subtract to get $b = 0.4$ and $a = 0.3$.",
+      "trick": "Two unknown probabilities need two equations: $\\sum p_i = 1$ and $\\sum x_ip_i = E(X)$."
+    },
+    {
+      "id": "mat-probability-2-054",
+      "q": "Let $P(A) = \\dfrac12$, $P(A\\cup B) = \\dfrac35$ and $P(B) = p$. The values of $p$ when $A$ and $B$ are (i) mutually exclusive and (ii) independent are respectively",
+      "options": [
+        "$\\dfrac15, \\dfrac{1}{10}$",
+        "$\\dfrac{1}{10}, \\dfrac{3}{10}$",
+        "$\\dfrac12, \\dfrac15$",
+        "$\\dfrac{1}{10}, \\dfrac15$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "(i) $\\dfrac12 + p = \\dfrac35$ gives $p = \\dfrac1{10}$. (ii) $\\dfrac12 + p - \\dfrac p2 = \\dfrac35$ gives $\\dfrac p2 = \\dfrac1{10}$, so $p = \\dfrac15$.",
+      "trick": "Mutually exclusive: $P(A\\cap B) = 0$. Independent: $P(A\\cap B) = P(A)P(B)$."
+    },
+    {
+      "id": "mat-probability-2-055",
+      "q": "If $2P(A) = P(B) = \\dfrac{5}{13}$ and $P(A|B) = \\dfrac25$, then $P(A\\cup B)$ is",
+      "options": [
+        "$\\dfrac{11}{26}$",
+        "$\\dfrac{15}{26}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{2}{13}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$P(A) = \\dfrac5{26}$ and $P(A\\cap B) = \\dfrac25\\cdot\\dfrac5{13} = \\dfrac2{13}$. So $P(A\\cup B) = \\dfrac5{26} + \\dfrac{10}{26} - \\dfrac4{26} = \\dfrac{11}{26}$.",
+      "trick": "$P(A\\cap B) = P(A|B) \\times P(B)$. Multiply by the probability of the event after the bar."
+    },
+    {
+      "id": "mat-probability-2-056",
+      "q": "If $P(A) = 0.4$, $P(B) = 0.6$ and $P(A\\cup B) = 0.7$, then $P(A'|B')$ is",
+      "options": [
+        "0.25",
+        "0.5",
+        "0.75",
+        "0.3"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$P(A'\\cap B') = 1 - P(A\\cup B) = 0.3$ and $P(B') = 0.4$. So $P(A'|B') = \\dfrac{0.3}{0.4} = 0.75$.",
+      "trick": "$P(A'|B') = \\dfrac{1 - P(A\\cup B)}{1 - P(B)}$, by De Morgan's law."
+    },
+    {
+      "id": "mat-probability-2-057",
+      "q": "$A$ and $B$ are events such that $P(A|B) = P(B|A)$, $P(A\\cup B) = 1$ and $P(A\\cap B) > 0$. Then",
+      "options": [
+        "$P(A) = \\dfrac12$",
+        "$P(A) < \\dfrac12$",
+        "$P(A) = 0$",
+        "$P(A) > \\dfrac12$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "$\\dfrac{P(A\\cap B)}{P(B)} = \\dfrac{P(A\\cap B)}{P(A)}$ and $P(A\\cap B) > 0$, so $P(A) = P(B)$. Then $1 = 2P(A) - P(A\\cap B)$. So $2P(A) = 1 + P(A\\cap B) > 1$ and $P(A) > \\dfrac12$.",
+      "trick": "If $P(A|B) = P(B|A)$ and $P(A\\cap B) \\ne 0$, then $P(A) = P(B)$."
+    },
+    {
+      "id": "mat-probability-2-058",
+      "q": "$X$ has a binomial distribution with $n = 6$ and probability of success $p$, where $0 < p < 1$. If $9P(X=4) = P(X=2)$, then $p$ is",
+      "options": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{9}$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "$9\\cdot{}^6C_4\\,p^4q^2 = {}^6C_2\\,p^2q^4$. Since ${}^6C_4 = {}^6C_2$, $9p^2 = q^2$ and $3p = q = 1 - p$. So $p = \\dfrac14$.",
+      "trick": "${}^nC_r = {}^nC_{n-r}$, so these coefficients cancel. Then take the positive square root and put $q = 1 - p$."
+    },
+    {
+      "id": "mat-probability-2-059",
+      "q": "The least number of times a fair coin must be tossed so that the probability of getting at least one head is more than 0.9 is",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "10"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "We need $1 - \\dfrac1{2^n} > 0.9$. So $\\dfrac1{2^n} < 0.1$ and $2^n > 10$. Since $2^3 = 8$ and $2^4 = 16$, the least $n$ is 4.",
+      "trick": "For $n$ tosses of a fair coin, $P(\\text{at least one head}) = 1 - \\dfrac{1}{2^n}$."
+    },
+    {
+      "id": "mat-probability-2-060",
+      "q": "$A$ and $B$ throw a fair die in turns. The first one to get a 6 wins the game. If $A$ throws first, the probability that $A$ wins is",
+      "options": [
+        "$\\dfrac{5}{11}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{6}{11}$",
+        "$\\dfrac{1}{6}$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "$A$ can win on throw 1, 3, 5 and so on. $P = \\dfrac16 + \\left(\\dfrac56\\right)^2\\dfrac16 + \\left(\\dfrac56\\right)^4\\dfrac16 + \\cdots = \\dfrac{1/6}{1 - 25/36} = \\dfrac6{11}$.",
+      "trick": "In a two player turn game with success chance $p$ and $q = 1 - p$, the first player wins with probability $\\dfrac{p}{1 - q^2} = \\dfrac{1}{1+q}$."
     }
   ]
 }

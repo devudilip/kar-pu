@@ -560,6 +560,286 @@
       "difficulty": "easy",
       "explanation": "The SUM of a half adder equals 1 only when exactly one of $A$, $B$ is 1, which is precisely the truth table of an XOR gate; the CARRY output is given by an AND gate.",
       "trick": "Half adder: SUM comes from XOR, CARRY comes from AND — memorise the pair."
+    },
+    {
+      "id": "phy-semiconductor-electronics-041",
+      "q": "Germanium is doped with a small amount of indium. Which statement about the doped crystal is correct?",
+      "options": [
+        "Holes are the majority carriers and the crystal is positively charged",
+        "Electrons are the majority carriers and the crystal is negatively charged",
+        "Holes are the majority carriers and the crystal is electrically neutral",
+        "Electrons are the majority carriers and the crystal is electrically neutral"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Indium is trivalent, so it creates holes and gives a p-type crystal. Every atom added is neutral, so the whole crystal stays neutral.",
+      "trick": "Doping changes the number of free carriers, not the net charge. Both n-type and p-type crystals are neutral."
+    },
+    {
+      "id": "phy-semiconductor-electronics-042",
+      "q": "The potentials of the p-side and the n-side of a p-n junction diode are given below. In which case is the diode forward biased?",
+      "options": [
+        "p-side at $-3$ V, n-side at $-8$ V",
+        "p-side at $+2$ V, n-side at $+5$ V",
+        "p-side at $-6$ V, n-side at $-4$ V",
+        "p-side at $0$ V, n-side at $+3$ V"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "For forward bias the p-side must be at a higher potential than the n-side. Here $-3$ V is higher than $-8$ V. In the other three cases the n-side is at the higher potential.",
+      "trick": "Compare the two potentials, not their signs. p higher than n means forward bias."
+    },
+    {
+      "id": "phy-semiconductor-electronics-043",
+      "q": "In a rectifier circuit, a capacitor of large value is connected in parallel with the load. The main purpose of this capacitor is to",
+      "options": [
+        "increase the frequency of the input voltage",
+        "change the dc output back into ac",
+        "protect the diode from reverse bias",
+        "reduce the ripple (ac part) in the output voltage"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The capacitor charges when the rectified voltage rises and discharges slowly through the load when it falls. This fills the gaps between the peaks, so the output becomes smoother.",
+      "trick": "Order of a dc power supply: rectifier, then filter, then regulator. The filter removes ripple."
+    },
+    {
+      "id": "phy-semiconductor-electronics-044",
+      "q": "A copper wire and a pure silicon crystal are both cooled from 300 K to 100 K. What happens to their resistances?",
+      "options": [
+        "Copper increases, silicon decreases",
+        "Copper decreases, silicon increases",
+        "Both increase",
+        "Both decrease"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "In copper, cooling reduces the collisions of electrons with the vibrating ions, so resistance falls. In silicon, cooling leaves very few free electrons and holes, so resistance rises.",
+      "trick": "Metals conduct better when cold. Pure semiconductors conduct better when hot."
+    },
+    {
+      "id": "phy-semiconductor-electronics-045",
+      "q": "In the energy band diagram of a p-type semiconductor, the acceptor energy level lies",
+      "options": [
+        "just below the bottom of the conduction band",
+        "exactly at the middle of the energy gap",
+        "just above the top of the valence band",
+        "inside the conduction band"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "An electron from the valence band needs only a very small energy to reach the acceptor level. So this level lies just above the valence band. The electron leaves a hole behind.",
+      "trick": "Acceptor level: near the valence band. Donor level: near the conduction band."
+    },
+    {
+      "id": "phy-semiconductor-electronics-046",
+      "q": "The barrier potential of an unbiased p-n junction is 0.7 V. When a reverse bias of 4 V is applied, the potential barrier across the junction becomes",
+      "options": [
+        "3.3 V",
+        "4.7 V",
+        "0.7 V",
+        "4.0 V"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "A reverse bias adds to the barrier. New barrier $= V_0 + V = 0.7 + 4 = 4.7$ V.",
+      "trick": "Reverse bias adds to the barrier ($V_0+V$). Forward bias subtracts from it ($V_0-V$)."
+    },
+    {
+      "id": "phy-semiconductor-electronics-047",
+      "q": "A silicon diode with a barrier potential of 0.7 V is connected in forward bias to a 4.7 V battery through a series resistor. The current in the circuit must be 8 mA. Neglecting the resistance of the diode, the value of the series resistor is",
+      "options": [
+        "587.5 $\\Omega$",
+        "675 $\\Omega$",
+        "87.5 $\\Omega$",
+        "500 $\\Omega$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The voltage across the resistor is $4.7 - 0.7 = 4$ V. So $R = \\dfrac{4}{8\\times10^{-3}} = 500\\ \\Omega$.",
+      "trick": "In forward bias, first subtract the diode drop from the battery voltage. Then use Ohm's law for the resistor."
+    },
+    {
+      "id": "phy-semiconductor-electronics-048",
+      "q": "The intrinsic carrier concentration of a semiconductor is $2\\times10^{16}$ m$^{-3}$. It is doped so that the electron concentration becomes $5\\times10^{22}$ m$^{-3}$ at the same temperature. The hole concentration in the doped semiconductor is",
+      "options": [
+        "$8\\times10^{9}$ m$^{-3}$",
+        "$4\\times10^{9}$ m$^{-3}$",
+        "$2.5\\times10^{6}$ m$^{-3}$",
+        "$8\\times10^{10}$ m$^{-3}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$n_h = \\dfrac{n_i^2}{n_e} = \\dfrac{(2\\times10^{16})^2}{5\\times10^{22}} = \\dfrac{4\\times10^{32}}{5\\times10^{22}} = 8\\times10^{9}$ m$^{-3}$.",
+      "trick": "Use $n_e n_h = n_i^2$ and remember to square $n_i$. If one carrier goes up, the other goes down."
+    },
+    {
+      "id": "phy-semiconductor-electronics-049",
+      "q": "A photodiode is made of a semiconductor with an energy gap of 2.48 eV. Which of these wavelengths can it detect? (Take $hc = 1240$ eV nm)",
+      "options": [
+        "550 nm",
+        "400 nm",
+        "620 nm",
+        "700 nm"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "The longest wavelength it can detect is $\\lambda_{max} = \\dfrac{hc}{E_g} = \\dfrac{1240}{2.48} = 500$ nm. Only 400 nm is shorter than this, so only its photons have enough energy.",
+      "trick": "A photodiode detects light only if $\\lambda \\le \\dfrac{hc}{E_g}$. Shorter wavelength means more photon energy."
+    },
+    {
+      "id": "phy-semiconductor-electronics-050",
+      "q": "An LED is made of a semiconductor with an energy gap of 1.5 eV. The momentum of each emitted photon is nearly ($e = 1.6\\times10^{-19}$ C, $c = 3\\times10^{8}$ m s$^{-1}$)",
+      "options": [
+        "$5\\times10^{-9}$ kg m s$^{-1}$",
+        "$7.2\\times10^{-11}$ kg m s$^{-1}$",
+        "$8\\times10^{-28}$ kg m s$^{-1}$",
+        "$4\\times10^{-28}$ kg m s$^{-1}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "The photon energy is nearly $E_g = 1.5\\times1.6\\times10^{-19} = 2.4\\times10^{-19}$ J. So $p = \\dfrac{E}{c} = \\dfrac{2.4\\times10^{-19}}{3\\times10^{8}} = 8\\times10^{-28}$ kg m s$^{-1}$.",
+      "trick": "For a photon $p = \\dfrac{E}{c}$. Change eV to joule before dividing by $c$."
+    },
+    {
+      "id": "phy-semiconductor-electronics-051",
+      "q": "When the forward voltage across a diode is increased from 0.65 V to 0.70 V, the current rises from 5 mA to 15 mA. The dynamic resistance of the diode in this range is",
+      "options": [
+        "5 $\\Omega$",
+        "46.7 $\\Omega$",
+        "130 $\\Omega$",
+        "0.2 $\\Omega$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$r_d = \\dfrac{\\Delta V}{\\Delta I} = \\dfrac{0.70-0.65}{(15-5)\\times10^{-3}} = \\dfrac{0.05}{0.01} = 5\\ \\Omega$.",
+      "trick": "Dynamic resistance uses changes: $\\dfrac{\\Delta V}{\\Delta I}$, not $\\dfrac{V}{I}$."
+    },
+    {
+      "id": "phy-semiconductor-electronics-052",
+      "q": "A 10 V battery of negligible internal resistance is joined to a 2 $\\Omega$ resistor. This is in series with two parallel branches. One branch has a 3 $\\Omega$ resistor and an ideal diode in forward bias. The other branch has a 6 $\\Omega$ resistor and an ideal diode in reverse bias. The current drawn from the battery is",
+      "options": [
+        "2.5 A",
+        "1.25 A",
+        "3.33 A",
+        "2 A"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The reverse biased ideal diode blocks its branch, so no current flows in the 6 $\\Omega$ resistor. The forward biased ideal diode acts like a plain wire. So $I = \\dfrac{10}{2+3} = 2$ A.",
+      "trick": "Ideal diode: forward bias is a closed switch, reverse bias is an open switch. Redraw the circuit first."
+    },
+    {
+      "id": "phy-semiconductor-electronics-053",
+      "q": "The I-V characteristic of an illuminated solar cell is drawn in the fourth quadrant of the graph. The reason is that a solar cell",
+      "options": [
+        "works only when a reverse bias battery is connected",
+        "supplies current to the load and does not draw current from it",
+        "has zero open circuit voltage",
+        "has a negative energy gap"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "In light, the p-side becomes positive, so $V$ is positive. The photocurrent flows opposite to the usual forward current, so $I$ is negative. This means the cell gives power to the load.",
+      "trick": "Solar cell: $V$ positive and $I$ negative, so fourth quadrant. It is a source of power, not a user."
+    },
+    {
+      "id": "phy-semiconductor-electronics-054",
+      "q": "The Boolean expression $Y = \\overline{\\overline{A} + B}$ is equal to",
+      "options": [
+        "$\\overline{A}\\cdot B$",
+        "$A + \\overline{B}$",
+        "$A\\cdot\\overline{B}$",
+        "$\\overline{A}\\cdot\\overline{B}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "By De Morgan's theorem, $\\overline{\\overline{A}+B} = \\overline{\\overline{A}}\\cdot\\overline{B} = A\\cdot\\overline{B}$.",
+      "trick": "Break the bar and change the sign: $\\overline{X+Y} = \\overline{X}\\cdot\\overline{Y}$."
+    },
+    {
+      "id": "phy-semiconductor-electronics-055",
+      "q": "A two-input gate gives these outputs: $(0,0)\\to1$, $(0,1)\\to0$, $(1,0)\\to0$, $(1,1)\\to1$. The gate is",
+      "options": [
+        "XOR",
+        "NOR",
+        "NAND",
+        "XNOR"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The output is 1 only when both inputs are the same. This is the XNOR gate. A NOR gate would give 0 for $(1,1)$, and a NAND gate would give 1 for $(0,1)$ and $(1,0)$.",
+      "trick": "XOR gives 1 for different inputs. XNOR gives 1 for equal inputs."
+    },
+    {
+      "id": "phy-semiconductor-electronics-056",
+      "q": "In a transistor, the emitter current changes by 4 mA when the base current changes by 0.05 mA. The current gain $\\beta$ is",
+      "options": [
+        "79",
+        "80",
+        "81",
+        "0.99"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$\\Delta I_C = \\Delta I_E - \\Delta I_B = 4 - 0.05 = 3.95$ mA. So $\\beta = \\dfrac{\\Delta I_C}{\\Delta I_B} = \\dfrac{3.95}{0.05} = 79$.",
+      "trick": "$\\dfrac{\\Delta I_E}{\\Delta I_B} = \\beta + 1$. Subtract 1 to get $\\beta$."
+    },
+    {
+      "id": "phy-semiconductor-electronics-057",
+      "q": "A Zener diode of breakdown voltage 10 V is used as a voltage regulator. The supply is 15 V, the series resistor is 250 $\\Omega$, and a load of 2 k$\\Omega$ is connected across the Zener diode. The current through the Zener diode is",
+      "options": [
+        "5 mA",
+        "15 mA",
+        "20 mA",
+        "25 mA"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Current in the series resistor: $I = \\dfrac{15-10}{250} = 20$ mA. Load current: $I_L = \\dfrac{10}{2000} = 5$ mA. Zener current: $I_Z = I - I_L = 20 - 5 = 15$ mA.",
+      "trick": "Three steps for a Zener regulator: find the series current, find the load current, then subtract."
+    },
+    {
+      "id": "phy-semiconductor-electronics-058",
+      "q": "A silicon diode (drop 0.7 V) and a germanium diode (drop 0.3 V) are connected in parallel, both in forward bias. This pair is in series with a 5 k$\\Omega$ resistor and a 12 V battery. The voltage across the resistor is",
+      "options": [
+        "11.3 V",
+        "11.0 V",
+        "11.7 V",
+        "12.0 V"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "The germanium diode starts conducting first and keeps the voltage across the pair at 0.3 V. The silicon diode needs 0.7 V, so it stays off. The voltage across the resistor is $12 - 0.3 = 11.7$ V.",
+      "trick": "When diodes are in parallel and both are in forward bias, the one with the smaller drop conducts and holds the voltage."
+    },
+    {
+      "id": "phy-semiconductor-electronics-059",
+      "q": "Inputs $A$ and $B$ are given to an OR gate and also to a NAND gate. The outputs of these two gates are the inputs of an AND gate. The whole circuit works as",
+      "options": [
+        "an XNOR gate",
+        "a NOR gate",
+        "an AND gate",
+        "an XOR gate"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "$Y = (A+B)\\cdot\\overline{A\\cdot B}$. For $(0,0)$ the OR gate gives 0, so $Y=0$. For $(1,1)$ the NAND gate gives 0, so $Y=0$. For $(0,1)$ and $(1,0)$ both gates give 1, so $Y=1$. This is XOR.",
+      "trick": "XOR means \"OR but not both\", which is OR combined with NAND through an AND gate."
+    },
+    {
+      "id": "phy-semiconductor-electronics-060",
+      "q": "In a pure semiconductor, the electron concentration is $2.5\\times10^{19}$ m$^{-3}$. The mobilities of electrons and holes are 0.36 m$^2$ V$^{-1}$ s$^{-1}$ and 0.14 m$^2$ V$^{-1}$ s$^{-1}$. The resistivity of the semiconductor is ($e = 1.6\\times10^{-19}$ C)",
+      "options": [
+        "0.50 $\\Omega$ m",
+        "0.69 $\\Omega$ m",
+        "1.14 $\\Omega$ m",
+        "2.0 $\\Omega$ m"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "In a pure semiconductor $n_e = n_h = n_i$. So $\\sigma = e\\,n_i(\\mu_e+\\mu_h) = 1.6\\times10^{-19}\\times2.5\\times10^{19}\\times0.50 = 2$ S m$^{-1}$. Then $\\rho = \\dfrac{1}{\\sigma} = 0.50\\ \\Omega$ m.",
+      "trick": "Electrons and holes both carry current, so add their mobilities: $\\sigma = e\\,n_i(\\mu_e+\\mu_h)$."
     }
   ]
 }

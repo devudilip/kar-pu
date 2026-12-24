@@ -560,6 +560,286 @@
       "difficulty": "hard",
       "explanation": "Coplanarity requires $(\\vec a_2-\\vec a_1)\\cdot(\\vec d_1\\times\\vec d_2)=0$. With $\\vec a_2-\\vec a_1=(2,k+1,-1)$ and $\\vec d_1\\times\\vec d_2=(-5,2,1)$, this gives $2k-9=0\\Rightarrow k=9/2$.",
       "trick": "Set the coplanarity determinant to zero and solve for the unknown parameter."
+    },
+    {
+      "id": "mat-three-d-geometry-041",
+      "q": "If a line makes angles $\\alpha,\\beta,\\gamma$ with the positive $x,y,z$ axes, then $\\sin^2\\alpha+\\sin^2\\beta+\\sin^2\\gamma=$",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "$\\dfrac32$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "We know $\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1$. So $\\sin^2\\alpha+\\sin^2\\beta+\\sin^2\\gamma=3-1=2$.",
+      "trick": "For the angles with the axes, the squares of the cosines add to 1 and the squares of the sines add to 2."
+    },
+    {
+      "id": "mat-three-d-geometry-042",
+      "q": "The direction ratios of the line $\\dfrac{3-x}{2}=\\dfrac{2y-1}{4}=\\dfrac{z}{5}$ are",
+      "options": [
+        "$(-2,2,5)$",
+        "$(2,4,5)$",
+        "$(-2,4,5)$",
+        "$(2,2,5)$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Write the line in standard form: $\\dfrac{x-3}{-2}=\\dfrac{y-\\frac12}{2}=\\dfrac{z}{5}$. The denominators give $(-2,2,5)$.",
+      "trick": "Make the coefficient of $x$, $y$ and $z$ equal to $+1$ before you read the direction ratios."
+    },
+    {
+      "id": "mat-three-d-geometry-043",
+      "q": "The distance of the point $(5,7,12)$ from the $y$-axis is",
+      "options": [
+        "7",
+        "$\\sqrt{74}$",
+        "$\\sqrt{193}$",
+        "13"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The nearest point on the $y$-axis is $(0,7,0)$. Distance $=\\sqrt{5^2+12^2}=\\sqrt{169}=13$.",
+      "trick": "For the distance from an axis, leave out that axis coordinate and use the other two."
+    },
+    {
+      "id": "mat-three-d-geometry-044",
+      "q": "The image of the point $(2,-5,7)$ in the $yz$-plane is",
+      "options": [
+        "$(2,5,-7)$",
+        "$(-2,-5,7)$",
+        "$(0,-5,7)$",
+        "$(2,5,7)$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "The $yz$-plane is $x=0$. Reflection in it changes only the sign of $x$. The image is $(-2,-5,7)$.",
+      "trick": "Reflection in a coordinate plane changes the sign of only the coordinate that is missing from the name of the plane."
+    },
+    {
+      "id": "mat-three-d-geometry-045",
+      "q": "The vector equation of the line $\\dfrac{x-5}{3}=\\dfrac{y+4}{7}=\\dfrac{z-6}{2}$ is",
+      "options": [
+        "$\\vec r=(3\\hat i+7\\hat j+2\\hat k)+\\lambda(5\\hat i-4\\hat j+6\\hat k)$",
+        "$\\vec r=(5\\hat i+4\\hat j+6\\hat k)+\\lambda(3\\hat i+7\\hat j+2\\hat k)$",
+        "$\\vec r=(5\\hat i-4\\hat j+6\\hat k)+\\lambda(3\\hat i+7\\hat j+2\\hat k)$",
+        "$\\vec r=(-5\\hat i+4\\hat j-6\\hat k)+\\lambda(3\\hat i+7\\hat j+2\\hat k)$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "The line passes through $(5,-4,6)$ and has direction ratios $(3,7,2)$. So $\\vec r=(5\\hat i-4\\hat j+6\\hat k)+\\lambda(3\\hat i+7\\hat j+2\\hat k)$.",
+      "trick": "The numerators give the point with signs changed. The denominators give the direction that is multiplied by $\\lambda$."
+    },
+    {
+      "id": "mat-three-d-geometry-046",
+      "q": "The $yz$-plane divides the line segment joining $(-2,4,7)$ and $(3,-5,8)$ in the ratio",
+      "options": [
+        "2 : 3 internally",
+        "2 : 3 externally",
+        "3 : 2 internally",
+        "4 : 5 internally"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Let the ratio be $k:1$. On the $yz$-plane $x=0$, so $\\dfrac{3k-2}{k+1}=0$ and $k=\\dfrac23$. It is positive, so the ratio is $2:3$ internally.",
+      "trick": "The $yz$-plane divides the join of two points in the ratio $-x_1:x_2$. A positive ratio means internal division."
+    },
+    {
+      "id": "mat-three-d-geometry-047",
+      "q": "If the lines $\\dfrac{1-x}{2}=\\dfrac{2y-4}{k}=\\dfrac{z-3}{3}$ and $\\dfrac{x+1}{3}=\\dfrac{y-5}{4}=\\dfrac{2-z}{2}$ are perpendicular, then $k=$",
+      "options": [
+        "3",
+        "6",
+        "0",
+        "$-6$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "The direction ratios are $\\left(-2,\\dfrac k2,3\\right)$ and $(3,4,-2)$. For perpendicular lines, $-6+2k-6=0$, so $k=6$.",
+      "trick": "First write each line in standard form. Then use $a_1a_2+b_1b_2+c_1c_2=0$ for perpendicular lines."
+    },
+    {
+      "id": "mat-three-d-geometry-048",
+      "q": "The acute angle between the lines $\\vec r=(\\hat i-\\hat j)+\\lambda(2\\hat i+2\\hat j+\\hat k)$ and $\\vec r=(3\\hat i+\\hat k)+\\mu(4\\hat i+\\hat j+8\\hat k)$ is",
+      "options": [
+        "$\\cos^{-1}\\left(\\dfrac13\\right)$",
+        "$\\sin^{-1}\\left(\\dfrac23\\right)$",
+        "$\\cos^{-1}\\left(\\dfrac{2}{27}\\right)$",
+        "$\\cos^{-1}\\left(\\dfrac23\\right)$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Use the directions $(2,2,1)$ and $(4,1,8)$. $\\cos\\theta=\\dfrac{8+2+8}{3\\times9}=\\dfrac{18}{27}=\\dfrac23$.",
+      "trick": "The angle between two lines depends only on the vectors multiplied by $\\lambda$ and $\\mu$, not on the fixed points."
+    },
+    {
+      "id": "mat-three-d-geometry-049",
+      "q": "A point on the line $\\dfrac{x-1}{2}=\\dfrac{y+1}{1}=\\dfrac{z-3}{2}$ at a distance of 6 units from the point $(1,-1,3)$ is",
+      "options": [
+        "$(5,1,7)$",
+        "$(3,0,5)$",
+        "$(7,2,9)$",
+        "$(5,1,-1)$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "A general point is $(1+2t,-1+t,3+2t)$. Its distance from $(1,-1,3)$ is $|t|\\sqrt{4+1+4}=3|t|$. So $3|t|=6$ and $t=\\pm2$. For $t=2$ the point is $(5,1,7)$.",
+      "trick": "If you start from the fixed point of a line, distance $=|t|\\sqrt{a^2+b^2+c^2}$."
+    },
+    {
+      "id": "mat-three-d-geometry-050",
+      "q": "The line through the points $(5,1,4)$ and $(6,3,6)$ meets the $xy$-plane at",
+      "options": [
+        "$(7,5,0)$",
+        "$(5,1,0)$",
+        "$(3,-3,0)$",
+        "$(-3,3,0)$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "The direction ratios are $(1,2,2)$. A general point is $(5+t,1+2t,4+2t)$. On the $xy$-plane $z=0$, so $t=-2$. The point is $(3,-3,0)$.",
+      "trick": "To find where a line meets the $xy$-plane, put $z=0$, find the parameter, then find $x$ and $y$."
+    },
+    {
+      "id": "mat-three-d-geometry-051",
+      "q": "If the points $(1,-2,3)$, $(3,1,-1)$ and $(p,7,-9)$ are collinear, then $p=$",
+      "options": [
+        "6",
+        "5",
+        "9",
+        "7"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The direction ratios of the first two points are $(2,3,-4)$. From the first to the third point they are $(p-1,9,-12)$. These are 3 times the first set, so $p-1=6$ and $p=7$.",
+      "trick": "Three points are collinear when the direction ratios of two joins are proportional."
+    },
+    {
+      "id": "mat-three-d-geometry-052",
+      "q": "The image of the point $(2,3,1)$ in the plane $x+y+z=3$ is",
+      "options": [
+        "$(1,2,0)$",
+        "$(0,1,-1)$",
+        "$(4,5,3)$",
+        "$(-2,-3,-1)$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "A point on the normal line is $(2+t,3+t,1+t)$. It is on the plane when $6+3t=3$, so $t=-1$ and the foot is $(1,2,0)$. For the image use $t=-2$, which gives $(0,1,-1)$.",
+      "trick": "The foot of the perpendicular is the midpoint of the point and its image. So the image uses double the parameter of the foot."
+    },
+    {
+      "id": "mat-three-d-geometry-053",
+      "q": "If the line $\\dfrac{x-1}{2}=\\dfrac{y-3}{1}=\\dfrac{z-2}{-4}$ lies in the plane $ax+by+z=9$, then $a+b=$",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The point $(1,3,2)$ is on the plane, so $a+3b=7$. The line is perpendicular to the normal, so $2a+b-4=0$. Solving, $a=1$ and $b=2$. So $a+b=3$.",
+      "trick": "A line lies in a plane when its point satisfies the plane and its direction is perpendicular to the normal."
+    },
+    {
+      "id": "mat-three-d-geometry-054",
+      "q": "The line through $(3,-1,2)$ and perpendicular to both the lines $\\dfrac{x}{1}=\\dfrac{y}{2}=\\dfrac{z}{3}$ and $\\dfrac{x+2}{-3}=\\dfrac{y-1}{2}=\\dfrac{z+1}{5}$ is",
+      "options": [
+        "$\\dfrac{x-3}{2}=\\dfrac{y+1}{-7}=\\dfrac{z-2}{4}$",
+        "$\\dfrac{x-3}{2}=\\dfrac{y+1}{7}=\\dfrac{z-2}{4}$",
+        "$\\dfrac{x-3}{-2}=\\dfrac{y+1}{4}=\\dfrac{z-2}{8}$",
+        "$\\dfrac{x+3}{2}=\\dfrac{y-1}{-7}=\\dfrac{z+2}{4}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The direction is $(1,2,3)\\times(-3,2,5)=(4,-14,8)$, which is proportional to $(2,-7,4)$. The line passes through $(3,-1,2)$, so it is $\\dfrac{x-3}{2}=\\dfrac{y+1}{-7}=\\dfrac{z-2}{4}$.",
+      "trick": "A line perpendicular to two lines has the direction of their cross product. Check that both dot products are 0."
+    },
+    {
+      "id": "mat-three-d-geometry-055",
+      "q": "The point of intersection of the lines $\\dfrac{x-1}{1}=\\dfrac{y-1}{2}=\\dfrac{z}{3}$ and $\\dfrac{x-1}{2}=\\dfrac{y-4}{1}=\\dfrac{z-5}{1}$ is",
+      "options": [
+        "$(2,3,3)$",
+        "$(1,4,5)$",
+        "$(3,5,6)$",
+        "$(1,1,0)$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "General points are $(1+t,1+2t,3t)$ and $(1+2s,4+s,5+s)$. From $x$, $t=2s$. From $y$, $1+4s=4+s$, so $s=1$ and $t=2$. Both give $(3,5,6)$.",
+      "trick": "To save time, put each option into both lines. The common point must satisfy both."
+    },
+    {
+      "id": "mat-three-d-geometry-056",
+      "q": "The line $\\dfrac{x-1}{2}=\\dfrac{y-3}{-1}=\\dfrac{z+2}{3}$ meets the plane $x+2y+z=11$ at the point",
+      "options": [
+        "$(3,2,1)$",
+        "$(5,1,4)$",
+        "$(7,0,7)$",
+        "$(1,3,-2)$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "A general point is $(1+2t,3-t,-2+3t)$. Put it in the plane: $1+2t+6-2t-2+3t=11$, so $3t=6$ and $t=2$. The point is $(5,1,4)$.",
+      "trick": "Put the general point of the line in the plane equation to find $t$. Then put $t$ back in the point."
+    },
+    {
+      "id": "mat-three-d-geometry-057",
+      "q": "The shortest distance between the $z$-axis and the line $\\dfrac{x-5}{3}=\\dfrac{y}{4}=\\dfrac{z-1}{2}$ is",
+      "options": [
+        "5",
+        "3",
+        "20",
+        "4"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "The $z$-axis passes through $(0,0,0)$ with direction $(0,0,1)$. $(3,4,2)\\times(0,0,1)=(4,-3,0)$, whose length is 5. Distance $=\\dfrac{|(5,0,1)\\cdot(4,-3,0)|}{5}=\\dfrac{20}{5}=4$.",
+      "trick": "Treat an axis as a line through the origin with a unit direction. Then use the skew lines formula."
+    },
+    {
+      "id": "mat-three-d-geometry-058",
+      "q": "The image of the point $(4,3,2)$ in the line $\\dfrac{x-1}{2}=\\dfrac{y}{1}=\\dfrac{z-2}{2}$ is",
+      "options": [
+        "$(3,1,4)$",
+        "$(2,-1,6)$",
+        "$(5,5,0)$",
+        "$(-4,-3,-2)$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "A general point is $(1+2t,t,2+2t)$. The join to $(4,3,2)$ is $(2t-3,t-3,2t)$. It is perpendicular to $(2,1,2)$, so $9t-9=0$ and $t=1$. The foot is $(3,1,4)$. Image $=2(3,1,4)-(4,3,2)=(2,-1,6)$.",
+      "trick": "Find the foot of the perpendicular first. Then image $=2\\times$ foot $-$ point."
+    },
+    {
+      "id": "mat-three-d-geometry-059",
+      "q": "The angle between the two lines whose direction cosines satisfy $l+m+n=0$ and $l^2+m^2-n^2=0$ is",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "Put $n=-(l+m)$ in the second equation: $l^2+m^2-(l+m)^2=0$, so $lm=0$. If $l=0$ the direction is $(0,1,-1)$. If $m=0$ it is $(1,0,-1)$. $\\cos\\theta=\\dfrac{1}{\\sqrt2\\sqrt2}=\\dfrac12$, so $\\theta=60^\\circ$.",
+      "trick": "Remove one variable using the linear equation. The quadratic that is left gives the two directions."
+    },
+    {
+      "id": "mat-three-d-geometry-060",
+      "q": "A line makes angles $\\alpha,\\beta,\\gamma,\\delta$ with the four diagonals of a cube. Then $\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma+\\cos^2\\delta=$",
+      "options": [
+        "$\\dfrac43$",
+        "1",
+        "$\\dfrac23$",
+        "$\\dfrac83$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "The diagonals have directions $(1,1,1)$, $(-1,1,1)$, $(1,-1,1)$, $(1,1,-1)$, each of length $\\sqrt3$. For a line $(l,m,n)$ the sum is $\\dfrac{(l+m+n)^2+(-l+m+n)^2+(l-m+n)^2+(l+m-n)^2}{3}=\\dfrac{4(l^2+m^2+n^2)}{3}=\\dfrac43$.",
+      "trick": "For any line, the squares of the cosines add to $1$ with the three axes and to $\\dfrac43$ with the four diagonals of a cube."
     }
   ]
 }

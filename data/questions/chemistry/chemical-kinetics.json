@@ -561,6 +561,286 @@
       "difficulty": "medium",
       "explanation": "A 30 K rise corresponds to three 10 K steps, so the rate increases by a factor of $2^3 = 8$.",
       "trick": "'Doubles per 10°C' → factor $=2^{(\\Delta T/10)}$."
+    },
+    {
+      "id": "che-chemical-kinetics-041",
+      "q": "A reaction $X \\to Y$ absorbs heat, with $\\Delta H = +45$ kJ mol$^{-1}$. Its forward activation energy is 120 kJ mol$^{-1}$. The activation energy of the reverse reaction $Y \\to X$ is",
+      "options": [
+        "165 kJ mol$^{-1}$",
+        "75 kJ mol$^{-1}$",
+        "120 kJ mol$^{-1}$",
+        "45 kJ mol$^{-1}$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$\\Delta H = E_{a(f)} - E_{a(b)}$. So $E_{a(b)} = 120 - 45 = 75$ kJ mol$^{-1}$.",
+      "trick": "$E_a$ (reverse) $= E_a$ (forward) $- \\Delta H$. Keep the sign of $\\Delta H$."
+    },
+    {
+      "id": "che-chemical-kinetics-042",
+      "q": "For the reaction $\\text{N}_2 + 3\\text{H}_2 \\to 2\\text{NH}_3$, H$_2$ is used up at the rate of $0.06$ mol L$^{-1}$ s$^{-1}$. The rate of formation of NH$_3$ is",
+      "options": [
+        "0.09 mol L$^{-1}$ s$^{-1}$",
+        "0.06 mol L$^{-1}$ s$^{-1}$",
+        "0.02 mol L$^{-1}$ s$^{-1}$",
+        "0.04 mol L$^{-1}$ s$^{-1}$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$\\dfrac13\\left(-\\dfrac{d[\\text{H}_2]}{dt}\\right) = \\dfrac12\\dfrac{d[\\text{NH}_3]}{dt}$. So $\\dfrac{d[\\text{NH}_3]}{dt} = \\dfrac23 \\times 0.06 = 0.04$ mol L$^{-1}$ s$^{-1}$.",
+      "trick": "Divide each rate by its own coefficient, then make them equal."
+    },
+    {
+      "id": "che-chemical-kinetics-043",
+      "q": "The concentration of a reactant falls from 0.5 mol L$^{-1}$ to 0.2 mol L$^{-1}$ in 10 minutes. The average rate of disappearance of the reactant is",
+      "options": [
+        "$5 \\times 10^{-4}$ mol L$^{-1}$ s$^{-1}$",
+        "$3 \\times 10^{-2}$ mol L$^{-1}$ s$^{-1}$",
+        "$5 \\times 10^{-2}$ mol L$^{-1}$ s$^{-1}$",
+        "$3 \\times 10^{-4}$ mol L$^{-1}$ s$^{-1}$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Change in concentration $= 0.3$ mol L$^{-1}$. Time $= 10 \\times 60 = 600$ s. Rate $= \\dfrac{0.3}{600} = 5 \\times 10^{-4}$ mol L$^{-1}$ s$^{-1}$.",
+      "trick": "Check the time unit in the options first. Change minutes to seconds if needed."
+    },
+    {
+      "id": "che-chemical-kinetics-044",
+      "q": "The threshold energy of a reaction is 100 kJ mol$^{-1}$. The average energy of the reactant molecules is 35 kJ mol$^{-1}$. The activation energy is",
+      "options": [
+        "135 kJ mol$^{-1}$",
+        "100 kJ mol$^{-1}$",
+        "65 kJ mol$^{-1}$",
+        "35 kJ mol$^{-1}$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Activation energy is the extra energy the reactants need to reach the threshold energy. $E_a = 100 - 35 = 65$ kJ mol$^{-1}$.",
+      "trick": "Activation energy = threshold energy $-$ average energy of reactants."
+    },
+    {
+      "id": "che-chemical-kinetics-045",
+      "q": "If the activation energy of a reaction is zero, its rate constant",
+      "options": [
+        "becomes zero at all temperatures",
+        "does not change with temperature",
+        "doubles for every 10 K rise in temperature",
+        "decreases when the temperature rises"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Put $E_a = 0$ in $k = Ae^{-E_a/RT}$. Then $k = Ae^0 = A$. So, by the Arrhenius equation, $k$ is the same at every temperature.",
+      "trick": "When $E_a = 0$, $k = A$."
+    },
+    {
+      "id": "che-chemical-kinetics-046",
+      "q": "Decomposition of NH$_3$ on a hot platinum surface at high pressure is a zero order reaction. This is because",
+      "options": [
+        "the platinum surface is fully covered with NH$_3$ molecules",
+        "the activation energy of the reaction becomes zero",
+        "NH$_3$ molecules do not touch the platinum surface",
+        "the rate constant becomes zero at high pressure"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "The reaction takes place on the metal surface. At high pressure the surface is fully covered by gas molecules. Adding more NH$_3$ cannot increase the rate, so the order is zero.",
+      "trick": "Full catalyst surface means zero order."
+    },
+    {
+      "id": "che-chemical-kinetics-047",
+      "q": "For the reaction $A \\to$ products, the half-life is 200 s when $[A]_0 = 0.1$ M and 50 s when $[A]_0 = 0.4$ M. The order of the reaction is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$t_{1/2} \\propto [A]_0^{1-n}$. The concentration becomes 4 times and the half-life becomes $\\dfrac14$. So $4^{1-n} = 4^{-1}$, which gives $n = 2$.",
+      "trick": "If $t_{1/2} \\propto 1/[A]_0$, the order is 2."
+    },
+    {
+      "id": "che-chemical-kinetics-048",
+      "q": "When the concentration of a reactant A is made 4 times, the rate of the reaction becomes 8 times. The order with respect to A is",
+      "options": [
+        "2",
+        "0.5",
+        "3",
+        "1.5"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$4^x = 8$. So $2^{2x} = 2^3$ and $x = \\dfrac32 = 1.5$.",
+      "trick": "Write both numbers as powers of 2 and compare the powers."
+    },
+    {
+      "id": "che-chemical-kinetics-049",
+      "q": "At 300 K, a catalyst lowers the activation energy of a reaction by 11.48 kJ mol$^{-1}$. The value of $2.303RT$ at 300 K is 5.74 kJ mol$^{-1}$ and the factor $A$ does not change. The rate constant becomes",
+      "options": [
+        "2 times",
+        "100 times",
+        "10 times",
+        "20 times"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$\\log\\dfrac{k_{cat}}{k} = \\dfrac{\\text{fall in } E_a}{2.303RT} = \\dfrac{11.48}{5.74} = 2$. So $\\dfrac{k_{cat}}{k} = 10^2 = 100$.",
+      "trick": "Each fall of $2.303RT$ in $E_a$ makes the rate constant 10 times."
+    },
+    {
+      "id": "che-chemical-kinetics-050",
+      "q": "A plot of $\\log_{10} k$ against $1/T$ is a straight line with slope $-5000$ K. The activation energy is about ($R = 8.314$ J K$^{-1}$ mol$^{-1}$)",
+      "options": [
+        "95.7 kJ mol$^{-1}$",
+        "41.6 kJ mol$^{-1}$",
+        "18.1 kJ mol$^{-1}$",
+        "9.57 kJ mol$^{-1}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Slope $= -\\dfrac{E_a}{2.303R}$. So $E_a = 5000 \\times 2.303 \\times 8.314 = 95735$ J mol$^{-1} \\approx 95.7$ kJ mol$^{-1}$.",
+      "trick": "For a $\\log k$ graph use $2.303R$. For a $\\ln k$ graph use only $R$."
+    },
+    {
+      "id": "che-chemical-kinetics-051",
+      "q": "The reaction $2\\text{NO} + \\text{Br}_2 \\to 2\\text{NOBr}$ takes place in two steps.<br>Step 1 (fast): $\\text{NO} + \\text{Br}_2 \\rightleftharpoons \\text{NOBr}_2$<br>Step 2 (slow): $\\text{NOBr}_2 + \\text{NO} \\to 2\\text{NOBr}$<br>The rate law is",
+      "options": [
+        "rate $= k[\\text{NO}][\\text{Br}_2]$",
+        "rate $= k[\\text{NO}][\\text{Br}_2]^2$",
+        "rate $= k[\\text{NO}]^2[\\text{Br}_2]$",
+        "rate $= k[\\text{NO}]^2$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "The slow step gives rate $= k_2[\\text{NOBr}_2][\\text{NO}]$. From the fast equilibrium, $[\\text{NOBr}_2] = K[\\text{NO}][\\text{Br}_2]$. So rate $= k[\\text{NO}]^2[\\text{Br}_2]$.",
+      "trick": "Write the rate from the slow step. Then replace the intermediate using the fast equilibrium."
+    },
+    {
+      "id": "che-chemical-kinetics-052",
+      "q": "For a zero order reaction, the time needed for 75% completion is",
+      "options": [
+        "$2\\,t_{1/2}$",
+        "$3\\,t_{1/2}$",
+        "$1.25\\,t_{1/2}$",
+        "$1.5\\,t_{1/2}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "For zero order, $t = \\dfrac{\\text{amount reacted}}{k}$. So $t_{75\\%} = \\dfrac{0.75[A]_0}{k}$ and $t_{1/2} = \\dfrac{0.5[A]_0}{k}$. The ratio is $\\dfrac{0.75}{0.5} = 1.5$.",
+      "trick": "In zero order, time is proportional to the percentage reacted."
+    },
+    {
+      "id": "che-chemical-kinetics-053",
+      "q": "The rate of a first order reaction is 0.08 mol L$^{-1}$ min$^{-1}$ at the start and 0.01 mol L$^{-1}$ min$^{-1}$ after 30 minutes. Its half-life is",
+      "options": [
+        "10 min",
+        "15 min",
+        "7.5 min",
+        "3.75 min"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "In a first order reaction, rate $\\propto [A]$. The rate falls to $\\dfrac{0.01}{0.08} = \\dfrac18 = \\left(\\dfrac12\\right)^3$. So 3 half-lives take 30 min, and $t_{1/2} = 10$ min.",
+      "trick": "In first order, the rate also becomes half in every half-life."
+    },
+    {
+      "id": "che-chemical-kinetics-054",
+      "q": "In a first order reaction, 20% of the reactant decomposes in 10 minutes. The percentage of reactant left after 30 minutes is",
+      "options": [
+        "40%",
+        "48.8%",
+        "51.2%",
+        "64%"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "After each 10 min, 80% of the reactant is left. After 30 min, the fraction left $= 0.8 \\times 0.8 \\times 0.8 = 0.512$, which is 51.2%.",
+      "trick": "In first order, the same fraction is left after equal times. Multiply the fractions, do not subtract."
+    },
+    {
+      "id": "che-chemical-kinetics-055",
+      "q": "A reaction has the rate law, rate $= k[A][B]$ with $k = 2 \\times 10^{-3}$ L mol$^{-1}$ s$^{-1}$. If B is in large excess with $[B] = 5$ mol L$^{-1}$, the pseudo first order rate constant is",
+      "options": [
+        "$4 \\times 10^{-4}$ s$^{-1}$",
+        "$1 \\times 10^{-2}$ s$^{-1}$",
+        "$2 \\times 10^{-3}$ s$^{-1}$",
+        "$5 \\times 10^{-2}$ s$^{-1}$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$[B]$ stays almost constant, so rate $= k'[A]$ with $k' = k[B] = 2 \\times 10^{-3} \\times 5 = 1 \\times 10^{-2}$ s$^{-1}$.",
+      "trick": "$k' = k \\times$ [reactant in excess], raised to its order."
+    },
+    {
+      "id": "che-chemical-kinetics-056",
+      "q": "The Maxwell Boltzmann curve shows the fraction of molecules against kinetic energy. When the temperature of a gas is raised, the peak of this curve",
+      "options": [
+        "moves to higher energy and becomes higher",
+        "moves to lower energy and becomes lower",
+        "stays at the same energy and becomes higher",
+        "moves to higher energy and becomes lower"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "At higher temperature the most probable kinetic energy is larger, so the peak moves right. The total area under the curve stays the same, so the curve becomes broader and its peak becomes lower.",
+      "trick": "Hotter gas: the peak goes right and down. The area stays the same."
+    },
+    {
+      "id": "che-chemical-kinetics-057",
+      "q": "The overall rate constant of a reaction is $k = k_1\\left(\\dfrac{k_2}{k_3}\\right)^{1/2}$. The activation energies for $k_1$, $k_2$ and $k_3$ are 60, 50 and 30 kJ mol$^{-1}$. The overall activation energy is",
+      "options": [
+        "80 kJ mol$^{-1}$",
+        "70 kJ mol$^{-1}$",
+        "50 kJ mol$^{-1}$",
+        "140 kJ mol$^{-1}$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Rate constants multiply, so activation energies add. A power becomes a multiplier. $E_a = E_1 + \\dfrac12(E_2 - E_3) = 60 + \\dfrac12(50 - 30) = 70$ kJ mol$^{-1}$.",
+      "trick": "For $E_a$: multiply means add, divide means subtract, and a power comes to the front."
+    },
+    {
+      "id": "che-chemical-kinetics-058",
+      "q": "The gas phase reaction $A(g) \\to B(g) + C(g)$ is first order. It starts with pure A at 200 mm Hg in a closed vessel of fixed volume. After 30 minutes the total pressure is 350 mm Hg. The half-life of the reaction is",
+      "options": [
+        "30 min",
+        "10 min",
+        "7.5 min",
+        "15 min"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "If the pressure of A falls by $x$, the total pressure $= 200 + x = 350$. So $x = 150$ and $p_A = 50$ mm Hg. This is $\\dfrac14$ of 200, so 2 half-lives have passed in 30 min. $t_{1/2} = 15$ min.",
+      "trick": "Find the pressure of the reactant left first. Never use total pressure in the first order formula."
+    },
+    {
+      "id": "che-chemical-kinetics-059",
+      "q": "A first order reaction (rate constant $k_1$) and a zero order reaction (rate constant $k_0$) both start with 2 mol L$^{-1}$ of reactant. They have the same half-life. The numerical value of $k_1/k_0$ is",
+      "options": [
+        "0.693",
+        "1.386",
+        "0.3465",
+        "1.443"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "First order: $t_{1/2} = \\dfrac{0.693}{k_1}$. Zero order: $t_{1/2} = \\dfrac{[A]_0}{2k_0} = \\dfrac{2}{2k_0} = \\dfrac{1}{k_0}$. These are equal, so $\\dfrac{k_1}{k_0} = 0.693$.",
+      "trick": "Half-life is $\\dfrac{0.693}{k}$ for first order and $\\dfrac{[A]_0}{2k}$ for zero order."
+    },
+    {
+      "id": "che-chemical-kinetics-060",
+      "q": "Reactions P and Q have activation energies 40 kJ mol$^{-1}$ and 80 kJ mol$^{-1}$. When the temperature is raised from $T_1$ to $T_2$, the rate constant of P becomes 3 times. For the same rise in temperature, the rate constant of Q becomes",
+      "options": [
+        "3 times",
+        "6 times",
+        "9 times",
+        "1.5 times"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "$\\ln\\dfrac{k_2}{k_1} = \\dfrac{E_a}{R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$. For the same temperatures this is proportional to $E_a$. $E_a$ of Q is 2 times that of P, so the factor is $3^2 = 9$.",
+      "trick": "The reaction with higher $E_a$ is affected more by temperature. If $E_a$ doubles, the factor is squared."
     }
   ]
 }

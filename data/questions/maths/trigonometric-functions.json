@@ -560,6 +560,286 @@
       "difficulty": "hard",
       "explanation": "$\\sin18^\\circ = \\dfrac{\\sqrt5-1}{4}$ is a standard special value derived from the geometry of a regular pentagon.",
       "trick": "$\\sin18^\\circ=(\\sqrt5-1)/4$ — memorise this pentagon-derived special value."
+    },
+    {
+      "id": "mat-trigonometric-functions-041",
+      "q": "The minute hand of a clock is $10.5$ cm long. How far does its tip move in $20$ minutes? (Take $\\pi = \\dfrac{22}{7}$)",
+      "options": [
+        "$11$ cm",
+        "$22$ cm",
+        "$33$ cm",
+        "$44$ cm"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "In 60 minutes the hand turns through $2\\pi$. In 20 minutes it turns through $\\theta = \\dfrac{2\\pi}{3}$. So $s = r\\theta = 10.5\\times\\dfrac{2}{3}\\times\\dfrac{22}{7} = 22$ cm.",
+      "trick": "Use $s = r\\theta$ with $\\theta$ in radians. The minute hand turns $6^\\circ$ every minute."
+    },
+    {
+      "id": "mat-trigonometric-functions-042",
+      "q": "Which one of the following is possible for a real angle $\\theta$?",
+      "options": [
+        "$\\sin\\theta = \\dfrac54$",
+        "$\\sec\\theta = \\dfrac12$",
+        "$\\text{cosec}\\,\\theta = -\\dfrac23$",
+        "$\\tan\\theta = 100$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$\\tan\\theta$ can take any real value, so $\\tan\\theta = 100$ is possible. $\\sin\\theta$ cannot be more than 1. $\\sec\\theta$ and $\\text{cosec}\\,\\theta$ cannot lie between $-1$ and $1$.",
+      "trick": "sin and cos stay from $-1$ to $1$. sec and cosec are never between $-1$ and $1$. tan and cot can be any real number."
+    },
+    {
+      "id": "mat-trigonometric-functions-043",
+      "q": "The angle between the hour hand and the minute hand of a clock at 3:30, in radians, is",
+      "options": [
+        "$\\dfrac{5\\pi}{12}$",
+        "$\\dfrac{\\pi}{2}$",
+        "$\\dfrac{7\\pi}{12}$",
+        "$\\dfrac{\\pi}{3}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Measure from 12. At 3:30 the hour hand is at $3.5\\times30^\\circ = 105^\\circ$. The minute hand is at $180^\\circ$. The angle is $75^\\circ = 75\\times\\dfrac{\\pi}{180} = \\dfrac{5\\pi}{12}$.",
+      "trick": "The hour hand also moves. It turns $30^\\circ$ in one hour, which is $0.5^\\circ$ every minute."
+    },
+    {
+      "id": "mat-trigonometric-functions-044",
+      "q": "If $\\tan\\theta + \\cot\\theta = 3$, then the value of $\\tan^2\\theta + \\cot^2\\theta$ is",
+      "options": [
+        "$9$",
+        "$11$",
+        "$7$",
+        "$5$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Square both sides: $\\tan^2\\theta + \\cot^2\\theta + 2\\tan\\theta\\cot\\theta = 9$. Since $\\tan\\theta\\cot\\theta = 1$, we get $\\tan^2\\theta + \\cot^2\\theta = 9 - 2 = 7$.",
+      "trick": "If $x + \\dfrac1x = k$, then $x^2 + \\dfrac{1}{x^2} = k^2 - 2$."
+    },
+    {
+      "id": "mat-trigonometric-functions-045",
+      "q": "The value of $\\sin^2 10^\\circ + \\sin^2 20^\\circ + \\sin^2 30^\\circ + \\cdots + \\sin^2 90^\\circ$ is",
+      "options": [
+        "$5$",
+        "$4$",
+        "$\\dfrac92$",
+        "$9$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Since $\\sin 80^\\circ = \\cos 10^\\circ$, we have $\\sin^2 10^\\circ + \\sin^2 80^\\circ = 1$. The pairs $(10,80)$, $(20,70)$, $(30,60)$, $(40,50)$ give $4$. Adding $\\sin^2 90^\\circ = 1$ gives $5$.",
+      "trick": "$\\sin^2 A + \\sin^2 B = 1$ when $A + B = 90^\\circ$. Make pairs, then add the terms left over."
+    },
+    {
+      "id": "mat-trigonometric-functions-046",
+      "q": "The value of $(1+\\cot^2\\theta)(1-\\cos\\theta)(1+\\cos\\theta)$, where $\\sin\\theta \\ne 0$, is",
+      "options": [
+        "$0$",
+        "$\\sin^2\\theta$",
+        "$\\cot^2\\theta$",
+        "$1$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$(1-\\cos\\theta)(1+\\cos\\theta) = 1-\\cos^2\\theta = \\sin^2\\theta$. Also $1+\\cot^2\\theta = \\text{cosec}^2\\theta$. The product is $\\text{cosec}^2\\theta\\cdot\\sin^2\\theta = 1$.",
+      "trick": "$(1-\\cos\\theta)(1+\\cos\\theta) = \\sin^2\\theta$ and $1+\\cot^2\\theta = \\text{cosec}^2\\theta$. These two cancel each other."
+    },
+    {
+      "id": "mat-trigonometric-functions-047",
+      "q": "The value of $\\sin 105^\\circ + \\cos 105^\\circ$ is",
+      "options": [
+        "$\\dfrac{\\sqrt3}{2}$",
+        "$\\dfrac{1}{\\sqrt2}$",
+        "$\\sqrt{\\dfrac32}$",
+        "$-\\dfrac{1}{\\sqrt2}$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$\\sin\\theta + \\cos\\theta = \\sqrt2\\sin(\\theta+45^\\circ)$. With $\\theta = 105^\\circ$ this is $\\sqrt2\\sin 150^\\circ = \\sqrt2\\times\\dfrac12 = \\dfrac{1}{\\sqrt2}$.",
+      "trick": "$\\sin\\theta + \\cos\\theta = \\sqrt2\\sin(\\theta + 45^\\circ)$."
+    },
+    {
+      "id": "mat-trigonometric-functions-048",
+      "q": "The value of $\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right)\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right)$, where both factors are defined, is",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "$\\tan^2\\theta$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "$\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right) = \\dfrac{1+\\tan\\theta}{1-\\tan\\theta}$ and $\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right) = \\dfrac{1-\\tan\\theta}{1+\\tan\\theta}$. Their product is $1$.",
+      "trick": "If two angles add to $90^\\circ$, the product of their tangents is 1 (when both are defined)."
+    },
+    {
+      "id": "mat-trigonometric-functions-049",
+      "q": "If $\\cos x = -\\dfrac13$ and $\\pi < x < \\dfrac{3\\pi}{2}$, then the value of $\\sin\\dfrac{x}{2}$ is",
+      "options": [
+        "$\\dfrac{\\sqrt6}{3}$",
+        "$-\\dfrac{\\sqrt6}{3}$",
+        "$\\dfrac{\\sqrt3}{3}$",
+        "$-\\dfrac{\\sqrt3}{3}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$\\sin^2\\dfrac{x}{2} = \\dfrac{1-\\cos x}{2} = \\dfrac{1+\\frac13}{2} = \\dfrac23$. Here $\\dfrac{\\pi}{2} < \\dfrac{x}{2} < \\dfrac{3\\pi}{4}$, so $\\dfrac{x}{2}$ is in the second quadrant and the sine is positive. So $\\sin\\dfrac{x}{2} = \\sqrt{\\dfrac23} = \\dfrac{\\sqrt6}{3}$.",
+      "trick": "Halve the interval first. The quadrant of $\\dfrac{x}{2}$ decides the sign, not the quadrant of $x$."
+    },
+    {
+      "id": "mat-trigonometric-functions-050",
+      "q": "Wherever it is defined, $\\dfrac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x}$ is equal to",
+      "options": [
+        "$\\cot 4x$",
+        "$\\tan x$",
+        "$\\tan 8x$",
+        "$\\tan 4x$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The numerator is $2\\sin 4x\\cos x$. The denominator is $2\\cos 4x\\cos x$. Dividing gives $\\dfrac{\\sin 4x}{\\cos 4x} = \\tan 4x$.",
+      "trick": "$\\dfrac{\\sin A+\\sin B}{\\cos A+\\cos B} = \\tan\\dfrac{A+B}{2}$. Just take the average angle."
+    },
+    {
+      "id": "mat-trigonometric-functions-051",
+      "q": "The number of solutions of $2\\sin^2 x - 3\\sin x + 1 = 0$ in $[0, 2\\pi]$ is",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$1$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Factorise: $(2\\sin x - 1)(\\sin x - 1) = 0$. $\\sin x = \\dfrac12$ gives $x = \\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}$. $\\sin x = 1$ gives $x = \\dfrac{\\pi}{2}$. There are $3$ solutions.",
+      "trick": "In $[0, 2\\pi]$, $\\sin x = k$ has two solutions when $0 < k < 1$, but only one when $k = 1$."
+    },
+    {
+      "id": "mat-trigonometric-functions-052",
+      "q": "The general solution of $\\sin x + \\sqrt3\\cos x = 2$ is ($n \\in \\mathbb{Z}$)",
+      "options": [
+        "$x = 2n\\pi + \\dfrac{\\pi}{3}$",
+        "$x = n\\pi + \\dfrac{\\pi}{6}$",
+        "$x = 2n\\pi + \\dfrac{\\pi}{6}$",
+        "$x = 2n\\pi \\pm \\dfrac{\\pi}{6}$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "Divide by 2: $\\dfrac12\\sin x + \\dfrac{\\sqrt3}{2}\\cos x = 1$. This is $\\cos\\left(x - \\dfrac{\\pi}{6}\\right) = 1$. So $x - \\dfrac{\\pi}{6} = 2n\\pi$ and $x = 2n\\pi + \\dfrac{\\pi}{6}$.",
+      "trick": "For $a\\sin x + b\\cos x = c$, divide both sides by $\\sqrt{a^2+b^2}$. Then write the left side as a single cosine."
+    },
+    {
+      "id": "mat-trigonometric-functions-053",
+      "q": "The angles of a triangle are in the ratio $1:2:3$. The ratio of the sides opposite to them, in the same order, is",
+      "options": [
+        "$1:\\sqrt3:2$",
+        "$1:2:3$",
+        "$1:\\sqrt2:\\sqrt3$",
+        "$1:1:\\sqrt2$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The angles are $30^\\circ, 60^\\circ, 90^\\circ$. If the hypotenuse is $c$, the other sides are $c\\sin 30^\\circ$ and $c\\sin 60^\\circ$. The ratio is $\\dfrac12 : \\dfrac{\\sqrt3}{2} : 1 = 1:\\sqrt3:2$.",
+      "trick": "Sides of a triangle are in the ratio of the sines of the opposite angles, not in the ratio of the angles."
+    },
+    {
+      "id": "mat-trigonometric-functions-054",
+      "q": "The range of the function $f(x) = 5 - 3\\sin x$ is",
+      "options": [
+        "$[-3, 3]$",
+        "$[2, 5]$",
+        "$[5, 8]$",
+        "$[2, 8]$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$-1 \\le \\sin x \\le 1$, so $-3 \\le -3\\sin x \\le 3$. Adding 5 gives $2 \\le f(x) \\le 8$.",
+      "trick": "The range of $a + b\\sin x$ is $[\\,a-|b|,\\ a+|b|\\,]$."
+    },
+    {
+      "id": "mat-trigonometric-functions-055",
+      "q": "In which quadrant do both $\\sin x$ and $\\cos x$ decrease as $x$ increases?",
+      "options": [
+        "First quadrant",
+        "Second quadrant",
+        "Third quadrant",
+        "Fourth quadrant"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "In the second quadrant $\\sin x$ falls from $1$ to $0$ and $\\cos x$ falls from $0$ to $-1$. In the first quadrant $\\sin x$ increases. In the third and fourth quadrants $\\cos x$ increases.",
+      "trick": "$\\sin x$ decreases in quadrants II and III. $\\cos x$ decreases in quadrants I and II."
+    },
+    {
+      "id": "mat-trigonometric-functions-056",
+      "q": "The value of $\\tan 70^\\circ - \\tan 20^\\circ$ is",
+      "options": [
+        "$\\tan 50^\\circ$",
+        "$2\\tan 40^\\circ$",
+        "$2\\tan 50^\\circ$",
+        "$1$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$\\tan 50^\\circ = \\tan(70^\\circ-20^\\circ) = \\dfrac{\\tan 70^\\circ - \\tan 20^\\circ}{1+\\tan 70^\\circ\\tan 20^\\circ}$. Since $\\tan 70^\\circ\\tan 20^\\circ = 1$, the denominator is $2$. So $\\tan 70^\\circ - \\tan 20^\\circ = 2\\tan 50^\\circ$.",
+      "trick": "If $A + B = 90^\\circ$, then $\\tan A - \\tan B = 2\\tan(A-B)$."
+    },
+    {
+      "id": "mat-trigonometric-functions-057",
+      "q": "The minimum value of $\\sin^6 x + \\cos^6 x$ is",
+      "options": [
+        "$\\dfrac14$",
+        "$\\dfrac12$",
+        "$\\dfrac18$",
+        "$\\dfrac34$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "Use $a^3+b^3 = (a+b)^3 - 3ab(a+b)$ with $a = \\sin^2 x$, $b = \\cos^2 x$. This gives $1 - 3\\sin^2 x\\cos^2 x = 1 - \\dfrac34\\sin^2 2x$. The largest value of $\\sin^2 2x$ is $1$, so the minimum is $1 - \\dfrac34 = \\dfrac14$.",
+      "trick": "$\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x\\cos^2 x$ and $\\sin^4 x + \\cos^4 x = 1 - 2\\sin^2 x\\cos^2 x$."
+    },
+    {
+      "id": "mat-trigonometric-functions-058",
+      "q": "If $\\tan(A+B) = 3$ and $\\tan(A-B) = 2$, then the value of $\\tan 2A$ is",
+      "options": [
+        "$1$",
+        "$\\dfrac57$",
+        "$\\dfrac17$",
+        "$-1$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$2A = (A+B)+(A-B)$. So $\\tan 2A = \\dfrac{3+2}{1-3\\times2} = \\dfrac{5}{-5} = -1$.",
+      "trick": "Write $2A = (A+B)+(A-B)$ and $2B = (A+B)-(A-B)$."
+    },
+    {
+      "id": "mat-trigonometric-functions-059",
+      "q": "The value of $\\left(1+\\cos\\dfrac{\\pi}{8}\\right)\\left(1+\\cos\\dfrac{3\\pi}{8}\\right)\\left(1+\\cos\\dfrac{5\\pi}{8}\\right)\\left(1+\\cos\\dfrac{7\\pi}{8}\\right)$ is",
+      "options": [
+        "$\\dfrac12$",
+        "$\\dfrac14$",
+        "$\\dfrac18$",
+        "$\\dfrac{1}{16}$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "$\\cos\\dfrac{7\\pi}{8} = -\\cos\\dfrac{\\pi}{8}$ and $\\cos\\dfrac{5\\pi}{8} = -\\cos\\dfrac{3\\pi}{8}$. The product is $\\sin^2\\dfrac{\\pi}{8}\\sin^2\\dfrac{3\\pi}{8}$. Since $\\sin\\dfrac{3\\pi}{8} = \\cos\\dfrac{\\pi}{8}$, it equals $\\left(\\dfrac12\\sin\\dfrac{\\pi}{4}\\right)^2 = \\dfrac18$.",
+      "trick": "If $A + B = \\pi$, then $\\cos B = -\\cos A$, so $(1+\\cos A)(1+\\cos B) = \\sin^2 A$."
+    },
+    {
+      "id": "mat-trigonometric-functions-060",
+      "q": "If $\\sin x + \\sin y = \\sqrt2$ and $\\cos x + \\cos y = 1$, then the value of $\\cos(x-y)$ is",
+      "options": [
+        "$1$",
+        "$\\dfrac12$",
+        "$-\\dfrac12$",
+        "$\\dfrac{1}{\\sqrt2}$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Square and add: $(\\sin^2x+\\cos^2x)+(\\sin^2y+\\cos^2y)+2(\\cos x\\cos y+\\sin x\\sin y) = 2+1$. So $2 + 2\\cos(x-y) = 3$ and $\\cos(x-y) = \\dfrac12$.",
+      "trick": "When you know $\\sin x+\\sin y$ and $\\cos x+\\cos y$, square both and add. You get $2+2\\cos(x-y)$."
     }
   ]
 }

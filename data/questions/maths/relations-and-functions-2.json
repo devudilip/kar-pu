@@ -560,6 +560,286 @@
       "difficulty": "medium",
       "explanation": "Function composition always satisfies $(f\\circ g)\\circ h=f\\circ(g\\circ h)$ (associative), but in general $f\\circ g\\ne g\\circ f$ (not commutative), e.g. $f(x)=x+1,g(x)=x^2$.",
       "trick": "Function composition is always associative, but rarely commutative."
+    },
+    {
+      "id": "mat-relations-and-functions-2-041",
+      "q": "If $n(A)=3$ and the number of relations from $A$ to $B$ is $4096$, then $n(B)$ is",
+      "options": [
+        "12",
+        "4",
+        "3",
+        "9"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "The number of relations from $A$ to $B$ is $2^{n(A)\\,n(B)}$. Here $4096=2^{12}$, so $3\\,n(B)=12$ and $n(B)=4$.",
+      "trick": "Write the number of relations as a power of 2. The power is $n(A)\\times n(B)$."
+    },
+    {
+      "id": "mat-relations-and-functions-2-042",
+      "q": "Let $\\mathbb{N}=\\{1,2,3,\\dots\\}$ and let $R=\\{(a,b): a+3b=13,\\ a,b\\in\\mathbb{N}\\}$. The range of $R$ is",
+      "options": [
+        "$\\{1,2,3,4\\}$",
+        "$\\{1,4,7,10\\}$",
+        "$\\{0,1,2,3,4\\}$",
+        "$\\{1,2,3,4,5\\}$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Here $a=13-3b$ must be at least 1, so $b\\le 4$. The pairs are $(10,1),(7,2),(4,3),(1,4)$. The range is the set of second elements, $\\{1,2,3,4\\}$.",
+      "trick": "Domain is the set of first elements. Range is the set of second elements."
+    },
+    {
+      "id": "mat-relations-and-functions-2-043",
+      "q": "The domain of the real function $f(x)=\\sqrt{x-2}+\\dfrac{1}{\\sqrt{6-x}}$ is",
+      "options": [
+        "$[2,6]$",
+        "$(2,6)$",
+        "$[2,6)$",
+        "$(2,6]$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "We need $x-2\\ge 0$, so $x\\ge 2$. We also need $6-x>0$, so $x<6$, because the denominator cannot be zero. The domain is $[2,6)$.",
+      "trick": "Square root in the numerator allows zero. Square root in the denominator does not allow zero."
+    },
+    {
+      "id": "mat-relations-and-functions-2-044",
+      "q": "Let $f:[1,\\infty)\\to\\mathbb{R}$ be defined by $f(x)=x^2-6x+11$. The range of $f$ is",
+      "options": [
+        "$[6,\\infty)$",
+        "$(2,\\infty)$",
+        "$[11,\\infty)$",
+        "$[2,\\infty)$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$f(x)=(x-3)^2+2$. Since $x=3$ lies in $[1,\\infty)$, the least value is $2$. The values increase without limit, so the range is $[2,\\infty)$.",
+      "trick": "Complete the square, then check that the turning point lies inside the domain."
+    },
+    {
+      "id": "mat-relations-and-functions-2-045",
+      "q": "Let $A=\\{1,2,3,\\dots,20\\}$ and let $R=\\{(a,b): |a-b| \\text{ is a multiple of } 4\\}$ be an equivalence relation on $A$. The number of elements in the equivalence class of $3$ is",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The class of 3 has all elements that differ from 3 by a multiple of 4. It is $\\{3,7,11,15,19\\}$, which has 5 elements.",
+      "trick": "The class of $a$ always contains $a$ itself. Do not forget to count it."
+    },
+    {
+      "id": "mat-relations-and-functions-2-046",
+      "q": "Let $A=\\{1,2,3,\\dots,9\\}$ and let $R$ be the equivalence relation on $A\\times A$ defined by $(a,b)R(c,d)$ if $a+d=b+c$. The number of ordered pairs in the equivalence class of $(2,5)$ is",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "9"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "$(a,b)R(2,5)$ gives $a+5=b+2$, so $b=a+3$. Since $b\\le 9$, $a$ can be $1,2,3,4,5,6$. The pairs are $(1,4),(2,5),(3,6),(4,7),(5,8),(6,9)$, so there are 6.",
+      "trick": "$a+d=b+c$ means $b-a=d-c$. So all pairs in one class have the same difference."
+    },
+    {
+      "id": "mat-relations-and-functions-2-047",
+      "q": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be defined by $f(x)=\\begin{cases}x+5, & x<-1\\\\x^2, & -1\\le x\\le 2\\\\4x-1, & x>2\\end{cases}$. Then $f(-2)+f(2)+f(3)$ is",
+      "options": [
+        "21",
+        "19",
+        "16",
+        "18"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$f(-2)=-2+5=3$, $f(2)=2^2=4$ and $f(3)=4(3)-1=11$. The sum is $3+4+11=18$.",
+      "trick": "First find which condition the input satisfies. Then use only that formula."
+    },
+    {
+      "id": "mat-relations-and-functions-2-048",
+      "q": "Let $f:\\mathbb{R}-\\{4\\}\\to B$ be defined by $f(x)=\\dfrac{2x+1}{x-4}$. If $f$ is onto, then $B$ is",
+      "options": [
+        "$\\mathbb{R}-\\{4\\}$",
+        "$\\mathbb{R}-\\{2\\}$",
+        "$\\mathbb{R}$",
+        "$\\mathbb{R}-\\left\\{-\\dfrac{1}{2}\\right\\}$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Let $y=\\dfrac{2x+1}{x-4}$. Then $x(y-2)=4y+1$, so $x=\\dfrac{4y+1}{y-2}$. This exists for every real $y$ except $y=2$. So the range is $\\mathbb{R}-\\{2\\}$, and an onto function has $B$ equal to its range.",
+      "trick": "For $\\dfrac{ax+b}{cx+d}$ with $c\\ne 0$ and $ad\\ne bc$, the value never taken is $\\dfrac{a}{c}$."
+    },
+    {
+      "id": "mat-relations-and-functions-2-049",
+      "q": "If $f(x)=\\dfrac{4x+3}{6x-4}$, $x\\ne\\dfrac{2}{3}$, then $f^{-1}(x)$ is",
+      "options": [
+        "$\\dfrac{6x-4}{4x+3}$",
+        "$\\dfrac{4x-3}{6x+4}$",
+        "$\\dfrac{3-4x}{6x+4}$",
+        "$\\dfrac{4x+3}{6x-4}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Let $y=\\dfrac{4x+3}{6x-4}$. Then $6xy-4y=4x+3$, so $x(6y-4)=4y+3$ and $x=\\dfrac{4y+3}{6y-4}$. So $f^{-1}(x)=\\dfrac{4x+3}{6x-4}$, which is $f$ itself.",
+      "trick": "For $f(x)=\\dfrac{ax+b}{cx+d}$ with $a+d=0$ and $ad\\ne bc$, $f$ is its own inverse."
+    },
+    {
+      "id": "mat-relations-and-functions-2-050",
+      "q": "Let $f(x)=[x]$, the greatest integer $\\le x$, and $g(x)=|x|$ for all real $x$. Then $(gof)\\left(-\\dfrac{5}{2}\\right)-(fog)\\left(-\\dfrac{5}{2}\\right)$ is",
+      "options": [
+        "0",
+        "1",
+        "$-1$",
+        "5"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$(gof)(-2.5)=|[-2.5]|=|-3|=3$. $(fog)(-2.5)=[|-2.5|]=[2.5]=2$. The difference is $3-2=1$.",
+      "trick": "For a negative number that is not an integer, $[x]$ moves left. For example $[-2.5]=-3$, not $-2$."
+    },
+    {
+      "id": "mat-relations-and-functions-2-051",
+      "q": "If $n(A)=3$ and $n(B)=5$, the number of functions from $A$ to $B$ which are not one-one is",
+      "options": [
+        "60",
+        "125",
+        "65",
+        "183"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Total functions $=5^3=125$. One-one functions $={}^5P_3=5\\times4\\times3=60$. Functions that are not one-one $=125-60=65$.",
+      "trick": "Total functions from $A$ to $B$ is $n(B)^{n(A)}$. For \"not one-one\", subtract the one-one count from the total."
+    },
+    {
+      "id": "mat-relations-and-functions-2-052",
+      "q": "If $n(A)=4$, the number of relations on $A$ which are both reflexive and symmetric is",
+      "options": [
+        "$2^6$",
+        "$2^{10}$",
+        "$2^{12}$",
+        "$2^{16}$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "Reflexive means all 4 pairs $(a,a)$ must be present. The other 12 pairs form 6 groups of the type $\\{(a,b),(b,a)\\}$. For symmetry, each group is fully in or fully out. So the number is $2^6$.",
+      "trick": "Reflexive and symmetric relations on $n$ elements: $2^{n(n-1)/2}$. All symmetric relations: $2^{n(n+1)/2}$."
+    },
+    {
+      "id": "mat-relations-and-functions-2-053",
+      "q": "The relation $R=\\{(1,2),(2,1)\\}$ on the set $\\{1,2,3\\}$ is",
+      "options": [
+        "symmetric but neither reflexive nor transitive",
+        "symmetric and transitive but not reflexive",
+        "reflexive and symmetric but not transitive",
+        "an equivalence relation"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$(1,1)\\notin R$, so $R$ is not reflexive. $(1,2)$ and $(2,1)$ are both present, so $R$ is symmetric. $(1,2),(2,1)\\in R$ but $(1,1)\\notin R$, so $R$ is not transitive.",
+      "trick": "If $(a,b)$ and $(b,a)$ are in a transitive relation, then $(a,a)$ and $(b,b)$ must also be in it."
+    },
+    {
+      "id": "mat-relations-and-functions-2-054",
+      "q": "The domain of the real function $f(x)=\\dfrac{1}{\\sqrt{|x|-x}}$ is",
+      "options": [
+        "$(0,\\infty)$",
+        "$(-\\infty,0]$",
+        "$(-\\infty,0)$",
+        "$\\mathbb{R}-\\{0\\}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "We need $|x|-x>0$, so $|x|>x$. For $x\\ge 0$, $|x|=x$, so this fails. For $x<0$, $|x|$ is positive and $x$ is negative, so it holds. The domain is $(-\\infty,0)$.",
+      "trick": "$|x|-x$ is $0$ for $x\\ge 0$ and $-2x$ for $x<0$."
+    },
+    {
+      "id": "mat-relations-and-functions-2-055",
+      "q": "Let $R=\\{(1,2),(2,3)\\}$ be a relation on $\\{1,2,3\\}$. The minimum number of ordered pairs to be added to $R$ to make it both reflexive and transitive is",
+      "options": [
+        "3",
+        "7",
+        "1",
+        "4"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "For reflexive, add $(1,1),(2,2),(3,3)$. For transitive, $(1,2)$ and $(2,3)$ need $(1,3)$. After this no more pairs are needed. So 4 pairs are added.",
+      "trick": "First add all pairs $(a,a)$. Then join each $(a,b),(b,c)$ to get $(a,c)$, until nothing new comes."
+    },
+    {
+      "id": "mat-relations-and-functions-2-056",
+      "q": "Let $f,g:\\mathbb{R}\\to\\mathbb{R}$. If $f(x)=2x+3$ and $(gof)(x)=4x^2+12x+7$, then $g(x)$ is",
+      "options": [
+        "$x^2+2$",
+        "$x^2-2$",
+        "$x^2+7$",
+        "$4x^2-2$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$(2x+3)^2=4x^2+12x+9$, so $4x^2+12x+7=(2x+3)^2-2$. Since $g(2x+3)=(2x+3)^2-2$, we get $g(x)=x^2-2$.",
+      "trick": "To find $g$ from $gof$, write the given expression in terms of $f(x)$. Then replace $f(x)$ by $x$."
+    },
+    {
+      "id": "mat-relations-and-functions-2-057",
+      "q": "The range of the function $f(x)=\\dfrac{1}{2-\\cos 3x}$, $x\\in\\mathbb{R}$, is",
+      "options": [
+        "$[1,3]$",
+        "$\\left[-1,\\dfrac{1}{3}\\right]$",
+        "$\\left[\\dfrac{1}{3},1\\right]$",
+        "$\\left[\\dfrac{1}{5},1\\right]$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "$-1\\le\\cos 3x\\le 1$, so $1\\le 2-\\cos 3x\\le 3$. All these values are positive. Taking reciprocals, $\\dfrac{1}{3}\\le f(x)\\le 1$. The range is $\\left[\\dfrac{1}{3},1\\right]$.",
+      "trick": "$\\cos kx$ still lies between $-1$ and $1$ for any $k\\ne 0$. For positive numbers, taking the reciprocal reverses the inequality."
+    },
+    {
+      "id": "mat-relations-and-functions-2-058",
+      "q": "Let $f:[0,\\infty)\\to[-5,\\infty)$ be defined by $f(x)=9x^2+6x-5$. Then $f^{-1}(y)$ is",
+      "options": [
+        "$\\dfrac{\\sqrt{y+6}-1}{3}$",
+        "$\\dfrac{\\sqrt{y+6}+1}{3}$",
+        "$\\dfrac{\\sqrt{y+5}-1}{3}$",
+        "$\\dfrac{-\\sqrt{y+6}-1}{3}$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "$y=9x^2+6x-5=(3x+1)^2-6$. So $(3x+1)^2=y+6$. Since $x\\ge 0$, $3x+1$ is positive, so $3x+1=\\sqrt{y+6}$ and $x=\\dfrac{\\sqrt{y+6}-1}{3}$.",
+      "trick": "Complete the square to find the inverse of a quadratic. Use the domain to choose the sign of the root."
+    },
+    {
+      "id": "mat-relations-and-functions-2-059",
+      "q": "Which of the following functions from $\\mathbb{R}$ to $\\mathbb{R}$ is one-one but not onto?",
+      "options": [
+        "$f(x)=x^4$",
+        "$f(x)=4-3x$",
+        "$f(x)=\\cos x$",
+        "$f(x)=e^x$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$e^x$ is always increasing, so it is one-one. It is always positive, so negative numbers and $0$ have no pre image and it is not onto. $4-3x$ is both one-one and onto. $x^4$ and $\\cos x$ are not one-one.",
+      "trick": "A function that always increases or always decreases is one-one. Then compare its range with the codomain to check onto."
+    },
+    {
+      "id": "mat-relations-and-functions-2-060",
+      "q": "If $[x]$ denotes the greatest integer $\\le x$, the set of all real $x$ satisfying $[x]^2=4$ is",
+      "options": [
+        "$[-3,-2)\\cup[2,3)$",
+        "$[-2,-1)\\cup[2,3)$",
+        "$\\{-2,2\\}$",
+        "$[-2,3)$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$[x]^2=4$ gives $[x]=2$ or $[x]=-2$. $[x]=2$ means $2\\le x<3$. $[x]=-2$ means $-2\\le x<-1$. So the set is $[-2,-1)\\cup[2,3)$.",
+      "trick": "$[x]=n$ always means $n\\le x<n+1$. This is true for negative $n$ also."
     }
   ]
 }

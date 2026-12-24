@@ -560,6 +560,286 @@
       "difficulty": "hard",
       "explanation": "Differentiating once: $2yy'=4a$. Differentiating again (RHS is constant): $2(y')^2+2yy''=0$, i.e. $yy''+(y')^2=0$.",
       "trick": "Two constants: differentiate twice to eliminate both, landing on a 2nd-order DE."
+    },
+    {
+      "id": "mat-differential-equations-041",
+      "q": "The order of the differential equation of the family of curves $y=(c_1+c_2)\\cos(x+c_3)-c_4e^{x+c_5}$, where $c_1,c_2,c_3,c_4,c_5$ are arbitrary constants, is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Put $A=c_1+c_2$ and $B=c_4e^{c_5}$. Then $y=A\\cos(x+c_3)-Be^{x}$. Only three independent constants $A$, $c_3$, $B$ remain, so the order is $3$.",
+      "trick": "First join constants that merge into one, then count. Order = number of independent constants."
+    },
+    {
+      "id": "mat-differential-equations-042",
+      "q": "The integrating factor of $x\\dfrac{dy}{dx}-3y=x^5$, $x>0$, is",
+      "options": [
+        "$\\dfrac{1}{x^3}$",
+        "$x^3$",
+        "$e^{-3x}$",
+        "$\\dfrac{1}{x}$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Divide by $x$: $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=x^4$. So $P=-\\dfrac{3}{x}$ and I.F. $=e^{-3\\log x}=x^{-3}=\\dfrac{1}{x^3}$.",
+      "trick": "Make the coefficient of $\\dfrac{dy}{dx}$ equal to 1 first. If $P=\\dfrac{n}{x}$, then I.F. $=x^n$."
+    },
+    {
+      "id": "mat-differential-equations-043",
+      "q": "The integrating factor of $\\dfrac{dy}{dx}+y\\sec x=\\tan x$, $0<x<\\dfrac{\\pi}{2}$, is",
+      "options": [
+        "$\\sec x-\\tan x$",
+        "$\\sec x\\tan x$",
+        "$\\sec x+\\tan x$",
+        "$\\log(\\sec x+\\tan x)$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Here $P=\\sec x$ and $\\int\\sec x\\,dx=\\log(\\sec x+\\tan x)$. So I.F. $=e^{\\log(\\sec x+\\tan x)}=\\sec x+\\tan x$.",
+      "trick": "I.F. $=e^{\\int P\\,dx}$, and $e^{\\log f}=f$. Do not leave the log in the answer."
+    },
+    {
+      "id": "mat-differential-equations-044",
+      "q": "The integrating factor of $x\\dfrac{dy}{dx}+(x+1)y=x$, $x>0$, is",
+      "options": [
+        "$x+e^{x}$",
+        "$\\dfrac{e^{x}}{x}$",
+        "$xe^{-x}$",
+        "$xe^{x}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Divide by $x$: $\\dfrac{dy}{dx}+\\left(1+\\dfrac{1}{x}\\right)y=1$. Then $\\int P\\,dx=x+\\log x$, so I.F. $=e^{x}\\cdot e^{\\log x}=xe^{x}$.",
+      "trick": "$e^{a+b}=e^a\\cdot e^b$. A sum in $\\int P\\,dx$ becomes a product in the integrating factor."
+    },
+    {
+      "id": "mat-differential-equations-045",
+      "q": "When $y\\,dx-(x+2y^2)\\,dy=0$, $y>0$, is written as a linear equation in $x$, its integrating factor is",
+      "options": [
+        "$y$",
+        "$\\dfrac{1}{y}$",
+        "$\\dfrac{1}{x}$",
+        "$e^{-y}$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Divide by $y\\,dy$: $\\dfrac{dx}{dy}-\\dfrac{x}{y}=2y$. Here $P=-\\dfrac{1}{y}$, so I.F. $=e^{-\\log y}=\\dfrac{1}{y}$.",
+      "trick": "If $y^2$ terms spoil the form in $y$, try $\\dfrac{dx}{dy}+Px=Q$. Its I.F. depends on $y$ only."
+    },
+    {
+      "id": "mat-differential-equations-046",
+      "q": "The sum of the order and degree of the differential equation $\\left(1+\\dfrac{dy}{dx}\\right)^{1/2}=\\left(\\dfrac{d^2y}{dx^2}\\right)^{1/3}$ is",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "8"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Raise both sides to the power $6$: $\\left(1+\\dfrac{dy}{dx}\\right)^{3}=\\left(\\dfrac{d^2y}{dx^2}\\right)^{2}$. The order is $2$ and the degree is $2$. The sum is $4$.",
+      "trick": "Clear all fractional powers first. Degree is the power of the highest derivative only."
+    },
+    {
+      "id": "mat-differential-equations-047",
+      "q": "The order and degree of the differential equation $y=x\\dfrac{dy}{dx}+3\\sqrt{1+\\left(\\dfrac{dy}{dx}\\right)^2}$ are",
+      "options": [
+        "order 1, degree 1",
+        "order 2, degree 1",
+        "order 1, degree 2",
+        "order 2, degree 2"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Take the root to one side and square: $\\left(y-x\\dfrac{dy}{dx}\\right)^2=9\\left[1+\\left(\\dfrac{dy}{dx}\\right)^2\\right]$. The highest derivative is $\\dfrac{dy}{dx}$ and its highest power is $2$. So the order is $1$ and the degree is $2$.",
+      "trick": "$\\left(\\dfrac{dy}{dx}\\right)^2$ is a square of the first derivative, not a second derivative."
+    },
+    {
+      "id": "mat-differential-equations-048",
+      "q": "The solution of $\\log\\left(\\dfrac{dy}{dx}\\right)=2x-y$ with $y(0)=0$ is",
+      "options": [
+        "$e^{y}=e^{2x}$",
+        "$2e^{y}=e^{2x}+2$",
+        "$e^{y}=2e^{2x}-1$",
+        "$2e^{y}=e^{2x}+1$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$\\dfrac{dy}{dx}=e^{2x-y}$, so $e^{y}dy=e^{2x}dx$ and $e^{y}=\\dfrac{e^{2x}}{2}+C$. At $(0,0)$: $1=\\dfrac12+C$, so $C=\\dfrac12$. Hence $2e^{y}=e^{2x}+1$.",
+      "trick": "Remove the log first: $\\log\\left(\\dfrac{dy}{dx}\\right)=f$ means $\\dfrac{dy}{dx}=e^{f}$. Then separate."
+    },
+    {
+      "id": "mat-differential-equations-049",
+      "q": "At every point $(x,y)$ of a curve, the slope of the tangent is twice the slope of the line joining the point to the origin. If the curve passes through $(1,3)$, it also passes through",
+      "options": [
+        "$(2,12)$",
+        "$(2,6)$",
+        "$(2,9)$",
+        "$(3,9)$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{2y}{x}$ gives $\\log y=2\\log x+\\log C$, so $y=Cx^2$. From $(1,3)$, $C=3$ and $y=3x^2$. At $x=2$, $y=12$.",
+      "trick": "$\\dfrac{dy}{dx}=\\dfrac{ny}{x}$ always gives $y=Cx^n$."
+    },
+    {
+      "id": "mat-differential-equations-050",
+      "q": "The general solution of $\\dfrac{dy}{dx}=(4x+y+1)^2$ is",
+      "options": [
+        "$\\tan^{-1}(4x+y+1)=x+C$",
+        "$\\tan^{-1}\\left(\\dfrac{4x+y+1}{2}\\right)=2x+C$",
+        "$\\tan^{-1}\\left(\\dfrac{4x+y+1}{2}\\right)=x+C$",
+        "$\\tan^{-1}\\left(\\dfrac{4x+y+1}{4}\\right)=4x+C$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Put $v=4x+y+1$. Then $\\dfrac{dv}{dx}=4+\\dfrac{dy}{dx}=4+v^2$. So $\\int\\dfrac{dv}{v^2+4}=\\int dx$ gives $\\dfrac12\\tan^{-1}\\dfrac{v}{2}=x+c$, that is $\\tan^{-1}\\left(\\dfrac{4x+y+1}{2}\\right)=2x+C$.",
+      "trick": "For $\\dfrac{dy}{dx}=f(ax+by+c)$, put $v=ax+by+c$. The variables then separate."
+    },
+    {
+      "id": "mat-differential-equations-051",
+      "q": "If $\\dfrac{dy}{dx}=1+x+y+xy$ and $y(0)=0$, then $y(1)=$",
+      "options": [
+        "$e^{3/2}$",
+        "$e^{2}-1$",
+        "$e^{3/2}-1$",
+        "$e^{1/2}-1$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$1+x+y+xy=(1+x)(1+y)$. So $\\dfrac{dy}{1+y}=(1+x)\\,dx$ and $\\log(1+y)=x+\\dfrac{x^2}{2}+C$. $y(0)=0$ gives $C=0$. At $x=1$, $1+y=e^{3/2}$, so $y=e^{3/2}-1$.",
+      "trick": "When you see four terms like $1+x+y+xy$, factorise by grouping. Then separate the variables."
+    },
+    {
+      "id": "mat-differential-equations-052",
+      "q": "If $x\\dfrac{dy}{dx}+y=\\log x$, $x>0$, and $y(1)=0$, then $y(e)=$",
+      "options": [
+        "$0$",
+        "$1$",
+        "$\\dfrac{e-1}{e}$",
+        "$\\dfrac{1}{e}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The left side is $\\dfrac{d}{dx}(xy)$. So $xy=\\int\\log x\\,dx=x\\log x-x+C$. $y(1)=0$ gives $C=1$. At $x=e$: $ey=e-e+1=1$, so $y=\\dfrac1e$.",
+      "trick": "$x\\dfrac{dy}{dx}+y$ is exactly $\\dfrac{d}{dx}(xy)$. Integrate directly without finding the I.F."
+    },
+    {
+      "id": "mat-differential-equations-053",
+      "q": "The differential equation of the family of circles passing through the origin and having their centres on the y-axis is",
+      "options": [
+        "$(x^2-y^2)\\dfrac{dy}{dx}=2xy$",
+        "$(x^2+y^2)\\dfrac{dy}{dx}=2xy$",
+        "$(x^2-y^2)\\dfrac{dy}{dx}=xy$",
+        "$(y^2-x^2)\\dfrac{dy}{dx}=2xy$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "The family is $x^2+y^2=2ay$. Differentiating, $x+y\\dfrac{dy}{dx}=a\\dfrac{dy}{dx}$. Put $a=\\dfrac{x^2+y^2}{2y}$: $2xy+2y^2\\dfrac{dy}{dx}=(x^2+y^2)\\dfrac{dy}{dx}$. So $(x^2-y^2)\\dfrac{dy}{dx}=2xy$.",
+      "trick": "Circle through the origin with centre $(0,a)$: $x^2+y^2=2ay$. With centre $(a,0)$: $x^2+y^2=2ax$. Then eliminate $a$."
+    },
+    {
+      "id": "mat-differential-equations-054",
+      "q": "A body cools at a rate proportional to the difference between its temperature and that of the room. The room is at $20^\\circ$C. The body cools from $80^\\circ$C to $50^\\circ$C in 10 minutes. Its temperature after 10 more minutes is",
+      "options": [
+        "$20^\\circ$C",
+        "$25^\\circ$C",
+        "$35^\\circ$C",
+        "$40^\\circ$C"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Let $D=T-20$. Then $\\dfrac{dD}{dt}=-kD$, so $D=60e^{-kt}$. In 10 minutes $D$ falls from $60$ to $30$, so it halves. In the next 10 minutes it halves again to $15$. So $T=20+15=35^\\circ$C.",
+      "trick": "In exponential decay, equal times give equal ratios. Apply the ratio to the temperature difference, not to the temperature."
+    },
+    {
+      "id": "mat-differential-equations-055",
+      "q": "Which of the following is a solution of the differential equation $\\dfrac{dy}{dx}-y=e^{x}$?",
+      "options": [
+        "$y=e^{x}$",
+        "$y=xe^{x}$",
+        "$y=2e^{x}$",
+        "$y=x+e^{x}$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "For $y=xe^{x}$, $\\dfrac{dy}{dx}=xe^{x}+e^{x}$. So $\\dfrac{dy}{dx}-y=e^{x}$, which satisfies the equation. For $e^{x}$ and $2e^{x}$ the left side is $0$, and for $x+e^{x}$ it is $1-x$.",
+      "trick": "To check a solution, differentiate the option and put it in the equation. You need not solve the equation."
+    },
+    {
+      "id": "mat-differential-equations-056",
+      "q": "The general solution of $\\dfrac{dy}{dx}=\\dfrac{1+y^2}{1+x^2}$ is",
+      "options": [
+        "$\\tan^{-1}y+\\tan^{-1}x=C$",
+        "$\\log(1+y^2)-\\log(1+x^2)=C$",
+        "$\\sin^{-1}y-\\sin^{-1}x=C$",
+        "$\\tan^{-1}y-\\tan^{-1}x=C$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "Separate the variables: $\\dfrac{dy}{1+y^2}=\\dfrac{dx}{1+x^2}$. Integrating, $\\tan^{-1}y=\\tan^{-1}x+C$.",
+      "trick": "$\\int\\dfrac{dx}{1+x^2}=\\tan^{-1}x$. A log comes only when the numerator has the derivative $2x$."
+    },
+    {
+      "id": "mat-differential-equations-057",
+      "q": "The general solution of $\\dfrac{dy}{dx}=\\dfrac{y}{x}+\\tan\\left(\\dfrac{y}{x}\\right)$ is",
+      "options": [
+        "$\\cos\\left(\\dfrac{y}{x}\\right)=Cx$",
+        "$x\\sin\\left(\\dfrac{y}{x}\\right)=C$",
+        "$\\sin\\left(\\dfrac{y}{x}\\right)=Cx$",
+        "$\\tan\\left(\\dfrac{y}{x}\\right)=Cx$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Put $y=vx$: $v+x\\dfrac{dv}{dx}=v+\\tan v$. So $\\cot v\\,dv=\\dfrac{dx}{x}$ and $\\log|\\sin v|=\\log|x|+\\log|C|$. Hence $\\sin\\left(\\dfrac{y}{x}\\right)=Cx$.",
+      "trick": "If $\\dfrac{dy}{dx}=\\dfrac{y}{x}+g\\left(\\dfrac{y}{x}\\right)$, then $y=vx$ gives $\\dfrac{dv}{g(v)}=\\dfrac{dx}{x}$ at once."
+    },
+    {
+      "id": "mat-differential-equations-058",
+      "q": "If $f$ is a differentiable function with $f(x)=x+\\displaystyle\\int_0^x f(t)\\,dt$, then $f(\\log 3)=$",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "$\\log 3$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "Differentiating, $f'(x)=1+f(x)$. Putting $x=0$ gives $f(0)=0$. So $\\log(1+f)=x$ and $f(x)=e^{x}-1$. Hence $f(\\log3)=3-1=2$.",
+      "trick": "Differentiate to remove the integral. Then put $x$ equal to the lower limit to get the starting value."
+    },
+    {
+      "id": "mat-differential-equations-059",
+      "q": "The solution of $x\\dfrac{dy}{dx}=2(y-2)$ represents a family of",
+      "options": [
+        "straight lines",
+        "parabolas",
+        "circles",
+        "hyperbolas"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Separate the variables: $\\dfrac{dy}{y-2}=\\dfrac{2\\,dx}{x}$. So $\\log|y-2|=2\\log|x|+\\log|C|$, which gives $y-2=Cx^2$. These are parabolas with vertex $(0,2)$.",
+      "trick": "$y-k=Cx^n$: $n=1$ gives lines, $n=2$ gives parabolas, $n=-1$ gives hyperbolas."
+    },
+    {
+      "id": "mat-differential-equations-060",
+      "q": "The general solution of $(1+y^2)\\,dx=(\\tan^{-1}y-x)\\,dy$ is",
+      "options": [
+        "$x=\\tan^{-1}y+1+Ce^{-\\tan^{-1}y}$",
+        "$x=\\tan^{-1}y-1+Ce^{\\tan^{-1}y}$",
+        "$x=1-\\tan^{-1}y+Ce^{-\\tan^{-1}y}$",
+        "$x=\\tan^{-1}y-1+Ce^{-\\tan^{-1}y}$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "Write $\\dfrac{dx}{dy}+\\dfrac{x}{1+y^2}=\\dfrac{\\tan^{-1}y}{1+y^2}$. I.F. $=e^{\\tan^{-1}y}$. With $t=\\tan^{-1}y$, $xe^{t}=\\int te^{t}dt=e^{t}(t-1)+C$. So $x=\\tan^{-1}y-1+Ce^{-\\tan^{-1}y}$.",
+      "trick": "If $x$ appears only to the first power, treat $x$ as the dependent variable and use $\\dfrac{dx}{dy}+Px=Q$."
     }
   ]
 }

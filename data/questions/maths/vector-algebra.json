@@ -560,6 +560,286 @@
       "difficulty": "hard",
       "explanation": "Expanding using the scalar triple product's multilinearity, all repeated-vector terms vanish, leaving exactly $2[\\vec a\\ \\vec b\\ \\vec c]$.",
       "trick": "This identity always simplifies to exactly $2[\\vec a\\ \\vec b\\ \\vec c]$ — memorise the factor 2."
+    },
+    {
+      "id": "mat-vector-algebra-041",
+      "q": "If $|\\vec a\\times\\vec b|^2+(\\vec a\\cdot\\vec b)^2=225$ and $|\\vec a|=3$, then $|\\vec b|=$",
+      "options": [
+        "25",
+        "5",
+        "75",
+        "12"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$|\\vec a\\times\\vec b|^2+(\\vec a\\cdot\\vec b)^2=|\\vec a|^2|\\vec b|^2$. So $9|\\vec b|^2=225$, which gives $|\\vec b|^2=25$ and $|\\vec b|=5$.",
+      "trick": "Cross squared plus dot squared is always $|\\vec a|^2|\\vec b|^2$."
+    },
+    {
+      "id": "mat-vector-algebra-042",
+      "q": "If $\\vec a$ and $\\vec b$ are nonzero vectors and $|\\vec a\\times\\vec b|=\\vec a\\cdot\\vec b$, then the angle between them is",
+      "options": [
+        "$45^\\circ$",
+        "$30^\\circ$",
+        "$90^\\circ$",
+        "$135^\\circ$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$|\\vec a||\\vec b|\\sin\\theta=|\\vec a||\\vec b|\\cos\\theta$, so $\\tan\\theta=1$. Since $0\\le\\theta\\le180^\\circ$, $\\theta=45^\\circ$.",
+      "trick": "$\\tan\\theta=\\dfrac{|\\vec a\\times\\vec b|}{\\vec a\\cdot\\vec b}$ when $\\vec a\\cdot\\vec b\\neq0$."
+    },
+    {
+      "id": "mat-vector-algebra-043",
+      "q": "If $x(2\\hat i-\\hat j+2\\hat k)$ is a unit vector, then $x=$",
+      "options": [
+        "$\\pm3$",
+        "$\\pm\\dfrac19$",
+        "$\\pm\\dfrac13$",
+        "$\\pm\\dfrac{1}{\\sqrt5}$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "$|2\\hat i-\\hat j+2\\hat k|=\\sqrt{4+1+4}=3$. So $|x|\\cdot3=1$, which gives $x=\\pm\\dfrac13$.",
+      "trick": "If $x\\vec a$ is a unit vector, then $x=\\pm\\dfrac{1}{|\\vec a|}$."
+    },
+    {
+      "id": "mat-vector-algebra-044",
+      "q": "If the vectors $2\\hat i-3\\hat j+4\\hat k$ and $-4\\hat i+6\\hat j+\\lambda\\hat k$ are collinear, then $\\lambda=$",
+      "options": [
+        "8",
+        "-2",
+        "2",
+        "-8"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "Collinear vectors have proportional components. $\\dfrac{-4}{2}=\\dfrac{6}{-3}=-2$, so $\\lambda=4\\times(-2)=-8$.",
+      "trick": "For collinear vectors, one vector is a number times the other, so all component ratios are equal."
+    },
+    {
+      "id": "mat-vector-algebra-045",
+      "q": "If $\\vec a$ and $\\vec b$ are perpendicular unit vectors, then $(2\\vec a+3\\vec b)\\cdot(4\\vec a-\\vec b)=$",
+      "options": [
+        "5",
+        "11",
+        "15",
+        "24"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$\\vec a\\cdot\\vec b=0$ and $|\\vec a|=|\\vec b|=1$. So the product is $8|\\vec a|^2-3|\\vec b|^2=8-3=5$.",
+      "trick": "For perpendicular unit vectors, multiply matching coefficients and add. The mixed terms are zero."
+    },
+    {
+      "id": "mat-vector-algebra-046",
+      "q": "A vector of magnitude 9 in the direction of $\\hat i-2\\hat j+2\\hat k$ is",
+      "options": [
+        "$9\\hat i-18\\hat j+18\\hat k$",
+        "$\\dfrac{\\hat i-2\\hat j+2\\hat k}{3}$",
+        "$3\\hat i+6\\hat j+6\\hat k$",
+        "$3\\hat i-6\\hat j+6\\hat k$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The magnitude of the given vector is $\\sqrt{1+4+4}=3$. Required vector $=9\\cdot\\dfrac{\\hat i-2\\hat j+2\\hat k}{3}=3\\hat i-6\\hat j+6\\hat k$.",
+      "trick": "Required vector $=$ magnitude $\\times$ unit vector in that direction."
+    },
+    {
+      "id": "mat-vector-algebra-047",
+      "q": "In $\\triangle ABC$, $\\vec{AB}=2\\hat i+4\\hat j-\\hat k$ and $\\vec{AC}=4\\hat i+5\\hat k$. The length of the median through $A$ is",
+      "options": [
+        "$\\sqrt{17}$",
+        "$2\\sqrt{17}$",
+        "$\\sqrt{14}$",
+        "17"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The median vector is $\\dfrac{\\vec{AB}+\\vec{AC}}{2}=\\dfrac{6\\hat i+4\\hat j+4\\hat k}{2}=3\\hat i+2\\hat j+2\\hat k$. Its length is $\\sqrt{9+4+4}=\\sqrt{17}$.",
+      "trick": "Median through $A$ is half of $\\vec{AB}+\\vec{AC}$."
+    },
+    {
+      "id": "mat-vector-algebra-048",
+      "q": "If $\\vec a+\\vec b+\\vec c=\\vec 0$, $|\\vec a|=2$, $|\\vec b|=3$ and $|\\vec c|=\\sqrt{19}$, then the angle between $\\vec a$ and $\\vec b$ is",
+      "options": [
+        "$120^\\circ$",
+        "$30^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$\\vec a+\\vec b=-\\vec c$. Squaring, $4+9+2(2)(3)\\cos\\theta=19$. So $12\\cos\\theta=6$, $\\cos\\theta=\\dfrac12$ and $\\theta=60^\\circ$.",
+      "trick": "If $\\vec a+\\vec b+\\vec c=\\vec 0$, then $|\\vec c|^2=|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b$."
+    },
+    {
+      "id": "mat-vector-algebra-049",
+      "q": "Let $\\vec a=3\\hat i+\\hat j+\\hat k$, $\\vec b=2\\hat i-\\hat j+\\hat k$ and $\\vec c=\\hat i+\\hat j+2\\hat k$. If $\\vec a+\\lambda\\vec b$ is perpendicular to $\\vec c$, then $\\lambda=$",
+      "options": [
+        "2",
+        "-2",
+        "$-\\dfrac12$",
+        "$\\dfrac12$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$\\vec a\\cdot\\vec c=3+1+2=6$ and $\\vec b\\cdot\\vec c=2-1+2=3$. The condition is $6+3\\lambda=0$, so $\\lambda=-2$.",
+      "trick": "If $(\\vec a+\\lambda\\vec b)\\perp\\vec c$, then $\\lambda=-\\dfrac{\\vec a\\cdot\\vec c}{\\vec b\\cdot\\vec c}$."
+    },
+    {
+      "id": "mat-vector-algebra-050",
+      "q": "The diagonals of a parallelogram are $3\\hat i+\\hat j-2\\hat k$ and $\\hat i-3\\hat j+4\\hat k$. Its area in square units is",
+      "options": [
+        "$10\\sqrt3$",
+        "$20\\sqrt3$",
+        "$\\dfrac{5\\sqrt3}{2}$",
+        "$5\\sqrt3$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$\\vec d_1\\times\\vec d_2=-2\\hat i-14\\hat j-10\\hat k$. Its magnitude is $\\sqrt{4+196+100}=10\\sqrt3$. Area $=\\dfrac12|\\vec d_1\\times\\vec d_2|=5\\sqrt3$.",
+      "trick": "With diagonals, area is half of $|\\vec d_1\\times\\vec d_2|$. With adjacent sides, there is no half."
+    },
+    {
+      "id": "mat-vector-algebra-051",
+      "q": "The area of the parallelogram with adjacent sides $\\vec a$ and $\\vec b$ is 8 square units. The area in square units of the parallelogram with adjacent sides $\\vec a+2\\vec b$ and $3\\vec a+\\vec b$ is",
+      "options": [
+        "56",
+        "40",
+        "48",
+        "24"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$(\\vec a+2\\vec b)\\times(3\\vec a+\\vec b)=\\vec a\\times\\vec b+6(\\vec b\\times\\vec a)=-5(\\vec a\\times\\vec b)$. So the area is $5\\times8=40$.",
+      "trick": "For sides $p\\vec a+q\\vec b$ and $r\\vec a+s\\vec b$, multiply the old area by $|ps-qr|$."
+    },
+    {
+      "id": "mat-vector-algebra-052",
+      "q": "A vector makes angles $45^\\circ$ and $60^\\circ$ with the positive X and Y axes, and an acute angle $\\gamma$ with the positive Z axis. Then $\\gamma=$",
+      "options": [
+        "$75^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$30^\\circ$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$\\cos^2 45^\\circ+\\cos^2 60^\\circ+\\cos^2\\gamma=1$. So $\\cos^2\\gamma=1-\\dfrac12-\\dfrac14=\\dfrac14$. As $\\gamma$ is acute, $\\cos\\gamma=\\dfrac12$ and $\\gamma=60^\\circ$.",
+      "trick": "Direction angles always satisfy $\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1$."
+    },
+    {
+      "id": "mat-vector-algebra-053",
+      "q": "If $\\vec a$, $\\vec b$ and $\\vec a+\\vec b$ are all unit vectors, then $|\\vec a-\\vec b|=$",
+      "options": [
+        "1",
+        "$\\sqrt2$",
+        "2",
+        "$\\sqrt3$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$|\\vec a+\\vec b|^2+|\\vec a-\\vec b|^2=2(|\\vec a|^2+|\\vec b|^2)=4$. So $|\\vec a-\\vec b|^2=4-1=3$ and $|\\vec a-\\vec b|=\\sqrt3$.",
+      "trick": "$|\\vec a+\\vec b|^2+|\\vec a-\\vec b|^2=2|\\vec a|^2+2|\\vec b|^2$ for any two vectors."
+    },
+    {
+      "id": "mat-vector-algebra-054",
+      "q": "Let $\\vec a$ be a nonzero vector. Statement (I): If $\\vec a\\cdot\\vec b=\\vec a\\cdot\\vec c$, then $\\vec b=\\vec c$. Statement (II): If $\\vec a\\cdot\\vec b=0$ and $\\vec a\\times\\vec b=\\vec 0$, then $\\vec b=\\vec 0$. Which of the following is correct?",
+      "options": [
+        "Statement (I) is true but Statement (II) is false",
+        "Statement (I) is false but Statement (II) is true",
+        "Both Statement (I) and Statement (II) are true",
+        "Both Statement (I) and Statement (II) are false"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "(I) gives only $\\vec a\\cdot(\\vec b-\\vec c)=0$, so $\\vec b-\\vec c$ can be a nonzero vector perpendicular to $\\vec a$. (I) is false. In (II), $|\\vec a|^2|\\vec b|^2=(\\vec a\\cdot\\vec b)^2+|\\vec a\\times\\vec b|^2=0$. Since $\\vec a\\ne\\vec 0$, $\\vec b=\\vec 0$. (II) is true.",
+      "trick": "You cannot cancel a vector from a dot product."
+    },
+    {
+      "id": "mat-vector-algebra-055",
+      "q": "If the points $A(2,1,3)$, $B(3,-1,5)$ and $C(p,-7,11)$ are collinear, then $p=$",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "-2"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$\\vec{AB}=(1,-2,2)$ and $\\vec{AC}=(p-2,-8,8)$. So $\\vec{AC}=4\\vec{AB}$, which gives $p-2=4$ and $p=6$.",
+      "trick": "Points $A,B,C$ are collinear when $\\vec{AC}$ is a number times $\\vec{AB}$."
+    },
+    {
+      "id": "mat-vector-algebra-056",
+      "q": "The point that divides the line joining $A(1,2,-1)$ and $B(3,1,2)$ externally in the ratio $2:1$ is",
+      "options": [
+        "$(5,0,5)$",
+        "$\\left(\\dfrac73,\\dfrac43,1\\right)$",
+        "$(-1,3,-4)$",
+        "$(4,3,1)$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Position vector $=\\dfrac{2\\vec b-1\\vec a}{2-1}=(6-1,\\ 2-2,\\ 4+1)=(5,0,5)$.",
+      "trick": "External division in the ratio $m:n$ is $\\dfrac{m\\vec b-n\\vec a}{m-n}$. Use minus signs in both places."
+    },
+    {
+      "id": "mat-vector-algebra-057",
+      "q": "Let $\\vec a=\\hat i+2\\hat j+2\\hat k$ and $\\vec b=4\\hat i+\\hat j+6\\hat k$. If $\\vec b=\\vec b_1+\\vec b_2$, where $\\vec b_1$ is parallel to $\\vec a$ and $\\vec b_2$ is perpendicular to $\\vec a$, then $\\vec b_2=$",
+      "options": [
+        "$2\\hat i+4\\hat j+4\\hat k$",
+        "$3\\hat i-\\hat j+4\\hat k$",
+        "$6\\hat i+5\\hat j+10\\hat k$",
+        "$2\\hat i-3\\hat j+2\\hat k$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "$\\vec b_1=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a=\\dfrac{18}{9}\\vec a=2\\hat i+4\\hat j+4\\hat k$. So $\\vec b_2=\\vec b-\\vec b_1=2\\hat i-3\\hat j+2\\hat k$. Check: $\\vec b_2\\cdot\\vec a=2-6+4=0$.",
+      "trick": "Parallel part is $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a$. Subtract it from $\\vec b$ to get the perpendicular part."
+    },
+    {
+      "id": "mat-vector-algebra-058",
+      "q": "The volume of the parallelepiped with coterminous edges $\\vec a,\\vec b,\\vec c$ is 3 cubic units. The volume in cubic units of the parallelepiped with coterminous edges $\\vec a+2\\vec b$, $\\vec b+2\\vec c$ and $\\vec c+2\\vec a$ is",
+      "options": [
+        "27",
+        "9",
+        "24",
+        "21"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "New volume $=$ old volume $\\times\\left|\\begin{matrix}1&2&0\\\\0&1&2\\\\2&0&1\\end{matrix}\\right|$. The determinant is $1(1-0)-2(0-4)=9$. So the volume is $3\\times9=27$.",
+      "trick": "Write the coefficients of $\\vec a,\\vec b,\\vec c$ as rows of a determinant. Multiply its size by the old volume."
+    },
+    {
+      "id": "mat-vector-algebra-059",
+      "q": "Let $|\\vec a|=2$, $|\\vec b|=3$ and $|\\vec c|=6$. If each of $\\vec a,\\vec b,\\vec c$ is perpendicular to the sum of the other two, then $|\\vec a+\\vec b+\\vec c|=$",
+      "options": [
+        "11",
+        "49",
+        "7",
+        "$\\sqrt{11}$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "The conditions are $\\vec a\\cdot(\\vec b+\\vec c)=0$, $\\vec b\\cdot(\\vec c+\\vec a)=0$ and $\\vec c\\cdot(\\vec a+\\vec b)=0$. Adding them gives $2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)=0$. So $|\\vec a+\\vec b+\\vec c|^2=4+9+36=49$ and the magnitude is 7.",
+      "trick": "If each vector is perpendicular to the sum of the other two, then $|\\vec a+\\vec b+\\vec c|=\\sqrt{|\\vec a|^2+|\\vec b|^2+|\\vec c|^2}$."
+    },
+    {
+      "id": "mat-vector-algebra-060",
+      "q": "Let $\\vec a=\\hat i-\\hat j$, $\\vec b=\\hat j-\\hat k$ and $\\vec c=2\\hat i+\\hat j+3\\hat k$. If $\\vec d$ is perpendicular to both $\\vec a$ and $\\vec b$, and $\\vec c\\cdot\\vec d=12$, then $\\vec d=$",
+      "options": [
+        "$\\hat i+\\hat j+\\hat k$",
+        "$2\\hat i+2\\hat j+2\\hat k$",
+        "$2\\hat i-2\\hat j+2\\hat k$",
+        "$12\\hat i+12\\hat j+12\\hat k$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "$\\vec d=t(\\vec a\\times\\vec b)=t(\\hat i+\\hat j+\\hat k)$. Then $\\vec c\\cdot\\vec d=t(2+1+3)=6t=12$, so $t=2$ and $\\vec d=2\\hat i+2\\hat j+2\\hat k$.",
+      "trick": "A vector perpendicular to two non-parallel vectors $\\vec a$ and $\\vec b$ is $t(\\vec a\\times\\vec b)$. Use the extra condition to find $t$."
     }
   ]
 }

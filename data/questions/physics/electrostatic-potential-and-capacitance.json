@@ -560,6 +560,286 @@
       "difficulty": "medium",
       "explanation": "The total potential energy is the sum of the pairwise potential energies over all pairs of charges.",
       "trick": "Total PE of a charge system = sum over ALL distinct pairs, not just one."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-041",
+      "q": "An external agent does 60 J of work in slowly moving a charge of 3 C from point A to point B. The potential at A is $-5$ V. The potential at B is",
+      "options": [
+        "20 V",
+        "15 V",
+        "25 V",
+        "$-25$ V"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$W = q(V_B - V_A)$, so $V_B - V_A = \\dfrac{60}{3} = 20$ V. Then $V_B = 20 + (-5) = 15$ V.",
+      "trick": "External work per unit charge gives $V_B - V_A$. Then add $V_A$ with its sign."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-042",
+      "q": "An electric dipole of moment $2\\times10^{-8}$ C m makes an angle of $60^\\circ$ with a uniform electric field of $5\\times10^4$ N/C. Its potential energy is (take the energy as zero at $90^\\circ$)",
+      "options": [
+        "$-5\\times10^{-4}$ J",
+        "$5\\times10^{-4}$ J",
+        "$-1\\times10^{-3}$ J",
+        "$-8.7\\times10^{-4}$ J"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$U = -pE\\cos\\theta = -(2\\times10^{-8})(5\\times10^4)\\cos60^\\circ = -10^{-3}\\times0.5 = -5\\times10^{-4}$ J.",
+      "trick": "$U = -pE\\cos\\theta$ has cos and a minus sign. Torque $pE\\sin\\theta$ has sin."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-043",
+      "q": "A proton and an alpha particle start from rest and are accelerated through the same potential difference. The ratio of the speed of the proton to the speed of the alpha particle is",
+      "options": [
+        "$1 : \\sqrt2$",
+        "$2 : 1$",
+        "$\\sqrt2 : 1$",
+        "$1 : 1$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$qV = \\dfrac12mv^2$ gives $v = \\sqrt{\\dfrac{2qV}{m}}$. The alpha particle has charge $2e$ and mass about $4m_p$, so its $q/m$ is half that of the proton. The ratio of speeds is $\\sqrt2 : 1$.",
+      "trick": "For the same $V$ from rest, $v \\propto \\sqrt{q/m}$."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-044",
+      "q": "Which of the following molecules is non-polar?",
+      "options": [
+        "H$_2$O",
+        "HCl",
+        "NH$_3$",
+        "CO$_2$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "CO$_2$ is a linear molecule. The dipole moments of its two C=O bonds are equal and opposite, so they cancel. H$_2$O, HCl and NH$_3$ have a permanent dipole moment.",
+      "trick": "In a non-polar molecule the centres of positive and negative charge coincide."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-045",
+      "q": "An air filled parallel plate capacitor is connected to a battery. With the battery still connected, a slab of dielectric constant $K$ is inserted to fill the whole gap. The electric field between the plates",
+      "options": [
+        "remains the same",
+        "becomes $K$ times",
+        "becomes $1/K$ times",
+        "becomes zero"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The battery keeps the potential difference $V$ constant and the separation $d$ does not change. So $E = V/d$ remains the same. The charge on the plates increases $K$ times.",
+      "trick": "Battery connected: $V$ is fixed. Battery removed: $Q$ is fixed."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-046",
+      "q": "A 6 $\\mu$F capacitor is connected in series with a parallel combination of 1 $\\mu$F and 2 $\\mu$F capacitors. The whole arrangement is connected across an 18 V battery. The charge on the 2 $\\mu$F capacitor is",
+      "options": [
+        "36 $\\mu$C",
+        "12 $\\mu$C",
+        "24 $\\mu$C",
+        "18 $\\mu$C"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "The parallel part is $1 + 2 = 3\\ \\mu$F. In series with 6 $\\mu$F, $C = \\dfrac{6\\times3}{9} = 2\\ \\mu$F. Total charge $= 2\\times18 = 36\\ \\mu$C. The parallel part has $V = \\dfrac{36}{3} = 12$ V. Charge on 2 $\\mu$F $= 2\\times12 = 24\\ \\mu$C.",
+      "trick": "In parallel, charge divides in the ratio of the capacitances."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-047",
+      "q": "Five capacitors are connected between four points A, B, C and D as follows: 3 $\\mu$F between A and C, 6 $\\mu$F between C and B, 6 $\\mu$F between A and D, 12 $\\mu$F between D and B, and 5 $\\mu$F between C and D. The equivalent capacitance between A and B is",
+      "options": [
+        "11 $\\mu$F",
+        "6 $\\mu$F",
+        "4 $\\mu$F",
+        "27 $\\mu$F"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "$\\dfrac{3}{6} = \\dfrac{6}{12}$, so the bridge is balanced and the 5 $\\mu$F capacitor has no charge. Upper arm: $\\dfrac{3\\times6}{9} = 2\\ \\mu$F. Lower arm: $\\dfrac{6\\times12}{18} = 4\\ \\mu$F. Total $= 2 + 4 = 6\\ \\mu$F.",
+      "trick": "If the arm ratios of a bridge are equal, remove the middle capacitor."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-048",
+      "q": "Twenty seven identical mercury drops, each at a potential of 10 V, join to form one big drop. The potential of the big drop is",
+      "options": [
+        "270 V",
+        "30 V",
+        "10 V",
+        "90 V"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Charge becomes $27q$. Volume is conserved, so the radius becomes $R = 27^{1/3}r = 3r$. Then $V' = \\dfrac{k(27q)}{3r} = 9V = 90$ V.",
+      "trick": "For $n$ equal drops joined: capacitance $n^{1/3}$ times, potential $n^{2/3}$ times."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-049",
+      "q": "An air filled parallel plate capacitor has capacitance 6 $\\mu$F and plate separation $d$. A metal slab of thickness $d/3$ is placed between the plates, parallel to them and without touching them. The slab has the same area as the plates. The new capacitance is",
+      "options": [
+        "9 $\\mu$F",
+        "18 $\\mu$F",
+        "6 $\\mu$F",
+        "4 $\\mu$F"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The field inside the metal is zero, so the effective gap is $d - \\dfrac d3 = \\dfrac{2d}{3}$. Then $C' = \\dfrac{\\varepsilon_0A}{2d/3} = \\dfrac32C = 9\\ \\mu$F.",
+      "trick": "A metal slab of thickness $t$ reduces the gap from $d$ to $d - t$."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-050",
+      "q": "An air filled parallel plate capacitor has capacitance $C$ and plate separation $d$. A dielectric slab of thickness $d/2$, dielectric constant 3 and the same area as the plates is placed between the plates. The new capacitance is",
+      "options": [
+        "$2C$",
+        "$3C$",
+        "$1.5C$",
+        "$\\dfrac{2C}{3}$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "$C' = \\dfrac{\\varepsilon_0A}{d - t + t/K}$. Here $d - \\dfrac d2 + \\dfrac d6 = \\dfrac{2d}{3}$. So $C' = \\dfrac32\\cdot\\dfrac{\\varepsilon_0A}{d} = 1.5C$.",
+      "trick": "A slab of thickness $t$ acts like an air gap of only $t/K$."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-051",
+      "q": "A circuit needs a capacitance of 4 $\\mu$F across 800 V. Only 2 $\\mu$F capacitors are available, and each can withstand at most 200 V. The minimum number of capacitors needed is",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "32"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "Each row needs $\\dfrac{800}{200} = 4$ capacitors in series. One row has capacitance $\\dfrac24 = 0.5\\ \\mu$F. Number of rows in parallel $= \\dfrac{4}{0.5} = 8$. Total $= 4\\times8 = 32$.",
+      "trick": "First use series to meet the voltage. Then use parallel rows to meet the capacitance."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-052",
+      "q": "A 2 $\\mu$F capacitor is charged to 100 V and a 3 $\\mu$F capacitor is charged to 50 V. The batteries are removed. The positive plate of each capacitor is then joined to the negative plate of the other. The final common potential difference is",
+      "options": [
+        "70 V",
+        "10 V",
+        "50 V",
+        "30 V"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "The charges are $2\\times100 = 200\\ \\mu$C and $3\\times50 = 150\\ \\mu$C. Opposite plates are joined, so the net charge is $200 - 150 = 50\\ \\mu$C. The capacitors are in parallel, so $V = \\dfrac{50}{2+3} = 10$ V.",
+      "trick": "Like plates joined: add the charges. Unlike plates joined: subtract the charges."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-053",
+      "q": "The potential difference across a capacitor is increased by 20%. The energy stored in it increases by",
+      "options": [
+        "20%",
+        "40%",
+        "44%",
+        "10%"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$U = \\dfrac12CV^2$, so $\\dfrac{U'}{U} = (1.2)^2 = 1.44$. The energy increases by 44%.",
+      "trick": "For a fixed capacitor, $U \\propto V^2 \\propto Q^2$. Square the factor, then subtract 1."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-054",
+      "q": "Three charges $q$, $q$ and $Q$ are placed at the corners of an equilateral triangle. The total electrostatic potential energy of the system is zero. The value of $Q$ is",
+      "options": [
+        "$-\\dfrac q2$",
+        "$-q$",
+        "$-2q$",
+        "$+\\dfrac q2$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Let the side be $a$. $U = \\dfrac ka(q^2 + qQ + qQ) = 0$. So $q + 2Q = 0$, which gives $Q = -\\dfrac q2$.",
+      "trick": "Three charges make three pairs. Add the energy of each pair with its sign."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-055",
+      "q": "The electric potential in a region is $V = 2x^2 - 3y$, where $V$ is in volts and $x$, $y$ are in metres. The magnitude of the electric field at the point (1 m, 2 m) is",
+      "options": [
+        "7 V/m",
+        "1 V/m",
+        "4 V/m",
+        "5 V/m"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$E_x = -\\dfrac{\\partial V}{\\partial x} = -4x = -4$ V/m and $E_y = -\\dfrac{\\partial V}{\\partial y} = 3$ V/m. So $E = \\sqrt{4^2 + 3^2} = 5$ V/m.",
+      "trick": "Differentiate $V$ to get each field component. Then add the components as vectors."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-056",
+      "q": "A charged conducting sphere of radius 5 cm has a surface potential of 120 V. The potential at a point 15 cm from its centre is",
+      "options": [
+        "120 V",
+        "40 V",
+        "60 V",
+        "13.3 V"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Outside the sphere $V = \\dfrac{kQ}{r}$, so $V \\propto \\dfrac1r$. $V = 120\\times\\dfrac{5}{15} = 40$ V.",
+      "trick": "Outside a charged sphere $V \\propto 1/r$, with $r$ measured from the centre."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-057",
+      "q": "A sensitive instrument is kept inside a closed metal box to protect it from outside electric fields. This is an example of",
+      "options": [
+        "dielectric polarisation",
+        "charging by induction",
+        "dielectric breakdown",
+        "electrostatic shielding"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The electric field inside an empty cavity of a conductor is zero, even when there is a field outside. This protection from outside fields is called electrostatic shielding.",
+      "trick": "Outside electrostatic fields cannot enter an empty cavity in a conductor."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-058",
+      "q": "The plates of an air filled parallel plate capacitor are 2 mm apart and the potential difference between them is 200 V. The energy stored per unit volume between the plates is about (take $\\varepsilon_0 = 8.85\\times10^{-12}$ F/m)",
+      "options": [
+        "0.089 J/m$^3$",
+        "0.022 J/m$^3$",
+        "0.044 J/m$^3$",
+        "0.44 J/m$^3$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$E = \\dfrac Vd = \\dfrac{200}{2\\times10^{-3}} = 10^5$ V/m. $u = \\dfrac12\\varepsilon_0E^2 = \\dfrac12(8.85\\times10^{-12})(10^{10}) \\approx 0.044$ J/m$^3$.",
+      "trick": "Find $E = V/d$ first, then use $u = \\dfrac12\\varepsilon_0E^2$."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-059",
+      "q": "Equipotential surfaces are drawn with the same potential difference between neighbouring surfaces. In a region where these surfaces are closer together, the electric field is",
+      "options": [
+        "weaker",
+        "stronger",
+        "zero",
+        "parallel to the surfaces"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$E = \\dfrac{\\Delta V}{\\Delta r}$ in magnitude. For the same $\\Delta V$, a smaller spacing $\\Delta r$ means a larger $E$. The field is always perpendicular to the surfaces.",
+      "trick": "Close equipotential surfaces mean a strong field. Wide spacing means a weak field."
+    },
+    {
+      "id": "phy-electrostatic-potential-and-capacitance-060",
+      "q": "A short electric dipole has a dipole moment of $2\\times10^{-9}$ C m. The potential at a point 30 cm from its centre, on a line making $60^\\circ$ with the dipole moment, is",
+      "options": [
+        "100 V",
+        "200 V",
+        "173 V",
+        "333 V"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$V = \\dfrac{kp\\cos\\theta}{r^2} = \\dfrac{(9\\times10^9)(2\\times10^{-9})(0.5)}{(0.3)^2} = \\dfrac{9}{0.09} = 100$ V.",
+      "trick": "For a short dipole $V = \\dfrac{kp\\cos\\theta}{r^2}$. It is zero at $90^\\circ$."
     }
   ]
 }

@@ -560,6 +560,286 @@
       "difficulty": "hard",
       "explanation": "At distance $x$ from $+q$: $\\dfrac{q}{x^2}=\\dfrac{4q}{(30-x)^2} \\Rightarrow 30-x=2x \\Rightarrow x=10$ cm.",
       "trick": "Between like charges, set $q/x^2=Q/(d-x)^2$ and solve the ratio, not a quadratic guess."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-041",
+      "q": "Which of the following charges is NOT possible on a body? ($e = 1.6\\times10^{-19}$ C)",
+      "options": [
+        "$3.2\\times10^{-19}$ C",
+        "$2.4\\times10^{-19}$ C",
+        "$4.8\\times10^{-19}$ C",
+        "$8.0\\times10^{-19}$ C"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Charge must be $q = ne$ with $n$ a whole number. The values of $q/e$ are 2, 3 and 5 for $3.2$, $4.8$ and $8.0$. For $2.4\\times10^{-19}$ C, $n = 2.4/1.6 = 1.5$, which is not a whole number. So this charge is not possible.",
+      "trick": "Divide the charge by $e$. If the result is not a whole number, that charge cannot exist on a body."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-042",
+      "q": "An electron and a proton are placed at rest in the same uniform electric field and released. Which statement is correct? (Neglect gravity and the force between them.)",
+      "options": [
+        "The forces are equal in magnitude, and the accelerations are also equal in magnitude",
+        "The force on the proton is larger because its mass is larger",
+        "The forces are equal in magnitude, but the electron has the larger acceleration",
+        "Both particles move along the direction of the field"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "The force is $F = eE$ for both, since both have charge of magnitude $e$. The acceleration is $a = eE/m$. The electron has a much smaller mass, so its acceleration is larger. The two forces are in opposite directions.",
+      "trick": "Electric force depends on charge, not mass. Acceleration is $qE/m$, so for equal charges the lighter particle speeds up faster."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-043",
+      "q": "An electric dipole of moment $p$ is kept in a uniform electric field $E$ with $\\vec p$ perpendicular to $\\vec E$. Its potential energy is (take $U = -\\vec p\\cdot\\vec E$)",
+      "options": [
+        "$-pE$",
+        "$+pE$",
+        "$-pE/2$",
+        "zero"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$U = -pE\\cos\\theta$. Here $\\theta = 90^\\circ$ and $\\cos 90^\\circ = 0$. So $U = 0$. The torque has its maximum value $pE$ in this position.",
+      "trick": "Energy goes with $\\cos\\theta$ and torque goes with $\\sin\\theta$. When one is zero, the other has its greatest size."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-044",
+      "q": "Charges of $+5\\,\\mu$C and $-3\\,\\mu$C are inside a closed surface. A charge of $+4\\,\\mu$C is outside it. The net electric flux through the surface is",
+      "options": [
+        "$\\dfrac{2\\times10^{-6}}{\\varepsilon_0}$",
+        "$\\dfrac{6\\times10^{-6}}{\\varepsilon_0}$",
+        "$\\dfrac{8\\times10^{-6}}{\\varepsilon_0}$",
+        "$\\dfrac{12\\times10^{-6}}{\\varepsilon_0}$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "By Gauss's law, only the charge inside counts. $q_{in} = 5 - 3 = 2\\,\\mu$C. So $\\phi = q_{in}/\\varepsilon_0 = 2\\times10^{-6}/\\varepsilon_0$.",
+      "trick": "For net flux, add only the inside charges with their signs. Ignore every charge outside."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-045",
+      "q": "A charge $Q$ is spread uniformly over a thin circular ring of radius $R$. The electric field at the centre of the ring is",
+      "options": [
+        "$\\dfrac{kQ}{R^2}$",
+        "zero",
+        "$\\dfrac{kQ}{2R^2}$",
+        "$\\dfrac{kQ}{2\\pi R^2}$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Take any small part of the ring. The part exactly opposite to it gives an equal field at the centre in the opposite direction. All such pairs cancel, so the net field is zero.",
+      "trick": "If equal charges sit in opposite pairs at equal distances from a point, the field at that point is zero."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-046",
+      "q": "A charged particle enters a uniform electric field with its velocity perpendicular to the field. Neglecting gravity, its path inside the field is",
+      "options": [
+        "a circle",
+        "a straight line",
+        "a helix",
+        "a parabola"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The force $qE$ is constant in size and direction. The velocity perpendicular to the field stays constant, while the particle accelerates along the field line direction. So the displacement along the field is proportional to the square of the displacement across it. This is a parabola, like a ball thrown horizontally.",
+      "trick": "Constant force at right angles to the starting velocity gives a parabola, just like a projectile."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-047",
+      "q": "A uniform electric field of $2\\times10^3$ N/C makes an angle of $30^\\circ$ with the plane of a flat sheet of area $0.05$ m$^2$. The electric flux through the sheet is",
+      "options": [
+        "$50$ N m$^2$/C",
+        "$50\\sqrt3$ N m$^2$/C",
+        "$100$ N m$^2$/C",
+        "$25$ N m$^2$/C"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$\\phi = EA\\cos\\theta$, where $\\theta$ is the angle between the field and the normal to the sheet. The field makes $30^\\circ$ with the plane, so $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$. $\\phi = 2\\times10^3\\times0.05\\times\\cos60^\\circ = 50$ N m$^2$/C.",
+      "trick": "The angle in $EA\\cos\\theta$ is measured from the normal. If the angle with the plane is given, use $\\sin$ of that angle."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-048",
+      "q": "A point charge $q$ is placed exactly at one corner of a cube. The total electric flux through the cube due to this charge is",
+      "options": [
+        "$\\dfrac{q}{\\varepsilon_0}$",
+        "$\\dfrac{q}{6\\varepsilon_0}$",
+        "$\\dfrac{q}{8\\varepsilon_0}$",
+        "$\\dfrac{q}{4\\varepsilon_0}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Eight equal cubes placed around the corner enclose the charge completely. The total flux through all of them is $q/\\varepsilon_0$. By symmetry, each cube gets one eighth. So the flux through the given cube is $q/8\\varepsilon_0$.",
+      "trick": "Count how many equal cubes are needed to surround the charge: face centre 2, edge 4, corner 8. Divide $q/\\varepsilon_0$ by that number."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-049",
+      "q": "A hemispherical surface of radius $R$ is placed in a uniform electric field $E$ that is parallel to the axis of the hemisphere. There is no charge inside. The magnitude of the electric flux through its curved surface is",
+      "options": [
+        "$\\pi R^2E$",
+        "$2\\pi R^2E$",
+        "$4\\pi R^2E$",
+        "zero"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Close the hemisphere with its flat circular face. No charge is enclosed, so the net flux is zero. The flux through the flat face has magnitude $E\\times\\pi R^2$. The curved surface must have an equal flux of opposite sign, so its magnitude is $\\pi R^2E$.",
+      "trick": "In a uniform field, the flux through a curved surface equals $E$ times the flat area that it covers, seen along the field."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-050",
+      "q": "Two identical metal spheres A and B carry equal charges $+q$ each and repel with a force $F$. A third identical uncharged sphere C is touched to A, then touched to B, and then removed. The force between A and B is now",
+      "options": [
+        "$\\dfrac{F}{4}$",
+        "$\\dfrac{F}{2}$",
+        "$\\dfrac{3F}{4}$",
+        "$\\dfrac{3F}{8}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "After C touches A, each has $q/2$. Then C with $q/2$ touches B with $q$. Each gets $\\dfrac{q/2 + q}{2} = \\dfrac{3q}{4}$. The distance is the same, so the new force is $\\dfrac12\\times\\dfrac34\\,F = \\dfrac{3F}{8}$.",
+      "trick": "When identical spheres touch, each takes the average of the two charges. Do the contacts one by one, in order."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-051",
+      "q": "A small ball of mass 2 g hangs from a light insulating thread in a uniform horizontal electric field of $10^4$ N/C. In equilibrium the thread makes $45^\\circ$ with the vertical. The charge on the ball is (take $g = 10$ m s$^{-2}$)",
+      "options": [
+        "$1\\times10^{-6}$ C",
+        "$2\\times10^{-6}$ C",
+        "$\\sqrt2\\times10^{-6}$ C",
+        "$2\\sqrt2\\times10^{-6}$ C"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Let the tension be $T$. Then $T\\sin\\theta = qE$ and $T\\cos\\theta = mg$. Dividing, $\\tan\\theta = \\dfrac{qE}{mg}$. So $q = \\dfrac{mg\\tan45^\\circ}{E} = \\dfrac{2\\times10^{-3}\\times10\\times1}{10^4} = 2\\times10^{-6}$ C.",
+      "trick": "For a charged ball on a thread, $\\tan\\theta$ = horizontal electric force divided by weight."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-052",
+      "q": "Two large parallel plane sheets carry uniform surface charge densities $+2\\sigma$ and $-\\sigma$. The magnitude of the electric field at a point between them is",
+      "options": [
+        "$\\dfrac{\\sigma}{2\\varepsilon_0}$",
+        "$\\dfrac{\\sigma}{\\varepsilon_0}$",
+        "$\\dfrac{3\\sigma}{2\\varepsilon_0}$",
+        "$\\dfrac{3\\sigma}{\\varepsilon_0}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "One sheet gives a field of $\\dfrac{\\text{surface density}}{2\\varepsilon_0}$. Between the sheets, the field of the positive sheet points away from it and the field of the negative sheet points towards it. Both are in the same direction, so they add. $E = \\dfrac{2\\sigma}{2\\varepsilon_0} + \\dfrac{\\sigma}{2\\varepsilon_0} = \\dfrac{3\\sigma}{2\\varepsilon_0}$.",
+      "trick": "Between two sheets of opposite sign the fields add. Between two sheets of the same sign the fields subtract."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-053",
+      "q": "A conducting sphere of radius $R$ has a uniform surface charge density $\\sigma$. The electric field at a distance $2R$ from its centre is",
+      "options": [
+        "$\\dfrac{\\sigma}{4\\varepsilon_0}$",
+        "$\\dfrac{\\sigma}{\\varepsilon_0}$",
+        "$\\dfrac{\\sigma}{2\\varepsilon_0}$",
+        "$\\dfrac{\\sigma}{8\\varepsilon_0}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The total charge is $Q = 4\\pi R^2\\sigma$. Outside the sphere, $E = \\dfrac{Q}{4\\pi\\varepsilon_0r^2} = \\dfrac{\\sigma R^2}{\\varepsilon_0r^2}$. At $r = 2R$, $E = \\dfrac{\\sigma}{4\\varepsilon_0}$.",
+      "trick": "The field at the surface of a charged conducting sphere is $\\sigma/\\varepsilon_0$. Outside, multiply it by $(R/r)^2$."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-054",
+      "q": "Three point charges are fixed in the X-Y plane: $-2q$ at the origin, $+q$ at $(a, 0)$ and $+q$ at $(0, a)$. The magnitude of the electric dipole moment of this system is",
+      "options": [
+        "$2qa$",
+        "$qa$",
+        "$2\\sqrt2\\,qa$",
+        "$\\sqrt2\\,qa$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Split $-2q$ into two charges of $-q$. This gives two dipoles, each of moment $qa$. One is along the X axis and the other is along the Y axis. They are perpendicular, so the net moment is $\\sqrt{(qa)^2 + (qa)^2} = \\sqrt2\\,qa$.",
+      "trick": "If the total charge is zero, split the charges into pairs of $+q$ and $-q$. Then add the dipole moments as vectors."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-055",
+      "q": "A charged oil drop stays at rest in a uniform vertical electric field. The direction of the field is now suddenly reversed, with the same magnitude. Neglecting air resistance and buoyancy, the acceleration of the drop just after this is",
+      "options": [
+        "$g$ downward",
+        "$2g$ downward",
+        "$2g$ upward",
+        "zero"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "At rest, the electric force balances the weight, so $qE = mg$ and it acts upward. When the field is reversed, the electric force acts downward. The net force is $mg + qE = 2mg$ downward, so the acceleration is $2g$ downward.",
+      "trick": "A balanced drop has $qE = mg$. Reversing the field makes the two forces act together instead of cancelling."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-056",
+      "q": "A proton and an alpha particle are released from rest in the same uniform electric field. The ratio of their kinetic energies after equal times is (mass of alpha = 4 $\\times$ mass of proton, charge of alpha = 2 $\\times$ charge of proton)",
+      "options": [
+        "$1:2$",
+        "$1:4$",
+        "$1:1$",
+        "$2:1$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Momentum after time $t$ is $P = qEt$. So kinetic energy is $\\dfrac{P^2}{2m} = \\dfrac{q^2E^2t^2}{2m}$, which is proportional to $\\dfrac{q^2}{m}$. For the proton this is $\\dfrac{1^2}{1} = 1$ and for the alpha particle it is $\\dfrac{2^2}{4} = 1$. The ratio is $1:1$.",
+      "trick": "From rest in the same field: for equal distance, kinetic energy depends on $q$. For equal time, it depends on $q^2/m$."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-057",
+      "q": "Two equal point charges $+q$ are fixed at a distance $d$ apart. A third charge $Q$ is placed at the midpoint of the line joining them. The net force on each of the three charges is zero if $Q$ is equal to",
+      "options": [
+        "$-\\dfrac q4$",
+        "$+\\dfrac q4$",
+        "$-\\dfrac q2$",
+        "$-q$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "The forces on $Q$ cancel by symmetry for any value of $Q$. For one of the $+q$ charges, the net force must be zero: $\\dfrac{kq^2}{d^2} + \\dfrac{kqQ}{(d/2)^2} = 0$. This gives $q + 4Q = 0$, so $Q = -\\dfrac q4$.",
+      "trick": "To make like charges stay in balance, the middle charge must have the opposite sign. Write zero force on an outer charge, not on the middle one."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-058",
+      "q": "The electric field in a region is along the X axis and is given by $E = 500x$ N/C, with $x$ in metre. A cube of side 0.2 m has its edges parallel to the axes, with one face at $x = 0.2$ m and the opposite face at $x = 0.4$ m. The net electric flux through the cube is",
+      "options": [
+        "zero",
+        "$4$ N m$^2$/C",
+        "$8$ N m$^2$/C",
+        "$12$ N m$^2$/C"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Only the two faces perpendicular to the X axis have flux. The area of each is $0.2\\times0.2 = 0.04$ m$^2$. At $x = 0.2$ m, $E = 100$ N/C and the inward flux is $4$. At $x = 0.4$ m, $E = 200$ N/C and the outward flux is $8$. Net flux $= 8 - 4 = 4$ N m$^2$/C.",
+      "trick": "Net flux through a cube = flux going out minus flux coming in. In a non-uniform field these two need not be equal."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-059",
+      "q": "Five equal point charges $+q$ are placed at five corners of a regular hexagon of side $a$. The sixth corner is empty. The electric field at the centre of the hexagon has magnitude",
+      "options": [
+        "$\\dfrac{5kq}{a^2}$",
+        "zero",
+        "$\\dfrac{kq}{a^2}$",
+        "$\\dfrac{\\sqrt3\\,kq}{a^2}$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "In a regular hexagon, the distance from the centre to each corner is $a$. Charges at opposite corners cancel each other at the centre. Four of the charges cancel in two pairs. Only the charge opposite the empty corner is left. Its field is $\\dfrac{kq}{a^2}$, directed towards the empty corner.",
+      "trick": "When one of the equal charges is missing from a symmetric set, the field at the centre has the same size as the field of that one missing charge."
+    },
+    {
+      "id": "phy-electric-charges-and-fields-060",
+      "q": "An electron moves in a circle of radius $r$ around a long straight wire with uniform positive linear charge density $\\lambda$. The circle is centred on the wire and its plane is perpendicular to the wire. The speed of the electron is $v$. If it moves in a similar circle of radius $2r$ around the same wire, its speed will be",
+      "options": [
+        "$\\dfrac{v}{2}$",
+        "$\\dfrac{v}{\\sqrt2}$",
+        "$\\sqrt2\\,v$",
+        "$v$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "The electric force gives the centripetal force: $\\dfrac{e\\lambda}{2\\pi\\varepsilon_0r} = \\dfrac{mv^2}{r}$. The radius $r$ cancels, so $v = \\sqrt{\\dfrac{e\\lambda}{2\\pi\\varepsilon_0m}}$. The speed does not depend on the radius, so it stays $v$.",
+      "trick": "The field of a long wire falls as $1/r$, and centripetal force also has $1/r$. So the orbit speed around a long wire is the same at every radius."
     }
   ]
 }

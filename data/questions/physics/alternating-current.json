@@ -560,6 +560,286 @@
       "difficulty": "medium",
       "explanation": "At resonance $Z=R$, so $P=V_{rms}^2/R=100^2/25=400$ W.",
       "trick": "At resonance $Z=R$, so power is simply $V_{rms}^2/R$ — skip finding $Z$ separately."
+    },
+    {
+      "id": "phy-alternating-current-041",
+      "q": "An ac voltage is given by $v = 282.8\\sin(628t)$, where $v$ is in volt and $t$ in second. Its rms value and frequency are nearly",
+      "options": [
+        "200 V, 50 Hz",
+        "282.8 V, 100 Hz",
+        "200 V, 100 Hz",
+        "400 V, 100 Hz"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "$v_{rms}=\\dfrac{282.8}{\\sqrt2}=200$ V. Also $2\\pi f=628$, so $f=\\dfrac{628}{6.28}=100$ Hz.",
+      "trick": "In $v_0\\sin\\omega t$: divide $v_0$ by $\\sqrt2$ for rms and $\\omega$ by $2\\pi$ for frequency."
+    },
+    {
+      "id": "phy-alternating-current-042",
+      "q": "A bulb is rated 60 W, 240 V (rms). The resistance of its glowing filament is",
+      "options": [
+        "$960\\,\\Omega$",
+        "$4\\,\\Omega$",
+        "$240\\,\\Omega$",
+        "$480\\,\\Omega$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$P=\\dfrac{V_{rms}^2}{R}$, so $R=\\dfrac{V_{rms}^2}{P}=\\dfrac{240\\times240}{60}=960\\,\\Omega$.",
+      "trick": "Bulb ratings use rms voltage, so $R=V^2/P$ works directly."
+    },
+    {
+      "id": "phy-alternating-current-043",
+      "q": "A pure inductor is connected to an ac source. The rms voltage is kept the same and the frequency is doubled. The rms current becomes",
+      "options": [
+        "double",
+        "one fourth",
+        "unchanged",
+        "half"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$I=\\dfrac{V}{X_L}=\\dfrac{V}{2\\pi fL}$. The current is inversely proportional to $f$. When $f$ is doubled, $I$ becomes half.",
+      "trick": "For a pure inductor at fixed voltage, $I\\propto 1/f$. For a pure capacitor, $I\\propto f$."
+    },
+    {
+      "id": "phy-alternating-current-044",
+      "q": "A series LCR circuit is driven at a frequency lower than its resonant frequency. The circuit is",
+      "options": [
+        "inductive, and current lags behind the voltage",
+        "capacitive, and current leads the voltage",
+        "resistive, and current is in phase with the voltage",
+        "capacitive, and current lags behind the voltage"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "At low frequency $X_C=\\dfrac{1}{\\omega C}$ is large and $X_L=\\omega L$ is small. So $X_C>X_L$ below resonance. The circuit is capacitive and the current leads the voltage.",
+      "trick": "In a series LCR circuit: below resonance capacitive, above resonance inductive."
+    },
+    {
+      "id": "phy-alternating-current-045",
+      "q": "An alternating current has an rms value of 5 A. The steady direct current that produces the same heat in the same resistor in the same time is",
+      "options": [
+        "5 A",
+        "7.07 A",
+        "3.54 A",
+        "10 A"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "The average heating rate of ac is $I_{rms}^2R$ and that of dc is $I^2R$. They are equal when $I=I_{rms}=5$ A.",
+      "trick": "The rms value of ac is the dc value that gives equal heating."
+    },
+    {
+      "id": "phy-alternating-current-046",
+      "q": "LC oscillations are compared with the oscillations of a block attached to a spring. If charge corresponds to displacement, then the inductance $L$ corresponds to the",
+      "options": [
+        "spring constant",
+        "mass of the block",
+        "velocity of the block",
+        "amplitude of oscillation"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Magnetic energy $\\dfrac12Li^2$ is like kinetic energy $\\dfrac12mv^2$. Current $i$ corresponds to velocity $v$, so $L$ corresponds to mass $m$.",
+      "trick": "$L\\to m$, $\\dfrac1C\\to k$, $q\\to x$, $i\\to v$."
+    },
+    {
+      "id": "phy-alternating-current-047",
+      "q": "In a series LCR circuit, the rms voltages across R, L and C are 120 V, 140 V and 50 V respectively. The rms voltage of the source is",
+      "options": [
+        "310 V",
+        "210 V",
+        "190 V",
+        "150 V"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$V=\\sqrt{V_R^2+(V_L-V_C)^2}=\\sqrt{120^2+90^2}=\\sqrt{22500}=150$ V.",
+      "trick": "First subtract $V_L$ and $V_C$. Then combine with $V_R$ by Pythagoras."
+    },
+    {
+      "id": "phy-alternating-current-048",
+      "q": "In an ac circuit, $v=200\\sin(100t)$ volt and $i=4\\sin\\left(100t-\\dfrac{\\pi}{3}\\right)$ ampere. The average power dissipated is",
+      "options": [
+        "400 W",
+        "800 W",
+        "200 W",
+        "346 W"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$P=\\dfrac{v_0i_0}{2}\\cos\\phi=\\dfrac{200\\times4}{2}\\cos60^\\circ=400\\times0.5=200$ W.",
+      "trick": "With peak values, use $P=\\dfrac{v_0i_0}{2}\\cos\\phi$. Do not forget the 2."
+    },
+    {
+      "id": "phy-alternating-current-049",
+      "q": "An alternating current of frequency 50 Hz is $i=i_0\\sin\\omega t$. Starting from zero, the minimum time it takes to reach half of its peak value is",
+      "options": [
+        "$\\dfrac{1}{600}$ s",
+        "$\\dfrac{1}{400}$ s",
+        "$\\dfrac{1}{300}$ s",
+        "$\\dfrac{1}{200}$ s"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$\\sin\\omega t=\\dfrac12$ gives $\\omega t=\\dfrac{\\pi}{6}$. So $t=\\dfrac{\\pi/6}{2\\pi\\times50}=\\dfrac{1}{600}$ s, which is $\\dfrac{T}{12}$.",
+      "trick": "From zero: half of peak at $T/12$, rms value at $T/8$, peak at $T/4$."
+    },
+    {
+      "id": "phy-alternating-current-050",
+      "q": "A series circuit has $R=40\\,\\Omega$, $L=0.1$ H and $C=100\\,\\mu$F. It is connected to a source $v=200\\sqrt2\\sin(500t)$ volt. The rms current in the circuit is",
+      "options": [
+        "5 A",
+        "4 A",
+        "5.66 A",
+        "1.8 A"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$X_L=500\\times0.1=50\\,\\Omega$ and $X_C=\\dfrac{1}{500\\times10^{-4}}=20\\,\\Omega$. $Z=\\sqrt{40^2+30^2}=50\\,\\Omega$. $V_{rms}=200$ V, so $I_{rms}=\\dfrac{200}{50}=4$ A.",
+      "trick": "Read $\\omega$ from the source equation. Then find $X_L$, $X_C$, $Z$ and $I$ in that order."
+    },
+    {
+      "id": "phy-alternating-current-051",
+      "q": "A series LCR circuit with $R=5\\,\\Omega$ is at resonance with a 10 V (rms) source. The inductive reactance at this frequency is $200\\,\\Omega$. The rms voltage across the inductor is",
+      "options": [
+        "10 V",
+        "200 V",
+        "2000 V",
+        "400 V"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "At resonance $Z=R$, so $I=\\dfrac{10}{5}=2$ A. Then $V_L=IX_L=2\\times200=400$ V.",
+      "trick": "At series resonance $V_L=V_C=QV$, where $Q=X_L/R$."
+    },
+    {
+      "id": "phy-alternating-current-052",
+      "q": "A transformer has 100 turns in the primary and 400 turns in the secondary. The primary takes 5 A at 200 V. If the efficiency is 80%, the secondary voltage and current are",
+      "options": [
+        "800 V, 1.25 A",
+        "50 V, 16 A",
+        "800 V, 1 A",
+        "50 V, 20 A"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$V_s=200\\times\\dfrac{400}{100}=800$ V. Input power $=200\\times5=1000$ W. Output power $=0.8\\times1000=800$ W. So $I_s=\\dfrac{800}{800}=1$ A.",
+      "trick": "Get voltage from the turns ratio. Get current from output power, which is efficiency times input power."
+    },
+    {
+      "id": "phy-alternating-current-053",
+      "q": "A power of 400 kW is sent at 20000 V through a line of total resistance $10\\,\\Omega$. Take the power factor as 1. The power lost as heat in the line is",
+      "options": [
+        "0.2 kW",
+        "4 kW",
+        "8 kW",
+        "40 kW"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Line current $I=\\dfrac{P}{V}=\\dfrac{400000}{20000}=20$ A. Loss $=I^2R=20^2\\times10=4000$ W $=4$ kW.",
+      "trick": "Line loss is $(P/V)^2R$. Find the line current first, then use $I^2R$."
+    },
+    {
+      "id": "phy-alternating-current-054",
+      "q": "The current in a circuit is $i=6\\sin\\omega t+8\\cos\\omega t$ ampere. Its rms value is",
+      "options": [
+        "$5\\sqrt2$ A",
+        "$7\\sqrt2$ A",
+        "$10$ A",
+        "$\\sqrt2$ A"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The sine and cosine terms differ in phase by $90^\\circ$. Peak value $=\\sqrt{6^2+8^2}=10$ A. So $i_{rms}=\\dfrac{10}{\\sqrt2}=5\\sqrt2$ A.",
+      "trick": "For $a\\sin\\omega t+b\\cos\\omega t$, the peak is $\\sqrt{a^2+b^2}$. Divide by $\\sqrt2$ for rms."
+    },
+    {
+      "id": "phy-alternating-current-055",
+      "q": "A $5\\,\\mu$F capacitor is charged to 10 V and then connected across an ideal 2 mH inductor. The maximum current in the circuit is",
+      "options": [
+        "5 A",
+        "0.05 A",
+        "0.5 A",
+        "0.25 A"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "All the electric energy becomes magnetic energy, so $\\dfrac12CV^2=\\dfrac12LI_0^2$. $I_0=V\\sqrt{\\dfrac{C}{L}}=10\\sqrt{\\dfrac{5\\times10^{-6}}{2\\times10^{-3}}}=10\\times0.05=0.5$ A.",
+      "trick": "In an ideal LC circuit, $\\dfrac12CV_0^2=\\dfrac12LI_0^2$."
+    },
+    {
+      "id": "phy-alternating-current-056",
+      "q": "A $20\\,\\mu$F capacitor is connected to a source $v=100\\sqrt2\\sin(200t)$ volt. An ac ammeter in the circuit reads",
+      "options": [
+        "0.57 A",
+        "0.2 A",
+        "4 A",
+        "0.4 A"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$X_C=\\dfrac{1}{\\omega C}=\\dfrac{1}{200\\times20\\times10^{-6}}=250\\,\\Omega$. $V_{rms}=100$ V. The ammeter reads the rms current $\\dfrac{100}{250}=0.4$ A.",
+      "trick": "AC meters read rms values. For a pure capacitor, $I_{rms}=V_{rms}\\,\\omega C$."
+    },
+    {
+      "id": "phy-alternating-current-057",
+      "q": "A coil draws 5 A from a 100 V dc supply. The same coil draws 4 A from a 100 V (rms) ac supply. The inductive reactance of the coil for this ac supply is",
+      "options": [
+        "$5\\,\\Omega$",
+        "$15\\,\\Omega$",
+        "$20\\,\\Omega$",
+        "$25\\,\\Omega$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "With dc only the resistance acts: $R=\\dfrac{100}{5}=20\\,\\Omega$. With ac: $Z=\\dfrac{100}{4}=25\\,\\Omega$. So $X_L=\\sqrt{Z^2-R^2}=\\sqrt{625-400}=15\\,\\Omega$.",
+      "trick": "Steady dc gives $R$ of a coil. AC gives $Z$. Then $X_L=\\sqrt{Z^2-R^2}$."
+    },
+    {
+      "id": "phy-alternating-current-058",
+      "q": "A series LCR circuit with $R=100\\,\\Omega$ is connected to a 200 V (rms) ac source. When only the capacitor is removed and the gap is joined by a wire, the current lags the voltage by $60^\\circ$. When only the inductor is removed in the same way, the current leads the voltage by $60^\\circ$. The power dissipated in the full LCR circuit is",
+      "options": [
+        "100 W",
+        "200 W",
+        "800 W",
+        "400 W"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "Without C: $X_L=R\\tan60^\\circ$. Without L: $X_C=R\\tan60^\\circ$. So $X_L=X_C$ and the full circuit is at resonance with $Z=R$. $P=\\dfrac{V^2}{R}=\\dfrac{200^2}{100}=400$ W.",
+      "trick": "If the LR and CR parts give equal phase angles, then $X_L=X_C$ and the LCR circuit is at resonance."
+    },
+    {
+      "id": "phy-alternating-current-059",
+      "q": "In a series LR circuit, the inductive reactance is equal to the resistance. The frequency is now made three times, with the source voltage kept the same. The ratio of the new current to the old current is",
+      "options": [
+        "$\\dfrac{1}{\\sqrt5}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{\\sqrt3}$",
+        "$\\dfrac{1}{\\sqrt{10}}$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "Old: $X_L=R$, so $Z_1=\\sqrt2R$. New: $X_L=3R$, so $Z_2=\\sqrt{R^2+9R^2}=\\sqrt{10}R$. Ratio $\\dfrac{I_2}{I_1}=\\dfrac{Z_1}{Z_2}=\\sqrt{\\dfrac{2}{10}}=\\dfrac{1}{\\sqrt5}$.",
+      "trick": "Frequency changes only the reactance, not $R$. Find $Z$ again before comparing currents."
+    },
+    {
+      "id": "phy-alternating-current-060",
+      "q": "A lamp rated 60 W, 120 V is to glow normally on a 200 V (rms) ac supply. A pure inductor is connected in series with the lamp. The reactance of the inductor must be",
+      "options": [
+        "$160\\,\\Omega$",
+        "$240\\,\\Omega$",
+        "$320\\,\\Omega$",
+        "$400\\,\\Omega$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "Lamp current $I=\\dfrac{60}{120}=0.5$ A. Voltage across the inductor $V_L=\\sqrt{200^2-120^2}=160$ V. So $X_L=\\dfrac{160}{0.5}=320\\,\\Omega$.",
+      "trick": "The voltages of a resistor and a pure inductor in series add as $V^2=V_R^2+V_L^2$, not directly."
     }
   ]
 }

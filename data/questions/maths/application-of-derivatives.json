@@ -560,6 +560,286 @@
       "difficulty": "easy",
       "explanation": "$C=2\\pi r\\Rightarrow\\dfrac{dC}{dt}=2\\pi\\dfrac{dr}{dt}=2\\pi(0.7)=1.4\\pi\\,\\text{cm/s}$.",
       "trick": "$dC/dt=2\\pi\\,dr/dt$ — direct proportionality, radius value not even needed."
+    },
+    {
+      "id": "mat-application-of-derivatives-041",
+      "q": "The rate of change of the volume of a sphere with respect to its surface area, when the radius is $6\\,\\text{cm}$, is",
+      "options": [
+        "$6\\,\\text{cm}^3/\\text{cm}^2$",
+        "$3\\,\\text{cm}^3/\\text{cm}^2$",
+        "$12\\,\\text{cm}^3/\\text{cm}^2$",
+        "$\\dfrac13\\,\\text{cm}^3/\\text{cm}^2$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$\\dfrac{dV}{dr}=4\\pi r^2$ and $\\dfrac{dS}{dr}=8\\pi r$. So $\\dfrac{dV}{dS}=\\dfrac{4\\pi r^2}{8\\pi r}=\\dfrac r2=\\dfrac62=3$.",
+      "trick": "For a sphere, $\\dfrac{dV}{dS}=\\dfrac r2$. Just halve the radius."
+    },
+    {
+      "id": "mat-application-of-derivatives-042",
+      "q": "Which of these functions is strictly increasing on the whole of $\\mathbb{R}$?",
+      "options": [
+        "$x^2+1$",
+        "$x^3-x$",
+        "$\\cos x$",
+        "$x^3+x$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "For $x^3+x$, the derivative is $3x^2+1$, which is positive for every real $x$. The derivatives $2x$, $3x^2-1$ and $-\\sin x$ of the other functions are negative at some points.",
+      "trick": "If $f'(x)>0$ for every real $x$, then $f$ is strictly increasing on $\\mathbb{R}$."
+    },
+    {
+      "id": "mat-application-of-derivatives-043",
+      "q": "The total cost (in rupees) of making $x$ units of an item is $C(x)=2x^2+15x+400$. The marginal cost when $x=10$ is",
+      "options": [
+        "₹55",
+        "₹750",
+        "₹75",
+        "₹40"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Marginal cost is $C'(x)=4x+15$. At $x=10$, $C'(10)=40+15=55$. The value 750 is the total cost, not the marginal cost.",
+      "trick": "Marginal means derivative. Differentiate first, then put the value of $x$."
+    },
+    {
+      "id": "mat-application-of-derivatives-044",
+      "q": "The maximum value of $5-3\\cos x$, where $x\\in\\mathbb{R}$, is",
+      "options": [
+        "$2$",
+        "$5$",
+        "$8$",
+        "$3$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "The value of $\\cos x$ lies between $-1$ and $1$. The expression is greatest when $\\cos x=-1$. So the maximum value is $5-3(-1)=8$.",
+      "trick": "The maximum of $a+b\\cos x$ is $a+|b|$ and the minimum is $a-|b|$."
+    },
+    {
+      "id": "mat-application-of-derivatives-045",
+      "q": "For the function $f(x)=|x-4|+3$, $x\\in\\mathbb{R}$, which statement is correct?",
+      "options": [
+        "The minimum value is $3$ at $x=4$, and $f'(4)=0$",
+        "The maximum value is $3$ at $x=4$, and $f'(4)$ does not exist",
+        "The minimum value is $4$ at $x=3$, and $f'(3)=0$",
+        "The minimum value is $3$ at $x=4$, and $f'(4)$ does not exist"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "Since $|x-4|\\ge0$, we get $f(x)\\ge3$, and $f(4)=3$. So the minimum value is $3$ at $x=4$. The graph has a sharp corner there. The left derivative is $-1$ and the right derivative is $1$, so $f'(4)$ does not exist.",
+      "trick": "A function can have a minimum or maximum at a sharp corner, where the derivative does not exist."
+    },
+    {
+      "id": "mat-application-of-derivatives-046",
+      "q": "Each side of an equilateral triangle increases at $2\\,\\text{cm/s}$. The rate at which its area increases when the side is $10\\,\\text{cm}$ is",
+      "options": [
+        "$5\\sqrt3\\,\\text{cm}^2/\\text{s}$",
+        "$10\\sqrt3\\,\\text{cm}^2/\\text{s}$",
+        "$20\\sqrt3\\,\\text{cm}^2/\\text{s}$",
+        "$25\\sqrt3\\,\\text{cm}^2/\\text{s}$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$A=\\dfrac{\\sqrt3}{4}a^2$, so $\\dfrac{dA}{dt}=\\dfrac{\\sqrt3}{2}a\\,\\dfrac{da}{dt}=\\dfrac{\\sqrt3}{2}(10)(2)=10\\sqrt3$.",
+      "trick": "For an equilateral triangle, $\\dfrac{dA}{dt}=\\dfrac{\\sqrt3}{2}\\,a\\,\\dfrac{da}{dt}$."
+    },
+    {
+      "id": "mat-application-of-derivatives-047",
+      "q": "The volume of a sphere increases at $12\\,\\text{cm}^3/\\text{s}$. The rate at which its surface area increases when the radius is $4\\,\\text{cm}$ is",
+      "options": [
+        "$3\\,\\text{cm}^2/\\text{s}$",
+        "$12\\,\\text{cm}^2/\\text{s}$",
+        "$6\\,\\text{cm}^2/\\text{s}$",
+        "$24\\,\\text{cm}^2/\\text{s}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$ and $\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}$. Dividing, $\\dfrac{dS}{dt}=\\dfrac2r\\cdot\\dfrac{dV}{dt}=\\dfrac24\\times12=6$.",
+      "trick": "For a sphere, $\\dfrac{dS}{dt}=\\dfrac2r\\cdot\\dfrac{dV}{dt}$. There is no need to find $\\dfrac{dr}{dt}$."
+    },
+    {
+      "id": "mat-application-of-derivatives-048",
+      "q": "A boy $1.6\\,\\text{m}$ tall walks away from a lamp post $4.8\\,\\text{m}$ high at $1.5\\,\\text{m/s}$. The rate at which the length of his shadow increases is",
+      "options": [
+        "$0.75\\,\\text{m/s}$",
+        "$0.5\\,\\text{m/s}$",
+        "$2.25\\,\\text{m/s}$",
+        "$3\\,\\text{m/s}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Let $x$ be his distance from the post and $s$ the length of the shadow. By similar triangles, $\\dfrac{4.8}{x+s}=\\dfrac{1.6}{s}$. So $3s=x+s$, which gives $s=\\dfrac x2$. Then $\\dfrac{ds}{dt}=\\dfrac12(1.5)=0.75$.",
+      "trick": "Shadow rate $=\\dfrac{h}{H-h}\\times$ walking speed, where $h$ is the height of the person and $H$ is the height of the lamp."
+    },
+    {
+      "id": "mat-application-of-derivatives-049",
+      "q": "The least value of $a$ for which $f(x)=x^2+ax+5$ is strictly increasing on $[2,5]$ is",
+      "options": [
+        "$-10$",
+        "$-2$",
+        "$-4$",
+        "$4$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "We need $f'(x)=2x+a\\ge0$ on $[2,5]$. The smallest value of $2x+a$ is at $x=2$. So $4+a\\ge0$, which gives $a\\ge-4$. The least value is $-4$.",
+      "trick": "$x^2+ax+b$ increases to the right of $x=-\\dfrac a2$. Put this point at the left end of the interval."
+    },
+    {
+      "id": "mat-application-of-derivatives-050",
+      "q": "The minimum value of $x^x$, for $x>0$, is",
+      "options": [
+        "$e^{1/e}$",
+        "$\\dfrac1e$",
+        "$1$",
+        "$e^{-1/e}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Let $y=x^x$. Then $\\log y=x\\log x$ and $\\dfrac{dy}{dx}=x^x(1+\\log x)$. This is zero at $x=\\dfrac1e$, and it changes from negative to positive there. So the minimum value is $\\left(\\dfrac1e\\right)^{1/e}=e^{-1/e}$.",
+      "trick": "$x^x$ is least at $x=\\dfrac1e$. Do not mix up the point $\\dfrac1e$ with the value $e^{-1/e}$."
+    },
+    {
+      "id": "mat-application-of-derivatives-051",
+      "q": "A particle moves along the curve $y^2=8x$. The point at which its $x$ and $y$ coordinates increase at the same non-zero rate is",
+      "options": [
+        "$(2,-4)$",
+        "$(2,4)$",
+        "$(4,2)$",
+        "$(8,8)$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Differentiate with respect to $t$: $2y\\dfrac{dy}{dt}=8\\dfrac{dx}{dt}$. The rates are equal, so $2y=8$ and $y=4$. Then $x=\\dfrac{16}{8}=2$. The point is $(2,4)$.",
+      "trick": "If the $x$ and $y$ coordinates change at the same non-zero rate, then $\\dfrac{dy}{dx}=1$ at that point."
+    },
+    {
+      "id": "mat-application-of-derivatives-052",
+      "q": "A particle moves so that $s=t^3-6t^2+9t+4$, where $s$ is in metres and $t$ is in seconds. Its velocity when the acceleration is zero is",
+      "options": [
+        "$-3\\,\\text{m/s}$",
+        "$0\\,\\text{m/s}$",
+        "$6\\,\\text{m/s}$",
+        "$9\\,\\text{m/s}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$v=3t^2-12t+9$ and $a=6t-12$. $a=0$ gives $t=2$. Then $v=3(4)-12(2)+9=-3$.",
+      "trick": "Differentiate $s$ once for velocity and twice for acceleration. Find $t$ from the given condition first."
+    },
+    {
+      "id": "mat-application-of-derivatives-053",
+      "q": "Equal squares are cut from the corners of a square sheet of side $24\\,\\text{cm}$. The sides are then folded up to make an open box. The maximum volume of the box is",
+      "options": [
+        "$864\\,\\text{cm}^3$",
+        "$512\\,\\text{cm}^3$",
+        "$1296\\,\\text{cm}^3$",
+        "$1024\\,\\text{cm}^3$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Let $x$ be the side of each cut square. $V=x(24-2x)^2$, so $\\dfrac{dV}{dx}=(24-2x)(24-6x)$. Since $x<12$, we get $x=4$. Then $V=4\\times16^2=1024$.",
+      "trick": "For a square sheet of side $a$, the open box has the greatest volume when the cut is $\\dfrac a6$."
+    },
+    {
+      "id": "mat-application-of-derivatives-054",
+      "q": "The local maximum value of $f(x)=x^2e^{-x}$ is",
+      "options": [
+        "$\\dfrac1e$",
+        "$\\dfrac{4}{e^2}$",
+        "$0$",
+        "$4e^2$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$f'(x)=2xe^{-x}-x^2e^{-x}=x(2-x)e^{-x}$. It is zero at $x=0$ and $x=2$. At $x=2$ the sign changes from positive to negative, so there is a local maximum. $f(2)=4e^{-2}=\\dfrac{4}{e^2}$.",
+      "trick": "For $n>0$ and $x>0$, $x^ne^{-x}$ is greatest at $x=n$."
+    },
+    {
+      "id": "mat-application-of-derivatives-055",
+      "q": "The absolute maximum and absolute minimum values of $f(x)=2x^3-3x^2-12x+5$ on $[0,3]$ are, in that order,",
+      "options": [
+        "$5$ and $-15$",
+        "$12$ and $-15$",
+        "$5$ and $-4$",
+        "$-4$ and $-15$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$f'(x)=6(x-2)(x+1)$. Only $x=2$ lies in $[0,3]$. Now $f(0)=5$, $f(2)=-15$ and $f(3)=-4$. So the maximum is $5$ and the minimum is $-15$. The value 12 comes from $x=-1$, which is outside the interval.",
+      "trick": "On a closed interval, compare $f$ at both ends and at the critical points inside. Ignore critical points outside."
+    },
+    {
+      "id": "mat-application-of-derivatives-056",
+      "q": "Sand falls on the ground at $32\\pi\\,\\text{cm}^3/\\text{s}$ and forms a cone. The height of the cone is always equal to its base radius. The rate at which the height increases when it is $4\\,\\text{cm}$ is",
+      "options": [
+        "$6\\,\\text{cm/s}$",
+        "$8\\,\\text{cm/s}$",
+        "$2\\,\\text{cm/s}$",
+        "$\\dfrac12\\,\\text{cm/s}$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Since $r=h$, $V=\\dfrac13\\pi r^2h=\\dfrac13\\pi h^3$. So $\\dfrac{dV}{dt}=\\pi h^2\\dfrac{dh}{dt}$. Then $32\\pi=16\\pi\\dfrac{dh}{dt}$, which gives $\\dfrac{dh}{dt}=2$.",
+      "trick": "In cone problems, use the given relation to write $V$ in one variable before you differentiate."
+    },
+    {
+      "id": "mat-application-of-derivatives-057",
+      "q": "The maximum volume of a right circular cone with slant height $3\\,\\text{cm}$ is",
+      "options": [
+        "$\\sqrt3\\,\\pi\\,\\text{cm}^3$",
+        "$3\\sqrt3\\,\\pi\\,\\text{cm}^3$",
+        "$2\\sqrt3\\,\\pi\\,\\text{cm}^3$",
+        "$6\\sqrt3\\,\\pi\\,\\text{cm}^3$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "$r^2=9-h^2$, so $V=\\dfrac{\\pi}{3}(9h-h^3)$. $\\dfrac{dV}{dh}=\\dfrac{\\pi}{3}(9-3h^2)=0$ gives $h=\\sqrt3$. Then $r^2=6$ and $V=\\dfrac{\\pi}{3}(6)(\\sqrt3)=2\\sqrt3\\,\\pi$.",
+      "trick": "For a fixed slant height $l$, the cone has the greatest volume when $h=\\dfrac{l}{\\sqrt3}$."
+    },
+    {
+      "id": "mat-application-of-derivatives-058",
+      "q": "The set of all real values of $k$ for which $f(x)=x^3+kx^2+3x+1$ is strictly increasing on $\\mathbb{R}$ is",
+      "options": [
+        "$[-9,9]$",
+        "$[-3,3]$",
+        "$[0,3]$",
+        "$(-\\infty,-3]\\cup[3,\\infty)$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "$f'(x)=3x^2+2kx+3$ must be $\\ge0$ for all $x$. So its discriminant must be $\\le0$: $4k^2-36\\le0$, which gives $-3\\le k\\le3$. At $k=\\pm3$, $f'(x)=3(x\\pm1)^2$ is zero at only one point, so $f$ is still strictly increasing.",
+      "trick": "$x^3+bx^2+cx+d$ is strictly increasing on $\\mathbb{R}$ exactly when $b^2\\le3c$."
+    },
+    {
+      "id": "mat-application-of-derivatives-059",
+      "q": "The shortest distance from the point $(2,1)$ to the parabola $y^2=4x$ is",
+      "options": [
+        "$\\sqrt2$",
+        "$1$",
+        "$2$",
+        "$\\sqrt5$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "Take a point $\\left(\\dfrac{y^2}{4},y\\right)$ on the curve. Let $D=\\left(\\dfrac{y^2}{4}-2\\right)^2+(y-1)^2$. Then $\\dfrac{dD}{dy}=\\dfrac{y^3}{4}-2=0$ gives $y=2$ and $x=1$. The nearest point is $(1,2)$. The distance is $\\sqrt{(2-1)^2+(1-2)^2}=\\sqrt2$.",
+      "trick": "Minimise the square of the distance. It is least at the same point, and there is no square root to differentiate."
+    },
+    {
+      "id": "mat-application-of-derivatives-060",
+      "q": "The maximum value of $f(x)=2\\sin x+\\sin2x$ on $[0,\\pi]$ is",
+      "options": [
+        "$3$",
+        "$2$",
+        "$\\sqrt3$",
+        "$\\dfrac{3\\sqrt3}{2}$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "$f'(x)=2\\cos x+2\\cos2x=2(2\\cos x-1)(\\cos x+1)$. It is zero at $x=\\dfrac{\\pi}{3}$ and $x=\\pi$. $f\\left(\\dfrac{\\pi}{3}\\right)=\\sqrt3+\\dfrac{\\sqrt3}{2}=\\dfrac{3\\sqrt3}{2}$, while $f(0)=f(\\pi)=0$. So the maximum is $\\dfrac{3\\sqrt3}{2}$.",
+      "trick": "Do not add the separate maximum values of two terms. They may occur at different values of $x$."
     }
   ]
 }

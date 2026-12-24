@@ -842,6 +842,286 @@
       "difficulty": "easy",
       "explanation": "Since $R=\\rho l/A$, tripling $A$ alone reduces resistance to one-third: $R'=R/3$.",
       "trick": "$R\\propto1/A$ at fixed length: area up 3 times means resistance down to $R/3$."
+    },
+    {
+      "id": "phy-current-electricity-061",
+      "q": "A steady current flows through a metal wire whose cross-section is not uniform. Which quantity is the same at every point along the wire?",
+      "options": [
+        "Current density",
+        "Drift speed",
+        "Current",
+        "Electric field"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Charge does not collect anywhere in a steady flow, so the same current $I$ crosses every section. Current density $J = I/A$, drift speed $v_d = I/(neA)$ and field $E = \\rho J$ all change when the area $A$ changes.",
+      "trick": "Steady current: $I$ is the same everywhere, but $J$, $v_d$ and $E$ are larger where the wire is thinner."
+    },
+    {
+      "id": "phy-current-electricity-062",
+      "q": "The terminal voltage of a cell is 1.8 V when it supplies a current of 1 A, and 1.4 V when it supplies a current of 3 A. The emf and internal resistance of the cell are",
+      "options": [
+        "2.0 V, 0.2 $\\Omega$",
+        "1.8 V, 0.2 $\\Omega$",
+        "2.0 V, 0.4 $\\Omega$",
+        "2.2 V, 0.4 $\\Omega$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Use $V = E - Ir$. So $1.8 = E - r$ and $1.4 = E - 3r$. Subtracting, $2r = 0.4$, so $r = 0.2\\,\\Omega$. Then $E = 1.8 + 0.2 = 2.0$ V.",
+      "trick": "In a graph of $V$ against $I$ for a cell, the intercept on the $V$ axis is $E$ and the size of the slope is $r$."
+    },
+    {
+      "id": "phy-current-electricity-063",
+      "q": "Which relation is the correct vector form of Ohm's law? ($\\vec{J}$ = current density, $\\vec{E}$ = electric field, $\\sigma$ = conductivity, $\\rho$ = resistivity)",
+      "options": [
+        "$\\vec{J} = \\rho\\vec{E}$",
+        "$\\vec{E} = \\sigma\\vec{J}$",
+        "$\\vec{J} = \\sigma\\rho\\vec{E}$",
+        "$\\vec{J} = \\sigma\\vec{E}$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "From $V = IR$ with $V = El$ and $R = \\rho l/A$, we get $E = \\rho (I/A) = \\rho J$. Since $\\sigma = 1/\\rho$, $\\vec{J} = \\sigma\\vec{E}$.",
+      "trick": "$\\sigma$ goes with $E$ and $\\rho$ goes with $J$: $J = \\sigma E$, $E = \\rho J$."
+    },
+    {
+      "id": "phy-current-electricity-064",
+      "q": "A copper wire of length 2 m and cross-sectional area $1\\times10^{-6}$ m$^2$ carries a current of 2 A. The free electron density is $8\\times10^{28}$ m$^{-3}$ and $e = 1.6\\times10^{-19}$ C. The time taken by an electron to drift from one end of the wire to the other is",
+      "options": [
+        "$6.4\\times10^{3}$ s",
+        "$1.28\\times10^{4}$ s",
+        "$2.56\\times10^{4}$ s",
+        "$1.28\\times10^{2}$ s"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$t = \\dfrac{L}{v_d} = \\dfrac{neAL}{I} = \\dfrac{8\\times10^{28}\\times1.6\\times10^{-19}\\times10^{-6}\\times2}{2} = 1.28\\times10^{4}$ s.",
+      "trick": "Drift time $t = \\dfrac{neAL}{I}$, which is the total free charge in the wire divided by the current."
+    },
+    {
+      "id": "phy-current-electricity-065",
+      "q": "A carbon resistor has only three colour bands. The fourth band is absent. The tolerance of the resistor is",
+      "options": [
+        "$\\pm 5\\%$",
+        "$\\pm 10\\%$",
+        "$\\pm 0\\%$",
+        "$\\pm 20\\%$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The fourth band shows the tolerance. Gold means $\\pm 5\\%$ and silver means $\\pm 10\\%$. If there is no fourth band, the tolerance is $\\pm 20\\%$.",
+      "trick": "Tolerance: gold 5%, silver 10%, no band 20%."
+    },
+    {
+      "id": "phy-current-electricity-066",
+      "q": "Two resistors give an equivalent resistance of 10 $\\Omega$ in series and 2.4 $\\Omega$ in parallel. The two resistances are",
+      "options": [
+        "8 $\\Omega$ and 2 $\\Omega$",
+        "7 $\\Omega$ and 3 $\\Omega$",
+        "6 $\\Omega$ and 4 $\\Omega$",
+        "5 $\\Omega$ and 5 $\\Omega$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Sum $R_1 + R_2 = 10$. Also $\\dfrac{R_1R_2}{R_1+R_2} = 2.4$, so $R_1R_2 = 24$. Two numbers with sum 10 and product 24 are 6 and 4.",
+      "trick": "For two resistors, product of the resistances = (series value) $\\times$ (parallel value)."
+    },
+    {
+      "id": "phy-current-electricity-067",
+      "q": "Two cells of the same emf have internal resistances 5 $\\Omega$ and 2 $\\Omega$. They are connected in series, aiding each other, across an external resistance $R$. The terminal potential difference across the cell of internal resistance 5 $\\Omega$ is zero. The value of $R$ is",
+      "options": [
+        "7 $\\Omega$",
+        "3 $\\Omega$",
+        "2.5 $\\Omega$",
+        "10 $\\Omega$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Current $I = \\dfrac{2E}{R+5+2}$. For the 5 $\\Omega$ cell, $E - 5I = 0$, so $I = E/5$. Then $\\dfrac{2E}{R+7} = \\dfrac{E}{5}$, which gives $R + 7 = 10$ and $R = 3\\,\\Omega$.",
+      "trick": "For two equal emfs in series, the terminal voltage of cell 1 is zero when $R = r_1 - r_2$."
+    },
+    {
+      "id": "phy-current-electricity-068",
+      "q": "Three conductors draw currents of 2 A, 3 A and 6 A when they are connected one at a time across the same ideal battery. If all three are connected in series across this battery, the current drawn is",
+      "options": [
+        "1 A",
+        "11 A",
+        "2 A",
+        "0.5 A"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The resistances are $V/2$, $V/3$ and $V/6$. In series, $R = V\\left(\\dfrac12+\\dfrac13+\\dfrac16\\right) = V$. So $I = V/R = 1$ A.",
+      "trick": "Same ideal battery, conductors put in series: $\\dfrac1I = \\dfrac1{I_1}+\\dfrac1{I_2}+\\dfrac1{I_3}$."
+    },
+    {
+      "id": "phy-current-electricity-069",
+      "q": "In a Wheatstone network, $P = 4\\,\\Omega$, $Q = 4\\,\\Omega$, $R = 4\\,\\Omega$ and $S = 6\\,\\Omega$, with balance condition $P/Q = R/S$. To balance the bridge, the resistance that must be connected in parallel with $S$ is",
+      "options": [
+        "2 $\\Omega$",
+        "10 $\\Omega$",
+        "2.4 $\\Omega$",
+        "12 $\\Omega$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "For balance the effective value of $S$ must be 4 $\\Omega$. So $\\dfrac{1}{4} = \\dfrac16+\\dfrac1x$, which gives $\\dfrac1x = \\dfrac1{12}$ and $x = 12\\,\\Omega$.",
+      "trick": "To bring $S$ down to $S'$ with a shunt, use $x = \\dfrac{SS'}{S-S'}$."
+    },
+    {
+      "id": "phy-current-electricity-070",
+      "q": "Three resistors meet at a point O. A 2 $\\Omega$ resistor joins O to a point at 10 V. A 4 $\\Omega$ resistor joins O to a point at 4 V. Another 4 $\\Omega$ resistor joins O to a point at 0 V. The potential at O is",
+      "options": [
+        "5 V",
+        "4 V",
+        "6 V",
+        "7.5 V"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "By the junction rule, $\\dfrac{10-V}{2}+\\dfrac{4-V}{4}+\\dfrac{0-V}{4} = 0$. Multiplying by 4, $20-2V+4-V-V = 0$, so $4V = 24$ and $V = 6$ V.",
+      "trick": "Potential of a junction: $V = \\dfrac{\\sum V_i/R_i}{\\sum 1/R_i}$."
+    },
+    {
+      "id": "phy-current-electricity-071",
+      "q": "A uniform wire of resistance 12 $\\Omega$ is bent to form a complete circle. The effective resistance between two ends of any diameter is",
+      "options": [
+        "3 $\\Omega$",
+        "6 $\\Omega$",
+        "12 $\\Omega$",
+        "24 $\\Omega$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The diameter divides the circle into two halves of 6 $\\Omega$ each. The two halves are in parallel, so $R = \\dfrac{6\\times6}{6+6} = 3\\,\\Omega$.",
+      "trick": "Wire of resistance $R$ made into a circle: resistance across a diameter is $R/4$."
+    },
+    {
+      "id": "phy-current-electricity-072",
+      "q": "A metal block has sides 10 cm, 2 cm and 1 cm. A battery can be connected across any pair of opposite faces. The ratio of the maximum resistance to the minimum resistance of the block is",
+      "options": [
+        "10 : 1",
+        "100 : 1",
+        "20 : 1",
+        "50 : 1"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$R = \\rho l/A$. Maximum: $l = 10$, $A = 2\\times1$, so $R_{max} = 5\\rho$ (per cm). Minimum: $l = 1$, $A = 10\\times2$, so $R_{min} = \\rho/20$ (per cm). Ratio $= 5\\times20 = 100$.",
+      "trick": "For a block, $R_{max}/R_{min} = (\\text{longest side}/\\text{shortest side})^2$."
+    },
+    {
+      "id": "phy-current-electricity-073",
+      "q": "In a metre bridge, a metal wire coil is in the left gap and a standard resistance is in the right gap. The balance point is measured from the left end. If only the metal coil is heated, the balance point",
+      "options": [
+        "shifts towards the left",
+        "does not change",
+        "shifts towards the right",
+        "moves to exactly 50 cm"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Heating increases the resistance $R$ of the metal coil. At balance $\\dfrac{R}{S} = \\dfrac{l}{100-l}$. When $R$ increases with $S$ fixed, $l$ increases, so the balance point moves to the right.",
+      "trick": "In a metre bridge the balance point moves away from the gap whose resistance increases."
+    },
+    {
+      "id": "phy-current-electricity-074",
+      "q": "In a metre bridge, resistance $X$ is in the left gap and $Y$ is in the right gap. The balance point is 40 cm from the left end. When a 10 $\\Omega$ resistor is connected in series with $X$, the balance point moves to 50 cm. The values of $X$ and $Y$ are",
+      "options": [
+        "30 $\\Omega$, 20 $\\Omega$",
+        "20 $\\Omega$, 30 $\\Omega$",
+        "10 $\\Omega$, 15 $\\Omega$",
+        "40 $\\Omega$, 60 $\\Omega$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "First balance: $\\dfrac{X}{Y} = \\dfrac{40}{60} = \\dfrac23$. Second balance: $\\dfrac{X+10}{Y} = 1$, so $Y = X+10$. Then $3X = 2(X+10)$, so $X = 20\\,\\Omega$ and $Y = 30\\,\\Omega$.",
+      "trick": "Balance at 50 cm means the resistances in the two gaps are equal."
+    },
+    {
+      "id": "phy-current-electricity-075",
+      "q": "The drift speed of electrons in a metal is very small and the charge of an electron is also very small. A metal wire can still carry a large current because",
+      "options": [
+        "the number density of free electrons is very large",
+        "the electrons move at the speed of light between collisions",
+        "the relaxation time of the electrons is very large",
+        "the mass of an electron is very small"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$I = neAv_d$. In a metal $n$ is about $10^{28}$ to $10^{29}$ per m$^3$. This very large $n$ makes $I$ large even though $e$ and $v_d$ are small.",
+      "trick": "In $I = neAv_d$ for metals, the huge factor is $n$ (about $10^{28}$ to $10^{29}$ m$^{-3}$)."
+    },
+    {
+      "id": "phy-current-electricity-076",
+      "q": "A 3 $\\Omega$ resistor and a 6 $\\Omega$ resistor are connected in parallel. This combination is connected in series with a 2 $\\Omega$ resistor and a battery. The heat produced in the 3 $\\Omega$, 6 $\\Omega$ and 2 $\\Omega$ resistors in the same time is in the ratio",
+      "options": [
+        "1 : 2 : 3",
+        "4 : 1 : 9",
+        "3 : 6 : 2",
+        "2 : 1 : 3"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "Let the main current be $3I$. It divides as $2I$ in 3 $\\Omega$ and $I$ in 6 $\\Omega$. Heat $\\propto I^2R$: $4\\times3 : 1\\times6 : 9\\times2 = 12 : 6 : 18 = 2 : 1 : 3$.",
+      "trick": "In mixed circuits first find each branch current, then compare $I^2R$."
+    },
+    {
+      "id": "phy-current-electricity-077",
+      "q": "The same electric power is sent through the same transmission cable, first at voltage $V$ and then at voltage $10V$. The power lost as heat in the cable in the second case is",
+      "options": [
+        "$\\dfrac{1}{100}$ of the loss in the first case",
+        "$\\dfrac{1}{10}$ of the loss in the first case",
+        "100 times the loss in the first case",
+        "equal to the loss in the first case"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The current in the cable is $I = P/V$. The loss is $I^2R_c = \\dfrac{P^2R_c}{V^2}$. When $V$ becomes 10 times, the loss becomes $\\dfrac{1}{100}$ of its first value.",
+      "trick": "For fixed power sent, cable loss $\\propto 1/V^2$, so power is sent at high voltage."
+    },
+    {
+      "id": "phy-current-electricity-078",
+      "q": "The resistance of a metal wire is 50 $\\Omega$ at 0°C. Its temperature coefficient of resistance is $0.004$ per °C, measured from 0°C. The temperature at which its resistance becomes 70 $\\Omega$ is",
+      "options": [
+        "40°C",
+        "250°C",
+        "350°C",
+        "100°C"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$R_T = R_0(1+\\alpha T)$. So $70 = 50(1+0.004T)$, which gives $0.004T = 0.4$ and $T = 100$°C.",
+      "trick": "Temperature rise $= \\dfrac{R_T - R_0}{R_0\\,\\alpha}$."
+    },
+    {
+      "id": "phy-current-electricity-079",
+      "q": "Manganin and constantan are used to make standard resistance coils because they have",
+      "options": [
+        "a very low resistivity",
+        "a very small temperature coefficient of resistance",
+        "a large negative temperature coefficient of resistance",
+        "zero resistance at room temperature"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "A standard resistor must keep its value when the temperature changes. Manganin and constantan have a very small temperature coefficient, so their resistance hardly changes. Their resistivity is also high, not low.",
+      "trick": "Standard resistors need high $\\rho$ and very small $\\alpha$: use manganin or constantan."
+    },
+    {
+      "id": "phy-current-electricity-080",
+      "q": "Bulb $B_1$ is in series with a parallel combination of bulbs $B_2$ and $B_3$. All three bulbs are identical and are connected to an ideal battery. If $B_3$ fuses, then (take bulb resistance as constant)",
+      "options": [
+        "$B_1$ becomes brighter and $B_2$ becomes dimmer",
+        "both $B_1$ and $B_2$ become brighter",
+        "$B_1$ becomes dimmer and $B_2$ becomes brighter",
+        "both $B_1$ and $B_2$ become dimmer"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "At first the total resistance is $1.5R$. So $B_1$ has voltage $\\frac{2V}{3}$ and $B_2$ has $\\frac{V}{3}$. After $B_3$ fuses, $B_1$ and $B_2$ are in series and each has $\\frac{V}{2}$. The voltage of $B_1$ falls and that of $B_2$ rises.",
+      "trick": "Removing one parallel branch increases the total resistance, so the main current decreases."
     }
   ]
 }

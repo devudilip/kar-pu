@@ -560,6 +560,286 @@
       "difficulty": "medium",
       "explanation": "Between the wires, the fields due to the two equal, same-direction currents point in opposite directions (by the right-hand rule); being equidistant, they are equal in magnitude at the midpoint and exactly cancel.",
       "trick": "Same-direction wires: fields between them point opposite ways and cancel at the midpoint."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-041",
+      "q": "A proton is released from rest in a region with a uniform magnetic field and no electric field. Ignore gravity. The proton will",
+      "options": [
+        "move in a circle",
+        "remain at rest",
+        "move along the field direction",
+        "move along a helix"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Magnetic force is $F=qvB\\sin\\theta$. Here $v=0$, so $F=0$. With no force, the proton stays at rest.",
+      "trick": "No speed, no magnetic force."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-042",
+      "q": "A flat coil has 50 turns, each of area $0.02$ m$^2$, and carries a current of 2 A. Its magnetic moment is",
+      "options": [
+        "0.04 A m$^2$",
+        "1 A m$^2$",
+        "4 A m$^2$",
+        "2 A m$^2$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$m=NIA=50\\times2\\times0.02=2$ A m$^2$.",
+      "trick": "Magnetic moment of a coil: $m=NIA$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-043",
+      "q": "A proton of kinetic energy 2 keV enters a uniform magnetic field at right angles and moves through a half circle before leaving. Its kinetic energy when it leaves is",
+      "options": [
+        "2 keV",
+        "4 keV",
+        "1 keV",
+        "zero"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "The magnetic force is always perpendicular to the velocity, so it does no work. The speed and kinetic energy do not change. The proton leaves with 2 keV.",
+      "trick": "A magnetic force changes direction of motion, never speed."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-044",
+      "q": "A long, straight, hollow metal pipe with thin walls has radius $R$ and carries a steady current $I$ along its length, spread evenly around the wall. The magnetic field at a distance $R/2$ from its axis is",
+      "options": [
+        "$\\dfrac{\\mu_0I}{\\pi R}$",
+        "$\\dfrac{\\mu_0I}{2\\pi R}$",
+        "zero",
+        "$\\dfrac{\\mu_0I}{4\\pi R}$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "Take a circular Ampere loop of radius $R/2$ inside the pipe. All the current is in the wall, so the loop encloses no current. By symmetry $B\\times2\\pi r=0$, so $B=0$.",
+      "trick": "Inside a hollow pipe carrying current along its length, $B=0$. Outside, $B=\\mu_0I/2\\pi r$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-045",
+      "q": "A horizontal wire carries current towards the east. A uniform horizontal magnetic field points towards the north. The magnetic force on the wire is directed",
+      "options": [
+        "vertically downward",
+        "towards the south",
+        "towards the west",
+        "vertically upward"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "$\\vec F=I\\vec l\\times\\vec B$. Take east as $\\hat i$, north as $\\hat j$ and up as $\\hat k$. Then $\\hat i\\times\\hat j=\\hat k$, so the force is vertically upward.",
+      "trick": "Use $\\vec l\\times\\vec B$ with east $\\hat i$, north $\\hat j$, up $\\hat k$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-046",
+      "q": "A small current element $I\\,d\\vec l$ produces zero magnetic field at a point P when P lies",
+      "options": [
+        "on the perpendicular line through the element",
+        "on the line along the length of the element",
+        "at $45^\\circ$ to the length of the element",
+        "at $60^\\circ$ to the length of the element"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "By the Biot-Savart law, $dB\\propto\\dfrac{I\\,dl\\sin\\theta}{r^2}$. On the line of the element $\\theta=0^\\circ$ or $180^\\circ$, so $\\sin\\theta=0$ and $dB=0$.",
+      "trick": "A straight current gives no field at points on its own line."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-047",
+      "q": "A deuteron ($^2_1$H) and an $\\alpha$-particle ($^4_2$He) enter a uniform magnetic field at right angles with the same kinetic energy. The ratio of the radius of the deuteron path to that of the $\\alpha$-particle path is",
+      "options": [
+        "$1:1$",
+        "$1:\\sqrt2$",
+        "$\\sqrt2:1$",
+        "$2:1$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "$r=\\dfrac{\\sqrt{2mK}}{qB}$, so for the same $K$ and $B$, $r\\propto\\dfrac{\\sqrt m}{q}$. Deuteron: $\\dfrac{\\sqrt2}{1}$. Alpha: $\\dfrac{\\sqrt4}{2}=1$. The ratio is $\\sqrt2:1$.",
+      "trick": "Same kinetic energy: $r\\propto\\sqrt m/q$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-048",
+      "q": "A proton and an $\\alpha$-particle are accelerated from rest through the same potential difference. They then enter a uniform magnetic field at right angles. The ratio of the radius of the proton path to that of the $\\alpha$-particle path is",
+      "options": [
+        "$1:\\sqrt2$",
+        "$1:2$",
+        "$1:1$",
+        "$\\sqrt2:1$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Here $K=qV$, so $r=\\dfrac{\\sqrt{2mqV}}{qB}=\\dfrac1B\\sqrt{\\dfrac{2mV}{q}}$. For the same $V$ and $B$, $r\\propto\\sqrt{m/q}$. Proton: $\\sqrt{1/1}=1$. Alpha: $\\sqrt{4/2}=\\sqrt2$. The ratio is $1:\\sqrt2$.",
+      "trick": "Same accelerating voltage: $r\\propto\\sqrt{m/q}$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-049",
+      "q": "A galvanometer has resistance 95 $\\Omega$. A shunt is connected so that only 5% of the main current passes through the galvanometer. The shunt resistance is",
+      "options": [
+        "4.75 $\\Omega$",
+        "19 $\\Omega$",
+        "1805 $\\Omega$",
+        "5 $\\Omega$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "The shunt carries 95% of the current. The voltage across both is the same: $0.05I\\times95=0.95I\\times S$. So $S=\\dfrac{0.05\\times95}{0.95}=5\\ \\Omega$.",
+      "trick": "$S=\\dfrac{I_gG}{I-I_g}$. Use the shunt current below, not the total current."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-050",
+      "q": "A wire is bent into a circular coil of one turn. The field at its centre is $B$ for a current $I$. The same wire is now bent into a circular coil of 4 turns and carries the same current. The field at the centre is",
+      "options": [
+        "$4B$",
+        "$16B$",
+        "$8B$",
+        "$B/4$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "The length of wire is fixed, so 4 turns means the radius becomes $R/4$. Then $B'=\\dfrac{\\mu_0(4)I}{2(R/4)}=16\\,\\dfrac{\\mu_0I}{2R}=16B$.",
+      "trick": "Same wire, same current: field at the centre $\\propto n^2$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-051",
+      "q": "A long solenoid of length 50 cm has 500 turns and carries a current of 4 A. The magnetic field on its axis at one end is nearly",
+      "options": [
+        "$8\\pi\\times10^{-4}$ T",
+        "$16\\pi\\times10^{-4}$ T",
+        "$4\\pi\\times10^{-4}$ T",
+        "$32\\pi\\times10^{-4}$ T"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$n=\\dfrac{500}{0.5}=1000$ turns per metre. Field at one end is $\\dfrac{\\mu_0nI}{2}=\\dfrac{4\\pi\\times10^{-7}\\times1000\\times4}{2}=8\\pi\\times10^{-4}$ T.",
+      "trick": "Field at the end of a long solenoid is half the field at its middle."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-052",
+      "q": "A long straight solid wire of radius 4 mm carries a current of 10 A spread uniformly over its cross section. The magnetic field at a point 2 mm from its axis is",
+      "options": [
+        "$1\\times10^{-3}$ T",
+        "$5\\times10^{-4}$ T",
+        "$2.5\\times10^{-4}$ T",
+        "$1.25\\times10^{-4}$ T"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "The point is inside the wire, so $B=\\dfrac{\\mu_0Ir}{2\\pi R^2}=\\dfrac{2\\times10^{-7}\\times10\\times2\\times10^{-3}}{(4\\times10^{-3})^2}=2.5\\times10^{-4}$ T.",
+      "trick": "Inside a solid wire $B\\propto r$. Outside it $B\\propto1/r$. It is greatest at the surface."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-053",
+      "q": "A long wire is bent so that its middle part is a semicircle of radius $\\pi$ cm. The two straight parts lie along the line of the diameter. If the current is 6 A, the magnetic field at the centre of the semicircle is",
+      "options": [
+        "$1.2\\times10^{-4}$ T",
+        "$6\\times10^{-5}$ T",
+        "$3\\times10^{-5}$ T",
+        "$6\\pi\\times10^{-5}$ T"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "The straight parts point through the centre, so they give no field there. The semicircle gives $B=\\dfrac{\\mu_0I}{4R}=\\dfrac{4\\pi\\times10^{-7}\\times6}{4\\times\\pi\\times10^{-2}}=6\\times10^{-5}$ T.",
+      "trick": "An arc of angle $\\theta$ gives $\\dfrac{\\theta}{2\\pi}$ of the full loop field $\\dfrac{\\mu_0I}{2R}$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-054",
+      "q": "The number of turns in the coil of a moving coil galvanometer is doubled by using twice the length of the same wire. The area of each turn stays the same. Then",
+      "options": [
+        "both current sensitivity and voltage sensitivity double",
+        "current sensitivity stays the same and voltage sensitivity doubles",
+        "current sensitivity doubles and voltage sensitivity becomes half",
+        "current sensitivity doubles and voltage sensitivity stays the same"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Current sensitivity is $\\dfrac{NAB}{k}$, so it doubles when $N$ doubles. Voltage sensitivity is $\\dfrac{NAB}{kR}$. The resistance $R$ also doubles with the wire length, so voltage sensitivity does not change.",
+      "trick": "More turns raise current sensitivity, but $R$ also rises, so voltage sensitivity stays the same."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-055",
+      "q": "A particle of specific charge $10^7$ C kg$^{-1}$ enters a uniform magnetic field of 0.1 T at right angles. The time in which its velocity turns through $60^\\circ$ is",
+      "options": [
+        "$\\dfrac{\\pi}{3}\\times10^{-6}$ s",
+        "$\\dfrac{\\pi}{6}\\times10^{-6}$ s",
+        "$2\\pi\\times10^{-6}$ s",
+        "$\\dfrac{2\\pi}{3}\\times10^{-6}$ s"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Angular speed $\\omega=\\dfrac{qB}{m}=10^7\\times0.1=10^6$ rad s$^{-1}$. The angle is $60^\\circ=\\dfrac{\\pi}{3}$ rad. So $t=\\dfrac{\\theta}{\\omega}=\\dfrac{\\pi}{3}\\times10^{-6}$ s.",
+      "trick": "Turning angle in a magnetic field: $\\theta=\\dfrac{qB}{m}t$. Speed does not matter."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-056",
+      "q": "Two long parallel wires are 40 cm apart. They carry currents of 2 A and 6 A in the same direction. The net magnetic field due to them is zero at a point between the wires, at a distance from the 2 A wire of",
+      "options": [
+        "20 cm",
+        "30 cm",
+        "10 cm",
+        "13.3 cm"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Between the wires the two fields are opposite. Let the point be $x$ cm from the 2 A wire. Then $\\dfrac{2}{x}=\\dfrac{6}{40-x}$. So $80-2x=6x$ and $x=10$ cm.",
+      "trick": "For currents in the same direction, the zero field point lies between the wires and closer to the smaller current."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-057",
+      "q": "A circular coil of radius $R$ carries a current. At a distance $x$ from the centre on its axis, the magnetic field is $\\dfrac{1}{27}$ of the field at the centre. The value of $x$ is",
+      "options": [
+        "$3R$",
+        "$\\sqrt{26}\\,R$",
+        "$8R$",
+        "$2\\sqrt2\\,R$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "$\\dfrac{B_{axis}}{B_{centre}}=\\dfrac{R^3}{(R^2+x^2)^{3/2}}=\\dfrac1{27}$. Taking the cube root, $\\dfrac{R}{\\sqrt{R^2+x^2}}=\\dfrac13$. So $R^2+x^2=9R^2$ and $x=\\sqrt8\\,R=2\\sqrt2\\,R$.",
+      "trick": "If the axis field is $1/k^3$ of the centre field, then $x=R\\sqrt{k^2-1}$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-058",
+      "q": "A coil of 100 turns, each of area 20 cm$^2$, carries a current of 3 A. It is in a uniform magnetic field of 0.5 T. The plane of the coil makes an angle of $60^\\circ$ with the field. The torque on the coil is",
+      "options": [
+        "0.15 N m",
+        "0.26 N m",
+        "0.30 N m",
+        "0.60 N m"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "In $\\tau=NIAB\\sin\\theta$, $\\theta$ is the angle between the normal to the coil and the field. Here $\\theta=90^\\circ-60^\\circ=30^\\circ$. So $\\tau=100\\times3\\times20\\times10^{-4}\\times0.5\\times\\sin30^\\circ=0.15$ N m.",
+      "trick": "If the angle is given with the plane of the coil, use $\\cos$. If it is given with the normal, use $\\sin$."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-059",
+      "q": "A square loop of side 10 cm carries 5 A. It lies in the same plane as a long straight wire carrying 10 A. Two sides of the loop are parallel to the wire, and the nearer one is 10 cm from it. The current in the nearer side is in the same direction as in the wire. The net force on the loop is",
+      "options": [
+        "$5\\times10^{-6}$ N, away from the wire",
+        "$1.5\\times10^{-5}$ N, towards the wire",
+        "$5\\times10^{-6}$ N, towards the wire",
+        "$1\\times10^{-5}$ N, away from the wire"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "Near side (10 cm away): $F_1=\\dfrac{2\\times10^{-7}\\times10\\times5\\times0.1}{0.1}=1\\times10^{-5}$ N, attraction. Far side (20 cm away): $F_2=0.5\\times10^{-5}$ N, repulsion. Forces on the other two sides cancel. Net force $=5\\times10^{-6}$ N towards the wire.",
+      "trick": "The side nearer to the wire feels the larger force, so it decides attraction or repulsion."
+    },
+    {
+      "id": "phy-moving-charges-and-magnetism-060",
+      "q": "Two long insulated straight wires lie on a table and cross each other at right angles. They carry currents of 3 A and 4 A. The magnetic field due to them at a point 2 cm vertically above the crossing point is",
+      "options": [
+        "$7\\times10^{-5}$ T",
+        "$5\\times10^{-5}$ T",
+        "$1\\times10^{-5}$ T",
+        "$2.5\\times10^{-5}$ T"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "$B_1=\\dfrac{2\\times10^{-7}\\times3}{0.02}=3\\times10^{-5}$ T and $B_2=\\dfrac{2\\times10^{-7}\\times4}{0.02}=4\\times10^{-5}$ T. Above the crossing, each field is horizontal and perpendicular to its own wire, so the two fields are at right angles. $B=\\sqrt{3^2+4^2}\\times10^{-5}=5\\times10^{-5}$ T.",
+      "trick": "Fields at right angles add as $\\sqrt{B_1^2+B_2^2}$, not as a simple sum."
     }
   ]
 }

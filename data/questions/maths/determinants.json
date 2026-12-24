@@ -560,6 +560,286 @@
       "difficulty": "medium",
       "explanation": "Row 1 entries $102,18,36$ are $17\\times6,3\\times6,6\\times6$, and $17,3,6$ have no common factor, so the greatest common factor is $6$. Taking it out makes row 1 the same as row 3, so the determinant is $0$.",
       "trick": "Spot the GCD of a row's entries and factor it out before expanding."
+    },
+    {
+      "id": "mat-determinants-041",
+      "q": "If $A=\\begin{pmatrix}5-k&2\\\\3&4-k\\end{pmatrix}$ is a singular matrix, then the values of $k$ are",
+      "options": [
+        "$-2$ and $-7$",
+        "$1$ and $14$",
+        "$2$ and $7$",
+        "$4$ and $5$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "A singular matrix has $|A|=0$. So $(5-k)(4-k)-6=0$. This gives $k^2-9k+14=0$, so $(k-2)(k-7)=0$ and $k=2$ or $k=7$.",
+      "trick": "Singular means determinant $=0$. Write $ad-bc=0$ and solve."
+    },
+    {
+      "id": "mat-determinants-042",
+      "q": "If $A$ is a square matrix of order 3 and $|A|=4$, then $|2A^{-1}|$ is equal to",
+      "options": [
+        "$2$",
+        "$\\dfrac12$",
+        "$32$",
+        "$\\dfrac{1}{32}$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$|2A^{-1}|=2^3\\,|A^{-1}|=8\\times\\dfrac{1}{|A|}=\\dfrac84=2$.",
+      "trick": "For order $n$, $|kA^{-1}|=\\dfrac{k^n}{|A|}$. But $|(kA)^{-1}|=\\dfrac{1}{k^n|A|}$."
+    },
+    {
+      "id": "mat-determinants-043",
+      "q": "If $P=\\begin{pmatrix}2&1&0\\\\\\alpha&3&1\\\\0&1&2\\end{pmatrix}$ is the adjoint of a $3\\times3$ matrix $A$ and $|A|=2$, then $\\alpha$ is equal to",
+      "options": [
+        "$4$",
+        "$5$",
+        "$1$",
+        "$3$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "For order 3, $|P|=|\\text{adj}\\,A|=|A|^2=4$. Expanding along row 1, $|P|=2(6-1)-1(2\\alpha-0)=10-2\\alpha$. So $10-2\\alpha=4$ and $\\alpha=3$.",
+      "trick": "If $P=\\text{adj}\\,A$ and the order is 3, use $|P|=|A|^2$."
+    },
+    {
+      "id": "mat-determinants-044",
+      "q": "If $A=\\begin{pmatrix}\\alpha&3\\\\3&\\alpha\\end{pmatrix}$ and $|A^3|=343$, then $\\alpha$ is equal to",
+      "options": [
+        "$\\pm2$",
+        "$\\pm4$",
+        "$\\pm7$",
+        "$\\pm\\sqrt{10}$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$|A^3|=|A|^3=343=7^3$, so $|A|=7$. Now $|A|=\\alpha^2-9=7$ gives $\\alpha^2=16$. So $\\alpha=\\pm4$.",
+      "trick": "$|A^n|=|A|^n$. Take the root first, then expand the determinant."
+    },
+    {
+      "id": "mat-determinants-045",
+      "q": "The area of the triangle with vertices $(k,0)$, $(5,0)$ and $(0,4)$ is $6$ square units. The values of $k$ are",
+      "options": [
+        "$2$ and $8$",
+        "$-2$ and $8$",
+        "$3$ and $7$",
+        "$2$ and $-8$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "The base on the x-axis is $|k-5|$ and the height is $4$. So $\\dfrac12\\times|k-5|\\times4=6$, which gives $|k-5|=3$. Hence $k=8$ or $k=2$.",
+      "trick": "Area is positive but the determinant can be $+$ or $-$. Always take both signs to find an unknown vertex."
+    },
+    {
+      "id": "mat-determinants-046",
+      "q": "If $a,b,c$ are in A.P., then the value of $\\begin{vmatrix}2y+4&5y+7&8y+a\\\\3y+5&6y+8&9y+b\\\\4y+6&7y+9&10y+c\\end{vmatrix}$ is",
+      "options": [
+        "$a+b+c$",
+        "$y(a+b+c)$",
+        "$9y^2+b$",
+        "$0$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Apply $R_1\\to R_1+R_3-2R_2$. The first two entries become $0$ and the third becomes $a+c-2b$. Since $a,b,c$ are in A.P., $a+c=2b$. So row 1 is all zeros and the determinant is $0$.",
+      "trick": "If every column of a $3\\times3$ determinant is in A.P., the determinant is $0$."
+    },
+    {
+      "id": "mat-determinants-047",
+      "q": "The value of $\\begin{vmatrix}x&1&1\\\\1&x&1\\\\1&1&x\\end{vmatrix}$ is",
+      "options": [
+        "$(x+1)^2(x-2)$",
+        "$(x-1)(x+2)^2$",
+        "$(x-1)^2(x+2)$",
+        "$(x-1)^3$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "Apply $C_1\\to C_1+C_2+C_3$ and take out $(x+2)$. Then $R_2\\to R_2-R_1$ and $R_3\\to R_3-R_1$ leave a triangular determinant with diagonal $1,\\ x-1,\\ x-1$. So the value is $(x+2)(x-1)^2$.",
+      "trick": "If the diagonal entries are all $a$ and the other entries are all $b$ (order 3), the determinant is $(a+2b)(a-b)^2$."
+    },
+    {
+      "id": "mat-determinants-048",
+      "q": "The value of $\\begin{vmatrix}\\sin40^\\circ&-\\cos40^\\circ\\\\\\sin50^\\circ&\\cos50^\\circ\\end{vmatrix}$ is",
+      "options": [
+        "$0$",
+        "$1$",
+        "$-1$",
+        "$\\sin10^\\circ$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "The value is $\\sin40^\\circ\\cos50^\\circ+\\cos40^\\circ\\sin50^\\circ=\\sin(40^\\circ+50^\\circ)=\\sin90^\\circ=1$.",
+      "trick": "Expand the $2\\times2$ determinant, then match it with the $\\sin(A\\pm B)$ or $\\cos(A\\pm B)$ formula."
+    },
+    {
+      "id": "mat-determinants-049",
+      "q": "If $abc=5$ and $\\dfrac1a+\\dfrac1b+\\dfrac1c=2$, then the value of $\\begin{vmatrix}1+a&1&1\\\\1&1+b&1\\\\1&1&1+c\\end{vmatrix}$ is",
+      "options": [
+        "$10$",
+        "$5$",
+        "$7$",
+        "$15$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "Expanding gives $abc+ab+bc+ca=abc\\left(1+\\dfrac1a+\\dfrac1b+\\dfrac1c\\right)$. So the value is $5(1+2)=15$.",
+      "trick": "$\\begin{vmatrix}1+a&1&1\\\\1&1+b&1\\\\1&1&1+c\\end{vmatrix}=abc\\left(1+\\dfrac1a+\\dfrac1b+\\dfrac1c\\right)$ for non-zero $a,b,c$."
+    },
+    {
+      "id": "mat-determinants-050",
+      "q": "If $A$ is a real matrix of order 3 and $|\\text{adj}\\,A|=49$, then $|A|$ is equal to",
+      "options": [
+        "$\\pm7$",
+        "$\\pm49$",
+        "$\\pm\\dfrac17$",
+        "$\\pm\\sqrt7$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "For order $n$, $|\\text{adj}\\,A|=|A|^{n-1}$. Here $n=3$, so $|A|^2=49$ and $|A|=\\pm7$.",
+      "trick": "$|\\text{adj}\\,A|=|A|^{n-1}$. For order 3 it is a square, so $|A|$ can have both signs."
+    },
+    {
+      "id": "mat-determinants-051",
+      "q": "If $A$ is a square matrix of order 3 such that $A(\\text{adj}\\,A)=\\begin{pmatrix}6&0&0\\\\0&6&0\\\\0&0&6\\end{pmatrix}$, then $|A|$ is",
+      "options": [
+        "$216$",
+        "$36$",
+        "$6$",
+        "$18$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "We know $A(\\text{adj}\\,A)=|A|I$. The given matrix is $6I$. So $|A|=6$.",
+      "trick": "The diagonal entry of $A(\\text{adj}\\,A)$ is $|A|$ itself."
+    },
+    {
+      "id": "mat-determinants-052",
+      "q": "Let $A=[a_{ij}]$ be a $3\\times3$ matrix and let $C_{ij}$ be the cofactor of $a_{ij}$. Then $a_{11}C_{21}+a_{12}C_{22}+a_{13}C_{23}$ is equal to",
+      "options": [
+        "$|A|$",
+        "$0$",
+        "$-|A|$",
+        "$|A|^2$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "The elements of row 1 are multiplied by the cofactors of row 2. This is the expansion of a determinant whose rows 1 and 2 are the same. So the sum is $0$.",
+      "trick": "Same row elements and cofactors give $|A|$. Different rows give $0$."
+    },
+    {
+      "id": "mat-determinants-053",
+      "q": "The system $x+y+z=2$, $2x+y-z=3$, $3x+2y+kz=4$ has a unique solution if and only if",
+      "options": [
+        "$k=0$",
+        "$k\\ne3$",
+        "$k\\ne-2$",
+        "$k\\ne0$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "A unique solution needs $\\Delta\\ne0$. Here $\\Delta=1(k+2)-1(2k+3)+1(4-3)=-k$. So we need $k\\ne0$.",
+      "trick": "Unique solution means $\\Delta\\ne0$. The constants on the right side do not matter for this."
+    },
+    {
+      "id": "mat-determinants-054",
+      "q": "The system $x+y+z=0$, $x+2y+3z=0$, $2x+3y+kz=0$ has a non-zero solution when $k$ is equal to",
+      "options": [
+        "$2$",
+        "$4$",
+        "$3$",
+        "$6$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "A non-zero solution needs $\\Delta=0$. Here $\\Delta=1(2k-9)-1(k-6)+1(3-4)=k-4$. So $k=4$.",
+      "trick": "When all right sides are $0$, a non-zero solution exists only if $\\Delta=0$."
+    },
+    {
+      "id": "mat-determinants-055",
+      "q": "The inverse of the matrix $\\begin{pmatrix}3&5\\\\1&2\\end{pmatrix}$ is",
+      "options": [
+        "$\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}$",
+        "$\\begin{pmatrix}-2&5\\\\1&-3\\end{pmatrix}$",
+        "$\\begin{pmatrix}3&-5\\\\-1&2\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&-1\\\\-5&3\\end{pmatrix}$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$|A|=6-5=1$. So $A^{-1}=\\dfrac{1}{1}\\,\\text{adj}\\,A=\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}$.",
+      "trick": "For a $2\\times2$ inverse, swap the diagonal entries, change the signs of the other two, and divide by $|A|$."
+    },
+    {
+      "id": "mat-determinants-056",
+      "q": "If a square matrix $A$ satisfies $A^2-4A+I=O$, then $A^{-1}$ is equal to",
+      "options": [
+        "$A-4I$",
+        "$4I+A$",
+        "$4I-A$",
+        "$4A-I$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "From the equation, $I=4A-A^2=A(4I-A)$. So $A^{-1}=4I-A$.",
+      "trick": "Keep $I$ alone on one side and take $A$ common. The other factor is $A^{-1}$."
+    },
+    {
+      "id": "mat-determinants-057",
+      "q": "The equation of the line joining $(1,2)$ and $(3,8)$, found by using determinants, is",
+      "options": [
+        "$3x-y+1=0$",
+        "$x-3y+5=0$",
+        "$3x+y-5=0$",
+        "$3x-y-1=0$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "Take a point $(x,y)$ on the line. Then $\\begin{vmatrix}x&y&1\\\\1&2&1\\\\3&8&1\\end{vmatrix}=0$. This gives $x(2-8)-y(1-3)+1(8-6)=0$, so $-6x+2y+2=0$, which is $3x-y-1=0$.",
+      "trick": "Put both given points in each option. The correct line is satisfied by both points."
+    },
+    {
+      "id": "mat-determinants-058",
+      "q": "The value of $\\begin{vmatrix}1&a&bc\\\\1&b&ca\\\\1&c&ab\\end{vmatrix}$ is",
+      "options": [
+        "$(a+b)(b+c)(c+a)$",
+        "$(a-b)(b-c)(c-a)$",
+        "$abc(a-b)(b-c)(c-a)$",
+        "$-(a-b)(b-c)(c-a)$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Apply $R_2\\to R_2-R_1$ and $R_3\\to R_3-R_1$. The rows become $(0,\\ b-a,\\ -c(b-a))$ and $(0,\\ c-a,\\ -b(c-a))$. Taking out the factors, the value is $(b-a)(c-a)(-b+c)=(a-b)(b-c)(c-a)$.",
+      "trick": "Test with easy numbers such as $a=0,b=1,c=2$. This quickly fixes both the factors and the sign."
+    },
+    {
+      "id": "mat-determinants-059",
+      "q": "If $A_n=\\begin{pmatrix}n&n-1\\\\n-1&n\\end{pmatrix}$, then $|A_1|+|A_2|+|A_3|+\\cdots+|A_{50}|$ is equal to",
+      "options": [
+        "$2500$",
+        "$2550$",
+        "$1275$",
+        "$2499$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "$|A_n|=n^2-(n-1)^2=2n-1$. So the sum is $1+3+5+\\cdots+99$. This is the sum of the first $50$ odd numbers, which is $50^2=2500$.",
+      "trick": "The sum of the first $n$ odd numbers is $n^2$."
+    },
+    {
+      "id": "mat-determinants-060",
+      "q": "The constant term in the expansion of $\\begin{vmatrix}x+2&3x+1&x\\\\2x-1&x+3&x+2\\\\x&4x+1&5x+2\\end{vmatrix}$ is",
+      "options": [
+        "$6$",
+        "$8$",
+        "$10$",
+        "$12$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Put $x=0$. The determinant becomes $\\begin{vmatrix}2&1&0\\\\-1&3&2\\\\0&1&2\\end{vmatrix}=2(6-2)-1(-2-0)+0=8+2=10$.",
+      "trick": "The constant term of any polynomial in $x$ is its value at $x=0$."
     }
   ]
 }

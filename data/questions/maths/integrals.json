@@ -840,6 +840,286 @@
       "difficulty": "easy",
       "explanation": "$x^3$ is odd and $\\cos x$ is even, so $x^3\\cos x$ is an odd function; an odd function's integral over an interval symmetric about $0$ is always zero. In $x^2+\\sin x$ the odd part $\\sin x$ gives $0$ but $x^2$ gives $18$; $e^{-x^2}$ and $|x|+1$ are always positive. So the other three integrals are nonzero.",
       "trick": "odd × even = odd ⇒ integral over $[-a,a]$ is $0$ — check parity, not values."
+    },
+    {
+      "id": "mat-integrals-061",
+      "q": "$\\displaystyle\\int \\dfrac{dx}{1+\\cos2x}$ is equal to",
+      "options": [
+        "$\\dfrac12\\tan x+C$",
+        "$\\tan x+C$",
+        "$\\dfrac12\\cot x+C$",
+        "$2\\tan x+C$"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "$1+\\cos2x=2\\cos^2x$. So the integral is $\\dfrac12\\displaystyle\\int\\sec^2x\\,dx=\\dfrac12\\tan x+C$.",
+      "trick": "$1+\\cos2x=2\\cos^2x$ and $1-\\cos2x=2\\sin^2x$."
+    },
+    {
+      "id": "mat-integrals-062",
+      "q": "$\\displaystyle\\int \\dfrac{x^4-1}{x^2+1}\\,dx$ is equal to",
+      "options": [
+        "$\\dfrac{x^3}{3}+x+C$",
+        "$\\dfrac{x^3}{3}-x+C$",
+        "$x^3-x+C$",
+        "$\\dfrac{x^3}{3}-\\tan^{-1}x+C$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "$x^4-1=(x^2-1)(x^2+1)$. The fraction becomes $x^2-1$. Its integral is $\\dfrac{x^3}{3}-x+C$.",
+      "trick": "Factorise and cancel first. Then integrate term by term."
+    },
+    {
+      "id": "mat-integrals-063",
+      "q": "$\\displaystyle\\int_{-2}^{5}\\dfrac{|x|}{x}\\,dx$ is equal to",
+      "options": [
+        "$7$",
+        "$-3$",
+        "$3$",
+        "$0$"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "For $x<0$, $\\dfrac{|x|}{x}=-1$. For $x>0$, it is $1$. So the integral is $(-1)(2)+(1)(5)=3$.",
+      "trick": "For $a,b>0$, $\\displaystyle\\int_{-a}^{b}\\dfrac{|x|}{x}\\,dx=b-a$."
+    },
+    {
+      "id": "mat-integrals-064",
+      "q": "$\\displaystyle\\int \\dfrac{x^2}{\\sqrt{1-x^6}}\\,dx$ is equal to",
+      "options": [
+        "$\\sin^{-1}(x^3)+C$",
+        "$3\\sin^{-1}(x^3)+C$",
+        "$\\dfrac13\\tan^{-1}(x^3)+C$",
+        "$\\dfrac13\\sin^{-1}(x^3)+C$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "Put $t=x^3$. Then $x^2dx=\\dfrac{dt}{3}$. The integral is $\\dfrac13\\displaystyle\\int\\dfrac{dt}{\\sqrt{1-t^2}}=\\dfrac13\\sin^{-1}(x^3)+C$.",
+      "trick": "If $x^2dx$ is present with $x^6$, put $t=x^3$."
+    },
+    {
+      "id": "mat-integrals-065",
+      "q": "$\\displaystyle\\int_0^{\\pi/4}\\tan^2x\\,dx$ is equal to",
+      "options": [
+        "$1-\\dfrac{\\pi}{4}$",
+        "$1+\\dfrac{\\pi}{4}$",
+        "$\\dfrac{\\pi}{4}-1$",
+        "$\\dfrac13$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$\\tan^2x=\\sec^2x-1$. So the integral is $\\left[\\tan x-x\\right]_0^{\\pi/4}=1-\\dfrac{\\pi}{4}$.",
+      "trick": "Change $\\tan^2x$ to $\\sec^2x-1$ before you integrate."
+    },
+    {
+      "id": "mat-integrals-066",
+      "q": "$\\displaystyle\\int \\dfrac{dx}{e^x+e^{-x}}$ is equal to",
+      "options": [
+        "$\\tan^{-1}(e^{-x})+C$",
+        "$\\tan^{-1}(e^x)+C$",
+        "$\\ln(e^x+e^{-x})+C$",
+        "$\\dfrac12\\tan^{-1}(e^x)+C$"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Multiply top and bottom by $e^x$ to get $\\displaystyle\\int\\dfrac{e^x}{e^{2x}+1}\\,dx$. Put $t=e^x$. The integral is $\\displaystyle\\int\\dfrac{dt}{t^2+1}=\\tan^{-1}(e^x)+C$.",
+      "trick": "When $e^x$ and $e^{-x}$ are both present, multiply by $e^x$ and put $t=e^x$."
+    },
+    {
+      "id": "mat-integrals-067",
+      "q": "$\\displaystyle\\int_{-1}^{1}\\dfrac{x^2}{1+e^x}\\,dx$ is equal to",
+      "options": [
+        "$0$",
+        "$\\dfrac23$",
+        "$\\dfrac13$",
+        "$\\dfrac16$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Replace $x$ by $-x$. The integral is also $I=\\displaystyle\\int_{-1}^{1}\\dfrac{x^2e^x}{1+e^x}\\,dx$. Adding, $2I=\\displaystyle\\int_{-1}^{1}x^2\\,dx=\\dfrac23$. So $I=\\dfrac13$.",
+      "trick": "If $f$ is even, $\\displaystyle\\int_{-a}^{a}\\dfrac{f(x)}{1+e^x}\\,dx=\\displaystyle\\int_0^a f(x)\\,dx$."
+    },
+    {
+      "id": "mat-integrals-068",
+      "q": "$\\displaystyle\\int_0^{\\pi/2}\\dfrac{dx}{4\\sin^2x+9\\cos^2x}$ is equal to",
+      "options": [
+        "$\\dfrac{\\pi}{6}$",
+        "$\\dfrac{\\pi}{72}$",
+        "$\\dfrac{\\pi}{26}$",
+        "$\\dfrac{\\pi}{12}$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "Divide top and bottom by $\\cos^2x$ and put $t=\\tan x$. The integral is $\\displaystyle\\int_0^{\\infty}\\dfrac{dt}{4t^2+9}=\\left[\\dfrac16\\tan^{-1}\\dfrac{2t}{3}\\right]_0^{\\infty}=\\dfrac16\\cdot\\dfrac{\\pi}{2}=\\dfrac{\\pi}{12}$.",
+      "trick": "For $a,b>0$, $\\displaystyle\\int_0^{\\pi/2}\\dfrac{dx}{a^2\\sin^2x+b^2\\cos^2x}=\\dfrac{\\pi}{2ab}$."
+    },
+    {
+      "id": "mat-integrals-069",
+      "q": "If $\\displaystyle\\int\\dfrac{3x+5}{(x-1)(x+3)}\\,dx=A\\ln|x-1|+B\\ln|x+3|+C$, then",
+      "options": [
+        "$A=2,\\ B=1$",
+        "$A=1,\\ B=2$",
+        "$A=2,\\ B=-1$",
+        "$A=8,\\ B=-4$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "$3x+5=A(x+3)+B(x-1)$. Put $x=1$: $8=4A$, so $A=2$. Put $x=-3$: $-4=-4B$, so $B=1$.",
+      "trick": "To find $A$ over $(x-a)$, cover that factor and put $x=a$ in the rest."
+    },
+    {
+      "id": "mat-integrals-070",
+      "q": "$\\displaystyle\\int_0^{\\pi/2}\\sqrt{1-\\sin2x}\\,dx$ is equal to",
+      "options": [
+        "$0$",
+        "$2(\\sqrt2-1)$",
+        "$2(\\sqrt2+1)$",
+        "$\\sqrt2-1$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "$1-\\sin2x=(\\cos x-\\sin x)^2$, so the root is $|\\cos x-\\sin x|$. The sign changes at $\\dfrac{\\pi}{4}$. Each half gives $\\sqrt2-1$. The total is $2(\\sqrt2-1)$.",
+      "trick": "$\\sqrt{a^2}=|a|$. Split the integral where the inside changes sign."
+    },
+    {
+      "id": "mat-integrals-071",
+      "q": "If $f(5-x)=f(x)$ and $\\displaystyle\\int_1^4 f(x)\\,dx=6$, then $\\displaystyle\\int_1^4 x\\,f(x)\\,dx$ is equal to",
+      "options": [
+        "$30$",
+        "$6$",
+        "$15$",
+        "$\\dfrac52$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Let $I$ be the integral. Replace $x$ by $1+4-x=5-x$: $I=\\displaystyle\\int_1^4(5-x)f(x)\\,dx$. Adding, $2I=5\\times6=30$. So $I=15$.",
+      "trick": "If $f(a+b-x)=f(x)$, then $\\displaystyle\\int_a^b x f(x)\\,dx=\\dfrac{a+b}{2}\\displaystyle\\int_a^b f(x)\\,dx$."
+    },
+    {
+      "id": "mat-integrals-072",
+      "q": "$\\displaystyle\\int \\sqrt{x^2+4x+13}\\,dx$ is equal to",
+      "options": [
+        "$\\dfrac{x+2}{2}\\sqrt{x^2+4x+13}-\\dfrac92\\ln\\left|x+2+\\sqrt{x^2+4x+13}\\right|+C$",
+        "$\\dfrac{x+2}{2}\\sqrt{x^2+4x+13}+9\\ln\\left|x+2+\\sqrt{x^2+4x+13}\\right|+C$",
+        "$(x+2)\\sqrt{x^2+4x+13}+\\dfrac92\\ln\\left|x+2+\\sqrt{x^2+4x+13}\\right|+C$",
+        "$\\dfrac{x+2}{2}\\sqrt{x^2+4x+13}+\\dfrac92\\ln\\left|x+2+\\sqrt{x^2+4x+13}\\right|+C$"
+      ],
+      "answer": 3,
+      "difficulty": "medium",
+      "explanation": "$x^2+4x+13=(x+2)^2+3^2$. Use the $\\sqrt{t^2+a^2}$ formula with $t=x+2$ and $a=3$. The log term has $\\dfrac{a^2}{2}=\\dfrac92$.",
+      "trick": "$\\displaystyle\\int\\sqrt{t^2+a^2}\\,dt=\\dfrac t2\\sqrt{t^2+a^2}+\\dfrac{a^2}{2}\\ln|t+\\sqrt{t^2+a^2}|+C$. Complete the square first."
+    },
+    {
+      "id": "mat-integrals-073",
+      "q": "$\\displaystyle\\int e^x\\,\\dfrac{x^2+1}{(x+1)^2}\\,dx$ is equal to",
+      "options": [
+        "$e^x\\left(\\dfrac{x-1}{x+1}\\right)+C$",
+        "$e^x\\left(\\dfrac{x+1}{x-1}\\right)+C$",
+        "$\\dfrac{e^x}{x+1}+C$",
+        "$\\dfrac{2e^x}{(x+1)^2}+C$"
+      ],
+      "answer": 0,
+      "difficulty": "hard",
+      "explanation": "Write $x^2+1=(x^2-1)+2$. The integrand is $e^x\\left[\\dfrac{x-1}{x+1}+\\dfrac{2}{(x+1)^2}\\right]$. Here $f(x)=\\dfrac{x-1}{x+1}$ and $f'(x)=\\dfrac{2}{(x+1)^2}$. So the answer is $e^xf(x)+C$.",
+      "trick": "$\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$. Split the fraction to find $f$ and $f'$."
+    },
+    {
+      "id": "mat-integrals-074",
+      "q": "$\\displaystyle\\int \\dfrac{dx}{x(x^4+1)}$ is equal to",
+      "options": [
+        "$\\dfrac14\\ln\\left(\\dfrac{x^4+1}{x^4}\\right)+C$",
+        "$\\dfrac14\\ln\\left(\\dfrac{x^4}{x^4+1}\\right)+C$",
+        "$\\ln\\left(\\dfrac{x^4}{x^4+1}\\right)+C$",
+        "$\\dfrac14\\ln(x^4+1)+C$"
+      ],
+      "answer": 1,
+      "difficulty": "medium",
+      "explanation": "Multiply top and bottom by $x^3$ and put $t=x^4$. The integral is $\\dfrac14\\displaystyle\\int\\dfrac{dt}{t(t+1)}=\\dfrac14\\ln\\left(\\dfrac{t}{t+1}\\right)+C$ with $t=x^4$.",
+      "trick": "$\\displaystyle\\int\\dfrac{dx}{x(x^n+1)}=\\dfrac1n\\ln\\left|\\dfrac{x^n}{x^n+1}\\right|+C$."
+    },
+    {
+      "id": "mat-integrals-075",
+      "q": "If $a$ is a constant, then $\\displaystyle\\int\\dfrac{\\sin x}{\\sin(x-a)}\\,dx$ is equal to",
+      "options": [
+        "$x\\cos a-\\sin a\\,\\ln|\\sin(x-a)|+C$",
+        "$x\\sin a+\\cos a\\,\\ln|\\sin(x-a)|+C$",
+        "$x\\cos a+\\sin a\\,\\ln|\\sin(x-a)|+C$",
+        "$x\\cos a+\\sin a\\,\\ln|\\cos(x-a)|+C$"
+      ],
+      "answer": 2,
+      "difficulty": "medium",
+      "explanation": "Write $\\sin x=\\sin[(x-a)+a]=\\sin(x-a)\\cos a+\\cos(x-a)\\sin a$. The integrand becomes $\\cos a+\\sin a\\cot(x-a)$. Integrate to get $x\\cos a+\\sin a\\,\\ln|\\sin(x-a)|+C$.",
+      "trick": "Write the angle on top as (angle below) $\\pm\\,a$, then expand."
+    },
+    {
+      "id": "mat-integrals-076",
+      "q": "If $[t]$ denotes the greatest integer not greater than $t$, then $\\displaystyle\\int_0^{3/2}[x^2]\\,dx$ is equal to",
+      "options": [
+        "$2+\\sqrt2$",
+        "$\\dfrac98$",
+        "$\\sqrt2-1$",
+        "$2-\\sqrt2$"
+      ],
+      "answer": 3,
+      "difficulty": "hard",
+      "explanation": "$[x^2]=0$ on $(0,1)$, $1$ on $(1,\\sqrt2)$ and $2$ on $\\left(\\sqrt2,\\dfrac32\\right)$. The integral is $(\\sqrt2-1)+2\\left(\\dfrac32-\\sqrt2\\right)=2-\\sqrt2$.",
+      "trick": "For $[x^2]$, split at $1,\\sqrt2,\\sqrt3,\\ldots$ where $x^2$ is a whole number."
+    },
+    {
+      "id": "mat-integrals-077",
+      "q": "$\\displaystyle\\int_0^1\\tan^{-1}x\\,dx$ is equal to",
+      "options": [
+        "$\\dfrac{\\pi}{4}-\\dfrac12\\ln2$",
+        "$\\dfrac{\\pi}{4}+\\dfrac12\\ln2$",
+        "$\\dfrac{\\pi}{4}-\\ln2$",
+        "$\\dfrac12$"
+      ],
+      "answer": 0,
+      "difficulty": "medium",
+      "explanation": "Use parts with $1$ as the second function: $\\left[x\\tan^{-1}x\\right]_0^1-\\displaystyle\\int_0^1\\dfrac{x}{1+x^2}\\,dx=\\dfrac{\\pi}{4}-\\dfrac12\\ln2$.",
+      "trick": "For a single inverse trig function or log, take $1$ as the second function and use parts."
+    },
+    {
+      "id": "mat-integrals-078",
+      "q": "$\\displaystyle\\int_0^{\\pi}\\dfrac{x}{1+\\sin x}\\,dx$ is equal to",
+      "options": [
+        "$\\dfrac{\\pi}{2}$",
+        "$\\pi$",
+        "$2\\pi$",
+        "$\\dfrac{\\pi^2}{4}$"
+      ],
+      "answer": 1,
+      "difficulty": "hard",
+      "explanation": "Replace $x$ by $\\pi-x$ and add: $2I=\\pi\\displaystyle\\int_0^{\\pi}\\dfrac{dx}{1+\\sin x}$. Now $\\dfrac{1}{1+\\sin x}=\\sec^2x-\\sec x\\tan x$, and $\\displaystyle\\int_0^{\\pi}\\dfrac{dx}{1+\\sin x}=2$. So $2I=2\\pi$ and $I=\\pi$.",
+      "trick": "$\\displaystyle\\int_0^{\\pi}x\\,f(\\sin x)\\,dx=\\dfrac{\\pi}{2}\\displaystyle\\int_0^{\\pi}f(\\sin x)\\,dx$."
+    },
+    {
+      "id": "mat-integrals-079",
+      "q": "For $x>0$, $\\displaystyle\\int\\dfrac{x^2+1}{x^4+1}\\,dx$ is equal to",
+      "options": [
+        "$\\tan^{-1}\\left(\\dfrac{x^2-1}{\\sqrt2\\,x}\\right)+C$",
+        "$\\dfrac{1}{\\sqrt2}\\tan^{-1}\\left(\\dfrac{x^2+1}{\\sqrt2\\,x}\\right)+C$",
+        "$\\dfrac{1}{\\sqrt2}\\tan^{-1}\\left(\\dfrac{x^2-1}{\\sqrt2\\,x}\\right)+C$",
+        "$\\dfrac{1}{\\sqrt2}\\tan^{-1}(x^2)+C$"
+      ],
+      "answer": 2,
+      "difficulty": "hard",
+      "explanation": "Divide top and bottom by $x^2$: $\\displaystyle\\int\\dfrac{1+\\frac{1}{x^2}}{x^2+\\frac{1}{x^2}}\\,dx$. Put $t=x-\\dfrac1x$. Then $x^2+\\dfrac{1}{x^2}=t^2+2$. The integral is $\\displaystyle\\int\\dfrac{dt}{t^2+2}=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{t}{\\sqrt2}+C$, where $t=\\dfrac{x^2-1}{x}$.",
+      "trick": "With $x^2+1$ on top of $x^4+1$, divide by $x^2$ and put $t=x-\\dfrac1x$. With $x^2-1$ on top, put $t=x+\\dfrac1x$."
+    },
+    {
+      "id": "mat-integrals-080",
+      "q": "If $f(x)=\\displaystyle\\int_0^x t\\sin t\\,dt$, then $f'(x)$ is equal to",
+      "options": [
+        "$\\sin x+x\\cos x$",
+        "$x\\cos x$",
+        "$\\sin x-x\\cos x$",
+        "$x\\sin x$"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "By the first fundamental theorem of calculus, the derivative of $\\displaystyle\\int_0^x g(t)\\,dt$ is $g(x)$. Here $g(t)=t\\sin t$, so $f'(x)=x\\sin x$.",
+      "trick": "For a constant $a$ and continuous $g$, $\\dfrac{d}{dx}\\displaystyle\\int_a^x g(t)\\,dt=g(x)$."
     }
   ]
 }
