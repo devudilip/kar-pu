@@ -228,7 +228,7 @@ for (const s of SUBJECTS) {
     const body = `<h1>KCET ${esc(c.name)}: practice questions, formulas and solved examples</h1>
 <p class="meta">${pucLabel(c.puc)} ${s.name} · ${freq}${askedIn}</p>
 <p><a class="btn" href="${appBase}?tab=practice">Practise all ${n} questions free →</a></p>
-<p class="links"><a href="${appBase}">Notes in the app</a> · <a href="${appBase}?tab=pyq">All past KCET questions in the app</a> · <a href="/kcet/${s.id}/">All ${s.name} chapters</a></p>
+<p class="links"><a href="${appBase}">Notes in the app</a>${s.id === 'biology' ? '' : ` · <a href="${appBase}?tab=pyq">All past KCET questions in the app</a>`} · <a href="/kcet/${s.id}/">All ${s.name} chapters</a></p>
 <section>
 <h2>${esc(c.name)}: key formulas and notes</h2>
 <div class="notes">${c.notes || '<p class="muted">Notes for this chapter are not written yet.</p>'}</div>
@@ -284,7 +284,7 @@ ${group(2)}
 ${subjPapers.length ? `<section><h2>KCET ${s.name} past papers</h2><p class="chips">${subjPapers.map((p) => `<a href="${paperPath(p)}">${p.year}</a>`).join(' ')}</p></section>` : ''}`;
   add(path, page({ path, track: 'lesson',
     title: `KCET ${s.name} Chapter-wise Practice Questions and Notes (1st and 2nd PUC) | Sirigannada`,
-    description: `Free KCET ${s.name} preparation, chapter by chapter: notes, formulas and ${total} practice questions with answers and solutions, plus past KCET questions for every chapter.`,
+    description: `Free KCET ${s.name} preparation, chapter by chapter: notes, formulas and ${total} practice questions with answers and solutions${s.id === 'biology' ? '' : ', plus past KCET questions for every chapter'}.`,
     crumbs: [homeCrumb, kcetCrumb, subjCrumb(s.id)], body }));
 }
 
