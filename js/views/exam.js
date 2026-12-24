@@ -28,6 +28,15 @@ export function applyResume(state, now) {
   const d = Math.max(0, now - (state.pausedAt ?? now));
   return { ...state, paused: false, pausedAt: null, endAt: state.endAt + d, pausedMs: (state.pausedMs || 0) + d };
 }
+// Time spent on each question, in ms. Called every second and whenever the question on screen changes: the time
+// since the last call goes to the question that was on screen. A gap longer than `cap` (app closed, phone asleep,
+// tab in the background) is counted as `cap`, so time away from the test is never blamed on a question.
+export function accrue(state, now, visible = true, cap = 2000) {
+  const spent = state.spent || Array(state.qs.length).fill(0);
+  const i = state.timedIdx ?? state.idx;
+  if (!state.paused && visible && state.timedAt != null) spent[i] += Math.min(cap, Math.max(0, now - state.timedAt));
+  return Object.assign(state, { spent, timedIdx: state.idx, timedAt: now });
+}
 // Seconds left on the clock; frozen at the moment of pausing while paused.
 export const timeLeft = (state, now) => (state.endAt - (state.paused ? state.pausedAt : now)) / 1000;
 
@@ -56,6 +65,8 @@ export default async function exam() {
     state = { cfg, qs, answers: Array(qs.length).fill(null), review: Array(qs.length).fill(false), idx: 0, start: Date.now(), endAt: Date.now() + cfg.minutes * 60000 };
     persistState(state);
   }
+  state.timedAt = null; state.timedIdx = state.idx; // time away (a reload, a closed tab) is not counted against a question
+  const track = () => accrue(state, Date.now(), document.visibilityState !== 'hidden');
   const persist = () => persistState(state);
   const { qs } = state;
   const pausable = isPausable(state.cfg);
@@ -78,6 +89,7 @@ export default async function exam() {
 
   const qBox = node.querySelector('#q');
   function renderQ() {
+    track(); // close the time of the question that was on screen
     const i = state.idx, q = qs[i], p = !!state.paused;
     const dis = p ? 'disabled' : '';
     node.querySelector('#counter').textContent = `Question ${i + 1} of ${qs.length}${q.subject ? ' · ' + SUBJECTS.find((s) => s.id === q.subject)?.name : ''}`;
@@ -118,6 +130,7 @@ export default async function exam() {
   const timerEl = node.querySelector('#timer');
   let submitted = false;
   const tick = () => {
+    track();
     const left = timeLeft(state, Date.now());
     timerEl.textContent = fmtTime(left);
     timerEl.classList.toggle('low', left < 300);
@@ -147,9 +160,10 @@ export default async function exam() {
   function finish() {
     if (submitted) return; submitted = true; clearInterval(interval);
     document.removeEventListener('visibilitychange', onVisibility);
+    track();
     if (state.paused) state = applyResume(state, Date.now());
     const pausedSec = Math.round((state.pausedMs || 0) / 1000);
-    const items = qs.map((q, i) => ({ qid: q.id, subject: q.subject, chapter: q.chapter, chosen: state.answers[i], correct: q.answer, also: q.alsoCorrect || [], grace: !!q.grace, review: state.review[i] }));
+    const items = qs.map((q, i) => ({ qid: q.id, subject: q.subject, chapter: q.chapter, chosen: state.answers[i], correct: q.answer, also: q.alsoCorrect || [], grace: !!q.grace, review: state.review[i], sec: Math.round((state.spent?.[i] || 0) / 1000) }));
     let correct = 0, wrong = 0, skipped = 0;
     for (const it of items) { const ok = it.chosen === it.correct || it.also.includes(it.chosen) || (it.grace && it.chosen !== null); if (it.chosen === null) skipped++; else if (ok) correct++; else wrong++; if (it.chosen !== null) store.recordAttempt(it.qid, ok); }
     const test = { id: 't' + Date.now(), title: state.cfg.title, date: Date.now(), cfg: state.cfg, total: qs.length, correct, wrong, skipped, timeTaken: Math.max(0, Math.round((Date.now() - state.start) / 1000) - pausedSec), pausedSec, items, pyq: state.cfg.pyq || null };

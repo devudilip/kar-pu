@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 
 const mem = {}; globalThis.localStorage = { getItem: (k) => (k in mem ? mem[k] : null), setItem: (k, v) => { mem[k] = String(v); }, removeItem: (k) => { delete mem[k]; } };
-const { applyPause, applyResume, timeLeft, isPausable } = await import('../js/views/exam.js');
+const { applyPause, applyResume, timeLeft, isPausable, accrue } = await import('../js/views/exam.js');
 let passed = 0; const t = (name, fn) => { fn(); passed++; console.log('ok  ', name); };
 
 const base = () => ({ cfg: { chapter: { subject: 'physics', slug: 'x' } }, start: 0, endAt: 600000 });
@@ -48,6 +48,24 @@ t('state survives JSON round-trip (reload while paused)', () => {
 t('clock going backwards never shortens time', () => {
   const s = applyResume(applyPause(base(), 100000), 90000);
   assert.equal(s.endAt, 600000); assert.equal(s.pausedMs, 0);
+});
+
+t('time per question: goes to the question on screen, gaps are capped, pauses and hidden tabs do not count', () => {
+  let s = { qs: [{}, {}, {}], idx: 0 };
+  s = accrue(s, 1000);            // first call only starts the clock
+  s = accrue(s, 2000); s = accrue(s, 3000);
+  assert.deepEqual(s.spent, [2000, 0, 0]);
+  s.idx = 2; s = accrue(s, 3500); // the half second before moving still belongs to question 1
+  assert.deepEqual(s.spent, [2500, 0, 0]);
+  s = accrue(s, 4500);
+  assert.deepEqual(s.spent, [2500, 0, 1000]);
+  s = accrue(s, 904500);          // phone asleep for 15 minutes: counted as the cap only
+  assert.deepEqual(s.spent, [2500, 0, 3000]);
+  s = accrue(s, 905500, false);   // tab hidden
+  s.paused = true; s = accrue(s, 906500);
+  assert.deepEqual(s.spent, [2500, 0, 3000]);
+  s.paused = false; s = accrue(s, 907000);
+  assert.deepEqual(s.spent, [2500, 0, 3500]);
 });
 
 console.log(`\n${passed} passed`);
