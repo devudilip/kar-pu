@@ -4,7 +4,7 @@ import fs from 'node:fs';
 const root = new URL('../', import.meta.url).pathname;
 const syl = JSON.parse(fs.readFileSync(root + 'data/syllabus.json', 'utf8'));
 const dir = root + 'data/pyq/';
-const files = fs.readdirSync(dir).filter((f) => /^\d{4}-(physics|chemistry|maths)\.json$/.test(f)).sort();
+const files = fs.readdirSync(dir).filter((f) => /^\d{4}-(physics|chemistry|maths|biology)\.json$/.test(f)).sort();
 const only = process.argv[2];
 // Key provenance from the research archive's PAIRING-STATUS.tsv (if present)
 const prov = {};

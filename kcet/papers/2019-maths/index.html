@@ -30,7 +30,7 @@
 <main class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">KCET Prep</a></li><li><a href="/kcet/">KCET</a></li><li><a href="/kcet/papers/">Past papers</a></li><li aria-current="page">KCET 2019 Mathematics</li></ol></nav>
 <h1>KCET 2019 Mathematics question paper with answers and solutions</h1>
-<p class="meta">60 questions · version code A-1 · official KEA answer key</p>
+<p class="meta">60 questions · version code A-1 · official KEA answer key · 2 disputed keys marked</p>
 <p><a class="btn" href="/#/pyq">Attempt this paper as a timed test →</a></p>
 <p class="links"><a href="/#/pyq/2019-maths.json">Browse in the app</a> · <a href="/kcet/papers/">All past papers</a> · <a href="/kcet/maths/">Mathematics chapters</a></p>
 <p class="muted">These are official past KCET questions published by KEA, transcribed with the official KEA answer key (KEA question paper (copy) + KEA answer key column A1). Where the key contradicts the standard textbook answer, the question is marked disputed and both are explained.</p>
@@ -90,12 +90,13 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2019 Q7 · <a href="/kcet/maths/probability-2/">Probability</a></p>
+<p class="qmeta">KCET 2019 Q7 · <a href="/kcet/maths/probability-2/">Probability</a> <span class="pill warn">key disputed</span></p>
 <div class="qtext">A random variable X has the probability distribution $P(X=1)=k-1$, $P(X=2)=3k$, $P(X=3)=k$, $P(X=4)=3k$, $P(X=5)=3k^2$, $P(X=6)=k^2$, $P(X=7)=k^2+k$. Then the value of k is</div>
 <ol class="opts" type="A"><li>$\dfrac{1}{5}$</li><li>$-2$</li><li>$\dfrac{2}{7}$</li><li>$\dfrac{1}{10}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
-<p><b>Answer: A.</b> $\dfrac{1}{5}$</p>
-<div>Summing all probabilities to 1 gives $5k^2+9k-2=0$, i.e. $(5k-1)(k+2)=0$, so $k=\dfrac{1}{5}$ (rejecting the negative root).</div>
+<p><b>Official KEA key: A.</b> $\dfrac{1}{5}$</p>
+<div>The probabilities must add up to 1: $(k-1)+3k+k+3k+3k^2+k^2+(k^2+k)=1$, so $5k^2+9k-2=0$, i.e. $(5k-1)(k+2)=0$, giving $k=\dfrac{1}{5}$ or $k=-2$. $k=-2$ makes $P(X=2)=3k$ negative, so the official key credits $k=\dfrac{1}{5}$. Note that the printed table is itself faulty: with $k=\dfrac{1}{5}$, $P(X=1)=k-1=-\dfrac{4}{5}$, which no probability can be.</div>
+<p class="warn"><b>Official key disputed:</b> The paper prints $P(X=1)=k-1$, which is negative for $k=\dfrac{1}{5}$, so no value of k gives a valid distribution. The official key $\dfrac{1}{5}$ uses only the condition that the probabilities add up to 1.</p>
 </div></details>
 </article>
 <article class="q">
@@ -470,12 +471,13 @@
 </div></details>
 </article>
 <article class="q">
-<p class="qmeta">KCET 2019 Q49 · <a href="/kcet/maths/continuity-and-differentiability/">Continuity and Differentiability</a></p>
+<p class="qmeta">KCET 2019 Q49 · <a href="/kcet/maths/continuity-and-differentiability/">Continuity and Differentiability</a> <span class="pill warn">key disputed</span></p>
 <div class="qtext">If $f(x)=\sin^{-1}\left[\dfrac{2^{x+1}}{1+4^x}\right]$, then $f'(0)=$</div>
 <ol class="opts" type="A"><li>$2\log2$</li><li>$\log2$</li><li>$\dfrac{2\log2}{5}$</li><li>$\dfrac{4\log2}{5}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
-<p><b>Answer: B.</b> $\log2$</p>
-<div>With $t=2^x$, $f(x)=2\tan^{-1}(2^x)$ for $x\le0$; $f'(x)=\dfrac{2\cdot2^x\ln2}{1+4^x}$, so $f'(0)=\dfrac{2\ln2}{2}=\log2$.</div>
+<p><b>Official KEA key: B.</b> $\log2$</p>
+<div>Put $t=2^x$. Then $f(x)=\sin^{-1}\left(\dfrac{2t}{1+t^2}\right)$, which equals $2\tan^{-1}(2^x)$ for $x\le0$ and $\pi-2\tan^{-1}(2^x)$ for $x\ge0$. For $x<0$, $f'(x)=\dfrac{2\cdot2^x\log2}{1+4^x}$, which tends to $\log2$ at $x=0$. For $x>0$ the sign is reversed, giving $-\log2$. So strictly $f'(0)$ does not exist. The official key credits $\log2$, which comes from using $f(x)=2\tan^{-1}(2^x)$ at $x=0$.</div>
+<p class="warn"><b>Official key disputed:</b> Strictly, $f&#39;(0)$ does not exist: the left derivative is $\log2$ and the right derivative is $-\log2$. No option says this, and the official key credits $\log2$, the value from the usual $2\tan^{-1}(2^x)$ formula.</p>
 </div></details>
 </article>
 <article class="q">

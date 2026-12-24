@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const PFX = { physics: 'phy', chemistry: 'che', maths: 'mat' };
+const PFX = { physics: 'phy', chemistry: 'che', maths: 'mat', biology: 'bio' };
 const FIELDS = ['q', 'options', 'answer', 'alsoCorrect', 'grace', 'disputed', 'note', 'figure', 'explanation'];
 // Stable id of a past-paper question; the app records attempts and bookmarks under it (see pyqId in js/data.js).
 export const pyqId = (year, subject, n) => `kcet-${year}-${PFX[subject]}-${String(n).padStart(2, '0')}`;

@@ -16,7 +16,7 @@ for (const p of idx.papers.filter((p) => years.includes(p.year))) {
   }
 }
 let changed = 0;
-for (const s of ['physics', 'chemistry', 'maths']) for (const c of syl[s]) {
+for (const s of ['physics', 'chemistry', 'maths', 'biology']) for (const c of syl[s] || []) {
   const avg = (counts[s + '/' + c.slug] || 0) / years.length;
   const w = Math.max(1, Math.round(avg));
   if (w !== c.weight) { c.weight = w; changed++; }

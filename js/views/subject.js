@@ -7,7 +7,7 @@ export default async function subject([id]) {
   if (!s) throw new Error('Unknown subject');
   const syl = await syllabus();
   const chapters = syl[id];
-  const pys = (syl.pyqYears || []).slice(0, 5); const hasPyq = pys.length > 0 && id !== 'biology'; // no Biology past papers yet
+  const pys = (syl.pyqYears || []).slice(0, 5); const hasPyq = pys.length > 0;
 
   const list = (puc) => chapters.filter((c) => c.puc === puc).map((c) => {
     const st = c.count ? store.prefixStats(`${PFX[id]}-${c.slug}-`, c.count) : null;

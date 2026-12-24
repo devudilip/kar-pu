@@ -16,7 +16,7 @@ const { savedExam, clearExam, SAVE_KEY } = await import('../js/views/exam.js');
 let passed = 0; const t = async (name, fn) => { await fn(); passed++; console.log('ok  ', name); };
 
 const syl = read('data/syllabus.json'), idx = read('data/pyq/index.json');
-const PFX = { physics: 'phy', chemistry: 'che', maths: 'mat' };
+const PFX = { physics: 'phy', chemistry: 'che', maths: 'mat', biology: 'bio' };
 
 await t('pyqId format', () => { assert.equal(pyqId(2024, 'physics', 4), 'kcet-2024-phy-04'); assert.equal(pyqId(2009, 'maths', 60), 'kcet-2009-mat-60'); });
 

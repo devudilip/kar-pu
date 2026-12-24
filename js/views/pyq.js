@@ -1,11 +1,13 @@
-import { SUBJECTS, pyqIndex, pyqPaper, pyqId, KCET } from '../data.js';
+import { SUBJECTS, mySubjects, pyqIndex, pyqPaper, pyqId, KCET } from '../data.js';
 import { store } from '../store.js';
 import { launchExam } from './tests.js';
 import { el, esc, math, optionButton, LETTERS, reportLink, bindReportLinks } from '../ui.js';
 
 export default async function pyq([file], query = {}) {
   if (file) return browse(file, query);
-  const idx = await pyqIndex();
+  const idx = { ...(await pyqIndex()) }; // copy: the loaded index is shared and must not be changed
+  const mine = mySubjects().map((s) => s.id); // papers for the student's subjects (PCM, PCB or all four)
+  idx.papers = idx.papers.filter((p) => mine.includes(p.subject));
   const years = [...new Set(idx.papers.map((p) => p.year))].sort((a, b) => b - a);
   const node = el(`<div>
     <h1>Past papers</h1>
