@@ -22,16 +22,25 @@ t('one item per line, titles in brackets, lists of different length', () => {
   assert.deepEqual(k.heads, ['Column I (Method)', 'Column II (Examples)']);
   assert.equal(k.right.length, 2, 'stops when the markers stop running in order'); assert.match(k.right[1][1], /Copper T/);
 });
+t('other ways of typing a matching question', () => {
+  const a = matchLists('Match the hormone with its site of production:\n\nHormone: a) hCG; b) Relaxin\n\nSite of production: i) Ovary; ii) Placenta');
+  assert.deepEqual(a.heads, ['Hormone', 'Site of production']); assert.deepEqual(a.right, [['i)', 'Ovary'], ['ii)', 'Placenta']]);
+  const b = matchLists('Match the following acids with their pKa values:\na. Phenol   i. 16\nb. Ethanol   ii. 10');
+  assert.deepEqual(b.left, [['a.', 'Phenol'], ['b.', 'Ethanol']]); assert.deepEqual(b.right, [['i.', '16'], ['ii.', '10']]);
+  const c = matchLists('Match the following: I. Zn$^{2+}$, II. Cu$^{2+}$ with i. d$^8$ configuration, ii. Colourless. Codes:');
+  assert.deepEqual(c.left.map((x) => x[1]), ['Zn$^{2+}$', 'Cu$^{2+}$']); assert.equal(c.right[1][1], 'Colourless'); assert.equal(c.tail, 'Codes:');
+  assert.equal(matchLists('Statement I: 1. this is true, 2. that is true. Statement II: a. one, b. two. Which is correct?'), null, 'needs the word match');
+});
 t('other questions are left alone', () => {
   for (const s of ['Which of the following is correctly matched?', 'In Column I of the periodic table, which element is largest?', 'List I: 1. only one item. List II: p. one', '', null]) assert.equal(matchLists(s), null);
   assert.equal(matchHtml('What is 2 + 2?'), null);
 });
 t('every matching question in the data keeps all its words', () => {
-  const norm = (s) => s.replace(/[\s,;.:]/g, ''); let seen = 0, laid = 0;
+  const norm = (s) => [...s.replace(/[\s,;.:]/g, '')].sort().join(''); let seen = 0, laid = 0; // same letters, whatever the order
   const walk = (d) => { for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) { if (!/^(raw|fig)$/.test(f)) walk(p); continue; } if (!f.endsWith('.json')) continue;
     let j; try { j = JSON.parse(readFileSync(p, 'utf8')); } catch { continue; }
     for (const q of Array.isArray(j.questions) ? j.questions : []) { if (typeof q.q !== 'string') continue; seen++; const m = matchLists(q.q); if (!m) continue; laid++;
-      const back = norm(m.intro + m.heads[0] + m.left.map((i) => i.join('')).join('') + m.heads[1] + m.right.map((i) => i.join('')).join('') + m.tail);
+      const back = norm(m.intro + m.heads[0] + m.left.map((i) => i.join('')).join('') + m.heads[1] + m.right.map((i) => i.join('')).join('') + m.tail + (m.glue || ''));
       assert.equal(back, norm(q.q), `${p} ${q.id || q.n}: words lost`);
       assert.ok(m.left.length >= 2 && m.right.length >= 2, `${p} ${q.id || q.n}`);
       const opts = (q.options || []).join(' '); for (const [k] of m.left) { const bare = k.replace(/[().]/g, ''); assert.ok(new RegExp(`(^|[^A-Za-z0-9])${bare}([^A-Za-z0-9]|$)`).test(opts), `${p} ${q.id || q.n}: marker ${k} is not used in the options`); } } } };

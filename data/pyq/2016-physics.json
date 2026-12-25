@@ -73,7 +73,7 @@
   },
   {
    "n": 6,
-   "q": "Which of the points is likely position of the centre of mass of the system shown in the figure? [Figure: a rectangular box is divided along its diagonal into an upper-left triangular region marked 'Air' and a lower-right triangular region marked 'Sand' (much denser than air); four points A, B, C, D lie in order along the diagonal, with A nearest the Air corner and D nearest the Sand corner]",
+   "q": "Which of the points is likely position of the centre of mass of the system shown in the figure? [Figure: a rectangular box is divided along its diagonal into an upper-left triangular region marked 'Air' and a lower-right triangular region marked 'Sand' (much denser than air); four points are marked: A and B in the air region, C on the dividing line and D in the sand region]",
    "options": [
     "A",
     "D",
@@ -81,8 +81,9 @@
     "C"
    ],
    "answer": 1,
+   "img": "data/pyq/fig/2016-physics-q6.webp",
    "chapter": "System of Particles and Rotational Motion",
-   "explanation": "Since sand is far denser than air, the centre of mass of the system lies well inside the sand region, i.e. at the point closest to the sand corner along the diagonal, which is D."
+   "explanation": "Since sand is far denser than air, the centre of mass of the system lies well inside the sand region. D is the only point marked inside the sand."
   },
   {
    "n": 7,
@@ -107,6 +108,8 @@
     "g increases linearly from 0 at x = 0 to a maximum at x = R, then decreases (as $1/x^2$) for x > R"
    ],
    "answer": 3,
+   "img": "data/pyq/fig/2016-physics-q8.webp",
+   "imgOpts": true,
    "chapter": "Gravitation",
    "explanation": "Inside the earth $g \\propto x$ (rises linearly from 0 at the centre), and outside $g \\propto 1/x^2$ (falls off), so g peaks at x = R."
   },
@@ -135,6 +138,7 @@
     "1 : 2"
    ],
    "answer": 0,
+   "img": "data/pyq/fig/2016-physics-q10.webp",
    "chapter": "Mechanical Properties of Fluids",
    "explanation": "By continuity, $v \\propto 1/d^2$. $v_A/v_B = (d_B/d_A)^2 = (10/5)^2 = 4:1$."
   },
@@ -279,6 +283,7 @@
     "80 C"
    ],
    "answer": 0,
+   "img": "data/pyq/fig/2016-physics-q21.webp",
    "chapter": "Electrostatic Potential and Capacitance",
    "explanation": "In steady state no current flows in the capacitor branch, so no drop across its 20 Ω; the capacitor sees the same voltage as across the 4 Ω branch. Current in the 5 V loop: $I=5/(1+4)=1$ A, so voltage across the 4 Ω (= across capacitor) is 4 V. Charge $=CV=8\\times4=32$ C."
   },
@@ -292,6 +297,7 @@
     "$\\dfrac{3\\epsilon_0 A}{d}$"
    ],
    "answer": 2,
+   "img": "data/pyq/fig/2016-physics-q22.webp",
    "chapter": "Electrostatic Potential and Capacitance",
    "explanation": "With plates 2 and 4 tied together as a common node M, the gap 1-2 gives a capacitor $C_0=\\epsilon_0A/d$ between X and M, while the gaps 2-3 and 3-4 give two capacitors $C_0$ in parallel between M and Y (total $2C_0$); these combine in series (X-M-Y) to give $C_{eq}=\\dfrac{C_0\\cdot2C_0}{C_0+2C_0}=\\dfrac{2}{3}C_0$."
   },
@@ -318,6 +324,7 @@
     "$\\dfrac{m}{R_0}$"
    ],
    "answer": 3,
+   "img": "data/pyq/fig/2016-physics-q24.webp",
    "chapter": "Current Electricity",
    "explanation": "$R=R_0[1+\\alpha(T-T_0)]=R_0+(R_0\\alpha)(T-T_0)$, so slope $m=R_0\\alpha$, giving $\\alpha=m/R_0$."
   },
@@ -331,6 +338,7 @@
     "6 V"
    ],
    "answer": 1,
+   "img": "data/pyq/fig/2016-physics-q25.webp",
    "chapter": "Current Electricity",
    "explanation": "Since the two cells oppose each other around the loop, the net EMF is $6-4=2$ V driving current $I=\\dfrac{2}{2+8}=0.2$ A. Going from A to B (with the current) through the 4 V cell (a 4 V drop, since it opposes the current) and the 8 Ω resistor (a further $0.2\\times8=1.6$ V drop) gives $V_A-V_B=4+1.6=5.6$ V."
   },
@@ -344,6 +352,7 @@
     "4.8 V"
    ],
    "answer": 3,
+   "img": "data/pyq/fig/2016-physics-q26.webp",
    "chapter": "Current Electricity",
    "explanation": "By Millman's theorem, $V_O=\\dfrac{8/2+4/4+2/2}{1/2+1/4+1/2}=\\dfrac{4+1+1}{1.25}=4.8$ V."
   },
@@ -357,6 +366,7 @@
     "$\\dfrac{20}{3}$ Ω"
    ],
    "answer": 0,
+   "img": "data/pyq/fig/2016-physics-q27.webp",
    "chapter": "Current Electricity",
    "explanation": "From A to B there are two similar paths: A to T to B and A to P to B, each made of two 10 Ω resistors. The branch joining P and T (10 + 10 = 20 Ω) is the bridge arm. Since $\\dfrac{R_{AT}}{R_{TB}}=\\dfrac{R_{AP}}{R_{PB}}=\\dfrac{10}{10}=1$, the Wheatstone bridge is balanced, so P and T are at the same potential and no current flows between them. The two paths of $10+10=20$ Ω are then in parallel: $R_{AB}=\\dfrac{20\\times 20}{20+20}=10$ Ω."
   },
@@ -409,6 +419,7 @@
     "$\\dfrac{\\mu_0 i}{6}\\left[\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\right]$"
    ],
    "answer": 0,
+   "img": "data/pyq/fig/2016-physics-q31.webp",
    "chapter": "Moving Charges and Magnetism",
    "explanation": "The straight radial segments produce no field at O; the two arcs (angle $60°=\\pi/3$) carry current in opposite sense about O, giving $B=\\dfrac{\\mu_0 i\\theta}{4\\pi}\\left[\\dfrac1{R_1}-\\dfrac1{R_2}\\right]=\\dfrac{\\mu_0 i}{12}\\left[\\dfrac1{R_1}-\\dfrac1{R_2}\\right]$."
   },
@@ -591,6 +602,7 @@
     "$n_1=\\dfrac{n_2+n_3+n_4}{3}$"
    ],
    "answer": 0,
+   "img": "data/pyq/fig/2016-physics-q45.webp",
    "chapter": "Ray Optics and Optical Instruments",
    "explanation": "For parallel slabs, $n_1\\sin\\theta_1=n_4\\sin\\theta_4$; since DE is parallel to AB the angles are equal, so $n_1=n_4$."
   },
@@ -670,6 +682,7 @@
     "$\\nu_3=\\dfrac{\\nu_1+\\nu_2}{2}$"
    ],
    "answer": 2,
+   "img": "data/pyq/fig/2016-physics-q51.webp",
    "chapter": "Dual Nature of Radiation and Matter",
    "explanation": "A larger stopping potential means larger maximum kinetic energy, hence higher frequency; since $|V_{03}|>|V_{02}|>|V_{01}|$, we get $\\nu_3>\\nu_2>\\nu_1$, i.e. $\\nu_1<\\nu_2<\\nu_3$."
   },
@@ -787,6 +800,7 @@
     "OR"
    ],
    "answer": 3,
+   "img": "data/pyq/fig/2016-physics-q60.webp",
    "chapter": "Semiconductor Electronics",
    "explanation": "$Y=\\overline{\\bar A \\cdot \\bar B} = A+B$ by De Morgan's theorem, so the circuit performs the OR operation."
   }
