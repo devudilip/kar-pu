@@ -1,6 +1,6 @@
 import { SUBJECTS, questionsByIds, pyqQuestions, pyqChapter, shuffle, sampleQuestions, chapter } from '../data.js';
 import { store } from '../store.js';
-import { el, esc, math, fmtTime, optionButton, toast } from '../ui.js';
+import { el, esc, math, fmtTime, optionButton, toast, questionHtml } from '../ui.js';
 
 // The test in progress lives in localStorage, not sessionStorage: Android often kills a backgrounded app
 // (or the installed app's tab), and an 80-minute mock must survive that. tests.js writes CONFIG_KEY to start one.
@@ -99,7 +99,7 @@ export default async function exam() {
         <button class="btn" id="resume" style="font-size:1.1rem;padding:14px 36px">▶ Resume</button>
       </div>` : ''}
       ${state.review[i] ? '<div style="margin-bottom:8px"><span class="badge-review">🔖 Marked for review</span></div>' : ''}
-      <div class="question">${q.q}</div>
+      ${questionHtml(q)}
       <div class="options">${q.options.map((o, j) => optionButton(o, j, state.answers[i] === j ? 'selected' : '', p)).join('')}</div>
       <div class="row spread" style="margin-top:12px">
         <button class="btn secondary" id="prev" ${i === 0 || p ? 'disabled' : ''}>← Prev</button>

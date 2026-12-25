@@ -1,7 +1,7 @@
 import { SUBJECTS, questionsByIds, pyqQuestions, syllabus } from '../data.js';
 import { launchExam } from './tests.js';
 import { store } from '../store.js';
-import { el, esc, math, fmtTime, fmtDate, optionButton, figureHtml, LETTERS, reasonChips, bindReasonChips, reportLink, bindReportLinks } from '../ui.js';
+import { el, esc, math, fmtTime, fmtDate, optionButton, LETTERS, reasonChips, bindReasonChips, reportLink, bindReportLinks, questionHtml } from '../ui.js';
 
 export default async function result([id]) {
   const t = store.test(id);
@@ -82,7 +82,7 @@ export default async function result([id]) {
       if (filter === 'wrong' && status !== 'wrong') return ''; if (filter === 'skipped' && status !== 'skipped') return '';
       return `<div class="card" id="rq${i}">
         <div class="row spread muted"><span>Q${i + 1} · ${status === 'right' ? '✅ Correct' : status === 'wrong' ? '❌ Wrong' : '⚪ Skipped'}${it.sec ? ' · ' + mmss(it.sec) : ''}</span><button class="btn small ghost bm" data-q="${q.id}">${store.isBookmarked(q.id) ? '★ Saved' : '☆ Save'}</button></div>
-        <div class="question">${q.q}</div>${figureHtml(q)}
+        ${questionHtml(q)}
         <div class="options">${q.options.map((o, j) => optionButton(o, j, (j === it.correct || (it.also || []).includes(j)) ? 'correct' : j === it.chosen ? 'wrong' : '', true)).join('')}</div>
         <div class="explain"><b>Answer: ${LETTERS[it.correct]}${(it.also || []).length ? ' (KEA also accepted ' + it.also.map((j) => LETTERS[j]).join(', ') + ')' : ''}${q.grace ? ' · KEA awarded grace marks (any answer counted)' : ''}</b>${q.trick ? `<div class="trick">⚡ ${q.trick}</div>` : ''}${q.explanation ? (q.trick ? `<details ${status === 'wrong' ? 'open' : ''}><summary class="muted">Full working</summary><div>${q.explanation}</div></details>` : `<div>${q.explanation}</div>`) : ''}${q.disputed ? `<div class="muted" style="margin-top:6px">⚠️ Official key is disputed: ${esc(q.note || '')}</div>` : ''}</div>
         ${status === 'wrong' ? reasonChips(q.id) : ''}

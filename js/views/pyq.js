@@ -1,7 +1,7 @@
 import { SUBJECTS, mySubjects, pyqIndex, pyqPaper, pyqId, KCET } from '../data.js';
 import { store } from '../store.js';
 import { launchExam } from './tests.js';
-import { el, esc, math, optionButton, figureHtml, figurePill, LETTERS, reportLink, bindReportLinks } from '../ui.js';
+import { el, esc, math, optionButton, figurePill, LETTERS, reportLink, bindReportLinks, questionHtml } from '../ui.js';
 
 export default async function pyq([file], query = {}) {
   if (file) return browse(file, query);
@@ -33,7 +33,7 @@ async function browse(file, query = {}) {
     <p class="muted">${p.questions.length} questions. Tap an option to check. ${p.source ? 'Source: ' + esc(p.source) : ''}</p>
     <div id="list">${p.questions.map((q, i) => `<div class="card" data-i="${i}">
       <div class="muted">Q${q.n || i + 1}${q.chapter ? ' · ' + esc(q.chapter) : ''}${figurePill(q) ? ' · ' + figurePill(q) : ''}${q.disputed ? ' · <span class="pill warn" title="' + esc(q.note || '') + '">key disputed</span>' : ''}</div>
-      <div class="question">${q.q}</div>${figureHtml(q)}
+      ${questionHtml(q)}
       <div class="options">${q.options.map((o, j) => optionButton(o, j)).join('')}</div>
       <div class="exp"></div>
     </div>`).join('')}</div>

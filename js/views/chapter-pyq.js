@@ -1,7 +1,7 @@
 import { pyqIndex, getChapterPyq } from '../data.js';
 import { store } from '../store.js';
 import { launchExam } from './tests.js';
-import { esc, math, toast, optionButton, figureHtml, figurePill, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks } from '../ui.js';
+import { esc, math, toast, optionButton, figurePill, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks, questionHtml } from '../ui.js';
 
 const PAGE = 15;
 
@@ -39,7 +39,7 @@ export async function renderChapterPyq(box, { subject, slug, title }) {
     const pills = [figurePill(q), q.disputed ? `<span class="pill warn" title="${esc(q.note || '')}">key disputed</span>` : '', q.grace ? '<span class="pill">grace mark</span>' : ''].filter(Boolean).join(' ');
     return `<div class="card" data-id="${q.id}">
       <div class="row spread muted" style="margin-bottom:6px"><span><b>KCET ${q.year}</b> · Q${q.n} ${pills}</span><span>${prev ? (prev.last ? '✅' : '❌') : ''} <button class="btn small ghost bm">${store.isBookmarked(q.id) ? '★ Saved' : '☆ Save'}</button></span></div>
-      <div class="question">${q.q}</div>${figureHtml(q)}
+      ${questionHtml(q)}
       <div class="options">${q.options.map((o, j) => optionButton(o, j)).join('')}</div>
       <div class="exp"></div>
     </div>`;

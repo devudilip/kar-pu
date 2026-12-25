@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { matchHtml } from '../js/match.js';
 
 const KATEX = 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist';
 const SITE = 'https://pu.sirigannada.in';
@@ -122,7 +123,7 @@ function practiceQuestion(q, i) {
   const trick = q.trick || q.tip;
   return `<article class="q" id="p${i + 1}">
 <p class="qmeta">Practice Q${i + 1} ${diff}</p>
-<div class="qtext">${q.q}</div>
+<div class="qtext">${matchHtml(q.q) || q.q}</div>
 ${q.img ? `<figure class="qfig"><img src="/${q.img}" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>\n` : ''}${optionsHtml(q)}
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: ${LETTERS[q.answer]}.</b> ${q.options[q.answer]}</p>
@@ -142,7 +143,7 @@ function pyqQuestion(q, label, extra = '') {
   const flags = `${q.figure && !q.img ? ' <span class="pill warn">figure in original paper (not shown)</span>' : ''}${q.disputed ? ' <span class="pill warn">key disputed</span>' : ''}${q.grace ? ' <span class="pill warn">grace</span>' : ''}`;
   return `<article class="q">
 <p class="qmeta">${label}${extra}${flags}</p>
-<div class="qtext">${q.q}</div>
+<div class="qtext">${matchHtml(q.q) || q.q}</div>
 ${q.img ? `<figure class="qfig"><img src="/${q.img}" alt="Diagram from the original KCET paper" loading="lazy"><figcaption>From the original paper.</figcaption></figure>\n` : ''}${optionsHtml(q)}
 ${pyqAnswer(q)}
 </article>`;
@@ -374,6 +375,7 @@ p { margin: .5rem 0; }
 .qmeta { font-size: .85rem; color: var(--muted); margin: 0 0 6px; }
 .qmeta a { display: inline-block; padding: 8px 0; }
 .qtext { font-size: 1.05rem; white-space: pre-line; }
+.match-wrap { overflow-x: auto; } .match { width: 100%; border-collapse: collapse; margin: .6rem 0; font-size: .95rem; } .match th { text-align: left; padding: 5px 8px; border-bottom: 2px solid var(--border, #ddd); } .match td { padding: 5px 8px; vertical-align: top; border-bottom: 1px solid var(--border, #ddd); } .match td.mk { white-space: nowrap; font-weight: 600; width: 1%; padding-right: 2px; }
 .qfig { margin: .6rem 0; } .qfig img { display: block; max-width: 100%; height: auto; background: #fff; border: 1px solid var(--border, #ddd); border-radius: 8px; padding: 4px; } .qfig figcaption { font-size: .8rem; opacity: .75; }
 .opts { padding-left: 1.8rem; margin: .5rem 0; }
 .opts li { margin: .3rem 0; padding-left: .2rem; }

@@ -1,3 +1,4 @@
+import { matchHtml } from './match.js';
 export const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 export const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -33,6 +34,8 @@ export function figureHtml(q) {
   if (!q.img) return '';
   return `<figure class="qfig"><a href="${q.img}" target="_blank" rel="noopener"><img src="${q.img}" alt="Diagram from the original KCET paper" loading="lazy" decoding="async"></a><figcaption>From the original paper. Tap to enlarge.${q.imgOpts ? ' The options in the picture are in the same order as the buttons below.' : ''}</figcaption></figure>`;
 }
+/** A question's text and its diagram. Matching questions show their two lists side by side, as in the printed paper. */
+export function questionHtml(q, style = '') { return `<div class="question"${style ? ` style="${style}"` : ''}>${matchHtml(q.q) || q.q}</div>${figureHtml(q)}`; }
 export const figurePill = (q) => (q.figure && !q.img ? '<span class="pill warn">figure in original</span>' : '');
 
 export function optionButton(text, i, cls = '', disabled = false) {
@@ -47,7 +50,7 @@ export function quiz(container, questions, { onDone, record, start, onProgress }
     if (i >= questions.length) { container.innerHTML = ''; onDone?.({ done: questions.length, correct }); return; }
     const q = questions[i];
     container.innerHTML = `<div class="muted" style="margin-bottom:6px">Q ${i + 1} of ${questions.length}</div>
-      <div class="question">${q.q}</div>
+      ${questionHtml(q)}
       <div class="options">${q.options.map((o, j) => optionButton(o, j)).join('')}</div>
       <div class="exp"></div>
       <div class="row spread" style="margin-top:10px"><span class="muted">${correct} correct so far</span><button class="btn hidden next">${i === questions.length - 1 ? 'See result →' : 'Next →'}</button></div>`;

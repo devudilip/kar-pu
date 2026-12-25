@@ -1,6 +1,6 @@
 import { mySubjects, sampleQuestions } from '../data.js';
 import { store } from '../store.js';
-import { el, esc, math, optionButton, LETTERS, fmtTime, bar } from '../ui.js';
+import { el, esc, math, optionButton, LETTERS, fmtTime, bar, questionHtml } from '../ui.js';
 import { reasonChips } from '../ui.js';
 
 // Speed training: forced pace per question, or two-pass (quick pass then return to skipped).
@@ -55,7 +55,7 @@ function run(arena, qs, { mode, secs, node }) {
     arena.innerHTML = `<div class="card">
       <div class="row spread muted"><span>${pass === 2 ? 'Second pass · ' : ''}Q ${pos + 1} / ${order.length}</span><span class="timer" id="t">${limit() ? limit() + 's' : 'no limit'}</span></div>
       ${limit() ? `<div class="progress" style="margin:6px 0"><span id="pb" style="width:100%;background:var(--primary-2)"></span></div>` : ''}
-      <div class="question">${q.q}</div>
+      ${questionHtml(q)}
       <div class="options">${q.options.map((o, j) => optionButton(o, j)).join('')}</div>
       <div class="row spread" style="margin-top:10px"><button class="btn secondary" id="skip">${pass === 1 && mode === 'twopass' ? 'Not sure, skip' : 'Skip'}</button></div>
     </div>${bar(100 * pos / order.length)}`;
@@ -92,7 +92,7 @@ function run(arena, qs, { mode, secs, node }) {
       <h2>Review</h2>
       ${qs.map((q, i) => { const st = answers[i] === null ? 'skipped' : answers[i] === q.answer ? 'right' : 'wrong'; return `<div class="card">
         <div class="row spread muted"><span>Q${i + 1} · ${st === 'right' ? '✅' : st === 'wrong' ? '❌' : '⚪ not answered'} · ${(times[i] / 1000).toFixed(0)} s ${times[i] > 60000 ? '<span class="pill warn">slow</span>' : ''}</span></div>
-        <div class="question">${q.q}</div>
+        ${questionHtml(q)}
         <div class="options">${q.options.map((o, j) => optionButton(o, j, j === q.answer ? 'correct' : j === answers[i] ? 'wrong' : '', true)).join('')}</div>
         <div class="explain"><b>Answer: ${LETTERS[q.answer]}</b><div>${q.explanation || ''}</div></div>
         ${st === 'wrong' ? reasonChips(q.id) : ''}

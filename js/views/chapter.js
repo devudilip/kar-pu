@@ -2,7 +2,7 @@ import { SUBJECTS, chapter, shuffle, seededRandom, seededShuffle, concepts, boar
 import { store, emit } from '../store.js';
 import { launchExam } from './tests.js';
 import { renderChapterPyq } from './chapter-pyq.js';
-import { el, esc, math, toast, optionButton, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks, quiz, clarityButtons, bindClarity } from '../ui.js';
+import { el, esc, math, toast, optionButton, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks, quiz, clarityButtons, bindClarity, questionHtml } from '../ui.js';
 
 export default async function chapterView([subject, slug], query) {
   const ch = await chapter(subject, slug);
@@ -121,7 +121,7 @@ export default async function chapterView([subject, slug], query) {
         <span>Q ${idx + 1} of ${order.length} ${q.difficulty ? `<span class="pill ${q.difficulty}">${q.difficulty}</span>` : ''}</span>
         <span>${prev ? (prev.last ? '✅ got right before' : '❌ got wrong before') : ''} <button class="btn small ghost" id="bm">${store.isBookmarked(q.id) ? '★ Saved' : '☆ Save'}</button> <button class="btn small ghost" id="share">↗ Share</button></span>
       </div>
-      <div class="question">${q.q}</div>
+      ${questionHtml(q)}
       <div class="options">${q.options.map((o, i) => optionButton(o, i)).join('')}</div>
       <div id="exp"></div>
       <div class="row spread" style="margin-top:12px">
@@ -184,7 +184,7 @@ export default async function chapterView([subject, slug], query) {
         </ul></div>
       ${groups.map(([m, qs]) => `<h2>${m}-mark questions <span class="muted" style="font-weight:400;font-size:.9rem">· ${qs.length}</span></h2>
         ${qs.map((q, i) => `<div class="card">
-          <div class="row spread" style="align-items:flex-start"><div class="question" style="margin-bottom:6px">${q.q}</div>${freqPill(q.frequency)}</div>
+          <div class="row spread" style="align-items:flex-start">${questionHtml(q, 'margin-bottom:6px')}${freqPill(q.frequency)}</div>
           <div class="muted" style="font-size:.85rem">${q.type}${q.keywords?.length ? ' · examiner looks for: ' + q.keywords.map(esc).join(', ') : ''}</div>
           <details style="margin-top:8px"><summary class="btn small secondary" style="display:inline-flex">Show model answer</summary><div class="explain">${q.answer}</div></details>
         </div>`).join('')}`).join('')}
