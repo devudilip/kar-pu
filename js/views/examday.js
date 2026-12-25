@@ -1,5 +1,6 @@
 import { store } from '../store.js';
 import { el, esc } from '../ui.js';
+import { announcedExam } from './plan.js';
 
 const CK = 'kcet.examday';
 function loadChecks() { try { return JSON.parse(localStorage.getItem(CK)) || {}; } catch { return {}; } }
@@ -31,7 +32,14 @@ function dayCard(n, tasks) {
 
 export default async function examday() {
   const plan = store.plan();
-  const examDate = plan?.examDate;
+  const kea = announcedExam();
+  const examDate = plan?.examDate || kea?.date; // no plan yet: count down to the date KEA has announced
+  const nice = (iso) => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  const keaCard = kea ? `<div class="card" style="border-left:5px solid var(--accent)">
+      <div class="kicker">KCET ${kea.year} dates</div>
+      <table class="table" style="margin:6px 0"><tbody>${kea.papers.map(([d, s]) => `<tr><td><b>${d}</b></td><td>${s}</td></tr>`).join('')}<tr><td><b>Apply</b></td><td>${kea.apply}</td></tr></tbody></table>
+      <p class="muted" style="margin:0">As announced in December 2026. Check the exact timings and any change on the KEA website, <a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="noopener">cetonline.karnataka.gov.in</a>, and on your admission ticket.</p>
+    </div>` : '';
 
   const headerCard = examDate
     ? (() => {
@@ -39,8 +47,8 @@ export default async function examday() {
         return `<div class="card">
           <div class="kicker">Countdown</div>
           <h1 style="margin:.2rem 0">${d > 0 ? `${d} day${d === 1 ? '' : 's'} left` : d === 0 ? 'Exam is today' : 'Exam day has passed'}</h1>
-          <p class="muted">KCET exam date: ${esc(examDate)}</p>
-        </div>`;
+          <p class="muted">KCET exam date: ${esc(nice(examDate))}${plan?.examDate ? '' : '. Writing in a different year? <a href="#/plan">Set your own date</a>.'}${plan?.examDate && kea && plan.examDate !== kea.date ? ' (your own date). <a href="#/plan">Change</a>' : ''}</p>
+        </div>${keaCard}`;
       })()
     : `<div class="card">
         <div class="kicker">Countdown</div>

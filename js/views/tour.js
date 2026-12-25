@@ -1,6 +1,6 @@
 import { store } from '../store.js';
 import { el, toast } from '../ui.js';
-import { buildPlan } from './plan.js';
+import { buildPlan, defaultExam, examNote, KCET_EXAM } from './plan.js';
 
 // First-launch tour: 3 slides, ends by building the study plan. Re-openable from Settings.
 export function showTour() {
@@ -20,6 +20,7 @@ export function showTour() {
       <p class="muted" style="text-align:center">${s.text}</p>
       ${s.form ? `<div class="stack" style="margin:10px 0">
         <label class="field">KCET exam date <input type="date" id="tDate" value="${defaultExam()}"></label>
+        ${examNote() ? `<div class="muted">${examNote()} Writing in ${KCET_EXAM.year + 1}? Pick a date in April ${KCET_EXAM.year + 1}.</div>` : ''}
         <label class="field">Study time per day <select id="tHours"><option value="2">2 hours</option><option value="3" selected>3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option></select></label>
       </div>` : ''}
       <div style="text-align:center;margin:8px 0">${slides.map((_, k) => `<span style="display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 3px;background:${k === i ? 'var(--primary)' : '#e6d6cf'}"></span>`).join('')}</div>
@@ -41,4 +42,3 @@ export function showTour() {
   function finish() { store.setSetting('onboarded', true); box.remove(); if (location.hash === '' || location.hash === '#/') location.reload(); }
   render();
 }
-function defaultExam() { const d = new Date(); d.setMonth(d.getMonth() + 4); return d.toISOString().slice(0, 10); }

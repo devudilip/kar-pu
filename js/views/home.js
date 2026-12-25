@@ -1,7 +1,7 @@
 import { syllabus } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, fmtDate, toast, fmtTime } from '../ui.js';
-import { buildPlan, taskLink, hoursOptions, defaultExam, fmtH } from './plan.js';
+import { buildPlan, taskLink, hoursOptions, defaultExam, laterExam, examNote, fmtH, useAnnounced, KCET_EXAM } from './plan.js';
 import { weekStats } from './report.js';
 import { searchBox, bindSearchBox } from './search.js';
 import { subjectCards, streamControlHtml, bindStreamControl } from './chapters.js';
@@ -54,13 +54,15 @@ export default async function home() {
     ${store.streakAtRisk() ? `<a class="card link" href="#/today" style="border-color:var(--bad);background:var(--bad-bg)"><b>🔥 Your ${streak}-day streak ends at midnight.</b> <span class="muted">Finish today's tasks →</span></a>` : ''}
     ${isSunday && ws.n && !reportSeen ? `<a class="card link" href="#/report" style="border-color:var(--accent);background:var(--trick-bg)"><div class="kicker">Sunday</div><div class="row spread" style="align-items:center"><span><b style="font-size:1.1rem">Your weekly report card is ready</b><div class="muted">${ws.n} questions this week · ${Math.round(100 * ws.c / Math.max(1, ws.n))}% correct</div></span><span class="btn small">Open →</span></div></a>` : ''}
     ${plan && daysLeft !== null && daysLeft <= 10 ? `<a class="card link" href="#/examday" style="border-color:var(--accent);background:var(--trick-bg)"><b>🎒 ${daysLeft} days to go.</b> <span class="muted">Open your last-week plan and exam-day checklist →</span></a>` : ''}
+    ${useAnnounced(plan) ? `<a class="card link" href="#/plan" style="border-color:var(--accent)"><b>KCET ${KCET_EXAM.year} is on ${KCET_EXAM.label}.</b> <span class="muted">Your plan uses a guessed date. Update it →</span></a>` : ''}
     ${!plan && afterFirstSet ? `<div class="card">
       <div class="kicker">Want a daily plan?</div>
       <p class="muted" style="margin:4px 0 8px">Tell us how much time you have. We will tell you what to study each day.</p>
       <div class="stack">
         <select id="hours">${hoursOptions(1)}</select>
         <input type="date" id="examDate" value="${defaultExam()}">
-        <label class="row muted" style="gap:8px"><input type="checkbox" id="noDate" checked> I don't know my exam date yet</label>
+        ${examNote() ? `<div class="muted">${examNote()}</div>` : ''}
+        <label class="row muted" style="gap:8px"><input type="checkbox" id="noDate" ${examNote() ? '' : 'checked'}> ${laterExam().label}</label>
         <button class="btn block" id="makePlan">Make my plan →</button>
       </div>
     </div>` : ''}
@@ -112,7 +114,7 @@ export default async function home() {
   node.querySelectorAll('[data-scroll]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); node.querySelector('#' + a.dataset.scroll)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
   node.querySelector('#makePlan')?.addEventListener('click', async (e) => {
     const est = node.querySelector('#noDate').checked;
-    const date = est ? defaultExam() : node.querySelector('#examDate').value, hours = +node.querySelector('#hours').value;
+    const date = est ? laterExam().date : node.querySelector('#examDate').value, hours = +node.querySelector('#hours').value;
     if (!date || new Date(date) <= new Date()) return alert('Please pick a future exam date');
     e.target.disabled = true; e.target.textContent = 'Building…';
     store.setPlan({ ...(await buildPlan(date, hours)), estimated: est });

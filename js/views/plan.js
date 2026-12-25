@@ -78,7 +78,8 @@ export default async function planView() {
       <p class="muted">Tell me your exam date and daily study hours. The plan covers every chapter in KCET-weight order, gives extra time to chapters you are weak in, adds a weekly full mock, and keeps the last weeks for revision and previous-year papers. Regenerate any time. It re-reads your progress.</p>
       <div class="stack">
         <label class="field">KCET exam date <input type="date" id="date" value="${plan?.examDate || defaultExam()}"></label>
-        <label class="row" style="gap:8px"><input type="checkbox" id="noDate" ${plan?.estimated ? 'checked' : ''}> I don't know my exam date yet (plan for about 3 months)</label>
+        ${examNote() ? `<div class="muted">${examNote()}</div>` : ''}
+        <label class="row" style="gap:8px"><input type="checkbox" id="noDate" ${plan?.estimated && !useAnnounced(plan) ? 'checked' : ''}> ${laterExam().label}</label>
         <label class="field">Time you can study each day <select id="hours">${hoursOptions(plan?.hoursPerDay || 1)}</select></label>
         <button class="btn block" id="gen">${plan ? 'Regenerate plan' : 'Build my plan'}</button>
       </div>
@@ -90,17 +91,18 @@ export default async function planView() {
     const p = store.plan(); if (!p) return;
     const today = store.today();
     const total = p.days.reduce((a, d) => a + d.tasks.length, 0), done = p.days.reduce((a, d) => a + d.tasks.filter((t) => t.done).length, 0);
-    out.innerHTML = `${p.estimated ? '<div class="card" style="border-color:var(--accent)"><b>Exam date is only an estimate.</b> <span class="muted">Set the real date above when KEA announces it and tap Regenerate.</span></div>' : ''}<div class="card"><div class="row spread"><b>${p.totalDays} days to exam</b><span class="pill">${p.learnDays} learning · ${p.revisionDays} revision</span></div><div class="muted">${done}/${total} tasks done · 🔥 ${store.streak()}-day streak (a day counts when all its tasks are done)</div><div class="progress" style="margin-top:6px"><span style="width:${100 * done / Math.max(1, total)}%"></span></div></div>
+    out.innerHTML = `${useAnnounced(p) ? `<div class="card" style="border-color:var(--accent)"><b>KEA has announced the date: KCET ${KCET_EXAM.year} is on ${KCET_EXAM.label}.</b> <span class="muted">Your plan was made with a guessed date.</span><div style="margin-top:8px"><button class="btn" id="useReal">Update my plan to this date</button></div></div>` : p.estimated ? '<div class="card" style="border-color:var(--accent)"><b>Exam date is only an estimate.</b> <span class="muted">Set the real date above when KEA announces it and tap Regenerate.</span></div>' : ''}<div class="card"><div class="row spread"><b>${p.totalDays} days to exam</b><span class="pill">${p.learnDays} learning · ${p.revisionDays} revision</span></div><div class="muted">${done}/${total} tasks done · 🔥 ${store.streak()}-day streak (a day counts when all its tasks are done)</div><div class="progress" style="margin-top:6px"><span style="width:${100 * done / Math.max(1, total)}%"></span></div></div>
       ${p.days.filter((d) => d.date >= today).slice(0, 28).map((d) => `<div class="card" ${d.date === today ? 'style="border-color:var(--primary-2)"' : ''}>
         <div class="row spread"><b>${d.date === today ? 'Today' : fmtDate(new Date(d.date + 'T00:00:00'))}</b><span class="muted">${d.tasks.reduce((a, t) => a + t.hours, 0).toFixed(1)} h</span></div>
         ${d.tasks.map((t) => `<label class="row" style="margin:6px 0;align-items:flex-start"><input type="checkbox" data-d="${d.date}" data-k="${t.key}" ${t.done ? 'checked' : ''}> <span>${taskLink(t)} <span class="muted">· ${fmtH(t.hours)}</span></span></label>`).join('')}
       </div>`).join('')}
       <p class="muted">Showing the next 4 weeks.</p>`;
     out.querySelectorAll('input[type=checkbox]').forEach((c) => c.addEventListener('change', () => store.togglePlanTask(c.dataset.d, c.dataset.k)));
+    out.querySelector('#useReal')?.addEventListener('click', async (e) => { e.target.disabled = true; store.setPlan({ ...(await buildPlan(KCET_EXAM.date, p.hoursPerDay)), estimated: false }); node.querySelector('#date').value = KCET_EXAM.date; node.querySelector('#noDate').checked = false; render(); });
   };
   node.querySelector('#gen').addEventListener('click', async () => {
     const est = node.querySelector('#noDate').checked;
-    const date = est ? defaultExam() : node.querySelector('#date').value, hours = +node.querySelector('#hours').value;
+    const date = est ? laterExam().date : node.querySelector('#date').value, hours = +node.querySelector('#hours').value;
     if (!date || new Date(date) <= new Date()) return alert('Pick a future exam date');
     store.setPlan({ ...(await buildPlan(date, hours)), estimated: est }); render(); window.scrollTo(0, 300);
   });
@@ -116,6 +118,23 @@ export function taskLink(t) {
   if (t.type === 'daily') return `<a href="#/today">${esc(t.title)}</a>`;
   return esc(t.title);
 }
+// A plan made with a guessed date for the exam KEA has now dated (not a plan for a later year).
+export function useAnnounced(plan, now = new Date()) { const a = announcedExam(now); return !!(a && plan?.estimated && plan.examDate !== a.date && plan.examDate < `${a.year}-12-31`); }
 export const HOURS = [[0.25, '15 minutes (Daily 10 only)'], [0.5, '30 minutes'], [1, '1 hour'], [2, '2 hours'], [3, '3 hours'], [4, '4 hours'], [6, '6 hours']];
 export function hoursOptions(cur) { return HOURS.map(([v, l]) => `<option value="${v}" ${+cur === v ? 'selected' : ''}>${l}</option>`).join(''); }
-export function defaultExam() { const d = new Date(); d.setMonth(d.getMonth() + 3); return dkey(d); }
+// The KCET date KEA has announced (first day). Update this once a year when KEA announces the next one.
+// 2027: announced 24 December 2026. Physics and Chemistry on the first day, Mathematics and Biology on the second.
+export const KCET_EXAM = { year: 2027, date: '2027-04-16', label: '16 and 17 April 2027', apply: '10 January to 10 February 2027', papers: [['16 April', 'Physics and Chemistry'], ['17 April', 'Mathematics and Biology']] };
+const dk = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+// The announced date while it is still ahead, else null (after the exam, until next year's date is put in).
+export function announcedExam(now = new Date()) { return KCET_EXAM.date > dk(now) ? KCET_EXAM : null; }
+// The date the forms start with: the announced exam, or three months from today when none is announced.
+export function defaultExam(now = new Date()) { const a = announcedExam(now); if (a) return a.date; const d = new Date(now); d.setMonth(d.getMonth() + 3); return dk(d); }
+// For the "not this year" tick box: 1st PUC students write a year later, on a date KEA has not announced yet.
+export function laterExam(now = new Date()) {
+  const a = announcedExam(now);
+  if (a) return { date: `${a.year + 1}-04-15`, label: `I am writing KCET in ${a.year + 1} (date not announced yet, plan up to April ${a.year + 1})` };
+  return { date: defaultExam(now), label: "I don't know my exam date yet (plan for about 3 months)" };
+}
+// One line telling the student what the forms start with.
+export function examNote(now = new Date()) { const a = announcedExam(now); return a ? `KCET ${a.year} is on ${a.label}. You can change the date.` : ''; }

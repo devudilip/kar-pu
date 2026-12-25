@@ -106,4 +106,24 @@ await t('practice position and Daily 10 progress are saved and restored', () => 
   assert.ok(JSON.parse(localStorage.getItem('kcet.prep.v1')).dailyRun, 'not written to storage');
 });
 
+// ---- The KCET date KEA has announced is the default; students writing a year later can still choose ----
+{
+  const { KCET_EXAM, announcedExam, defaultExam, laterExam, useAnnounced, examNote } = await import('../js/views/plan.js');
+  const before = new Date(2026, 11, 25), onDay = new Date(2027, 3, 16), after = new Date(2027, 4, 1);
+  assert.equal(KCET_EXAM.date, '2027-04-16');
+  assert.equal(defaultExam(before), '2027-04-16', 'announced date is the default');
+  assert.match(examNote(before), /16 and 17 April 2027/);
+  assert.equal(laterExam(before).date, '2028-04-15', '1st PUC students plan up to April of the next year');
+  assert.match(laterExam(before).label, /2028/);
+  assert.equal(announcedExam(onDay), null, 'on the exam day the date is no longer ahead');
+  assert.equal(defaultExam(after), '2027-08-01', 'after the exam: three months from today');
+  assert.equal(examNote(after), '');
+  assert.match(laterExam(after).label, /don't know/);
+  assert.equal(useAnnounced({ estimated: true, examDate: '2027-03-20' }, before), true, 'a guessed 2027 date is offered the real one');
+  assert.equal(useAnnounced({ estimated: true, examDate: '2028-04-15' }, before), false, 'a 2028 plan is left alone');
+  assert.equal(useAnnounced({ estimated: false, examDate: '2027-03-20' }, before), false, 'a date the student chose is left alone');
+  assert.equal(useAnnounced(null, before), false);
+  passed++; console.log('ok   announced KCET date is the default, a later year can be chosen');
+}
+
 console.log(`\n${passed} tests passed${known ? `, ${known} skipped (KNOWN BUG)` : ''}`);
