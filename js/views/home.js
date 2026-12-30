@@ -1,4 +1,5 @@
-import { syllabus } from '../data.js';
+import { syllabus, mySubjects } from '../data.js';
+import { studyNext, whyLine, chapterStats } from '../next.js';
 import { store } from '../store.js';
 import { el, esc, fmtDate, toast, fmtTime } from '../ui.js';
 import { buildPlan, taskLink, hoursOptions, defaultExam, laterExam, examNote, fmtH, useAnnounced, KCET_EXAM } from './plan.js';
@@ -35,6 +36,8 @@ export default async function home() {
   const last = store.last();
   if (!cont && last && Date.now() - last.t < 7 * 86400000) cont = { href: last.href, title: last.title, sub: last.sub, cta: 'Continue' };
 
+  // What to study next: the chapters where practice gains the most marks (js/next.js). Shown once there is something to go on.
+  const nextUp = attempted >= 10 ? studyNext(mySubjects().flatMap((s) => (syl[s.id] || []).map((c) => ({ ...c, subject: s.id, subjectName: s.name }))), chapterStats(st.attempts), 3) : [];
   const isNew = attempted === 0 && !plan && !cont;            // first visit: one sentence, one button
   const run = dailyDone ? null : store.dailyRun(today);        // Daily 10 started but not finished
   const afterFirstSet = attempted >= 10;                       // install and plan prompts wait until the student has practised
@@ -51,6 +54,13 @@ export default async function home() {
     ${cont ? `<a class="card link" href="${cont.href}" style="border-color:var(--primary);background:var(--selected-bg)"><div class="kicker">Continue where you left off</div><div class="row spread" style="align-items:center"><span><b style="font-size:1.1rem">${esc(cont.title)}</b><div class="muted">${esc(cont.sub)}</div></span><span class="btn">${cont.cta} →</span></div></a>` : ''}
     ${dailyDone ? '' : `<a class="card link" href="#/today?start=1" style="border-color:var(--primary)"><div class="row spread" style="align-items:center"><span><b style="font-size:1.1rem">${run ? `Daily 10 · question ${run.i + 1} of 10` : "Today's 10 questions"}</b><div class="muted">${run ? 'Pick up where you stopped.' : 'Takes 8 minutes.'}</div></span><span class="btn">${run ? 'Continue' : 'Start'} →</span></div></a>`}
     <div class="row" style="margin:2px 0 10px">${plan ? `<span class="pill">📅 ${daysLeft} days to exam</span>` : ''}${streak ? `<span class="pill ok">🔥 ${streak}-day streak</span>` : ''}<span class="pill">${attempted} questions done</span></div>
+    ${nextUp.length ? `<div class="card" id="nextUp">
+      <div class="kicker">What to study next</div>
+      <div class="muted" style="margin:2px 0 6px">${nextUp.some((r) => r.kind === 'fix') ? 'Picked from your own answers: these chapters can gain you the most marks.' : 'The chapters KCET asks the most from that you have not started.'}</div>
+      ${nextUp.map((r, i) => `<a class="row spread" href="#/chapter/${r.subject}/${r.slug}${r.kind === 'fix' ? '?tab=practice' : ''}" style="align-items:center;gap:10px;padding:9px 0;${i ? 'border-top:1px solid var(--border);' : ''}text-decoration:none;color:inherit">
+        <span><b>${esc(r.title)}</b> <span class="muted">· ${esc(r.subjectName)}</span><div class="muted" style="font-size:.9rem">${whyLine(r)}</div></span>
+        <span class="pill ${r.kind === 'fix' ? 'bad' : ''}" style="white-space:nowrap">${r.kind === 'fix' ? 'Practise →' : 'Start →'}</span></a>`).join('')}
+    </div>` : ''}
     ${store.streakAtRisk() ? `<a class="card link" href="#/today" style="border-color:var(--bad);background:var(--bad-bg)"><b>🔥 Your ${streak}-day streak ends at midnight.</b> <span class="muted">Finish today's tasks →</span></a>` : ''}
     ${isSunday && ws.n && !reportSeen ? `<a class="card link" href="#/report" style="border-color:var(--accent);background:var(--trick-bg)"><div class="kicker">Sunday</div><div class="row spread" style="align-items:center"><span><b style="font-size:1.1rem">Your weekly report card is ready</b><div class="muted">${ws.n} questions this week · ${Math.round(100 * ws.c / Math.max(1, ws.n))}% correct</div></span><span class="btn small">Open →</span></div></a>` : ''}
     ${plan && daysLeft !== null && daysLeft <= 10 ? `<a class="card link" href="#/examday" style="border-color:var(--accent);background:var(--trick-bg)"><b>🎒 ${daysLeft} days to go.</b> <span class="muted">Open your last-week plan and exam-day checklist →</span></a>` : ''}

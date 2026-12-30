@@ -1,6 +1,6 @@
 import { el } from '../ui.js';
 
-const UPDATED = '24 December 2026';
+const UPDATED = '30 December 2026';
 
 /** Privacy page: keep every sentence true to what the code does. Google Analytics page views only (see js/analytics.js), progress only in localStorage. */
 export default function privacy() {
@@ -9,7 +9,7 @@ export default function privacy() {
     <p class="muted">KCET Prep (pu.sirigannada.in) is a free, open-source, non-profit app published by Sirigannada and maintained by Devaraj K. This page covers this site only. Last updated: ${UPDATED}.</p>
     <div class="card">
       <h3 style="margin-top:0">What stays on your device</h3>
-      <p class="muted">Your progress, test results, streak, flashcard schedule, study plan, bookmarks, mistake tags and settings are saved only in this browser's storage on your phone or computer. They are never sent to us or anyone else. "Export backup" in Settings writes them to a file you keep; clearing the site's data deletes them.</p>
+      <p class="muted">Your progress, test results, streak, flashcard schedule, study plan, bookmarks, mistake tags and settings are saved only in this browser's storage on your phone or computer. They are never sent to us or anyone else. "Export backup" in Settings writes them to a file you keep; clearing the site's data deletes them. A class test link from a lecturer holds only the list of questions; opening it sends us nothing. After a class test you can type your name to make a one-line result. The name is saved only in this browser, and the result goes to your lecturer only if you send it yourself, for example on WhatsApp.</p>
     </div>
     <div class="card">
       <h3 style="margin-top:0">No account. Visit counts only.</h3>

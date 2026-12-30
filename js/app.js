@@ -27,6 +27,7 @@ route('search', lazy('search'));
 route('privacy', lazy('privacy'));
 route('likely', lazy('likely'));
 route('chapters', lazy('chapters'));
+route('class', lazy('classtest'));
 route('*', () => { const d = document.createElement('div'); d.className = 'empty'; d.textContent = 'Page not found.'; return d; });
 
 const app = document.getElementById('app');
@@ -43,7 +44,7 @@ window.addEventListener('kcet:loading', (e) => {
 });
 let cleanup = null, renderToken = 0;
 // Which bottom tab is lit for each page.
-const NAV = { home: 'home', today: 'home', search: 'home', chapters: 'chapters', subject: 'chapters', chapter: 'chapters', sheet: 'chapters', flashcards: 'chapters', likely: 'chapters', tests: 'tests', exam: 'tests', result: 'tests', speed: 'tests', pyq: 'tests', progress: 'progress', plan: 'progress', rank: 'progress', report: 'progress', examday: 'progress', settings: 'progress', privacy: 'progress' };
+const NAV = { home: 'home', today: 'home', search: 'home', chapters: 'chapters', subject: 'chapters', chapter: 'chapters', sheet: 'chapters', flashcards: 'chapters', likely: 'chapters', tests: 'tests', class: 'tests', exam: 'tests', result: 'tests', speed: 'tests', pyq: 'tests', progress: 'progress', plan: 'progress', rank: 'progress', report: 'progress', examday: 'progress', settings: 'progress', privacy: 'progress' };
 
 // The welcome tour no longer opens by itself: a first-time student should reach a question in one tap.
 // It can still be replayed from Settings.

@@ -1,7 +1,8 @@
 import { SUBJECTS, questionsByIds, pyqQuestions, syllabus } from '../data.js';
 import { launchExam } from './tests.js';
 import { store } from '../store.js';
-import { el, esc, math, fmtTime, fmtDate, optionButton, LETTERS, reasonChips, bindReasonChips, reportLink, bindReportLinks, questionHtml } from '../ui.js';
+import { resultLine } from '../classtest.js';
+import { el, esc, math, fmtTime, fmtDate, optionButton, LETTERS, reasonChips, bindReasonChips, reportLink, bindReportLinks, questionHtml, toast } from '../ui.js';
 
 export default async function result([id]) {
   const t = store.test(id);
@@ -61,6 +62,13 @@ export default async function result([id]) {
       </div>
       <div class="muted" style="margin-top:8px">Time: ${fmtTime(t.timeTaken)} · ${(t.timeTaken / t.total).toFixed(0)} s per question (KCET allows 80 s)</div>
     </div>
+    ${t.cfg?.cls ? `<div class="card" id="clsCard" style="border-color:var(--primary)">
+      <b>Send your result to your lecturer</b>
+      <label class="field" style="margin-top:8px">Your name <input type="text" id="clsName" maxlength="40" value="${esc(store.get().settings.name || '')}" placeholder="Name and roll number"></label>
+      <div class="muted" id="clsLine" style="margin:8px 0"></div>
+      <div class="row" style="gap:8px;flex-wrap:wrap"><a class="btn" id="clsWa" target="_blank" rel="noopener" href="#">Send on WhatsApp</a><button class="btn secondary" id="clsCopy">Copy</button></div>
+      <div class="muted" style="margin-top:8px;font-size:.85rem">Your name is saved only on this phone. It is sent only when you send this message yourself.</div>
+    </div>` : ''}
     ${timeCard}
     ${Object.keys(bySub).length > 1 ? `<div class="card"><h3>By subject</h3>${Object.entries(bySub).map(([s, v]) => `<div class="row spread"><span>${SUBJECTS.find((x) => x.id === s)?.name || s}</span><b>${v.c}/${v.n}</b></div>`).join('')}</div>` : ''}
     ${weak.length ? `<div class="card"><h3>Chapters to revise</h3>${weak.map((w) => { const [s, slug] = w.k.split('/'); const m = syl[s]?.find((c) => c.slug === slug || c.title.toLowerCase() === slug.toLowerCase()); return `<div class="row spread"><a href="#/chapter/${s}/${m?.slug || slug}">${esc(m?.title || slug)}</a><span class="pill bad">${w.c}/${w.n}</span></div>`; }).join('')}</div>` : ''}
@@ -94,6 +102,12 @@ export default async function result([id]) {
   }
   render('all');
   node.querySelectorAll('[data-goto]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); node.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('active', x.dataset.f === 'all')); render('all'); node.querySelector('#rq' + a.dataset.goto)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+  if (t.cfg?.cls) {
+    const nm = node.querySelector('#clsName'), line = node.querySelector('#clsLine'), wa = node.querySelector('#clsWa');
+    const upd = () => { const s = resultLine(nm.value, t); line.textContent = s; wa.href = 'https://wa.me/?text=' + encodeURIComponent(s); };
+    upd(); nm.addEventListener('input', () => { store.setSetting('name', nm.value.trim()); upd(); });
+    node.querySelector('#clsCopy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(line.textContent); toast('Copied'); } catch { toast('Could not copy. Take a screenshot instead.'); } });
+  }
   node.querySelector('#retry')?.addEventListener('click', () => launchExam({ title: `Retry: ${t.title}`, ids: retryIds, minutes: Math.max(5, Math.ceil(retryIds.length * 1.3)) }));
   node.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => { node.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('active', x === b)); render(b.dataset.f); }));
   return node;

@@ -48,6 +48,7 @@ export default async function tests([], query) {
         <button class="btn secondary" id="bmTest">Bookmarked (${st.bookmarks.length})</button>
       </div>
     </div>
+    <a class="card link" href="#/class"><h2 style="margin-top:0">Class test</h2><div class="muted">For lecturers and study groups: make a test and share one link. Every student gets the same questions.</div></a>
     <div class="card"><h2 style="margin-top:0">Speed training</h2><p class="muted">60-second drills and two-pass practice (skip and come back), with the time you took on each question.</p><a class="btn secondary" href="#/speed">Open speed training</a></div>
     <div class="card"><h2 style="margin-top:0">Previous year papers</h2><p class="muted">Solve real KCET papers year by year, timed like the exam, with the answer and explanation for every question.</p><a class="btn secondary" href="#/pyq">Open PYQ papers</a></div>
     ${history ? `<div class="card"><h2 style="margin-top:0">Recent results</h2><table class="table"><thead><tr><th>Test</th><th>Score</th><th>Time</th></tr></thead><tbody>${history}</tbody></table></div>` : ''}

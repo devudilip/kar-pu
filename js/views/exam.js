@@ -14,9 +14,9 @@ export function savedExam() {
 }
 export function clearExam() { try { localStorage.removeItem(SAVE_KEY); localStorage.removeItem(CONFIG_KEY); } catch {} }
 
-// Pause is allowed for practice-style tests (chapter, custom, revision) but not for full mocks or past papers,
+// Pause is allowed for practice-style tests (chapter, custom, revision) but not for full mocks, past papers or class tests,
 // which stay strict like the real exam.
-export const isPausable = (cfg) => !!cfg && !cfg.pyq && !cfg.weighted;
+export const isPausable = (cfg) => !!cfg && !cfg.pyq && !cfg.weighted && !cfg.cls; // cls = a class test: same clock for everyone
 
 // Pure pause/resume helpers (tested in tests/exam-timer.test.mjs). They return a new state object.
 export function applyPause(state, now) {
