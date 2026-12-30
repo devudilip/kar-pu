@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$\left(\dfrac1{\sqrt3},\dfrac1{\sqrt3},0\right)$</li><li>$\left(\dfrac1{\sqrt3},\dfrac1{\sqrt3},\dfrac1{\sqrt3}\right)$</li><li>$\left(\dfrac13,\dfrac13,\dfrac13\right)$</li><li>$(1,1,1)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\left(\dfrac1{\sqrt3},\dfrac1{\sqrt3},\dfrac1{\sqrt3}\right)$</p>
-<p class="trick"><b>Trick:</b> Equal angles $\Rightarrow l=m=n=\pm1/\sqrt3$.</p><div>$l=m=n$ and $l^2+m^2+n^2=1 \Rightarrow 3l^2=1 \Rightarrow l=\dfrac{1}{\sqrt3}$.</div>
+<p class="trick"><b>Trick:</b> Equal angles $\Rightarrow l=m=n=\pm1/\sqrt3$.</p><div>Direction cosines $l,m,n$ are the cosines of the angles the line makes with the $x$, $y$ and $z$ axes. They always satisfy $l^2+m^2+n^2=1$.<br>Equal angles have equal cosines, so $l=m=n$.<br>Put this in: $l^2+l^2+l^2=1$, so $3l^2=1$.<br>$l^2=\dfrac13$, so $l=\dfrac{1}{\sqrt3}$ (taking the positive value).<br>The direction cosines are $\left(\dfrac1{\sqrt3},\dfrac1{\sqrt3},\dfrac1{\sqrt3}\right)$.<br>$(1,1,1)$ gives $1+1+1=3$, not 1, so these are direction ratios and not direction cosines.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>$\sqrt{41}$</li><li>$\sqrt{50}$</li><li>5</li><li>$\sqrt{34}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\sqrt{34}$</p>
-<p class="trick"><b>Trick:</b> Distance from $y$-axis $=\sqrt{x^2+z^2}$ (drop the $y$).</p><div>Distance from the $y$-axis $=\sqrt{x^2+z^2}=\sqrt{9+25}=\sqrt{34}$.</div>
+<p class="trick"><b>Trick:</b> Distance from $y$-axis $=\sqrt{x^2+z^2}$ (drop the $y$).</p><div>Distance of a point $(x,y,z)$ from the $y$-axis is $\sqrt{x^2+z^2}$.<br>Reason: the nearest point on the $y$-axis is $(0,y,0)$. It has the same $y$, so only $x$ and $z$ count in the distance.<br>Here $x=3$ and $z=5$.<br>Distance $=\sqrt{3^2+5^2}=\sqrt{9+25}=\sqrt{34}$.<br>$\sqrt{50}$ is the distance from the origin, not from the $y$-axis.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>8</li><li>14</li><li>6</li><li>10</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 10</p>
-<p class="trick"><b>Trick:</b> Distance from $z$-axis $=\sqrt{x^2+y^2}$ (drop the $z$).</p><div>Distance from the $z$-axis $=\sqrt{x^2+y^2}=\sqrt{36+64}=10$.</div>
+<p class="trick"><b>Trick:</b> Distance from $z$-axis $=\sqrt{x^2+y^2}$ (drop the $z$).</p><div>Distance of a point $(x,y,z)$ from the $z$-axis is $\sqrt{x^2+y^2}$.<br>Reason: the nearest point on the $z$-axis is $(0,0,z)$. It has the same $z$, so only $x$ and $y$ count in the distance.<br>Here $x=6$ and $y=8$.<br>Distance $=\sqrt{6^2+8^2}=\sqrt{36+64}=\sqrt{100}=10$.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>perpendicular</li><li>coincident</li><li>parallel</li><li>cannot be determined</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> perpendicular</p>
-<p class="trick"><b>Trick:</b> Perpendicular check: $a_1a_2+b_1b_2+c_1c_2=0$.</p><div>$a_1a_2+b_1b_2+c_1c_2 = 2(1)+(-1)(2)+2(0) = 0$, so the lines are perpendicular.</div>
+<p class="trick"><b>Trick:</b> Perpendicular check: $a_1a_2+b_1b_2+c_1c_2=0$.</p><div>Condition for perpendicular lines: two lines with direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$ are perpendicular if $a_1a_2+b_1b_2+c_1c_2=0$. This sum is the top part of the $\cos\theta$ formula, and $\cos90^\circ=0$.<br>Put in $(2,-1,2)$ and $(1,2,0)$.<br>$2(1)+(-1)(2)+2(0)=2-2+0=0$<br>The sum is 0, so the lines are perpendicular.<br>They are not parallel, because $\dfrac21$ and $\dfrac{-1}{2}$ are not equal.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$(11,12,13)$</li><li>$(3,4,5)$</li><li>$(4,5,6)$</li><li>$(8,9,10)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $(8,9,10)$</p>
-<p class="trick"><b>Trick:</b> External division: same formula but with a minus sign, $\dfrac{mx_2-nx_1}{m-n}$.</p><div>External division formula: $x=\dfrac{2(5)-1(2)}{2-1}=8$, similarly $y=9, z=10$.</div>
+<p class="trick"><b>Trick:</b> External division: same formula but with a minus sign, $\dfrac{mx_2-nx_1}{m-n}$.</p><div>Section formula (external division): the point dividing the join of $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ externally in the ratio $m:n$ has $x=\dfrac{mx_2-nx_1}{m-n}$. The same form gives $y$ and $z$.<br>Here $m=2$, $n=1$, so $m-n=1$.<br>$x=\dfrac{2(5)-1(2)}{1}=10-2=8$<br>$y=\dfrac{2(6)-1(3)}{1}=12-3=9$<br>$z=\dfrac{2(7)-1(4)}{1}=14-4=10$<br>The point is $(8,9,10)$.<br>$(4,5,6)$ is the answer for internal division, where the signs are plus.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$(0.5,0.5,0.5)$</li><li>$(2,2,2)$</li><li>$(1,1,1)$</li><li>$\left(-\dfrac1{\sqrt3},-\dfrac1{\sqrt3},-\dfrac1{\sqrt3}\right)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\left(-\dfrac1{\sqrt3},-\dfrac1{\sqrt3},-\dfrac1{\sqrt3}\right)$</p>
-<p class="trick"><b>Trick:</b> Check $l^2+m^2+n^2=1$ for each option. Only one satisfies it.</p><div>Direction cosines must satisfy $l^2+m^2+n^2=1$. Only $\left(-\dfrac1{\sqrt3},-\dfrac1{\sqrt3},-\dfrac1{\sqrt3}\right)$ gives $3\times\dfrac13=1$; the others do not.</div>
+<p class="trick"><b>Trick:</b> Check $l^2+m^2+n^2=1$ for each option. Only one satisfies it.</p><div>Direction cosines $l,m,n$ of a line must satisfy $l^2+m^2+n^2=1$. Test each option.<br>$(0.5,0.5,0.5)$: $0.25+0.25+0.25=0.75$, not 1.<br>$(2,2,2)$: $4+4+4=12$, not 1.<br>$(1,1,1)$: $1+1+1=3$, not 1.<br>$\left(-\dfrac1{\sqrt3},-\dfrac1{\sqrt3},-\dfrac1{\sqrt3}\right)$: $\dfrac13+\dfrac13+\dfrac13=1$, so this one is right.<br>Negative values are allowed, because the cosine of an angle greater than $90^\circ$ is negative.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$(-2,-1,2)$</li><li>$(2,1,2)$</li><li>$(2,-1,-2)$</li><li>$(2,-1,2)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $(2,-1,2)$</p>
-<p class="trick"><b>Trick:</b> Perpendicular to both lines $\Rightarrow$ take their cross product.</p><div>Cross product $(1,-2,-2)\times(0,2,1) = \big((-2)(1)-(-2)(2),\,(-2)(0)-(1)(1),\,(1)(2)-(-2)(0)\big) = (2,-1,2)$.</div>
+<p class="trick"><b>Trick:</b> Perpendicular to both lines $\Rightarrow$ take their cross product.</p><div>The cross product of two directions gives a direction perpendicular to both. For $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$ it is $(b_1c_2-c_1b_2,\ c_1a_2-a_1c_2,\ a_1b_2-b_1a_2)$.<br>Here the two directions are $(1,-2,-2)$ and $(0,2,1)$.<br>First: $(-2)(1)-(-2)(2)=-2+4=2$<br>Second: $(-2)(0)-(1)(1)=0-1=-1$<br>Third: $(1)(2)-(-2)(0)=2-0=2$<br>The direction ratios are $(2,-1,2)$.<br>Check: $2(1)+(-1)(-2)+2(-2)=0$ and $2(0)+(-1)(2)+2(1)=0$, so it is perpendicular to both.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$1/3$</li><li>$5/9$</li><li>$4/9$</li><li>$2/9$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $4/9$</p>
-<p class="trick"><b>Trick:</b> $\cos\theta=\dfrac{a_1a_2+b_1b_2+c_1c_2}{|\vec{d_1}||\vec{d_2}|}$ (dot product over magnitudes).</p><div>$\cos\theta=\dfrac{1(2)+2(2)+(-2)(1)}{\sqrt{1+4+4}\sqrt{4+4+1}}=\dfrac{4}{3\times3}=\dfrac49$.</div>
+<p class="trick"><b>Trick:</b> $\cos\theta=\dfrac{a_1a_2+b_1b_2+c_1c_2}{|\vec{d_1}||\vec{d_2}|}$ (dot product over magnitudes).</p><div>Angle $\theta$ between two lines with direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$:<br>$\cos\theta=\dfrac{a_1a_2+b_1b_2+c_1c_2}{\sqrt{a_1^2+b_1^2+c_1^2}\ \sqrt{a_2^2+b_2^2+c_2^2}}$<br>Top: $1(2)+2(2)+(-2)(1)=2+4-2=4$<br>First root: $\sqrt{1^2+2^2+(-2)^2}=\sqrt9=3$<br>Second root: $\sqrt{2^2+2^2+1^2}=\sqrt9=3$<br>$\cos\theta=\dfrac{4}{3\times3}=\dfrac49$, which is $4/9$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/three-d-geometry-intro?tab=practice">Practise all 40 questions free →</a></p>

@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\sin(\\pi/6)=1/2$ and $\\pi/6\\in[-\\pi/2,\\pi/2]$, so it is the principal value.",
+      "explanation": "$\\sin^{-1}x$ means the angle whose sine is $x$. Its principal value is the one angle that lies in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$.<br>We need an angle with sine $\\dfrac12$. From the standard table, $\\sin\\dfrac{\\pi}{6}=\\dfrac12$.<br>$\\dfrac{\\pi}{6}$ lies in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, so the principal value is $\\dfrac{\\pi}{6}$.",
       "trick": "Recall standard triangle values: $\\sin(\\pi/6)=1/2$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\cos^{-1}(-x)=\\pi-\\cos^{-1}x=\\pi-\\pi/3=2\\pi/3$, which lies in $[0,\\pi]$.",
+      "explanation": "The principal value of $\\cos^{-1}x$ is the angle in $[0,\\pi]$ whose cosine is $x$.<br>For a negative input use $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$.<br>Here $x=\\dfrac12$, and $\\cos\\dfrac{\\pi}{3}=\\dfrac12$, so $\\cos^{-1}\\dfrac12=\\dfrac{\\pi}{3}$.<br>$\\cos^{-1}\\left(-\\dfrac12\\right)=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}$, which lies in $[0,\\pi]$.<br>$-\\dfrac{\\pi}{3}$ is wrong because it is outside $[0,\\pi]$, and its cosine is $+\\dfrac12$.",
       "trick": "$\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$ for negative inputs."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\tan^{-1}(1/2)+\\tan^{-1}(1/3)=\\tan^{-1}\\left(\\dfrac{1/2+1/3}{1-1/6}\\right)=\\tan^{-1}(1)=\\pi/4$. Adding $\\tan^{-1}(1)=\\pi/4$ gives $\\pi/2$.",
+      "explanation": "Sum formula: $\\tan^{-1}x+\\tan^{-1}y=\\tan^{-1}\\left(\\dfrac{x+y}{1-xy}\\right)$, when $xy\\lt1$.<br>Take $x=\\dfrac12$, $y=\\dfrac13$. Here $xy=\\dfrac16$, which is less than 1.<br>$x+y=\\dfrac12+\\dfrac13=\\dfrac56$ and $1-xy=1-\\dfrac16=\\dfrac56$.<br>So $\\tan^{-1}\\dfrac12+\\tan^{-1}\\dfrac13=\\tan^{-1}\\left(\\dfrac{5/6}{5/6}\\right)=\\tan^{-1}(1)=\\dfrac{\\pi}{4}$.<br>The first term is also $\\tan^{-1}(1)=\\dfrac{\\pi}{4}$, because $\\tan\\dfrac{\\pi}{4}=1$.<br>Total $=\\dfrac{\\pi}{4}+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{2}$.",
       "trick": "Combine two terms with the $\\tan^{-1}$ addition formula first, then add the rest."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "This is a standard identity valid for all $x\\in[-1,1]$.",
+      "explanation": "This uses the fact that $\\cos\\left(\\dfrac{\\pi}{2}-\\theta\\right)=\\sin\\theta$.<br>Let $\\sin^{-1}x=\\theta$, where $x\\in[-1,1]$. Then $x=\\sin\\theta=\\cos\\left(\\dfrac{\\pi}{2}-\\theta\\right)$.<br>The angle $\\dfrac{\\pi}{2}-\\theta$ lies in $[0,\\pi]$, so $\\cos^{-1}x=\\dfrac{\\pi}{2}-\\theta$.<br>Adding, $\\sin^{-1}x+\\cos^{-1}x=\\theta+\\dfrac{\\pi}{2}-\\theta=\\dfrac{\\pi}{2}$.<br>Check with $x=\\dfrac12$: $\\dfrac{\\pi}{6}+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}$.",
       "trick": "$\\sin^{-1}x+\\cos^{-1}x=\\pi/2$ always. Instant answer, no computation."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Let $\\theta=\\sin^{-1}(3/5)$, so $\\sin\\theta=3/5$ and $\\theta$ is in the first quadrant. Then $\\cos\\theta=\\sqrt{1-9/25}=4/5$.",
+      "explanation": "Let $\\theta=\\sin^{-1}\\dfrac35$. This means $\\sin\\theta=\\dfrac35$, and we need $\\cos\\theta$.<br>Use the identity $\\sin^2\\theta+\\cos^2\\theta=1$, so $\\cos\\theta=\\sqrt{1-\\sin^2\\theta}$.<br>We take the positive root because $\\theta$ is in the first quadrant, where cosine is positive.<br>$\\cos\\theta=\\sqrt{1-\\dfrac{9}{25}}=\\sqrt{\\dfrac{16}{25}}=\\dfrac45$.",
       "trick": "Draw the 3-4-5 triangle: $\\sin\\theta=3/5\\Rightarrow\\cos\\theta=4/5$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\sec\\theta$ never takes values strictly between $-1$ and $1$, so its inverse is defined only for $|x|\\ge1$.",
+      "explanation": "The domain of an inverse function is the set of values the original function can take.<br>$\\sec\\theta=\\dfrac{1}{\\cos\\theta}$, and $\\cos\\theta$ always lies between $-1$ and $1$.<br>Dividing 1 by a number of size 1 or less gives a number of size 1 or more. So $\\sec\\theta\\ge1$ or $\\sec\\theta\\le-1$.<br>The values $1$ and $-1$ are included, because $\\sec0=1$ and $\\sec\\pi=-1$.<br>So the domain of $\\sec^{-1}x$ is $(-\\infty,-1]\\cup[1,\\infty)$.",
       "trick": "$\\sec\\theta$ never lies strictly between $-1$ and $1$, so domain is $|x|\\ge1$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\tan^{-1}$ is an odd function: $\\tan^{-1}(-1)=-\\tan^{-1}(1)=-\\pi/4$, which lies in $(-\\pi/2,\\pi/2)$.",
+      "explanation": "The principal value of $\\tan^{-1}x$ is the angle in $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$ whose tangent is $x$.<br>For a negative input use $\\tan^{-1}(-x)=-\\tan^{-1}x$.<br>Since $\\tan\\dfrac{\\pi}{4}=1$, we have $\\tan^{-1}(1)=\\dfrac{\\pi}{4}$.<br>So $\\tan^{-1}(-1)=-\\dfrac{\\pi}{4}$, which lies in the range.<br>$\\dfrac{3\\pi}{4}$ also has tangent $-1$, but it is outside the principal range.",
       "trick": "$\\tan^{-1}$ is odd: $\\tan^{-1}(-x)=-\\tan^{-1}x$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\tan^{-1}\\sqrt3=\\pi/3$. $\\cot^{-1}(-\\sqrt3)=\\pi-\\cot^{-1}\\sqrt3=\\pi-\\pi/6=5\\pi/6$. So $\\pi/3-5\\pi/6=2\\pi/6-5\\pi/6=-3\\pi/6=-\\pi/2$.",
+      "explanation": "First term: $\\tan\\dfrac{\\pi}{3}=\\sqrt3$, so $\\tan^{-1}\\sqrt3=\\dfrac{\\pi}{3}$.<br>Second term: the range of $\\cot^{-1}$ is $(0,\\pi)$, so for a negative input use $\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$.<br>$\\cot\\dfrac{\\pi}{6}=\\sqrt3$, so $\\cot^{-1}\\sqrt3=\\dfrac{\\pi}{6}$.<br>$\\cot^{-1}(-\\sqrt3)=\\pi-\\dfrac{\\pi}{6}=\\dfrac{5\\pi}{6}$.<br>Subtract: $\\dfrac{\\pi}{3}-\\dfrac{5\\pi}{6}=\\dfrac{2\\pi}{6}-\\dfrac{5\\pi}{6}=-\\dfrac{3\\pi}{6}=-\\dfrac{\\pi}{2}$.",
       "trick": "Convert $\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$, then just subtract standard angles."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\sin^{-1}(-1/2)=-\\pi/6$, so expression $=\\sin(\\pi/3+\\pi/6)=\\sin(\\pi/2)=1$.",
+      "explanation": "Work out the inner inverse first, using $\\sin^{-1}(-x)=-\\sin^{-1}x$.<br>$\\sin\\dfrac{\\pi}{6}=\\dfrac12$, so $\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac{\\pi}{6}$.<br>Put it in: $\\dfrac{\\pi}{3}-\\left(-\\dfrac{\\pi}{6}\\right)=\\dfrac{\\pi}{3}+\\dfrac{\\pi}{6}$.<br>$\\dfrac{2\\pi}{6}+\\dfrac{\\pi}{6}=\\dfrac{3\\pi}{6}=\\dfrac{\\pi}{2}$.<br>So the value is $\\sin\\dfrac{\\pi}{2}=1$.",
       "trick": "Evaluate the inner inverse first, then simply add the angles."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\cos(\\pi/6)=\\sqrt3/2$.",
+      "explanation": "$\\cos^{-1}x=\\theta$ means that $\\cos\\theta=x$. The inverse gives the angle, and the cosine of that angle gives back $x$.<br>Here $\\theta=\\dfrac{\\pi}{6}$, which is $30^\\circ$.<br>So $x=\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}$.<br>Do not mix this up with $\\sin\\dfrac{\\pi}{6}=\\dfrac12$.",
       "trick": "Take cosine of both sides: $x=\\cos(\\pi/6)$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The principal branch of $\\cot^{-1}x$ is taken as $(0,\\pi)$, excluding the endpoints since $\\cot$ is undefined there in the usual convention.",
+      "explanation": "The principal branch is the interval of angles chosen so that each value of $x$ gives exactly one angle.<br>$\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}$. Between $0$ and $\\pi$ it takes every real value exactly once, so this interval is chosen.<br>At $\\theta=0$ and $\\theta=\\pi$, $\\sin\\theta=0$, so $\\cot\\theta$ is not defined. Both end points must be left out.<br>So the range is the open interval $(0,\\pi)$, not $[0,\\pi]$.<br>$\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$ is the range of $\\tan^{-1}x$.",
       "trick": "$\\cot^{-1}$ principal range is the open interval $(0,\\pi)$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Let $\\theta=\\cos^{-1}(4/5)$, so $\\cos\\theta=4/5$, $\\sin\\theta=3/5$ (first quadrant), hence $\\tan\\theta=3/4$.",
+      "explanation": "Let $\\theta=\\cos^{-1}\\dfrac45$. This means $\\cos\\theta=\\dfrac45$, with $\\theta$ in the first quadrant.<br>From $\\sin^2\\theta+\\cos^2\\theta=1$: $\\sin\\theta=\\sqrt{1-\\dfrac{16}{25}}=\\sqrt{\\dfrac{9}{25}}=\\dfrac35$.<br>Now $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\dfrac{3/5}{4/5}=\\dfrac34$.",
       "trick": "3-4-5 triangle again: $\\cos\\theta=4/5\\Rightarrow\\tan\\theta=3/4$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$3\\pi/4$ is outside $[-\\pi/2,\\pi/2]$. $\\sin(3\\pi/4)=\\sin(\\pi/4)$, and $\\pi/4$ lies in the principal range, so the answer is $\\pi/4$.",
+      "explanation": "$\\sin^{-1}(\\sin\\theta)=\\theta$ is true only when $\\theta$ lies in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, the principal range of $\\sin^{-1}$.<br>$\\dfrac{3\\pi}{4}$ is bigger than $\\dfrac{\\pi}{2}$, so the answer is not $\\dfrac{3\\pi}{4}$.<br>Use $\\sin(\\pi-\\theta)=\\sin\\theta$ to get an angle inside the range.<br>$\\sin\\dfrac{3\\pi}{4}=\\sin\\left(\\pi-\\dfrac{3\\pi}{4}\\right)=\\sin\\dfrac{\\pi}{4}$.<br>$\\dfrac{\\pi}{4}$ is in the range, so $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right)=\\dfrac{\\pi}{4}$.",
       "trick": "Use $\\sin(\\pi-x)=\\sin x$ to pull the angle into $[-\\pi/2,\\pi/2]$ first."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$7\\pi/6$ is outside $[0,\\pi]$. Using $\\cos(2\\pi-\\theta)=\\cos\\theta$, $\\cos(7\\pi/6)=\\cos(2\\pi-7\\pi/6)=\\cos(5\\pi/6)$, and $5\\pi/6\\in[0,\\pi]$, so the answer is $5\\pi/6$.",
+      "explanation": "$\\cos^{-1}(\\cos\\theta)=\\theta$ is true only when $\\theta$ lies in $[0,\\pi]$, the principal range of $\\cos^{-1}$.<br>$\\dfrac{7\\pi}{6}$ is bigger than $\\pi$, so the answer is not $\\dfrac{7\\pi}{6}$.<br>Use $\\cos(2\\pi-\\theta)=\\cos\\theta$ to get an angle inside the range.<br>$2\\pi-\\dfrac{7\\pi}{6}=\\dfrac{12\\pi-7\\pi}{6}=\\dfrac{5\\pi}{6}$, so $\\cos\\dfrac{7\\pi}{6}=\\cos\\dfrac{5\\pi}{6}$.<br>$\\dfrac{5\\pi}{6}$ is in $[0,\\pi]$, so the answer is $\\dfrac{5\\pi}{6}$.",
       "trick": "Reduce the angle into $[0,\\pi]$ using cosine symmetry before reading it off."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\tan(\\pi/4)=\\dfrac{x+y}{1-xy}=1\\Rightarrow x+y=1-xy\\Rightarrow x+y+xy=1$.",
+      "explanation": "Sum formula: $\\tan^{-1}x+\\tan^{-1}y=\\tan^{-1}\\left(\\dfrac{x+y}{1-xy}\\right)$, when $xy\\lt1$.<br>So $\\tan^{-1}\\left(\\dfrac{x+y}{1-xy}\\right)=\\dfrac{\\pi}{4}$.<br>Take tan of both sides: $\\dfrac{x+y}{1-xy}=\\tan\\dfrac{\\pi}{4}=1$.<br>Multiply both sides by $1-xy$: $x+y=1-xy$.<br>Move $xy$ to the left: $x+y+xy=1$.",
       "trick": "$\\tan(\\text{sum})=1\\Rightarrow(x+y)/(1-xy)=1$ gives $x+y+xy$ directly."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\csc(\\pi/6)=1/\\sin(\\pi/6)=1/(1/2)=2$, and $\\pi/6$ lies in the principal range.",
+      "explanation": "$\\csc^{-1}(2)$ is the angle $\\theta$ with $\\csc\\theta=2$. The principal range is $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$ without $0$.<br>Cosecant is the reciprocal of sine: $\\csc\\theta=\\dfrac{1}{\\sin\\theta}$.<br>So $\\dfrac{1}{\\sin\\theta}=2$, which gives $\\sin\\theta=\\dfrac12$.<br>From the standard table, $\\sin\\dfrac{\\pi}{6}=\\dfrac12$, and $\\dfrac{\\pi}{6}$ is in the range.<br>So $\\csc^{-1}(2)=\\dfrac{\\pi}{6}$.",
       "trick": "$\\csc\\theta=2\\Rightarrow\\sin\\theta=1/2\\Rightarrow\\theta=\\pi/6$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Using $\\sin^{-1}x+\\sin^{-1}y=\\sin^{-1}(x\\sqrt{1-y^2}+y\\sqrt{1-x^2})$: $=\\sin^{-1}\\left(\\dfrac{4}{5}\\cdot\\dfrac{12}{13}+\\dfrac{5}{13}\\cdot\\dfrac{3}{5}\\right)=\\sin^{-1}\\left(\\dfrac{48+15}{65}\\right)=\\sin^{-1}\\left(\\dfrac{63}{65}\\right)$.",
+      "explanation": "Let $A=\\sin^{-1}\\dfrac45$ and $B=\\sin^{-1}\\dfrac{5}{13}$. So $\\sin A=\\dfrac45$ and $\\sin B=\\dfrac{5}{13}$.<br>Find the cosines with $\\cos\\theta=\\sqrt{1-\\sin^2\\theta}$:<br>$\\cos A=\\sqrt{1-\\dfrac{16}{25}}=\\dfrac35$ and $\\cos B=\\sqrt{1-\\dfrac{25}{169}}=\\dfrac{12}{13}$.<br>Use $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.<br>$\\sin(A+B)=\\dfrac45\\cdot\\dfrac{12}{13}+\\dfrac35\\cdot\\dfrac{5}{13}=\\dfrac{48}{65}+\\dfrac{15}{65}=\\dfrac{63}{65}$.<br>$\\cos(A+B)=\\dfrac35\\cdot\\dfrac{12}{13}-\\dfrac45\\cdot\\dfrac{5}{13}=\\dfrac{16}{65}$ is positive, so $A+B$ is less than $\\dfrac{\\pi}{2}$ and lies in the range of $\\sin^{-1}$.<br>So $A+B=\\sin^{-1}\\left(\\dfrac{63}{65}\\right)$.",
       "trick": "Use $\\sin^{-1}x+\\sin^{-1}y=\\sin^{-1}(x\\sqrt{1-y^2}+y\\sqrt{1-x^2})$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\sec^{-1}(-x)=\\pi-\\sec^{-1}x=\\pi-\\pi/3=2\\pi/3$, which lies in $[0,\\pi]-\\{\\pi/2\\}$.",
+      "explanation": "The principal range of $\\sec^{-1}$ is $[0,\\pi]$ without $\\dfrac{\\pi}{2}$.<br>For a negative input use $\\sec^{-1}(-x)=\\pi-\\sec^{-1}x$.<br>First find $\\sec^{-1}(2)$. Since $\\sec\\theta=\\dfrac{1}{\\cos\\theta}$, $\\sec\\theta=2$ means $\\cos\\theta=\\dfrac12$, so $\\theta=\\dfrac{\\pi}{3}$.<br>$\\sec^{-1}(-2)=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}$.<br>$\\dfrac{4\\pi}{3}$ also has secant $-2$, but it is outside $[0,\\pi]$.",
       "trick": "$\\sec^{-1}(-x)=\\pi-\\sec^{-1}x$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\sin\\left(-\\dfrac{\\pi}{3}\\right)=-\\dfrac{\\sqrt3}{2}$ and $-\\dfrac{\\pi}{3}\\in\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, so it is the principal value.",
+      "explanation": "The principal value of $\\sin^{-1}x$ is the angle in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$ whose sine is $x$.<br>For a negative input use $\\sin^{-1}(-x)=-\\sin^{-1}x$.<br>$\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}$, so $\\sin^{-1}\\dfrac{\\sqrt3}{2}=\\dfrac{\\pi}{3}$.<br>So $\\sin^{-1}\\left(-\\dfrac{\\sqrt3}{2}\\right)=-\\dfrac{\\pi}{3}$, which lies in the range.<br>$-\\dfrac{2\\pi}{3}$ has the same sine, but it is outside the range.",
       "trick": "Odd function: $\\sin^{-1}(-x)=-\\sin^{-1}x$, then use a standard angle."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "We need $-1\\le 2x-1\\le 1 \\Rightarrow 0\\le 2x\\le 2 \\Rightarrow 0\\le x\\le 1$, so the domain is $[0,1]$.",
+      "explanation": "$\\sin^{-1}(\\ )$ accepts only numbers from $-1$ to $1$, because the sine of an angle always lies in $[-1,1]$.<br>So the expression inside must satisfy $-1\\le2x-1\\le1$.<br>Add 1 to all three parts: $0\\le2x\\le2$.<br>Divide all three parts by 2: $0\\le x\\le1$.<br>So the domain is $[0,1]$.",
       "trick": "Set $-1\\le(\\text{inner expression})\\le1$ and solve for $x$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Let $\\sin^{-1}\\dfrac{3}{5}=\\theta$, so $\\sin\\theta=\\dfrac{3}{5},\\cos\\theta=\\dfrac{4}{5}$. Then $\\sin2\\theta=2\\sin\\theta\\cos\\theta=2\\cdot\\dfrac35\\cdot\\dfrac45=\\dfrac{24}{25}$.",
+      "explanation": "Let $\\theta=\\sin^{-1}\\dfrac35$, so $\\sin\\theta=\\dfrac35$. We need $\\sin2\\theta$.<br>Double angle formula: $\\sin2\\theta=2\\sin\\theta\\cos\\theta$.<br>Find $\\cos\\theta$ from $\\sin^2\\theta+\\cos^2\\theta=1$: $\\cos\\theta=\\sqrt{1-\\dfrac{9}{25}}=\\dfrac45$. It is positive because $\\theta$ is in the first quadrant.<br>$\\sin2\\theta=2\\times\\dfrac35\\times\\dfrac45=\\dfrac{24}{25}$.<br>$\\dfrac65$ comes from doubling $\\dfrac35$. That is wrong, because $\\sin2\\theta$ is not $2\\sin\\theta$ and a sine cannot be more than 1.",
       "trick": "Find $\\sin\\theta,\\cos\\theta$ from a triangle, then use $\\sin2\\theta=2\\sin\\theta\\cos\\theta$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Since $2\\times3=6>1$, use $\\tan^{-1}x+\\tan^{-1}y=\\pi+\\tan^{-1}\\dfrac{x+y}{1-xy}$ for $x,y>0,xy>1$: $\\tan^{-1}\\dfrac{5}{1-6}=\\tan^{-1}(-1)=-\\dfrac{\\pi}{4}$, so the sum is $\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}$.",
+      "explanation": "Let $A=\\tan^{-1}2$ and $B=\\tan^{-1}3$, so $\\tan A=2$ and $\\tan B=3$.<br>Use $\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.<br>$\\tan(A+B)=\\dfrac{2+3}{1-2\\times3}=\\dfrac{5}{-5}=-1$.<br>Now find which angle this is. $2$ and $3$ are both more than 1, so $A$ and $B$ each lie between $\\dfrac{\\pi}{4}$ and $\\dfrac{\\pi}{2}$.<br>So $A+B$ lies between $\\dfrac{\\pi}{2}$ and $\\pi$.<br>The angle there with tangent $-1$ is $\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}$.<br>$-\\dfrac{\\pi}{4}$ is wrong because the sum of two positive angles cannot be negative.",
       "trick": "Both positive with $xy>1$ $\\Rightarrow$ add $\\pi$ to the addition-formula result."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The principal branch of $\\sec^{-1}x$ has range $[0,\\pi]$ excluding $\\dfrac{\\pi}{2}$ (where secant is undefined).",
+      "explanation": "The principal branch is the interval of angles chosen so that each allowed $x$ gives exactly one angle.<br>$\\sec\\theta=\\dfrac{1}{\\cos\\theta}$, so $\\sec^{-1}$ uses the same interval as $\\cos^{-1}$, which is $[0,\\pi]$.<br>At $\\theta=\\dfrac{\\pi}{2}$, $\\cos\\theta=0$, so $\\sec\\theta$ is not defined. This angle must be removed.<br>So the range is $[0,\\pi]-\\left\\{\\dfrac{\\pi}{2}\\right\\}$.<br>$\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]-\\{0\\}$ is the range of $\\csc^{-1}x$.",
       "trick": "$\\sec^{-1}$ range is $[0,\\pi]$ minus the undefined point $\\pi/2$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\cos^{-1}$ is not an odd function; the correct identity is $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$, so option D is false.",
+      "explanation": "A function is odd if $f(-x)=-f(x)$. $\\sin^{-1}$, $\\tan^{-1}$ and $\\csc^{-1}$ are odd, so those three statements are correct.<br>$\\cos^{-1}$ is not odd. Its range is $[0,\\pi]$, so it can never give a negative angle.<br>The correct rule is $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$.<br>Check with $x=\\dfrac12$: $\\cos^{-1}\\left(-\\dfrac12\\right)=\\dfrac{2\\pi}{3}$, but $-\\cos^{-1}\\dfrac12=-\\dfrac{\\pi}{3}$. They are not equal.<br>So the incorrect statement is $\\cos^{-1}(-x)=-\\cos^{-1}x$.",
       "trick": "Only $\\cos^{-1}$, $\\cot^{-1}$, $\\sec^{-1}$ are non-odd. Check the sign rule per function."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Principal range of $\\cot^{-1}$ is $(0,\\pi)$. Since $\\cot\\dfrac{2\\pi}{3}=-\\dfrac{1}{\\sqrt3}$, the value is $\\dfrac{2\\pi}{3}$.",
+      "explanation": "The principal range of $\\cot^{-1}$ is $(0,\\pi)$.<br>For a negative input use $\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$.<br>$\\tan\\dfrac{\\pi}{3}=\\sqrt3$, so $\\cot\\dfrac{\\pi}{3}=\\dfrac{1}{\\sqrt3}$ and $\\cot^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac{\\pi}{3}$.<br>$\\cot^{-1}\\left(-\\dfrac{1}{\\sqrt3}\\right)=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}$.<br>$-\\dfrac{\\pi}{3}$ is wrong because it is outside $(0,\\pi)$.",
       "trick": "Use $\\pi-\\cot^{-1}(1/\\sqrt3)$ since $\\cot^{-1}$'s range is $(0,\\pi)$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{5\\pi}{6}$ is outside $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, but $\\sin\\dfrac{5\\pi}{6}=\\sin\\left(\\pi-\\dfrac{5\\pi}{6}\\right)=\\sin\\dfrac{\\pi}{6}$, and $\\dfrac{\\pi}{6}$ lies in the principal range, so the answer is $\\dfrac{\\pi}{6}$.",
+      "explanation": "$\\sin^{-1}(\\sin\\theta)=\\theta$ is true only when $\\theta$ lies in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, the principal range of $\\sin^{-1}$.<br>$\\dfrac{5\\pi}{6}$ is bigger than $\\dfrac{\\pi}{2}$, so the answer is not $\\dfrac{5\\pi}{6}$.<br>Use $\\sin(\\pi-\\theta)=\\sin\\theta$ to get an angle inside the range.<br>$\\sin\\dfrac{5\\pi}{6}=\\sin\\left(\\pi-\\dfrac{5\\pi}{6}\\right)=\\sin\\dfrac{\\pi}{6}$.<br>$\\dfrac{\\pi}{6}$ is in the range, so the answer is $\\dfrac{\\pi}{6}$.",
       "trick": "$\\sin(\\pi-x)=\\sin x$: reduce $5\\pi/6$ down to $\\pi/6$ inside the range."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Using the sum formula, $\\tan^{-1}\\dfrac{\\frac{x-1}{x-2}+\\frac{x+1}{x+2}}{1-\\frac{(x-1)(x+1)}{(x-2)(x+2)}}=\\dfrac{\\pi}{4}$. Simplifying the numerator and denominator and solving gives $2x^2=1$, so $x=\\pm\\dfrac{1}{\\sqrt2}$.",
+      "explanation": "Sum formula: $\\tan^{-1}a+\\tan^{-1}b=\\tan^{-1}\\left(\\dfrac{a+b}{1-ab}\\right)$. Here $a=\\dfrac{x-1}{x-2}$ and $b=\\dfrac{x+1}{x+2}$.<br>The sum is $\\dfrac{\\pi}{4}$, so $\\dfrac{a+b}{1-ab}=\\tan\\dfrac{\\pi}{4}=1$.<br>$a+b=\\dfrac{(x-1)(x+2)+(x+1)(x-2)}{(x-2)(x+2)}=\\dfrac{(x^2+x-2)+(x^2-x-2)}{x^2-4}=\\dfrac{2x^2-4}{x^2-4}$.<br>$1-ab=1-\\dfrac{x^2-1}{x^2-4}=\\dfrac{x^2-4-x^2+1}{x^2-4}=\\dfrac{-3}{x^2-4}$.<br>Divide. The $x^2-4$ cancels: $\\dfrac{2x^2-4}{-3}=1$.<br>$2x^2-4=-3$, so $2x^2=1$ and $x^2=\\dfrac12$.<br>So $x=\\pm\\dfrac{1}{\\sqrt2}$.",
       "trick": "Apply the $\\tan^{-1}$ addition formula, set result $=\\tan(\\pi/4)=1$, solve."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\cos^{-1}\\dfrac12=\\dfrac{\\pi}{3}$ and $\\sin^{-1}\\dfrac12=\\dfrac{\\pi}{6}$, so the sum is $\\dfrac{\\pi}{3}+2\\cdot\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{3}$.",
+      "explanation": "$\\cos^{-1}x$ is the angle whose cosine is $x$, and $\\sin^{-1}x$ is the angle whose sine is $x$.<br>$\\cos\\dfrac{\\pi}{3}=\\dfrac12$, so $\\cos^{-1}\\dfrac12=\\dfrac{\\pi}{3}$.<br>$\\sin\\dfrac{\\pi}{6}=\\dfrac12$, so $\\sin^{-1}\\dfrac12=\\dfrac{\\pi}{6}$.<br>Put them in: $\\dfrac{\\pi}{3}+2\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{3}+\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}$.",
       "trick": "Recall standard values $\\pi/3$ and $\\pi/6$, then combine with the given coefficients."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\sin^{-1}\\frac{5}{13}=\\tan^{-1}\\frac{5}{12}$ and $\\cos^{-1}\\frac35=\\tan^{-1}\\frac43$. Using $\\tan(A+B)=\\dfrac{\\frac{5}{12}+\\frac{4}{3}}{1-\\frac{5}{12}\\cdot\\frac{4}{3}}=\\dfrac{\\frac{5+16}{12}}{1-\\frac{20}{36}}=\\dfrac{\\frac{21}{12}}{\\frac{16}{36}}=\\dfrac{21}{12}\\times\\dfrac{36}{16}=\\dfrac{63}{16}$.",
+      "explanation": "Let $A=\\sin^{-1}\\dfrac{5}{13}$ and $B=\\cos^{-1}\\dfrac35$. We need $\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.<br>$\\sin A=\\dfrac{5}{13}$, so $\\cos A=\\sqrt{1-\\dfrac{25}{169}}=\\dfrac{12}{13}$ and $\\tan A=\\dfrac{\\sin A}{\\cos A}=\\dfrac{5}{12}$.<br>$\\cos B=\\dfrac35$, so $\\sin B=\\sqrt{1-\\dfrac{9}{25}}=\\dfrac45$ and $\\tan B=\\dfrac43$.<br>Top: $\\dfrac{5}{12}+\\dfrac43=\\dfrac{5+16}{12}=\\dfrac{21}{12}=\\dfrac74$.<br>Bottom: $1-\\dfrac{5}{12}\\times\\dfrac43=1-\\dfrac{20}{36}=\\dfrac{16}{36}=\\dfrac49$.<br>$\\tan(A+B)=\\dfrac74\\div\\dfrac49=\\dfrac74\\times\\dfrac94=\\dfrac{63}{16}$.",
       "trick": "Convert each term to $\\tan^{-1}$ form via a triangle, then apply $\\tan(A+B)$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\tan^{-1}x$ is strictly increasing on $\\mathbb{R}$ with $\\displaystyle\\lim_{x\\to\\pm\\infty}\\tan^{-1}x=\\pm\\dfrac{\\pi}{2}$, giving horizontal asymptotes $y=\\pm\\dfrac{\\pi}{2}$.",
+      "explanation": "An asymptote is a line that the graph gets closer and closer to but never touches.<br>$\\tan^{-1}x$ is an angle between $-\\dfrac{\\pi}{2}$ and $\\dfrac{\\pi}{2}$. As $x$ becomes very large, the angle gets close to $\\dfrac{\\pi}{2}$. As $x$ becomes very large and negative, it gets close to $-\\dfrac{\\pi}{2}$.<br>So the horizontal lines $y=\\pm\\dfrac{\\pi}{2}$ are asymptotes.<br>A bigger tangent value means a bigger angle in this range, so the graph is increasing.<br>The vertical lines $x=\\pm\\dfrac{\\pi}{2}$ are asymptotes of $y=\\tan x$, not of $y=\\tan^{-1}x$.<br>The graph passes through $\\left(1,\\dfrac{\\pi}{4}\\right)$, not $(1,\\pi)$.",
       "trick": "$\\tan^{-1}x$ is increasing with horizontal asymptotes $y=\\pm\\pi/2$, no vertical ones."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since $\\theta\\in\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, $\\cos\\theta\\ge0$, so $\\cos\\theta=\\sqrt{1-\\sin^2\\theta}=\\sqrt{1-x^2}$.",
+      "explanation": "$\\sin^{-1}x=\\theta$ means $\\sin\\theta=x$, with $\\theta$ in the principal range $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$.<br>From $\\sin^2\\theta+\\cos^2\\theta=1$: $\\cos^2\\theta=1-\\sin^2\\theta=1-x^2$.<br>So $\\cos\\theta$ is either $+\\sqrt{1-x^2}$ or $-\\sqrt{1-x^2}$.<br>For angles from $-\\dfrac{\\pi}{2}$ to $\\dfrac{\\pi}{2}$ (fourth and first quadrants), cosine is never negative. So we keep only the plus sign.<br>$\\cos\\theta=\\sqrt{1-x^2}$.",
       "trick": "$\\theta\\in[-\\pi/2,\\pi/2]\\Rightarrow\\cos\\theta\\ge0$, so take the $+$ square root."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$2\\tan^{-1}\\frac13=\\tan^{-1}\\dfrac{2\\cdot\\frac13}{1-\\frac19}=\\tan^{-1}\\dfrac{2/3}{8/9}=\\tan^{-1}\\dfrac{3}{4}$. Then $\\tan^{-1}\\frac34+\\tan^{-1}\\frac17=\\tan^{-1}\\dfrac{\\frac34+\\frac17}{1-\\frac34\\cdot\\frac17}=\\tan^{-1}\\dfrac{\\frac{25}{28}}{\\frac{25}{28}}=\\tan^{-1}(1)=\\dfrac{\\pi}{4}$.",
+      "explanation": "Step 1 formula: $2\\tan^{-1}x=\\tan^{-1}\\left(\\dfrac{2x}{1-x^2}\\right)$, when $|x|\\lt1$.<br>With $x=\\dfrac13$: $\\dfrac{2\\times\\frac13}{1-\\frac19}=\\dfrac{2/3}{8/9}=\\dfrac23\\times\\dfrac98=\\dfrac34$. So $2\\tan^{-1}\\dfrac13=\\tan^{-1}\\dfrac34$.<br>Step 2 formula: $\\tan^{-1}x+\\tan^{-1}y=\\tan^{-1}\\left(\\dfrac{x+y}{1-xy}\\right)$, when $xy\\lt1$.<br>With $x=\\dfrac34$, $y=\\dfrac17$: $x+y=\\dfrac{21+4}{28}=\\dfrac{25}{28}$ and $1-xy=1-\\dfrac{3}{28}=\\dfrac{25}{28}$.<br>The sum is $\\tan^{-1}\\left(\\dfrac{25/28}{25/28}\\right)=\\tan^{-1}(1)=\\dfrac{\\pi}{4}$.",
       "trick": "Combine the first pair with the double-angle formula, then add the last term."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Since $\\pi\\approx3.14<4<\\dfrac{3\\pi}{2}\\approx4.71$, the value $4$ lies outside $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$, hence $\\sin^{-1}(\\sin4)\\ne4$; R correctly explains why A is true.",
+      "explanation": "$\\sin^{-1}(\\sin\\theta)=\\theta$ is true only when $\\theta$ lies in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, because $\\sin^{-1}$ gives only angles in this range.<br>Check R: $\\dfrac{\\pi}{2}\\approx1.57$, so the range is about $-1.57$ to $1.57$. $4$ is outside it. R is true.<br>Check A: $\\sin^{-1}(\\sin4)$ must be between $-1.57$ and $1.57$, so it cannot be $4$. A is true.<br>In fact $\\sin4=\\sin(\\pi-4)$, so the value is $\\pi-4\\approx-0.86$.<br>A is true because $4$ is outside the range, which is what R says. So both are true and R correctly explains A.",
       "trick": "Reduce the angle into the principal range before equating to the raw input value."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\sec\\dfrac{\\pi}{6}=\\dfrac{1}{\\cos(\\pi/6)}=\\dfrac{1}{\\sqrt3/2}=\\dfrac{2}{\\sqrt3}$, and $\\dfrac{\\pi}{6}\\in[0,\\pi]-\\{\\pi/2\\}$, so it is the principal value.",
+      "explanation": "$\\sec^{-1}\\left(\\dfrac{2}{\\sqrt3}\\right)$ is the angle $\\theta$ with $\\sec\\theta=\\dfrac{2}{\\sqrt3}$. The principal range is $[0,\\pi]$ without $\\dfrac{\\pi}{2}$.<br>Secant is the reciprocal of cosine: $\\sec\\theta=\\dfrac{1}{\\cos\\theta}$.<br>So $\\cos\\theta=\\dfrac{\\sqrt3}{2}$.<br>From the standard table, $\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}$, and $\\dfrac{\\pi}{6}$ is in the range.<br>So the value is $\\dfrac{\\pi}{6}$.",
       "trick": "$\\sec\\theta=2/\\sqrt3\\Rightarrow\\cos\\theta=\\sqrt3/2\\Rightarrow\\theta=\\pi/6$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "If $x=y$, then $2\\cos^{-1}x=\\dfrac{\\pi}{2}\\Rightarrow\\cos^{-1}x=\\dfrac{\\pi}{4}\\Rightarrow x=\\dfrac{1}{\\sqrt2}$. So $x^2+y^2=\\dfrac12+\\dfrac12=1$.",
+      "explanation": "Since $x=y$, the two angles are equal: $\\cos^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$.<br>So $2\\cos^{-1}x=\\dfrac{\\pi}{2}$, which gives $\\cos^{-1}x=\\dfrac{\\pi}{4}$.<br>$\\cos^{-1}x=\\theta$ means $x=\\cos\\theta$, so $x=\\cos\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}$, and $y=\\dfrac{1}{\\sqrt2}$ too.<br>Square each one: $x^2=\\dfrac12$ and $y^2=\\dfrac12$.<br>$x^2+y^2=\\dfrac12+\\dfrac12=1$.",
       "trick": "Equal angles: each is $\\pi/4$, then square and add both values."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\csc^{-1}x$ is defined for $|x|\\ge1$, i.e. domain $\\mathbb{R}-(-1,1)$, not $[-1,1]$, so option C is incorrect.",
+      "explanation": "The domain of an inverse function is the set of values the original function can take.<br>$\\sin\\theta$ and $\\cos\\theta$ take values in $[-1,1]$, so $\\sin^{-1}x$ and $\\cos^{-1}x$ have domain $[-1,1]$. Those pairs are correct.<br>$\\tan\\theta$ takes every real value, so $\\tan^{-1}x$ has domain $\\mathbb{R}$. That pair is correct.<br>$\\csc\\theta=\\dfrac{1}{\\sin\\theta}$, and $\\sin\\theta$ has size 1 or less, so $\\csc\\theta$ has size 1 or more.<br>So the domain of $\\csc^{-1}x$ is $x\\le-1$ or $x\\ge1$. The pair $\\csc^{-1}x,\\ [-1,1]$ is the incorrect one.",
       "trick": "$\\csc^{-1}x$ excludes $(-1,1)$; its domain is $|x|\\ge1$, not $[-1,1]$."
     }
   ]

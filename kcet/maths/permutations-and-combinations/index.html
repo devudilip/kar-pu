@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>20</li><li>60</li><li>125</li><li>10</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 60</p>
-<p class="trick"><b>Trick:</b> No repetition, order matters $\Rightarrow$ use $^nP_r$.</p><div>$^5P_3 = 5\times4\times3 = 60$.</div>
+<p class="trick"><b>Trick:</b> No repetition, order matters $\Rightarrow$ use $^nP_r$.</p><div>In a number, the order of digits matters (123 and 321 are different), so we use permutations.<br>Fill the three places one by one from the 5 digits.<br>First place: 5 choices.<br>Second place: 4 choices, because one digit is already used.<br>Third place: 3 choices.<br>Multiply: $5\times4\times3 = 60$.<br>This is the same as $^5P_3 = \dfrac{5!}{(5-3)!} = 60$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>120</li><li>25</li><li>3125</li><li>5</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 120</p>
-<p class="trick"><b>Trick:</b> Distributing $n$ distinct items to $n$ people, one each, is just $n!$.</p><div>This is arranging 5 distinct books among 5 students: $5! = 120$.</div>
+<p class="trick"><b>Trick:</b> Distributing $n$ distinct items to $n$ people, one each, is just $n!$.</p><div>Give the books to the students one at a time and count the choices (multiplication principle).<br>1st student: 5 books to pick from.<br>2nd student: 4 books left. 3rd student: 3 left. 4th student: 2 left. 5th student: 1 left.<br>Multiply the choices: $5\times4\times3\times2\times1 = 5! = 120$.<br>The option 3125 is $5^5$. It is wrong because it lets the same book go to more than one student. Once a book is given, it cannot be given again.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>$m+n$</li><li>$m/n$</li><li>$m\times n$</li><li>$m-n$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $m+n$</p>
-<p class="trick"><b>Trick:</b> Mutually exclusive methods: add the ways ('or' rule).</p><div>This is the fundamental principle of addition (sum rule): the two sets of ways are mutually exclusive, so they add.</div>
+<p class="trick"><b>Trick:</b> Mutually exclusive methods: add the ways ('or' rule).</p><div>Addition principle: if a job can be done by one method OR by another, and both cannot be used together, add the number of ways.<br>Example: you can go to college by any one of 3 buses or any one of 2 trains. You take only one of them, so you have $3 + 2 = 5$ ways.<br>Here method 1 has $m$ ways and method 2 has $n$ ways, so the total is $m + n$.<br>The option $m\times n$ is wrong. We multiply only when both steps must be done, one AND then the other.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>48</li><li>2</li><li>8</li><li>14</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 14</p>
-<p class="trick"><b>Trick:</b> $^nC_r={}^nC_{n-r} \Rightarrow$ the two lower indices add to $n$.</p><div>$^nC_r = {}^nC_{n-r}$ with $r\ne n-r$ implies $8+6=n \Rightarrow n=14$.</div>
+<p class="trick"><b>Trick:</b> $^nC_r={}^nC_{n-r} \Rightarrow$ the two lower indices add to $n$.</p><div>Property used: $^nC_r = {}^nC_{n-r}$. Choosing $r$ things to take is the same as choosing $n-r$ things to leave.<br>So if $^nC_a = {}^nC_b$, then either $a = b$ or $a + b = n$.<br>Here $a = 8$ and $b = 6$. They are not equal, so $a + b = n$.<br>$n = 8 + 6 = 14$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>30</li><li>20</li><li>120</li><li>60</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 60</p>
-<p class="trick"><b>Trick:</b> Divide $n!$ by the factorial of the repeated letter's count.</p><div>Total arrangements $= \dfrac{5!}{2!} = \dfrac{120}{2} = 60$ (dividing by $2!$ for the repeated P).</div>
+<p class="trick"><b>Trick:</b> Divide $n!$ by the factorial of the repeated letter's count.</p><div>Arrangements with a repeated letter: number of ways $= \dfrac{n!}{p!}$, where $n$ is the total number of letters and $p$ is how many times the repeated letter occurs.<br>APPLE has $n = 5$ letters, and P occurs $p = 2$ times.<br>If all 5 letters were different, there would be $5! = 120$ words.<br>Swapping the two P's gives the same word, so each word is counted $2! = 2$ times.<br>Number of words $= \dfrac{5!}{2!} = \dfrac{120}{2} = 60$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>120</li><li>60</li><li>24</li><li>10</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 60</p>
-<p class="trick"><b>Trick:</b> Choose each group independently with $^nC_r$, then multiply.</p><div>$^4C_2 \times {}^5C_3 = 6\times10 = 60$.</div>
+<p class="trick"><b>Trick:</b> Choose each group independently with $^nC_r$, then multiply.</p><div>Order does not matter in a team, so use $^nC_r = \dfrac{n!}{r!\,(n-r)!}$, the ways to choose $r$ people from $n$.<br>Choose 2 boys from 4: $^4C_2 = \dfrac{4\times3}{2\times1} = 6$.<br>Choose 3 girls from 5: $^5C_3 = \dfrac{5\times4\times3}{3\times2\times1} = 10$.<br>We need both the boys and the girls, so multiply.<br>Total $= 6\times10 = 60$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>120</li><li>40320</li><li>2880</li><li>5760</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 2880</p>
-<p class="trick"><b>Trick:</b> Glue the 'together' group into one block: arrange blocks $\times$ internal order.</p><div>Treat the 4 people as one block: this gives 5 units to arrange in $5!$ ways, and the block internally in $4!$ ways: $5!\times4! = 120\times24 = 2880$.</div>
+<p class="trick"><b>Trick:</b> Glue the 'together' group into one block: arrange blocks $\times$ internal order.</p><div>When some people must sit together, tie them into one block and count the block as one person.<br>The 4 particular people make 1 block. The other $8 - 4 = 4$ people are separate.<br>So there are $4 + 1 = 5$ units, arranged in a row in $5! = 120$ ways.<br>Inside the block, the 4 people can change places in $4! = 24$ ways.<br>Multiply: $5!\times4! = 120\times24 = 2880$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>50400</li><li>604800</li><li>25200</li><li>3628800</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 50400</p>
-<p class="trick"><b>Trick:</b> Divide $n!$ by the factorial of each letter's repeat count.</p><div>'STATISTICS' has 10 letters with S repeated 3 times, T repeated 3 times and I repeated 2 times: $\dfrac{10!}{3!\,3!\,2!} = \dfrac{3628800}{72} = 50400$.</div>
+<p class="trick"><b>Trick:</b> Divide $n!$ by the factorial of each letter's repeat count.</p><div>Arrangements with repeated letters: number of ways $= \dfrac{n!}{p!\,q!\,r!}$, where $n$ is the total number of letters and $p, q, r$ are how many times each repeated letter occurs.<br>Count the letters of STATISTICS: S = 3, T = 3, I = 2, A = 1, C = 1. Total $n = 10$.<br>Number of ways $= \dfrac{10!}{3!\,3!\,2!}$<br>$10! = 3628800$ and $3!\,3!\,2! = 6\times6\times2 = 72$.<br>$\dfrac{3628800}{72} = 50400$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/permutations-and-combinations?tab=practice">Practise all 40 questions free →</a></p>

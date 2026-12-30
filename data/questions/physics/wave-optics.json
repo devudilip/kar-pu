@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\beta \\propto \\lambda$, so $\\beta' = 0.4\\times\\dfrac{600}{500} = 0.48$ mm.",
+      "explanation": "Fringe width formula: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance from slits to screen, $d$ = distance between the slits.<br>$D$ and $d$ do not change, so $\\beta$ is directly proportional to $\\lambda$: $\\dfrac{\\beta_2}{\\beta_1} = \\dfrac{\\lambda_2}{\\lambda_1}$.<br>Put in the values: $\\dfrac{\\beta_2}{0.4} = \\dfrac{600}{500} = 1.2$.<br>$\\beta_2 = 0.4\\times1.2 = 0.48$ mm.<br>Check: the wavelength increased, so the fringe width must also increase.",
       "trick": "$\\beta\\propto\\lambda$: scale the fringe width by the wavelength ratio directly."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\beta = \\lambda D/d = (500\\times10^{-9}\\times1)/(1\\times10^{-3}) = 5\\times10^{-4}\\ \\text{m} = 0.5$ mm.",
+      "explanation": "Fringe width formula: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance from slits to screen, $d$ = distance between the slits.<br>Change everything to metres: $\\lambda = 500\\times10^{-9}$ m, $D = 1$ m, $d = 1\\times10^{-3}$ m.<br>$\\beta = \\dfrac{500\\times10^{-9}\\times1}{1\\times10^{-3}} = 500\\times10^{-6}$ m.<br>$500\\times10^{-6}$ m $= 5\\times10^{-4}$ m $= 0.5$ mm.",
       "trick": "$\\beta=\\lambda D/d$. Plug values straight in, no shortcuts needed."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For equal-intensity coherent sources, $I_{min} = (\\sqrt{I_0}-\\sqrt{I_0})^2 = 0$.",
+      "explanation": "Intensity is proportional to the square of amplitude, so the amplitude of each wave is proportional to $\\sqrt{I_0}$.<br>In destructive interference the two waves meet in opposite phase (crest on trough), so their amplitudes subtract.<br>Formula: $I_{min} = (\\sqrt{I_1}-\\sqrt{I_2})^2$, where $I_1$ and $I_2$ are the intensities of the two waves.<br>Here $I_1 = I_2 = I_0$, so $I_{min} = (\\sqrt{I_0}-\\sqrt{I_0})^2 = 0$.<br>The value $4I_0$ is for constructive interference: $(\\sqrt{I_0}+\\sqrt{I_0})^2 = 4I_0$.",
       "trick": "Equal-intensity coherent sources: $I_{min}=0$ always at destructive points."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Wavelength decreases in a denser medium: $\\lambda' = \\lambda/\\mu$, so $\\beta' = \\beta/\\mu$, a decrease by 4/3.",
+      "explanation": "Fringe width: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = slit separation.<br>In a medium of refractive index $\\mu$, light slows down but its frequency stays the same, so its wavelength becomes shorter: $\\lambda' = \\dfrac{\\lambda}{\\mu}$.<br>$D$ and $d$ are unchanged, so $\\beta' = \\dfrac{\\lambda' D}{d} = \\dfrac{\\beta}{\\mu}$.<br>For water $\\mu = \\dfrac{4}{3}$, so $\\beta' = \\dfrac{\\beta}{4/3} = \\dfrac{3}{4}\\beta$.<br>The fringe width decreases by a factor of $4/3$.",
       "trick": "Immersed in a medium: $\\beta'=\\beta/\\mu$. Wavelength shrinks by $\\mu$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The central maximum extends between the first minima on either side and is twice as wide as any secondary maximum.",
+      "explanation": "In single slit diffraction the dark points (minima) are at angles $\\theta = \\dfrac{\\lambda}{a}, \\dfrac{2\\lambda}{a}, \\dfrac{3\\lambda}{a}$ and so on, on both sides of the centre. Here $\\lambda$ = wavelength and $a$ = slit width.<br>The central maximum lies between the first minimum on one side ($-\\dfrac{\\lambda}{a}$) and the first minimum on the other side ($+\\dfrac{\\lambda}{a}$). Its width is $\\dfrac{2\\lambda}{a}$.<br>A secondary maximum lies between two neighbouring minima, for example $\\dfrac{\\lambda}{a}$ and $\\dfrac{2\\lambda}{a}$. Its width is $\\dfrac{\\lambda}{a}$.<br>So the central maximum is twice as wide.",
       "trick": "Central maximum is always exactly twice as wide as any secondary maximum."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Polariser halves intensity to $I_0/2$; Malus's law then gives $I = (I_0/2)\\cos^2 60^\\circ = (I_0/2)(1/4) = I_0/8$.",
+      "explanation": "Step 1, the polariser: unpolarised light passing through a polariser loses half its intensity, so $I_1 = \\dfrac{I_0}{2}$. This light is now plane polarised.<br>Step 2, the analyser: use Malus's law, $I = I_1\\cos^2\\theta$, where $I_1$ = intensity of the polarised light falling on the analyser and $\\theta$ = angle between the two axes.<br>$\\cos60^\\circ = \\dfrac12$, so $\\cos^2 60^\\circ = \\dfrac14$.<br>$I = \\dfrac{I_0}{2}\\times\\dfrac14 = \\dfrac{I_0}{8}$.<br>If you forget the half in step 1, you get the wrong option $I_0/4$.",
       "trick": "Unpolarised light through polariser halves $I_0$, then apply Malus's $\\cos^2\\theta$ for the analyser."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\tan i_p = \\mu = 1.5 \\Rightarrow i_p = 56.3^\\circ$. At the polarising angle, reflected and refracted rays are perpendicular, so refraction angle $= 90^\\circ - 56.3^\\circ = 33.7^\\circ$.",
+      "explanation": "Brewster's law: $\\tan i_p = \\mu$, where $i_p$ = polarising angle (angle of incidence at which the reflected light is fully plane polarised) and $\\mu$ = refractive index.<br>$\\tan i_p = 1.5$, so $i_p = 56.3^\\circ$.<br>At this angle the reflected ray and the refracted ray are at $90^\\circ$ to each other, which gives $i_p + r = 90^\\circ$, where $r$ = angle of refraction.<br>$r = 90^\\circ - 56.3^\\circ = 33.7^\\circ$.<br>The option 56.3° is the angle of incidence, not the angle of refraction.",
       "trick": "At Brewster's angle, refracted ray angle $=90°-i_p$ (reflected ray perpendicular to refracted)."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Water is denser (optically), so light slows down; the part of the wavefront entering water first is retarded more, tilting the wavefront towards the normal, consistent with Snell's law.",
+      "explanation": "Huygens' principle: every point on a wavefront (a surface joining points in the same phase) sends out small secondary waves. The new wavefront is the surface touching all of them.<br>Light is slower in water than in air, because $v = \\dfrac{c}{\\mu}$ and water has the larger refractive index $\\mu$ (about 1.33).<br>When the wavefront falls at an angle, the part that enters water first slows down first, while the rest is still moving fast in air. This turns the wavefront.<br>The light then travels in a direction closer to the normal. This agrees with Snell's law: $\\dfrac{\\sin i}{\\sin r} = \\dfrac{v_1}{v_2}$, so a smaller speed $v_2$ gives a smaller angle $r$.<br>So the bending is towards the normal because the speed decreases.",
       "trick": "Slower speed in denser medium bends the wavefront toward the normal (Huygens)."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Malus's law gives the intensity transmitted by an analyser when plane-polarised light of intensity $I_0$ (already polarised by a first polariser) falls on it at angle $\\theta$ to its axis.",
+      "explanation": "Malus's law: $I = I_0\\cos^2\\theta$. Here $I_0$ = intensity of the plane polarised light falling on the analyser, $I$ = intensity coming out, and $\\theta$ = angle between the light's vibration direction and the analyser axis.<br>Plane polarised light vibrates in one fixed direction, so there is one definite angle $\\theta$ to put in the formula.<br>Unpolarised light vibrates in all directions, so it has no single $\\theta$. A single polariser passes half of it, $I_0/2$, whichever way the axis is turned.<br>So the law is for light that is already plane polarised and falls on an analyser.",
       "trick": "Malus's law needs already-polarised light hitting the analyser, not raw unpolarised light."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "First minimum: $\\sin\\theta \\approx \\theta = \\lambda/a = (600\\times10^{-9})/(0.3\\times10^{-3}) = 2\\times10^{-3}$ rad.",
+      "explanation": "Condition for minima in single slit diffraction: $a\\sin\\theta = n\\lambda$, where $a$ = slit width, $\\theta$ = angle from the centre, $n$ = 1, 2, 3... and $\\lambda$ = wavelength.<br>For the first minimum $n = 1$, so $\\sin\\theta = \\dfrac{\\lambda}{a}$.<br>Put in the values in metres: $\\sin\\theta = \\dfrac{600\\times10^{-9}}{0.3\\times10^{-3}} = 2\\times10^{-3}$.<br>For a very small angle, $\\sin\\theta \\approx \\theta$ in radians.<br>So $\\theta \\approx 2\\times10^{-3}$ rad. Note that the answer is in radians, not degrees.",
       "trick": "Single slit first minimum: $\\theta\\approx\\lambda/a$ (small angle, radians)."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\lambda = \\beta d/D = (1\\times10^{-3}\\times0.5\\times10^{-3})/1 = 5\\times10^{-7}\\ \\text{m} = 500$ nm.",
+      "explanation": "Fringe width formula: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = slit separation.<br>Rearrange for wavelength: $\\lambda = \\dfrac{\\beta d}{D}$.<br>In metres: $\\beta = 1\\times10^{-3}$ m, $d = 0.5\\times10^{-3}$ m, $D = 1$ m.<br>$\\lambda = \\dfrac{1\\times10^{-3}\\times0.5\\times10^{-3}}{1} = 0.5\\times10^{-6}$ m.<br>$0.5\\times10^{-6}$ m $= 500\\times10^{-9}$ m $= 500$ nm.",
       "trick": "Rearrange the fringe formula: $\\lambda=\\beta d/D$ when asked to find wavelength."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Interference, diffraction and polarisation are wave phenomena, well explained by transverse wave theory; the photoelectric effect (instantaneous emission, threshold frequency) needs the quantum/particle nature of light.",
+      "explanation": "Interference (two waves adding up), diffraction (bending around edges) and polarisation (vibrations kept in one direction) are all explained by the wave picture.<br>The photoelectric effect is the release of electrons from a metal when light falls on it.<br>Experiments show that below a certain frequency (the threshold frequency) no electrons come out, however bright the light is. Above it, electrons come out at once.<br>A wave would deliver energy slowly at any frequency, so the wave picture fails here.<br>Einstein explained it using photons: each photon carries energy $E = h\\nu$ ($h$ = Planck's constant, $\\nu$ = frequency) and gives it to one electron.",
       "trick": "Interference/diffraction/polarisation are wave effects; photoelectric effect needs particles only."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For the $n$th bright fringe, path difference $= n\\lambda$; for $n=3$, it is $3\\lambda$.",
+      "explanation": "Path difference is the extra distance one wave travels compared with the other to reach the same point.<br>A bright fringe forms when the two waves arrive in step. This needs a path difference of a whole number of wavelengths: $\\Delta = n\\lambda$, where $n$ = 0, 1, 2, 3...<br>$n = 0$ is the central bright fringe, so the 3rd bright fringe from the centre has $n = 3$.<br>Path difference $= 3\\lambda$.",
       "trick": "The $n$th bright fringe's path difference is simply $n\\lambda$. Read off $n$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "For dark fringes, $y_n = (n-\\tfrac12)\\dfrac{\\lambda D}{d}$; 4th dark fringe has $n=4$: $y_4 = 3.5\\times\\dfrac{500\\times10^{-9}\\times2}{2\\times10^{-3}} = 3.5\\times5\\times10^{-4} = 1.75\\times10^{-3}\\ \\text{m} = 1.75$ mm.",
+      "explanation": "Position of the $n$th dark fringe: $y_n = \\left(n-\\dfrac12\\right)\\dfrac{\\lambda D}{d}$, where $y_n$ = distance from the centre, $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = slit separation.<br>First find the fringe width: $\\dfrac{\\lambda D}{d} = \\dfrac{500\\times10^{-9}\\times2}{2\\times10^{-3}} = 5\\times10^{-4}$ m $= 0.5$ mm.<br>For the 4th dark fringe $n = 4$, so $n-\\dfrac12 = 3.5$.<br>$y_4 = 3.5\\times0.5 = 1.75$ mm.<br>Why the half: the first dark fringe is half a fringe width from the centre, so the 4th is at 3.5 fringe widths, not 4.",
       "trick": "Dark fringe: $y_n=(n-\\tfrac12)\\lambda D/d$. Don't forget the half-integer."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "After first polaroid: $I_0/2$. After middle polaroid at 45° to it: $(I_0/2)\\cos^2 45^\\circ = I_0/4$. After analyser at 45° to middle one (90° to first): $(I_0/4)\\cos^2 45^\\circ = I_0/8$.",
+      "explanation": "Two facts are needed.<br>(a) A polaroid passes half of unpolarised light.<br>(b) Malus's law for polarised light: $I = I_{in}\\cos^2\\theta$, where $I_{in}$ = intensity falling on the polaroid and $\\theta$ = angle between the light's vibration direction and the polaroid axis.<br>After the first polaroid: $I_1 = \\dfrac{I_0}{2}$.<br>After the middle polaroid ($\\theta = 45^\\circ$, $\\cos^2 45^\\circ = \\dfrac12$): $I_2 = \\dfrac{I_0}{2}\\times\\dfrac12 = \\dfrac{I_0}{4}$. The light now vibrates along the middle axis.<br>The analyser is at $90^\\circ - 45^\\circ = 45^\\circ$ to the middle axis: $I_3 = \\dfrac{I_0}{4}\\times\\dfrac12 = \\dfrac{I_0}{8}$.<br>The option 0 is what you get from the two crossed polaroids without the middle one. Here the middle polaroid at $45^\\circ$ turns the vibration direction, so some light gets through.",
       "trick": "Multiple polaroids: apply Malus's law step-by-step between consecutive axes."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Fringe width $\\beta \\propto \\lambda$. Since violet light has a shorter wavelength than red, the fringe width decreases.",
+      "explanation": "Fringe width: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = slit separation.<br>$D$ and $d$ are unchanged, so $\\beta$ depends only on $\\lambda$. A smaller $\\lambda$ gives a smaller $\\beta$.<br>In the visible spectrum (VIBGYOR), violet has the shortest wavelength (about 400 nm) and red has the longest (about 700 nm).<br>Going from red to violet makes $\\lambda$ smaller, so the fringe width decreases.",
       "trick": "Violet has shorter $\\lambda$ than red, so fringe width is smaller ($\\beta\\propto\\lambda$)."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\beta = \\lambda D/d \\propto D$, so tripling $D$ triples the fringe width.",
+      "explanation": "Fringe width: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = slit separation.<br>The new screen distance is $3D$, with $\\lambda$ and $d$ unchanged.<br>$\\beta' = \\dfrac{\\lambda(3D)}{d} = 3\\times\\dfrac{\\lambda D}{d} = 3\\beta$.<br>The new fringe width is 3 times the original. It is not 9 times, because $D$ is not squared in the formula.",
       "trick": "$\\beta\\propto D$: whatever multiplies $D$ directly multiplies the fringe width."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Amplitude ratio $\\propto \\sqrt{I}:\\sqrt{4I} = 1:2$. $I_{max}=(1+2)^2=9$ units, $I_{min}=(2-1)^2=1$ unit, giving a ratio of 9:1.",
+      "explanation": "Intensity is proportional to the square of amplitude, so amplitude is proportional to $\\sqrt{I}$.<br>At a maximum the amplitudes add: $I_{max} = (\\sqrt{I_1}+\\sqrt{I_2})^2$. At a minimum they subtract: $I_{min} = (\\sqrt{I_1}-\\sqrt{I_2})^2$.<br>Here $\\sqrt{I_1} = \\sqrt{I}$ and $\\sqrt{I_2} = \\sqrt{4I} = 2\\sqrt{I}$.<br>$I_{max} = (\\sqrt{I}+2\\sqrt{I})^2 = (3\\sqrt{I})^2 = 9I$.<br>$I_{min} = (\\sqrt{I}-2\\sqrt{I})^2 = (-\\sqrt{I})^2 = I$.<br>$I_{max}:I_{min} = 9:1$.<br>Do not add or subtract the intensities directly. That gives the wrong option 5:3.",
       "trick": "$I_{max}:I_{min}=(\\sqrt{I_1}+\\sqrt{I_2})^2:(\\sqrt{I_1}-\\sqrt{I_2})^2$. Use the amplitude ratio."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Number of fringes shifted $n = \\dfrac{(\\mu-1)t}{\\lambda} = \\dfrac{0.5\\times10^{-5}}{5\\times10^{-7}} = 10$.",
+      "explanation": "A plate of thickness $t$ and refractive index $\\mu$ counts as a path of $\\mu t$ for light, instead of $t$ in air. So it adds an extra path of $\\mu t - t = (\\mu-1)t$.<br>The pattern shifts by one fringe for every extra path of one wavelength $\\lambda$. So the number of fringes shifted is $n = \\dfrac{(\\mu-1)t}{\\lambda}$.<br>In metres: $t = 0.01$ mm $= 1\\times10^{-5}$ m, and $\\lambda = 5000$ Å $= 5\\times10^{-7}$ m.<br>Extra path $= (1.5-1)\\times1\\times10^{-5} = 5\\times10^{-6}$ m.<br>$n = \\dfrac{5\\times10^{-6}}{5\\times10^{-7}} = 10$ fringes.",
       "trick": "Fringe shift from a thin plate: $n=(\\mu-1)t/\\lambda$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Optical path length $= \\mu t = 1.5\\times3 = 4.5$ mm.",
+      "explanation": "Optical path length is the distance light would travel in vacuum in the same time that it takes to cross the medium.<br>Formula: optical path $= \\mu t$, where $\\mu$ = refractive index and $t$ = actual thickness.<br>Light is slower in the slab by a factor $\\mu$, so in the same time it would go $\\mu$ times farther in vacuum.<br>Optical path $= 1.5\\times3$ mm $= 4.5$ mm.",
       "trick": "Optical path length $=\\mu\\times$ geometric thickness, a simple multiply."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Coherent sources must have identical frequency and a phase difference that does not change with time, so that a stable interference pattern can be observed.",
+      "explanation": "Coherent sources are sources whose waves keep a constant phase difference, meaning one wave stays ahead of the other by the same fixed amount all the time.<br>This is possible only if both have the same frequency. If the frequencies differ, one wave keeps gaining on the other and the phase difference changes.<br>With a constant phase difference, bright and dark fringes stay in fixed places and can be seen.<br>Equal intensity or amplitude is not needed for coherence. It only makes the fringes clearer.<br>Two different lasers of the same wavelength are independent, so their phase difference does not stay constant.",
       "trick": "Coherence needs BOTH same frequency AND constant phase difference, not just one."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Only sources derived from the same original wavefront (as in YDSE, by division of wavefront) maintain a constant phase relationship and are coherent; independent sources are never coherent.",
+      "explanation": "A sustained pattern needs coherent sources: same frequency and a phase difference that does not change with time.<br>Division of wavefront means one wavefront from a single source is split into two parts, as the two slits do in Young's experiment. Any phase change in the source then appears in both parts together, so their phase difference stays constant.<br>Candles, bulbs and separate laser pointers are independent sources. Their phases change separately and randomly, so the fringes keep shifting and cannot be seen.<br>Two identical lasers are tempting, but the same colour alone does not make them coherent.",
       "trick": "Only division-of-wavefront sources (same origin) stay coherent. Independent ones never do."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Width of central maximum $= \\dfrac{2\\lambda D}{a} = \\dfrac{2\\times600\\times10^{-9}\\times1}{0.2\\times10^{-3}} = 6\\times10^{-3}$ m $= 6$ mm.",
+      "explanation": "The first minimum in single slit diffraction is at angle $\\theta = \\dfrac{\\lambda}{a}$, where $\\lambda$ = wavelength and $a$ = slit width.<br>On a screen at distance $D$, this is $\\dfrac{\\lambda D}{a}$ from the centre.<br>The central maximum goes from the first minimum on one side to the first minimum on the other, so its width is $\\dfrac{2\\lambda D}{a}$.<br>In metres: width $= \\dfrac{2\\times600\\times10^{-9}\\times1}{0.2\\times10^{-3}} = 6\\times10^{-3}$ m $= 6$ mm.<br>The option 3 mm is only half the width, from the centre to one side.",
       "trick": "Central maximum width $=2\\lambda D/a$, double the single-side angular spread."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Applying Huygens' principle to a plane wavefront striking a reflecting surface and constructing the envelope of secondary wavelets geometrically gives the law of reflection.",
+      "explanation": "Huygens' principle: every point on a wavefront sends out small secondary waves (wavelets). The surface touching all the wavelets is the new wavefront.<br>When a plane wavefront meets a mirror at an angle, one end touches first and starts sending wavelets back. The other end reaches the mirror a time $t$ later.<br>Incident and reflected light travel in the same medium at the same speed $v$, so both cover the same distance $vt$ in this time.<br>This gives two right-angled triangles with a common longest side and one equal side $vt$. They are congruent, so angle of incidence = angle of reflection.<br>The law comes from the geometry of wavelets. Photons, the photoelectric effect and polarisation are not needed.",
       "trick": "Huygens' wavelet-envelope geometry directly derives $i=r$ for reflection."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Sunlight scattered by air molecules (Rayleigh scattering) becomes partially polarised; this is why polarising sunglasses/filters can reduce skylight glare.",
+      "explanation": "Scattering means air molecules absorb sunlight and send it out again in different directions.<br>Sunlight is unpolarised: its vibrations are in all directions perpendicular to its path. It makes the electrons in air molecules vibrate in these directions.<br>Light is a transverse wave, so an electron sends no light along its own line of vibration. When we look at the sky away from the sun, some vibration directions are therefore missing or weak in the light reaching us.<br>Light with more vibration in one direction than in others is called partially polarised.<br>Reflection can also polarise light, but the light of a clear sky reaches us by scattering, not by reflection from clouds.",
       "trick": "Scattered skylight is partially polarised. That's why polarising filters cut sky glare."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "As the radius of a spherical wavefront becomes very large, a small region of it appears essentially flat, i.e. a plane wavefront.",
+      "explanation": "A wavefront is a surface joining all points where the wave is in the same phase. A point source gives spherical wavefronts, with radius equal to the distance from the source.<br>When the source is very far away, this radius is very large, so the surface curves very little.<br>A small aperture lets through only a tiny part of this huge sphere, and that part looks flat. In the same way, a small field looks flat although the Earth is round.<br>A flat wavefront is called a plane wavefront. Sunlight reaching the Earth is an example.",
       "trick": "Far-away source plus small aperture makes the wavefront look locally plane."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$y_n = \\dfrac{n\\lambda D}{d} = \\dfrac{5\\times600\\times10^{-9}\\times1.5}{0.5\\times10^{-3}} = 9\\times10^{-3}\\ \\text{m} = 9$ mm.",
+      "explanation": "Position of the $n$th bright fringe: $y_n = \\dfrac{n\\lambda D}{d}$, where $y_n$ = distance from the centre, $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = slit separation.<br>First find the fringe width in metres: $\\dfrac{\\lambda D}{d} = \\dfrac{600\\times10^{-9}\\times1.5}{0.5\\times10^{-3}} = 1.8\\times10^{-3}$ m $= 1.8$ mm.<br>The 5th bright fringe is 5 fringe widths from the centre, so $n = 5$.<br>$y_5 = 5\\times1.8 = 9$ mm.",
       "trick": "Bright fringe position: $y_n=n\\lambda D/d$. Plug in the fringe number $n$ directly."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Small $d$ and large $D$ give a large, easily observable fringe width $\\beta = \\lambda D/d$; also, closely spaced sources are easier to keep coherent.",
+      "explanation": "Fringes are easy to see when they are wide.<br>Fringe width: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = distance between the sources.<br>$d$ is in the denominator, so a small $d$ (sources close together) makes $\\beta$ large.<br>$D$ is in the numerator, so a large $D$ (screen far away) also makes $\\beta$ large.<br>If the sources are far apart, the fringes become too narrow to see. If the intensities are very different, the dark fringes are not fully dark and the contrast is poor.",
       "trick": "Good fringes need small $d$ (close sources) and large $D$ (far screen)."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "An ideal polaroid transmits only the component of unpolarised light along its axis, which on averaging over all orientations gives exactly half the incident intensity.",
+      "explanation": "A polaroid passes only the vibrations along its axis. For light vibrating at angle $\\theta$ to the axis, Malus's law gives $I = I_0\\cos^2\\theta$, where $I_0$ is the incident intensity.<br>In unpolarised light the vibrations are in all directions equally, so we take the average of $\\cos^2\\theta$ over all angles. This average is $\\dfrac12$.<br>$I = I_0\\times\\dfrac12 = \\dfrac{I_0}{2}$.<br>This is true for any position of the polaroid axis.",
       "trick": "A single ideal polaroid always halves unpolarised intensity, ignoring absorption."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Since the middle polaroid's axis is parallel to the first, it does not change the light's polarisation direction; that light then meets the second polaroid at 90° and is fully blocked, giving zero intensity.",
+      "explanation": "Malus's law for polarised light: $I = I_{in}\\cos^2\\theta$, where $I_{in}$ = intensity falling on the polaroid and $\\theta$ = angle between the light's vibration direction and the polaroid axis.<br>After the first polaroid, unpolarised light $I_0$ becomes $\\dfrac{I_0}{2}$ and vibrates along the first axis.<br>The middle polaroid is parallel to the first, so $\\theta = 0^\\circ$ and $\\cos^2 0^\\circ = 1$. The light passes unchanged: $\\dfrac{I_0}{2}$.<br>The last polaroid is at $\\theta = 90^\\circ$ to this light, and $\\cos^2 90^\\circ = 0$.<br>$I = \\dfrac{I_0}{2}\\times0 = 0$, so the intensity is zero.<br>The option $I_0/8$ is for a middle polaroid at 45°, not parallel.",
       "trick": "Middle polaroid parallel to the first changes nothing: crossed pair still blocks all light."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "First minimum: $a\\sin\\theta = \\lambda \\Rightarrow a = \\lambda/\\sin30^\\circ = 600/0.5 = 1200$ nm.",
+      "explanation": "Condition for minima in single slit diffraction: $a\\sin\\theta = n\\lambda$, where $a$ = slit width, $\\theta$ = angle of the minimum, $\\lambda$ = wavelength.<br>For the first minimum $n = 1$, so $a\\sin\\theta = \\lambda$.<br>Rearrange: $a = \\dfrac{\\lambda}{\\sin\\theta}$.<br>$\\sin30^\\circ = 0.5$, so $a = \\dfrac{600}{0.5} = 1200$ nm.",
       "trick": "$a\\sin\\theta=\\lambda$ at first minimum. Rearrange for the slit width $a$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Secondary maxima are much fainter than the central maximum and decrease rapidly in intensity further out, so the statement that they are equally bright is incorrect.",
+      "explanation": "The question asks for the wrong statement, so check each one.<br>The central maximum is brightest because the wavelets from all parts of the slit arrive there in step and add up. It is also twice as wide as the others. This statement is correct.<br>At a secondary maximum, wavelets from most parts of the slit cancel each other and only a small part is left. So secondary maxima are much fainter. The first one has only about 4.5% of the central intensity, and the next ones are weaker still.<br>Minima occur at $a\\sin\\theta = n\\lambda$ ($a$ = slit width, $\\lambda$ = wavelength, $n$ = 1, 2, 3...). This is also correct.<br>So the incorrect statement is that all secondary maxima have the same intensity as the central maximum.",
       "trick": "Secondary maxima are NOT equal in brightness to the central maximum, key trap."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "At the centre, the path difference is zero for every wavelength, so all colours reinforce to give a white central fringe; fringes of different colours appear on either side since fringe width depends on $\\lambda$.",
+      "explanation": "White light is a mixture of all colours, and each colour makes its own fringe pattern.<br>A bright fringe forms where the path difference (extra distance travelled by one wave) is $n\\lambda$, with $n$ = 0, 1, 2...<br>At the centre the two waves travel equal distances, so the path difference is 0. This gives a bright fringe for every wavelength. All the colours overlap there and make white.<br>Away from the centre, the fringe width $\\beta = \\dfrac{\\lambda D}{d}$ ($D$ = distance to the screen, $d$ = slit separation) is different for each colour. The colours separate, so coloured fringes are seen on either side.",
       "trick": "Zero path difference works for all colours at once, so the centre fringe is white."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Away from the centre, bright and dark fringes of different wavelengths no longer coincide and overlap to give nearly uniform illumination, washing out the fringe pattern.",
+      "explanation": "Fringe width: $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ = wavelength, $D$ = distance to the screen, $d$ = slit separation. So each colour in white light has fringes of a different width.<br>Near the centre the patterns of different colours are only slightly shifted from each other, so a few coloured fringes can be seen.<br>Farther out the shifts add up. At any point some colours have a bright fringe while others have a dark fringe.<br>Many colours overlap at every point, so the screen looks evenly lit and the fringes disappear.<br>It does not turn dark, because no point is dark for all the colours together.",
       "trick": "Fringes wash out away from centre as different-wavelength patterns overlap (white light)."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Width of central maximum $\\propto 1/a$; halving the slit width $a$ doubles the width of the central maximum.",
+      "explanation": "Width of the central maximum: $w = \\dfrac{2\\lambda D}{a}$, where $\\lambda$ = wavelength, $D$ = distance to the screen, $a$ = slit width.<br>The new slit width is $\\dfrac{a}{2}$, with $\\lambda$ and $D$ unchanged.<br>$w' = \\dfrac{2\\lambda D}{a/2} = 2\\times\\dfrac{2\\lambda D}{a} = 2w$.<br>The width doubles. A narrower slit spreads the light more.",
       "trick": "Central maximum width $\\propto1/a$: halve the slit width, double the width."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "By Brewster's law, $\\tan i_p = \\mu = \\sqrt{3} \\Rightarrow i_p = 60^\\circ$.",
+      "explanation": "Brewster's law: $\\tan i_p = \\mu$, where $i_p$ = polarising angle (angle of incidence at which the reflected light is fully plane polarised) and $\\mu$ = refractive index.<br>Put in $\\mu = \\sqrt3$: $\\tan i_p = \\sqrt3$.<br>From the standard table, $\\tan60^\\circ = \\sqrt3$.<br>So $i_p = 60^\\circ$.<br>The option 30° is the angle of refraction here ($90^\\circ - 60^\\circ$), and 56.3° is the polarising angle for $\\mu = 1.5$.",
       "trick": "$\\tan i_p=\\mu$; $\\mu=\\sqrt3$ is the classic $60°$ Brewster-angle case."
     }
   ]

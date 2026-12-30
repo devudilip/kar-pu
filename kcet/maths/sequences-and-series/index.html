@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>432</li><li>462</li><li>486</li><li>504</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 486</p>
-<p class="trick"><b>Trick:</b> $a_n=ar^{n-1}$; multiply by $r$ repeatedly, don't add.</p><div>$a=2, r=3$; $a_6 = 2(3)^5 = 2(243) = 486$.</div>
+<p class="trick"><b>Trick:</b> $a_n=ar^{n-1}$; multiply by $r$ repeatedly, don't add.</p><div>The $n$th term of a GP is $a_n = ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio (any term divided by the one before it).<br>Here $a = 2$ and $r = \dfrac{6}{2} = 3$. We need $n = 6$.<br>$a_6 = 2 \times 3^{6-1} = 2 \times 3^5$<br>$3^5 = 243$, so $a_6 = 2 \times 243 = 486$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>-37</li><li>-34</li><li>-31</li><li>-40</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> -34</p>
-<p class="trick"><b>Trick:</b> Just plug $n$ into $a+(n-1)d$; $d$ is negative here.</p><div>$a=8, d=-3$; $a_{15} = 8 + 14(-3) = 8 - 42 = -34$.</div>
+<p class="trick"><b>Trick:</b> Just plug $n$ into $a+(n-1)d$; $d$ is negative here.</p><div>The $n$th term of an AP is $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference.<br>Here $a = 8$ and $d = 5 - 8 = -3$ (negative, because the terms go down). We need $n = 15$.<br>$a_{15} = 8 + (15-1)(-3)$<br>$= 8 - 42 = -34$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>0.2</li><li>0.5</li><li>0.6</li><li>0.8</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 0.8</p>
-<p class="trick"><b>Trick:</b> $r=1-\dfrac{a}{S_\infty}$.</p><div>$\dfrac{5}{1-r}=25 \Rightarrow 1-r=0.2 \Rightarrow r=0.8$.</div>
+<p class="trick"><b>Trick:</b> $r=1-\dfrac{a}{S_\infty}$.</p><div>The sum to infinity of a GP is $S_\infty = \dfrac{a}{1-r}$, where $a$ is the first term and $r$ is the common ratio, with $|r| < 1$.<br>Here $a = 5$ and $S_\infty = 25$.<br>$\dfrac{5}{1-r} = 25$<br>$1 - r = \dfrac{5}{25} = 0.2$<br>$r = 1 - 0.2 = 0.8$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>equal to each other</li><li>always negative</li><li>unequal in general</li><li>in decreasing order</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> equal to each other</p>
-<p class="trick"><b>Trick:</b> Three terms both AP and GP forces $a=b=c$. Pick 'equal'.</p><div>AP gives $2b=a+c$ and GP gives $b^2=ac$. Substituting shows $(a-c)^2=0$, so $a=b=c$.</div>
+<p class="trick"><b>Trick:</b> Three terms both AP and GP forces $a=b=c$. Pick 'equal'.</p><div>Let the numbers be $a, b, c$.<br>AP condition: $2b = a + c$, so $b = \dfrac{a+c}{2}$.<br>GP condition: $b^2 = ac$.<br>Put $b$ from the first into the second: $\dfrac{(a+c)^2}{4} = ac$, so $(a+c)^2 - 4ac = 0$.<br>Since $(a+c)^2 - 4ac = (a-c)^2$, we get $(a-c)^2 = 0$, so $a = c$.<br>Then $b = \dfrac{a+a}{2} = a$. So $a = b = c$: the numbers are equal to each other.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>2, 5, 8</li><li>3, 5, 7</li><li>4, 5, 6</li><li>1, 5, 9</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 3, 5, 7</p>
-<p class="trick"><b>Trick:</b> Take numbers as $a-d,a,a+d$; sum gives $a$ instantly, product gives $d$.</p><div>Let numbers be $a-d,a,a+d$. Sum $=3a=15\Rightarrow a=5$. Product $=5(25-d^2)=105\Rightarrow d^2=4\Rightarrow d=2$, giving $3,5,7$.</div>
+<p class="trick"><b>Trick:</b> Take numbers as $a-d,a,a+d$; sum gives $a$ instantly, product gives $d$.</p><div>Take three numbers in AP as $a-d,\ a,\ a+d$, where $d$ is the common difference. Then $d$ cancels when we add them.<br>Sum: $(a-d) + a + (a+d) = 3a = 15$, so $a = 5$.<br>Product: $(a-d)\,a\,(a+d) = a(a^2 - d^2) = 105$.<br>Put $a = 5$: $5(25 - d^2) = 105$, so $25 - d^2 = 21$.<br>$d^2 = 4$, so $d = 2$ ($d = -2$ gives the same numbers in reverse order).<br>The numbers are $5-2,\ 5,\ 5+2$, that is 3, 5, 7.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$6n+2$</li><li>$6n-2$</li><li>$6n+4$</li><li>$3n+5$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $6n+2$</p>
-<p class="trick"><b>Trick:</b> $a_n=S_n-S_{n-1}$; for quadratic $S_n$, differentiate-and-adjust mentally.</p><div>$a_n=S_n-S_{n-1}=[3n^2+5n]-[3(n-1)^2+5(n-1)] = 6n+2$ after simplifying.</div>
+<p class="trick"><b>Trick:</b> $a_n=S_n-S_{n-1}$; for quadratic $S_n$, differentiate-and-adjust mentally.</p><div>$S_n$ is the sum of the first $n$ terms. Taking away the sum of the first $n-1$ terms leaves only the $n$th term, so $a_n = S_n - S_{n-1}$.<br>For $S_{n-1}$, put $n-1$ in place of $n$: $S_{n-1} = 3(n-1)^2 + 5(n-1)$.<br>Expand: $3(n^2 - 2n + 1) + 5n - 5 = 3n^2 - n - 2$.<br>$a_n = (3n^2 + 5n) - (3n^2 - n - 2)$<br>$= 6n + 2$.<br>Check: $S_1 = 3 + 5 = 8$, and $6(1) + 2 = 8$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/sequences-and-series?tab=practice">Practise all 40 questions free →</a></p>

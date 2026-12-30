@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$a=3, d=4$; $a_{10} = 3 + 9(4) = 39$.",
+      "explanation": "The $n$th term of an AP is $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference.<br>Here $a = 3$ and $d = 7 - 3 = 4$. We need $n = 10$.<br>$a_{10} = 3 + (10-1)\\times 4$<br>$= 3 + 36 = 39$.",
       "trick": "Just plug into $a_n=a+(n-1)d$; no need to list terms."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$S_{15} = \\dfrac{15}{2}[2(2)+14(3)] = \\dfrac{15}{2}(46) = 345$.",
+      "explanation": "The sum of the first $n$ terms of an AP is $S_n = \\dfrac{n}{2}[2a + (n-1)d]$, where $a$ is the first term and $d$ is the common difference.<br>Here $n = 15$, $a = 2$, $d = 3$.<br>$S_{15} = \\dfrac{15}{2}[2(2) + 14(3)]$<br>$= \\dfrac{15}{2}[4 + 42] = \\dfrac{15}{2}\\times 46$<br>$= 15 \\times 23 = 345$.",
       "trick": "$S_n=\\dfrac{n}{2}[2a+(n-1)d]$. Direct substitution, skip listing terms."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$a=2, r=3$; $a_6 = 2(3)^5 = 2(243) = 486$.",
+      "explanation": "The $n$th term of a GP is $a_n = ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio (any term divided by the one before it).<br>Here $a = 2$ and $r = \\dfrac{6}{2} = 3$. We need $n = 6$.<br>$a_6 = 2 \\times 3^{6-1} = 2 \\times 3^5$<br>$3^5 = 243$, so $a_6 = 2 \\times 243 = 486$.",
       "trick": "$a_n=ar^{n-1}$; multiply by $r$ repeatedly, don't add."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$S_\\infty = \\dfrac{a}{1-r} = \\dfrac{1}{1-1/2} = 2$.",
+      "explanation": "The sum to infinity of a GP is $S_\\infty = \\dfrac{a}{1-r}$, where $a$ is the first term and $r$ is the common ratio. It works only when $|r| < 1$.<br>Here $a = 1$ and $r = \\dfrac12 \\div 1 = \\dfrac12$, so the formula can be used.<br>$S_\\infty = \\dfrac{1}{1 - \\frac12} = \\dfrac{1}{\\frac12}$<br>$= 2$.",
       "trick": "$S_\\infty=\\dfrac{a}{1-r}$, valid only for $|r|<1$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Sum $=20$, product $=64$. Solving $t^2-20t+64=0$ gives $t=\\dfrac{20\\pm12}{2}=16,4$.",
+      "explanation": "For two positive numbers $x$ and $y$: arithmetic mean $= \\dfrac{x+y}{2}$ and geometric mean $= \\sqrt{xy}$.<br>$\\dfrac{x+y}{2} = 10$, so the sum $x + y = 20$.<br>$\\sqrt{xy} = 8$, so the product $xy = 8^2 = 64$.<br>Two numbers with this sum and product are the roots of $t^2 - (\\text{sum})t + (\\text{product}) = 0$.<br>$t^2 - 20t + 64 = 0$<br>$(t - 16)(t - 4) = 0$, so $t = 16$ or $t = 4$.<br>The numbers are 16 and 4.",
       "trick": "Numbers are roots of $t^2-2At+G^2=0$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$a+2d=7$, $a+6d=19$. Subtracting: $4d=12 \\Rightarrow d=3$.",
+      "explanation": "The $n$th term of an AP is $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference.<br>3rd term: $a + 2d = 7$<br>7th term: $a + 6d = 19$<br>Subtract the first equation from the second, so that $a$ cancels: $4d = 12$.<br>$d = \\dfrac{12}{4} = 3$.",
       "trick": "$d=\\dfrac{a_m-a_n}{m-n}$ from any two given terms."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$a=5, d=4$; $5+(n-1)4=101 \\Rightarrow n-1=24 \\Rightarrow n=25$.",
+      "explanation": "The $n$th term of an AP is $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference.<br>Here $a = 5$, $d = 9 - 5 = 4$ and the last term is 101. If there are $n$ terms, the last term is $a_n$.<br>$5 + (n-1)\\times 4 = 101$<br>$(n-1)\\times 4 = 96$<br>$n - 1 = \\dfrac{96}{4} = 24$<br>$n = 25$.",
       "trick": "$n=\\dfrac{\\text{last}-\\text{first}}{d}+1$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$S_8 = \\dfrac{3(2^8-1)}{2-1} = 3\\times255 = 765$.",
+      "explanation": "The sum of the first $n$ terms of a GP is $S_n = \\dfrac{a(r^n - 1)}{r - 1}$, where $a$ is the first term and $r$ is the common ratio ($r \\ne 1$).<br>Here $a = 3$, $r = 2$, $n = 8$.<br>$S_8 = \\dfrac{3(2^8 - 1)}{2 - 1}$<br>$2^8 = 256$, so $S_8 = 3 \\times (256 - 1)$<br>$= 3 \\times 255 = 765$.",
       "trick": "$S_n=\\dfrac{a(r^n-1)}{r-1}$ for $r>1$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Five terms total: $a=1, a_5=13$, so $d=\\dfrac{13-1}{4}=3$. Terms: $1,4,7,10,13$; the second mean is 7.",
+      "explanation": "Arithmetic means inserted between two numbers are terms placed between them so that the whole list is an AP.<br>With 3 means between 1 and 13 there are $3 + 2 = 5$ terms, so $a = 1$ and the 5th term is 13.<br>Use $a_n = a + (n-1)d$, where $d$ is the common difference: $1 + 4d = 13$.<br>$4d = 12$, so $d = 3$.<br>The AP is $1, 4, 7, 10, 13$, and the means are $4, 7, 10$.<br>The second mean is 7. (4 is the first mean and 10 is the third.)",
       "trick": "Inserted means count $n+2$ total terms; find $d$, then read off the term."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{a}{1-r} = 3a \\Rightarrow 1-r = \\dfrac13 \\Rightarrow r = \\dfrac23$.",
+      "explanation": "The sum to infinity of a GP is $S_\\infty = \\dfrac{a}{1-r}$, where $a$ is the first term and $r$ is the common ratio, with $|r| < 1$.<br>The sum is 3 times the first term: $\\dfrac{a}{1-r} = 3a$.<br>Divide both sides by $a$: $\\dfrac{1}{1-r} = 3$.<br>So $1 - r = \\dfrac13$.<br>$r = 1 - \\dfrac13 = \\dfrac23$.",
       "trick": "$S_\\infty=ka \\Rightarrow r=1-\\dfrac1k$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$a=21, d=-3$; $21-3(n-1)=-81 \\Rightarrow n-1=34 \\Rightarrow n=35$.",
+      "explanation": "The $n$th term of an AP is $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference.<br>Here $a = 21$ and $d = 18 - 21 = -3$. We want $a_n = -81$.<br>$21 + (n-1)(-3) = -81$<br>$-3(n-1) = -81 - 21 = -102$<br>$n - 1 = \\dfrac{-102}{-3} = 34$<br>$n = 35$, so it is the 35th term.",
       "trick": "Set $a+(n-1)d=\\text{value}$ and solve for $n$. Watch the sign of $d$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "GP gives $b^2 = ac$, so $2\\log b = \\log a + \\log c$, which is the AP condition.",
+      "explanation": "Three numbers $a, b, c$ are in GP when $b^2 = ac$. Three numbers $x, y, z$ are in AP when $2y = x + z$.<br>Start with $b^2 = ac$ and take log of both sides: $\\log b^2 = \\log(ac)$.<br>Log rules: $\\log b^2 = 2\\log b$ and $\\log(ac) = \\log a + \\log c$.<br>So $2\\log b = \\log a + \\log c$.<br>This is the AP condition with $x = \\log a$, $y = \\log b$, $z = \\log c$.<br>So $\\log a, \\log b, \\log c$ are in AP.",
       "trick": "GP's constant ratio becomes a constant difference after taking $\\log$. That's AP."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Let numbers be $a-d,a,a+d$. Sum $=3a=15\\Rightarrow a=5$. Product $=5(25-d^2)=105\\Rightarrow d^2=4\\Rightarrow d=2$, giving $3,5,7$.",
+      "explanation": "Take three numbers in AP as $a-d,\\ a,\\ a+d$, where $d$ is the common difference. Then $d$ cancels when we add them.<br>Sum: $(a-d) + a + (a+d) = 3a = 15$, so $a = 5$.<br>Product: $(a-d)\\,a\\,(a+d) = a(a^2 - d^2) = 105$.<br>Put $a = 5$: $5(25 - d^2) = 105$, so $25 - d^2 = 21$.<br>$d^2 = 4$, so $d = 2$ ($d = -2$ gives the same numbers in reverse order).<br>The numbers are $5-2,\\ 5,\\ 5+2$, that is 3, 5, 7.",
       "trick": "Take numbers as $a-d,a,a+d$; sum gives $a$ instantly, product gives $d$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Sum of first $n$ odd numbers $=n^2$; for $n=12$, sum $=144$.",
+      "explanation": "The odd numbers $1, 3, 5, \\ldots$ form an AP with first term $a = 1$ and common difference $d = 2$.<br>The sum of $n$ terms of an AP is $S_n = \\dfrac{n}{2}[2a + (n-1)d]$.<br>$S_{12} = \\dfrac{12}{2}[2(1) + 11(2)]$<br>$= 6 \\times 24 = 144$.<br>Quick way: the sum of the first $n$ odd numbers is always $n^2$, and $12^2 = 144$.",
       "trick": "Sum of first $n$ odd numbers $=n^2$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{ar^6}{ar^3}=r^3=\\dfrac{192}{24}=8 \\Rightarrow r=2$.",
+      "explanation": "The $n$th term of a GP is $a_n = ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio.<br>4th term: $ar^3 = 24$<br>7th term: $ar^6 = 192$<br>Divide the 7th term by the 4th, so that $a$ cancels: $\\dfrac{ar^6}{ar^3} = r^3$.<br>$r^3 = \\dfrac{192}{24} = 8 = 2^3$<br>$r = 2$.",
       "trick": "$r^{\\text{gap}}=$ ratio of the two given terms; take the root."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$S_n=\\dfrac{n}{2}(a+l) \\Rightarrow 400=\\dfrac{n}{2}(50) \\Rightarrow n=16$.",
+      "explanation": "When the last term is known, the sum of an AP is $S_n = \\dfrac{n}{2}(a + l)$, where $n$ is the number of terms, $a$ is the first term and $l$ is the last term.<br>Here $S_n = 400$, $a = 5$, $l = 45$.<br>$400 = \\dfrac{n}{2}(5 + 45) = \\dfrac{n}{2}\\times 50$<br>$400 = 25n$<br>$n = \\dfrac{400}{25} = 16$.",
       "trick": "$S_n=\\dfrac{n}{2}(a+l)$. Solve directly for $n$."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{5}{1-r}=25 \\Rightarrow 1-r=0.2 \\Rightarrow r=0.8$.",
+      "explanation": "The sum to infinity of a GP is $S_\\infty = \\dfrac{a}{1-r}$, where $a$ is the first term and $r$ is the common ratio, with $|r| < 1$.<br>Here $a = 5$ and $S_\\infty = 25$.<br>$\\dfrac{5}{1-r} = 25$<br>$1 - r = \\dfrac{5}{25} = 0.2$<br>$r = 1 - 0.2 = 0.8$.",
       "trick": "$r=1-\\dfrac{a}{S_\\infty}$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$a=8, d=-3$; $a_{15} = 8 + 14(-3) = 8 - 42 = -34$.",
+      "explanation": "The $n$th term of an AP is $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference.<br>Here $a = 8$ and $d = 5 - 8 = -3$ (negative, because the terms go down). We need $n = 15$.<br>$a_{15} = 8 + (15-1)(-3)$<br>$= 8 - 42 = -34$.",
       "trick": "Just plug $n$ into $a+(n-1)d$; $d$ is negative here."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$S_8 = \\dfrac{1(3^8-1)}{3-1} = \\dfrac{6561-1}{2} = 3280$.",
+      "explanation": "The sum of the first $n$ terms of a GP is $S_n = \\dfrac{a(r^n - 1)}{r - 1}$, where $a$ is the first term and $r$ is the common ratio.<br>Here $a = 1$, $r = \\dfrac31 = 3$, $n = 8$.<br>$S_8 = \\dfrac{1 \\times (3^8 - 1)}{3 - 1}$<br>$3^8 = 6561$, so $S_8 = \\dfrac{6561 - 1}{2} = \\dfrac{6560}{2}$<br>$= 3280$.",
       "trick": "$S_n=\\dfrac{a(r^n-1)}{r-1}$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a+4d=17,\\ a+8d=33$. Subtracting: $4d=16 \\Rightarrow d=4$.",
+      "explanation": "The $n$th term of an AP is $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference.<br>5th term: $a + 4d = 17$<br>9th term: $a + 8d = 33$<br>Subtract the first equation from the second, so that $a$ cancels: $4d = 16$.<br>$d = \\dfrac{16}{4} = 4$.",
       "trick": "$d=\\dfrac{a_m-a_n}{m-n}$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For an AP, $S_n = \\dfrac{d}{2}n^2 + \\left(a-\\dfrac{d}{2}\\right)n$. Comparing coefficients of $n^2$: $\\dfrac{d}{2}=3 \\Rightarrow d=6$.",
+      "explanation": "$S_n$ means the sum of the first $n$ terms. So $S_1$ is the first term, and $S_2$ is the first term plus the second term.<br>$S_1 = 3(1)^2 + 2(1) = 5$, so $a_1 = 5$.<br>$S_2 = 3(2)^2 + 2(2) = 12 + 4 = 16$.<br>Second term: $a_2 = S_2 - S_1 = 16 - 5 = 11$.<br>Common difference: $d = a_2 - a_1 = 11 - 5 = 6$.<br>Quick way: in $S_n = \\dfrac{n}{2}[2a + (n-1)d]$ the coefficient of $n^2$ is $\\dfrac{d}{2}$. Here $\\dfrac{d}{2} = 3$, so $d = 6$.",
       "trick": "Coefficient of $n^2$ in $S_n$ is $d/2$. Read $d$ off directly."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$ar^3=135 \\Rightarrow 5r^3=135 \\Rightarrow r^3=27 \\Rightarrow r=3$.",
+      "explanation": "The $n$th term of a GP is $a_n = ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio.<br>For the 4th term, $n = 4$, so $a_4 = ar^3$.<br>Here $a = 5$ and $a_4 = 135$, so $5r^3 = 135$.<br>$r^3 = \\dfrac{135}{5} = 27 = 3^3$<br>$r = 3$. (27 is $r^3$, not $r$.)",
       "trick": "$r^{n-1}=a_n/a$; take the matching root."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$S_\\infty = \\dfrac{a}{1-r} = \\dfrac{8}{1-(-1/2)} = \\dfrac{8}{3/2} = \\dfrac{16}{3}$.",
+      "explanation": "The sum to infinity of a GP is $S_\\infty = \\dfrac{a}{1-r}$, where $a$ is the first term and $r$ is the common ratio. It works when $|r| < 1$.<br>Here $a = 8$ and $r = -\\dfrac12$. Since $|r| = \\dfrac12 < 1$, the formula can be used.<br>$1 - r = 1 - \\left(-\\dfrac12\\right) = 1 + \\dfrac12 = \\dfrac32$<br>$S_\\infty = 8 \\div \\dfrac32 = 8 \\times \\dfrac23$<br>$= \\dfrac{16}{3}$.",
       "trick": "$S_\\infty=\\dfrac{a}{1-r}$ works for negative $r$ too, just need $|r|<1$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$0.\\overline3 = \\dfrac{3}{10}+\\dfrac{3}{100}+\\cdots$, a GP with $a=3/10, r=1/10$; sum $=\\dfrac{3/10}{1-1/10}=\\dfrac{3/10}{9/10}=\\dfrac13$.",
+      "explanation": "The bar means the 3 repeats forever: $0.\\overline{3} = 0.3333\\ldots$<br>Write it as a sum: $0.3 + 0.03 + 0.003 + \\cdots = \\dfrac{3}{10} + \\dfrac{3}{100} + \\dfrac{3}{1000} + \\cdots$<br>Each term is $\\dfrac{1}{10}$ of the one before, so this is a GP with first term $a = \\dfrac{3}{10}$ and common ratio $r = \\dfrac{1}{10}$.<br>The sum to infinity is $S_\\infty = \\dfrac{a}{1-r}$ when $|r| < 1$.<br>$S_\\infty = \\dfrac{3/10}{1 - 1/10} = \\dfrac{3/10}{9/10} = \\dfrac39$<br>$= \\dfrac13$. ($\\dfrac{3}{10}$ is only $0.3$, without the repeating part.)",
       "trick": "Repeating decimal is a GP with $r=1/10^{\\text{digits}}$; sum $=a/(1-r)$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Let the numbers be $a/r, a, ar$. Product $=a^3=64 \\Rightarrow a=4$. Sum: $4/r+4+4r=14 \\Rightarrow 2r^2-5r+2=0 \\Rightarrow r=2$ or $0.5$. Taking $r=2$, the numbers are $2,4,8$; the largest is 8.",
+      "explanation": "Take three numbers in GP as $\\dfrac{a}{r},\\ a,\\ ar$, where $r$ is the common ratio. Then $r$ cancels when we multiply them.<br>Product: $\\dfrac{a}{r}\\times a \\times ar = a^3 = 64$, so $a = 4$.<br>Sum: $\\dfrac4r + 4 + 4r = 14$, so $\\dfrac4r + 4r = 10$.<br>Multiply by $r$ and divide by 2: $2r^2 - 5r + 2 = 0$.<br>Factorise: $(2r - 1)(r - 2) = 0$, so $r = 2$ or $r = \\dfrac12$.<br>With $r = 2$ the numbers are 2, 4, 8. With $r = \\dfrac12$ they are the same numbers in reverse order.<br>The largest number is 8.",
       "trick": "Take the three numbers as $a/r,a,ar$; product $=a^3$ gives $a$ at once."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$S_n=2n^2+3n$. $a_{10}=S_{10}-S_9 = (200+30)-(162+27) = 230-189 = 41$.",
+      "explanation": "$S_n$ is the sum of the first $n$ terms. If we take away the sum of the first 9 terms from the sum of the first 10, only the 10th term is left.<br>So $a_{10} = S_{10} - S_9$.<br>$S_{10} = 10(2 \\times 10 + 3) = 10 \\times 23 = 230$<br>$S_9 = 9(2 \\times 9 + 3) = 9 \\times 21 = 189$<br>$a_{10} = 230 - 189 = 41$.",
       "trick": "$a_n=S_n-S_{n-1}$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "AP gives $2b=a+c$ and GP gives $b^2=ac$. Substituting shows $(a-c)^2=0$, so $a=b=c$.",
+      "explanation": "Let the numbers be $a, b, c$.<br>AP condition: $2b = a + c$, so $b = \\dfrac{a+c}{2}$.<br>GP condition: $b^2 = ac$.<br>Put $b$ from the first into the second: $\\dfrac{(a+c)^2}{4} = ac$, so $(a+c)^2 - 4ac = 0$.<br>Since $(a+c)^2 - 4ac = (a-c)^2$, we get $(a-c)^2 = 0$, so $a = c$.<br>Then $b = \\dfrac{a+a}{2} = a$. So $a = b = c$: the numbers are equal to each other.",
       "trick": "Three terms both AP and GP forces $a=b=c$. Pick 'equal'."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "This is $4(1^2+2^2+\\cdots+5^2) = 4\\times\\dfrac{5\\times6\\times11}{6} = 4\\times55=220$.",
+      "explanation": "Each number is 2 times a natural number, so each square has a factor $2^2 = 4$. For example, $6^2 = (2 \\times 3)^2 = 4 \\times 3^2$.<br>Take 4 out: the sum is $4(1^2 + 2^2 + 3^2 + 4^2 + 5^2)$.<br>The sum of the squares of the first $n$ natural numbers is $\\dfrac{n(n+1)(2n+1)}{6}$.<br>For $n = 5$: $\\dfrac{5 \\times 6 \\times 11}{6} = 55$.<br>The sum is $4 \\times 55 = 220$.<br>Check: $4 + 16 + 36 + 64 + 100 = 220$.",
       "trick": "Sum of squares of first $n$ even numbers $=4\\sum n^2$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Sum $=26$, product $=144$. Solving $t^2-26t+144=0$: discriminant $=676-576=100$, so $t=\\dfrac{26\\pm10}{2}=18,8$.",
+      "explanation": "For two positive numbers $x$ and $y$: arithmetic mean $= \\dfrac{x+y}{2}$ and geometric mean $= \\sqrt{xy}$.<br>$\\dfrac{x+y}{2} = 13$, so the sum $x + y = 26$.<br>$\\sqrt{xy} = 12$, so the product $xy = 12^2 = 144$.<br>Two numbers with this sum and product are the roots of $t^2 - (\\text{sum})t + (\\text{product}) = 0$.<br>$t^2 - 26t + 144 = 0$<br>$(t - 18)(t - 8) = 0$, so $t = 18$ or $t = 8$.<br>The numbers are 18 and 8.",
       "trick": "Solve $t^2-2At+G^2=0$ for the two numbers."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a=3, r=2$; $3(2)^{n-1}=384 \\Rightarrow 2^{n-1}=128=2^7 \\Rightarrow n-1=7 \\Rightarrow n=8$.",
+      "explanation": "The $n$th term of a GP is $a_n = ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio.<br>Here $a = 3$, $r = \\dfrac63 = 2$ and the last term is 384. If there are $n$ terms, the last term is $a_n$.<br>$3 \\times 2^{n-1} = 384$<br>$2^{n-1} = \\dfrac{384}{3} = 128 = 2^7$<br>The bases are equal, so the powers are equal: $n - 1 = 7$.<br>$n = 8$.",
       "trick": "$r^{n-1}=\\text{last}/\\text{first}$; match it as a power of $r$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Sum $=13$, product $=36$. Solving $t^2-13t+36=0$: discriminant $=169-144=25$, so $t=\\dfrac{13\\pm5}{2}=9,4$.",
+      "explanation": "For two positive numbers $x$ and $y$: arithmetic mean $= \\dfrac{x+y}{2}$ and geometric mean $= \\sqrt{xy}$.<br>$\\dfrac{x+y}{2} = 6.5$, so the sum $x + y = 13$.<br>$\\sqrt{xy} = 6$, so the product $xy = 6^2 = 36$.<br>Two numbers with this sum and product are the roots of $t^2 - (\\text{sum})t + (\\text{product}) = 0$.<br>$t^2 - 13t + 36 = 0$<br>$(t - 9)(t - 4) = 0$, so $t = 9$ or $t = 4$.<br>The numbers are 9 and 4. (All the options add up to 13, so the product decides.)",
       "trick": "Solve $t^2-(\\text{sum})t+(\\text{product})=0$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$a=2, r=2$; $2(2)^{n-1}=128 \\Rightarrow 2^n=128=2^7 \\Rightarrow n=7$.",
+      "explanation": "The $n$th term of a GP is $a_n = ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio.<br>Here $a = 2$ and $r = \\dfrac42 = 2$. We want $a_n = 128$.<br>$2 \\times 2^{n-1} = 128$<br>$2^{n-1} = \\dfrac{128}{2} = 64 = 2^6$<br>The bases are equal, so the powers are equal: $n - 1 = 6$.<br>$n = 7$, so 128 is the 7th term.",
       "trick": "$r^{n-1}=\\text{term}/\\text{first}$; match powers of $r$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$a=1, d=3$; $S_{30}=\\dfrac{30}{2}[2(1)+29(3)] = 15(2+87) = 15\\times89 = 1335$.",
+      "explanation": "The sum of the first $n$ terms of an AP is $S_n = \\dfrac{n}{2}[2a + (n-1)d]$, where $a$ is the first term and $d$ is the common difference.<br>Here $a = 1$, $d = 4 - 1 = 3$, $n = 30$.<br>$S_{30} = \\dfrac{30}{2}[2(1) + 29(3)]$<br>$= 15[2 + 87] = 15 \\times 89$<br>$= 1335$.",
       "trick": "$S_n=\\dfrac{n}{2}[2a+(n-1)d]$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$a_n=S_n-S_{n-1}=[3n^2+5n]-[3(n-1)^2+5(n-1)] = 6n+2$ after simplifying.",
+      "explanation": "$S_n$ is the sum of the first $n$ terms. Taking away the sum of the first $n-1$ terms leaves only the $n$th term, so $a_n = S_n - S_{n-1}$.<br>For $S_{n-1}$, put $n-1$ in place of $n$: $S_{n-1} = 3(n-1)^2 + 5(n-1)$.<br>Expand: $3(n^2 - 2n + 1) + 5n - 5 = 3n^2 - n - 2$.<br>$a_n = (3n^2 + 5n) - (3n^2 - n - 2)$<br>$= 6n + 2$.<br>Check: $S_1 = 3 + 5 = 8$, and $6(1) + 2 = 8$.",
       "trick": "$a_n=S_n-S_{n-1}$; for quadratic $S_n$, differentiate-and-adjust mentally."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Reciprocals form an AP: 4th term $=2$, 8th term $=4$, so $d=\\dfrac{4-2}{4}=0.5$ and first term $=2-3(0.5)=0.5$. The HP's first term is the reciprocal, $1/0.5=2$.",
+      "explanation": "Numbers are in harmonic progression (HP) when their reciprocals are in AP. So turn the terms over and work with the AP.<br>4th term of the AP $= 2$ and 8th term of the AP $= 4$.<br>Use $a_n = a + (n-1)d$, where $a$ is the first term and $d$ is the common difference: $a + 3d = 2$ and $a + 7d = 4$.<br>Subtract: $4d = 2$, so $d = 0.5$.<br>$a = 2 - 3(0.5) = 0.5$. This is the first term of the AP, not of the HP.<br>First term of the HP $= \\dfrac{1}{0.5} = 2$.",
       "trick": "Invert HP terms into AP, solve there, then invert the answer back."
     }
   ]

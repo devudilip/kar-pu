@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>optimal solution</li><li>basic solution</li><li>feasible solution</li><li>corner solution</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> feasible solution</p>
-<p class="trick"><b>Trick:</b> Any point satisfying every constraint is feasible, corner or not.</p><div>Any point lying in the feasible region is, by definition, a feasible solution.</div>
+<p class="trick"><b>Trick:</b> Any point satisfying every constraint is feasible, corner or not.</p><div>"Feasible" means allowed. A point $(x,y)$ that satisfies every constraint, including $x\ge0$ and $y\ge0$, is an allowed point.<br>So it is called a feasible solution. It can be any point inside or on the boundary of the feasible region.<br>"Optimal solution" is tempting, but that is only the feasible solution which gives the best (maximum or minimum) value of $Z$. The question does not ask for the best value.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>basic solution</li><li>corner solution</li><li>redundant solution</li><li>optimal solution</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> optimal solution</p>
-<p class="trick"><b>Trick:</b> The best feasible solution (max or min of $Z$) is the optimal solution.</p><div>By definition, the feasible solution that gives the best (maximum or minimum) value of $Z$ is called the optimal solution.</div>
+<p class="trick"><b>Trick:</b> The best feasible solution (max or min of $Z$) is the optimal solution.</p><div>A feasible solution is any point that satisfies all the constraints. There can be many of them.<br>"Optimal" means best. The feasible solution that gives the maximum or minimum value of $Z$, whichever is asked, is called the optimal solution.<br>"Corner solution" is tempting because the best value is found at a corner. But not every corner gives the best value, so the correct name is optimal solution.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>0</li><li>18</li><li>12</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 12</p>
-<p class="trick"><b>Trick:</b> For minimise with $\ge$ constraints, check the boundary vertices nearest the origin.</p><div>The relevant corner points are $(6,0)$ and $(0,6)$ with $Z=12,18$; since $Z$ only increases moving away from $(6,0)$, the minimum is $12$.</div>
+<p class="trick"><b>Trick:</b> For minimise with $\ge$ constraints, check the boundary vertices nearest the origin.</p><div>First find $Z$ at the corner points. The line $x+y=6$ meets the axes at $(6,0)$ and $(0,6)$.<br>At $(6,0)$: $Z=2(6)+3(0)=12$<br>At $(0,6)$: $Z=2(0)+3(6)=18$<br>The smallest corner value is $12$. The region $x+y\ge6$ is unbounded, so check that $Z$ cannot go below $12$.<br>$Z=2x+3y=2(x+y)+y$<br>Here $x+y\ge6$ and $y\ge0$, so $Z\ge2(6)+0=12$.<br>So the minimum value is $12$.<br>The value $0$ would need the point $(0,0)$, but it is not allowed because $0+0$ is less than $6$.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$(4,3)$</li><li>$(0,5)$</li><li>$(0,6)$</li><li>$(8,0)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $(4,3)$</p>
-<p class="trick"><b>Trick:</b> Intersection of two boundary lines often gives the optimal corner. Solve simultaneously.</p><div>$(4,3)$ is the intersection of $x+2y=10$ and $3x+4y=24$, and gives $Z=200(4)+500(3)=2300$, the smallest of the corner values.</div>
+<p class="trick"><b>Trick:</b> Intersection of two boundary lines often gives the optimal corner. Solve simultaneously.</p><div>Corner Point Theorem: on a bounded feasible region, the minimum of $Z$ occurs at a corner point.<br>On the y-axis ($x=0$), the two lines give the corners $(0,5)$ and $(0,6)$.<br>Where the lines meet: double $x+2y=10$ to get $2x+4y=20$. Subtract it from $3x+4y=24$ to get $x=4$, and then $y=3$.<br>At $(0,5)$: $Z=500(5)=2500$<br>At $(0,6)$: $Z=500(6)=3000$<br>At $(4,3)$: $Z=200(4)+500(3)=2300$, the smallest. So the minimum occurs at $(4,3)$.<br>The point $(8,0)$ gives a smaller $Z=1600$, but it is not allowed because $x+2y=8$ is less than $10$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>280</li><li>300</li><li>380</li><li>360</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 380</p>
-<p class="trick"><b>Trick:</b> Solve two intersecting boundary lines for the interior corner, then compare all $Z$ values.</p><div>Corner points are $(0,0),(6,0),\left(\dfrac{10}{3},\dfrac{16}{3}\right),(0,7)$ with $Z=0,300,380,280$; the maximum is $380$.</div>
+<p class="trick"><b>Trick:</b> Solve two intersecting boundary lines for the interior corner, then compare all $Z$ values.</p><div>Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(6,0)$ from $2x+y=12$, and $(0,7)$ from $x+2y=14$.<br>Where the lines meet: from the first line, $y=12-2x$. Put this in the second: $x+2(12-2x)=14$.<br>So $24-3x=14$, which gives $x=\dfrac{10}{3}$ and $y=12-\dfrac{20}{3}=\dfrac{16}{3}$.<br>At $(0,0)$: $Z=0$. At $(6,0)$: $Z=50(6)=300$. At $(0,7)$: $Z=40(7)=280$.<br>At $\left(\dfrac{10}{3},\dfrac{16}{3}\right)$: $Z=\dfrac{500}{3}+\dfrac{640}{3}=\dfrac{1140}{3}=380$<br>The largest value is $380$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$(0,2)$</li><li>$(1,0)$</li><li>$(0.5,1.5)$</li><li>$(0,0)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $(0,2)$</p>
-<p class="trick"><b>Trick:</b> The corner giving the largest $Z$ is the answer. Just compare, no shortcuts.</p><div>$Z(0,2)=10$ is the largest of the corner values $0,3,9,10$.</div>
+<p class="trick"><b>Trick:</b> The corner giving the largest $Z$ is the answer. Just compare, no shortcuts.</p><div>Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(1,0)$ from $3x+y=3$, and $(0,2)$ from $x+y=2$.<br>Where the lines meet: $(3x+y)-(x+y)=3-2$ gives $2x=1$, so $x=0.5$ and $y=1.5$.<br>At $(0,0)$: $Z=0$. At $(1,0)$: $Z=3(1)=3$.<br>At $(0.5,1.5)$: $Z=3(0.5)+5(1.5)=9$<br>At $(0,2)$: $Z=3(0)+5(2)=10$, the largest.<br>So the maximum occurs at $(0,2)$. The meeting point of the two lines is not always the best corner, so check them all.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$(0,0)$</li><li>$(20/19, 45/19)$</li><li>$(0,3)$</li><li>$(2,0)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(20/19, 45/19)$</p>
-<p class="trick"><b>Trick:</b> Intersection of two lines: solve simultaneously, even if the answer is a fraction.</p><div>Solving $3x+5y=15$ and $5x+2y=10$ simultaneously gives $x=20/19, y=45/19$, which yields the highest $Z$ value among all corners.</div>
+<p class="trick"><b>Trick:</b> Intersection of two lines: solve simultaneously, even if the answer is a fraction.</p><div>Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(2,0)$ and $(0,3)$.<br>Where the lines meet: $3x+5y=15$ times 2 is $6x+10y=30$, and $5x+2y=10$ times 5 is $25x+10y=50$.<br>Subtract: $19x=20$, so $x=20/19$. Putting this in $3x+5y=15$ gives $y=45/19$.<br>At $(0,0)$: $Z=0$. At $(2,0)$: $Z=10$. At $(0,3)$: $Z=9$.<br>At $(20/19,45/19)$: $Z=5(20/19)+3(45/19)=235/19\approx12.4$, the largest.<br>So the maximum occurs at $(20/19,45/19)$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>28</li><li>16</li><li>144/5</li><li>24</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 144/5</p>
-<p class="trick"><b>Trick:</b> Convert 'hours available' into $\le$ constraints, then treat it like any max-$Z$ corner problem.</p><div>Maximise $Z=6x+4y$ subject to $3x+y\le12$, $x+2y\le8$; corner points give $Z=0,24,16$ and, at $\left(\dfrac{16}{5},\dfrac{12}{5}\right)$, $Z=\dfrac{144}{5}=28.8$, the maximum.</div>
+<p class="trick"><b>Trick:</b> Convert 'hours available' into $\le$ constraints, then treat it like any max-$Z$ corner problem.</p><div>Let the firm make $x$ units of X and $y$ units of Y. Profit is $Z=6x+4y$.<br>Hours used cannot exceed hours available. Machine A: $3x+y\le12$. Machine B: $x+2y\le8$. Also $x,y\ge0$.<br>Corners on the axes: $(0,0)$, $(4,0)$ from machine A, and $(0,4)$ from machine B.<br>Where the lines meet: $y=12-3x$, so $x+2(12-3x)=8$. This gives $5x=16$, so $x=\dfrac{16}{5}$ and $y=12-\dfrac{48}{5}=\dfrac{12}{5}$.<br>At $(0,0)$: $Z=0$. At $(4,0)$: $Z=6(4)=24$. At $(0,4)$: $Z=4(4)=16$.<br>At $\left(\dfrac{16}{5},\dfrac{12}{5}\right)$: $Z=\dfrac{96}{5}+\dfrac{48}{5}=\dfrac{144}{5}=28.8$<br>The largest value is $\dfrac{144}{5}$, so the maximum profit is Rs 28.80.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/linear-programming?tab=practice">Practise all 40 questions free →</a></p>

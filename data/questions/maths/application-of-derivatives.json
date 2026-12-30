@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$A=\\pi r^2\\Rightarrow \\dfrac{dA}{dr}=2\\pi r=2\\pi(5)=10\\pi$.",
+      "explanation": "Area of a circle: $A=\\pi r^2$, where $r$ is the radius.<br>The rate of change of $A$ with respect to $r$ means the derivative $\\dfrac{dA}{dr}$.<br>Since the derivative of $r^2$ is $2r$, $\\dfrac{dA}{dr}=2\\pi r$.<br>Put $r=5\\,\\text{cm}$: $\\dfrac{dA}{dr}=2\\pi(5)=10\\pi\\,\\text{cm}^2/\\text{cm}$.<br>The option $25\\pi$ is the area itself, not its rate of change.",
       "trick": "$dA/dr=2\\pi r$. Just plug in $r$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$V=\\dfrac43\\pi r^3\\Rightarrow\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$. $72\\pi=4\\pi(36)\\dfrac{dr}{dt}\\Rightarrow\\dfrac{dr}{dt}=72\\pi/144\\pi=0.5$.",
+      "explanation": "Volume of a sphere: $V=\\dfrac43\\pi r^3$, where $r$ is the radius.<br>Both $V$ and $r$ change with time $t$, so differentiate with respect to $t$ using the chain rule:<br>$\\dfrac{dV}{dt}=\\dfrac43\\pi\\cdot3r^2\\dfrac{dr}{dt}=4\\pi r^2\\dfrac{dr}{dt}$.<br>Put $\\dfrac{dV}{dt}=72\\pi$ and $r=6$: $72\\pi=4\\pi(36)\\dfrac{dr}{dt}=144\\pi\\dfrac{dr}{dt}$.<br>So $\\dfrac{dr}{dt}=\\dfrac{72\\pi}{144\\pi}=0.5\\,\\text{cm/s}$.",
       "trick": "Related rates: differentiate $V=\\tfrac43\\pi r^3$, then plug in $dV/dt$ and $r$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$f'(x)=2x-4>0\\Rightarrow x>2$.",
+      "explanation": "Rule: a function is strictly increasing on an interval where its derivative $f'(x)$ is positive.<br>Differentiate: $f'(x)=2x-4$.<br>We need $2x-4\\gt0$.<br>So $2x\\gt4$, which gives $x\\gt2$.<br>The function is strictly increasing on $(2,\\infty)$.",
       "trick": "$f'(x)>0$ gives the increasing interval. Solve the linear inequality."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$f'(x)=3x^2-3=3(x-1)(x+1)<0$ for $-1\\lt x<1$.",
+      "explanation": "Rule: a function is strictly decreasing on an interval where $f'(x)\\lt0$.<br>Differentiate and factorise: $f'(x)=3x^2-3=3(x-1)(x+1)$.<br>This is zero at $x=-1$ and $x=1$. Test one value in each part.<br>For $x\\lt-1$, take $x=-2$: $f'(-2)=9$, positive.<br>For $-1\\lt x\\lt1$, take $x=0$: $f'(0)=-3$, negative.<br>For $x\\gt1$, take $x=2$: $f'(2)=9$, positive.<br>So $f$ is strictly decreasing on $(-1,1)$.",
       "trick": "Factor $f'(x)$ and find where the product of the two factors is negative (between the roots)."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$dy/dx=2x$; at $x=2$, slope $=4$.",
+      "explanation": "The slope of the tangent to a curve at a point is the value of $\\dfrac{dy}{dx}$ at that point.<br>For $y=x^2$, $\\dfrac{dy}{dx}=2x$.<br>At the point $(2,4)$, $x=2$.<br>Slope $=2(2)=4$.",
       "trick": "Slope of tangent $=f'(x)$ evaluated at that point."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Slope at $(1,1)$ is $2(1)=2$. Tangent: $y-1=2(x-1)\\Rightarrow y=2x-1$.",
+      "explanation": "The slope $m$ of the tangent is the value of $\\dfrac{dy}{dx}$ at the point.<br>For $y=x^2$, $\\dfrac{dy}{dx}=2x$. At $x=1$, $m=2(1)=2$.<br>A line through $(x_1,y_1)$ with slope $m$ is $y-y_1=m(x-x_1)$ (point-slope form).<br>Put $(x_1,y_1)=(1,1)$ and $m=2$: $y-1=2(x-1)$.<br>So $y-1=2x-2$, which gives $y=2x-1$.",
       "trick": "Find the slope via the derivative, then use point-slope form."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Tangent parallel to x-axis $\\Rightarrow dy/dx=0\\Rightarrow2x=0\\Rightarrow x=0$, giving point $(0,0)$.",
+      "explanation": "The slope of the tangent is $\\dfrac{dy}{dx}$. The x-axis is horizontal, so its slope is $0$.<br>Parallel lines have equal slopes, so we need $\\dfrac{dy}{dx}=0$.<br>For $y=x^2$, $\\dfrac{dy}{dx}=2x$.<br>$2x=0$ gives $x=0$.<br>Then $y=0^2=0$. The point is $(0,0)$.",
       "trick": "Horizontal tangent $\\Rightarrow f'(x)=0$, solve for $x$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f(x)=\\sqrt x$, $x=25,\\Delta x=0.2$. $f'(x)=1/(2\\sqrt x)=1/10$. $\\Delta y\\approx0.1\\times0.2=0.02$. $\\sqrt{25.2}\\approx5+0.02=5.02$.",
+      "explanation": "Approximation formula: $f(x+\\Delta x)\\approx f(x)+f'(x)\\,\\Delta x$, where $\\Delta x$ is a small change in $x$.<br>Take $f(x)=\\sqrt x$. The nearest perfect square is $25$, so $x=25$ and $\\Delta x=0.2$.<br>$f(25)=\\sqrt{25}=5$.<br>$f'(x)=\\dfrac{1}{2\\sqrt x}$, so $f'(25)=\\dfrac{1}{2(5)}=0.1$.<br>$\\sqrt{25.2}\\approx5+0.1\\times0.2=5+0.02=5.02$.",
       "trick": "$\\Delta y\\approx f'(x)\\Delta x$. Pick the nearest perfect square/cube as the base point."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f'(x)=-2x+4=0\\Rightarrow x=2$; $f''(x)=-2<0$ (max). $f(2)=-4+8+1=5$.",
+      "explanation": "Second derivative test: if $f'(c)=0$ and $f''(c)\\lt0$, then $f$ has a maximum at $x=c$.<br>$f'(x)=-2x+4$. Put $-2x+4=0$, which gives $x=2$.<br>$f''(x)=-2$, which is negative, so $x=2$ gives a maximum.<br>Put $x=2$ in $f(x)=-x^2+4x+1$:<br>$f(2)=-4+8+1=5$.<br>The maximum value is $5$. (The graph is a parabola opening downwards, so this is its highest point.)",
       "trick": "Downward parabola: vertex is the max. Set $f'(x)=0$, confirm $f''<0$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$f'(x)=3x^2-3=0\\Rightarrow x=\\pm1$. $f''(x)=6x$; at $x=1$, $f''>0$ (min). $f(1)=1-3+2=0$.",
+      "explanation": "Second derivative test: if $f'(c)=0$ and $f''(c)\\gt0$, then $f$ has a local minimum at $x=c$. If $f''(c)\\lt0$, it is a local maximum.<br>$f'(x)=3x^2-3=0$ gives $x^2=1$, so $x=1$ or $x=-1$.<br>$f''(x)=6x$.<br>At $x=1$, $f''(1)=6\\gt0$: local minimum.<br>At $x=-1$, $f''(-1)=-6\\lt0$: local maximum.<br>Local minimum value: $f(1)=1-3+2=0$.",
       "trick": "Solve $f'(x)=0$, then use the sign of $f''$ to pick the minimum root."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For fixed perimeter, area $A=x(P/2-x)$ is maximised at $x=P/4$, giving equal sides, a square.",
+      "explanation": "Let the length be $x$ and the breadth be $y$. Perimeter: $P=2(x+y)$, so $y=\\dfrac P2-x$.<br>Area: $A=xy=x\\left(\\dfrac P2-x\\right)=\\dfrac P2x-x^2$, where $P$ is a constant.<br>For a maximum, $\\dfrac{dA}{dx}=\\dfrac P2-2x=0$, so $x=\\dfrac P4$.<br>$\\dfrac{d^2A}{dx^2}=-2\\lt0$, so the area is maximum here.<br>Then $y=\\dfrac P2-\\dfrac P4=\\dfrac P4$.<br>Length and breadth are equal, so the rectangle is a square.",
       "trick": "Fixed perimeter always maximizes rectangle area at equal sides, a square."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Tangent slope at $(1,1)$ is 2, so normal slope $=-1/2$. Normal: $y-1=-\\dfrac12(x-1)\\Rightarrow2y-2=-x+1\\Rightarrow x+2y=3$.",
+      "explanation": "The normal is the line at right angles to the tangent. If the tangent has slope $m$, the normal has slope $-\\dfrac1m$.<br>For $y=x^2$, $\\dfrac{dy}{dx}=2x$. At $x=1$, the tangent slope is $m=2$.<br>So the slope of the normal is $-\\dfrac12$.<br>Use $y-y_1=(\\text{slope})(x-x_1)$ at $(1,1)$: $y-1=-\\dfrac12(x-1)$.<br>Multiply by 2: $2y-2=-x+1$.<br>So $x+2y=3$.",
       "trick": "Normal slope $=-1/(\\text{tangent slope})$; use point-slope form."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$x^2+y^2=25$. At $x=3$, $y=4$. Differentiating: $2x\\dfrac{dx}{dt}+2y\\dfrac{dy}{dt}=0\\Rightarrow\\dfrac{dy}{dt}=-\\dfrac{x}{y}\\dfrac{dx}{dt}=-\\dfrac34\\times2=-1.5$; speed is $1.5\\,\\text{m/s}$.",
+      "explanation": "Let $x$ be the distance of the bottom from the wall and $y$ the height of the top.<br>The wall, ground and ladder form a right triangle. By Pythagoras, $x^2+y^2=5^2=25$.<br>When $x=3$, $y=\\sqrt{25-9}=4$.<br>Differentiate with respect to time $t$: $2x\\dfrac{dx}{dt}+2y\\dfrac{dy}{dt}=0$.<br>Put $x=3$, $y=4$, $\\dfrac{dx}{dt}=2$: $2(3)(2)+2(4)\\dfrac{dy}{dt}=0$.<br>So $8\\dfrac{dy}{dt}=-12$ and $\\dfrac{dy}{dt}=-1.5\\,\\text{m/s}$.<br>The minus sign means $y$ is decreasing. The top slides down at $1.5\\,\\text{m/s}$.",
       "trick": "Ladder problem: $x^2+y^2=L^2$, differentiate implicitly w.r.t. time."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$f'(x)=1/x-1>0\\Rightarrow x<1$. Combined with domain $x>0$, increasing on $(0,1)$.",
+      "explanation": "Rule: a function is increasing where $f'(x)\\gt0$.<br>The derivative of $\\log x$ is $\\dfrac1x$, so $f'(x)=\\dfrac1x-1$.<br>We need $\\dfrac1x-1\\gt0$, that is, $\\dfrac1x\\gt1$.<br>Since $x$ is positive, multiply both sides by $x$: $1\\gt x$.<br>Also $x\\gt0$, because $\\log x$ exists only for positive $x$.<br>So $f$ is increasing on $(0,1)$. The option $(-\\infty,1)$ is wrong because it includes negative values of $x$.",
       "trick": "$f'(x)=1/x-1>0$ then intersect with the domain restriction."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The maximum-area rectangle inscribed in a circle is a square with diagonal $2r$, side $r\\sqrt2$, area $=2r^2$.",
+      "explanation": "The diagonal of a rectangle inside a circle is the diameter, $2r$.<br>Let the sides be $x$ and $y$. By Pythagoras, $x^2+y^2=(2r)^2=4r^2$.<br>Area $A=xy$. To avoid square roots, maximise $A^2=x^2y^2=x^2(4r^2-x^2)=4r^2x^2-x^4$.<br>Put its derivative equal to zero: $8r^2x-4x^3=0$, so $x^2=2r^2$.<br>The derivative changes from positive to negative there, so this is a maximum.<br>Then $y^2=4r^2-2r^2=2r^2$, so $x=y=r\\sqrt2$, a square.<br>Maximum area $=r\\sqrt2\\times r\\sqrt2=2r^2$.",
       "trick": "Max-area rectangle inscribed in a circle is always a square."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$f'(x)=3x^2\\ge0$ always (no sign change), so $x=0$ is neither max nor min; $f''(x)=6x$ changes sign at $0$, so it is a point of inflection.",
+      "explanation": "A point of inflection is a point where the curve changes the way it bends. There, $f''(x)$ changes sign.<br>$f'(x)=3x^2$. It is zero at $x=0$ but positive on both sides.<br>So $f$ keeps increasing through $x=0$, and there is no maximum or minimum.<br>$f''(x)=6x$. It is negative for $x\\lt0$ and positive for $x\\gt0$.<br>Since $f''$ changes sign, $x=0$ is a point of inflection.<br>The tangent there has slope $f'(0)=0$, so it is horizontal, not vertical.",
       "trick": "$f'\\ge0$ with no sign change means no extremum; check $f''=0$ with sign change for inflection."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Let numbers be $x,16-x$; product $P=16x-x^2$, $P'=16-2x=0\\Rightarrow x=8$. Numbers are 8 and 8.",
+      "explanation": "Let one number be $x$. The sum is 16, so the other is $16-x$.<br>Product: $P=x(16-x)=16x-x^2$.<br>For a maximum, the derivative is zero: $\\dfrac{dP}{dx}=16-2x=0$, so $x=8$.<br>The second derivative is $\\dfrac{d^2P}{dx^2}=-2\\lt0$, so this is a maximum.<br>The other number is $16-8=8$.<br>The numbers are 8 and 8, with product 64. For comparison, $9\\times7=63$ and $10\\times6=60$.",
       "trick": "Fixed sum $\\Rightarrow$ product is maximized when the two numbers are equal."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$V=x^3\\Rightarrow dV=3x^2\\,dx=3(100)(0.1)=30\\,\\text{cm}^3$.",
+      "explanation": "Volume of a cube of side $x$: $V=x^3$.<br>For a small change $dx$ in the side, the approximate change in volume is $dV=\\dfrac{dV}{dx}\\,dx$.<br>Here $\\dfrac{dV}{dx}=3x^2$, so $dV=3x^2\\,dx$.<br>Put $x=10\\,\\text{cm}$ and $dx=0.1\\,\\text{cm}$: $dV=3(10)^2(0.1)$.<br>$dV=3\\times100\\times0.1=30\\,\\text{cm}^3$.",
       "trick": "$dV=3x^2\\,dx$ for a cube: linear approximation of the volume change."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$f'(x)=\\cos x=0$ at $x=\\pi/2,3\\pi/2$. $f''(x)=-\\sin x$; at $\\pi/2$, $f''<0$ (max); at $3\\pi/2$, $f''>0$ (min).",
+      "explanation": "Second derivative test: if $f'(c)=0$ and $f''(c)\\lt0$, then $f$ has a local maximum at $x=c$. If $f''(c)\\gt0$, it is a local minimum.<br>$f'(x)=\\cos x$. On $[0,2\\pi]$, $\\cos x=0$ at $x=\\dfrac{\\pi}{2}$ and $x=\\dfrac{3\\pi}{2}$.<br>$f''(x)=-\\sin x$.<br>At $x=\\dfrac{\\pi}{2}$: $f''=-1\\lt0$, so it is a local maximum.<br>At $x=\\dfrac{3\\pi}{2}$: $f''=-(-1)=1\\gt0$, so it is a local minimum.<br>The local maximum is at $x=\\pi/2$, where $\\sin x=1$.",
       "trick": "$\\cos x=0$ gives candidates; $f''=-\\sin x$ picks which is max vs min."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$V=\\dfrac43\\pi r^3\\Rightarrow \\dfrac{dV}{dr}=4\\pi r^2$; at $r=3$: $4\\pi(9)=36\\pi$.",
+      "explanation": "Volume of a sphere: $V=\\dfrac43\\pi r^3$, where $r$ is the radius.<br>The rate of change of $V$ with respect to $r$ is the derivative $\\dfrac{dV}{dr}$.<br>$\\dfrac{dV}{dr}=\\dfrac43\\pi\\cdot3r^2=4\\pi r^2$.<br>Put $r=3\\,\\text{cm}$: $\\dfrac{dV}{dr}=4\\pi(9)=36\\pi\\,\\text{cm}^3/\\text{cm}$.",
       "trick": "$dV/dr=4\\pi r^2$. Plug in $r$ directly."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Let $x$ = horizontal distance, height $=90$ (constant), string $l$: $l^2=x^2+90^2$. Here $x=120,\\ l=150$ (since $90^2+120^2=150^2$). Differentiating: $2l\\dfrac{dl}{dt}=2x\\dfrac{dx}{dt}\\Rightarrow\\dfrac{dl}{dt}=\\dfrac{x}{l}\\cdot\\dfrac{dx}{dt}=\\dfrac{120}{150}\\times5=4\\,\\text{m/s}$.",
+      "explanation": "Let $x$ be the horizontal distance and $l$ the length of the string. The height stays at $90\\,\\text{m}$.<br>The height, the horizontal distance and the string form a right triangle. By Pythagoras, $l^2=x^2+90^2$.<br>Differentiate with respect to time $t$ (the derivative of $90^2$ is 0): $2l\\dfrac{dl}{dt}=2x\\dfrac{dx}{dt}$.<br>So $\\dfrac{dl}{dt}=\\dfrac xl\\cdot\\dfrac{dx}{dt}$.<br>Put $x=120$, $l=150$, $\\dfrac{dx}{dt}=5$: $\\dfrac{dl}{dt}=\\dfrac{120}{150}\\times5$.<br>$\\dfrac{dl}{dt}=0.8\\times5=4\\,\\text{m/s}$.",
       "trick": "Right-triangle relation $l^2=x^2+h^2$; differentiate, then plug in known values."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$f'(x)=6x^2-18x+12=6(x-1)(x-2)$. This is positive when $x<1$ or $x>2$, so $f$ is strictly increasing on $(-\\infty,1)\\cup(2,\\infty)$.",
+      "explanation": "Rule: a function is strictly increasing where $f'(x)\\gt0$.<br>$f'(x)=6x^2-18x+12=6(x^2-3x+2)=6(x-1)(x-2)$.<br>It is zero at $x=1$ and $x=2$. Test one value in each part.<br>For $x\\lt1$, take $x=0$: $f'(0)=12$, positive.<br>For $1\\lt x\\lt2$, take $x=1.5$: $f'(1.5)=6(0.5)(-0.5)=-1.5$, negative.<br>For $x\\gt2$, take $x=3$: $f'(3)=6(2)(1)=12$, positive.<br>So $f$ is strictly increasing on each of the intervals $(-\\infty,1)$ and $(2,\\infty)$, which is the option $(-\\infty,1)\\cup(2,\\infty)$.",
       "trick": "Factor $f'(x)$ into two roots: positive outside them, negative between."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{dy}{dx}=2x=6\\Rightarrow x=3$, and $y=3^2=9$. The point is $(3,9)$.",
+      "explanation": "The slope of the tangent at a point is the value of $\\dfrac{dy}{dx}$ there.<br>For $y=x^2$, $\\dfrac{dy}{dx}=2x$.<br>The slope is given as $6$, so $2x=6$ and $x=3$.<br>The point lies on the curve, so $y=x^2=3^2=9$.<br>The point is $(3,9)$.",
       "trick": "Set $f'(x)$ equal to the given slope, solve for $x$, then find $y$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{dy}{dx}=3x^2$; at $x=1$, slope $=3$. The line $3x-y=0$ i.e. $y=3x$ has slope $3$, matching.",
+      "explanation": "Parallel lines have equal slopes. The slope of the tangent is the value of $\\dfrac{dy}{dx}$ at the point.<br>For $y=x^3$, $\\dfrac{dy}{dx}=3x^2$. At $x=1$, slope $=3(1)^2=3$.<br>Now write each line as $y=mx$, where $m$ is its slope.<br>$y=x$ has slope $1$.<br>$3x-y=0$ becomes $y=3x$, slope $3$.<br>$x+3y=0$ becomes $y=-\\dfrac x3$, slope $-\\dfrac13$.<br>$x-3y=0$ becomes $y=\\dfrac x3$, slope $\\dfrac13$.<br>Only $3x-y=0$ has slope $3$.",
       "trick": "Match $f'(x)$ to the given line's slope, solve for $x$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Let $f(x)=x^{1/3}$, $x=8$, $dx=0.01$. $f'(x)=\\dfrac13x^{-2/3}$, at $x=8$: $f'(8)=\\dfrac13\\cdot\\dfrac14=\\dfrac{1}{12}$. Approx value $=2+\\dfrac{1}{12}(0.01)=2+0.000833=2.000833$.",
+      "explanation": "Approximation formula: $f(x+dx)\\approx f(x)+f'(x)\\,dx$, where $dx$ is a small change in $x$.<br>Take $f(x)=x^{1/3}$ (the cube root). The nearest perfect cube is $8$, so $x=8$ and $dx=0.01$.<br>$f(8)=2$.<br>$f'(x)=\\dfrac13x^{-2/3}=\\dfrac{1}{3(x^{1/3})^2}$.<br>$f'(8)=\\dfrac{1}{3(2)^2}=\\dfrac{1}{12}$.<br>$(8.01)^{1/3}\\approx2+\\dfrac{1}{12}(0.01)=2+0.000833=2.000833$.",
       "trick": "Linear approximation $f(x+dx)\\approx f(x)+f'(x)dx$ with $x$ a nearby perfect cube."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$f''(x)=6x-12$. Setting $f''(x)=0$ gives $x=2$, and $f''$ changes sign there, so it is a point of inflection.",
+      "explanation": "A point of inflection is where the curve changes the way it bends. There, $f''(x)$ changes sign.<br>$f'(x)=3x^2-12x+9$.<br>$f''(x)=6x-12$.<br>Put $f''(x)=0$: $6x=12$, so $x=2$.<br>For $x\\lt2$, $f''$ is negative. For $x\\gt2$, $f''$ is positive. The sign changes.<br>So the point of inflection is at $x=2$. The values $x=1$ and $x=3$ make $f'(x)=0$, so they are the maximum and minimum points.",
       "trick": "Solve $f''(x)=0$ and confirm the sign actually changes around that point."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$V=\\pi r^2h\\Rightarrow\\dfrac{dV}{dt}=\\pi r^2\\dfrac{dh}{dt}$ (r fixed). $50=\\pi(25)\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac{50}{25\\pi}=\\dfrac{2}{\\pi}$.",
+      "explanation": "Volume of a cylinder: $V=\\pi r^2h$, where $r$ is the radius and $h$ is the height.<br>Here $r$ is fixed, so $\\pi r^2$ is a constant. Differentiate with respect to time $t$: $\\dfrac{dV}{dt}=\\pi r^2\\dfrac{dh}{dt}$.<br>Put $\\dfrac{dV}{dt}=50$ and $r=5$: $50=\\pi(25)\\dfrac{dh}{dt}$.<br>So $\\dfrac{dh}{dt}=\\dfrac{50}{25\\pi}=\\dfrac{2}{\\pi}\\,\\text{cm/s}$.",
       "trick": "Fixed radius $\\Rightarrow dV/dt=\\pi r^2\\,dh/dt$, solve for $dh/dt$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f'(x)=1-\\dfrac{1}{x^2}=0\\Rightarrow x^2=1\\Rightarrow x=1$ (taking $x>0$). Since $f''(x)=\\dfrac{2}{x^3}>0$ at $x=1$, it is a local minimum.",
+      "explanation": "Second derivative test: if $f'(c)=0$ and $f''(c)\\gt0$, then $f$ has a local minimum at $x=c$.<br>Write $\\dfrac1x=x^{-1}$. Its derivative is $-x^{-2}=-\\dfrac{1}{x^2}$.<br>So $f'(x)=1-\\dfrac{1}{x^2}$.<br>Put $f'(x)=0$: $x^2=1$, so $x=1$ (we need $x\\gt0$, so $x=-1$ is rejected).<br>$f''(x)=\\dfrac{2}{x^3}$, so $f''(1)=2\\gt0$.<br>So there is a local minimum at $x=1$.",
       "trick": "Classic $x+1/x$ has its minimum at $x=1$ for $x>0$ (AM-GM intuition)."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For fixed sum $S$, product $x(S-x)$ is maximised when $x=S/2$, i.e. the two numbers are equal: $12$ and $12$.",
+      "explanation": "Let one number be $x$. The sum is 24, so the other is $24-x$.<br>Product: $P=x(24-x)=24x-x^2$.<br>For a maximum, the derivative is zero: $\\dfrac{dP}{dx}=24-2x=0$, so $x=12$.<br>The second derivative is $-2$, which is negative, so this is a maximum.<br>The other number is $24-12=12$.<br>The pair is $12,12$, with product 144. For comparison, $10\\times14=140$.",
       "trick": "Equal split always maximizes the product for a fixed sum."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\sin x+\\cos x=\\sqrt2\\sin\\left(x+\\dfrac{\\pi}{4}\\right)$, whose maximum value is $\\sqrt2$.",
+      "explanation": "Write the sum as one sine, using $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.<br>Multiply and divide by $\\sqrt2$: $\\sin x+\\cos x=\\sqrt2\\left(\\dfrac{1}{\\sqrt2}\\sin x+\\dfrac{1}{\\sqrt2}\\cos x\\right)$.<br>Since $\\cos\\dfrac{\\pi}{4}=\\sin\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}$, this equals $\\sqrt2\\sin\\left(x+\\dfrac{\\pi}{4}\\right)$.<br>The greatest value of any sine is $1$.<br>So the maximum value is $\\sqrt2\\times1=\\sqrt2$.<br>The answer is not $2$, because $\\sin x$ and $\\cos x$ are never both $1$ at the same $x$.<br>Quick way: the maximum of $a\\sin x+b\\cos x$ is $\\sqrt{a^2+b^2}=\\sqrt{1+1}=\\sqrt2$.",
       "trick": "$a\\sin x+b\\cos x$ has max value $\\sqrt{a^2+b^2}$, here $\\sqrt2$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$A=s^2\\Rightarrow\\dfrac{dA}{dt}=2s\\dfrac{ds}{dt}=2(10)(3)=60\\,\\text{cm}^2/\\text{s}$.",
+      "explanation": "Area of a square: $A=s^2$, where $s$ is the side.<br>Both $A$ and $s$ change with time $t$, so differentiate with respect to $t$ using the chain rule: $\\dfrac{dA}{dt}=2s\\dfrac{ds}{dt}$.<br>Put $s=10\\,\\text{cm}$ and $\\dfrac{ds}{dt}=3\\,\\text{cm/s}$:<br>$\\dfrac{dA}{dt}=2(10)(3)=60\\,\\text{cm}^2/\\text{s}$.",
       "trick": "$dA/dt=2s\\cdot ds/dt$ for a square: chain rule on $A=s^2$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "By the second derivative test, if $f'(c)=0$ and $f''(c)>0$, then $f$ has a local minimum at $x=c$.",
+      "explanation": "$f'(c)=0$ means the tangent at $x=c$ is horizontal.<br>$f''(c)\\gt0$ means the slope $f'(x)$ is increasing at $x=c$.<br>So the slope goes from negative, to zero at $c$, to positive.<br>The function falls before $c$ and rises after $c$, so $x=c$ is a point of local minimum. This is the second derivative test.<br>Example: $f(x)=x^2$ has $f'(0)=0$ and $f''(0)=2\\gt0$, with its minimum at $x=0$.<br>For a local maximum, we would need $f''(c)\\lt0$.",
       "trick": "$f''(c)>0$ at a critical point $\\Rightarrow$ local minimum, by the second derivative test."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "For the classic optimisation problem, maximising $V=\\dfrac13\\pi(2Rh-h^2)h$ with respect to $h$ gives $\\dfrac{dV}{dh}=\\dfrac13\\pi(4Rh-3h^2)=0\\Rightarrow h=\\dfrac{4R}{3}$ (rejecting $h=0$).",
+      "explanation": "Volume of a cone: $V=\\dfrac13\\pi r^2h$, where $r$ is the base radius and $h$ is the height.<br>The centre of the sphere is at distance $h-R$ from the base of the cone. By Pythagoras, $r^2+(h-R)^2=R^2$.<br>So $r^2=R^2-(h-R)^2=2Rh-h^2$.<br>Then $V=\\dfrac13\\pi(2Rh-h^2)h=\\dfrac13\\pi(2Rh^2-h^3)$.<br>For a maximum, $\\dfrac{dV}{dh}=\\dfrac13\\pi(4Rh-3h^2)=0$, so $h(4R-3h)=0$.<br>$h=0$ gives no cone, so $h=\\dfrac{4R}{3}$.<br>$\\dfrac{dV}{dh}$ changes from positive to negative there, so the volume is maximum.",
       "trick": "Classic result: the max-volume cone in a sphere has height $=4R/3$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$f'(x)=-\\dfrac{1}{x^2}<0$ for all $x>0$, so $f$ is strictly decreasing on $(0,\\infty)$.",
+      "explanation": "Rule: if $f'(x)\\lt0$ at every point of an interval, then $f$ is strictly decreasing there.<br>Write $f(x)=\\dfrac1x=x^{-1}$.<br>Then $f'(x)=-1\\cdot x^{-2}=-\\dfrac{1}{x^2}$.<br>For $x\\gt0$, $x^2$ is positive, so $-\\dfrac{1}{x^2}$ is always negative.<br>So $f$ is strictly decreasing on $(0,\\infty)$. Check: $f(1)=1$ and $f(2)=\\dfrac12$, which is smaller.",
       "trick": "$f'(x)=-1/x^2<0$ always $\\Rightarrow$ always strictly decreasing."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "At $x=0$, $y=3$. $\\dfrac{dy}{dx}=2x-2$, at $x=0$: slope $=-2$. Tangent: $y-3=-2(x-0)\\Rightarrow y=-2x+3$.",
+      "explanation": "On the y-axis, $x=0$. Put $x=0$ in the curve: $y=0-0+3=3$. The point is $(0,3)$.<br>The slope of the tangent is $\\dfrac{dy}{dx}=2x-2$.<br>At $x=0$, slope $m=-2$.<br>Point-slope form of a line: $y-y_1=m(x-x_1)$.<br>So $y-3=-2(x-0)$, which gives $y=-2x+3$.",
       "trick": "Find the $y$-intercept ($x=0$) first, then compute the slope there for the tangent."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Let $x$ = wire for the square (side $x/4$, area $x^2/16$); remaining $(28-x)$ forms the circle ($r=(28-x)/(2\\pi)$, area $(28-x)^2/(4\\pi)$). Minimising $A(x)=\\dfrac{x^2}{16}+\\dfrac{(28-x)^2}{4\\pi}$: $\\dfrac{dA}{dx}=\\dfrac{x}{8}-\\dfrac{28-x}{2\\pi}=0\\Rightarrow 2\\pi x=8(28-x)\\Rightarrow x(2\\pi+8)=224\\Rightarrow x=\\dfrac{224}{2\\pi+8}=\\dfrac{112}{\\pi+4}$.",
+      "explanation": "Let $x$ metres be used for the square. Then $28-x$ metres are used for the circle.<br>Square: perimeter is $x$, so side $=\\dfrac x4$ and area $=\\dfrac{x^2}{16}$.<br>Circle: circumference $2\\pi r=28-x$, so $r=\\dfrac{28-x}{2\\pi}$ and area $=\\pi r^2=\\dfrac{(28-x)^2}{4\\pi}$.<br>Total area: $A=\\dfrac{x^2}{16}+\\dfrac{(28-x)^2}{4\\pi}$.<br>For a minimum, $\\dfrac{dA}{dx}=\\dfrac x8-\\dfrac{28-x}{2\\pi}=0$.<br>Cross multiply: $2\\pi x=8(28-x)$, so $x(2\\pi+8)=224$.<br>$x=\\dfrac{224}{2\\pi+8}=\\dfrac{112}{\\pi+4}$ m.<br>The second derivative $\\dfrac18+\\dfrac{1}{2\\pi}$ is positive, so the area is minimum.",
       "trick": "Express total area as a function of one cut length, differentiate, set to $0$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$C=2\\pi r\\Rightarrow\\dfrac{dC}{dt}=2\\pi\\dfrac{dr}{dt}=2\\pi(0.7)=1.4\\pi\\,\\text{cm/s}$.",
+      "explanation": "Circumference of a circle: $C=2\\pi r$, where $r$ is the radius.<br>Differentiate with respect to time $t$ ($2\\pi$ is a constant): $\\dfrac{dC}{dt}=2\\pi\\dfrac{dr}{dt}$.<br>Put $\\dfrac{dr}{dt}=0.7\\,\\text{cm/s}$:<br>$\\dfrac{dC}{dt}=2\\pi(0.7)=1.4\\pi\\,\\text{cm/s}$.<br>The value of $r$ is not needed, because it does not appear in the rate.",
       "trick": "$dC/dt=2\\pi\\,dr/dt$: direct proportionality, radius value not even needed."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{dV}{dr}=4\\pi r^2$ and $\\dfrac{dS}{dr}=8\\pi r$. So $\\dfrac{dV}{dS}=\\dfrac{4\\pi r^2}{8\\pi r}=\\dfrac r2=\\dfrac62=3$.",
+      "explanation": "For a sphere of radius $r$: volume $V=\\dfrac43\\pi r^3$ and surface area $S=4\\pi r^2$.<br>We need $\\dfrac{dV}{dS}$. Both depend on $r$, so by the chain rule $\\dfrac{dV}{dS}=\\dfrac{dV/dr}{dS/dr}$.<br>$\\dfrac{dV}{dr}=4\\pi r^2$ and $\\dfrac{dS}{dr}=8\\pi r$.<br>So $\\dfrac{dV}{dS}=\\dfrac{4\\pi r^2}{8\\pi r}=\\dfrac r2$.<br>Put $r=6\\,\\text{cm}$: $\\dfrac{dV}{dS}=\\dfrac62=3\\,\\text{cm}^3/\\text{cm}^2$.",
       "trick": "For a sphere, $\\dfrac{dV}{dS}=\\dfrac r2$. Just halve the radius."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For $x^3+x$, the derivative is $3x^2+1$, which is positive for every real $x$. The derivatives $2x$, $3x^2-1$ and $-\\sin x$ of the other functions are negative at some points.",
+      "explanation": "Rule: if $f'(x)\\gt0$ for every real $x$, then $f$ is strictly increasing on $\\mathbb{R}$. Check each derivative.<br>$x^3+x$: derivative $3x^2+1$. Since $x^2\\ge0$, this is at least $1$, so it is always positive.<br>$x^2+1$: derivative $2x$, negative for $x\\lt0$.<br>$x^3-x$: derivative $3x^2-1$, which is $-1$ at $x=0$.<br>$\\cos x$: derivative $-\\sin x$, which is $-1$ at $x=\\dfrac{\\pi}{2}$.<br>Only $x^3+x$ is strictly increasing on the whole of $\\mathbb{R}$.",
       "trick": "If $f'(x)>0$ for every real $x$, then $f$ is strictly increasing on $\\mathbb{R}$."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$A=\\dfrac{\\sqrt3}{4}a^2$, so $\\dfrac{dA}{dt}=\\dfrac{\\sqrt3}{2}a\\,\\dfrac{da}{dt}=\\dfrac{\\sqrt3}{2}(10)(2)=10\\sqrt3$.",
+      "explanation": "Area of an equilateral triangle: $A=\\dfrac{\\sqrt3}{4}a^2$, where $a$ is the side.<br>Differentiate with respect to time $t$ using the chain rule: $\\dfrac{dA}{dt}=\\dfrac{\\sqrt3}{4}\\cdot2a\\dfrac{da}{dt}=\\dfrac{\\sqrt3}{2}a\\dfrac{da}{dt}$.<br>Put $a=10\\,\\text{cm}$ and $\\dfrac{da}{dt}=2\\,\\text{cm/s}$:<br>$\\dfrac{dA}{dt}=\\dfrac{\\sqrt3}{2}(10)(2)=10\\sqrt3\\,\\text{cm}^2/\\text{s}$.",
       "trick": "For an equilateral triangle, $\\dfrac{dA}{dt}=\\dfrac{\\sqrt3}{2}\\,a\\,\\dfrac{da}{dt}$."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$ and $\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}$. Dividing, $\\dfrac{dS}{dt}=\\dfrac2r\\cdot\\dfrac{dV}{dt}=\\dfrac24\\times12=6$.",
+      "explanation": "For a sphere of radius $r$: volume $V=\\dfrac43\\pi r^3$ and surface area $S=4\\pi r^2$.<br>First find $\\dfrac{dr}{dt}$ from the volume: $\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$.<br>Put $\\dfrac{dV}{dt}=12$ and $r=4$: $12=64\\pi\\dfrac{dr}{dt}$, so $\\dfrac{dr}{dt}=\\dfrac{12}{64\\pi}=\\dfrac{3}{16\\pi}\\,\\text{cm/s}$.<br>Now the surface area: $\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}=8\\pi(4)\\times\\dfrac{3}{16\\pi}$.<br>$\\dfrac{dS}{dt}=\\dfrac{96}{16}=6\\,\\text{cm}^2/\\text{s}$.<br>Quick way: dividing the two rates gives $\\dfrac{dS}{dt}=\\dfrac2r\\cdot\\dfrac{dV}{dt}=\\dfrac24\\times12=6$.",
       "trick": "For a sphere, $\\dfrac{dS}{dt}=\\dfrac2r\\cdot\\dfrac{dV}{dt}$. There is no need to find $\\dfrac{dr}{dt}$."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Let $x$ be his distance from the post and $s$ the length of the shadow. By similar triangles, $\\dfrac{4.8}{x+s}=\\dfrac{1.6}{s}$. So $3s=x+s$, which gives $s=\\dfrac x2$. Then $\\dfrac{ds}{dt}=\\dfrac12(1.5)=0.75$.",
+      "explanation": "Let $x$ be the boy's distance from the post and $s$ the length of his shadow.<br>The tip of the shadow is at distance $x+s$ from the post.<br>The post and the boy are both vertical, so they form similar triangles with the ground. In similar triangles, height divided by base is the same: $\\dfrac{4.8}{x+s}=\\dfrac{1.6}{s}$.<br>Cross multiply: $4.8s=1.6(x+s)$. Divide by $1.6$: $3s=x+s$.<br>So $2s=x$ and $s=\\dfrac x2$.<br>Differentiate with respect to time $t$: $\\dfrac{ds}{dt}=\\dfrac12\\cdot\\dfrac{dx}{dt}$.<br>Put $\\dfrac{dx}{dt}=1.5$: $\\dfrac{ds}{dt}=\\dfrac12(1.5)=0.75\\,\\text{m/s}$.",
       "trick": "Shadow rate $=\\dfrac{h}{H-h}\\times$ walking speed, where $h$ is the height of the person and $H$ is the height of the lamp."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "We need $f'(x)=2x+a\\ge0$ on $[2,5]$. The smallest value of $2x+a$ is at $x=2$. So $4+a\\ge0$, which gives $a\\ge-4$. The least value is $-4$.",
+      "explanation": "For $f$ to be strictly increasing on $[2,5]$, $f'(x)$ must not be negative there. It may be zero at a single point.<br>$f'(x)=2x+a$, so we need $2x+a\\ge0$ for every $x$ from $2$ to $5$.<br>$2x+a$ grows as $x$ grows, so its smallest value on $[2,5]$ is at $x=2$, which is $4+a$.<br>If this smallest value is not negative, no other value is. So $4+a\\ge0$, which gives $a\\ge-4$.<br>The least value of $a$ is $-4$.<br>Check: with $a=-4$, $f'(x)=2x-4$ is zero only at $x=2$ and positive after that.",
       "trick": "$x^2+ax+b$ increases to the right of $x=-\\dfrac a2$. Put this point at the left end of the interval."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Let $y=x^x$. Then $\\log y=x\\log x$ and $\\dfrac{dy}{dx}=x^x(1+\\log x)$. This is zero at $x=\\dfrac1e$, and it changes from negative to positive there. So the minimum value is $\\left(\\dfrac1e\\right)^{1/e}=e^{-1/e}$.",
+      "explanation": "The power contains $x$, so take logs first. Let $y=x^x$. Then $\\log y=x\\log x$.<br>Differentiate, using the product rule on the right: $\\dfrac1y\\dfrac{dy}{dx}=\\log x+x\\cdot\\dfrac1x=\\log x+1$.<br>So $\\dfrac{dy}{dx}=x^x(1+\\log x)$.<br>$x^x$ is never zero, so $1+\\log x=0$. This gives $\\log x=-1$, so $x=e^{-1}=\\dfrac1e$.<br>Before $\\dfrac1e$ the derivative is negative, and after it the derivative is positive. So this is a minimum.<br>Minimum value: $\\left(\\dfrac1e\\right)^{1/e}=(e^{-1})^{1/e}=e^{-1/e}$.<br>The option $\\dfrac1e$ is the point $x$, not the minimum value.",
       "trick": "$x^x$ is least at $x=\\dfrac1e$. Do not mix up the point $\\dfrac1e$ with the value $e^{-1/e}$."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Differentiate with respect to $t$: $2y\\dfrac{dy}{dt}=8\\dfrac{dx}{dt}$. The rates are equal, so $2y=8$ and $y=4$. Then $x=\\dfrac{16}{8}=2$. The point is $(2,4)$.",
+      "explanation": "The rates of change of the coordinates are $\\dfrac{dx}{dt}$ and $\\dfrac{dy}{dt}$, where $t$ is time.<br>Differentiate $y^2=8x$ with respect to $t$: $2y\\dfrac{dy}{dt}=8\\dfrac{dx}{dt}$.<br>The two rates are equal and not zero, so cancel them: $2y=8$, which gives $y=4$.<br>Put $y=4$ in $y^2=8x$: $16=8x$, so $x=2$.<br>The point is $(2,4)$.<br>The point $(2,-4)$ is also on the curve, but there $\\dfrac{dy}{dt}=-\\dfrac{dx}{dt}$, so one coordinate increases while the other decreases.",
       "trick": "If the $x$ and $y$ coordinates change at the same non-zero rate, then $\\dfrac{dy}{dx}=1$ at that point."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$v=3t^2-12t+9$ and $a=6t-12$. $a=0$ gives $t=2$. Then $v=3(4)-12(2)+9=-3$.",
+      "explanation": "Velocity is the rate of change of distance: $v=\\dfrac{ds}{dt}$. Acceleration is the rate of change of velocity: $a=\\dfrac{dv}{dt}$.<br>$v=3t^2-12t+9$.<br>$a=6t-12$.<br>Put $a=0$: $6t=12$, so $t=2\\,\\text{s}$.<br>Velocity at $t=2$: $v=3(4)-12(2)+9=12-24+9=-3\\,\\text{m/s}$.<br>The minus sign means the particle is moving in the negative direction at that time.",
       "trick": "Differentiate $s$ once for velocity and twice for acceleration. Find $t$ from the given condition first."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Let $x$ be the side of each cut square. $V=x(24-2x)^2$, so $\\dfrac{dV}{dx}=(24-2x)(24-6x)$. Since $x<12$, we get $x=4$. Then $V=4\\times16^2=1024$.",
+      "explanation": "Let $x$ cm be the side of each square cut out. A square is removed at both ends of each side, so the base of the box has side $24-2x$. The height is $x$.<br>Volume = base area × height: $V=x(24-2x)^2$.<br>Use the product rule: $\\dfrac{dV}{dx}=(24-2x)^2+x\\cdot2(24-2x)(-2)$.<br>Take out $(24-2x)$: $\\dfrac{dV}{dx}=(24-2x)(24-2x-4x)=(24-2x)(24-6x)$.<br>This is zero at $x=12$ or $x=4$. At $x=12$ nothing is left for the base, so $x=4$.<br>$\\dfrac{dV}{dx}$ changes from positive to negative at $x=4$, so the volume is maximum.<br>$V=4(24-8)^2=4\\times256=1024\\,\\text{cm}^3$.",
       "trick": "For a square sheet of side $a$, the open box has the greatest volume when the cut is $\\dfrac a6$."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$f'(x)=2xe^{-x}-x^2e^{-x}=x(2-x)e^{-x}$. It is zero at $x=0$ and $x=2$. At $x=2$ the sign changes from positive to negative, so there is a local maximum. $f(2)=4e^{-2}=\\dfrac{4}{e^2}$.",
+      "explanation": "First derivative test: $f$ has a local maximum where $f'(x)=0$ and $f'$ changes from positive to negative.<br>Use the product rule $(uv)'=u'v+uv'$ with $u=x^2$ and $v=e^{-x}$. The derivative of $e^{-x}$ is $-e^{-x}$.<br>$f'(x)=2xe^{-x}-x^2e^{-x}=x(2-x)e^{-x}$.<br>$e^{-x}$ is always positive, so $f'(x)=0$ only at $x=0$ and $x=2$.<br>$f'$ is negative for $x\\lt0$, positive for $0\\lt x\\lt2$, and negative for $x\\gt2$.<br>So $x=0$ is a local minimum and $x=2$ is a local maximum.<br>$f(2)=2^2e^{-2}=\\dfrac{4}{e^2}$.",
       "trick": "For $n>0$ and $x>0$, $x^ne^{-x}$ is greatest at $x=n$."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f'(x)=6(x-2)(x+1)$. Only $x=2$ lies in $[0,3]$. Now $f(0)=5$, $f(2)=-15$ and $f(3)=-4$. So the maximum is $5$ and the minimum is $-15$. The value 12 comes from $x=-1$, which is outside the interval.",
+      "explanation": "On a closed interval, the absolute maximum and minimum occur at the end points or at points inside where $f'(x)=0$. So compare $f$ at these points.<br>$f'(x)=6x^2-6x-12=6(x^2-x-2)=6(x-2)(x+1)$.<br>$f'(x)=0$ at $x=2$ and $x=-1$. Only $x=2$ lies in $[0,3]$.<br>$f(0)=5$.<br>$f(2)=2(8)-3(4)-12(2)+5=16-12-24+5=-15$.<br>$f(3)=2(27)-3(9)-12(3)+5=54-27-36+5=-4$.<br>The largest value is $5$ and the smallest is $-15$.<br>The value $12$ comes from $x=-1$, which is outside the interval.",
       "trick": "On a closed interval, compare $f$ at both ends and at the critical points inside. Ignore critical points outside."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since $r=h$, $V=\\dfrac13\\pi r^2h=\\dfrac13\\pi h^3$. So $\\dfrac{dV}{dt}=\\pi h^2\\dfrac{dh}{dt}$. Then $32\\pi=16\\pi\\dfrac{dh}{dt}$, which gives $\\dfrac{dh}{dt}=2$.",
+      "explanation": "Volume of a cone: $V=\\dfrac13\\pi r^2h$, where $r$ is the base radius and $h$ is the height.<br>Here $r=h$, so $V=\\dfrac13\\pi h^2\\cdot h=\\dfrac13\\pi h^3$.<br>Differentiate with respect to time $t$: $\\dfrac{dV}{dt}=\\dfrac13\\pi\\cdot3h^2\\dfrac{dh}{dt}=\\pi h^2\\dfrac{dh}{dt}$.<br>Put $\\dfrac{dV}{dt}=32\\pi$ and $h=4$: $32\\pi=\\pi(16)\\dfrac{dh}{dt}$.<br>So $\\dfrac{dh}{dt}=\\dfrac{32\\pi}{16\\pi}=2\\,\\text{cm/s}$.",
       "trick": "In cone problems, use the given relation to write $V$ in one variable before you differentiate."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$r^2=9-h^2$, so $V=\\dfrac{\\pi}{3}(9h-h^3)$. $\\dfrac{dV}{dh}=\\dfrac{\\pi}{3}(9-3h^2)=0$ gives $h=\\sqrt3$. Then $r^2=6$ and $V=\\dfrac{\\pi}{3}(6)(\\sqrt3)=2\\sqrt3\\,\\pi$.",
+      "explanation": "Volume of a cone: $V=\\dfrac13\\pi r^2h$, where $r$ is the base radius and $h$ is the height.<br>The radius, height and slant height $l$ form a right triangle, so $r^2+h^2=l^2=9$. This gives $r^2=9-h^2$.<br>So $V=\\dfrac{\\pi}{3}(9-h^2)h=\\dfrac{\\pi}{3}(9h-h^3)$.<br>For a maximum, $\\dfrac{dV}{dh}=\\dfrac{\\pi}{3}(9-3h^2)=0$, so $h^2=3$ and $h=\\sqrt3$.<br>The second derivative $\\dfrac{\\pi}{3}(-6h)$ is negative, so this is a maximum.<br>Then $r^2=9-3=6$.<br>$V=\\dfrac{\\pi}{3}(6)(\\sqrt3)=2\\sqrt3\\,\\pi\\,\\text{cm}^3$.",
       "trick": "For a fixed slant height $l$, the cone has the greatest volume when $h=\\dfrac{l}{\\sqrt3}$."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$f'(x)=3x^2+2kx+3$ must be $\\ge0$ for all $x$. So its discriminant must be $\\le0$: $4k^2-36\\le0$, which gives $-3\\le k\\le3$. At $k=\\pm3$, $f'(x)=3(x\\pm1)^2$ is zero at only one point, so $f$ is still strictly increasing.",
+      "explanation": "For $f$ to be strictly increasing on $\\mathbb{R}$, $f'(x)$ must never be negative. It may be zero at a single point.<br>$f'(x)=3x^2+2kx+3$, so we need $3x^2+2kx+3\\ge0$ for all $x$.<br>A quadratic $ax^2+bx+c$ with $a\\gt0$ is never negative when its discriminant $b^2-4ac\\le0$, because its graph does not go below the x-axis.<br>Here $a=3$, $b=2k$, $c=3$: $(2k)^2-4(3)(3)\\le0$.<br>So $4k^2\\le36$, which gives $k^2\\le9$, that is, $-3\\le k\\le3$.<br>At $k=3$ or $k=-3$, $f'(x)=3(x\\pm1)^2$ is zero at only one point, so $f$ is still strictly increasing.<br>The set is $[-3,3]$.",
       "trick": "$x^3+bx^2+cx+d$ is strictly increasing on $\\mathbb{R}$ exactly when $b^2\\le3c$."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Take a point $\\left(\\dfrac{y^2}{4},y\\right)$ on the curve. Let $D=\\left(\\dfrac{y^2}{4}-2\\right)^2+(y-1)^2$. Then $\\dfrac{dD}{dy}=\\dfrac{y^3}{4}-2=0$ gives $y=2$ and $x=1$. The nearest point is $(1,2)$. The distance is $\\sqrt{(2-1)^2+(1-2)^2}=\\sqrt2$.",
+      "explanation": "Distance formula: the distance between $(x_1,y_1)$ and $(x_2,y_2)$ is $\\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}$.<br>On the parabola $x=\\dfrac{y^2}{4}$, so a point on it is $\\left(\\dfrac{y^2}{4},y\\right)$.<br>The distance is least when its square $D$ is least: $D=\\left(\\dfrac{y^2}{4}-2\\right)^2+(y-1)^2$.<br>$\\dfrac{dD}{dy}=2\\left(\\dfrac{y^2}{4}-2\\right)\\cdot\\dfrac y2+2(y-1)=\\dfrac{y^3}{4}-2y+2y-2=\\dfrac{y^3}{4}-2$.<br>Put this equal to zero: $y^3=8$, so $y=2$ and $x=\\dfrac44=1$.<br>The derivative changes from negative to positive at $y=2$, so this is a minimum. The nearest point is $(1,2)$.<br>Distance from $(2,1)$: $\\sqrt{(2-1)^2+(1-2)^2}=\\sqrt2$.",
       "trick": "Minimise the square of the distance. It is least at the same point, and there is no square root to differentiate."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$f'(x)=2\\cos x+2\\cos2x=2(2\\cos x-1)(\\cos x+1)$. It is zero at $x=\\dfrac{\\pi}{3}$ and $x=\\pi$. $f\\left(\\dfrac{\\pi}{3}\\right)=\\sqrt3+\\dfrac{\\sqrt3}{2}=\\dfrac{3\\sqrt3}{2}$, while $f(0)=f(\\pi)=0$. So the maximum is $\\dfrac{3\\sqrt3}{2}$.",
+      "explanation": "On a closed interval, compare $f$ at the end points and at the points where $f'(x)=0$.<br>$f'(x)=2\\cos x+2\\cos2x$.<br>Use $\\cos2x=2\\cos^2x-1$: $f'(x)=2(2\\cos^2x+\\cos x-1)=2(2\\cos x-1)(\\cos x+1)$.<br>$f'(x)=0$ when $\\cos x=\\dfrac12$ or $\\cos x=-1$. In $[0,\\pi]$ this gives $x=\\dfrac{\\pi}{3}$ or $x=\\pi$.<br>$f\\left(\\dfrac{\\pi}{3}\\right)=2\\sin\\dfrac{\\pi}{3}+\\sin\\dfrac{2\\pi}{3}=2\\cdot\\dfrac{\\sqrt3}{2}+\\dfrac{\\sqrt3}{2}=\\dfrac{3\\sqrt3}{2}$.<br>$f(0)=0$ and $f(\\pi)=0$.<br>So the maximum value is $\\dfrac{3\\sqrt3}{2}$.<br>The answer is not $3$, because $2\\sin x$ and $\\sin2x$ do not reach their greatest values at the same $x$.",
       "trick": "Do not add the separate maximum values of two terms. They may occur at different values of $x$."
     }
   ]

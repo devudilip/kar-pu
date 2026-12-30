@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$F = \\dfrac{Gm_1m_2}{r^2} = \\dfrac{6.67\\times10^{-11}\\times2\\times3}{1^2} \\approx 4\\times10^{-10}$ N.",
+      "explanation": "Newton's law of gravitation: $F = \\dfrac{Gm_1m_2}{r^2}$, where $G$ is the gravitational constant, $m_1$ and $m_2$ are the masses and $r$ is the distance between them.<br>Here $m_1 = 2$ kg, $m_2 = 3$ kg and $r = 1$ m.<br>$F = \\dfrac{6.67\\times10^{-11}\\times2\\times3}{1^2}$<br>$F = 40.02\\times10^{-11}$ N<br>$F \\approx 4\\times10^{-10}$ N.",
       "trick": "$F=Gm_1m_2/r^2$, direct plug-in."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$F \\propto 1/r^2$; doubling $r$ reduces $F$ to $1/2^2 = 1/4$ of its original value.",
+      "explanation": "Newton's law of gravitation: $F = \\dfrac{Gm_1m_2}{r^2}$, where $m_1$, $m_2$ are the masses and $r$ is the distance between them.<br>The masses do not change, so $F \\propto \\dfrac{1}{r^2}$.<br>The new distance is $2r$.<br>New force $F' = \\dfrac{Gm_1m_2}{(2r)^2} = \\dfrac{Gm_1m_2}{4r^2} = \\dfrac{F}{4}$.<br>So the force becomes one-fourth. It is not half, because the distance is squared in the formula.",
       "trick": "$F\\propto1/r^2$: doubling $r$ quarters the force."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$F \\propto m_1m_2$; doubling both masses multiplies $F$ by $2\\times2 = 4$.",
+      "explanation": "Newton's law of gravitation: $F = \\dfrac{Gm_1m_2}{r^2}$, where $m_1$, $m_2$ are the masses and $r$ is the distance between them.<br>The new masses are $2m_1$ and $2m_2$, and $r$ is the same.<br>New force $F' = \\dfrac{G(2m_1)(2m_2)}{r^2} = 4\\times\\dfrac{Gm_1m_2}{r^2} = 4F$.<br>So the force becomes four times. Each doubled mass gives a factor of 2, and $2\\times2 = 4$.",
       "trick": "$F\\propto m_1m_2$: doubling both masses quadruples force."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$g' = \\dfrac{g}{(1+h/R)^2} = \\dfrac{g}{(1+1)^2} = \\dfrac{g}{4}$.",
+      "explanation": "Acceleration due to gravity at height $h$: $g' = \\dfrac{g}{\\left(1+\\frac{h}{R}\\right)^2}$, where $g$ is the value at the surface and $R$ is the Earth's radius.<br>Here $h = R$, so $\\dfrac{h}{R} = 1$.<br>$g' = \\dfrac{g}{(1+1)^2} = \\dfrac{g}{4}$.<br>Quick check: the distance from the Earth's centre has changed from $R$ to $2R$. Since $g \\propto \\dfrac{1}{(\\text{distance})^2}$, doubling the distance makes $g$ one-fourth.",
       "trick": "At $h=R$: $g'=g/(1+h/R)^2=g/4$. Memorise this common case."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$g' = g\\left(1-\\dfrac{d}{R}\\right) = g\\left(1-\\dfrac12\\right) = \\dfrac{g}{2}$.",
+      "explanation": "Acceleration due to gravity at depth $d$: $g' = g\\left(1-\\dfrac{d}{R}\\right)$, where $g$ is the value at the surface and $R$ is the Earth's radius.<br>Here $d = \\dfrac{R}{2}$, so $\\dfrac{d}{R} = \\dfrac{1}{2}$.<br>$g' = g\\left(1-\\dfrac{1}{2}\\right) = \\dfrac{g}{2}$.<br>Do not use the height formula here. The squared term is only for points above the surface.",
       "trick": "Depth formula: $g'=g(1-d/R)$, linear not squared."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$v_e = \\sqrt{2GM/R}$, so $v_e \\propto 1/\\sqrt{R}$. Halving $R$ multiplies $v_e$ by $\\sqrt2$.",
+      "explanation": "Escape velocity is the least speed needed to leave a planet's gravity for ever: $v_e = \\sqrt{\\dfrac{2GM}{R}}$, where $M$ is the planet's mass and $R$ is its radius.<br>$M$ is the same, and the new radius is $\\dfrac{R}{2}$.<br>New escape velocity $v_e' = \\sqrt{\\dfrac{2GM}{R/2}} = \\sqrt{2\\times\\dfrac{2GM}{R}}$<br>$v_e' = \\sqrt2\\,v_e$.<br>So it becomes $\\sqrt2$ times the original.",
       "trick": "$v_e\\propto1/\\sqrt R$: halving $R$ multiplies $v_e$ by $\\sqrt2$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$v_o = \\sqrt{GM/R}$ and $v_e = \\sqrt{2GM/R} = \\sqrt2\\,v_o$.",
+      "explanation": "Orbital velocity is the speed needed to stay in a circular orbit. Close to the surface, $v_o = \\sqrt{\\dfrac{GM}{R}}$, where $M$ and $R$ are the planet's mass and radius.<br>Escape velocity is the least speed needed to leave the planet for ever: $v_e = \\sqrt{\\dfrac{2GM}{R}}$.<br>Take the 2 out of the root: $v_e = \\sqrt2\\times\\sqrt{\\dfrac{GM}{R}}$.<br>The second part is $v_o$, so $v_e = \\sqrt2\\,v_o$.",
       "trick": "Memorise: $v_e=\\sqrt2\\,v_o$. Saves time instantly."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "By Kepler's third law $T \\propto r^{3/2}$, so $T_1/T_2 = (r_1/r_2)^{3/2} = 4^{3/2} = 8$.",
+      "explanation": "Kepler's third law: $T^2 \\propto r^3$, where $T$ is the time period and $r$ is the orbital radius.<br>So $\\left(\\dfrac{T_1}{T_2}\\right)^2 = \\left(\\dfrac{r_1}{r_2}\\right)^3$.<br>Here $\\dfrac{r_1}{r_2} = 4$.<br>$\\left(\\dfrac{T_1}{T_2}\\right)^2 = 4^3 = 64$<br>$\\dfrac{T_1}{T_2} = \\sqrt{64} = 8$<br>The ratio is 8 : 1.",
       "trick": "Kepler's third law: $T\\propto r^{3/2}$, so ratio 4:1 in $r$ gives $4^{1.5}=8$ in $T$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$U = -GMm/r$; as $r$ decreases, $1/r$ increases, so $U$ becomes more negative.",
+      "explanation": "Gravitational potential energy: $U = -\\dfrac{GMm}{r}$, where $M$ is the Earth's mass, $m$ is the body's mass and $r$ is the distance from the Earth's centre.<br>At infinity, $U = 0$.<br>As the body comes closer, $r$ becomes smaller, so $\\dfrac{GMm}{r}$ becomes larger.<br>Because of the minus sign, $U$ goes further below zero, for example from $-1$ to $-5$.<br>So $U$ becomes more negative, which means it decreases.",
       "trick": "$U=-GMm/r$ becomes more negative as $r$ shrinks, never positive."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Gravity at orbital altitude is still substantial; apparent weightlessness arises because the station and everything in it fall freely together, so there is no normal contact force.",
+      "explanation": "We feel our weight because the floor pushes up on us. This push is called the normal force.<br>In orbit, gravity is still acting. It pulls the station and the astronauts towards the Earth with the same acceleration.<br>This is free fall. They do not hit the Earth because they also move sideways very fast.<br>Since both fall together, the floor does not push on the astronauts. The normal force is zero, so they feel weightless.<br>The option \"no gravitational force\" is wrong. At a height of about 400 km, $g$ is still nearly 90% of its surface value.",
       "trick": "Weightlessness in orbit = free fall together, not absence of gravity."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "A geostationary satellite must match Earth's rotation period (about 24 h) and stay above a fixed point on the equator, so it must orbit in the equatorial plane.",
+      "explanation": "A geostationary satellite always stays above the same point on the Earth.<br>To do this, it must go round in the same time as the Earth turns once, which is 24 hours.<br>It must also move from west to east above the equator, that is, in the equatorial plane.<br>In any other plane, the satellite would move north and south during the day and would not look fixed. So \"24 hours, in any orbital plane\" is wrong.",
       "trick": "Geostationary = 24 h period AND equatorial plane, both required."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$v_e = \\sqrt{2GM/R}$ depends only on the mass and radius of the planet, not on the mass of the projected body.",
+      "explanation": "To escape, the kinetic energy of the body must equal the energy needed to go from the surface to infinity: $\\dfrac12mv_e^2 = \\dfrac{GMm}{R}$.<br>Here $m$ is the body's mass, and $M$ and $R$ are the Earth's mass and radius.<br>The mass $m$ is on both sides, so it cancels.<br>$v_e = \\sqrt{\\dfrac{2GM}{R}}$<br>There is no $m$ in this formula, so escape velocity does not depend on the mass of the body. A heavy body needs more energy to escape, but the same speed.",
       "trick": "$v_e$ depends only on planet's $M,R$, never on the projectile's own mass."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$G$ is a fundamental constant of nature, believed to be the same everywhere and unaffected by the intervening medium.",
+      "explanation": "$G$ is the constant in Newton's law of gravitation, $F = \\dfrac{Gm_1m_2}{r^2}$.<br>Its value is $6.67\\times10^{-11}$ N m$^2$ kg$^{-2}$ everywhere in the universe. This is why it is called universal.<br>It does not depend on the masses, on the distance, or on the medium (air, water or vacuum) between the bodies.<br>Do not mix it up with $g$, the acceleration due to gravity, which does change from place to place.",
       "trick": "$G$ is universal: same everywhere, independent of medium."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$M = \\dfrac{gR^2}{G} = \\dfrac{10\\times(6.4\\times10^6)^2}{6.67\\times10^{-11}} = \\dfrac{4.096\\times10^{14}}{6.67\\times10^{-11}} \\approx 6.14\\times10^{24}$ kg.",
+      "explanation": "At the Earth's surface, $g = \\dfrac{GM}{R^2}$, where $M$ is the Earth's mass and $R$ is its radius. So $M = \\dfrac{gR^2}{G}$.<br>$R^2 = (6.4\\times10^6)^2 = 40.96\\times10^{12}$ m$^2$<br>$gR^2 = 10\\times40.96\\times10^{12} = 4.096\\times10^{14}$<br>$M = \\dfrac{4.096\\times10^{14}}{6.67\\times10^{-11}} = \\dfrac{4.096}{6.67}\\times10^{25}$<br>$M = 0.614\\times10^{25} = 6.14\\times10^{24}$ kg.<br>The option $5.97\\times10^{24}$ kg is the accepted value, but the numbers given here lead to $6.14\\times10^{24}$ kg.",
       "trick": "$M=gR^2/G$. Direct plug-in, watch powers of ten."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$v_o \\propto 1/\\sqrt{r}$, so $v_1/v_2 = \\sqrt{r_2/r_1} = \\sqrt{4} = 2$.",
+      "explanation": "Orbital speed of a satellite: $v_o = \\sqrt{\\dfrac{GM}{r}}$, where $M$ is the planet's mass and $r$ is the orbital radius.<br>The planet is the same, so $v_o \\propto \\dfrac{1}{\\sqrt r}$.<br>This means $\\dfrac{v_1}{v_2} = \\sqrt{\\dfrac{r_2}{r_1}}$. The radii are turned over because $r$ is in the denominator.<br>Here $\\dfrac{r_2}{r_1} = 4$, so $\\dfrac{v_1}{v_2} = \\sqrt4 = 2$.<br>The ratio is 2 : 1. The satellite nearer to the planet moves faster.",
       "trick": "$v_o\\propto1/\\sqrt r$: ratio 1:4 in $r$ gives ratio $2:1$ in speed (inverted, square-rooted)."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Kinetic energy $\\frac12mv_o^2 = \\dfrac{GMm}{2r}$ and potential energy $-\\dfrac{GMm}{r}$; adding gives total energy $-\\dfrac{GMm}{2r}$, negative because the satellite is gravitationally bound.",
+      "explanation": "Total energy = kinetic energy + potential energy.<br>Orbital speed is $v_o = \\sqrt{\\dfrac{GM}{r}}$, so $v_o^2 = \\dfrac{GM}{r}$.<br>Kinetic energy: $K = \\dfrac12mv_o^2 = \\dfrac{GMm}{2r}$<br>Potential energy: $U = -\\dfrac{GMm}{r}$<br>Total: $E = \\dfrac{GMm}{2r} - \\dfrac{GMm}{r} = -\\dfrac{GMm}{2r}$.<br>The minus sign means the satellite is bound to the planet and cannot escape without extra energy.",
       "trick": "Total orbital energy is always $-GMm/2r$. Memorise the negative half."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "For small $x$: rising gives $\\Delta g/g \\approx 2x/R$, while descending gives $\\Delta g/g \\approx x/R$ &mdash; so $g$ falls off twice as fast with height as with depth.",
+      "explanation": "Fractional decrease means $\\dfrac{\\Delta g}{g}$, the drop in $g$ divided by $g$. $R$ is the Earth's radius.<br>At a small height $x$: $g_h \\approx g\\left(1-\\dfrac{2x}{R}\\right)$, so the fractional decrease is $\\dfrac{2x}{R}$.<br>At depth $x$: $g_d = g\\left(1-\\dfrac{x}{R}\\right)$, so the fractional decrease is $\\dfrac{x}{R}$.<br>Ratio (height to depth) $= \\dfrac{2x/R}{x/R} = 2$.<br>So the decrease on rising is twice as much as on descending the same distance.",
       "trick": "For small $x$: rising drops $g$ twice as fast as descending the same distance."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Gravitational force on a planet is central (along the line to the Sun), so it exerts no torque about the Sun; hence angular momentum, and therefore areal velocity, stays constant.",
+      "explanation": "Torque is the turning effect of a force, and angular momentum $L$ measures rotational motion. If the torque is zero, $L$ stays constant.<br>The Sun's pull on a planet acts along the line joining them, so it has no turning effect about the Sun. The torque is zero, so $L$ is conserved.<br>The area swept per second is $\\dfrac{\\Delta A}{\\Delta t} = \\dfrac{L}{2m}$, where $m$ is the planet's mass.<br>Since $L$ and $m$ are constant, equal areas are swept in equal times. This is Kepler's second law.<br>Linear momentum is not conserved, because the Sun's force keeps changing the planet's velocity.",
       "trick": "Kepler's second law ⇐ conservation of angular momentum (central force, zero torque)."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Earth's rotation produces an outward effect greatest at the equator, and the equatorial radius is also larger due to the bulge ($g \\propto 1/R^2$); both effects lower $g$ there compared to the poles.",
+      "explanation": "There are two reasons, and both make $g$ smaller at the equator.<br>1. Rotation: a body at the equator moves in a circle as the Earth turns. Part of gravity is used to keep it in this circle, so the effective value is $g' = g - \\omega^2R$, where $\\omega$ is the Earth's angular speed. At the poles this loss is zero.<br>2. Bulge: the Earth is slightly flattened, so the equator is farther from the centre than the poles. Since $g = \\dfrac{GM}{R^2}$, a larger $R$ gives a smaller $g$.<br>The Sun, the Moon and air pressure are not the cause of this difference.",
       "trick": "Equator vs pole $g$ difference: rotation's outward effect + equatorial bulge, both reduce $g$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$g' = g(1-d/R)$; at the centre $d=R$, so $g'=0$. Only the mass enclosed within radius $r$ contributes, and none is enclosed at $r=0$.",
+      "explanation": "Acceleration due to gravity at depth $d$: $g' = g\\left(1-\\dfrac{d}{R}\\right)$, where $g$ is the surface value and $R$ is the Earth's radius.<br>At the centre, the depth is $d = R$.<br>$g' = g\\left(1-\\dfrac{R}{R}\\right) = g(1-1) = 0$.<br>Reason: at the centre, the Earth's mass is spread equally on all sides. The pulls in opposite directions cancel, so $g$ is zero.",
       "trick": "At Earth's centre, enclosed mass is zero → $g=0$."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$T \\propto r^{3/2}$, so $T_2 = T_1(4)^{3/2} = 1\\times8 = 8$ years.",
+      "explanation": "Kepler's third law: $T^2 \\propto r^3$, where $T$ is the time period and $r$ is the distance from the Sun.<br>So $\\left(\\dfrac{T_2}{T_1}\\right)^2 = \\left(\\dfrac{r_2}{r_1}\\right)^3$.<br>Here $T_1 = 1$ year and $\\dfrac{r_2}{r_1} = \\dfrac{4r}{r} = 4$.<br>$\\left(\\dfrac{T_2}{T_1}\\right)^2 = 4^3 = 64$<br>$\\dfrac{T_2}{T_1} = \\sqrt{64} = 8$<br>$T_2 = 8\\times1 = 8$ years.",
       "trick": "$T\\propto r^{3/2}$: ratio 4 in $r$ gives $4^{1.5}=8$ in $T$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$T \\propto r^{3/2}$; $T = T_0(2R/R)^{3/2} = T_0\\times2^{3/2} = 2\\sqrt2\\,T_0 \\approx 2.83T_0$.",
+      "explanation": "Kepler's third law: $T^2 \\propto r^3$, where $T$ is the time period and $r$ is the orbital radius measured from the Earth's centre.<br>First satellite: $r_1 = R$ and the period is $T_0$.<br>Second satellite: $r_2 = R + h = R + R = 2R$.<br>$\\left(\\dfrac{T}{T_0}\\right)^2 = \\left(\\dfrac{2R}{R}\\right)^3 = 2^3 = 8$<br>$\\dfrac{T}{T_0} = \\sqrt8 = 2\\sqrt2$<br>$T = 2\\sqrt2\\,T_0$.",
       "trick": "$T\\propto r^{3/2}$: orbital radius doubling gives $T\\times2\\sqrt2$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Total energy of the orbit is $-\\dfrac{GMm}{2r}$. To take the satellite to infinity (zero energy), an energy $+\\dfrac{GMm}{2r}$ must be supplied. This is the binding energy.",
+      "explanation": "Binding energy is the least energy needed to free the satellite from the planet, that is, to take it to infinity.<br>Kinetic energy in orbit is $\\dfrac{GMm}{2r}$ and potential energy is $-\\dfrac{GMm}{r}$.<br>Total energy in orbit: $E = \\dfrac{GMm}{2r}-\\dfrac{GMm}{r} = -\\dfrac{GMm}{2r}$.<br>At infinity, at rest, the total energy is 0.<br>Energy needed $= 0-\\left(-\\dfrac{GMm}{2r}\\right) = \\dfrac{GMm}{2r}$.<br>The option $\\dfrac{GMm}{r}$ is wrong because it leaves out the kinetic energy the satellite already has.",
       "trick": "Binding energy = $+GMm/2r$, the magnitude of the (negative) total orbital energy."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$v_e=\\sqrt{2gR}$, so $v_{e,\\text{moon}}/v_{e,\\text{earth}} = \\sqrt{(1/6)(1/4)} = \\sqrt{1/24}\\approx0.204$; $0.204\\times11.2\\approx2.3$ km/s.",
+      "explanation": "Escape velocity: $v_e = \\sqrt{2gR}$, where $g$ is the surface gravity and $R$ is the radius. (This is $\\sqrt{2GM/R}$ with $GM = gR^2$.)<br>For the Moon, $g_m = \\dfrac{g}{6}$ and $R_m = \\dfrac{R}{4}$.<br>$\\dfrac{v_{\\text{moon}}}{v_{\\text{earth}}} = \\sqrt{\\dfrac16\\times\\dfrac14} = \\sqrt{\\dfrac{1}{24}} \\approx 0.204$<br>$v_{\\text{moon}} = 0.204\\times11.2 \\approx 2.3$ km/s.",
       "trick": "$v_e=\\sqrt{2gR}$: combine the given ratios of $g$ and $R$ under one square root."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$g=\\dfrac{4}{3}\\pi G\\rho R$, so for equal $g$, $\\rho R$ is constant; with $R_B=2R_A$, $\\rho_B=\\rho_A/2$, giving $\\rho_A:\\rho_B=2:1$.",
+      "explanation": "Surface gravity: $g = \\dfrac{GM}{R^2}$, where $M$ is the planet's mass and $R$ is its radius.<br>Mass = density × volume, so $M = \\rho\\times\\dfrac43\\pi R^3$.<br>Putting this in: $g = \\dfrac43\\pi G\\rho R$.<br>Both planets have the same $g$, so $\\rho_AR_A = \\rho_BR_B$.<br>Here $R_B = 2R_A$, so $\\dfrac{\\rho_A}{\\rho_B} = \\dfrac{R_B}{R_A} = \\dfrac{2R_A}{R_A} = 2$.<br>So $\\rho_A:\\rho_B = 2:1$.",
       "trick": "$g=\\frac43\\pi G\\rho R$: equal $g$ means $\\rho\\propto1/R$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Each mass is $d/2$ from the midpoint: $V=-\\dfrac{Gm}{d/2}-\\dfrac{G(4m)}{d/2} = -\\dfrac{2Gm}{d}-\\dfrac{8Gm}{d} = -\\dfrac{10Gm}{d}$.",
+      "explanation": "Gravitational potential at distance $r$ from a point mass $M$: $V = -\\dfrac{GM}{r}$. It is a scalar (it has no direction), so the potentials of two masses are added.<br>The midpoint is at distance $\\dfrac d2$ from each mass.<br>Due to $m$: $V_1 = -\\dfrac{Gm}{d/2} = -\\dfrac{2Gm}{d}$<br>Due to $4m$: $V_2 = -\\dfrac{G(4m)}{d/2} = -\\dfrac{8Gm}{d}$<br>Total: $V = V_1+V_2 = -\\dfrac{2Gm}{d}-\\dfrac{8Gm}{d} = -\\dfrac{10Gm}{d}$.",
       "trick": "Potential is scalar: just add $-Gm_1/r_1-Gm_2/r_2$ at the point."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Setting $\\dfrac{Gm}{x^2}=\\dfrac{G(4m)}{(d-x)^2}$ gives $d-x=2x$, so $x=d/3$.",
+      "explanation": "Gravitational field at distance $r$ from a point mass $M$: $E = \\dfrac{GM}{r^2}$, directed towards the mass.<br>Between the masses the two fields are in opposite directions. The resultant is zero where they are equal in size.<br>Let the point be at distance $x$ from $m$. Then it is at $(d-x)$ from $4m$.<br>$\\dfrac{Gm}{x^2} = \\dfrac{G(4m)}{(d-x)^2}$<br>Cancel $Gm$ and cross multiply: $(d-x)^2 = 4x^2$.<br>Take the square root: $d-x = 2x$, so $3x = d$.<br>$x = \\dfrac d3$ from $m$. The point is nearer to the smaller mass.",
       "trick": "Null point: set $Gm/x^2=G(4m)/(d-x)^2$, solve the ratio (never at the midpoint for unequal masses)."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$K=\\dfrac{GMm}{2r}$ and $U=-\\dfrac{GMm}{r}=-2K$.",
+      "explanation": "Orbital speed is $v_o = \\sqrt{\\dfrac{GM}{r}}$, where $M$ is the planet's mass and $r$ is the orbital radius.<br>Kinetic energy: $K = \\dfrac12mv_o^2 = \\dfrac{GMm}{2r}$, where $m$ is the satellite's mass.<br>So $\\dfrac{GMm}{r} = 2K$.<br>Potential energy: $U = -\\dfrac{GMm}{r}$.<br>Therefore $U = -2K$.",
       "trick": "Orbiting satellite always has $U=-2K$, a fixed relation worth memorising."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Currently part of the true gravitational force at the equator supplies the centripetal force for rotation, reducing apparent weight; if rotation stops, this requirement vanishes and the full gravitational force is felt as weight, so apparent weight increases.",
+      "explanation": "A body at the equator moves in a circle because the Earth turns. This needs a centripetal force (a force towards the centre) of $m\\omega^2R$, where $m$ is the body's mass, $\\omega$ is the Earth's angular speed and $R$ is its radius.<br>Part of gravity provides this force, so the apparent weight is $W' = mg - m\\omega^2R$.<br>If the Earth stops rotating, $\\omega = 0$.<br>Then $W' = mg - 0 = mg$, which is more than before.<br>So the apparent weight increases.",
       "trick": "Stopping rotation removes the centripetal 'discount' on weight at the equator → weight increases."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$K=\\dfrac{GMm}{2r}\\propto\\dfrac1r$, so $K_A:K_B = \\dfrac{1/r}{1/4r} = 4:1$.",
+      "explanation": "Kinetic energy of a satellite in a circular orbit: $K = \\dfrac12mv_o^2 = \\dfrac{GMm}{2r}$, since $v_o^2 = \\dfrac{GM}{r}$. Here $M$ is the planet's mass, $m$ is the satellite's mass and $r$ is the orbital radius.<br>$M$ and $m$ are the same for both, so $K \\propto \\dfrac1r$.<br>For A: $K_A = \\dfrac{GMm}{2r}$<br>For B: $K_B = \\dfrac{GMm}{2(4r)} = \\dfrac{GMm}{8r}$<br>$\\dfrac{K_A}{K_B} = \\dfrac{8r}{2r} = 4$, so the ratio is 4:1.",
       "trick": "$K=GMm/2r\\propto1/r$: inverse ratio of orbital radii gives KE ratio."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$E_1=-\\dfrac{GMm}{2r}$, $E_2=-\\dfrac{GMm}{4r}$; energy needed $=E_2-E_1=\\dfrac{GMm}{4r}$.",
+      "explanation": "Total energy of a satellite in a circular orbit: $E = -\\dfrac{GMm}{2r}$, where $r$ is the orbital radius.<br>In the first orbit (radius $r$): $E_1 = -\\dfrac{GMm}{2r}$<br>In the second orbit (radius $2r$): $E_2 = -\\dfrac{GMm}{2(2r)} = -\\dfrac{GMm}{4r}$<br>Energy needed = final energy minus initial energy:<br>$E_2-E_1 = -\\dfrac{GMm}{4r}+\\dfrac{GMm}{2r}$<br>$= \\dfrac{-GMm+2GMm}{4r} = \\dfrac{GMm}{4r}$.",
       "trick": "Energy to raise orbit = $E_2-E_1$ using $E=-GMm/2r$ at each radius."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Kepler's second law follows from conservation of angular momentum; as $r$ decreases near the Sun, $v$ must increase to keep angular momentum (and areal velocity) constant, making the planet fastest at perihelion.",
+      "explanation": "Angular momentum of a planet: $L = mvr$ at the nearest and farthest points, where $m$ is its mass, $v$ its speed and $r$ its distance from the Sun.<br>The Sun's pull acts along the line joining the planet and the Sun, so it has no turning effect (torque). So $L$ stays constant, and R is true.<br>Since $m$ is fixed, $vr$ is the same at both points. When $r$ is smallest (perihelion), $v$ is largest. When $r$ is largest (aphelion), $v$ is smallest. So A is true.<br>We used R to prove A, so R is a correct explanation of A.",
       "trick": "Kepler's second law is literally angular momentum conservation: both A and R true and linked."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Unlike electrostatic force, which can be modified by a dielectric medium, gravitational force is unaffected by the intervening medium. Statement D is false.",
+      "explanation": "Look for the false statement.<br>Newton's law is $F = \\dfrac{Gm_1m_2}{r^2}$. It has only the masses, the distance and $G$. Nothing in it depends on the medium. So the statement that the force depends on the medium is INCORRECT, and it is the answer.<br>The other three are true:<br>Free fall: $g = \\dfrac{GM}{R^2}$ does not contain the mass of the falling body.<br>Escape velocity: $v_e = \\sqrt{\\dfrac{2GM}{R}}$ does not contain the angle of projection.<br>$G$ is a universal constant, so it is the same in air, water and vacuum.",
       "trick": "Spot the false one: gravity, unlike electrostatics, never depends on the medium."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$v_o=\\sqrt{GM/r}$ depends on the planet's mass $M$ and orbital radius $r$; the satellite's own mass cancels out.",
+      "explanation": "For a satellite in a circular orbit, gravity provides the centripetal force (the force towards the centre): $\\dfrac{GMm}{r^2} = \\dfrac{mv_o^2}{r}$.<br>Here $M$ is the planet's mass, $m$ is the satellite's mass and $r$ is the orbital radius.<br>The mass $m$ is on both sides, so it cancels.<br>$v_o^2 = \\dfrac{GM}{r}$, so $v_o = \\sqrt{\\dfrac{GM}{r}}$.<br>So the speed depends on the planet's mass and the orbital radius, but not on the satellite's mass.",
       "trick": "$v_o=\\sqrt{GM/r}$. Satellite's own mass always cancels out."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$v_e=\\sqrt{2GM/R}\\propto\\sqrt M$; quadrupling $M$ multiplies $v_e$ by $\\sqrt4=2$.",
+      "explanation": "Escape velocity: $v_e = \\sqrt{\\dfrac{2GM}{R}}$, where $M$ is the Earth's mass and $R$ is its radius.<br>$R$ is the same, and the new mass is $4M$.<br>New escape velocity $v_e' = \\sqrt{\\dfrac{2G(4M)}{R}} = \\sqrt4\\times\\sqrt{\\dfrac{2GM}{R}}$<br>$v_e' = 2v_e$.<br>So it becomes 2 times. It is not 4 times, because $M$ is inside a square root.",
       "trick": "$v_e\\propto\\sqrt M$: quadrupling $M$ doubles $v_e$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$v_e\\propto1/\\sqrt R$ for the same $M$; halving $R$ multiplies $v_e$ by $\\sqrt2$: $11.2\\times\\sqrt2\\approx15.8$ km/s.",
+      "explanation": "Escape velocity: $v_e = \\sqrt{\\dfrac{2GM}{R}}$, where $M$ is the planet's mass and $R$ is its radius.<br>The mass is the same as the Earth's, and the radius is $\\dfrac R2$.<br>$v_e' = \\sqrt{\\dfrac{2GM}{R/2}} = \\sqrt2\\times\\sqrt{\\dfrac{2GM}{R}} = \\sqrt2\\,v_e$<br>$v_e' = 1.414\\times11.2 \\approx 15.8$ km/s.",
       "trick": "$v_e\\propto1/\\sqrt R$ for fixed $M$: halving $R$ scales $v_e$ by $\\sqrt2$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Inside, $g\\propto r$ because enclosed mass $\\propto r^3$ so $g=GM_{enc}/r^2 \\propto r$; outside, all mass $M$ acts from the centre giving the standard $1/r^2$ decrease.",
+      "explanation": "At distance $r$ from the centre, $g = \\dfrac{GM'}{r^2}$, where $M'$ is only the mass inside a sphere of radius $r$. The shell outside that sphere gives no net pull.<br>Inside the Earth (uniform density $\\rho$): $M' = \\rho\\times\\dfrac43\\pi r^3$.<br>So $g = \\dfrac{G}{r^2}\\times\\dfrac43\\pi\\rho r^3 = \\dfrac43\\pi G\\rho r$. This means $g \\propto r$, a straight line from zero.<br>Outside the Earth: the whole mass $M$ acts as if it were at the centre, so $g = \\dfrac{GM}{r^2}$. This means $g \\propto \\dfrac{1}{r^2}$, a falling curve.<br>The two parts meet at the surface $r = R$, where $g$ is maximum.",
       "trick": "Inside Earth $g\\propto r$ (enclosed mass grows as $r^3$); outside $g\\propto1/r^2$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "By convention, $U=-GMm/r \\to 0$ as $r\\to\\infty$, which is chosen as the reference (zero) level of gravitational potential energy.",
+      "explanation": "Gravitational potential energy of two masses: $U = -\\dfrac{GMm}{r}$, where $M$ and $m$ are the masses and $r$ is the distance between them.<br>When $r$ is very large, $\\dfrac{GMm}{r}$ is very small.<br>At infinite separation, $U = 0$. The masses no longer attract each other, so this is a natural place to take as zero.<br>The option \"zero\" separation is wrong. As $r$ gets close to 0, $U$ becomes very large and negative, not zero.",
       "trick": "PE reference (zero) is conventionally set at infinite separation."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By Newton's third law, the force each mass exerts on the other is equal in magnitude ($Gm_1m_2/r^2$ for both) and opposite in direction, even though the masses differ.",
+      "explanation": "Newton's third law: when body 1 pulls body 2, body 2 pulls body 1 with an equal force in the opposite direction.<br>In gravitation, both forces have the same size, $F = \\dfrac{Gm_1m_2}{r^2}$, because the product $m_1m_2$ is the same for both bodies.<br>The two forces act on two different bodies, so they do not cancel each other.<br>A common mistake is to think the heavier body pulls harder. The forces are equal, but the lighter body gets a larger acceleration, because $a = \\dfrac Fm$.",
       "trick": "Gravity obeys Newton's third law: equal, opposite mutual forces regardless of mass difference."
     }
   ]

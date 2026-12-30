@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By definition, the set of all points satisfying every constraint simultaneously is called the feasible region.",
+      "explanation": "Each constraint, such as $x+y\\le4$, allows only the points on one side of a line.<br>A point is allowed in the problem only if it satisfies all the constraints together, so it must lie in the part common to all of them.<br>\"Feasible\" means possible or allowed. So this common part is called the feasible region.<br>It need not be bounded, because it can also extend to infinity. The optimal point is only a part of this region, not the whole region.",
       "trick": "Common region of all constraints $=$ the feasible region, by definition."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The Corner Point Theorem states that for a bounded feasible region, the optimal values of a linear objective function occur at corner points (vertices).",
+      "explanation": "The objective function is $Z=ax+by$, the quantity we want to make largest or smallest.<br>A corner point is a vertex of the feasible region, where two boundary lines meet.<br>Corner Point Theorem: if the feasible region is bounded (closed on all sides), $Z$ has both a maximum and a minimum, and each occurs at a corner point.<br>Reason: the lines $Z=$ constant are all parallel. As such a line slides across the region, the last point it touches is a corner (or a whole edge, which includes two corners).<br>An interior point can always be improved by moving in the direction in which $Z$ increases, so it cannot give the maximum.",
       "trick": "Bounded region $\\Rightarrow$ optimum always sits at a corner, never inside."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Any point lying in the feasible region is, by definition, a feasible solution.",
+      "explanation": "\"Feasible\" means allowed. A point $(x,y)$ that satisfies every constraint, including $x\\ge0$ and $y\\ge0$, is an allowed point.<br>So it is called a feasible solution. It can be any point inside or on the boundary of the feasible region.<br>\"Optimal solution\" is tempting, but that is only the feasible solution which gives the best (maximum or minimum) value of $Z$. The question does not ask for the best value.",
       "trick": "Any point satisfying every constraint is feasible, corner or not."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Corner points are $(0,0), (4,0), (0,4)$ with $Z = 0, 12, 16$ respectively; the maximum is $16$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point. So find the corners and put each one in $Z$.<br>The line $x+y=4$ meets the x-axis ($y=0$) at $(4,0)$ and the y-axis ($x=0$) at $(0,4)$. The axes meet at $(0,0)$.<br>At $(0,0)$: $Z=3(0)+4(0)=0$<br>At $(4,0)$: $Z=3(4)+4(0)=12$<br>At $(0,4)$: $Z=3(0)+4(4)=16$<br>The largest value is $16$.",
       "trick": "Evaluate $Z$ at every corner point; the largest is the maximum."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$Z(0,4) = 16$ is the largest of the three corner values $0, 12, 16$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>The line $x+y=4$ meets the axes at $(4,0)$ and $(0,4)$. The third corner is $(0,0)$.<br>At $(0,0)$: $Z=3(0)+4(0)=0$<br>At $(4,0)$: $Z=3(4)+4(0)=12$<br>At $(0,4)$: $Z=3(0)+4(4)=16$<br>The largest value is $16$, so the maximum occurs at $(0,4)$.<br>The point $(2,2)$ is not a corner. It gives only $Z=6+8=14$.",
       "trick": "Compare $Z$ at all corners; pick the one giving the biggest value."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The feasible corner points are $(0,5), (0,6), (4,3)$ with $Z = 2500, 3000, 2300$; the minimum is $2300$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the minimum of $Z$ occurs at a corner point.<br>On the y-axis ($x=0$): $x+2y=10$ gives $(0,5)$ and $3x+4y=24$ gives $(0,6)$.<br>Where the two lines meet: double the first to get $2x+4y=20$. Subtract it from $3x+4y=24$ to get $x=4$. Then $4+2y=10$ gives $y=3$. The corner is $(4,3)$.<br>At $(0,5)$: $Z=200(0)+500(5)=2500$<br>At $(0,6)$: $Z=200(0)+500(6)=3000$<br>At $(4,3)$: $Z=200(4)+500(3)=800+1500=2300$<br>The smallest value is $2300$.",
       "trick": "List all corner points, compute $Z$ at each, pick the smallest."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$(4,3)$ is the intersection of $x+2y=10$ and $3x+4y=24$, and gives $Z=200(4)+500(3)=2300$, the smallest of the corner values.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the minimum of $Z$ occurs at a corner point.<br>On the y-axis ($x=0$), the two lines give the corners $(0,5)$ and $(0,6)$.<br>Where the lines meet: double $x+2y=10$ to get $2x+4y=20$. Subtract it from $3x+4y=24$ to get $x=4$, and then $y=3$.<br>At $(0,5)$: $Z=500(5)=2500$<br>At $(0,6)$: $Z=500(6)=3000$<br>At $(4,3)$: $Z=200(4)+500(3)=2300$, the smallest. So the minimum occurs at $(4,3)$.<br>The point $(8,0)$ gives a smaller $Z=1600$, but it is not allowed because $x+2y=8$ is less than $10$.",
       "trick": "Intersection of two boundary lines often gives the optimal corner. Solve simultaneously."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For an unbounded feasible region, an optimal value (max or min) exists only if the corresponding half-plane test confirms it; otherwise it may not exist, so the statement is true in general.",
+      "explanation": "An unbounded region is one that extends to infinity in some direction.<br>On such a region, $Z$ may keep increasing or keep decreasing without end, and then there is no maximum or no minimum.<br>No maximum: for $x\\ge0,\\ y\\ge0$, $Z=x+y$ can be made as large as we like.<br>No minimum: on the same region, $Z=-x-y$ can be made as small as we like.<br>So either one may fail to exist, and the statement is true. It is not limited to only the maximum or only the minimum.",
       "trick": "Unbounded region: always check the half-plane test before claiming a max/min exists."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since $Z=x+y$ is parallel to the constraint line $x+y=10$, every point on the edge from $(6,4)$ to $(4,6)$ gives the same maximum value, so there are infinitely many optimal solutions.",
+      "explanation": "Rule: if two corner points give the same maximum value of $Z$, every point on the line segment joining them also gives that maximum.<br>The line $x+y=10$ meets $x=6$ at $(6,4)$ and meets $y=6$ at $(4,6)$.<br>The corners are $(0,0),(6,0),(6,4),(4,6),(0,6)$.<br>$Z=x+y$ at these corners is $0,\\ 6,\\ 10,\\ 10,\\ 6$.<br>The maximum $10$ occurs at both $(6,4)$ and $(4,6)$, so it occurs at every point of the edge between them.<br>A segment has infinitely many points, so there are infinitely many optimal solutions.<br>Quick way: $Z=x+y$ is parallel to the boundary line $x+y=10$, which is a sign of this case.",
       "trick": "If $Z$'s line is parallel to a boundary edge, every point on it is optimal."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At any point on the boundary edge $x+y=10$ within the feasible region, $Z=x+y=10$, which is the maximum.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>The line $x+y=10$ meets $x=6$ at $(6,4)$ and meets $y=6$ at $(4,6)$. The other corners are $(0,0),(6,0),(0,6)$.<br>At $(0,0)$: $Z=0$<br>At $(6,0)$ and $(0,6)$: $Z=6$<br>At $(6,4)$ and $(4,6)$: $Z=10$<br>The maximum value is $10$.<br>The value $12$ would need $x=6,\\ y=6$, but that breaks $x+y\\le10$.<br>Quick way: $Z$ is the same as $x+y$, and the constraint says $x+y\\le10$.",
       "trick": "On a parallel-edge optimum, just evaluate $Z$ at any point on that edge."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since it is the intersection of half-planes, the feasible region of an LPP is always convex.",
+      "explanation": "A region is convex if the line segment joining any two of its points lies fully inside the region.<br>Each linear constraint, such as $ax+by\\le c$, gives a half-plane (one side of a straight line). Every half-plane is convex.<br>The feasible region is the common part of these half-planes, and the common part of convex regions is also convex.<br>So the feasible region is always convex. It cannot be a circle, because all its boundaries are straight lines.",
       "trick": "Feasible region (intersection of half-planes) is always convex, never concave."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Corner points are $(0,0), (2,0), \\left(\\dfrac{20}{19},\\dfrac{45}{19}\\right), (0,3)$ giving $Z = 0, 10, \\dfrac{235}{19}\\approx12.4, 9$; the maximum is $\\dfrac{235}{19}$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(2,0)$ from $5x+2y=10$, and $(0,3)$ from $3x+5y=15$.<br>Where the lines meet: $3x+5y=15$ times 2 is $6x+10y=30$, and $5x+2y=10$ times 5 is $25x+10y=50$.<br>Subtract: $19x=20$, so $x=\\dfrac{20}{19}$. Then $5y=15-\\dfrac{60}{19}=\\dfrac{225}{19}$, so $y=\\dfrac{45}{19}$.<br>At $(0,0)$: $Z=0$. At $(2,0)$: $Z=10$. At $(0,3)$: $Z=9$.<br>At $\\left(\\dfrac{20}{19},\\dfrac{45}{19}\\right)$: $Z=\\dfrac{100}{19}+\\dfrac{135}{19}=\\dfrac{235}{19}\\approx12.4$<br>The largest value is $\\dfrac{235}{19}$.",
       "trick": "Solve two boundary equations together for a fractional corner; still just compare $Z$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Solving $3x+5y=15$ and $5x+2y=10$ simultaneously gives $x=20/19, y=45/19$, which yields the highest $Z$ value among all corners.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(2,0)$ and $(0,3)$.<br>Where the lines meet: $3x+5y=15$ times 2 is $6x+10y=30$, and $5x+2y=10$ times 5 is $25x+10y=50$.<br>Subtract: $19x=20$, so $x=20/19$. Putting this in $3x+5y=15$ gives $y=45/19$.<br>At $(0,0)$: $Z=0$. At $(2,0)$: $Z=10$. At $(0,3)$: $Z=9$.<br>At $(20/19,45/19)$: $Z=5(20/19)+3(45/19)=235/19\\approx12.4$, the largest.<br>So the maximum occurs at $(20/19,45/19)$.",
       "trick": "Intersection of two lines: solve simultaneously, even if the answer is a fraction."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "By definition, this is called the objective function, usually written $Z = ax+by$.",
+      "explanation": "In an LPP, the \"objective\" is the goal, such as the most profit or the least cost.<br>The linear function that measures this goal, $Z=ax+by$ ($a,b$ are constants), is called the objective function. We maximise or minimise it.<br>Do not confuse it with a constraint. A constraint is a condition that $x$ and $y$ must satisfy, such as $x+y\\le4$.<br>The variables $x$ and $y$ are called decision variables.",
       "trick": "The function being optimised ($Z=ax+by$) is called the objective function."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "These conditions, required because decision variables usually represent quantities, are called non-negative restrictions.",
+      "explanation": "$x\\ge0$ and $y\\ge0$ mean that $x$ and $y$ can be zero or positive, but not negative.<br>They are needed because $x$ and $y$ usually stand for quantities, such as the number of chairs made, which cannot be negative.<br>So they are called non-negative restrictions.<br>They are not called redundant constraints. A redundant constraint is one that can be removed without changing the feasible region.",
       "trick": "$x\\ge0,y\\ge0$ are called non-negative restrictions, distinct from the other constraints."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Along $x+y=8$ in the first quadrant, $3x+5y$ ranges from $24$ (at $(8,0)$) upward, always exceeding $15$; hence no point satisfies both constraints, so there is no feasible region.",
+      "explanation": "A feasible solution must satisfy all the constraints together. If no such point exists, the LPP has no feasible solution.<br>Take the first constraint: $x+y\\ge8$.<br>Multiply by 3: $3x+3y\\ge24$.<br>Since $y\\ge0$, adding $2y$ cannot reduce the left side, so $3x+5y\\ge24$.<br>But the second constraint needs $3x+5y\\le15$.<br>A number cannot be at least $24$ and at most $15$ together, so no point works. There is no feasible solution.",
       "trick": "If two constraints can't be satisfied together anywhere, there's no feasible solution."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Total carpentry time used is $2x+y$, capped at 60 h; total finishing time used is $x+2y$, capped at 48 h.",
+      "explanation": "Rule: for each resource, total amount used $\\le$ amount available.<br>Carpentry: $x$ chairs at 2 h each use $2x$ h, and $y$ tables at 1 h each use $y$ h. Only 60 h are available, so $2x+y\\le60$.<br>Finishing: $x$ chairs at 1 h each use $x$ h, and $y$ tables at 2 h each use $2y$ h. Only 48 h are available, so $x+2y\\le48$.<br>So the constraints are $2x+y\\le60,\\ x+2y\\le48$.<br>The option with $\\ge$ is wrong because the firm cannot use more hours than it has.",
       "trick": "Match each resource's total usage (coeff$\\times x$+coeff$\\times y$) to its available limit."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Corner points are $(0,0), (30,0), (20,30), (0,50)$ with $Z = 0, 120, 110, 50$; the maximum is $120$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>On the x-axis ($y=0$): $x\\le50$ and $3x\\le90$, so $x\\le30$. The corner is $(30,0)$.<br>On the y-axis ($x=0$): $y\\le50$ and $y\\le90$, so $y\\le50$. The corner is $(0,50)$.<br>Where the lines meet: $(3x+y)-(x+y)=90-50$ gives $2x=40$, so $x=20$ and $y=30$.<br>At $(0,0)$: $Z=0$<br>At $(30,0)$: $Z=4(30)+0=120$<br>At $(20,30)$: $Z=4(20)+30=110$<br>At $(0,50)$: $Z=0+50=50$<br>The largest value is $120$.",
       "trick": "Always list every corner, including axis intercepts, before comparing $Z$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Standard LPPs allow continuous (real-valued) decision variables; requiring integer values defines the separate topic of integer programming.",
+      "explanation": "A linear programming problem needs three things: a linear objective function $Z=ax+by$, linear constraints (inequalities or equations), and non-negative variables ($x\\ge0,\\ y\\ge0$).<br>Whole number values are not in this list. The variables can take any non-negative real values, including fractions such as $x=\\dfrac{10}{3}$.<br>So \"the decision variables must be integers\" is NOT a requirement.<br>Problems that do need whole number values are a separate type, called integer programming.",
       "trick": "Standard LPP variables are continuous. Integers belong to integer programming instead."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By definition, the feasible solution that gives the best (maximum or minimum) value of $Z$ is called the optimal solution.",
+      "explanation": "A feasible solution is any point that satisfies all the constraints. There can be many of them.<br>\"Optimal\" means best. The feasible solution that gives the maximum or minimum value of $Z$, whichever is asked, is called the optimal solution.<br>\"Corner solution\" is tempting because the best value is found at a corner. But not every corner gives the best value, so the correct name is optimal solution.",
       "trick": "The best feasible solution (max or min of $Z$) is the optimal solution."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A 2-D graph can represent at most two decision variables, so the graphical method is limited to LPPs with two decision variables.",
+      "explanation": "In the graphical method we draw the constraints on graph paper and mark the feasible region.<br>Graph paper has two axes, the x-axis and the y-axis. Each axis can show one variable.<br>So we can show at most two decision variables, $x$ and $y$.<br>Three variables would need a third axis, which cannot be drawn directly on a flat graph. So the answer is two.",
       "trick": "Graphical method only works up to 2 decision variables (a 2D plot limit)."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Corner points are $(0,0),(6,0),(0,6)$ with $Z=0,6,12$; the maximum is $12$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>The line $x+y=6$ meets the axes at $(6,0)$ and $(0,6)$. The third corner is $(0,0)$.<br>At $(0,0)$: $Z=0+2(0)=0$<br>At $(6,0)$: $Z=6+2(0)=6$<br>At $(0,6)$: $Z=0+2(6)=12$<br>The largest value is $12$.",
       "trick": "List corners, evaluate $Z$ at each, pick the largest."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$Z(0,6)=12$ is the largest among the corner values $0,6,12$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>The line $x+y=6$ meets the axes at $(6,0)$ and $(0,6)$. The third corner is $(0,0)$.<br>At $(0,0)$: $Z=0+2(0)=0$<br>At $(6,0)$: $Z=6+2(0)=6$<br>At $(0,6)$: $Z=0+2(6)=12$<br>The largest value is $12$, so the maximum occurs at $(0,6)$.<br>The point $(3,3)$ is on the line but is not a corner. It gives only $Z=3+6=9$.",
       "trick": "Compare $Z$ values at each vertex; the biggest one wins."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The relevant corner points are $(6,0)$ and $(0,6)$ with $Z=12,18$; since $Z$ only increases moving away from $(6,0)$, the minimum is $12$.",
+      "explanation": "First find $Z$ at the corner points. The line $x+y=6$ meets the axes at $(6,0)$ and $(0,6)$.<br>At $(6,0)$: $Z=2(6)+3(0)=12$<br>At $(0,6)$: $Z=2(0)+3(6)=18$<br>The smallest corner value is $12$. The region $x+y\\ge6$ is unbounded, so check that $Z$ cannot go below $12$.<br>$Z=2x+3y=2(x+y)+y$<br>Here $x+y\\ge6$ and $y\\ge0$, so $Z\\ge2(6)+0=12$.<br>So the minimum value is $12$.<br>The value $0$ would need the point $(0,0)$, but it is not allowed because $0+0$ is less than $6$.",
       "trick": "For minimise with $\\ge$ constraints, check the boundary vertices nearest the origin."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The region is a triangle with vertices $(0,0),(5,0),(0,5)$, giving 3 corner points.",
+      "explanation": "A corner point is a vertex of the feasible region, where two boundary lines meet.<br>The boundary lines are $x=0$, $y=0$ and $x+y=5$.<br>$x=0$ and $y=0$ meet at $(0,0)$.<br>$y=0$ and $x+y=5$ meet at $(5,0)$.<br>$x=0$ and $x+y=5$ meet at $(0,5)$.<br>All three points satisfy every constraint, so the region is a triangle with 3 corner points.",
       "trick": "Count the vertices of the bounded polygon formed by the constraint lines."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Corner points are $(0,0),(6,0),\\left(\\dfrac{10}{3},\\dfrac{16}{3}\\right),(0,7)$ with $Z=0,300,380,280$; the maximum is $380$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(6,0)$ from $2x+y=12$, and $(0,7)$ from $x+2y=14$.<br>Where the lines meet: from the first line, $y=12-2x$. Put this in the second: $x+2(12-2x)=14$.<br>So $24-3x=14$, which gives $x=\\dfrac{10}{3}$ and $y=12-\\dfrac{20}{3}=\\dfrac{16}{3}$.<br>At $(0,0)$: $Z=0$. At $(6,0)$: $Z=50(6)=300$. At $(0,7)$: $Z=40(7)=280$.<br>At $\\left(\\dfrac{10}{3},\\dfrac{16}{3}\\right)$: $Z=\\dfrac{500}{3}+\\dfrac{640}{3}=\\dfrac{1140}{3}=380$<br>The largest value is $380$.",
       "trick": "Solve two intersecting boundary lines for the interior corner, then compare all $Z$ values."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Solving $2x+y=12$ and $x+2y=14$ together gives $x=10/3,y=16/3$, which yields the highest $Z$ value among the corners.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(6,0)$ and $(0,7)$.<br>Where the lines meet: from $2x+y=12$, $y=12-2x$. Put this in $x+2y=14$: $x+24-4x=14$.<br>So $3x=10$, which gives $x=10/3$ and $y=12-20/3=16/3$.<br>At $(0,0)$: $Z=0$. At $(6,0)$: $Z=50(6)=300$. At $(0,7)$: $Z=40(7)=280$.<br>At $(10/3,16/3)$: $Z=500/3+640/3=1140/3=380$, the largest.<br>So the maximum occurs at $(10/3,16/3)$.",
       "trick": "The corner from solving two binding constraints together usually optimises $\\le$ problems."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The corner points are $(0,6),(4,3),(10,0)$ with $Z=1800,1700,2000$; the minimum is $1700$ at $(4,3)$.",
+      "explanation": "First find $Z$ at the corner points of the feasible region.<br>On the y-axis ($x=0$): we need $y\\ge5$ and $y\\ge6$, so the corner is $(0,6)$.<br>On the x-axis ($y=0$): we need $x\\ge10$ and $x\\ge8$, so the corner is $(10,0)$.<br>Where the lines meet: double $x+2y=10$ to get $2x+4y=20$. Subtract it from $3x+4y=24$ to get $x=4$, and then $y=3$.<br>At $(0,6)$: $Z=300(6)=1800$. At $(10,0)$: $Z=200(10)=2000$.<br>At $(4,3)$: $Z=200(4)+300(3)=800+900=1700$, the smallest.<br>The region is unbounded, so check: $Z=50(x+2y)+50(3x+4y)\\ge50(10)+50(24)=1700$.<br>$Z$ cannot go below this, so the minimum is $1700$.",
       "trick": "For $\\ge$ constraints, the region opens outward. Check corners near the origin for the min."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "This is exactly the test used to confirm that a maximum exists on an unbounded region: it exists and equals $M$, attained at the corresponding corner point.",
+      "explanation": "On an unbounded region (one that extends to infinity), the largest corner value $M$ may not be the true maximum, so we must test it.<br>Test: draw the open half-plane $ax+by\\gt M$. It contains all the points where $Z$ is greater than $M$.<br>If this half-plane has no point in common with the feasible region, no allowed point gives $Z$ greater than $M$.<br>So $M$ is the maximum value, and it is attained at that corner point.<br>If there were a common point, $Z$ could be greater than $M$, and then there would be no maximum.",
       "trick": "Half-plane test: if $ax+by>M$ misses the region entirely, $M$ is the true maximum."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Corner points are $(0,0),(1,0),(0.5,1.5),(0,2)$ with $Z=0,3,9,10$; the maximum is $10$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>On the x-axis ($y=0$): $x\\le2$ and $3x\\le3$, so the corner is $(1,0)$.<br>On the y-axis ($x=0$): $y\\le2$ and $y\\le3$, so the corner is $(0,2)$.<br>Where the lines meet: $(3x+y)-(x+y)=3-2$ gives $2x=1$, so $x=0.5$ and $y=1.5$.<br>At $(0,0)$: $Z=0$. At $(1,0)$: $Z=3(1)=3$.<br>At $(0.5,1.5)$: $Z=3(0.5)+5(1.5)=1.5+7.5=9$<br>At $(0,2)$: $Z=3(0)+5(2)=10$<br>The largest value is $10$.",
       "trick": "Evaluate $Z$ at every corner, including fractional or decimal intersection points."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$Z(0,2)=10$ is the largest of the corner values $0,3,9,10$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>Corners on the axes: $(0,0)$, $(1,0)$ from $3x+y=3$, and $(0,2)$ from $x+y=2$.<br>Where the lines meet: $(3x+y)-(x+y)=3-2$ gives $2x=1$, so $x=0.5$ and $y=1.5$.<br>At $(0,0)$: $Z=0$. At $(1,0)$: $Z=3(1)=3$.<br>At $(0.5,1.5)$: $Z=3(0.5)+5(1.5)=9$<br>At $(0,2)$: $Z=3(0)+5(2)=10$, the largest.<br>So the maximum occurs at $(0,2)$. The meeting point of the two lines is not always the best corner, so check them all.",
       "trick": "The corner giving the largest $Z$ is the answer. Just compare, no shortcuts."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Corner points are $(0,10),(4,2),(6,0)$ with $Z=20,16,18$; the minimum is $16$.",
+      "explanation": "First find $Z$ at the corner points of the feasible region.<br>On the y-axis ($x=0$): we need $y\\ge6$ and $y\\ge10$, so the corner is $(0,10)$.<br>On the x-axis ($y=0$): we need $x\\ge6$ and $x\\ge5$, so the corner is $(6,0)$.<br>Where the lines meet: $(2x+y)-(x+y)=10-6$ gives $x=4$, and then $y=2$.<br>At $(0,10)$: $Z=2(10)=20$. At $(6,0)$: $Z=3(6)=18$.<br>At $(4,2)$: $Z=3(4)+2(2)=16$, the smallest.<br>The region is unbounded, so check: $Z=3x+2y=(x+y)+(2x+y)\\ge6+10=16$.<br>$Z$ cannot go below this, so the minimum is $16$.",
       "trick": "Two $\\ge$ constraints: solve for their intersection, usually the minimising corner."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$Z(4,2)=16$ is the smallest of the corner values $20,18,16$, and $(4,2)$ is where the two boundary lines cross.",
+      "explanation": "First find $Z$ at the corner points of the feasible region.<br>On the axes, the corners that satisfy both constraints are $(0,10)$ and $(6,0)$.<br>Where the lines meet: $(2x+y)-(x+y)=10-6$ gives $x=4$, and then $y=2$.<br>At $(0,10)$: $Z=2(10)=20$. At $(6,0)$: $Z=3(6)=18$.<br>At $(4,2)$: $Z=3(4)+2(2)=16$, the smallest.<br>The region is unbounded, so check: $Z=(x+y)+(2x+y)\\ge6+10=16$. $Z$ cannot go below $16$.<br>So the minimum occurs at $(4,2)$. The point $(5,1)$ is allowed but gives $Z=15+2=17$.",
       "trick": "Intersection of two boundary lines: solve them simultaneously for the corner."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Such a constraint adds no new restriction and is therefore called redundant.",
+      "explanation": "\"Redundant\" means not needed. A redundant constraint can be removed and the feasible region stays the same.<br>Example: if $x+y\\le4$ is given with $x,y\\ge0$, then $x+y\\le10$ is satisfied automatically. So $x+y\\le10$ is redundant.<br>A binding constraint is different. It holds as an equality at the optimal point, so that point lies on its boundary line.",
       "trick": "A constraint that never binds (region unchanged without it) is called redundant."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Minimise $Z=4x+3y$; corner points are $(0,10),(3,4),(15,0)$ with $Z=30,24,60$. The minimum cost is Rs 24, using 3 units of X and 4 of Y.",
+      "explanation": "Total cost = (price $\\times$ units) added for both foods, so minimise $Z=4x+3y$.<br>On the y-axis ($x=0$): we need $y\\ge10$ and $y\\ge5$, so the corner is $(0,10)$.<br>On the x-axis ($y=0$): we need $x\\ge5$ and $x\\ge15$, so the corner is $(15,0)$.<br>Where the lines meet: from $2x+y=10$, $y=10-2x$. Put this in $x+3y=15$: $x+30-6x=15$, so $x=3$ and $y=4$.<br>At $(0,10)$: $Z=3(10)=30$. At $(15,0)$: $Z=4(15)=60$.<br>At $(3,4)$: $Z=4(3)+3(4)=24$, the smallest.<br>The region is unbounded, so also check $4x+3y\\lt24$. This half-plane has no point in common with the region, so $24$ is the true minimum.<br>The minimum cost is Rs 24.",
       "trick": "Minimise the cost function at feasible corners, exactly like any other min-$Z$ LPP."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Corner points are $(0,0),(5,0),(4,3),(0,5)$ with $Z=0,25,29,15$; the maximum is $29$ at $(4,3)$.",
+      "explanation": "Corner Point Theorem: on a bounded feasible region, the maximum of $Z$ occurs at a corner point.<br>On the x-axis ($y=0$): $x\\le10$ and $3x\\le15$, so the corner is $(5,0)$.<br>On the y-axis ($x=0$): $2y\\le10$ and $y\\le15$, so the corner is $(0,5)$.<br>Where the lines meet: from $3x+y=15$, $y=15-3x$. Put this in $x+2y=10$: $x+30-6x=10$, so $x=4$ and $y=3$.<br>At $(0,0)$: $Z=0$. At $(5,0)$: $Z=5(5)=25$. At $(0,5)$: $Z=3(5)=15$.<br>At $(4,3)$: $Z=5(4)+3(3)=20+9=29$<br>The largest value is $29$.",
       "trick": "Straightforward $\\le$ constraints: plug each corner's coordinates straight into $Z$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Maximise $Z=6x+4y$ subject to $3x+y\\le12$, $x+2y\\le8$; corner points give $Z=0,24,16$ and, at $\\left(\\dfrac{16}{5},\\dfrac{12}{5}\\right)$, $Z=\\dfrac{144}{5}=28.8$, the maximum.",
+      "explanation": "Let the firm make $x$ units of X and $y$ units of Y. Profit is $Z=6x+4y$.<br>Hours used cannot exceed hours available. Machine A: $3x+y\\le12$. Machine B: $x+2y\\le8$. Also $x,y\\ge0$.<br>Corners on the axes: $(0,0)$, $(4,0)$ from machine A, and $(0,4)$ from machine B.<br>Where the lines meet: $y=12-3x$, so $x+2(12-3x)=8$. This gives $5x=16$, so $x=\\dfrac{16}{5}$ and $y=12-\\dfrac{48}{5}=\\dfrac{12}{5}$.<br>At $(0,0)$: $Z=0$. At $(4,0)$: $Z=6(4)=24$. At $(0,4)$: $Z=4(4)=16$.<br>At $\\left(\\dfrac{16}{5},\\dfrac{12}{5}\\right)$: $Z=\\dfrac{96}{5}+\\dfrac{48}{5}=\\dfrac{144}{5}=28.8$<br>The largest value is $\\dfrac{144}{5}$, so the maximum profit is Rs 28.80.",
       "trick": "Convert 'hours available' into $\\le$ constraints, then treat it like any max-$Z$ corner problem."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The feasible region extends without bound along $x-y=1$ as $x,y\\to\\infty$ (e.g. points $(t,t-1)$ for large $t$), so $Z=x+y$ increases without bound and has no maximum.",
+      "explanation": "If the feasible region extends to infinity and $Z$ keeps increasing along it, then $Z$ has no maximum.<br>Test points of the form $(t,\\ t-1)$, which lie on the line $x-y=1$.<br>They satisfy $x-y=1\\le1$. Also $x+y=2t-1\\ge2$ when $t\\ge1.5$. So all these points are allowed for $t\\ge1.5$.<br>On them, $Z=x+y=2t-1$.<br>$t=10$ gives $Z=19$, and $t=100$ gives $Z=199$. There is no limit.<br>So $Z$ is unbounded and has no maximum.<br>At the corner $(1.5,0.5)$, $Z=2$. This is the minimum, not the maximum, because $x+y\\ge2$.",
       "trick": "If the feasible region stretches to infinity in $Z$'s increasing direction, no maximum exists."
     }
   ]

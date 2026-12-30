@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$37 = 4\\times9+1$, so $i^{37} = (i^4)^9\\cdot i = 1\\cdot i = i$.",
+      "explanation": "Powers of $i$ repeat after every 4: $i^1 = i$, $i^2 = -1$, $i^3 = -i$, $i^4 = 1$.<br>So divide the power by 4 and keep only the remainder.<br>$37 = 4\\times9 + 1$, so the remainder is 1.<br>$i^{37} = (i^4)^9\\cdot i^1 = (1)^9\\cdot i$<br>$i^{37} = i$.",
       "trick": "Divide the power by 4; the remainder tells you which of $1,i,-1,-i$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$|z| = \\sqrt{3^2+4^2} = \\sqrt{25} = 5$.",
+      "explanation": "Modulus formula: for $z = a+bi$, $|z| = \\sqrt{a^2+b^2}$. Here $a$ is the real part and $b$ is the imaginary part. $|z|$ is the distance of $z$ from the origin.<br>For $z = 3+4i$: $a = 3$, $b = 4$.<br>$|z| = \\sqrt{3^2+4^2} = \\sqrt{9+16} = \\sqrt{25}$<br>$|z| = 5$.<br>25 is a tempting option, but that is $|z|^2$. Remember to take the square root.",
       "trick": "$|a+ib|=\\sqrt{a^2+b^2}$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$(1+i)(1-i) = 1^2-i^2 = 1-(-1) = 2$.",
+      "explanation": "Use the identity $(a+b)(a-b) = a^2-b^2$ with $a = 1$ and $b = i$.<br>$(1+i)(1-i) = 1^2 - i^2$<br>By definition $i^2 = -1$.<br>$= 1-(-1) = 1+1 = 2$.",
       "trick": "$(a+ib)(a-ib)=a^2+b^2$, a real number, no $i$ left."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$z^{-1} = \\dfrac{\\bar z}{|z|^2} = \\dfrac{2-3i}{4+9} = \\dfrac{2-3i}{13}$.",
+      "explanation": "The multiplicative inverse of $z$ is the number that gives 1 when multiplied by $z$, that is $\\dfrac{1}{z}$.<br>Formula: $z^{-1} = \\dfrac{\\bar z}{|z|^2}$, where $\\bar z$ is the conjugate (sign of the imaginary part changed) and $|z|^2 = a^2+b^2$ for $z = a+bi$.<br>For $z = 2+3i$: $\\bar z = 2-3i$.<br>$|z|^2 = 2^2+3^2 = 4+9 = 13$.<br>$z^{-1} = \\dfrac{2-3i}{13}$.",
       "trick": "$z^{-1} = \\bar z/|z|^2$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$D = b^2-4ac = 25 - 4(2)(3) = 25-24 = 1$.",
+      "explanation": "Discriminant formula: for $ax^2+bx+c=0$, $D = b^2-4ac$. Here $a$ is the coefficient of $x^2$, $b$ is the coefficient of $x$ and $c$ is the constant.<br>In $2x^2-5x+3=0$: $a = 2$, $b = -5$, $c = 3$.<br>$D = (-5)^2 - 4(2)(3)$<br>$D = 25-24 = 1$.",
       "trick": "$D=b^2-4ac$. Plug in carefully, watch signs."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$D = 1-4 = -3 < 0$, so the roots are complex conjugates: $x = \\dfrac{-1\\pm i\\sqrt3}{2}$.",
+      "explanation": "The discriminant $D = b^2-4ac$ of $ax^2+bx+c=0$ tells the type of roots.<br>$D > 0$: real and distinct. $D = 0$: real and equal. $D < 0$: complex conjugates.<br>In $x^2+x+1=0$: $a = 1$, $b = 1$, $c = 1$.<br>$D = 1^2-4(1)(1) = 1-4 = -3$, which is less than 0.<br>By the quadratic formula, $x = \\dfrac{-b\\pm\\sqrt D}{2a} = \\dfrac{-1\\pm\\sqrt{-3}}{2} = \\dfrac{-1\\pm i\\sqrt3}{2}$.<br>The two roots differ only in the sign of the imaginary part, so they are complex conjugates.",
       "trick": "$D<0$ means roots are complex conjugates."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Sum of roots $=-b/a=6$; product $=c/a=8$.",
+      "explanation": "For $ax^2+bx+c=0$ with roots $\\alpha, \\beta$:<br>$\\alpha+\\beta = -\\dfrac{b}{a}$ and $\\alpha\\beta = \\dfrac{c}{a}$.<br>In $x^2-6x+8=0$: $a = 1$, $b = -6$, $c = 8$.<br>$\\alpha+\\beta = -\\dfrac{(-6)}{1} = 6$<br>$\\alpha\\beta = \\dfrac{8}{1} = 8$<br>So the values are 6, 8.<br>Check: the roots are 2 and 4. $2+4 = 6$ and $2\\times4 = 8$.",
       "trick": "Sum $=-b/a$, product $=c/a$. Read straight off the coefficients."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Sum $=-1$, product $=-6$. Equation: $x^2-(\\text{sum})x+\\text{product} = x^2+x-6=0$.",
+      "explanation": "When the roots are known, the equation is $x^2-(\\text{sum of roots})x+(\\text{product of roots}) = 0$.<br>Sum $= 2+(-3) = -1$.<br>Product $= 2\\times(-3) = -6$.<br>Put these in: $x^2-(-1)x+(-6) = 0$<br>$x^2+x-6=0$.<br>Check with $x = 2$: $4+2-6 = 0$, which is correct.",
       "trick": "Build $x^2-(\\text{sum})x+\\text{product}=0$ from the given roots."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By convention $\\sqrt{-16} = \\sqrt{16}\\cdot i = 4i$ (principal square root).",
+      "explanation": "Rule: for a positive number $a$, $\\sqrt{-a} = \\sqrt a\\cdot i$, where $i = \\sqrt{-1}$.<br>$\\sqrt{-16} = \\sqrt{16}\\cdot i = 4i$.<br>Why not $\\pm4i$? The equation $x^2 = -16$ has two solutions, $4i$ and $-4i$. But the symbol $\\sqrt{\\ }$ stands for only one value, called the principal square root, which is $4i$.",
       "trick": "$\\sqrt{-n} = i\\sqrt n$ by convention (principal root)."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Multiply by conjugate: $\\dfrac{1}{1+i}\\cdot\\dfrac{1-i}{1-i} = \\dfrac{1-i}{1+1} = \\dfrac{1-i}{2}$.",
+      "explanation": "To remove $i$ from the denominator, multiply top and bottom by the conjugate of the denominator. The conjugate of $1+i$ is $1-i$.<br>$\\dfrac{1}{1+i} = \\dfrac{1}{1+i}\\cdot\\dfrac{1-i}{1-i}$<br>Denominator, using $(a+b)(a-b) = a^2-b^2$: $(1+i)(1-i) = 1-i^2 = 1-(-1) = 2$.<br>So the value is $\\dfrac{1-i}{2}$.",
       "trick": "Multiply numerator and denominator by the conjugate of the denominator."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Product of roots $=12/1=12 \\Rightarrow$ other root $=12/3=4$. Sum $=3+4=7=-k \\Rightarrow k=-7$.",
+      "explanation": "For $ax^2+bx+c=0$: sum of roots $= -\\dfrac{b}{a}$ and product of roots $= \\dfrac{c}{a}$.<br>In $x^2+kx+12=0$: $a = 1$, $b = k$, $c = 12$.<br>Product: $3\\times(\\text{other root}) = 12$, so the other root $= \\dfrac{12}{3} = 4$.<br>Sum: $3+4 = -k$, so $k = -7$.<br>The other root is 4 and $k = -7$.<br>Check with $x = 3$: $9-21+12 = 0$, which is correct.",
       "trick": "Product of roots $=c/a$ gives the other root; sum gives $k$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$z=-1+i$ lies in quadrant II. Reference angle $\\tan^{-1}(1/1)=\\pi/4$, so argument $= \\pi-\\pi/4 = 3\\pi/4$.",
+      "explanation": "The argument of $z = a+bi$ is the angle that the line from the origin to the point $(a, b)$ makes with the positive real axis.<br>First find the acute angle $\\alpha$ from $\\tan\\alpha = \\left|\\dfrac{b}{a}\\right|$.<br>Here $a = -1$, $b = 1$, so $\\tan\\alpha = 1$ and $\\alpha = \\dfrac{\\pi}{4}$.<br>The point $(-1, 1)$ is in quadrant II (real part negative, imaginary part positive). There the argument is $\\pi-\\alpha$.<br>Argument $= \\pi-\\dfrac{\\pi}{4} = \\dfrac{3\\pi}{4}$.<br>$-\\dfrac{\\pi}{4}$ is tempting because $\\tan^{-1}(-1) = -\\dfrac{\\pi}{4}$, but that angle is in quadrant IV.",
       "trick": "Plot the point's quadrant first, then use $\\pi$ minus the reference angle for QII."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Equal roots require $D=0$: $16-4k=0 \\Rightarrow k=4$.",
+      "explanation": "The roots of $ax^2+bx+c=0$ are equal when the discriminant $D = b^2-4ac$ is 0. Then the $\\pm\\sqrt D$ part of the quadratic formula vanishes and only one value of $x$ is left.<br>In $x^2-4x+k=0$: $a = 1$, $b = -4$, $c = k$.<br>$D = (-4)^2-4(1)(k) = 16-4k$<br>Put $D = 0$: $16-4k = 0$<br>$4k = 16$, so $k = 4$.<br>Check: $x^2-4x+4 = (x-2)^2$, so both roots are 2.",
       "trick": "Equal roots $\\Rightarrow D=0$; solve for the unknown."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Multiply by conjugate: $\\dfrac{(2+3i)^2}{(2-3i)(2+3i)} = \\dfrac{4+12i-9}{4+9} = \\dfrac{-5+12i}{13}$.",
+      "explanation": "To divide complex numbers, multiply top and bottom by the conjugate of the denominator. The conjugate of $2-3i$ is $2+3i$.<br>$\\dfrac{2+3i}{2-3i}\\cdot\\dfrac{2+3i}{2+3i} = \\dfrac{(2+3i)^2}{(2-3i)(2+3i)}$<br>Top: $(2+3i)^2 = 4+12i+9i^2 = 4+12i-9 = -5+12i$, because $i^2 = -1$.<br>Bottom: $(2-3i)(2+3i) = 2^2-(3i)^2 = 4+9 = 13$.<br>Answer: $\\dfrac{-5+12i}{13}$.",
       "trick": "Multiply top and bottom by the conjugate of the denominator, then simplify."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "If roots are $\\alpha, 1/\\alpha$, product $=1=c/a \\Rightarrow a=c$.",
+      "explanation": "Reciprocal roots means that if one root is $\\alpha$, the other is $\\dfrac{1}{\\alpha}$.<br>Formula: product of the roots of $ax^2+bx+c=0$ is $\\dfrac{c}{a}$.<br>Here the product is $\\alpha\\times\\dfrac{1}{\\alpha} = 1$.<br>So $\\dfrac{c}{a} = 1$, which gives $a = c$.<br>Example: $2x^2-5x+2=0$ has roots 2 and $\\dfrac12$, and here $a = c = 2$.",
       "trick": "Reciprocal roots $\\Rightarrow$ product $=1=c/a \\Rightarrow a=c$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$i+(-1)+(-i)+1 = 0$; the sum of any 4 consecutive powers of $i$ is always 0.",
+      "explanation": "Start from $i^2 = -1$ and find each power.<br>$i^3 = i^2\\cdot i = -i$<br>$i^4 = i^2\\cdot i^2 = (-1)(-1) = 1$<br>Sum $= i+(-1)+(-i)+1$<br>$i$ cancels $-i$, and $-1$ cancels $1$, so the sum is 0.<br>Quick way: powers of $i$ repeat after every 4, so the sum of any 4 consecutive powers of $i$ is 0.",
       "trick": "Any 4 consecutive powers of $i$ sum to 0."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\alpha+\\beta=-2/3$, $\\alpha\\beta=1/3$. $\\alpha^2+\\beta^2 = (\\alpha+\\beta)^2-2\\alpha\\beta = 4/9-2/3 = 4/9-6/9=-2/9$.",
+      "explanation": "For $ax^2+bx+c=0$ with roots $\\alpha, \\beta$: $\\alpha+\\beta = -\\dfrac{b}{a}$ and $\\alpha\\beta = \\dfrac{c}{a}$.<br>Here $a = 3$, $b = 2$, $c = 1$, so $\\alpha+\\beta = -\\dfrac23$ and $\\alpha\\beta = \\dfrac13$.<br>From $(\\alpha+\\beta)^2 = \\alpha^2+\\beta^2+2\\alpha\\beta$ we get $\\alpha^2+\\beta^2 = (\\alpha+\\beta)^2-2\\alpha\\beta$.<br>$= \\left(-\\dfrac23\\right)^2-2\\left(\\dfrac13\\right) = \\dfrac49-\\dfrac23$<br>$= \\dfrac49-\\dfrac69 = -\\dfrac29$.<br>A sum of squares can be negative here because the roots are not real ($D = 4-12 = -8 < 0$).",
       "trick": "$\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$|z_1|=\\sqrt2$, $|z_2|=\\sqrt2$, so $|z_1z_2|=|z_1||z_2|=2$.",
+      "explanation": "Modulus of $z = a+bi$ is $|z| = \\sqrt{a^2+b^2}$. Also, the modulus of a product is the product of the moduli: $|z_1z_2| = |z_1||z_2|$.<br>$|z_1| = |1+i| = \\sqrt{1^2+1^2} = \\sqrt2$<br>$|z_2| = |1-i| = \\sqrt{1^2+(-1)^2} = \\sqrt2$<br>$|z_1z_2| = \\sqrt2\\times\\sqrt2 = 2$.<br>Check: $z_1z_2 = (1+i)(1-i) = 1-i^2 = 2$, and $|2| = 2$.",
       "trick": "$|z_1z_2|=|z_1||z_2|$. Multiply moduli, skip expanding the product."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Complex roots of a real-coefficient quadratic occur in conjugate pairs: other root $2+3i$. Sum $=4$, product $=4+9=13$. Equation: $x^2-4x+13=0$.",
+      "explanation": "Fact: if a quadratic has real coefficients and one root is $a+bi$ (with $b\\ne0$), the other root is its conjugate $a-bi$.<br>So the roots are $2-3i$ and $2+3i$.<br>Sum $= (2-3i)+(2+3i) = 4$.<br>Product $= (2-3i)(2+3i) = 2^2-(3i)^2 = 4+9 = 13$, because $i^2 = -1$.<br>Equation: $x^2-(\\text{sum})x+(\\text{product}) = 0$<br>$x^2-4x+13=0$.",
       "trick": "Real-coefficient quadratic: complex roots come in conjugate pairs. Build from both."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$z\\bar z = |z|^2 = 2^2+3^2 = 13$.",
+      "explanation": "The conjugate $\\bar z$ is $z$ with the sign of the imaginary part changed. For $z = 2+3i$, $\\bar z = 2-3i$.<br>$z\\bar z = (2+3i)(2-3i)$<br>Use $(a+b)(a-b) = a^2-b^2$: $= 2^2-(3i)^2 = 4-9i^2$<br>Since $i^2 = -1$: $= 4+9 = 13$.<br>Quick way: $z\\bar z = |z|^2 = a^2+b^2 = 2^2+3^2 = 13$.",
       "trick": "$z\\bar z = |z|^2 = a^2+b^2$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$5i$ lies on the positive imaginary axis, which corresponds to argument $\\dfrac{\\pi}{2}$.",
+      "explanation": "The argument of $z = a+bi$ is the angle that the line from the origin to the point $(a, b)$ makes with the positive real axis.<br>$z = 5i = 0+5i$ is the point $(0, 5)$.<br>This point is on the positive imaginary axis, straight up from the origin.<br>The angle from the positive real axis to the positive imaginary axis is $90^\\circ = \\dfrac{\\pi}{2}$.<br>So the argument is $\\dfrac{\\pi}{2}$.<br>$-\\dfrac{\\pi}{2}$ would be for a number such as $-5i$, which lies straight down.",
       "trick": "Positive imaginary axis $\\Rightarrow$ argument $\\pi/2$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$-4$ lies on the negative real axis, which corresponds to argument $\\pi$.",
+      "explanation": "The argument of $z = a+bi$ is the angle that the line from the origin to the point $(a, b)$ makes with the positive real axis.<br>$z = -4 = -4+0i$ is the point $(-4, 0)$, on the negative real axis.<br>Turning from the positive real axis to the negative real axis is half a full turn, $180^\\circ = \\pi$.<br>So the argument is $\\pi$.<br>$-\\pi$ points in the same direction, but the principal argument is taken in $-\\pi < \\theta \\le \\pi$, so $-\\pi$ is not used.",
       "trick": "Negative real axis $\\Rightarrow$ argument $\\pi$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A negative discriminant means $\\sqrt{b^2-4ac}$ is imaginary, giving a pair of complex conjugate roots.",
+      "explanation": "Quadratic formula: $x = \\dfrac{-b\\pm\\sqrt D}{2a}$, where $D = b^2-4ac$ is the discriminant and $a, b, c$ are real.<br>If $D < 0$, then $\\sqrt D$ is the square root of a negative number, so $\\sqrt D = i\\sqrt{|D|}$.<br>The roots are $\\dfrac{-b+i\\sqrt{|D|}}{2a}$ and $\\dfrac{-b-i\\sqrt{|D|}}{2a}$.<br>They differ only in the sign of the imaginary part, so they are complex conjugates.<br>For comparison, $D > 0$ gives real and distinct roots, and $D = 0$ gives real and equal roots.",
       "trick": "Negative discriminant $\\Rightarrow$ complex conjugate roots, always."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For $ax^2+bx+c=0$, sum of roots $= -\\dfrac{b}{a}$.",
+      "explanation": "Let the roots be $\\alpha$ and $\\beta$. Then $ax^2+bx+c = a(x-\\alpha)(x-\\beta)$.<br>Expand the right side: $ax^2-a(\\alpha+\\beta)x+a\\alpha\\beta$.<br>Compare the coefficients of $x$: $b = -a(\\alpha+\\beta)$.<br>So $\\alpha+\\beta = -\\dfrac{b}{a}$.<br>Example: $x^2-5x+6=0$ has roots 2 and 3. Their sum is 5, and $-\\dfrac{b}{a} = -\\dfrac{(-5)}{1} = 5$.<br>Do not mix this up with $\\dfrac{c}{a}$, which is the product of the roots.",
       "trick": "Sum of roots $=-b/a$. Read the sign carefully."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For $ax^2+bx+c=0$, product of roots $= \\dfrac{c}{a}$.",
+      "explanation": "Let the roots be $\\alpha$ and $\\beta$. Then $ax^2+bx+c = a(x-\\alpha)(x-\\beta)$.<br>Expand the right side: $ax^2-a(\\alpha+\\beta)x+a\\alpha\\beta$.<br>Compare the constant terms: $c = a\\alpha\\beta$.<br>So $\\alpha\\beta = \\dfrac{c}{a}$.<br>Example: $x^2-5x+6=0$ has roots 2 and 3. Their product is 6, and $\\dfrac{c}{a} = \\dfrac61 = 6$.<br>Do not mix this up with $-\\dfrac{b}{a}$, which is the sum of the roots.",
       "trick": "Product of roots $=c/a$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Irrational roots of a rational-coefficient quadratic occur in conjugate pairs, so the other root is $2-\\sqrt3$. Sum $=4$, product $=(2+\\sqrt3)(2-\\sqrt3)=4-3=1$, giving $x^2-4x+1=0$.",
+      "explanation": "Fact: if a quadratic has rational coefficients and one root is $p+\\sqrt q$ (irrational), the other root is $p-\\sqrt q$.<br>So the roots are $2+\\sqrt3$ and $2-\\sqrt3$.<br>Sum $= (2+\\sqrt3)+(2-\\sqrt3) = 4$.<br>Product $= (2+\\sqrt3)(2-\\sqrt3) = 2^2-(\\sqrt3)^2 = 4-3 = 1$.<br>Equation: $x^2-(\\text{sum})x+(\\text{product}) = 0$<br>$x^2-4x+1=0$.",
       "trick": "Rational-coefficient quadratic: irrational roots $p\\pm\\sqrt q$ come in conjugate pairs."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The triangle inequality for complex numbers states $|z_1+z_2| \\le |z_1|+|z_2|$.",
+      "explanation": "$|z|$ is the length of the line from the origin to the point $z$.<br>If you draw $z_1$ and then $z_2$ from its tip, the line from the origin to the end is $z_1+z_2$. These three lines form a triangle.<br>One side of a triangle can never be longer than the other two sides together.<br>So $|z_1+z_2| \\le |z_1|+|z_2|$. This is the triangle inequality. The two sides are equal when $z_1$ and $z_2$ point in the same direction.<br>Example: $z_1 = 3$, $z_2 = 4i$ gives $|3+4i| = 5$, and $5 \\le 3+4 = 7$.<br>The option with $|z_1|-|z_2|$ fails here, since $3-4 = -1$ is less than 5.",
       "trick": "Triangle inequality: $|z_1+z_2|\\le|z_1|+|z_2|$, memorise it directly."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$i^{-1} = \\dfrac{1}{i} = \\dfrac{i}{i^2} = \\dfrac{i}{-1} = -i$.",
+      "explanation": "A power of $-1$ means the reciprocal: $i^{-1} = \\dfrac1i$.<br>To remove $i$ from the denominator, multiply top and bottom by $i$.<br>$\\dfrac1i\\times\\dfrac ii = \\dfrac{i}{i^2}$<br>Since $i^2 = -1$: $\\dfrac{i}{-1} = -i$.<br>So $i^{-1} = -i$.<br>Check: $i\\times(-i) = -i^2 = 1$, which is correct.",
       "trick": "$1/i = -i$ (multiply by $i/i$ and use $i^2=-1$)."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since $100$ is a multiple of 4, $i^{100} = (i^4)^{25} = 1^{25} = 1$.",
+      "explanation": "Powers of $i$ repeat after every 4, because $i^2 = -1$ and $i^4 = i^2\\cdot i^2 = (-1)(-1) = 1$.<br>Divide the power by 4: $100 = 4\\times25$, remainder 0.<br>$i^{100} = (i^4)^{25} = 1^{25} = 1$.<br>Quick way: if the power of $i$ is a multiple of 4, the value is always 1.",
       "trick": "Power a multiple of 4 $\\Rightarrow i^{4k}=1$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Multiplying numerator and denominator by $1+i$: $\\dfrac{(1+i)^2}{(1-i)(1+i)} = \\dfrac{2i}{2} = i$.",
+      "explanation": "To divide complex numbers, multiply top and bottom by the conjugate of the denominator. The conjugate of $1-i$ is $1+i$.<br>$\\dfrac{1+i}{1-i}\\cdot\\dfrac{1+i}{1+i} = \\dfrac{(1+i)^2}{(1-i)(1+i)}$<br>Top: $(1+i)^2 = 1+2i+i^2 = 1+2i-1 = 2i$.<br>Bottom: $(1-i)(1+i) = 1-i^2 = 1+1 = 2$.<br>$\\dfrac{2i}{2} = i$.",
       "trick": "Multiply by conjugate of denominator; $(1+i)^2/2$ simplifies fast to $i$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The roots are real when the discriminant $b^2-4ac$ is non-negative.",
+      "explanation": "Quadratic formula: $x = \\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$. The part under the root, $b^2-4ac$, is the discriminant.<br>$x$ is real only when we can take a real square root, so $b^2-4ac$ must not be negative.<br>If $b^2-4ac > 0$, the roots are real and distinct.<br>If $b^2-4ac = 0$, the roots are real and equal.<br>Both cases give real roots, so the condition is $b^2-4ac \\ge 0$.<br>The option $b^2-4ac = 0$ is tempting, but it covers only equal roots.",
       "trick": "Real roots need discriminant $\\ge 0$ (not strictly positive)."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Roots are 2 and 3 (sum $=5$, product $=6$). $\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)=125-3(6)(5)=125-90=35$.",
+      "explanation": "For $ax^2+bx+c=0$ with roots $\\alpha, \\beta$: $\\alpha+\\beta = -\\dfrac{b}{a}$ and $\\alpha\\beta = \\dfrac{c}{a}$.<br>In $x^2-5x+6=0$: $\\alpha+\\beta = 5$ and $\\alpha\\beta = 6$.<br>Identity: $\\alpha^3+\\beta^3 = (\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)$.<br>$= 5^3-3(6)(5)$<br>$= 125-90 = 35$.<br>Quick way: $x^2-5x+6 = (x-2)(x-3)$, so the roots are 2 and 3. Then $2^3+3^3 = 8+27 = 35$.",
       "trick": "$\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)$."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Sum of roots $=7$, so the other root is $3$. Product $= k = 4\\times3 = 12$.",
+      "explanation": "For $ax^2+bx+c=0$: sum of roots $= -\\dfrac{b}{a}$ and product of roots $= \\dfrac{c}{a}$.<br>In $x^2-7x+k=0$: $a = 1$, $b = -7$, $c = k$.<br>Sum $= 7$, so the other root $= 7-4 = 3$.<br>Product $= k = 4\\times3 = 12$.<br>Quick way: a root makes the equation true, so put $x = 4$: $16-28+k = 0$, which gives $k = 12$.",
       "trick": "Sum of roots gives the other root directly; multiply for $k$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Roots $\\alpha$ and $-\\alpha$ have sum $0$, so $-\\dfrac{b}{a}=0$, giving $b=0$.",
+      "explanation": "Equal in magnitude but opposite in sign means the roots are $\\alpha$ and $-\\alpha$, for example 3 and $-3$.<br>Formula: sum of the roots of $ax^2+bx+c=0$ is $-\\dfrac{b}{a}$.<br>Here the sum is $\\alpha+(-\\alpha) = 0$.<br>So $-\\dfrac{b}{a} = 0$, which gives $b = 0$.<br>Example: $x^2-9=0$ has no $x$ term, and its roots are 3 and $-3$.<br>The option $b^2 = 4ac$ is the condition for equal roots with the same sign.",
       "trick": "Roots $\\pm\\alpha$ sum to 0 $\\Rightarrow -b/a=0 \\Rightarrow b=0$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$(1+i)^2 = 1+2i+i^2 = 1+2i-1 = 2i$.",
+      "explanation": "Use the identity $(a+b)^2 = a^2+2ab+b^2$ with $a = 1$ and $b = i$.<br>$(1+i)^2 = 1^2+2(1)(i)+i^2 = 1+2i+i^2$<br>By definition $i^2 = -1$.<br>$= 1+2i-1 = 2i$.",
       "trick": "$(1+i)^2 = 1+2i+i^2 = 2i$, a quick identity to memorise."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|z_1 z_2| = |z_1||z_2| = 3\\times4 = 12$.",
+      "explanation": "Rule: the modulus of a product is the product of the moduli, $|z_1z_2| = |z_1||z_2|$. The modulus $|z|$ is the distance of $z$ from the origin.<br>Here $|z_1| = 3$ and $|z_2| = 4$.<br>$|z_1z_2| = 3\\times4 = 12$.<br>7 is a tempting option, but it comes from adding the moduli. For a product we multiply them.",
       "trick": "$|z_1z_2|=|z_1||z_2|$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "When complex numbers are multiplied, their arguments add: $\\arg(z_1z_2) = \\arg z_1 + \\arg z_2$.",
+      "explanation": "The argument $\\arg z$ is the angle $z$ makes with the positive real axis. In polar form, $z = r(\\cos\\theta+i\\sin\\theta)$, where $r = |z|$ and $\\theta = \\arg z$.<br>Let $z_1$ have modulus $r_1$ and angle $\\theta_1$, and $z_2$ have modulus $r_2$ and angle $\\theta_2$.<br>Multiplying and using the formulas for $\\cos(A+B)$ and $\\sin(A+B)$:<br>$z_1z_2 = r_1r_2[\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)]$<br>The angle of the product is $\\theta_1+\\theta_2$, so $\\arg(z_1z_2) = \\arg z_1+\\arg z_2$ (up to a multiple of $2\\pi$).<br>Example: $i\\times i = -1$, and the angles give $\\dfrac{\\pi}{2}+\\dfrac{\\pi}{2} = \\pi$.<br>The difference $\\arg z_1-\\arg z_2$ is for the quotient $\\dfrac{z_1}{z_2}$.",
       "trick": "Arguments add on multiplication: $\\arg(z_1z_2)=\\arg z_1+\\arg z_2$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The three cube roots of unity always satisfy $1+\\omega+\\omega^2=0$.",
+      "explanation": "The cube roots of unity are the three solutions of $x^3 = 1$. They are $1$, $\\omega$ and $\\omega^2$, where $\\omega = \\dfrac{-1+i\\sqrt3}{2}$.<br>Write $x^3 = 1$ as $x^3-1 = 0$ and factorise: $(x-1)(x^2+x+1) = 0$.<br>$\\omega$ is not 1, so it must satisfy the second factor: $\\omega^2+\\omega+1 = 0$.<br>So $1+\\omega+\\omega^2 = 0$.<br>The option $\\omega^2 = 1$ is wrong. It is $\\omega^3$ that equals 1.",
       "trick": "Cube roots of unity always satisfy $1+\\omega+\\omega^2=0$."
     }
   ]

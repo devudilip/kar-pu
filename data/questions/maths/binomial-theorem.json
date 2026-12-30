@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Sum of all binomial coefficients $= 2^n = 2^5 = 32$.",
+      "explanation": "Binomial theorem: $(a+b)^n = {}^nC_0a^n + {}^nC_1a^{n-1}b + \\cdots + {}^nC_nb^n$.<br>Put $a=1$ and $b=1$. Every power of 1 is 1, so only the coefficients are left.<br>This gives ${}^nC_0 + {}^nC_1 + \\cdots + {}^nC_n = (1+1)^n = 2^n$.<br>Here $n=5$, so the sum $= 2^5 = 32$.<br>Check: $1+5+10+10+5+1 = 32$.",
       "trick": "Sum of all $^nC_r = 2^n$ (put $a=b=1$)."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The $(r+1)$th term is $T_{r+1} = {}^nC_r a^{n-r}b^r$.",
+      "explanation": "Binomial theorem: $(a+b)^n = {}^nC_0a^n + {}^nC_1a^{n-1}b + {}^nC_2a^{n-2}b^2 + \\cdots + {}^nC_nb^n$.<br>Look at the pattern: in the term with ${}^nC_r$, the power of $b$ is $r$ and the power of $a$ is $n-r$.<br>The two powers always add up to $n$.<br>$r$ starts from 0, so this is the $(r+1)$th term: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>The option ${}^nC_r a^n b^r$ is wrong because its powers add up to $n+r$, not $n$.",
       "trick": "General term: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$. Powers of $a,b$ swap with $r$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T_{r+1} = {}^5C_r x^{5-r}2^r$; power of $x$ is 3 when $r=2$: coefficient $= {}^5C_2\\cdot2^2 = 10\\times4=40$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$, where $r = 0, 1, 2, \\ldots, n$.<br>Here $a=x$, $b=2$, $n=5$, so $T_{r+1} = {}^5C_r\\,x^{5-r}\\,2^r$.<br>We need $x^3$, so $5-r=3$, which gives $r=2$.<br>Coefficient $= {}^5C_2 \\times 2^2$.<br>${}^5C_2 = \\dfrac{5\\times4}{2\\times1} = 10$ and $2^2 = 4$.<br>Coefficient $= 10\\times4 = 40$.",
       "trick": "Set the power of $x$ in $T_{r+1}$ equal to target, solve for $r$ first."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For even $n=6$, the single middle term is $T_{(n/2)+1} = T_4$.",
+      "explanation": "The expansion of $(a+b)^n$ has $n+1$ terms.<br>Here $n=6$, so there are $7$ terms: $T_1, T_2, \\ldots, T_7$.<br>7 is odd, so there is one middle term. It has 3 terms before it and 3 terms after it, so it is $T_4$.<br>Formula for even $n$: middle term $= T_{\\frac{n}{2}+1} = T_{3+1} = T_4$.",
       "trick": "Even $n$: single middle term is $T_{(n/2)+1}$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For odd $n=7$, middle terms are $T_{(n+1)/2}=T_4$ and $T_{(n+3)/2}=T_5$.",
+      "explanation": "The expansion of $(a+b)^n$ has $n+1$ terms.<br>Here $n=7$, so there are $8$ terms: $T_1, T_2, \\ldots, T_8$.<br>8 is even, so there are two middle terms. $T_4$ and $T_5$ have 3 terms before them and 3 terms after them.<br>Formula for odd $n$: the middle terms are $T_{\\frac{n+1}{2}}$ and $T_{\\frac{n+3}{2}}$.<br>$\\dfrac{7+1}{2} = 4$ and $\\dfrac{7+3}{2} = 5$, so they are $T_4, T_5$.",
       "trick": "Odd $n$: two middle terms are $T_{(n+1)/2}$ and $T_{(n+3)/2}$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$T_{r+1}={}^4C_r(2x)^{4-r}(-1)^r$; power of $x$ is 2 when $r=2$: term $= {}^4C_2(2x)^2(-1)^2 = 6\\times4x^2\\times1=24x^2$, coefficient $24$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>Here $a=2x$, $b=-1$, $n=4$, so $T_{r+1} = {}^4C_r(2x)^{4-r}(-1)^r$.<br>We need $x^2$, so $4-r=2$, which gives $r=2$.<br>$T_3 = {}^4C_2\\,(2x)^2(-1)^2$.<br>${}^4C_2 = \\dfrac{4\\times3}{2\\times1} = 6$, $(2x)^2 = 4x^2$ (square the 2 also), and $(-1)^2 = 1$.<br>$T_3 = 6\\times4x^2\\times1 = 24x^2$, so the coefficient is $24$.",
       "trick": "Find $r$ from the target power of $x$, then plug into $T_{r+1}$ fully."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Sum of coefficients at odd positions equals sum at even positions, each equal to $2^{n-1} = 2^9 = 512$.",
+      "explanation": "Use $(1+x)^n = {}^nC_0 + {}^nC_1x + {}^nC_2x^2 + \\cdots + {}^nC_nx^n$ with $n=10$.<br>Put $x=1$: ${}^{10}C_0 + {}^{10}C_1 + {}^{10}C_2 + \\cdots + {}^{10}C_{10} = 2^{10}$.<br>Put $x=-1$: ${}^{10}C_0 - {}^{10}C_1 + {}^{10}C_2 - \\cdots + {}^{10}C_{10} = 0$.<br>Add the two lines. The odd-indexed coefficients cancel and the even-indexed ones double.<br>$2({}^{10}C_0 + {}^{10}C_2 + \\cdots + {}^{10}C_{10}) = 2^{10}$.<br>Divide by 2: the sum $= 2^9$ (which is $512$).<br>Quick way: the even-indexed sum is always $2^{n-1}$.",
       "trick": "Odd-position sum = even-position sum $= 2^{n-1}$ each."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Coefficient of $x^5$ is $^8C_5 = {}^8C_3 = \\dfrac{8\\times7\\times6}{6} = 56$.",
+      "explanation": "General term of $(1+x)^n$: $T_{r+1} = {}^nC_r\\,x^r$, so the coefficient of $x^r$ is ${}^nC_r$.<br>Here $n=8$ and $r=5$, so the coefficient is ${}^8C_5$.<br>Use ${}^nC_r = {}^nC_{n-r}$ to get a smaller number below: ${}^8C_5 = {}^8C_3$.<br>${}^8C_3 = \\dfrac{8\\times7\\times6}{3\\times2\\times1} = \\dfrac{336}{6} = 56$.",
       "trick": "Coefficient of $x^r$ in $(1+x)^n$ is simply $^nC_r$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "This is $T_4 = {}^6C_3x^3y^3$, and $^6C_3 = \\dfrac{6!}{3!3!} = 20$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>Here $a=x$, $b=y$, $n=6$, so $T_{r+1} = {}^6C_r\\,x^{6-r}y^r$.<br>We need $x^3y^3$. The power of $y$ is 3, so $r=3$, and then the power of $x$ is $6-3=3$ as needed.<br>Coefficient $= {}^6C_3 = \\dfrac{6\\times5\\times4}{3\\times2\\times1} = \\dfrac{120}{6} = 20$.",
       "trick": "Coefficient of $a^{n-r}b^r$ is $^nC_r$. Read $r$ off the target term."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$^nC_1 = {}^nC_2 \\Rightarrow n = \\dfrac{n(n-1)}{2} \\Rightarrow 2n = n(n-1) \\Rightarrow 2 = n-1 \\Rightarrow n=3$.",
+      "explanation": "General term of $(1+x)^n$: $T_{r+1} = {}^nC_r\\,x^r$.<br>2nd term: $r=1$, coefficient ${}^nC_1 = n$.<br>3rd term: $r=2$, coefficient ${}^nC_2 = \\dfrac{n(n-1)}{2}$.<br>They are equal, so $n = \\dfrac{n(n-1)}{2}$.<br>Divide both sides by $n$ ($n$ is not 0): $1 = \\dfrac{n-1}{2}$.<br>So $n-1 = 2$ and $n = 3$.<br>Check: $(1+x)^3 = 1+3x+3x^2+x^3$. The 2nd and 3rd coefficients are both 3.",
       "trick": "Equal consecutive coefficients: $^nC_1={}^nC_2$ gives a solvable equation in $n$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$T_{r+1} = {}^6C_r x^{6-r}(-1/x)^r = {}^6C_r(-1)^r x^{6-2r}$. Independent of $x$ when $6-2r=0 \\Rightarrow r=3$: term $= {}^6C_3(-1)^3 = 20\\times(-1) = -20$.",
+      "explanation": "\"Independent of $x$\" means the term has no $x$, so the power of $x$ is 0.<br>General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>Here $a=x$, $b=-\\dfrac1x$, $n=6$, so $T_{r+1} = {}^6C_r\\,x^{6-r}\\left(-\\dfrac1x\\right)^r$.<br>Since $\\dfrac{1}{x^r} = x^{-r}$, this is ${}^6C_r(-1)^r x^{6-2r}$.<br>Put $6-2r=0$, which gives $r=3$.<br>Term $= {}^6C_3(-1)^3 = 20\\times(-1) = -20$.",
       "tip": "Watch the sign from $(-1)^r$.",
       "trick": "Term independent of $x$: set net power of $x$ in $T_{r+1}$ to 0, solve $r$."
     },
@@ -195,7 +195,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T_{r+1} = {}^7C_r(-x)^r$; for $r=4$: $^7C_4(-1)^4x^4 = 35x^4$ since $(-1)^4=1$, so the coefficient is $+35$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>Here $a=1$, $b=-x$, $n=7$, so $T_{r+1} = {}^7C_r(-x)^r = {}^7C_r(-1)^r x^r$.<br>We need $x^4$, so $r=4$.<br>Coefficient $= {}^7C_4(-1)^4$.<br>${}^7C_4 = {}^7C_3 = \\dfrac{7\\times6\\times5}{3\\times2\\times1} = 35$, and $(-1)^4 = 1$ because 4 is even.<br>Coefficient $= 35\\times1 = 35$. The option $-35$ comes from a sign mistake.",
       "trick": "$(-1)^r$ sign in $(1-x)^n$: even $r$ stays positive, odd $r$ flips."
     },
     {
@@ -209,7 +209,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$(a+b)^4+(a-b)^4$ retains only the even-$r$ terms ($T_1, T_3, T_5$), doubled: $2[a^4+{}^4C_2a^2b^2+b^4] = 2[a^4+6a^2b^2+b^4]$.",
+      "explanation": "Expand both using the binomial theorem. The coefficients for power 4 are $1, 4, 6, 4, 1$.<br>$(a+b)^4 = a^4+4a^3b+6a^2b^2+4ab^3+b^4$.<br>In $(a-b)^4$, terms with an odd power of $b$ become negative:<br>$(a-b)^4 = a^4-4a^3b+6a^2b^2-4ab^3+b^4$.<br>Add them. The $4a^3b$ and $4ab^3$ terms cancel and the other terms double.<br>Sum $= 2a^4+12a^2b^2+2b^4 = 2(a^4+6a^2b^2+b^4)$.",
       "trick": "$(a+b)^n+(a-b)^n$ keeps only even-$r$ terms, doubled."
     },
     {
@@ -223,7 +223,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$(1+0.02)^{10} \\approx 1+10(0.02)+\\dfrac{10\\times9}{2}(0.02)^2 = 1+0.2+0.018 = 1.218 \\approx 1.219$ with the next small term.",
+      "explanation": "Binomial theorem: $(1+x)^n = 1 + nx + {}^nC_2x^2 + {}^nC_3x^3 + \\cdots$. When $x$ is small, the first few terms are enough.<br>Write $1.02 = 1+0.02$, so $x=0.02$ and $n=10$.<br>$nx = 10\\times0.02 = 0.2$.<br>${}^{10}C_2x^2 = 45\\times0.0004 = 0.018$.<br>${}^{10}C_3x^3 = 120\\times0.000008 = 0.00096$.<br>Sum $= 1+0.2+0.018+0.00096 = 1.21896$.<br>Correct to 3 decimal places, this is $1.219$.",
       "trick": "$(1+x)^n\\approx 1+nx+\\binom{n}{2}x^2$ for small $x$. Stop after 2-3 terms."
     },
     {
@@ -237,7 +237,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For even $n=6$, the greatest binomial coefficient is $^nC_{n/2} = {}^6C_3$.",
+      "explanation": "The coefficients in $(x+y)^n$ are ${}^nC_0, {}^nC_1, \\ldots, {}^nC_n$. They increase up to the middle and then decrease.<br>For $n=6$ they are $1, 6, 15, 20, 15, 6, 1$.<br>The largest is $20$, which is ${}^6C_3$.<br>Formula for even $n$: the greatest coefficient is ${}^nC_{n/2}$. Here $\\dfrac n2 = 3$, so it is ${}^6C_3$.",
       "trick": "Even $n$: greatest coefficient is $^nC_{n/2}$."
     },
     {
@@ -251,7 +251,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Putting $a=1, b=-1$ in $(a+b)^n$ expansion gives $(1-1)^n = 0$, which equals the alternating sum of binomial coefficients.",
+      "explanation": "Binomial theorem: $(a+b)^n = {}^nC_0a^n + {}^nC_1a^{n-1}b + {}^nC_2a^{n-2}b^2 + \\cdots + {}^nC_nb^n$.<br>To get the signs $+,-,+,-$, put $a=1$ and $b=-1$.<br>Odd powers of $-1$ give $-1$ and even powers give $+1$.<br>The right side becomes ${}^nC_0 - {}^nC_1 + {}^nC_2 - \\cdots + (-1)^n\\,{}^nC_n$.<br>The left side becomes $(1-1)^n = 0^n = 0$.<br>So the value is $0$. Check with $n=2$: $1-2+1 = 0$.",
       "trick": "Alternating sum of $^nC_r$ is always 0 (put $a=1,b=-1$)."
     },
     {
@@ -265,7 +265,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{^nC_4}{^nC_5} = \\dfrac{5}{n-4} = \\dfrac12 \\Rightarrow n-4=10 \\Rightarrow n=14$.",
+      "explanation": "In $(1+x)^n$, $T_{r+1}$ has coefficient ${}^nC_r$. So the 5th term has ${}^nC_4$ and the 6th term has ${}^nC_5$.<br>Formula: ${}^nC_r = \\dfrac{n!}{r!(n-r)!}$.<br>$\\dfrac{{}^nC_4}{{}^nC_5} = \\dfrac{n!}{4!(n-4)!}\\times\\dfrac{5!(n-5)!}{n!}$.<br>Here $\\dfrac{5!}{4!} = 5$ and $\\dfrac{(n-5)!}{(n-4)!} = \\dfrac{1}{n-4}$, so the ratio is $\\dfrac{5}{n-4}$.<br>Given ratio is $1:2$, so $\\dfrac{5}{n-4} = \\dfrac12$.<br>Cross multiply: $n-4 = 10$, so $n = 14$.",
       "trick": "Set up $^nC_{r}/{}^nC_{r+1}$ ratio equation and solve for $n$."
     },
     {
@@ -279,7 +279,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Number of terms in expansion of a trinomial raised to power $n$ is $^{n+2}C_2$; here $n=2$: $^4C_2 = 6$.",
+      "explanation": "A trinomial has three terms. Use $(a+b+c)^2 = a^2+b^2+c^2+2ab+2bc+2ca$.<br>Put $a=2x$, $b=-3y$, $c=z$:<br>$(2x-3y+z)^2 = 4x^2+9y^2+z^2-12xy-6yz+4zx$.<br>All the terms are different, so none of them combine. Count them: 6 terms.<br>Quick way: a trinomial raised to the power $n$ has ${}^{n+2}C_2$ terms. For $n=2$, ${}^4C_2 = \\dfrac{4\\times3}{2} = 6$.",
       "trick": "Trinomial term count for power $n$ is $^{n+2}C_2$."
     },
     {
@@ -293,7 +293,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$T_4 = T_{3+1} = {}^6C_3\\,x^{3}(2y)^3 = 20\\times x^3\\times8y^3 = 160x^3y^3$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>For the 4th term, $r+1=4$, so $r=3$.<br>Here $a=x$, $b=2y$, $n=6$, so $T_4 = {}^6C_3\\,x^{6-3}(2y)^3$.<br>${}^6C_3 = \\dfrac{6\\times5\\times4}{3\\times2\\times1} = 20$.<br>$(2y)^3 = 2^3y^3 = 8y^3$ (cube the 2 also).<br>$T_4 = 20\\times x^3\\times8y^3 = 160x^3y^3$.",
       "trick": "$T_{r+1}$ for the $(r+1)$th term: here 4th term means $r=3$."
     },
     {
@@ -307,7 +307,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$T_{r+1} = {}^9C_r(2x^2)^{9-r}\\left(-\\dfrac1x\\right)^r = {}^9C_r 2^{9-r}(-1)^r x^{18-3r}$. Setting $18-3r=0$ gives $r=6$; the term is $^9C_6\\,2^3(-1)^6 = 84\\times8 = 672$.",
+      "explanation": "\"Independent of $x$\" means the power of $x$ is 0.<br>General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$, with $a=2x^2$, $b=-\\dfrac1x$, $n=9$.<br>$T_{r+1} = {}^9C_r(2x^2)^{9-r}\\left(-\\dfrac1x\\right)^r$.<br>Power of $x$: $2(9-r)$ from the first part and $-r$ from the second, total $18-3r$.<br>Put $18-3r=0$, which gives $r=6$.<br>Term $= {}^9C_6\\times2^{9-6}\\times(-1)^6$, where ${}^9C_6 = {}^9C_3 = \\dfrac{9\\times8\\times7}{3\\times2\\times1} = 84$.<br>Term $= 84\\times8\\times1 = 672$.",
       "trick": "Term independent of $x$: net power to 0, solve $r$, then substitute fully."
     },
     {
@@ -321,7 +321,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "This is the standard Pascal's triangle identity: $^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$.",
+      "explanation": "Pascal's rule: ${}^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$.<br>Why it is true: ${}^{n+1}C_r$ counts the ways to choose $r$ things from $n+1$ things. Fix one particular thing.<br>If it is not chosen, choose all $r$ from the other $n$: ${}^nC_r$ ways.<br>If it is chosen, choose the remaining $r-1$ from the other $n$: ${}^nC_{r-1}$ ways.<br>Add the two cases to get ${}^{n+1}C_r$.<br>Check with $n=4$, $r=2$: ${}^4C_2+{}^4C_1 = 6+4 = 10 = {}^5C_2$.",
       "trick": "Pascal's rule: $^nC_r+{}^nC_{r-1}={}^{n+1}C_r$."
     },
     {
@@ -335,7 +335,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{^nC_r}{^nC_{r-1}} = \\dfrac{n-r+1}{r}$, a standard result used to compare consecutive binomial coefficients.",
+      "explanation": "In $(1+x)^n$, the coefficient of $x^r$ is ${}^nC_r$ and the coefficient of $x^{r-1}$ is ${}^nC_{r-1}$.<br>Formula: ${}^nC_r = \\dfrac{n!}{r!(n-r)!}$, so ${}^nC_{r-1} = \\dfrac{n!}{(r-1)!(n-r+1)!}$.<br>Ratio $= \\dfrac{n!}{r!(n-r)!}\\times\\dfrac{(r-1)!(n-r+1)!}{n!}$.<br>$\\dfrac{(r-1)!}{r!} = \\dfrac1r$ and $\\dfrac{(n-r+1)!}{(n-r)!} = n-r+1$.<br>Ratio $= \\dfrac{n-r+1}{r}$.<br>Check with $n=4$, $r=2$: $\\dfrac{6}{4} = \\dfrac32$ and $\\dfrac{4-2+1}{2} = \\dfrac32$.",
       "trick": "Ratio $^nC_r/{}^nC_{r-1} = (n-r+1)/r$. Memorise this shortcut."
     },
     {
@@ -349,7 +349,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$(0.98)^4=(1-0.02)^4 \\approx 1 - 4(0.02) + 6(0.02)^2 = 1 - 0.08 + 0.0024 = 0.9224 \\approx 0.922$.",
+      "explanation": "Binomial theorem: $(1-x)^n = 1 - nx + {}^nC_2x^2 - {}^nC_3x^3 + \\cdots$. When $x$ is small, the later terms are very small.<br>Write $0.98 = 1-0.02$, so $x=0.02$ and $n=4$.<br>$nx = 4\\times0.02 = 0.08$.<br>${}^4C_2x^2 = 6\\times0.0004 = 0.0024$.<br>The next term is ${}^4C_3x^3 = 4\\times0.000008 = 0.000032$, too small to change the third decimal place.<br>$(0.98)^4 \\approx 1-0.08+0.0024 = 0.9224$.<br>Correct to three decimal places, this is $0.922$.",
       "trick": "Write as $(1\\pm\\text{small})^n$ and use the first 2-3 terms of the expansion."
     },
     {
@@ -363,7 +363,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$T_{r+1} = {}^{11}C_r(x^2)^{11-r}\\left(\\dfrac2x\\right)^r = {}^{11}C_r 2^r x^{22-3r}$. Setting $22-3r=7$ gives $r=5$; the coefficient is $^{11}C_5\\,2^5 = 462\\times32 = 14784$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$, with $a=x^2$, $b=\\dfrac2x$, $n=11$.<br>$T_{r+1} = {}^{11}C_r(x^2)^{11-r}\\left(\\dfrac2x\\right)^r$.<br>Power of $x$: $2(11-r)$ from the first part and $-r$ from the second, total $22-3r$.<br>We need $x^7$, so $22-3r=7$, which gives $r=5$.<br>Coefficient $= {}^{11}C_5\\times2^5$.<br>${}^{11}C_5 = \\dfrac{11\\times10\\times9\\times8\\times7}{5\\times4\\times3\\times2\\times1} = 462$ and $2^5 = 32$.<br>Coefficient $= 462\\times32 = 14784$.",
       "trick": "Match net power of $x$ in $T_{r+1}$ to the target, solve $r$, then compute."
     },
     {
@@ -377,7 +377,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since $n=7$ is odd, two middle terms tie for the greatest coefficient: $^7C_3 = {}^7C_4 = 35$, corresponding to the 4th and 5th terms.",
+      "explanation": "The coefficients in $(x+y)^n$ are ${}^nC_0, {}^nC_1, \\ldots, {}^nC_n$. They are largest in the middle.<br>For $n=7$ they are $1, 7, 21, 35, 35, 21, 7, 1$.<br>There are 8 terms, so there are two middle terms, the 4th and the 5th.<br>$T_{r+1}$ has coefficient ${}^nC_r$, so the 4th term has ${}^7C_3$ and the 5th term has ${}^7C_4$.<br>${}^7C_3 = {}^7C_4 = \\dfrac{7\\times6\\times5}{3\\times2\\times1} = 35$.<br>So the 4th and 5th terms both have the greatest coefficient, 35. Options that name only one of them are incomplete.",
       "trick": "Odd $n$: the two greatest (equal) coefficients are $^nC_{(n-1)/2}={}^nC_{(n+1)/2}$."
     },
     {
@@ -391,7 +391,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Odd-power terms cancel and even-power terms double, leaving powers $0,2,4,6,8,10$, a total of 6 terms.",
+      "explanation": "General terms: $(1+x)^{10}$ has ${}^{10}C_r\\,x^r$ and $(1-x)^{10}$ has ${}^{10}C_r(-1)^r x^r$.<br>When $r$ is odd, $(-1)^r=-1$, so the two terms cancel when added.<br>When $r$ is even, $(-1)^r=1$, so the two terms add up to $2\\,{}^{10}C_r\\,x^r$.<br>Only the even powers are left: $x^0, x^2, x^4, x^6, x^8, x^{10}$.<br>Count them: 6 terms. Remember to count $x^0$, the constant term.",
       "trick": "$(1+x)^n+(1-x)^n$: odd powers cancel, only even powers survive. Count them."
     },
     {
@@ -405,7 +405,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "We need $^nC_1, {}^nC_2, {}^nC_3$ in AP, i.e. $2\\,{}^nC_2 = {}^nC_1+{}^nC_3$. For $n=7$: $7, 21, 35$, which indeed form an AP (common difference 14).",
+      "explanation": "In $(1+x)^n$, the 2nd, 3rd and 4th terms have coefficients ${}^nC_1, {}^nC_2, {}^nC_3$.<br>Three numbers $a, b, c$ are in AP when $2b = a+c$, so $2\\,{}^nC_2 = {}^nC_1 + {}^nC_3$.<br>$2\\times\\dfrac{n(n-1)}{2} = n + \\dfrac{n(n-1)(n-2)}{6}$.<br>Divide by $n$: $n-1 = 1 + \\dfrac{(n-1)(n-2)}{6}$.<br>Subtract 1 and multiply by 6: $6(n-2) = (n-1)(n-2)$.<br>So $n=2$ (the trivial case, as there is no 4th term) or $n-1=6$, which gives $n=7$.<br>Check: for $n=7$ the coefficients are $7, 21, 35$, with common difference 14.",
       "trick": "AP condition: $2\\,{}^nC_2 = {}^nC_1+{}^nC_3$. Solve for $n$."
     },
     {
@@ -419,7 +419,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Putting $x=1$ gives the sum of coefficients: $(2(1)-1)^{10} = 1^{10} = 1$.",
+      "explanation": "Rule: to find the sum of the coefficients of a polynomial in $x$, put $x=1$.<br>Reason: every power of 1 is 1, so each term becomes its own coefficient.<br>Put $x=1$ in $(2x-1)^{10}$:<br>Sum $= (2\\times1-1)^{10} = 1^{10} = 1$.<br>The option $1024 = 2^{10}$ is the sum for $(1+x)^{10}$, not for this expression.",
       "trick": "Put $x=1$ to get the sum of all coefficients instantly."
     },
     {
@@ -433,7 +433,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Putting $x=y=1$ gives $2^n = 128 = 2^7$, so $n=7$.",
+      "explanation": "Rule: to find the sum of the coefficients, put every variable equal to 1. Each power becomes 1 and only the coefficients are left.<br>Put $x=1$ and $y=1$ in $(x+y)^n$: sum $= (1+1)^n = 2^n$.<br>Given sum is 128, so $2^n = 128$.<br>$128 = 2\\times2\\times2\\times2\\times2\\times2\\times2 = 2^7$.<br>So $n = 7$.",
       "trick": "Put $x=y=1$: sum of coefficients $=2^n$, solve for $n$."
     },
     {
@@ -461,7 +461,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The general term is $^nC_r x^r$, so the coefficient of $x^r$ is simply $^nC_r$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>Here $a=1$ and $b=x$, so $T_{r+1} = {}^nC_r\\,(1)^{n-r}x^r = {}^nC_r\\,x^r$, because every power of 1 is 1.<br>The number multiplying $x^r$ is ${}^nC_r$.<br>The option ${}^nC_{r-1}$ is the coefficient of $x^{r-1}$, one term earlier.",
       "trick": "Coefficient of $x^r$ in $(1+x)^n$ is directly $^nC_r$."
     },
     {
@@ -475,7 +475,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$^nC_4={}^nC_6 \\Rightarrow n=4+6=10$ (since $r_1\\ne r_2$). Then $^{10}C_2 = 45$.",
+      "explanation": "Rule: ${}^nC_r = {}^nC_{n-r}$, because choosing $r$ things is the same as leaving out $n-r$ things.<br>So if ${}^nC_p = {}^nC_q$ and $p$ and $q$ are different, then $p+q=n$.<br>Here $p=4$ and $q=6$, so $n = 4+6 = 10$.<br>${}^{10}C_2 = \\dfrac{10\\times9}{2\\times1} = 45$.",
       "trick": "$^nC_4={}^nC_6 \\Rightarrow n=4+6=10$, then compute the target directly."
     },
     {
@@ -489,7 +489,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Since $n=20$ is even, the coefficients $^{20}C_r$ are largest at $r=10$ (the middle term) and decrease moving away from it, so $^{20}C_{10} > {}^{20}C_{11}$.",
+      "explanation": "In $(1+x)^{20}$, the coefficient of $x^r$ is ${}^{20}C_r$. So we compare ${}^{20}C_{10}$ and ${}^{20}C_{11}$.<br>Formula: $\\dfrac{{}^nC_r}{{}^nC_{r-1}} = \\dfrac{n-r+1}{r}$.<br>Put $n=20$, $r=11$: $\\dfrac{{}^{20}C_{11}}{{}^{20}C_{10}} = \\dfrac{20-11+1}{11} = \\dfrac{10}{11}$.<br>This is less than 1, so ${}^{20}C_{11}$ is smaller and the coefficient of $x^{10}$ is greater.<br>Quick way: for even $n$, the greatest coefficient is the middle one, ${}^nC_{n/2}$. Here it is ${}^{20}C_{10}$.",
       "trick": "Even $n$: coefficients peak at the middle index and decrease outward."
     },
     {
@@ -503,7 +503,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T_{r+1} = {}^{10}C_r x^{10-2r}$. Setting $10-2r=0$ gives $r=5$, so the term is $^{10}C_5 = 252$.",
+      "explanation": "\"Independent of $x$\" means the power of $x$ is 0.<br>General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$, with $a=x$, $b=\\dfrac1x$, $n=10$.<br>$T_{r+1} = {}^{10}C_r\\,x^{10-r}\\left(\\dfrac1x\\right)^r = {}^{10}C_r\\,x^{10-2r}$.<br>Put $10-2r=0$, which gives $r=5$.<br>Term $= {}^{10}C_5 = \\dfrac{10\\times9\\times8\\times7\\times6}{5\\times4\\times3\\times2\\times1} = \\dfrac{30240}{120} = 252$.",
       "trick": "Term independent of $x$: set net exponent to 0, solve for $r$."
     },
     {
@@ -517,7 +517,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$^{20}C_{18} = {}^{20}C_{2} = \\dfrac{20\\times19}{2} = 190$.",
+      "explanation": "Rule: ${}^nC_r = {}^nC_{n-r}$, because choosing $r$ things is the same as leaving out $n-r$ things.<br>Here $n=20$ and $r=18$, so ${}^{20}C_{18} = {}^{20}C_{20-18} = {}^{20}C_2$.<br>${}^{20}C_2 = \\dfrac{20\\times19}{2\\times1} = \\dfrac{380}{2} = 190$.<br>The option 380 comes from forgetting to divide by 2.",
       "trick": "Use $^nC_r={}^nC_{n-r}$ to flip to the smaller, faster index."
     },
     {
@@ -531,7 +531,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$T_{r+1} = {}^7C_r(-2x)^r$. For $r=3$: $^7C_3(-2)^3 = 35\\times(-8) = -280$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>Here $a=1$, $b=-2x$, $n=7$, so $T_{r+1} = {}^7C_r(-2x)^r = {}^7C_r(-2)^r x^r$.<br>We need $x^3$, so $r=3$.<br>${}^7C_3 = \\dfrac{7\\times6\\times5}{3\\times2\\times1} = 35$.<br>$(-2)^3 = -8$ (an odd power keeps the minus sign).<br>Coefficient $= 35\\times(-8) = -280$.",
       "trick": "$(-2x)^r$ sign: track $(-1)^r$ and the power of 2 together."
     },
     {
@@ -545,7 +545,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The symmetry property $^nC_r = {}^nC_{n-r}$ always holds; the other statements are false in general (e.g. $^nC_0=1$, not $n$).",
+      "explanation": "Formula: ${}^nC_r = \\dfrac{n!}{r!(n-r)!}$, the number of ways to choose $r$ things from $n$ things.<br>Put $n-r$ in place of $r$: ${}^nC_{n-r} = \\dfrac{n!}{(n-r)!\\,r!}$. This is the same value, so ${}^nC_r = {}^nC_{n-r}$ is true.<br>Why the others are false:<br>$\\dfrac{n!}{r!}$ leaves out the $(n-r)!$ below.<br>\"Always odd\" fails, for example ${}^4C_2 = 6$ is even.<br>${}^nC_0 = 1$, not $n$. It is ${}^nC_1$ that equals $n$.",
       "trick": "$^nC_r={}^nC_{n-r}$ is the one universally true symmetry. Check that first."
     },
     {
@@ -559,7 +559,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T_{r+1} = {}^5C_r\\,2^{5-r}(-y)^r$. For $r=3$: $^5C_3\\,2^2(-1)^3 = 10\\times4\\times(-1) = -40$.",
+      "explanation": "General term of $(a+b)^n$: $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$.<br>Here $a=2$, $b=-y$, $n=5$, so $T_{r+1} = {}^5C_r\\,2^{5-r}(-y)^r$.<br>We need $y^3$, so $r=3$.<br>Coefficient $= {}^5C_3\\times2^{5-3}\\times(-1)^3$.<br>${}^5C_3 = {}^5C_2 = \\dfrac{5\\times4}{2\\times1} = 10$, $2^2 = 4$ and $(-1)^3 = -1$.<br>Coefficient $= 10\\times4\\times(-1) = -40$.",
       "trick": "Track $(-1)^r$ sign and the base's power together in $T_{r+1}$."
     }
   ]

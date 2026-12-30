@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>25</li><li>5</li><li>9</li><li>10</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 25</p>
-<p class="trick"><b>Trick:</b> Composition: evaluate the inner function first, then the outer.</p><div>$f(1)=2(1)+3=5$; $g(5)=5^2=25$.</div>
+<p class="trick"><b>Trick:</b> Composition: evaluate the inner function first, then the outer.</p><div>$(gof)(x)$ means $g(f(x))$. Apply $f$ first, then apply $g$ to the result.<br>Step 1: $f(1)=2(1)+3=5$.<br>Step 2: $g(5)=5^2=25$.<br>So $(gof)(1)=25$.<br>Note: if you apply $g$ first, you get $f(g(1))=f(1)=5$. That is $(fog)(1)$, not $(gof)(1)$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>only reflexive</li><li>symmetric and transitive only</li><li>reflexive and symmetric only</li><li>an equivalence relation</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> an equivalence relation</p>
-<p class="trick"><b>Trick:</b> Similarity/congruence of shapes is always an equivalence relation.</p><div>Similarity of triangles is reflexive, symmetric, and transitive, so it is an equivalence relation.</div>
+<p class="trick"><b>Trick:</b> Similarity/congruence of shapes is always an equivalence relation.</p><div>Two triangles are similar if their corresponding angles are equal. They have the same shape, but the size can differ.<br>Reflexive: every triangle has the same angles as itself, so $T_1$ is similar to $T_1$. Yes.<br>Symmetric: if $T_1$ is similar to $T_2$, their angles are equal, so $T_2$ is similar to $T_1$. Yes.<br>Transitive: if $T_1$ has the same angles as $T_2$, and $T_2$ has the same angles as $T_3$, then $T_1$ has the same angles as $T_3$. Yes.<br>A relation with all three properties is an equivalence relation, so $R$ is one.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$fog$</li><li>$(fog)^{-1}$</li><li>$g^{-1}of^{-1}$</li><li>$f^{-1}og^{-1}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $f^{-1}og^{-1}$</p>
-<p class="trick"><b>Trick:</b> Inverse of a composite reverses order: $(gof)^{-1}=f^{-1}og^{-1}$.</p><div>Standard result: the inverse of a composition reverses the order, $(gof)^{-1}=f^{-1}og^{-1}$.</div>
+<p class="trick"><b>Trick:</b> Inverse of a composite reverses order: $(gof)^{-1}=f^{-1}og^{-1}$.</p><div>A bijection is a function that is one-one and onto, so it has an inverse.<br>$gof$ means $f$ acts first and takes $a$ to $b$. Then $g$ takes $b$ to $c$.<br>So $f(a)=b$ and $g(b)=c$.<br>To go back from $c$ to $a$, undo the last step first.<br>First $g^{-1}(c)=b$, then $f^{-1}(b)=a$.<br>So $(gof)^{-1}(c)=f^{-1}(g^{-1}(c))$, which means $(gof)^{-1}=f^{-1}og^{-1}$.<br>The option $g^{-1}of^{-1}$ is wrong because $f^{-1}$ acts on $B$, but we start from an element of $C$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>Every one-one function from a finite set to itself is onto</li><li>Composition of two one-one functions is one-one</li><li>Every onto function from a finite set to itself is one-one but need not be invertible</li><li>Composition of two onto functions is onto</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Every onto function from a finite set to itself is one-one but need not be invertible</p>
-<p class="trick"><b>Trick:</b> On a finite set: one-one $\iff$ onto $\iff$ bijective $\iff$ invertible.</p><div>On a finite set, an onto function to itself is automatically one-one and hence bijective, so it IS invertible, making option C (which claims it need not be invertible) the false statement.</div>
+<p class="trick"><b>Trick:</b> On a finite set: one-one $\iff$ onto $\iff$ bijective $\iff$ invertible.</p><div>Fact: for a function from a finite set to itself, one-one and onto always go together. If one is true, the other is also true.<br>Reason: if the set has $n$ elements and all $n$ are used as images (onto), then no two inputs can share an image, so it is one-one.<br>A function that is one-one and onto is a bijection, and every bijection is invertible (has an inverse).<br>So an onto function from a finite set to itself must be invertible.<br>The statement that says it "need not be invertible" is the incorrect one.<br>The other three are true: the same fact makes a one-one function onto here, the composition of two one-one functions is one-one, and the composition of two onto functions is onto.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>60</li><li>125</li><li>65</li><li>183</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 65</p>
-<p class="trick"><b>Trick:</b> Total functions from $A$ to $B$ is $n(B)^{n(A)}$. For "not one-one", subtract the one-one count from the total.</p><div>Total functions $=5^3=125$. One-one functions $={}^5P_3=5\times4\times3=60$. Functions that are not one-one $=125-60=65$.</div>
+<p class="trick"><b>Trick:</b> Total functions from $A$ to $B$ is $n(B)^{n(A)}$. For "not one-one", subtract the one-one count from the total.</p><div>Count all the functions, then subtract the one-one functions.<br>All functions: each of the 3 elements of $A$ can go to any of the 5 elements of $B$. Total $=5\times5\times5=5^3=125$.<br>One-one functions: different elements of $A$ must go to different elements of $B$. The first has 5 choices, the second has 4 left, and the third has 3 left.<br>One-one count $={}^5P_3=5\times4\times3=60$.<br>Not one-one $=125-60=65$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$1-a$</li><li>$\dfrac{1}{a}$</li><li>$-a$</li><li>$\dfrac{-a}{1+a}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{-a}{1+a}$</p>
-<p class="trick"><b>Trick:</b> Find the identity first, then solve $a*b=e$ for $b$ to get the inverse.</p><div>Identity element $e=0$ since $a*0=a$. Solve $a*b=0$: $a+b+ab=0\Rightarrow b(1+a)=-a\Rightarrow b=\dfrac{-a}{1+a}$.</div>
+<p class="trick"><b>Trick:</b> Find the identity first, then solve $a*b=e$ for $b$ to get the inverse.</p><div>The identity $e$ is the element with $a*e=a$. The inverse of $a$ is the element $b$ with $a*b=e$.<br>Step 1, find $e$: $a+e+ae=a$ gives $e(1+a)=0$. This must hold for every $a$, so $e=0$.<br>Step 2, find $b$: put $a*b=0$.<br>$a+b+ab=0$<br>$b+ab=-a$<br>$b(1+a)=-a$<br>$b=\dfrac{-a}{1+a}$<br>We can divide by $1+a$ because $a\ne -1$.<br>Note: $-a$ is the inverse for ordinary addition, not for this operation.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$2^6$</li><li>$2^{10}$</li><li>$2^{12}$</li><li>$2^{16}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $2^6$</p>
-<p class="trick"><b>Trick:</b> Reflexive and symmetric relations on $n$ elements: $2^{n(n-1)/2}$. All symmetric relations: $2^{n(n+1)/2}$.</p><div>Reflexive means all 4 pairs $(a,a)$ must be present. The other 12 pairs form 6 groups of the type $\{(a,b),(b,a)\}$. For symmetry, each group is fully in or fully out. So the number is $2^6$.</div>
+<p class="trick"><b>Trick:</b> Reflexive and symmetric relations on $n$ elements: $2^{n(n-1)/2}$. All symmetric relations: $2^{n(n+1)/2}$.</p><div>A relation on $A$ is a set of pairs chosen from $A\times A$, which has $4\times4=16$ pairs.<br>Reflexive means all 4 pairs of the type $(a,a)$ must be present. There is no choice for them.<br>That leaves $16-4=12$ pairs with $a\ne b$.<br>Symmetric means if $(a,b)$ is present, then $(b,a)$ is also present. So these 12 pairs go together in twos, like $(1,2)$ with $(2,1)$. This gives $12\div2=6$ groups.<br>Each group is either in or out, so it has 2 choices.<br>Number of relations $=2^6$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/relations-and-functions-2?tab=practice">Practise all 60 questions free →</a></p>

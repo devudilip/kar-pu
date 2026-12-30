@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>15</li><li>125</li><li>25</li><li>5</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 25</p>
-<p class="trick"><b>Trick:</b> $|\text{adj}\,A|=|A|^{n-1}$. Plug in $n$ and the given $|A|$.</p><div>$|\text{adj}A| = |A|^{n-1} = 5^2 = 25$.</div>
+<p class="trick"><b>Trick:</b> $|\text{adj}\,A|=|A|^{n-1}$. Plug in $n$ and the given $|A|$.</p><div>Formula: $|\text{adj}\,A|=|A|^{n-1}$, where $n$ is the order of the square matrix $A$ and $\text{adj}\,A$ is its adjoint.<br>Here $n=3$ and $|A|=5$.<br>$|\text{adj}\,A|=5^{3-1}=5^2=25$.<br>The option 125 is $5^3$, which comes from forgetting to subtract 1 from the power.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>involutory</li><li>nilpotent</li><li>orthogonal</li><li>idempotent</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> involutory</p>
-<p class="trick"><b>Trick:</b> $A^2=I$ defines an involutory matrix (its own inverse).</p><div>A matrix satisfying $A^2=I$ (i.e. $A$ is its own inverse) is called involutory.</div>
+<p class="trick"><b>Trick:</b> $A^2=I$ defines an involutory matrix (its own inverse).</p><div>Definition: a square matrix $A$ is involutory if $A^2=I$, where $I$ is the identity matrix.<br>$A^2=I$ means $A\times A=I$, so $A$ is its own inverse.<br>Example: $A=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ gives $A^2=I$.<br>The other names mean different things:<br>Nilpotent: some power of $A$ is the zero matrix.<br>Orthogonal: $AA'=I$, where $A'$ is the transpose.<br>Idempotent: $A^2=A$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>$\begin{pmatrix}1&3\\0&2\end{pmatrix}$</li><li>$\begin{pmatrix}1&0\\2&3\end{pmatrix}$</li><li>$\begin{pmatrix}1&0\\3&2\end{pmatrix}$</li><li>$\begin{pmatrix}0&1\\3&2\end{pmatrix}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\begin{pmatrix}1&0\\3&2\end{pmatrix}$</p>
-<p class="trick"><b>Trick:</b> In $a_{ij}$, $i$ is the row number and $j$ is the column number.</p><div>$a_{11}=2-1=1$, $a_{12}=2-2=0$, $a_{21}=4-1=3$, $a_{22}=4-2=2$.</div>
+<p class="trick"><b>Trick:</b> In $a_{ij}$, $i$ is the row number and $j$ is the column number.</p><div>In $a_{ij}$, $i$ is the row number and $j$ is the column number. Put these into $a_{ij}=2i-j$.<br>Row 1, column 1: $a_{11}=2(1)-1=1$.<br>Row 1, column 2: $a_{12}=2(1)-2=0$.<br>Row 2, column 1: $a_{21}=2(2)-1=3$.<br>Row 2, column 2: $a_{22}=2(2)-2=2$.<br>So $A=\begin{pmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{pmatrix}=\begin{pmatrix}1&0\\3&2\end{pmatrix}$.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$\begin{pmatrix}10 & 10\\ 0 & 10\end{pmatrix}$</li><li>$\begin{pmatrix}1 & 1\\ 0 & 1\end{pmatrix}$</li><li>$\begin{pmatrix}1 & 2^{10}\\ 0 & 1\end{pmatrix}$</li><li>$\begin{pmatrix}1 & 10\\ 0 & 1\end{pmatrix}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\begin{pmatrix}1 & 10\\ 0 & 1\end{pmatrix}$</p>
-<p class="trick"><b>Trick:</b> Spot the pattern: $\begin{pmatrix}1&1\\0&1\end{pmatrix}^n=\begin{pmatrix}1&n\\0&1\end{pmatrix}$.</p><div>$A^2 = \begin{pmatrix}1 & 2\\ 0 & 1\end{pmatrix}$, $A^3 = \begin{pmatrix}1 & 3\\ 0 & 1\end{pmatrix}$, so $A^n = \begin{pmatrix}1 & n\\ 0 & 1\end{pmatrix}$.</div>
+<p class="trick"><b>Trick:</b> Spot the pattern: $\begin{pmatrix}1&1\\0&1\end{pmatrix}^n=\begin{pmatrix}1&n\\0&1\end{pmatrix}$.</p><div>Find the first few powers and look for a pattern.<br>$A^2=\begin{pmatrix}1&1\\0&1\end{pmatrix}\begin{pmatrix}1&1\\0&1\end{pmatrix}=\begin{pmatrix}1+0&1+1\\0+0&0+1\end{pmatrix}=\begin{pmatrix}1&2\\0&1\end{pmatrix}$.<br>$A^3=A^2A=\begin{pmatrix}1&2\\0&1\end{pmatrix}\begin{pmatrix}1&1\\0&1\end{pmatrix}=\begin{pmatrix}1&1+2\\0&1\end{pmatrix}=\begin{pmatrix}1&3\\0&1\end{pmatrix}$.<br>Each time we multiply by $A$, the top right entry goes up by 1 and the other entries do not change.<br>So $A^n=\begin{pmatrix}1&n\\0&1\end{pmatrix}$.<br>Put $n=10$: $A^{10}=\begin{pmatrix}1&10\\0&1\end{pmatrix}$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>Both A and R are true and R correctly explains A</li><li>Both A and R are true but R does not explain A</li><li>A is true, R is false</li><li>A is false, R is true</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> Both A and R are true and R correctly explains A</p>
-<p class="trick"><b>Trick:</b> Transpose the given matrix and compare to $-A$ to confirm skew-symmetry.</p><div>The transpose of $\begin{pmatrix}0&2\\-2&0\end{pmatrix}$ is $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$, which equals $-A$, confirming both the definition (R) and the assertion (A).</div>
+<p class="trick"><b>Trick:</b> Transpose the given matrix and compare to $-A$ to confirm skew-symmetry.</p><div>Definition: $A$ is skew-symmetric if $A'=-A$, where $A'$ is the transpose. So Reason (R) is true.<br>Check the matrix $A=\begin{pmatrix}0&2\\-2&0\end{pmatrix}$.<br>Interchange rows and columns: $A'=\begin{pmatrix}0&-2\\2&0\end{pmatrix}$.<br>Change all the signs of $A$: $-A=\begin{pmatrix}0&-2\\2&0\end{pmatrix}$.<br>So $A'=-A$ and Assertion (A) is true.<br>We used the condition in R to show A, so R correctly explains A.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{6}$</li><li>$\dfrac{\pi}{3}$</li><li>$\dfrac{\pi}{4}$</li><li>$\dfrac{\pi}{12}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{\pi}{6}$</p>
-<p class="trick"><b>Trick:</b> For a $2\times2$ rotation matrix, $A+A'=2\cos\alpha\,I$.</p><div>$A+A'=\begin{pmatrix}2\cos\alpha&0\\0&2\cos\alpha\end{pmatrix}$. So $2\cos\alpha=\sqrt3$ and $\cos\alpha=\dfrac{\sqrt3}{2}$. Hence $\alpha=\dfrac{\pi}{6}$.</div>
+<p class="trick"><b>Trick:</b> For a $2\times2$ rotation matrix, $A+A'=2\cos\alpha\,I$.</p><div>$A'$ is the transpose: interchange rows and columns to get $A'=\begin{pmatrix}\cos\alpha&\sin\alpha\\-\sin\alpha&\cos\alpha\end{pmatrix}$.<br>Add entry by entry. The $\sin\alpha$ terms cancel: $A+A'=\begin{pmatrix}2\cos\alpha&0\\0&2\cos\alpha\end{pmatrix}$.<br>Given $A+A'=\sqrt3\,I=\begin{pmatrix}\sqrt3&0\\0&\sqrt3\end{pmatrix}$.<br>Equal matrices have equal entries, so $2\cos\alpha=\sqrt3$ and $\cos\alpha=\dfrac{\sqrt3}{2}$.<br>$\alpha$ lies between $0$ and $\dfrac{\pi}{2}$, and $\cos\dfrac{\pi}{6}=\dfrac{\sqrt3}{2}$.<br>So $\alpha=\dfrac{\pi}{6}$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$81$</li><li>$9$</li><li>$3$</li><li>$27$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $27$</p>
-<p class="trick"><b>Trick:</b> $|A\cdot\text{adj}\,A|=|A|^n$ since $A\cdot\text{adj}\,A=|A|I$.</p><div>$A\cdot\text{adj}\,A=|A|I$, so $|A\cdot\text{adj}\,A|=|A|^3=|A|^n=3^3=27$ for $n=3$.</div>
+<p class="trick"><b>Trick:</b> $|A\cdot\text{adj}\,A|=|A|^n$ since $A\cdot\text{adj}\,A=|A|I$.</p><div>Theorem: $A\cdot\text{adj}\,A=|A|\,I$, where $\text{adj}\,A$ is the adjoint and $I$ is the identity matrix.<br>Here $|A|=3$ and the order is 3, so $A\cdot\text{adj}\,A=3I=\begin{pmatrix}3&0&0\\0&3&0\\0&0&3\end{pmatrix}$.<br>The determinant of a diagonal matrix is the product of its diagonal entries.<br>$|A\cdot\text{adj}\,A|=3\times3\times3=27$.<br>In general, $|A\cdot\text{adj}\,A|=|A|^n$ for a matrix of order $n$.<br>Do not mix this up with $|\text{adj}\,A|=|A|^{n-1}$, which gives 9 here.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$\begin{pmatrix}101&-200\\50&-99\end{pmatrix}$</li><li>$\begin{pmatrix}150&-200\\50&-50\end{pmatrix}$</li><li>$\begin{pmatrix}101&-200\\50&-101\end{pmatrix}$</li><li>$\begin{pmatrix}99&-200\\50&-101\end{pmatrix}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\begin{pmatrix}101&-200\\50&-99\end{pmatrix}$</p>
-<p class="trick"><b>Trick:</b> If $A=I+N$ and $N^2=0$, then $A^n=I+nN$.</p><div>Write $A=I+N$ with $N=\begin{pmatrix}2&-4\\1&-2\end{pmatrix}$. Here $N^2=0$, so $A^{50}=I+50N=\begin{pmatrix}101&-200\\50&-99\end{pmatrix}$.</div>
+<p class="trick"><b>Trick:</b> If $A=I+N$ and $N^2=0$, then $A^n=I+nN$.</p><div>Idea: split $A$ into the identity matrix $I$ plus a matrix $N$ whose square is zero.<br>$N=A-I=\begin{pmatrix}3-1&-4\\1&-1-1\end{pmatrix}=\begin{pmatrix}2&-4\\1&-2\end{pmatrix}$.<br>$N^2=\begin{pmatrix}4-4&-8+8\\2-2&-4+4\end{pmatrix}=0$.<br>Then $A^2=(I+N)^2=I+2N+N^2=I+2N$.<br>$A^3=(I+2N)(I+N)=I+3N+2N^2=I+3N$. In the same way, $A^n=I+nN$.<br>Put $n=50$: $A^{50}=I+50N=\begin{pmatrix}1+100&-200\\50&1-100\end{pmatrix}$.<br>$A^{50}=\begin{pmatrix}101&-200\\50&-99\end{pmatrix}$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/matrices?tab=practice">Practise all 59 questions free →</a></p>

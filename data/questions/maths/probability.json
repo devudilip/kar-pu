@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$P(A|B) = 0.2/0.5 = 0.4$. (Note $P(A|B) = P(A)$, so $A$ and $B$ are independent.)",
+      "explanation": "Conditional probability formula: $P(A|B) = \\dfrac{P(A\\cap B)}{P(B)}$.<br>Here $P(A|B)$ means the chance of $A$ when we already know $B$ has happened, and $A\\cap B$ means both happen.<br>Put in the numbers: $P(A|B) = \\dfrac{0.2}{0.5} = 0.4$.<br>Note: $P(A|B) = P(A)$ here, so $A$ and $B$ are independent.",
       "trick": "$P(A|B)=P(A\\cap B)/P(B)$. Divide intersection by the given event's probability."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$P(A\\cup B) = 0.3 + 0.4 - (0.3)(0.4) = 0.58$.",
+      "explanation": "Addition rule: $P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$, where $A\\cup B$ means at least one of them happens.<br>For independent events (one does not affect the other), $P(A\\cap B) = P(A)\\times P(B)$.<br>$P(A\\cap B) = 0.3\\times0.4 = 0.12$.<br>$P(A\\cup B) = 0.3 + 0.4 - 0.12 = 0.58$.<br>The option 0.7 is wrong because it forgets to subtract $P(A\\cap B)$.",
       "trick": "Independent $\\Rightarrow P(A\\cup B)=P(A)+P(B)-P(A)P(B)$, not just the sum."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$P(\\text{II}|R) = \\dfrac{\\tfrac12\\cdot\\tfrac5{11}}{\\tfrac12\\cdot\\tfrac37 + \\tfrac12\\cdot\\tfrac5{11}} = \\dfrac{5/11}{(33 + 35)/77} = \\dfrac{5}{11}\\times\\dfrac{77}{68} = \\dfrac{35}{68}$.",
+      "explanation": "Bayes' theorem finds the chance of a cause (the bag) when the result (red) is known:<br>$P(\\text{II}|R) = \\dfrac{P(\\text{II})\\,P(R|\\text{II})}{P(\\text{I})\\,P(R|\\text{I}) + P(\\text{II})\\,P(R|\\text{II})}$<br>Each bag has chance $\\tfrac12$. Bag I has 3 red out of 7, so $P(R|\\text{I}) = \\tfrac37$. Bag II has 5 red out of 11, so $P(R|\\text{II}) = \\tfrac5{11}$.<br>The $\\tfrac12$ is in every term, so it cancels: $P(\\text{II}|R) = \\dfrac{5/11}{3/7 + 5/11}$.<br>Bottom: $\\dfrac37 + \\dfrac5{11} = \\dfrac{33 + 35}{77} = \\dfrac{68}{77}$.<br>$P(\\text{II}|R) = \\dfrac5{11}\\times\\dfrac{77}{68} = \\dfrac{35}{68}$.",
       "trick": "Bayes: (prior$\\times$likelihood for II) over (sum across all bags of prior$\\times$likelihood)."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "${}^5C_3\\left(\\tfrac12\\right)^5 = \\dfrac{10}{32} = \\dfrac{5}{16}$.",
+      "explanation": "Binomial formula: $P(X = r) = {}^nC_r\\,p^r q^{n-r}$.<br>Here $n$ = number of tosses, $r$ = number of heads wanted, $p$ = chance of a head, $q = 1 - p$.<br>$n = 5$, $r = 3$, $p = q = \\tfrac12$.<br>${}^5C_3 = \\dfrac{5\\times4\\times3}{3\\times2\\times1} = 10$.<br>$P(X = 3) = 10\\left(\\tfrac12\\right)^3\\left(\\tfrac12\\right)^2 = \\dfrac{10}{32} = \\dfrac5{16}$.",
       "trick": "Binomial: $P(X{=}r)={}^nC_rp^rq^{n-r}$. Plug in $n,r$ and $p=q=1/2$ for coins."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Mean $= np = 3$; variance $= npq = 10\\times0.3\\times0.7 = 2.1$.",
+      "explanation": "For a binomial distribution, mean $= np$ and variance $= npq$.<br>Here $n$ = number of trials, $p$ = chance of success, $q = 1 - p$ = chance of failure.<br>$q = 1 - 0.3 = 0.7$.<br>Mean $= 10\\times0.3 = 3$.<br>Variance $= 10\\times0.3\\times0.7 = 2.1$.<br>So the answer is 3, 2.1.",
       "trick": "Mean$=np$, variance$=npq$. Variance is always less than the mean."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$k(1+2+3) = 1 \\Rightarrow k = \\tfrac16$. $E(X) = \\tfrac16(1 + 4 + 9) = \\tfrac{14}{6} = \\tfrac73$.",
+      "explanation": "Two facts are needed: all the probabilities add up to 1, and the mean is $E(X) = \\sum x\\,P(X = x)$ (multiply each value by its probability and add).<br>Find $k$: $k + 2k + 3k = 1$, so $6k = 1$ and $k = \\tfrac16$.<br>The probabilities are $\\tfrac16, \\tfrac26, \\tfrac36$ for $x = 1, 2, 3$.<br>$E(X) = 1\\cdot\\tfrac16 + 2\\cdot\\tfrac26 + 3\\cdot\\tfrac36 = \\dfrac{1 + 4 + 9}{6} = \\dfrac{14}6 = \\dfrac73$.",
       "trick": "Sum of all probabilities $=1$ gives $k$; then $E(X)=\\sum x_ip_i$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Given the first die is 4, the second must be 3: probability $1/6$.",
+      "explanation": "Conditional probability: once we know an event has happened, we count only the outcomes in that event.<br>The first die shows 4, so the possible outcomes are (4,1), (4,2), (4,3), (4,4), (4,5), (4,6). That is 6 outcomes.<br>The sum is 7 only for (4,3). That is 1 outcome.<br>Probability $= \\dfrac16$.<br>$\\dfrac1{36}$ is wrong because it counts all 36 outcomes and ignores the given information.",
       "trick": "Given the first die's value, only the second die is uncertain. Probability is $1/6$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$P(A) + P(B) = P(A\\cup B) + P(A\\cap B) = 0.8$; so $P(A') + P(B') = 2 - 0.8 = 1.2$.",
+      "explanation": "Addition rule: $P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$.<br>So $P(A) + P(B) = P(A\\cup B) + P(A\\cap B) = 0.6 + 0.2 = 0.8$.<br>$A'$ means $A$ does not happen, and $P(A') = 1 - P(A)$. In the same way, $P(B') = 1 - P(B)$.<br>$P(A') + P(B') = 2 - [P(A) + P(B)]$<br>$= 2 - 0.8 = 1.2$.",
       "trick": "$P(A')+P(B')=2-[P(A)+P(B)]$, and $P(A)+P(B)=P(A\\cup B)+P(A\\cap B)$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "12 face cards, of which 4 are kings: $4/12 = 1/3$.",
+      "explanation": "Once we know the card is a face card, we count only the face cards.<br>Face cards are the jack, queen and king. There are 4 suits, so there are $3\\times4 = 12$ face cards.<br>The kings among them are 4.<br>$P(\\text{king}|\\text{face card}) = \\dfrac4{12} = \\dfrac13$.<br>$\\dfrac1{13}$ is wrong because it is the chance of a king from all 52 cards.",
       "trick": "Among 12 face cards, exactly 4 are kings: ratio $4/12$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P = P(A_T)P(B_F) + P(A_F)P(B_T) = \\tfrac45\\cdot\\tfrac14 + \\tfrac15\\cdot\\tfrac34 = \\tfrac{4 + 3}{20} = \\tfrac7{20}$.",
+      "explanation": "They contradict each other when one tells the truth and the other lies.<br>A: truth $= 80\\% = \\tfrac45$, lie $= 1 - \\tfrac45 = \\tfrac15$.<br>B: truth $= 75\\% = \\tfrac34$, lie $= 1 - \\tfrac34 = \\tfrac14$.<br>A and B speak independently, so we multiply their chances.<br>A true, B lies: $\\tfrac45\\times\\tfrac14 = \\tfrac4{20}$.<br>A lies, B true: $\\tfrac15\\times\\tfrac34 = \\tfrac3{20}$.<br>Add the two cases: $\\tfrac4{20} + \\tfrac3{20} = \\tfrac7{20}$.",
       "trick": "Contradiction $=$ (A true, B false) $+$ (A false, B true). Add the two products."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Mutually exclusive would need $P(A\\cup B) = 1.1 > 1$, impossible. Independence is not forced; $P(A\\cap B) = 0.3$ only if independent.",
+      "explanation": "Mutually exclusive means the two events cannot happen together, so $P(A\\cap B) = 0$ and $P(A\\cup B) = P(A) + P(B)$.<br>If $A$ and $B$ were mutually exclusive, $P(A\\cup B) = 0.5 + 0.6 = 1.1$.<br>A probability can never be more than 1, so this is impossible.<br>So $A$ and $B$ cannot be mutually exclusive.<br>Why not the others: $P(A\\cap B) = 0.5\\times0.6 = 0.3$ is true only if $A$ and $B$ are independent, and the question does not tell us that.",
       "tip": "$P(A\\cap B) \\ge P(A) + P(B) - 1 = 0.1$ always.",
       "trick": "Check mutual exclusivity via $P(A\\cup B)\\le1$; if it forces $>1$, it's impossible."
     },
@@ -167,7 +167,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$A', B'$ are also independent: $P(A')P(B') = \\tfrac23\\cdot\\tfrac34 = \\tfrac12$.",
+      "explanation": "$A'$ means $A$ does not happen, and $P(A') = 1 - P(A)$.<br>Fact: if $A$ and $B$ are independent, then $A'$ and $B'$ are also independent. So $P(A'\\cap B') = P(A')\\times P(B')$.<br>$P(A') = 1 - \\tfrac13 = \\tfrac23$.<br>$P(B') = 1 - \\tfrac14 = \\tfrac34$.<br>$P(A'\\cap B') = \\tfrac23\\times\\tfrac34 = \\tfrac6{12} = \\tfrac12$.",
       "trick": "If $A,B$ independent, so are $A',B'$. Just multiply $P(A')\\cdot P(B')$."
     },
     {
@@ -181,7 +181,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$npq = 3$, $np = 4 \\Rightarrow q = \\tfrac34$, $p = \\tfrac14$, $n = 4/p = 16$.",
+      "explanation": "For a binomial distribution, mean $= np$ and variance $= npq$.<br>Here $n$ = number of trials, $p$ = chance of success, $q = 1 - p$.<br>Given $np = 4$ and $npq = 3$.<br>Divide variance by mean: $q = \\dfrac{npq}{np} = \\dfrac34$.<br>So $p = 1 - \\tfrac34 = \\tfrac14$.<br>From $np = 4$: $n\\times\\tfrac14 = 4$, so $n = 16$.",
       "trick": "$q=\\text{variance}/\\text{mean}$, then $p=1-q$, then $n=\\text{mean}/p$."
     },
     {
@@ -195,7 +195,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Outcomes with 2 or 3 heads: 3 + 1 = 4 of 8.",
+      "explanation": "Probability $= \\dfrac{\\text{favourable outcomes}}{\\text{total outcomes}}$.<br>Each coin has 2 results, so three coins give $2^3 = 8$ outcomes.<br>At least two heads means 2 heads or 3 heads.<br>2 heads: HHT, HTH, THH (3 outcomes).<br>3 heads: HHH (1 outcome).<br>Probability $= \\dfrac{3 + 1}8 = \\dfrac12$.<br>$\\dfrac38$ is wrong because it leaves out HHH.",
       "trick": "List all 8 outcomes of 3 coins; count those with at least 2 heads."
     },
     {
@@ -209,7 +209,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "At least one 6: 11 outcomes. Among them sum 9: (6,3) and (3,6) → $2/11$.",
+      "explanation": "Once we know at least one throw shows a 6, we count only those outcomes.<br>First throw 6: 6 outcomes. Second throw 6: 6 outcomes. (6,6) is counted twice, so the total is $6 + 6 - 1 = 11$.<br>Among these, the sum is 9 for (6,3) and (3,6). That is 2 outcomes.<br>Probability $= \\dfrac2{11}$.<br>(4,5) and (5,4) also add to 9, but they have no 6, so they are not counted.",
       "trick": "A condition narrows the sample space. Count only outcomes meeting it, then find matches."
     },
     {
@@ -223,7 +223,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\mu = 0.5 + 0.6 = 1.1$; $E(X^2) = 0.5 + 1.2 = 1.7$; variance $= 1.7 - 1.21 = 0.49$.",
+      "explanation": "Variance formula: $\\text{Var}(X) = E(X^2) - [E(X)]^2$.<br>$E(X) = \\sum x\\,P(x)$ is the mean, and $E(X^2) = \\sum x^2 P(x)$.<br>$E(X) = 0(0.2) + 1(0.5) + 2(0.3) = 1.1$.<br>$E(X^2) = 0^2(0.2) + 1^2(0.5) + 2^2(0.3) = 0.5 + 1.2 = 1.7$.<br>$\\text{Var}(X) = 1.7 - (1.1)^2 = 1.7 - 1.21 = 0.49$.",
       "trick": "Variance $=E(X^2)-[E(X)]^2$. Always compute both moments first."
     },
     {
@@ -265,7 +265,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "There are 12 face cards, of which 6 (hearts and diamonds) are red: $6/12=1/2$.",
+      "explanation": "Once we know the card is a face card, we count only the face cards.<br>Face cards are the jack, queen and king of each of the 4 suits: $3\\times4 = 12$ cards.<br>The red suits are hearts and diamonds, so the red face cards are $3\\times2 = 6$.<br>$P(\\text{red}|\\text{face card}) = \\dfrac6{12} = \\dfrac12$.",
       "trick": "Half of all face cards are red (hearts $+$ diamonds): ratio $6/12$."
     },
     {
@@ -293,7 +293,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Mean $=np=8\\times0.5=4$.",
+      "explanation": "For a binomial distribution, mean $= np$.<br>Here $n$ is the number of trials and $p$ is the chance of success in one trial.<br>Mean $= 8\\times0.5 = 4$.<br>The option 2 is the variance, $npq = 8\\times0.5\\times0.5$, not the mean.",
       "trick": "Mean of binomial $=np$. Direct formula, no need for the full distribution."
     },
     {
@@ -335,7 +335,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since $P(A\\cap B)\\le P(A)=0$, we get $P(A|B)=P(A\\cap B)/P(B)=0$.",
+      "explanation": "Conditional probability formula: $P(A|B) = \\dfrac{P(A\\cap B)}{P(B)}$, the chance of $A$ when $B$ has happened.<br>$A\\cap B$ (both happen) is a part of $A$, so its probability cannot be more than $P(A)$.<br>$P(A) = 0$, so $P(A\\cap B) = 0$.<br>$P(A|B) = \\dfrac0{P(B)} = 0$.<br>It is not undefined, because the bottom number $P(B)$ is not 0.",
       "trick": "If $P(A)=0$, then $P(A\\cap B)=0$ too, so $P(A|B)=0$ regardless of $B$."
     },
     {
@@ -349,7 +349,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$P=\\dfrac{6}{10}\\times\\dfrac{5}{9}=\\dfrac{30}{90}=\\dfrac13$.",
+      "explanation": "Multiplication rule: $P(\\text{both black}) = P(\\text{1st black})\\times P(\\text{2nd black}|\\text{1st black})$.<br>First draw: 6 black out of 10 balls, so the chance is $\\dfrac6{10}$.<br>Without replacement means the first ball is not put back. Now 5 black balls are left out of 9, so the chance is $\\dfrac59$.<br>$P = \\dfrac6{10}\\times\\dfrac59 = \\dfrac{30}{90} = \\dfrac13$.",
       "trick": "Without replacement: multiply successive fractions, denominator shrinks by 1 each draw."
     },
     {
@@ -363,7 +363,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$P=2(0.6)(0.4)=0.48$.",
+      "explanation": "The two tosses are independent, so we multiply the chances of the two results.<br>$P(H) = 0.6$, so $P(T) = 1 - 0.6 = 0.4$.<br>Exactly one head can happen in two ways: HT or TH.<br>$P(HT) = 0.6\\times0.4 = 0.24$.<br>$P(TH) = 0.4\\times0.6 = 0.24$.<br>Total $= 0.24 + 0.24 = 0.48$.<br>The option 0.24 is wrong because it counts only one of the two orders.",
       "trick": "Exactly one head in 2 tosses: $2p(1-p)$, not $p^2$."
     },
     {
@@ -377,7 +377,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P(\\text{red})=\\tfrac12\\cdot\\tfrac25+\\tfrac12\\cdot\\tfrac45=\\tfrac15+\\tfrac25=\\tfrac35$. $P(\\text{I}|\\text{red})=\\dfrac{1/5}{3/5}=\\dfrac13$.",
+      "explanation": "Bayes' theorem finds the chance of a cause (the bag) when the result (red) is known:<br>$P(\\text{I}|R) = \\dfrac{P(\\text{I})\\,P(R|\\text{I})}{P(R)}$<br>Each bag has chance $\\tfrac12$. Bag I has 2 red out of 5 and Bag II has 4 red out of 5.<br>Red through Bag I: $\\tfrac12\\times\\tfrac25 = \\tfrac15$.<br>Red through Bag II: $\\tfrac12\\times\\tfrac45 = \\tfrac25$.<br>Total chance of red: $P(R) = \\tfrac15 + \\tfrac25 = \\tfrac35$.<br>$P(\\text{I}|R) = \\dfrac{1/5}{3/5} = \\dfrac13$.",
       "trick": "Bayes: compute $P(\\text{red})$ via total probability first, then invert for the specific bag."
     },
     {
@@ -391,7 +391,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$E(X)=(-1)(0.3)+0(0.4)+1(0.3)=-0.3+0.3=0$.",
+      "explanation": "$E(X)$ is the mean (expected value) of $X$: $E(X) = \\sum x\\,P(x)$.<br>This means multiply each value by its probability and add.<br>$E(X) = (-1)(0.3) + 0(0.4) + 1(0.3)$<br>$= -0.3 + 0 + 0.3 = 0$.",
       "trick": "Symmetric distribution around 0 $\\Rightarrow E(X)=0$ by symmetry, skip the computation."
     },
     {
@@ -405,7 +405,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Sums of 10, 11, 12 occur in $3+2+1=6$ of the 36 outcomes, giving $6/36=1/6$.",
+      "explanation": "Two dice give $6\\times6 = 36$ equally likely outcomes.<br>At least 10 means the sum is 10, 11 or 12.<br>Sum 10: (4,6), (5,5), (6,4), which is 3 outcomes.<br>Sum 11: (5,6), (6,5), which is 2 outcomes.<br>Sum 12: (6,6), which is 1 outcome.<br>Probability $= \\dfrac{3 + 2 + 1}{36} = \\dfrac6{36} = \\dfrac16$.",
       "trick": "Count favourable outcomes for sums 10, 11, 12 (3+2+1=6) out of 36."
     },
     {
@@ -419,7 +419,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$P(A)P(B)=0.5\\times0.3=0.15=P(A\\cap B)$, so $A$ and $B$ are independent.",
+      "explanation": "Test for independence: $A$ and $B$ are independent if $P(A\\cap B) = P(A)\\times P(B)$.<br>$P(A)\\times P(B) = 0.5\\times0.3 = 0.15$.<br>The given $P(A\\cap B)$ is also 0.15, so the test is passed. $A$ and $B$ are independent.<br>They are not mutually exclusive, because that needs $P(A\\cap B) = 0$.<br>The option with $P(A) + P(B)$ is wrong because the test uses the product, not the sum.",
       "trick": "Verify independence by checking if $P(A\\cap B)$ equals $P(A)\\times P(B)$ exactly."
     },
     {
@@ -433,7 +433,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$P(\\text{defective})=0.6(0.02)+0.4(0.03)=0.012+0.012=0.024$.",
+      "explanation": "Theorem of total probability: add the chance of a defective item through each machine.<br>$P(D) = P(M_1)\\,P(D|M_1) + P(M_2)\\,P(D|M_2)$, where $D$ means defective.<br>Through M1: $60\\%$ of $2\\% = 0.6\\times0.02 = 0.012$.<br>Through M2: $40\\%$ of $3\\% = 0.4\\times0.03 = 0.012$.<br>$P(D) = 0.012 + 0.012 = 0.024$.<br>Adding 2% and 3% to get 0.05 is wrong, because each machine makes only a part of the items.",
       "trick": "Total probability: weight each machine's defect rate by its production share, then sum."
     },
     {
@@ -447,7 +447,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P(X=0)={}^6C_0\\left(\\tfrac13\\right)^0\\left(\\tfrac23\\right)^6=\\left(\\tfrac23\\right)^6=\\dfrac{64}{729}$.",
+      "explanation": "Binomial formula: $P(X = r) = {}^nC_r\\,p^r q^{n-r}$.<br>Here $n$ = number of trials, $r$ = number of successes, $p$ = chance of success, $q = 1 - p$.<br>$n = 6$, $r = 0$, $p = \\tfrac13$, $q = \\tfrac23$.<br>${}^6C_0 = 1$ and $\\left(\\tfrac13\\right)^0 = 1$.<br>$P(X = 0) = \\left(\\tfrac23\\right)^6 = \\dfrac{2^6}{3^6} = \\dfrac{64}{729}$.",
       "trick": "$P(X{=}0)$ for a binomial is just $q^n$. No combinations needed."
     },
     {
@@ -461,7 +461,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Sum is even in 18 of 36 outcomes; among these, the 6 'doubles' outcomes (all of which have even sum) give both dice equal, so $P=6/18=1/3$.",
+      "explanation": "Once we know the sum is even, we count only the outcomes with an even sum.<br>The sum is even when both dice are odd or both are even.<br>Both odd: $3\\times3 = 9$ outcomes. Both even: $3\\times3 = 9$ outcomes. Total $= 18$.<br>Same number on both dice: (1,1), (2,2), (3,3), (4,4), (5,5), (6,6). That is 6 outcomes, and all of them have an even sum.<br>Probability $= \\dfrac6{18} = \\dfrac13$.",
       "trick": "Given sum even, doubles automatically qualify. Count them among the even-sum outcomes."
     },
     {
@@ -475,7 +475,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$P(A)=0.6(0.05)+0.4(0.10)=0.03+0.04=0.07$. $P(\\text{girl}|A)=\\dfrac{0.04}{0.07}=\\dfrac47$.",
+      "explanation": "Bayes' theorem finds the chance of a cause (girl) when the result (A grade) is known:<br>$P(\\text{girl}|A) = \\dfrac{P(\\text{girl})\\,P(A|\\text{girl})}{P(A)}$, where $A$ means scoring an A grade.<br>Boys with an A grade: $0.6\\times0.05 = 0.03$.<br>Girls with an A grade: $0.4\\times0.10 = 0.04$.<br>Total: $P(A) = 0.03 + 0.04 = 0.07$.<br>$P(\\text{girl}|A) = \\dfrac{0.04}{0.07} = \\dfrac47$.",
       "trick": "Bayes: numerator is (group's prior $\\times$ its rate); denominator sums both groups."
     },
     {
@@ -489,7 +489,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$E(X)=0.5+0.5=1$; $E(X^2)=0.5+1=1.5$; variance $=1.5-1^2=0.5$.",
+      "explanation": "Variance formula: $\\text{Var}(X) = E(X^2) - [E(X)]^2$.<br>$E(X) = \\sum x\\,P(x)$ is the mean, and $E(X^2) = \\sum x^2 P(x)$.<br>$E(X) = 0(0.25) + 1(0.5) + 2(0.25) = 1$.<br>$E(X^2) = 0^2(0.25) + 1^2(0.5) + 2^2(0.25) = 0.5 + 1 = 1.5$.<br>$\\text{Var}(X) = 1.5 - 1^2 = 0.5$.",
       "trick": "Symmetric distribution: still compute $E(X^2)-[E(X)]^2$, don't skip the calculation."
     },
     {
@@ -503,7 +503,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$P(W)=\\tfrac13\\left(\\tfrac35+\\tfrac13+\\tfrac56\\right)=\\tfrac13\\cdot\\tfrac{53}{30}=\\tfrac{53}{90}$. $P(A|W)=\\dfrac{\\tfrac13\\cdot\\tfrac35}{\\tfrac{53}{90}}=\\dfrac{1/5}{53/90}=\\dfrac{18}{53}$.",
+      "explanation": "Bayes' theorem finds the chance of a cause (the urn) when the result (white, $W$) is known:<br>$P(A|W) = \\dfrac{P(A)\\,P(W|A)}{P(A)\\,P(W|A) + P(B)\\,P(W|B) + P(C)\\,P(W|C)}$<br>Each urn has chance $\\tfrac13$, so the $\\tfrac13$ cancels from every term.<br>Chance of white: Urn A $= \\tfrac35$, Urn B $= \\tfrac26 = \\tfrac13$, Urn C $= \\tfrac56$.<br>Bottom: $\\tfrac35 + \\tfrac13 + \\tfrac56 = \\dfrac{18 + 10 + 25}{30} = \\dfrac{53}{30}$.<br>Top: $\\tfrac35 = \\dfrac{18}{30}$.<br>$P(A|W) = \\dfrac{18/30}{53/30} = \\dfrac{18}{53}$.",
       "trick": "Three-source Bayes: weight each urn equally, sum all white-ball likelihoods for the denominator."
     },
     {
@@ -517,7 +517,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$P(X\\ge4)={}^5C_4\\left(\\tfrac12\\right)^5+{}^5C_5\\left(\\tfrac12\\right)^5=\\dfrac{5+1}{32}=\\dfrac{6}{32}=\\dfrac{3}{16}$.",
+      "explanation": "Binomial formula: $P(X = r) = {}^nC_r\\,p^r q^{n-r}$.<br>Here $n$ = number of tosses, $r$ = number of heads, $p$ = chance of a head, $q = 1 - p$.<br>$n = 5$ and $p = q = \\tfrac12$, so $p^r q^{n-r} = \\left(\\tfrac12\\right)^5 = \\tfrac1{32}$ every time.<br>At least 4 heads means 4 heads or 5 heads.<br>4 heads: ${}^5C_4\\times\\tfrac1{32} = \\tfrac5{32}$.<br>5 heads: ${}^5C_5\\times\\tfrac1{32} = \\tfrac1{32}$.<br>Total $= \\tfrac6{32} = \\tfrac3{16}$.",
       "trick": "At least 4 heads: sum only $P(X{=}4)$ and $P(X{=}5)$, two terms."
     },
     {
@@ -531,7 +531,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$P(\\text{none})=(0.7)(0.6)(0.2)=0.084$, so $P(\\text{at least one})=1-0.084=0.916$.",
+      "explanation": "At least one occurs is the opposite of none occurs. So $P(\\text{at least one}) = 1 - P(\\text{none})$.<br>The chance that each one does not occur is $1 - P$:<br>$P(A') = 0.7$, $P(B') = 0.6$, $P(C') = 0.2$.<br>The events are independent, so we multiply: $P(\\text{none}) = 0.7\\times0.6\\times0.2 = 0.084$.<br>$P(\\text{at least one}) = 1 - 0.084 = 0.916$.<br>The option 0.096 is $0.3\\times0.4\\times0.8$, the chance that all three occur.",
       "trick": "At least one of several independents: $1-$ product of all 'none' probabilities."
     },
     {
@@ -545,7 +545,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$P(X=2)={}^4C_2(0.1)^2(0.9)^2=6(0.01)(0.81)=0.0486$.",
+      "explanation": "Binomial formula: $P(X = r) = {}^nC_r\\,p^r q^{n-r}$.<br>Here $n$ = number of items, $r$ = number of defective items, $p$ = chance that an item is defective, $q = 1 - p$.<br>$n = 4$, $r = 2$, $p = 0.1$, $q = 0.9$.<br>${}^4C_2 = \\dfrac{4\\times3}{2\\times1} = 6$.<br>$P(X = 2) = 6\\times(0.1)^2\\times(0.9)^2$<br>$= 6\\times0.01\\times0.81 = 0.0486$.",
       "trick": "Binomial with small $n$: plug straight into ${}^nC_rp^rq^{n-r}$, no shortcuts needed."
     },
     {
@@ -559,7 +559,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$10k=1\\Rightarrow k=0.1$. $E(X)=3$, $E(X^2)=10$, so variance $=10-9=1$.",
+      "explanation": "All the probabilities add up to 1: $k + 2k + 3k + 4k = 10k = 1$, so $k = 0.1$.<br>The probabilities are 0.1, 0.2, 0.3, 0.4 for $x = 1, 2, 3, 4$.<br>Variance formula: $\\text{Var}(X) = E(X^2) - [E(X)]^2$, where $E(X) = \\sum x\\,P(x)$ is the mean and $E(X^2) = \\sum x^2 P(x)$.<br>$E(X) = 1(0.1) + 2(0.2) + 3(0.3) + 4(0.4) = 0.1 + 0.4 + 0.9 + 1.6 = 3$.<br>$E(X^2) = 1(0.1) + 4(0.2) + 9(0.3) + 16(0.4) = 0.1 + 0.8 + 2.7 + 6.4 = 10$.<br>$\\text{Var}(X) = 10 - 3^2 = 1$.<br>So $k = 0.1$ and Var $= 1$.",
       "trick": "Sum of $k$-multiples $=1$ gives $k$; then variance is $E(X^2)-[E(X)]^2$ as usual."
     },
     {
@@ -573,7 +573,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$P(A|B) = \\dfrac{3/10}{2/5} = \\dfrac34$. So $P(A'|B) = 1 - \\dfrac34 = \\dfrac14$.",
+      "explanation": "Conditional probability formula: $P(A|B) = \\dfrac{P(A\\cap B)}{P(B)}$, the chance of $A$ when $B$ has happened.<br>$P(A|B) = \\dfrac{3/10}{2/5} = \\dfrac3{10}\\times\\dfrac52 = \\dfrac{15}{20} = \\dfrac34$.<br>$A'$ means $A$ does not happen. When $B$ has happened, either $A$ happens or it does not, so $P(A'|B) = 1 - P(A|B)$.<br>$P(A'|B) = 1 - \\dfrac34 = \\dfrac14$.<br>The option $\\dfrac34$ is $P(A|B)$, not $P(A'|B)$.",
       "trick": "$P(A'|B) = 1 - P(A|B)$. The given event $B$ stays the same."
     },
     {
@@ -587,7 +587,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since $A \\subset B$, $A\\cap B = A$. So $P(B|A) = \\dfrac{P(A\\cap B)}{P(A)} = \\dfrac{0.3}{0.3} = 1$.",
+      "explanation": "Conditional probability formula: $P(B|A) = \\dfrac{P(A\\cap B)}{P(A)}$, the chance of $B$ when $A$ has happened.<br>$A\\subset B$ means every outcome of $A$ is also in $B$. So the common part $A\\cap B$ is $A$ itself.<br>$P(A\\cap B) = P(A) = 0.3$.<br>$P(B|A) = \\dfrac{0.3}{0.3} = 1$.<br>In words: if $A$ happens, $B$ must also happen.<br>The option 0.5 is $P(A|B) = \\dfrac{0.3}{0.6}$, which is the other way round.",
       "trick": "If $A \\subset B$ and $P(A) \\ne 0$, then $P(B|A) = 1$, because $B$ happens every time $A$ happens."
     },
     {
@@ -601,7 +601,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The sum of all probabilities is 1. So $0.1 + 6k = 1$ and $k = 0.15$. Then $P(X\\ge2) = 2k + 3k = 5k = 0.75$.",
+      "explanation": "All the probabilities of a random variable add up to 1.<br>$0.1 + k + 2k + 3k = 1$, so $0.1 + 6k = 1$.<br>$6k = 0.9$, so $k = 0.15$.<br>$X\\ge2$ means $X = 2$ or $X = 3$.<br>$P(X\\ge2) = 2k + 3k = 5k = 5\\times0.15 = 0.75$.",
       "trick": "First use total probability $= 1$ to find $k$. Then add only the terms asked for."
     },
     {
@@ -615,7 +615,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$P(1) = \\dfrac26$, $P(2) = \\dfrac36$, $P(3) = \\dfrac16$. Mean $= \\dfrac{1(2) + 2(3) + 3(1)}{6} = \\dfrac{11}{6}$.",
+      "explanation": "Mean of a random variable: $E(X) = \\sum x\\,P(x)$ (multiply each value by its probability and add).<br>The die has 6 faces: 1 is on two faces, 2 is on three faces, 3 is on one face.<br>So $P(1) = \\dfrac26$, $P(2) = \\dfrac36$, $P(3) = \\dfrac16$.<br>$E(X) = 1\\cdot\\dfrac26 + 2\\cdot\\dfrac36 + 3\\cdot\\dfrac16$<br>$= \\dfrac{2 + 6 + 3}6 = \\dfrac{11}6$.<br>The option 2 is the average of 1, 2 and 3. It is wrong because the three numbers are not equally likely.",
       "trick": "Mean $= \\sum x_ip_i$. Give each number its own weight, do not just average the different numbers."
     },
     {
@@ -629,7 +629,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$P(\\text{no 6 in two throws}) = \\dfrac56 \\times \\dfrac56 = \\dfrac{25}{36}$. So the required probability is $1 - \\dfrac{25}{36} = \\dfrac{11}{36}$.",
+      "explanation": "At least one 6 is the opposite of no 6. So $P(\\text{at least one 6}) = 1 - P(\\text{no 6})$.<br>In one throw, $P(\\text{no 6}) = \\dfrac56$, because 5 of the 6 faces are not 6.<br>The two throws are independent, so we multiply: $P(\\text{no 6 in two throws}) = \\dfrac56\\times\\dfrac56 = \\dfrac{25}{36}$.<br>$P(\\text{at least one 6}) = 1 - \\dfrac{25}{36} = \\dfrac{11}{36}$.<br>$\\dfrac16 + \\dfrac16 = \\dfrac13$ is wrong because it counts (6,6) twice.",
       "trick": "$P(\\text{at least one}) = 1 - P(\\text{none})$."
     },
     {
@@ -643,7 +643,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The possible cases with at least one boy are BB, BG and GB. Only BB is favourable. So the probability is $\\dfrac13$.",
+      "explanation": "Write the children in order, elder first (B = boy, G = girl). The 4 equally likely cases are BB, BG, GB, GG.<br>We are told at least one is a boy, so GG is removed. Three cases are left: BB, BG, GB.<br>Both are boys only in BB, which is 1 case.<br>Probability $= \\dfrac13$.<br>$\\dfrac12$ is tempting, but it is the answer only if we are told that one particular child, such as the elder, is a boy.",
       "trick": "The given condition cuts down the sample space. Count only the cases that satisfy it."
     },
     {
@@ -657,7 +657,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$P(A) = 0.4$. For independent events, $P(A'\\cap B') = P(A')P(B')$. So $1 - 0.7 = 0.6 \\times P(B')$, $P(B') = 0.5$ and $P(B) = 0.5$.",
+      "explanation": "Addition rule for independent events: $P(A\\cup B) = P(A) + P(B) - P(A)\\,P(B)$.<br>The last term is $P(A\\cap B)$, which equals $P(A)\\,P(B)$ because $A$ and $B$ are independent.<br>$P(A) = 1 - P(A') = 1 - 0.6 = 0.4$. Let $P(B) = x$.<br>$0.7 = 0.4 + x - 0.4x$.<br>$0.3 = 0.6x$, so $x = \\dfrac{0.3}{0.6} = 0.5$.<br>So $P(B) = 0.5$.<br>The option 0.3 is wrong because it forgets to subtract $P(A\\cap B)$.",
       "trick": "For independent events, $1 - P(A\\cup B) = P(A')P(B')$. This is faster than the addition formula."
     },
     {
@@ -671,7 +671,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34 + \\dfrac12\\cdot\\dfrac13\\cdot\\dfrac34 + \\dfrac12\\cdot\\dfrac23\\cdot\\dfrac14 = \\dfrac{6+3+2}{24} = \\dfrac{11}{24}$.",
+      "explanation": "Exactly one solves it means one student solves it and the other two fail.<br>Chance of failing $= 1 -$ chance of solving, so the three fail with chances $\\dfrac12, \\dfrac23, \\dfrac34$.<br>They work independently, so we multiply inside each case.<br>Only the first solves: $\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34 = \\dfrac6{24}$.<br>Only the second solves: $\\dfrac12\\cdot\\dfrac13\\cdot\\dfrac34 = \\dfrac3{24}$.<br>Only the third solves: $\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac14 = \\dfrac2{24}$.<br>Add the three cases: $\\dfrac{6 + 3 + 2}{24} = \\dfrac{11}{24}$.",
       "trick": "For exactly one, add three products. In each product one person succeeds and the other two fail."
     },
     {
@@ -685,7 +685,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "First red: $\\dfrac{4}{10}\\cdot\\dfrac{6}{12} = \\dfrac15$. First black: $\\dfrac{6}{10}\\cdot\\dfrac{4}{12} = \\dfrac15$. Total $= \\dfrac25$.",
+      "explanation": "Theorem of total probability: the second ball can be red in two ways (first red or first black), so find each and add.<br>At the start there are 4 red and 6 black balls, 10 in all. After the first draw there are 12 balls.<br>First red, chance $\\dfrac4{10}$: now 6 red out of 12. This way gives $\\dfrac4{10}\\times\\dfrac6{12} = \\dfrac15$.<br>First black, chance $\\dfrac6{10}$: still 4 red, now out of 12. This way gives $\\dfrac6{10}\\times\\dfrac4{12} = \\dfrac15$.<br>$P(\\text{second red}) = \\dfrac15 + \\dfrac15 = \\dfrac25$.",
       "trick": "When the drawn ball goes back with extra balls of its own colour, the chance of red on the second draw is the same as on the first draw."
     },
     {
@@ -699,7 +699,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "By Bayes' theorem, $\\dfrac{\\frac16\\cdot\\frac34}{\\frac16\\cdot\\frac34 + \\frac56\\cdot\\frac14} = \\dfrac{3}{3+5} = \\dfrac38$. Here he reports a six when he tells the truth about a six or lies about a non six.",
+      "explanation": "Bayes' theorem finds the chance of a cause (it is a six) when the result (he reports a six) is known:<br>$P(\\text{six}|\\text{report}) = \\dfrac{P(\\text{six})\\,P(\\text{report}|\\text{six})}{P(\\text{six})\\,P(\\text{report}|\\text{six}) + P(\\text{not six})\\,P(\\text{report}|\\text{not six})}$<br>It is a six and he tells the truth: $\\dfrac16\\times\\dfrac34 = \\dfrac3{24}$.<br>It is not a six and he lies: $\\dfrac56\\times\\dfrac14 = \\dfrac5{24}$.<br>$P(\\text{six}|\\text{report}) = \\dfrac{3/24}{3/24 + 5/24} = \\dfrac38$.<br>$\\dfrac34$ is wrong because it is only the chance that he tells the truth. It ignores how rare a six is.",
       "trick": "In Bayes problems, write (chance of case) $\\times$ (chance of report) for each case. Then divide the wanted one by the total."
     },
     {
@@ -713,7 +713,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Each coin has chance $\\dfrac13$, which cancels. So $P = \\dfrac{1}{1 + \\frac34 + \\frac12} = \\dfrac{1}{9/4} = \\dfrac49$.",
+      "explanation": "Bayes' theorem finds the chance of a cause (which coin) when the result (head, $H$) is known:<br>$P(C_1|H) = \\dfrac{P(C_1)\\,P(H|C_1)}{P(C_1)\\,P(H|C_1) + P(C_2)\\,P(H|C_2) + P(C_3)\\,P(H|C_3)}$<br>Each coin is chosen with chance $\\dfrac13$, so the $\\dfrac13$ cancels from every term.<br>Chance of a head: two headed coin $= 1$, biased coin $= 75\\% = \\dfrac34$, fair coin $= \\dfrac12$.<br>Bottom: $1 + \\dfrac34 + \\dfrac12 = \\dfrac94$.<br>$P(C_1|H) = \\dfrac1{9/4} = \\dfrac49$.",
       "trick": "If all cases are equally likely, the prior probabilities cancel in Bayes' theorem. Use only $P(A|E_i)$ divided by their sum."
     },
     {
@@ -727,7 +727,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P(\\text{ace}) = \\dfrac{4}{52} = \\dfrac1{13}$. One ace can come first or second. So $P(X=1) = 2\\cdot\\dfrac1{13}\\cdot\\dfrac{12}{13} = \\dfrac{24}{169}$.",
+      "explanation": "With replacement means the first card is put back, so the two draws are independent and we multiply their chances.<br>There are 4 aces in 52 cards: $P(\\text{ace}) = \\dfrac4{52} = \\dfrac1{13}$ and $P(\\text{not ace}) = 1 - \\dfrac1{13} = \\dfrac{12}{13}$.<br>$X = 1$ means exactly one ace. It can come first or second.<br>Ace then not ace: $\\dfrac1{13}\\times\\dfrac{12}{13} = \\dfrac{12}{169}$.<br>Not ace then ace: $\\dfrac{12}{13}\\times\\dfrac1{13} = \\dfrac{12}{169}$.<br>$P(X = 1) = \\dfrac{12}{169} + \\dfrac{12}{169} = \\dfrac{24}{169}$.",
       "trick": "For exactly one success in two independent trials, use $2pq$. Do not forget the 2."
     },
     {
@@ -741,7 +741,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Sum of probabilities: $a + b = 0.7$. Mean: $a + 2b + 0.6 = 1.7$, so $a + 2b = 1.1$. Subtract to get $b = 0.4$ and $a = 0.3$.",
+      "explanation": "Two facts give two equations: all the probabilities add up to 1, and the mean is $E(X) = \\sum x\\,P(x)$.<br>Sum: $0.1 + a + b + 0.2 = 1$, so $a + b = 0.7$. (1)<br>Mean: $0(0.1) + 1(a) + 2(b) + 3(0.2) = 1.7$.<br>So $a + 2b + 0.6 = 1.7$, which gives $a + 2b = 1.1$. (2)<br>Subtract (1) from (2): $b = 1.1 - 0.7 = 0.4$.<br>From (1): $a = 0.7 - 0.4 = 0.3$.<br>So $a = 0.3, b = 0.4$.",
       "trick": "Two unknown probabilities need two equations: $\\sum p_i = 1$ and $\\sum x_ip_i = E(X)$."
     },
     {
@@ -755,7 +755,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "(i) $\\dfrac12 + p = \\dfrac35$ gives $p = \\dfrac1{10}$. (ii) $\\dfrac12 + p - \\dfrac p2 = \\dfrac35$ gives $\\dfrac p2 = \\dfrac1{10}$, so $p = \\dfrac15$.",
+      "explanation": "Addition rule: $P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$.<br>(i) Mutually exclusive means they cannot happen together, so $P(A\\cap B) = 0$.<br>$\\dfrac35 = \\dfrac12 + p$, so $p = \\dfrac35 - \\dfrac12 = \\dfrac1{10}$.<br>(ii) Independent means $P(A\\cap B) = P(A)\\,P(B) = \\dfrac12\\times p = \\dfrac p2$.<br>$\\dfrac35 = \\dfrac12 + p - \\dfrac p2$, so $\\dfrac p2 = \\dfrac1{10}$ and $p = \\dfrac15$.<br>So the values are $\\dfrac1{10}, \\dfrac15$.",
       "trick": "Mutually exclusive: $P(A\\cap B) = 0$. Independent: $P(A\\cap B) = P(A)P(B)$."
     },
     {
@@ -769,7 +769,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$P(A) = \\dfrac5{26}$ and $P(A\\cap B) = \\dfrac25\\cdot\\dfrac5{13} = \\dfrac2{13}$. So $P(A\\cup B) = \\dfrac5{26} + \\dfrac{10}{26} - \\dfrac4{26} = \\dfrac{11}{26}$.",
+      "explanation": "Two formulas are needed:<br>Multiplication rule: $P(A\\cap B) = P(A|B)\\times P(B)$.<br>Addition rule: $P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$.<br>From $2P(A) = \\dfrac5{13}$, $P(A) = \\dfrac5{26}$. Also $P(B) = \\dfrac5{13} = \\dfrac{10}{26}$.<br>$P(A\\cap B) = \\dfrac25\\times\\dfrac5{13} = \\dfrac2{13} = \\dfrac4{26}$.<br>$P(A\\cup B) = \\dfrac5{26} + \\dfrac{10}{26} - \\dfrac4{26} = \\dfrac{11}{26}$.<br>The option $\\dfrac{15}{26}$ is wrong because it forgets to subtract $P(A\\cap B)$.",
       "trick": "$P(A\\cap B) = P(A|B) \\times P(B)$. Multiply by the probability of the event after the bar."
     },
     {
@@ -783,7 +783,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P(A'\\cap B') = 1 - P(A\\cup B) = 0.3$ and $P(B') = 0.4$. So $P(A'|B') = \\dfrac{0.3}{0.4} = 0.75$.",
+      "explanation": "Conditional probability formula: $P(A'|B') = \\dfrac{P(A'\\cap B')}{P(B')}$, where $A'$ means $A$ does not happen and $B'$ means $B$ does not happen.<br>$A'\\cap B'$ means neither happens. This is the opposite of at least one happening (De Morgan's law), so $P(A'\\cap B') = 1 - P(A\\cup B)$.<br>$P(A'\\cap B') = 1 - 0.7 = 0.3$.<br>$P(B') = 1 - 0.6 = 0.4$.<br>$P(A'|B') = \\dfrac{0.3}{0.4} = 0.75$.",
       "trick": "$P(A'|B') = \\dfrac{1 - P(A\\cup B)}{1 - P(B)}$, by De Morgan's law."
     },
     {
@@ -797,7 +797,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{P(A\\cap B)}{P(B)} = \\dfrac{P(A\\cap B)}{P(A)}$ and $P(A\\cap B) > 0$, so $P(A) = P(B)$. Then $1 = 2P(A) - P(A\\cap B)$. So $2P(A) = 1 + P(A\\cap B) > 1$ and $P(A) > \\dfrac12$.",
+      "explanation": "Conditional probability: $P(A|B) = \\dfrac{P(A\\cap B)}{P(B)}$ and $P(B|A) = \\dfrac{P(A\\cap B)}{P(A)}$.<br>These two are equal, and the top number $P(A\\cap B)$ is the same and not 0. So the bottom numbers are equal: $P(A) = P(B)$.<br>Addition rule: $P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$.<br>Put in $P(A\\cup B) = 1$ and $P(B) = P(A)$: $1 = 2P(A) - P(A\\cap B)$.<br>So $2P(A) = 1 + P(A\\cap B)$.<br>$P(A\\cap B)$ is more than 0, so $2P(A) > 1$ and $P(A) > \\dfrac12$.",
       "trick": "If $P(A|B) = P(B|A)$ and $P(A\\cap B) \\ne 0$, then $P(A) = P(B)$."
     },
     {
@@ -811,7 +811,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$9\\cdot{}^6C_4\\,p^4q^2 = {}^6C_2\\,p^2q^4$. Since ${}^6C_4 = {}^6C_2$, $9p^2 = q^2$ and $3p = q = 1 - p$. So $p = \\dfrac14$.",
+      "explanation": "Binomial formula: $P(X = r) = {}^nC_r\\,p^r q^{n-r}$, where $n$ = number of trials, $p$ = chance of success and $q = 1 - p$.<br>With $n = 6$: $P(X = 4) = {}^6C_4\\,p^4q^2$ and $P(X = 2) = {}^6C_2\\,p^2q^4$.<br>The condition is $9\\cdot{}^6C_4\\,p^4q^2 = {}^6C_2\\,p^2q^4$.<br>${}^6C_4 = {}^6C_2 = 15$, so they cancel. Divide both sides by $p^2q^2$: $9p^2 = q^2$.<br>Take the square root ($p$ and $q$ are positive): $3p = q$.<br>Put $q = 1 - p$: $3p = 1 - p$, so $4p = 1$ and $p = \\dfrac14$.",
       "trick": "${}^nC_r = {}^nC_{n-r}$, so these coefficients cancel. Then take the positive square root and put $q = 1 - p$."
     },
     {
@@ -825,7 +825,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "We need $1 - \\dfrac1{2^n} > 0.9$. So $\\dfrac1{2^n} < 0.1$ and $2^n > 10$. Since $2^3 = 8$ and $2^4 = 16$, the least $n$ is 4.",
+      "explanation": "At least one head is the opposite of no head. So $P(\\text{at least one head}) = 1 - P(\\text{no head})$.<br>No head in $n$ tosses means all tails: $P = \\left(\\dfrac12\\right)^n = \\dfrac1{2^n}$.<br>We need $1 - \\dfrac1{2^n} > 0.9$, so $\\dfrac1{2^n}$ must be less than $0.1$.<br>This means $2^n > 10$.<br>Try values: $2^3 = 8$ is too small, and $2^4 = 16$ is enough.<br>So the least $n$ is 4.",
       "trick": "For $n$ tosses of a fair coin, $P(\\text{at least one head}) = 1 - \\dfrac{1}{2^n}$."
     },
     {
@@ -839,7 +839,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$A$ can win on throw 1, 3, 5 and so on. $P = \\dfrac16 + \\left(\\dfrac56\\right)^2\\dfrac16 + \\left(\\dfrac56\\right)^4\\dfrac16 + \\cdots = \\dfrac{1/6}{1 - 25/36} = \\dfrac6{11}$.",
+      "explanation": "In one throw, the chance of a 6 is $\\dfrac16$ and the chance of no 6 is $\\dfrac56$.<br>$A$ throws on turns 1, 3, 5 and so on. For $A$ to win on turn 3, both $A$ and $B$ must first miss, which has chance $\\left(\\dfrac56\\right)^2 = \\dfrac{25}{36}$.<br>So $P(A\\text{ wins}) = \\dfrac16 + \\dfrac{25}{36}\\cdot\\dfrac16 + \\left(\\dfrac{25}{36}\\right)^2\\dfrac16 + \\cdots$<br>This is an infinite geometric series. Its sum is $\\dfrac a{1 - r}$, where $a$ = first term $= \\dfrac16$ and $r$ = common ratio $= \\dfrac{25}{36}$.<br>$P = \\dfrac{1/6}{1 - 25/36} = \\dfrac{1/6}{11/36} = \\dfrac16\\times\\dfrac{36}{11} = \\dfrac6{11}$.<br>It is more than $\\dfrac12$ because $A$ gets the first chance.",
       "trick": "In a two player turn game with success chance $p$ and $q = 1 - p$, the first player wins with probability $\\dfrac{p}{1 - q^2} = \\dfrac{1}{1+q}$."
     }
   ]

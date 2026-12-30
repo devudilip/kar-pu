@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$n(A\\cup B) = 20 + 30 - 10 = 40$.",
+      "explanation": "Formula for the union of two sets: $n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$.<br>Here $n(A)$ means the number of elements in $A$, $A\\cup B$ is everything in $A$ or $B$, and $A\\cap B$ is what is common to both.<br>We subtract $n(A\\cap B)$ because the common elements get counted twice, once in $A$ and once in $B$.<br>$n(A\\cup B) = 20 + 30 - 10$<br>$n(A\\cup B) = 40$.",
       "trick": "Union formula: add both, then subtract the overlap once."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$2^5 - 1 = 31$ (the set itself is excluded).",
+      "explanation": "A set with $n$ elements has $2^n$ subsets, because each element has 2 choices: in the subset or not in it.<br>A proper subset is any subset except the full set itself.<br>So the number of proper subsets $= 2^n - 1$.<br>Here $n = 5$, so $2^5 = 2\\times2\\times2\\times2\\times2 = 32$.<br>Proper subsets $= 32 - 1 = 31$.<br>32 is a tempting option, but it also counts the set itself.",
       "trick": "Proper subsets $= 2^n - 1$; exclude the set itself."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$P(\\phi) = \\{\\phi\\}$, which has one element.",
+      "explanation": "The power set $P(A)$ is the set of all subsets of $A$. If $A$ has $n$ elements, $P(A)$ has $2^n$ elements.<br>The empty set $\\phi$ has no elements, so $n = 0$.<br>Number of elements in $P(\\phi) = 2^0 = 1$.<br>That one element is $\\phi$ itself, because the empty set is a subset of every set. So $P(\\phi) = \\{\\phi\\}$.<br>0 is tempting, but it is the number of elements in $\\phi$, not in $P(\\phi)$.",
       "trick": "$P(\\phi) = \\{\\phi\\}$ always has exactly 1 element."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Every element of $A$ is in $B$, so the intersection is $A$ and the union is $B$.",
+      "explanation": "$A \\subset B$ means every element of $A$ is also in $B$.<br>$A\\cap B$ is the set of elements common to both. All of $A$ is common, so $A\\cap B = A$.<br>$A\\cup B$ is the set of elements in $A$ or $B$. $A$ adds nothing new to $B$, so $A\\cup B = B$.<br>Check with $A = \\{1,2\\}$, $B = \\{1,2,3\\}$: $A\\cap B = \\{1,2\\} = A$ and $A\\cup B = \\{1,2,3\\} = B$.<br>The answer is $A$, $B$ in that order.",
       "trick": "$A\\subset B$: intersection is smaller set $A$, union is bigger set $B$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "De Morgan's law.",
+      "explanation": "The complement $X'$ means all elements of the universal set $U$ that are not in $X$.<br>$(A\\cup B)'$ is the set of elements that are not in \"$A$ or $B$\".<br>Such an element is not in $A$ and also not in $B$, so it lies in both $A'$ and $B'$.<br>So $(A\\cup B)' = A'\\cap B'$. This is De Morgan's law.<br>$A'\\cup B'$ is tempting, but it equals $(A\\cap B)'$, which is the other De Morgan law.",
       "trick": "De Morgan: complement of union = intersection of complements."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$n(C\\cup F) = 25 + 20 - 10 = 35$; neither $= 60 - 35 = 25$.",
+      "explanation": "Let $C$ be the cricket players and $F$ the football players.<br>Formula: $n(C\\cup F) = n(C) + n(F) - n(C\\cap F)$, where $C\\cup F$ means at least one game and $C\\cap F$ means both games.<br>We subtract those who play both because they were counted twice.<br>$n(C\\cup F) = 25 + 20 - 10 = 35$<br>Neither $=$ total $-$ those who play at least one game<br>Neither $= 60 - 35 = 25$ students.",
       "trick": "Neither $=$ total $- n(A\\cup B)$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "A relation is a subset of $A\\times B$, which has 12 elements; number of subsets $= 2^{12}$.",
+      "explanation": "$A\\times B$ is the set of all ordered pairs $(a, b)$ with $a$ from $A$ and $b$ from $B$.<br>Number of pairs: $n(A\\times B) = n(A)\\times n(B) = 3\\times4 = 12$.<br>A relation from $A$ to $B$ is any subset of $A\\times B$.<br>A set with $m$ elements has $2^m$ subsets, since each element is either taken or left out.<br>Here $m = 12$, so the number of relations $= 2^{12}$.<br>12 is tempting, but it is only the number of ordered pairs.",
       "trick": "Relations from $A$ to $B$ $= 2^{n(A)n(B)}$, not $n(A)n(B)$ itself."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$-2$ is excluded (round bracket), 5 is included (square bracket).",
+      "explanation": "In interval notation, a round bracket ( or ) means the end point is not included. A square bracket [ or ] means it is included.<br>The left part is $-2 < x$. The sign $<$ does not allow $x = -2$, so we write $(-2$.<br>The right part is $x \\le 5$. The sign $\\le$ allows $x = 5$, so we write $5]$.<br>The set is $(-2, 5]$.",
       "trick": "Round bracket = point excluded, square bracket = point included."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "2 is the only even prime, so there is no even prime greater than 2. The others give $\\{2\\}$, $\\{0\\}$ and $\\{2\\}$ in order.",
+      "explanation": "An empty set has no elements at all. Check each option.<br>Even prime: 2 is even and prime, so the set is $\\{2\\}$.<br>Even prime greater than 2: every even number above 2 can be divided by 2, so it is not prime. No such number exists, so the set is empty.<br>Integers with $-1 < x < 1$: only 0 fits, so the set is $\\{0\\}$. This has one element, so it is not empty.<br>Natural numbers with $x^2 = 4$: $x = 2$, so the set is $\\{2\\}$.<br>The empty set is $\\{x : x \\text{ is an even prime greater than 2}\\}$.",
       "trick": "2 is the only even prime. Check that edge case first."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$A - B = \\{1,2\\}$, $B - A = \\{5,6\\}$; union $= \\{1,2,5,6\\}$ (the symmetric difference).",
+      "explanation": "$A - B$ means the elements that are in $A$ but not in $B$.<br>Remove 3 and 4 from $A$, since they are in $B$: $A - B = \\{1,2\\}$.<br>$B - A$ means the elements that are in $B$ but not in $A$.<br>Remove 3 and 4 from $B$: $B - A = \\{5,6\\}$.<br>The union $\\cup$ puts both together: $(A-B)\\cup(B-A) = \\{1,2,5,6\\}$.<br>This is called the symmetric difference of $A$ and $B$.",
       "trick": "$(A-B)\\cup(B-A)$ = elements belonging to exactly one set."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$2^n = 64 \\Rightarrow n = 6$.",
+      "explanation": "A set with $n$ elements has $2^n$ subsets, because each element is either in the subset or not in it (2 choices each).<br>Here $2^n = 64$.<br>Write 64 as a power of 2: $64 = 2\\times2\\times2\\times2\\times2\\times2 = 2^6$.<br>So $2^n = 2^6$, which gives $n = 6$.<br>$n(A) = 6$.",
       "trick": "Solve $2^n =$ given subset count for $n$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$x^2 - 5x + 6 = (x-2)(x-3) = 0 \\Rightarrow A = \\{2, 3\\}$, a proper subset of $B$.",
+      "explanation": "$A$ is the set of roots of $x^2 - 5x + 6 = 0$, so solve it first.<br>Find two numbers with product 6 and sum 5: they are 2 and 3.<br>$x^2 - 5x + 6 = (x-2)(x-3) = 0$<br>So $x = 2$ or $x = 3$, and $A = \\{2, 3\\}$.<br>$B = \\{2,3,4\\}$ contains both 2 and 3, so every element of $A$ is in $B$.<br>$B$ also has 4, which is not in $A$, so the sets are not equal.<br>Hence $A \\subset B$.",
       "trick": "Factor the equation into a set first, then compare with $B$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Only tea $= 60 - 30 = 30$; only coffee $= 50 - 30 = 20$; exactly one $= 50$.",
+      "explanation": "People who like both drinks are counted inside the 60 and also inside the 50. Take them out to find those who like only one.<br>Only tea $= n(T) - n(T\\cap C) = 60 - 30 = 30$, where $T\\cap C$ means those who like both.<br>Only coffee $= n(C) - n(T\\cap C) = 50 - 30 = 20$<br>Exactly one $=$ only tea $+$ only coffee $= 30 + 20 = 50$.<br>80 is tempting, but it is $n(T\\cup C) = 60 + 50 - 30$, which also includes those who like both.",
       "trick": "Exactly one $=$ (only $A$) $+$ (only $B$), not the plain union."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Distributive law of intersection over union.",
+      "explanation": "Distributive law: $A\\cap(B\\cup C) = (A\\cap B)\\cup(A\\cap C)$. It works like $a(b + c) = ab + ac$ in algebra.<br>Reason: an element of $A\\cap(B\\cup C)$ is in $A$, and is also in $B$ or $C$.<br>So it is in both $A$ and $B$, or in both $A$ and $C$.<br>That is the set $(A\\cap B)\\cup(A\\cap C)$.<br>$(A\\cup B)\\cap(A\\cup C)$ is tempting, but it equals $A\\cup(B\\cap C)$, which is the other distributive law.",
       "trick": "$\\cap$ distributes over $\\cup$: $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$A\\cup B\\cup C = \\{1,2,3,4,5\\}$, which has 5 elements.",
+      "explanation": "$A\\cup B\\cup C$ is the set of all elements that are in at least one of the three sets. An element that repeats is written only once.<br>Start with $A$: 1, 2, 3.<br>From $B = \\{2,3,4\\}$, the only new element is 4.<br>From $C = \\{3,4,5\\}$, the only new element is 5.<br>$A\\cup B\\cup C = \\{1,2,3,4,5\\}$<br>So $n(A\\cup B\\cup C) = 5$.",
       "trick": "List all distinct elements once; that count is $n(A\\cup B\\cup C)$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$A\\triangle B = (A-B)\\cup(B-A)$, which equals $(A\\cup B) - (A\\cap B)$.",
+      "explanation": "The symmetric difference $A\\triangle B$ is the set of elements that are in exactly one of the two sets.<br>By definition, $A\\triangle B = (A-B)\\cup(B-A)$, where $A-B$ means in $A$ but not in $B$.<br>Another way to get it: take everything in $A$ or $B$, which is $A\\cup B$, and remove the common part $A\\cap B$.<br>So $A\\triangle B = (A\\cup B)-(A\\cap B)$.<br>$(A-B)\\cap(B-A)$ is tempting, but it is always empty, because no element can be only in $A$ and only in $B$ together.",
       "trick": "Symmetric difference = union minus intersection."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Fix that element; the remaining 3 elements can each be included or not, giving $2^3 = 8$ such subsets.",
+      "explanation": "To build a subset, each element has 2 choices: in or out. So $n$ free elements give $2^n$ subsets.<br>Here one fixed element must be in the subset, so it has only 1 choice.<br>Elements still free to choose $= 4 - 1 = 3$.<br>Number of subsets $= 1\\times2^3 = 2\\times2\\times2 = 8$.<br>16 is tempting, but it is the count of all subsets ($2^4$), including those without the fixed element.",
       "trick": "Fix one element; remaining $n-1$ are free $\\Rightarrow 2^{n-1}$ subsets."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$A - B$ consists of elements of $A$ that are not in $B$, i.e. $A \\cap B'$.",
+      "explanation": "$A - B$ is the set of elements that are in $A$ but not in $B$.<br>The complement $B'$ is the set of all elements that are not in $B$.<br>So an element of $A - B$ is in $A$ and also in $B'$.<br>\"In both\" is the intersection, so $A - B = A\\cap B'$.<br>$A'\\cap B$ is tempting, but it means in $B$ and not in $A$, which is $B - A$.",
       "trick": "$A-B$ always equals $A\\cap B'$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\{x : x\\in\\mathbb N\\}$ is the set of all natural numbers, which is infinite; the other three are finite.",
+      "explanation": "A finite set has a number of elements you can finish counting. An infinite set never ends. Check each option.<br>$x\\in\\mathbb N$, $x < 5$ gives $\\{1,2,3,4\\}$: finite.<br>$x\\in\\mathbb N$ gives $\\{1,2,3,4,\\ldots\\}$. There is always a next number, so it is infinite.<br>$x\\in\\mathbb N$, $x^2 = 9$ gives $\\{3\\}$: finite.<br>$x\\in\\mathbb Z$, $x^2 = 4$ gives $\\{-2, 2\\}$: finite.<br>The infinite set is $\\{x : x\\in\\mathbb N\\}$.",
       "trick": "$\\mathbb N$ itself is infinite; equation-defined sets are usually finite."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$A$ and $B$ have the same number of elements (3) but different elements, so they are equivalent but not equal.",
+      "explanation": "Equal sets have exactly the same elements.<br>Equivalent sets have the same number of elements. The elements themselves can be different.<br>$n(A) = 3$ and $n(B) = 3$, so $A$ and $B$ are equivalent.<br>The elements 1, 2, 3 are not the same as $p, q, r$, so $A$ and $B$ are not equal.<br>So they are equivalent but not equal.",
       "trick": "Same element count but different elements $=$ equivalent, not equal."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A \\cap A' = \\phi$, not $U$; the other three statements are standard set identities.",
+      "explanation": "$A'$ (the complement of $A$) is the set of all elements of the universal set $U$ that are not in $A$.<br>$A\\cap A'$ would need elements that are in $A$ and also not in $A$. That is impossible, so $A\\cap A' = \\phi$, the empty set. The statement $A\\cap A' = U$ is false.<br>The other three are true:<br>$(A')' = A$, because the complement of the complement brings back $A$.<br>$(A\\cap B)' = A'\\cup B'$ is De Morgan's law.<br>$A\\cup A' = U$, because every element is either in $A$ or not in $A$.",
       "trick": "$A\\cap A'$ is always $\\phi$, never $U$. Spot the fake identity."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For disjoint sets $n(A\\cap B) = 0$, so $n(A\\cup B) = n(A) + n(B)$.",
+      "explanation": "Formula for the union of two sets: $n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$, where $A\\cap B$ is the set of common elements.<br>Disjoint sets have no common element, so $A\\cap B = \\phi$ and $n(A\\cap B) = 0$.<br>$n(A\\cup B) = n(A) + n(B) - 0$<br>$n(A\\cup B) = n(A) + n(B)$.<br>Example: $\\{1,2\\}$ and $\\{3,4,5\\}$ together have $2 + 3 = 5$ elements.",
       "trick": "Disjoint $\\Rightarrow n(A\\cap B)=0$, so union is just the sum."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$n(P\\cup C\\cup M) = 40+30+30-10-8-6+5 = 81$. Students studying none $= 100 - 81 = 19$.",
+      "explanation": "Formula for three sets: $n(P\\cup C\\cup M) = n(P)+n(C)+n(M)-n(P\\cap C)-n(C\\cap M)-n(P\\cap M)+n(P\\cap C\\cap M)$.<br>It gives the number who study at least one subject. We subtract the pairs because they are counted twice, then add back those who study all three because they got removed fully.<br>Singles: $40 + 30 + 30 = 100$<br>Pairs: $10 + 8 + 6 = 24$<br>At least one subject $= 100 - 24 + 5 = 81$<br>None $=$ total $-$ at least one $= 100 - 81 = 19$ students.",
       "trick": "Inclusion-exclusion: $+$singles $-$pairs$+$triple, then subtract from total."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$2^n = 256 = 2^8 \\Rightarrow n = 8$.",
+      "explanation": "$P(A)$ is the power set of $A$, which is the set of all subsets of $A$.<br>If $A$ has $n$ elements, then $n(P(A)) = 2^n$, because each element is either in a subset or not in it.<br>Here $2^n = 256$.<br>Double from 2: 2, 4, 8, 16, 32, 64, 128, 256. That is 8 numbers, so $256 = 2^8$.<br>$2^n = 2^8$ gives $n = 8$.<br>$n(A) = 8$. The option 128 is a wrong guess from dividing 256 by 2.",
       "trick": "Solve $2^n = $ given power-set size directly for $n$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\{2,4,6\\}$ (even numbers) and $\\{1,3,5\\}$ (odd numbers) share no common element; the other pairs all overlap.",
+      "explanation": "Two sets are disjoint if they have no common element, that is, $A\\cap B = \\phi$. Check each pair.<br>Even numbers and $\\{2,4,6\\}$: 2, 4 and 6 are common.<br>$\\{1,2,3\\}$ and $\\{3,4,5\\}$: 3 is common.<br>$\\{2,4,6\\}$ and $\\{1,3,5\\}$: no element is common, so they are disjoint.<br>$\\mathbb N$ (natural numbers) and $\\mathbb Z$ (integers): every natural number is an integer, so they overlap.<br>The disjoint pair is $\\{2,4,6\\}$ and $\\{1,3,5\\}$.",
       "trick": "Evens and odds share nothing: the classic disjoint pair."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Mutual containment of two sets means they have exactly the same elements, so $A = B$.",
+      "explanation": "$A\\subseteq B$ means every element of $A$ is in $B$.<br>$B\\subseteq A$ means every element of $B$ is in $A$.<br>So $A$ has nothing outside $B$, and $B$ has nothing outside $A$. Both sets have exactly the same elements.<br>That is the definition of equal sets, so $A = B$.<br>The other options need an empty union or no common elements, which does not follow. For example, $A = B = \\{1,2\\}$ fits both conditions, and its intersection is not empty.",
       "trick": "Mutual containment $A\\subseteq B$ and $B\\subseteq A$ forces $A=B$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For the two sets to be equal, every element must match, so $a = 2$.",
+      "explanation": "Two sets are equal when they have exactly the same elements.<br>The right side $\\{2, 1, 3\\}$ has the elements 1, 2 and 3.<br>The left side $\\{a, 1, 3\\}$ already has 1 and 3. The element 2 is still missing.<br>So $a$ must be 2.<br>If $a$ were 1 or 3, the left side would be only $\\{1, 3\\}$, which is not equal to $\\{1, 2, 3\\}$.",
       "trick": "Match up the one unmatched element between the two set listings."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\{0\\}$ is a set containing the element $0$, so it has one element, while $\\phi$ has none; hence $\\phi \\ne \\{0\\}$.",
+      "explanation": "The null set $\\phi$ is the set with no elements.<br>$\\{0\\}$ is a set that contains the number 0, so it has 1 element. Hence $\\phi \\ne \\{0\\}$, and the statement $\\phi = \\{0\\}$ is incorrect.<br>The other three are correct:<br>$n(\\phi) = 0$, because it has no elements.<br>$\\phi$ is a subset of every set, because it has no element that could lie outside the other set.<br>A set with $n$ elements has $2^n$ subsets, so $\\phi$ has $2^0 = 1$ subset, which is $\\phi$ itself.",
       "trick": "$\\phi$ has zero elements; $\\{0\\}$ has one. Never equate them."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$n(A\\cap B) = n(A) + n(B) - n(A\\cup B) = 17 + 17 - 30 = 4$.",
+      "explanation": "Formula for the union of two sets: $n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$, where $A\\cap B$ is the set of common elements.<br>Rearrange to get the common part: $n(A\\cap B) = n(A) + n(B) - n(A\\cup B)$<br>$n(A\\cap B) = 17 + 17 - 30$<br>$n(A\\cap B) = 34 - 30 = 4$.",
       "trick": "$n(A\\cap B) = n(A)+n(B)-n(A\\cup B)$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$A'$ contains the elements of $U$ not in $A$, i.e. $\\{6,7,8,9,10\\}$.",
+      "explanation": "The complement $A'$ is the set of elements of the universal set $U$ that are not in $A$. So $A' = U - A$.<br>$U = \\{1,2,3,4,5,6,7,8,9,10\\}$<br>Remove the elements of $A$, which are 1, 2, 3, 4 and 5.<br>What is left is 6, 7, 8, 9, 10.<br>$A' = \\{6,7,8,9,10\\}$.",
       "trick": "Complement $=$ universal set minus $A$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Elements in $A\\cap B$ but excluding $C$ form $(A\\cap B)\\cap C'$.",
+      "explanation": "Change the words into set symbols one part at a time.<br>\"In both $A$ and $B$\" is the intersection $A\\cap B$.<br>\"Not in $C$\" is the complement $C'$.<br>Both conditions must hold together, so join them with $\\cap$: $(A\\cap B)\\cap C'$.<br>$(A\\cup B)\\cap C'$ is tempting, but $A\\cup B$ means in $A$ or $B$, so it also includes elements that are in only one of them.<br>$A\\cap B\\cap C$ is wrong because those elements are inside $C$.",
       "trick": "In $A$ and $B$ but not $C$: write $(A\\cap B)\\cap C'$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The union is largest when $A$ and $B$ are disjoint: $n(A\\cup B) = 5 + 8 = 13$.",
+      "explanation": "Formula for the union of two sets: $n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$, where $A\\cap B$ is the set of common elements.<br>$n(A\\cup B) = 5 + 8 - n(A\\cap B) = 13 - n(A\\cap B)$<br>This is largest when we subtract the least. The least value of $n(A\\cap B)$ is 0, when the sets have no common element (disjoint sets).<br>Maximum $n(A\\cup B) = 13 - 0 = 13$.<br>40 is $5\\times8$, which is $n(A\\times B)$, not the union.",
       "trick": "Union is largest when the sets are disjoint. Just add."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The union is smallest when $A \\subseteq B$, giving $n(A\\cup B) = n(B) = 8$.",
+      "explanation": "Formula for the union of two sets: $n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$, where $A\\cap B$ is the set of common elements.<br>$n(A\\cup B) = 5 + 8 - n(A\\cap B) = 13 - n(A\\cap B)$<br>This is smallest when $n(A\\cap B)$ is as large as possible.<br>$A$ has only 5 elements, so at most 5 can be common. This happens when all of $A$ is inside $B$ ($A\\subseteq B$).<br>Minimum $n(A\\cup B) = 13 - 5 = 8$.<br>5 is not possible, because the union must contain all 8 elements of $B$.",
       "trick": "Union is smallest when the smaller set sits inside the bigger one."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The distinct letters are A, L, O, W, E, D: 6 elements (the repeated L is counted once).",
+      "explanation": "In a set, each element is counted only once, even if it repeats. Distinct means different.<br>The letters of ALLOWED are A, L, L, O, W, E, D, which is 7 letters.<br>L comes twice, so count it once.<br>The set is $\\{A, L, O, W, E, D\\}$.<br>Number of elements $= 7 - 1 = 6$.",
       "trick": "Count each repeated letter only once."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The number of 2-element subsets of a 3-element set is $^3C_2 = 3$.",
+      "explanation": "The number of ways to choose $r$ elements from $n$ elements is $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$. Order does not matter in a set, so we use combinations.<br>Here $n = 3$ and $r = 2$.<br>$^3C_2 = \\dfrac{3!}{2!\\times1!} = \\dfrac{6}{2\\times1} = 3$<br>Check with $A = \\{a,b,c\\}$: the 2-element subsets are $\\{a,b\\}$, $\\{b,c\\}$ and $\\{a,c\\}$, which is 3.<br>8 is tempting, but it is $2^3$, the count of all subsets of every size.",
       "trick": "Choosing $r$ elements from $n$: use $^nC_r$, not a power of 2."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Both statements are standard facts about finite sets and the null set.",
+      "explanation": "A subset of a set contains only elements taken from that set.<br>Statement I: a finite set has a fixed number of elements, say $n$. A subset cannot have more than $n$ elements, so it is also finite. Statement I is correct.<br>Statement II: $X$ is a subset of $A$ if no element of $X$ lies outside $A$. The empty set has no elements, so nothing in it can lie outside $A$. This works for every set $A$. Statement II is correct.<br>So both I and II are correct.",
       "trick": "The empty set is a subset of every set (always true)."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A - B = \\{1,2,3\\}$ and $B - A = \\{6,7\\}$, so $A\\triangle B = \\{1,2,3,6,7\\}$, which has 5 elements.",
+      "explanation": "The symmetric difference $A\\triangle B$ is the set of elements that are in exactly one of the two sets: $A\\triangle B = (A-B)\\cup(B-A)$.<br>$A - B$ (in $A$, not in $B$) $= \\{1,2,3\\}$<br>$B - A$ (in $B$, not in $A$) $= \\{6,7\\}$<br>$A\\triangle B = \\{1,2,3,6,7\\}$<br>So $n(A\\triangle B) = 3 + 2 = 5$.<br>The common elements 4 and 5 are left out.",
       "trick": "Symmetric difference count: add elements unique to each set."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Excluding the fixed element, each of the remaining $n-1$ elements can be included or not, giving $2^{n-1}$ subsets.",
+      "explanation": "To build a subset, each element has 2 choices: in or out. So $m$ free elements give $2^m$ subsets.<br>The fixed element must stay out, so it has only 1 choice.<br>The other $n-1$ elements are free, with 2 choices each.<br>Number of subsets $= 1\\times2^{n-1} = 2^{n-1}$.<br>Check with $A = \\{a,b\\}$ and fixed element $a$: the subsets without $a$ are $\\phi$ and $\\{b\\}$. That is 2, and $2^{2-1} = 2$.<br>$2^n$ is the count of all subsets, including those that contain the fixed element.",
       "trick": "Excluding one fixed element still leaves $2^{n-1}$ subsets."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Since $A\\cap B \\subseteq A$, $n(A\\cap B) \\le n(A) = p$; since $B \\subseteq A\\cup B$, $n(A\\cup B) \\ge n(B) = q$. These hold regardless of how $A$ and $B$ overlap.",
+      "explanation": "Fact used: if $X\\subseteq Y$ (every element of $X$ is in $Y$), then $n(X)\\le n(Y)$.<br>The common part is always inside $A$: $A\\cap B\\subseteq A$, so $n(A\\cap B)\\le n(A) = p$.<br>$B$ is always inside the union: $B\\subseteq A\\cup B$, so $n(A\\cup B)\\ge n(B) = q$.<br>So $n(A\\cap B)\\le p$ and $n(A\\cup B)\\ge q$ are always true.<br>The other options can fail. Take $A = \\{1\\}$, $B = \\{2,3\\}$: the union has 3 elements, more than $q = 2$, and the intersection has 0, less than $p = 1$.<br>$n(A\\cap B) = 0$ is true only when the sets have no common element.",
       "trick": "$A\\cap B\\subseteq$ smaller set; $A\\cup B\\supseteq$ bigger set, always."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Total $= 30 (\\text{tea only}) + 20 (\\text{coffee only}) + 15 (\\text{both}) = 65$.",
+      "explanation": "\"Tea only\", \"coffee only\" and \"both\" are three separate groups, so no person is counted twice.<br>Everyone likes at least one drink, so there is no \"neither\" group.<br>Total $=$ tea only $+$ coffee only $+$ both<br>Total $= 30 + 20 + 15 = 65$ people.<br>35 is tempting ($30 + 20 - 15$). We subtract \"both\" only when the given numbers already include it. Here the word \"only\" shows they do not.",
       "trick": "Total $=$ only-$A$ $+$ only-$B$ $+$ both, no double counting needed."
     }
   ]

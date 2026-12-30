@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Standard form $(x-h)^2+(y-k)^2=r^2$ with $h=2,k=-3,r=5$ gives $(x-2)^2+(y+3)^2=25$.",
+      "explanation": "Standard equation of a circle: $(x-h)^2+(y-k)^2=r^2$, where $(h,k)$ is the centre and $r$ is the radius.<br>Here $h=2$, $k=-3$, $r=5$.<br>Put these in: $(x-2)^2+(y-(-3))^2=5^2$.<br>Minus of a minus is plus, so $y-(-3)=y+3$.<br>The equation is $(x-2)^2+(y+3)^2=25$.<br>Watch out: the right side is $r^2=25$, not $r=5$.",
       "trick": "$(x-h)^2+(y-k)^2=r^2$. Plug centre and radius straight in."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$2g=-4,2f=6,c=-12 \\Rightarrow g=-2,f=3$. Centre $(-g,-f)=(2,-3)$; radius $=\\sqrt{4+9+12}=5$.",
+      "explanation": "General equation of a circle: $x^2+y^2+2gx+2fy+c=0$. Its centre is $(-g,-f)$ and its radius is $\\sqrt{g^2+f^2-c}$.<br>Compare the $x$ terms: $2g=-4$, so $g=-2$.<br>Compare the $y$ terms: $2f=6$, so $f=3$.<br>The constant term is $c=-12$.<br>Centre $=(-g,-f)=(2,-3)$.<br>Radius $=\\sqrt{(-2)^2+3^2-(-12)}=\\sqrt{4+9+12}=\\sqrt{25}=5$.<br>So the centre is $(2,-3)$ and the radius is 5.",
       "trick": "Centre $(-g,-f)$, radius $\\sqrt{g^2+f^2-c}$ from general form."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$4a=12 \\Rightarrow a=3$; focus $=(a,0)=(3,0)$.",
+      "explanation": "Standard parabola opening to the right: $y^2=4ax$. Its focus is $(a,0)$, where $a$ is the distance from the vertex to the focus.<br>Compare $y^2=12x$ with $y^2=4ax$: $4a=12$.<br>So $a=\\dfrac{12}{4}=3$.<br>Focus $=(a,0)=(3,0)$.",
       "trick": "$4a=$ coefficient of $x$; focus is $(a,0)$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$4a=8 \\Rightarrow a=2$; directrix is $x=-a=-2$.",
+      "explanation": "Standard parabola opening to the right: $y^2=4ax$. Its focus is $(a,0)$. Its directrix is the line $x=-a$, at the same distance on the other side of the vertex.<br>Compare $y^2=8x$ with $y^2=4ax$: $4a=8$.<br>So $a=\\dfrac{8}{4}=2$.<br>Directrix: $x=-a$, that is $x=-2$.<br>Watch out: $x=2$ passes through the focus, it is not the directrix.",
       "trick": "$4a=$ coefficient of $x$; directrix is $x=-a$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$4a=16 \\Rightarrow a=4$; latus rectum $=4a=16$.",
+      "explanation": "The latus rectum is the chord through the focus, perpendicular to the axis. For the parabola $x^2=4ay$ its length is $4a$, where $a$ is the distance from the vertex to the focus.<br>Compare $x^2=16y$ with $x^2=4ay$: $4a=16$.<br>So the length of the latus rectum $=4a=16$.<br>Watch out: $a=4$ is the distance to the focus, not the latus rectum.",
       "trick": "Latus rectum $=4a=$ coefficient of $y$ (or $x$) directly."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a^2=25,b^2=9 \\Rightarrow c^2=16, c=4$; $e=c/a=4/5=0.8$.",
+      "explanation": "Eccentricity of an ellipse: $e=\\dfrac{c}{a}$, where $a$ is half the major axis and $c$ is the distance from the centre to a focus.<br>For an ellipse, $c^2=a^2-b^2$, and $a^2$ is the bigger denominator.<br>Here $a^2=25$, so $a=5$. Also $b^2=9$.<br>$c^2=25-9=16$, so $c=4$.<br>$e=\\dfrac{c}{a}=\\dfrac{4}{5}=0.8$.",
       "trick": "$e=c/a$ with $c^2=a^2-b^2$; bigger denominator is $a^2$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since $25>16$, the major axis is along $y$: $c^2=25-16=9, c=3$; foci $(0,\\pm3)$.",
+      "explanation": "The foci of an ellipse lie on its major (longer) axis, at a distance $c$ from the centre, where $c^2=a^2-b^2$ and $a^2$ is the bigger denominator.<br>The bigger denominator is 25 and it is under $y^2$, so the major axis is along the $y$-axis.<br>So $a^2=25$ and $b^2=16$.<br>$c^2=25-16=9$, so $c=3$.<br>Foci on the $y$-axis are $(0,\\pm c)=(0,\\pm3)$.<br>Watch out: $(\\pm3,0)$ would need the bigger number under $x^2$.",
       "trick": "Bigger denominator tells the axis; foci on that axis at $(0,\\pm c)$ or $(\\pm c,0)$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$a=5,b=4$; latus rectum $=\\dfrac{2b^2}{a}=\\dfrac{32}{5}=6.4$.",
+      "explanation": "The latus rectum is the chord through a focus, perpendicular to the major axis. For an ellipse its length is $\\dfrac{2b^2}{a}$, where $a$ is half the major axis and $b$ is half the minor axis.<br>The bigger denominator is $a^2$, so $a^2=25$ and $a=5$.<br>The smaller one is $b^2=16$.<br>Length $=\\dfrac{2\\times16}{5}=\\dfrac{32}{5}=6.4$.",
       "trick": "Latus rectum $=\\dfrac{2b^2}{a}$, $a$ = larger denominator's root."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$a^2=9,b^2=16 \\Rightarrow c^2=25,c=5$; $e=c/a=5/3$.",
+      "explanation": "Eccentricity of a hyperbola: $e=\\dfrac{c}{a}$, where $c$ is the distance from the centre to a focus and $a$ is the distance from the centre to a vertex.<br>For a hyperbola, $c^2=a^2+b^2$ (plus, not minus as in an ellipse). $a^2$ is under the positive term.<br>Here $a^2=9$, so $a=3$. Also $b^2=16$.<br>$c^2=9+16=25$, so $c=5$.<br>$e=\\dfrac{c}{a}=\\dfrac{5}{3}$.<br>Check: $e$ is greater than 1, as it must be for a hyperbola.",
       "trick": "Hyperbola: $c^2=a^2+b^2$, $e=c/a$, always $>1$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$x^2+y^2=r^2=7^2=49$.",
+      "explanation": "Standard equation of a circle: $(x-h)^2+(y-k)^2=r^2$, where $(h,k)$ is the centre and $r$ is the radius.<br>The centre is the origin, so $h=0$ and $k=0$. The equation becomes $x^2+y^2=r^2$.<br>Put $r=7$: $r^2=7^2=49$.<br>So the equation is $x^2+y^2=49$.<br>Watch out: 14 is $2\\times7$, not $7^2$.",
       "trick": "Circle at origin: $x^2+y^2=r^2$, just square the radius."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Form $y^2=4ax$ (opens right, as $x=2>0$): $(-4)^2=4a(2) \\Rightarrow 16=8a \\Rightarrow a=2$, so $y^2=8x$.",
+      "explanation": "A parabola with vertex at the origin and axis along the $x$-axis is $y^2=4ax$ (opens right) or $y^2=-4ax$ (opens left), with $a$ positive.<br>The point $(2,-4)$ has $x=2$, which is positive, so the curve opens right: $y^2=4ax$.<br>The point lies on the curve, so put $x=2$, $y=-4$: $(-4)^2=4a(2)$.<br>$16=8a$, so $a=2$.<br>Then $4a=8$ and the equation is $y^2=8x$.",
       "trick": "Plug the given point into $y^2=4ax$ (or right form) to solve for $a$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$c^2=25-16=9, c=3$; distance between foci $=2c=6$.",
+      "explanation": "Each focus of an ellipse is at a distance $c$ from the centre, so the distance between the two foci is $2c$.<br>For an ellipse, $c^2=a^2-b^2$, where $a^2$ is the bigger denominator.<br>Here $a^2=25$ and $b^2=16$.<br>$c^2=25-16=9$, so $c=3$.<br>Distance between foci $=2c=2\\times3=6$.<br>Watch out: 3 is the distance from the centre to one focus only.",
       "trick": "Distance between foci $=2c$, $c^2=a^2-b^2$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$a^2=16 \\Rightarrow a=4$; transverse axis $=2a=8$.",
+      "explanation": "The transverse axis of a hyperbola is the line segment joining its two vertices. For $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ its length is $2a$, where $a$ is the distance from the centre to a vertex.<br>$a^2$ is the number under the positive term, so $a^2=16$.<br>$a=\\sqrt{16}=4$.<br>Length $=2a=2\\times4=8$.<br>Watch out: 6 is $2b$, the conjugate axis.",
       "trick": "Transverse axis $=2a$, $a^2$ is under the positive term."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Dividing by 2: $x^2+y^2-2x+4y-8=0$; $g=-1,f=2,c=-8$. Centre $(1,-2)$, radius $=\\sqrt{1+4+8}=\\sqrt{13}$.",
+      "explanation": "General equation of a circle: $x^2+y^2+2gx+2fy+c=0$. Centre $=(-g,-f)$, radius $=\\sqrt{g^2+f^2-c}$.<br>In this form $x^2$ and $y^2$ must have coefficient 1, so first divide every term by 2: $x^2+y^2-2x+4y-8=0$.<br>Compare: $2g=-2$ gives $g=-1$. $2f=4$ gives $f=2$. Also $c=-8$.<br>Centre $=(-g,-f)=(1,-2)$.<br>Radius $=\\sqrt{(-1)^2+2^2-(-8)}=\\sqrt{1+4+8}=\\sqrt{13}$.",
       "trick": "Divide by leading coefficient first, then read $g,f,c$ from general form."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "For $y^2=4ax$ with no shift, the vertex is always at the origin $(0,0)$.",
+      "explanation": "The vertex of a parabola is the turning point, where the curve meets its axis.<br>The standard parabola $y^2=4ax$ has the $x$-axis as its axis.<br>On the $x$-axis, $y=0$. Put $y=0$ in $y^2=4x$: $0=4x$, so $x=0$.<br>So the vertex is $(0,0)$.<br>Watch out: $4a=4$ gives $a=1$, so $(1,0)$ is the focus, not the vertex.",
       "trick": "Standard $y^2=4ax$ with no shift always has vertex at origin."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "By definition every parabola has eccentricity exactly 1.",
+      "explanation": "Eccentricity $e$ is the ratio: (distance of a point on the curve from the focus) $\\div$ (distance of that point from the directrix).<br>A parabola is defined as the set of points whose distance from the focus equals their distance from the directrix.<br>The two distances are equal, so their ratio is 1. Hence $e=1$ for every parabola.<br>For the others: a circle has $e=0$, an ellipse has $e$ between 0 and 1, and a hyperbola has $e$ greater than 1.",
       "trick": "Every parabola has eccentricity exactly 1. No calculation needed."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$2c=6 \\Rightarrow c=3$; $e=c/a \\Rightarrow a=c/e=3\\div(3/5)=5$. Major axis $=2a=10$.",
+      "explanation": "For an ellipse, the distance between the foci is $2c$, the major axis has length $2a$, and the eccentricity is $e=\\dfrac{c}{a}$.<br>Step 1: $2c=6$, so $c=3$.<br>Step 2: from $e=\\dfrac{c}{a}$ we get $a=\\dfrac{c}{e}$.<br>$a=3\\div\\dfrac{3}{5}=3\\times\\dfrac{5}{3}=5$.<br>Step 3: major axis $=2a=2\\times5=10$.<br>Watch out: 5 is only half the major axis.",
       "trick": "$2c=$ given, $a=c/e$; major axis $=2a$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A rectangular hyperbola has $a=b$; $x^2-y^2=16$ can be written as $\\dfrac{x^2}{16}-\\dfrac{y^2}{16}=1$, so $a=b=4$.",
+      "explanation": "A hyperbola has the form $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$. It is called rectangular when $a=b$, that is, when both denominators are equal.<br>Take $x^2-y^2=16$ and divide every term by 16: $\\dfrac{x^2}{16}-\\dfrac{y^2}{16}=1$.<br>Here $a^2=b^2=16$, so $a=b=4$. It is a rectangular hyperbola.<br>$\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$ is a hyperbola, but $9\\ne16$, so it is not rectangular.<br>The option with a plus sign is an ellipse, and $y^2=4x$ is a parabola.",
       "trick": "Rectangular hyperbola needs $a=b$; check if both denominators are equal."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$x=r$ is a vertical tangent to the circle; substituting $x=r$ gives $y=0$, so the point of contact is $(r,0)$.",
+      "explanation": "The point where a line touches a circle lies on both, so it satisfies both equations.<br>Put $x=r$ in $x^2+y^2=r^2$: $r^2+y^2=r^2$.<br>Subtract $r^2$ from both sides: $y^2=0$, so $y=0$.<br>There is only one value of $y$, so the line meets the circle at only one point. This means it is a tangent.<br>The point of contact is $(r,0)$.",
       "trick": "Vertical tangent $x=r$ touches at $(r,0)$. Substitute $x=r$ to check."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Radius $=$ distance from centre to origin $=\\sqrt{3^2+4^2}=5$, so the equation is $(x-3)^2+(y-4)^2=25$.",
+      "explanation": "Standard equation of a circle: $(x-h)^2+(y-k)^2=r^2$, where $(h,k)$ is the centre and $r$ is the radius.<br>The circle passes through the origin, so the radius is the distance from the centre $(3,4)$ to $(0,0)$.<br>By the distance formula, $r=\\sqrt{(3-0)^2+(4-0)^2}=\\sqrt{9+16}=\\sqrt{25}=5$.<br>So $r^2=25$.<br>Put $h=3$, $k=4$: $(x-3)^2+(y-4)^2=25$.",
       "trick": "Radius = distance from centre to origin; then standard form."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Centre = midpoint $=(3,5)$; radius $=\\dfrac12\\sqrt{(4-2)^2+(7-3)^2}=\\dfrac12\\sqrt{20}=\\sqrt5$, so $r^2=5$.",
+      "explanation": "The centre of a circle is the midpoint of any diameter, and the radius is half the diameter.<br>Centre $=\\left(\\dfrac{2+4}{2},\\dfrac{3+7}{2}\\right)=(3,5)$.<br>Diameter, by the distance formula: $\\sqrt{(4-2)^2+(7-3)^2}=\\sqrt{4+16}=\\sqrt{20}=2\\sqrt5$.<br>Radius $r=\\dfrac{2\\sqrt5}{2}=\\sqrt5$, so $r^2=5$.<br>Put these in $(x-h)^2+(y-k)^2=r^2$, where $(h,k)$ is the centre: $(x-3)^2+(y-5)^2=5$.<br>Watch out: 20 is the square of the diameter, not of the radius.",
       "trick": "Centre = midpoint of the diameter's endpoints; radius = half the diameter's length."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$4a=12 \\Rightarrow a=3$; for $x^2=-4ay$ (opens down), the directrix is $y=a=3$.",
+      "explanation": "The parabola $x^2=-4ay$ (with $a$ positive) opens downward. Its focus is $(0,-a)$ below the vertex, and its directrix is the line $y=a$ above the vertex.<br>Compare $x^2=-12y$ with $x^2=-4ay$: $4a=12$.<br>So $a=3$.<br>Directrix: $y=a$, that is $y=3$.<br>Watch out: $y=-3$ is on the same side as the focus $(0,-3)$, so it cannot be the directrix.",
       "trick": "$x^2=-4ay$ opens down; directrix is $y=a$ (positive)."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since the point has negative $y$, the parabola opens down: $x^2=-4ay$. Substituting: $16=-4a(-2)=8a \\Rightarrow a=2$, so $x^2=-8y$.",
+      "explanation": "A parabola with vertex at the origin and axis along the $y$-axis is $x^2=4ay$ (opens up) or $x^2=-4ay$ (opens down), with $a$ positive.<br>The point $(4,-2)$ has negative $y$, so it is below the origin and the curve opens down: $x^2=-4ay$.<br>Put $x=4$, $y=-2$: $4^2=-4a(-2)$.<br>$16=8a$, so $a=2$.<br>Then $4a=8$ and the equation is $x^2=-8y$.",
       "trick": "Negative $y$ point $\\Rightarrow$ opens down: $x^2=-4ay$; substitute to find $a$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$a=13, b=5$; latus rectum $=\\dfrac{2b^2}{a}=\\dfrac{50}{13}$.",
+      "explanation": "The latus rectum is the chord through a focus, perpendicular to the major axis. For an ellipse its length is $\\dfrac{2b^2}{a}$, where $a$ is half the major axis and $b$ is half the minor axis.<br>The bigger denominator is $a^2=169$, so $a=13$.<br>The smaller one is $b^2=25$.<br>Length $=\\dfrac{2\\times25}{13}=\\dfrac{50}{13}$.<br>Watch out: $\\dfrac{25}{13}$ is only $\\dfrac{b^2}{a}$, half of the latus rectum.",
       "trick": "Latus rectum $=\\dfrac{2b^2}{a}$, $a$ = larger semi-axis."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$e^2=1-\\dfrac{b^2}{a^2}=1-\\dfrac{64}{100}=0.36 \\Rightarrow e=0.6$.",
+      "explanation": "Eccentricity of an ellipse: $e=\\dfrac{c}{a}$ with $c^2=a^2-b^2$. Squaring gives $e^2=1-\\dfrac{b^2}{a^2}$. Here $a$ is half the major axis and $b$ is half the minor axis.<br>The bigger denominator is $a^2=100$, and $b^2=64$.<br>$e^2=1-\\dfrac{64}{100}=1-0.64=0.36$.<br>$e=\\sqrt{0.36}=0.6$.<br>Watch out: 0.36 is $e^2$, so remember to take the square root.",
       "trick": "$e^2=1-b^2/a^2$ with $a^2$ the larger denominator."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$b^2=9 \\Rightarrow b=3$; conjugate axis $=2b=6$.",
+      "explanation": "For the hyperbola $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$, the transverse axis (joining the vertices) has length $2a$. The conjugate axis is perpendicular to it through the centre and has length $2b$.<br>$b^2$ is the number under the negative term, so $b^2=9$.<br>$b=\\sqrt9=3$.<br>Conjugate axis $=2b=2\\times3=6$.<br>Watch out: 10 is $2a$, the transverse axis.",
       "trick": "Conjugate axis $=2b$, $b^2$ under the negative term."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$e^2=1+\\dfrac{b^2}{a^2}=1+\\dfrac54=\\dfrac94 \\Rightarrow e=\\dfrac32$.",
+      "explanation": "Eccentricity of a hyperbola: $e=\\dfrac{c}{a}$ with $c^2=a^2+b^2$. Squaring gives $e^2=1+\\dfrac{b^2}{a^2}$. Here $a^2$ is under the positive term and $b^2$ is under the negative term.<br>So $a^2=4$ and $b^2=5$.<br>$e^2=1+\\dfrac{5}{4}=\\dfrac{9}{4}$.<br>$e=\\sqrt{\\dfrac{9}{4}}=\\dfrac{3}{2}$.",
       "trick": "Hyperbola: $e^2=1+b^2/a^2$, always exceeds 1."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Touching both axes in the first quadrant with radius 4 forces the centre to be $(4,4)$, giving $(x-4)^2+(y-4)^2=16$.",
+      "explanation": "If a circle touches a line, the distance from its centre to that line equals the radius.<br>It touches the $y$-axis, so the centre is 4 units from the $y$-axis. In the first quadrant this means $h=4$.<br>It touches the $x$-axis, so the centre is 4 units from the $x$-axis. This means $k=4$.<br>So the centre is $(4,4)$ and $r=4$.<br>Put these in $(x-h)^2+(y-k)^2=r^2$: $(x-4)^2+(y-4)^2=4^2$.<br>The equation is $(x-4)^2+(y-4)^2=16$.",
       "trick": "Touching both axes in Q1 with radius $r$ forces centre $(r,r)$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$g=-3, f=-4, c=0$; radius $=\\sqrt{9+16-0}=5$.",
+      "explanation": "General equation of a circle: $x^2+y^2+2gx+2fy+c=0$. Its radius is $\\sqrt{g^2+f^2-c}$.<br>Compare the $x$ terms: $2g=-6$, so $g=-3$.<br>Compare the $y$ terms: $2f=-8$, so $f=-4$.<br>There is no constant term, so $c=0$.<br>Radius $=\\sqrt{(-3)^2+(-4)^2-0}=\\sqrt{9+16}=\\sqrt{25}=5$.",
       "trick": "Radius $=\\sqrt{g^2+f^2-c}$; here $c=0$ simplifies it."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$4a=16 \\Rightarrow a=4$; since the parabola opens left, the focus is $(-a,0)=(-4,0)$.",
+      "explanation": "The parabola $y^2=-4ax$ (with $a$ positive) opens to the left. Its focus is $(-a,0)$, where $a$ is the distance from the vertex to the focus.<br>Compare $y^2=-16x$ with $y^2=-4ax$: $4a=16$.<br>So $a=\\dfrac{16}{4}=4$.<br>Focus $=(-a,0)=(-4,0)$.<br>Watch out: $(4,0)$ is the focus of $y^2=16x$, which opens to the right.",
       "trick": "Negative coefficient of $x$ $\\Rightarrow$ opens left: focus $(-a,0)$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a=4, b=3$; latus rectum $=\\dfrac{2b^2}{a}=\\dfrac{18}{4}=4.5$.",
+      "explanation": "The latus rectum is the chord through a focus, perpendicular to the transverse axis. For the hyperbola $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ its length is $\\dfrac{2b^2}{a}$.<br>$a^2$ is under the positive term: $a^2=16$, so $a=4$.<br>$b^2$ is under the negative term: $b^2=9$.<br>Length $=\\dfrac{2\\times9}{4}=\\dfrac{18}{4}=4.5$.",
       "trick": "Latus rectum of hyperbola $=\\dfrac{2b^2}{a}$, same formula as ellipse."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$a=5, c=3 \\Rightarrow b^2=a^2-c^2=25-9=16$, giving $\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$.",
+      "explanation": "An ellipse with its major axis along the $x$-axis is $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$. Its vertices are $(\\pm a,0)$ and its foci are $(\\pm c,0)$, where $c^2=a^2-b^2$.<br>The vertices $(\\pm5,0)$ give $a=5$, so $a^2=25$.<br>The foci $(\\pm3,0)$ give $c=3$, so $c^2=9$.<br>Rearrange the relation: $b^2=a^2-c^2=25-9=16$.<br>The equation is $\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$.<br>Watch out: 9 is $c^2$, so it does not go under $y^2$.",
       "trick": "Vertices give $a$, foci give $c$; $b^2=a^2-c^2$ for ellipse."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$4a=20$; latus rectum $=4a=20$.",
+      "explanation": "The latus rectum is the chord through the focus, perpendicular to the axis. For the parabola $y^2=4ax$ its length is $4a$, where $a$ is the distance from the vertex to the focus.<br>Compare $y^2=20x$ with $y^2=4ax$: $4a=20$.<br>So the length of the latus rectum $=4a=20$.<br>Watch out: 5 is $a$, the distance to the focus, not the latus rectum.",
       "trick": "Latus rectum $=4a=$ coefficient of $x$ directly."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$g=1, f=-2, c=-4$; radius $=\\sqrt{1+4+4}=3$.",
+      "explanation": "General equation of a circle: $x^2+y^2+2gx+2fy+c=0$. Its radius is $\\sqrt{g^2+f^2-c}$.<br>Compare the $x$ terms: $2g=2$, so $g=1$.<br>Compare the $y$ terms: $2f=-4$, so $f=-2$.<br>The constant term is $c=-4$.<br>Radius $=\\sqrt{1^2+(-2)^2-(-4)}=\\sqrt{1+4+4}=\\sqrt9=3$.",
       "trick": "Radius $=\\sqrt{g^2+f^2-c}$ straight from general form."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$g=-2, f=3, c=13$; $r^2=g^2+f^2-c=4+9-13=0$, so it is a point circle located at the centre $(2,-3)$.",
+      "explanation": "General equation of a circle: $x^2+y^2+2gx+2fy+c=0$, with centre $(-g,-f)$ and $r^2=g^2+f^2-c$.<br>If $r^2$ is positive it is a real circle. If $r^2=0$ it is a single point, called a point circle. If $r^2$ is negative there are no real points.<br>Compare: $2g=-4$ gives $g=-2$. $2f=6$ gives $f=3$. Also $c=13$.<br>$r^2=(-2)^2+3^2-13=4+9-13=0$.<br>The radius is 0, so it is a point circle at the centre $(-g,-f)=(2,-3)$.",
       "trick": "If $g^2+f^2-c=0$, it's a point circle at $(-g,-f)$ (radius 0)."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The vertex lies midway between focus and directrix, at the origin, with $a=3$ and the parabola opening upward: $x^2=4ay=12y$.",
+      "explanation": "The vertex of a parabola is midway between the focus and the directrix, and $a$ is the distance from the vertex to the focus.<br>The focus is $(0,3)$ and the directrix is $y=-3$. Midway between $y=3$ and $y=-3$ is $y=0$, so the vertex is $(0,0)$.<br>The distance from $(0,0)$ to $(0,3)$ is 3, so $a=3$.<br>A parabola opens towards its focus. The focus is above the vertex, so it opens up and its form is $x^2=4ay$.<br>Put $a=3$: $x^2=4(3)y$, that is $x^2=12y$.",
       "trick": "Vertex is midpoint of focus and directrix; $a=$ distance from vertex to focus."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A circle is a special case of an ellipse with $a=b$, giving $c=0$ and hence $e=0$.",
+      "explanation": "Eccentricity is $e=\\dfrac{c}{a}$, where $c$ is the distance from the centre to a focus and $c^2=a^2-b^2$ for an ellipse. It tells how far the curve is from being round.<br>A circle is an ellipse whose two half-axes are equal, so $a=b=r$.<br>Then $c^2=r^2-r^2=0$, so $c=0$.<br>$e=\\dfrac{0}{r}=0$.<br>Compare: an ellipse that is not a circle has $e$ between 0 and 1, and a parabola has $e=1$.",
       "trick": "Circle is ellipse with $a=b\\Rightarrow c=0\\Rightarrow e=0$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$a=7, b=5$ (major axis along $x$); minor axis $=2b=10$.",
+      "explanation": "The minor axis is the shorter axis of an ellipse. Its length is $2b$, where $b^2$ is the smaller denominator.<br>The denominators are 49 and 25, so $b^2=25$.<br>$b=\\sqrt{25}=5$.<br>Minor axis $=2b=2\\times5=10$.<br>Watch out: 5 is only half the minor axis, and 14 is $2a$, the major axis.",
       "trick": "Minor axis $=2b$, $b$ = smaller semi-axis."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$2a=6 \\Rightarrow a=3$; $c=5$; $e=c/a=5/3$.",
+      "explanation": "For a hyperbola with foci $(\\pm c,0)$, the transverse axis (joining the vertices) has length $2a$, and the eccentricity is $e=\\dfrac{c}{a}$.<br>Transverse axis: $2a=6$, so $a=3$.<br>The foci $(\\pm5,0)$ give $c=5$.<br>$e=\\dfrac{c}{a}=\\dfrac{5}{3}$.<br>Watch out: $\\dfrac{5}{6}$ comes from dividing by $2a$ instead of $a$. A hyperbola must have $e$ greater than 1.",
       "trick": "$e=c/a$; transverse axis gives $a$, foci give $c$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Distance from origin to $x-y+c=0$ must equal the radius: $\\dfrac{|c|}{\\sqrt2}=\\sqrt8=2\\sqrt2 \\Rightarrow |c|=4$, so $c=4$.",
+      "explanation": "A line touches a circle when the distance from the centre to the line equals the radius.<br>The distance from $(x_1,y_1)$ to the line $Ax+By+C=0$ is $\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$.<br>The circle $x^2+y^2=8$ has centre $(0,0)$ and radius $\\sqrt8=2\\sqrt2$.<br>Write the line $y=x+c$ as $x-y+c=0$, so $A=1$, $B=-1$, $C=c$.<br>Distance $=\\dfrac{|0-0+c|}{\\sqrt{1^2+(-1)^2}}=\\dfrac{|c|}{\\sqrt2}$.<br>Set it equal to the radius: $\\dfrac{|c|}{\\sqrt2}=2\\sqrt2$, so $|c|=2\\sqrt2\\times\\sqrt2=4$.<br>We need the positive value, so $c=4$.",
       "trick": "Tangent condition: distance from centre to line = radius; set and solve."
     }
   ]

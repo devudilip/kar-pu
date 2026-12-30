@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$I_E = I_C - I_B$</li><li>$I_B = I_C + I_E$</li><li>$I_E = I_C + I_B$</li><li>$I_C = I_E + I_B$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $I_E = I_C + I_B$</p>
-<p class="trick"><b>Trick:</b> $I_E=I_B+I_C$: emitter current always splits into base plus collector.</p><div>By Kirchhoff's current law applied to the transistor, the emitter current splits into base and collector currents: $I_E = I_B + I_C$.</div>
+<p class="trick"><b>Trick:</b> $I_E=I_B+I_C$: emitter current always splits into base plus collector.</p><div>Kirchhoff's current law: the total current entering a device equals the total current leaving it.<br>$I_E$, $I_B$ and $I_C$ are the emitter, base and collector currents.<br>The emitter sends out the charge carriers. A few of them (about 1 to 5%) recombine in the thin base and give the small $I_B$.<br>The rest reach the collector and give $I_C$.<br>So the emitter current is the sum of the two: $I_E = I_C + I_B$.<br>$I_E$ is the largest of the three currents.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>an insulator</li><li>no change in conductivity</li><li>a p-type semiconductor with holes as majority carriers</li><li>an n-type semiconductor with electrons as majority carriers</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> a p-type semiconductor with holes as majority carriers</p>
-<p class="trick"><b>Trick:</b> Trivalent dopant creates a missing electron (hole): p-type, majority carrier holes.</p><div>Boron has only 3 valence electrons; it can form only 3 covalent bonds with silicon, leaving a hole in the fourth bond, giving a p-type semiconductor with holes as majority carriers.</div>
+<p class="trick"><b>Trick:</b> Trivalent dopant creates a missing electron (hole): p-type, majority carrier holes.</p><div>Trivalent means having 3 valence (outermost) electrons. Silicon has 4 and needs to form 4 bonds.<br>When boron replaces a silicon atom, its 3 electrons complete only 3 bonds.<br>The 4th bond has one electron missing. This empty place is called a hole, and it behaves like a positive charge that can move.<br>Each boron atom gives one hole, so holes far outnumber electrons and are the majority carriers.<br>Holes act as positive carriers, so this is a p-type semiconductor.<br>An n-type semiconductor needs a pentavalent impurity (5 valence electrons), such as phosphorus.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>increase the frequency of the input voltage</li><li>change the dc output back into ac</li><li>protect the diode from reverse bias</li><li>reduce the ripple (ac part) in the output voltage</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> reduce the ripple (ac part) in the output voltage</p>
-<p class="trick"><b>Trick:</b> Order of a dc power supply: rectifier, then filter, then regulator. The filter removes ripple.</p><div>The capacitor charges when the rectified voltage rises and discharges slowly through the load when it falls. This fills the gaps between the peaks, so the output becomes smoother.</div>
+<p class="trick"><b>Trick:</b> Order of a dc power supply: rectifier, then filter, then regulator. The filter removes ripple.</p><div>The output of a rectifier flows in one direction, but it rises and falls in pulses. This varying part is called the ripple.<br>A capacitor stores charge. When the rectified voltage rises, the capacitor charges to nearly the peak voltage.<br>When the voltage falls, the capacitor gives its charge slowly to the load, because its large value makes the time constant $RC$ large ($R$ is the load resistance, $C$ the capacitance).<br>So the output voltage does not drop much between two peaks and becomes nearly steady.<br>This means the capacitor reduces the ripple. It does not change the input frequency.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$n_e \gg n_h$ and $n_en_h = n_i^2$</li><li>$n_e + n_h = n_i$</li><li>$n_e = n_h = n_i$</li><li>$n_h \gg n_e$ and $n_en_h = n_i^2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $n_e \gg n_h$ and $n_en_h = n_i^2$</p>
-<p class="trick"><b>Trick:</b> n-type: $n_e\gg n_h$, but $n_en_h=n_i^2$ still holds regardless of doping.</p><div>Doping to n-type greatly increases electrons (majority) while the mass-action law $n_en_h = n_i^2$ still holds, so holes (minority) correspondingly decrease.</div>
+<p class="trick"><b>Trick:</b> n-type: $n_e\gg n_h$, but $n_en_h=n_i^2$ still holds regardless of doping.</p><div>Law of mass action: at a fixed temperature, $n_e n_h = n_i^2$.<br>$n_e$ is the electron concentration, $n_h$ the hole concentration, and $n_i$ the concentration of each in the pure crystal.<br>This law holds for both pure and doped semiconductors.<br>In an n-type semiconductor, the donor atoms give many extra electrons, so $n_e$ becomes very large.<br>The product must stay equal to $n_i^2$, so $n_h$ becomes very small.<br>So $n_e \gg n_h$ and $n_e n_h = n_i^2$. The option $n_h \gg n_e$ is for p-type.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>permanently grounding one of its inputs</li><li>combining it with an OR gate</li><li>it is never possible to obtain a NOT function from a NAND gate</li><li>shorting both its inputs together (tying them to the same signal)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> shorting both its inputs together (tying them to the same signal)</p>
-<p class="trick"><b>Trick:</b> Tie both NAND inputs together for an instant NOT gate, a classic conversion trick.</p><div>If both inputs of a NAND gate are tied together and driven by the same signal $A$, the output becomes $Y = \overline{A\cdot A} = \overline{A}$, i.e. it behaves as a NOT gate.</div>
+<p class="trick"><b>Trick:</b> Tie both NAND inputs together for an instant NOT gate, a classic conversion trick.</p><div>A NAND gate gives $Y = \overline{A\cdot B}$, where the dot means AND and the bar means NOT. A NOT gate gives $Y = \overline{A}$.<br>Join both inputs together, so $B = A$. Then $Y = \overline{A\cdot A}$.<br>Since $0\cdot0=0$ and $1\cdot1=1$, we have $A\cdot A = A$.<br>So $Y = \overline{A}$, which is a NOT gate.<br>Grounding one input does not work. It makes $B = 0$, so $Y = \overline{A\cdot0} = \overline{0} = 1$ always, whatever $A$ is.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>2.5 A</li><li>1.25 A</li><li>3.33 A</li><li>2 A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 2 A</p>
-<p class="trick"><b>Trick:</b> Ideal diode: forward bias is a closed switch, reverse bias is an open switch. Redraw the circuit first.</p><div>The reverse biased ideal diode blocks its branch, so no current flows in the 6 $\Omega$ resistor. The forward biased ideal diode acts like a plain wire. So $I = \dfrac{10}{2+3} = 2$ A.</div>
+<p class="trick"><b>Trick:</b> Ideal diode: forward bias is a closed switch, reverse bias is an open switch. Redraw the circuit first.</p><div>An ideal diode in forward bias acts like a plain wire (zero resistance). In reverse bias it acts like an open switch (no current).<br>The 6 $\Omega$ branch has a reverse biased diode, so no current flows in it. Leave it out.<br>The 3 $\Omega$ branch has a forward biased diode, so its resistance is only 3 $\Omega$.<br>Now 2 $\Omega$ and 3 $\Omega$ are in series: $R = 2 + 3 = 5\ \Omega$<br>Ohm's law: $I = \dfrac{V}{R} = \dfrac{10}{5} = 2$ A<br>The option 2.5 A comes from treating both branches as conducting, which is wrong here.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>an output that is 180° out of phase with the input</li><li>being used mainly because it gives a very high current gain</li><li>low input impedance and high output impedance, with current gain ($\alpha$) less than 1</li><li>a very high input impedance</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> low input impedance and high output impedance, with current gain ($\alpha$) less than 1</p>
-<p class="trick"><b>Trick:</b> Common base: low input impedance, high output impedance, $\alpha<1$ always.</p><div>In common base configuration, the input (emitter-base) impedance is low and the output (base-collector) impedance is high, and the current gain $\alpha = I_C/I_E$ is always slightly less than 1; the output voltage is in phase with the input.</div>
+<p class="trick"><b>Trick:</b> Common base: low input impedance, high output impedance, $\alpha<1$ always.</p><div>In common base, the input is between emitter and base, and the output is between collector and base.<br>The emitter-base junction is forward biased, so the input impedance (opposition to current) is low.<br>The collector-base junction is reverse biased, so the output impedance is high.<br>Current gain: $\alpha = \dfrac{I_C}{I_E}$, where $I_C$ is the collector current and $I_E$ the emitter current.<br>Since $I_E = I_C + I_B$, $I_C$ is a little less than $I_E$, so $\alpha$ is less than 1.<br>The 180° phase change and the high current gain belong to the common emitter circuit.</div>
 </div></details>
 </article>
 <article class="q" id="p8">

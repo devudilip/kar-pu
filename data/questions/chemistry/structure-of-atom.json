@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$Z = 17$ gives protons = electrons = 17; neutrons $= A - Z = 35 - 17 = 18$.",
+      "explanation": "In the symbol $^{A}_{Z}$X, the lower number $Z$ is the atomic number (number of protons). The upper number $A$ is the mass number (protons + neutrons).<br>For $^{35}_{17}$Cl: $Z = 17$ and $A = 35$.<br>Protons $= Z = 17$.<br>The atom is neutral, so electrons = protons $= 17$.<br>Neutrons $= A - Z = 35 - 17 = 18$.<br>Electrons, protons, neutrons = 17, 17, 18.",
       "trick": "Electrons = protons = $Z$; neutrons = $A - Z$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Bohr's quantisation condition: $mvr = \\dfrac{nh}{2\\pi}$, $n = 1, 2, 3\\dots$",
+      "explanation": "Bohr's postulate: an electron can move only in those orbits where its angular momentum is a whole number multiple of $\\dfrac{h}{2\\pi}$.<br>Angular momentum of the electron $= mvr$, where $m$ = mass, $v$ = speed and $r$ = radius of the orbit.<br>So $mvr = n\\times\\dfrac{h}{2\\pi} = \\dfrac{nh}{2\\pi}$.<br>Here $h$ is Planck's constant and $n = 1, 2, 3\\dots$ is the orbit number.<br>The option $\\dfrac{nh}{\\pi}$ is tempting, but it misses the 2 in the denominator.",
       "trick": "Bohr quantisation: $mvr = nh/2\\pi$. Memorise directly."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$r_n = 0.529\\dfrac{n^2}{Z}$ Å $= 0.529\\times\\dfrac{1}{2} = 0.2645$ Å.",
+      "explanation": "Bohr radius formula for one-electron species: $r_n = 0.529\\times\\dfrac{n^2}{Z}$ Å.<br>Here $n$ = orbit number and $Z$ = atomic number.<br>For the first orbit of He$^+$: $n = 1$, $Z = 2$.<br>$r_1 = 0.529\\times\\dfrac{1^2}{2}$ Å<br>$r_1 = 0.2645$ Å.<br>This is half the hydrogen value (0.529 Å), because the nucleus with charge +2 pulls the electron closer.",
       "trick": "$r_n = 0.529\\,n^2/Z$ Å; higher $Z$ shrinks the orbit."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$E_n = -13.6/n^2$ eV $= -13.6/4 = -3.4$ eV for $n = 2$.",
+      "explanation": "Bohr energy formula for hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $n$ is the orbit number.<br>For the second orbit, $n = 2$.<br>$E_2 = -\\dfrac{13.6}{2^2} = -\\dfrac{13.6}{4}$ eV<br>$E_2 = -3.4$ eV.<br>The minus sign means the electron is bound to the nucleus. Remember to square $n$: dividing by 2 instead of 4 gives the wrong option $-6.8$ eV.",
       "trick": "$E_n = -13.6/n^2$ eV; just substitute $n=2$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "de Broglie: $\\lambda = h/(mv)$, so $\\lambda \\propto 1/v$; doubling $v$ halves $\\lambda$.",
+      "explanation": "de Broglie equation: $\\lambda = \\dfrac{h}{mv}$.<br>Here $\\lambda$ = wavelength, $h$ = Planck's constant, $m$ = mass and $v$ = velocity.<br>$h$ and $m$ do not change, so only $v$ affects $\\lambda$.<br>New velocity $= 2v$.<br>New wavelength $= \\dfrac{h}{m(2v)} = \\dfrac{1}{2}\\times\\dfrac{h}{mv} = \\dfrac{\\lambda}{2}$.",
       "trick": "$\\lambda \\propto 1/v$; doubling $v$ halves $\\lambda$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$l$ can only range from $0$ to $n-1$. For $n=2$, $l$ can be 0 or 1, not 2.",
+      "explanation": "Rules for quantum numbers:<br>The azimuthal quantum number $l$ can be $0, 1, 2, \\dots$ up to $n - 1$, where $n$ is the shell number.<br>The magnetic quantum number $m_l$ can be any whole number from $-l$ to $+l$.<br>For $n = 2$, the largest $l$ is $2 - 1 = 1$. So $l$ can be 0 or 1, but not 2.<br>Hence $n=2, l=2, m_l=0$ is not possible.<br>The set $n=3, l=2, m_l=-2$ is allowed, because $l$ can go up to 2 and $m_l$ can go from $-2$ to $+2$.",
       "trick": "$l$ must run $0$ to $n-1$; $l=2$ needs $n\\ge3$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Maximum electrons per shell $= 2n^2 = 2\\times9 = 18$.",
+      "explanation": "Formula: maximum electrons in a shell $= 2n^2$, where $n$ is the shell number.<br>Reason: a shell has $n^2$ orbitals, and each orbital holds 2 electrons.<br>For the M shell, $n = 3$.<br>Maximum electrons $= 2\\times3^2 = 2\\times9 = 18$.<br>Check: 3s holds 2, 3p holds 6 and 3d holds 10. Total $= 2 + 6 + 10 = 18$.",
       "trick": "Max electrons per shell $= 2n^2$; for $n=3$ that's 18."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "A half-filled 3d$^5$ and half-filled 4s$^1$ configuration is more stable than 3d$^4$4s$^2$, due to extra exchange stabilisation.",
+      "explanation": "Rule needed: half-filled (d$^5$) and fully filled (d$^{10}$) subshells are extra stable.<br>Cr has 24 electrons. [Ar] accounts for 18, so 6 electrons are left for 4s and 3d.<br>The usual filling order would give 3d$^4$4s$^2$.<br>If one 4s electron moves to 3d, we get 3d$^5$4s$^1$. Now each of the five 3d orbitals has one electron, all with the same spin.<br>This is more stable for two reasons: the electrons are spread evenly (symmetry), and electrons with the same spin can exchange places, which lowers the energy (exchange energy).<br>So Cr is [Ar]3d$^5$4s$^1$.",
       "trick": "Half-filled d$^5$ + half-filled s$^1$ beats d$^4$s$^2$: exchange stability wins."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\Delta x \\cdot \\Delta p \\ge h/4\\pi$; the principle is significant for microscopic particles like electrons, not macroscopic bodies.",
+      "explanation": "Heisenberg's uncertainty principle: $\\Delta x\\cdot\\Delta p \\ge \\dfrac{h}{4\\pi}$.<br>Here $\\Delta x$ = uncertainty in position, $\\Delta p$ = uncertainty in momentum and $h$ = Planck's constant.<br>The product can never be zero. If $\\Delta x$ becomes smaller, $\\Delta p$ must become larger.<br>So the exact position and exact momentum of a small particle such as an electron cannot both be known at the same time.<br>The option about fixed circular orbits is Bohr's idea. It goes against this principle, because a fixed orbit would need both values to be exact.",
       "trick": "Uncertainty principle: can't fix position and momentum together for tiny particles."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Balmer series corresponds to electronic transitions ending at $n_1 = 2$, lying in the visible region.",
+      "explanation": "A spectral series is a group of lines formed when electrons fall from higher levels to the same lower level.<br>For hydrogen, the lower level $n_1$ is:<br>Lyman: $n_1 = 1$ (ultraviolet)<br>Balmer: $n_1 = 2$ (visible)<br>Paschen: $n_1 = 3$ (infrared)<br>Brackett: $n_1 = 4$ (infrared)<br>So the Balmer series comes from transitions to $n = 2$, starting from $n = 3, 4, 5\\dots$",
       "trick": "Balmer = transitions landing on $n_1=2$, visible region."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Large-angle scattering of a few α-particles indicated a small volume of concentrated positive charge and mass: the nucleus.",
+      "explanation": "Rutherford fired positively charged α-particles at a thin gold foil. Each observation led to a conclusion:<br>Most particles passed straight through, so most of the atom is empty space.<br>A small fraction were deflected by small angles, so the positive charge that repels them is packed in a very small region.<br>Very few (about 1 in 20,000) bounced back, so this region is dense and holds nearly all the mass.<br>This small, dense, positively charged centre is the nucleus.<br>Quantised energy levels came later from Bohr, and neutrons were discovered later by Chadwick.",
       "trick": "Large-angle scattering → small, dense, positive nucleus, not a spread-out charge."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Total orbitals per shell $= n^2 = 9$ (1 for $l=0$, 3 for $l=1$, 5 for $l=2$).",
+      "explanation": "Formula: number of orbitals in a shell $= n^2$, where $n$ is the shell number.<br>For $n = 3$: number of orbitals $= 3^2 = 9$.<br>Check: a subshell with azimuthal quantum number $l$ has $(2l+1)$ orbitals.<br>3s ($l=0$) has 1, 3p ($l=1$) has 3 and 3d ($l=2$) has 5.<br>Total $= 1 + 3 + 5 = 9$.<br>18 is the maximum number of electrons ($2n^2$), not the number of orbitals.",
       "trick": "Total orbitals per shell $= n^2$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Maximum spin multiplicity gives lower energy (exchange stabilisation), so singly occupied degenerate orbitals are preferred first.",
+      "explanation": "Degenerate orbitals are orbitals with the same energy, such as the three 2p orbitals.<br>Hund's rule: pairing does not start in degenerate orbitals until each one has one electron, and these single electrons have parallel (same) spins.<br>Reason: electrons repel each other, so staying in separate orbitals lowers the energy. Parallel spins add extra stability (exchange energy).<br>Example: nitrogen 2p$^3$ has one electron in each of the three 2p orbitals.<br>So electrons occupy separate orbitals singly with parallel spins before pairing.",
       "trick": "Hund's rule: fill degenerate orbitals singly with parallel spins before pairing."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac1\\lambda = R_H\\left(1 - \\dfrac19\\right) = 1.097\\times10^7\\times\\dfrac89 = 9.75\\times10^6\\,\\text{m}^{-1}$, so $\\lambda \\approx 102.6$ nm.",
+      "explanation": "Rydberg formula: $\\dfrac{1}{\\lambda} = R_H\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$.<br>Here $\\lambda$ = wavelength, $R_H$ = Rydberg constant, $n_1$ = lower level and $n_2$ = higher level.<br>For the jump from 3 to 1: $n_1 = 1$, $n_2 = 3$.<br>$\\dfrac{1}{\\lambda} = 1.097\\times10^7\\left(1 - \\dfrac{1}{9}\\right) = 1.097\\times10^7\\times\\dfrac{8}{9}$<br>$\\dfrac{1}{\\lambda} = 9.75\\times10^6\\,\\text{m}^{-1}$<br>$\\lambda = \\dfrac{1}{9.75\\times10^6} = 1.026\\times10^{-7}$ m<br>Since 1 nm $= 10^{-9}$ m, $\\lambda = 102.6$ nm.",
       "trick": "Use $1/\\lambda = R_H(1/n_1^2-1/n_2^2)$ with $n_1=1,n_2=3$ directly."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\lambda = \\dfrac{h}{\\sqrt{2meV}}$, so $\\lambda \\propto 1/\\sqrt{V}$.",
+      "explanation": "de Broglie equation: $\\lambda = \\dfrac{h}{mv}$, where $h$ = Planck's constant, $m$ = mass and $v$ = velocity of the electron.<br>An electron of charge $e$ accelerated through $V$ volts gains kinetic energy $eV$.<br>So $\\dfrac{1}{2}mv^2 = eV$.<br>Multiply both sides by $2m$: $(mv)^2 = 2meV$, so $mv = \\sqrt{2meV}$.<br>Put this in the first equation: $\\lambda = \\dfrac{h}{\\sqrt{2meV}}$.<br>$h$, $m$ and $e$ are constants, so $\\lambda \\propto \\dfrac{1}{\\sqrt{V}}$.",
       "trick": "$\\lambda = h/\\sqrt{2meV}$, so $\\lambda \\propto 1/\\sqrt{V}$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Using $(n+l)$ values, 3d ($n+l=5$) has lower energy than 4p ($n+l=5$ but higher $n$) is filled right after 4s in the Aufbau order 1s,2s,2p,3s,3p,4s,3d...",
+      "explanation": "The $(n+l)$ rule: the subshell with the lower $(n+l)$ value fills first. If two have the same value, the one with the lower $n$ fills first.<br>Here $n$ = shell number, and $l$ = 0 for s, 1 for p, 2 for d.<br>4s: $4 + 0 = 4$<br>3d: $3 + 2 = 5$<br>4p: $4 + 1 = 5$<br>5s: $5 + 0 = 5$<br>4d: $4 + 2 = 6$<br>After 4s, the value 5 comes next. 3d, 4p and 5s all have 5, but 3d has the lowest $n$.<br>So 3d is filled immediately after 4s.",
       "trick": "Aufbau order by $(n+l)$: after 4s comes 3d, not 4p."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "From $\\Delta x\\cdot\\Delta v \\ge \\dfrac{h}{4\\pi m}$, $\\Delta v \\propto 1/\\Delta x$ for fixed mass.",
+      "explanation": "Heisenberg's uncertainty principle: $\\Delta x\\cdot\\Delta p \\ge \\dfrac{h}{4\\pi}$.<br>Here $\\Delta x$ = uncertainty in position, $\\Delta p$ = uncertainty in momentum and $h$ = Planck's constant.<br>Momentum = mass × velocity, so $\\Delta p = m\\,\\Delta v$.<br>Then $\\Delta x\\cdot m\\,\\Delta v \\ge \\dfrac{h}{4\\pi}$.<br>The minimum value is $\\Delta v = \\dfrac{h}{4\\pi m\\,\\Delta x}$.<br>$h$, $4\\pi$ and $m$ are constants, so $\\Delta v \\propto \\dfrac{1}{\\Delta x}$.<br>A smaller region means a larger uncertainty in velocity.",
       "trick": "$\\Delta x\\Delta v \\ge h/4\\pi m$, so $\\Delta v \\propto 1/\\Delta x$."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$l = 0,1,2,3$ correspond to s, p, d, f respectively; so $l=2$ with $n=4$ is 4d.",
+      "explanation": "An orbital's name has two parts: the shell number $n$, then a letter for the azimuthal quantum number $l$.<br>The letters are: $l=0$ is s, $l=1$ is p, $l=2$ is d, $l=3$ is f.<br>Here $n = 4$ gives the number 4.<br>$l = 2$ gives the letter d.<br>So the orbital is 4d.",
       "trick": "$l=0,1,2,3 \\to$ s,p,d,f; $l=2$ with $n=4$ is 4d."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Below the threshold frequency $\\nu_0$, no photoelectrons are emitted regardless of intensity; above it, kinetic energy of ejected electrons increases with frequency.",
+      "explanation": "Photoelectric effect: light falling on a metal surface can eject electrons from it.<br>Light comes in packets called photons. Each photon has energy $h\\nu$, where $h$ = Planck's constant and $\\nu$ = frequency.<br>To leave the metal, an electron needs a minimum energy $W_0$, called the work function.<br>So the photon must have at least $h\\nu_0 = W_0$. This minimum frequency $\\nu_0$ is the threshold frequency.<br>Below $\\nu_0$, no electron comes out, even if the light is very bright.<br>That is why the option saying electrons are always emitted below this frequency is wrong.",
       "trick": "Threshold frequency = minimum frequency needed to eject an electron at all."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$E = hc/\\lambda = (6.626\\times10^{-34}\\times3\\times10^8)/(400\\times10^{-9}) \\approx 4.97\\times10^{-19}$ J.",
+      "explanation": "Energy of a photon: $E = h\\nu = \\dfrac{hc}{\\lambda}$.<br>Here $h$ = Planck's constant, $\\nu$ = frequency, $c$ = speed of light and $\\lambda$ = wavelength.<br>Change the wavelength to metres: $400$ nm $= 400\\times10^{-9}$ m $= 4\\times10^{-7}$ m.<br>$E = \\dfrac{6.626\\times10^{-34}\\times3\\times10^8}{4\\times10^{-7}}$<br>$E = \\dfrac{19.878\\times10^{-26}}{4\\times10^{-7}}$<br>$E = 4.97\\times10^{-19}$ J.",
       "trick": "$E = hc/\\lambda$; plug values directly, no shortcuts needed."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Radial nodes $= n - l - 1 = 3 - 1 - 1 = 1$.",
+      "explanation": "A node is a region where the chance of finding the electron is zero. A radial node is a spherical one, at a fixed distance from the nucleus.<br>Formula: radial nodes $= n - l - 1$.<br>Here $n$ = principal quantum number and $l$ = azimuthal quantum number ($l$ = 0 for s, 1 for p, 2 for d).<br>For 3p: $n = 3$, $l = 1$.<br>Radial nodes $= 3 - 1 - 1 = 1$.",
       "trick": "Radial nodes $= n - l - 1$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Angular nodes $= l = 2$ for a d orbital ($l=2$).",
+      "explanation": "A node is a region where the chance of finding the electron is zero. An angular node is usually a flat plane passing through the nucleus.<br>Formula: angular nodes $= l$, where $l$ is the azimuthal quantum number.<br>The values are: s has $l=0$, p has $l=1$, d has $l=2$, f has $l=3$.<br>For a d orbital, $l = 2$, so angular nodes $= 2$.<br>Example: $d_{xy}$ has two nodal planes, the $xz$ plane and the $yz$ plane.",
       "trick": "Angular nodes $= l$; for d orbital, $l=2$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Total nodes $= n - 1 = 4 - 1 = 3$ (all radial, since $l=0$).",
+      "explanation": "A node is a region where the chance of finding the electron is zero.<br>Radial nodes $= n - l - 1$ and angular nodes $= l$.<br>Adding them, total nodes $= n - 1$.<br>Here $n$ = principal quantum number and $l$ = azimuthal quantum number.<br>For 4s: $n = 4$, $l = 0$.<br>Radial nodes $= 4 - 0 - 1 = 3$. Angular nodes $= 0$.<br>Total nodes $= 3 + 0 = 3$.",
       "trick": "Total nodes $= n-1$; for s orbital all are radial."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Series limit corresponds to $n_2 \\to \\infty$: $1/\\lambda = R_H(1/1^2 - 0) = 1.097\\times10^7$, so $\\lambda = 1/(1.097\\times10^7) \\approx 91.2$ nm.",
+      "explanation": "Rydberg formula: $\\dfrac{1}{\\lambda} = R_H\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$.<br>Here $\\lambda$ = wavelength, $R_H = 1.097\\times10^7\\,\\text{m}^{-1}$, $n_1$ = lower level and $n_2$ = higher level.<br>For the Lyman series, $n_1 = 1$.<br>The shortest wavelength needs the largest energy gap, so the electron falls from $n_2 = \\infty$. Then $\\dfrac{1}{n_2^2} = 0$.<br>$\\dfrac{1}{\\lambda} = 1.097\\times10^7\\,(1 - 0) = 1.097\\times10^7\\,\\text{m}^{-1}$<br>$\\lambda = \\dfrac{1}{1.097\\times10^7} = 9.12\\times10^{-8}$ m $= 91.2$ nm.<br>121.6 nm is the first Lyman line (from $n = 2$), which has the longest wavelength of the series.",
       "trick": "Series limit uses $n_2\\to\\infty$: $1/\\lambda = R_H/n_1^2$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A p subshell can hold a maximum of 6 electrons (3 orbitals × 2); 2p$^7$ would require two electrons with identical quantum numbers, violating Pauli's exclusion principle.",
+      "explanation": "Pauli exclusion principle: no two electrons in an atom can have the same set of all four quantum numbers. So one orbital can hold at most 2 electrons, with opposite spins.<br>A p subshell has 3 orbitals.<br>Maximum electrons in p $= 3\\times2 = 6$.<br>In 2p$^7$, the seventh electron would have to enter an orbital that already has 2 electrons. This breaks the principle.<br>So 1s$^2$2s$^2$2p$^7$ is not possible.<br>1s$^1$2s$^1$ and 1s$^2$2s$^1$2p$^1$ are excited states. They are allowed, because no orbital has more than 2 electrons.",
       "trick": "A subshell holds max $2(2l+1)$ electrons; p can't exceed 6."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$l = 0,1,2,3$ correspond to s, p, d, f subshells respectively.",
+      "explanation": "The azimuthal quantum number $l$ tells us the type of subshell.<br>Each value of $l$ has a letter:<br>$l = 0$ is s<br>$l = 1$ is p<br>$l = 2$ is d<br>$l = 3$ is f<br>So $l = 3$ is the f subshell. Counting starts from 0, not 1, so $l = 3$ is the fourth letter and not d.",
       "trick": "$l=0,1,2,3 \\to$ s,p,d,f; $l=3$ is f."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "1s ($m_l=0$): 2 electrons; 2s ($m_l=0$): 2 electrons; 2p$^3$ singly occupies $m_l = -1, 0, +1$ by Hund's rule, contributing 1 electron with $m_l=0$. Total $= 2+2+1 = 5$.",
+      "explanation": "The magnetic quantum number $m_l$ labels the orbitals inside a subshell. It goes from $-l$ to $+l$.<br>An s subshell ($l=0$) has one orbital, with $m_l = 0$.<br>A p subshell ($l=1$) has three orbitals, with $m_l = -1, 0, +1$.<br>1s$^2$: both electrons have $m_l = 0$, giving 2.<br>2s$^2$: both electrons have $m_l = 0$, giving 2.<br>2p$^3$: by Hund's rule, each of the three orbitals gets one electron, so only 1 electron has $m_l = 0$.<br>Total $= 2 + 2 + 1 = 5$.",
       "trick": "Fill each subshell's $m_l=0$ orbital by Hund's rule, then just count."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\lambda = 12.27/\\sqrt{100} = 12.27/10 = 1.227$ Å.",
+      "explanation": "Formula for an electron: $\\lambda = \\dfrac{12.27}{\\sqrt{V}}$ Å.<br>Here $\\lambda$ = de Broglie wavelength and $V$ = accelerating voltage in volts.<br>It comes from $\\lambda = \\dfrac{h}{\\sqrt{2meV}}$ after putting in the values of $h$, $m$ and $e$.<br>Here $V = 100$ V, so $\\sqrt{V} = \\sqrt{100} = 10$.<br>$\\lambda = \\dfrac{12.27}{10} = 1.227$ Å.<br>If you forget the square root and divide by 100, you get the wrong option 0.1227 Å.",
       "trick": "$\\lambda(\\text{\\r{A}}) = 12.27/\\sqrt{V}$. Direct formula plug-in."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Bohr's model successfully explained the hydrogen spectrum and energy quantisation but failed to account for the Zeeman and Stark effects and spectra of multi-electron atoms.",
+      "explanation": "Zeeman effect: when atoms are placed in a magnetic field, each spectral line splits into several close lines.<br>Bohr's model gives each orbit one fixed energy that depends only on $n$. It has nothing to show how a magnetic field would split a level, so it cannot explain this effect.<br>The other three are successes of the model. It uses fixed (discrete) energy levels, $E_n = -\\dfrac{13.6}{n^2}$ eV for hydrogen.<br>This gives hydrogen's line spectrum and its ionisation energy of 13.6 eV.<br>The model also fails for the Stark effect (splitting in an electric field) and for atoms with more than one electron.",
       "trick": "Bohr's model fails wherever a magnetic/electric field splits spectral lines (Zeeman/Stark)."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\Delta E = E_2 - E_1 = -3.4-(-13.6) = 10.2$ eV.",
+      "explanation": "Bohr energy formula for hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $n$ is the orbit number.<br>$E_1 = -\\dfrac{13.6}{1^2} = -13.6$ eV<br>$E_2 = -\\dfrac{13.6}{2^2} = -3.4$ eV<br>Energy needed = final energy − initial energy:<br>$\\Delta E = E_2 - E_1 = -3.4 - (-13.6)$<br>$\\Delta E = -3.4 + 13.6 = 10.2$ eV.<br>13.6 eV is the energy to remove the electron completely, not to move it to $n = 2$.",
       "trick": "$\\Delta E = E_2-E_1$; excitation energy is always a positive difference."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Ionisation energy $= 13.6\\,Z^2/n^2 = 13.6\\times4/1 = 54.4$ eV, since removing the electron from $n=1$ needs $-E_1$.",
+      "explanation": "Bohr energy formula for one-electron species: $E_n = -\\dfrac{13.6\\,Z^2}{n^2}$ eV.<br>Here $Z$ = atomic number and $n$ = orbit number.<br>Ionisation energy is the energy needed to take the electron from its ground state ($n = 1$) to infinity, where the energy is 0.<br>For He$^+$: $Z = 2$, $n = 1$.<br>$E_1 = -\\dfrac{13.6\\times2^2}{1^2} = -54.4$ eV<br>Ionisation energy $= 0 - E_1 = 0 - (-54.4) = 54.4$ eV.<br>Remember to square $Z$. Using $Z$ in place of $Z^2$ gives the wrong option 27.2 eV.",
       "trick": "Ionisation energy $= 13.6\\,Z^2/n^2$; for He$^+$ from $n=1$, that's $13.6\\times4$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\nu = E/h = 3.03\\times10^{-19}/6.626\\times10^{-34} \\approx 4.57\\times10^{14}$ Hz.",
+      "explanation": "Planck's equation: $E = h\\nu$.<br>Here $E$ = energy of the photon, $h$ = Planck's constant and $\\nu$ = frequency.<br>Rearrange: $\\nu = \\dfrac{E}{h}$.<br>$\\nu = \\dfrac{3.03\\times10^{-19}\\,\\text{J}}{6.626\\times10^{-34}\\,\\text{J s}}$<br>Divide the numbers: $\\dfrac{3.03}{6.626} = 0.457$.<br>Subtract the powers: $-19 - (-34) = 15$.<br>$\\nu = 0.457\\times10^{15} = 4.57\\times10^{14}$ Hz.",
       "trick": "$\\nu = E/h$. Direct substitution, no unit traps."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The azimuthal (angular momentum) quantum number $l$ decides the subshell type and hence the shape of the orbital (s, p, d, f).",
+      "explanation": "Each quantum number tells us one thing about the electron:<br>Principal ($n$): the shell, which gives the size and main energy of the orbital.<br>Azimuthal ($l$): the subshell, which gives the shape of the orbital.<br>Magnetic ($m_l$): the direction in which the orbital points in space.<br>Spin ($m_s$): the direction of the electron's spin.<br>For example, $l = 0$ (s) is a sphere and $l = 1$ (p) is a dumb-bell.<br>So shape is fixed by $l$. Do not mix it up with $m_l$, which gives only the orientation.",
       "trick": "Azimuthal quantum number $l$ fixes the orbital's shape."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Maximum electrons in a subshell $= 2(2l+1) = 2(5) = 10$ for a d subshell ($l=2$).",
+      "explanation": "A subshell with azimuthal quantum number $l$ has $(2l+1)$ orbitals.<br>Each orbital holds at most 2 electrons (Pauli exclusion principle).<br>So maximum electrons in a subshell $= 2(2l+1)$.<br>For $l = 2$ (d subshell): orbitals $= 2\\times2 + 1 = 5$.<br>Maximum electrons $= 2\\times5 = 10$.",
       "trick": "Max electrons in a subshell $= 2(2l+1)$; for d ($l=2$) that's 10."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$1/\\lambda = R_H(1/4 - 1/16) = 1.097\\times10^7\\times0.1875 \\approx 2.057\\times10^6\\,\\text{m}^{-1}$, giving $\\lambda \\approx 486$ nm (the H$_\\beta$ line).",
+      "explanation": "Rydberg formula: $\\dfrac{1}{\\lambda} = R_H\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$.<br>Here $\\lambda$ = wavelength, $R_H = 1.097\\times10^7\\,\\text{m}^{-1}$, $n_1$ = lower level and $n_2$ = higher level.<br>In the Balmer series $n_1 = 2$. The first line is from $n_2 = 3$ and the second line is from $n_2 = 4$.<br>$\\dfrac{1}{\\lambda} = 1.097\\times10^7\\left(\\dfrac{1}{4} - \\dfrac{1}{16}\\right) = 1.097\\times10^7\\times\\dfrac{3}{16}$<br>$\\dfrac{1}{\\lambda} = 2.057\\times10^6\\,\\text{m}^{-1}$<br>$\\lambda = \\dfrac{1}{2.057\\times10^6} = 4.86\\times10^{-7}$ m $= 486$ nm.<br>656 nm is the first Balmer line, from $n_2 = 3$.",
       "trick": "Balmer second line: use $1/\\lambda = R_H(1/4-1/16)$ directly."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By the Pauli exclusion principle, an orbital holds at most two electrons, and if both are present their spins must be paired (opposite).",
+      "explanation": "Pauli exclusion principle: no two electrons in an atom can have the same four quantum numbers.<br>Two electrons in one orbital already share the same $n$, $l$ and $m_l$. So their spins must differ: one is $+\\dfrac{1}{2}$ and the other is $-\\dfrac{1}{2}$.<br>Only two spin values exist, so a third electron cannot fit. An orbital holds at most two electrons, with opposite spins.<br>Why the others are wrong: an orbit is a fixed circular path (Bohr), while an orbital is a region where the electron is most likely to be found.<br>p orbitals are dumb-bell shaped. Only s orbitals are spherical.",
       "trick": "An orbital holds at most 2 electrons, and only with opposite (paired) spins."
     }
   ]

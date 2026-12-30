@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Ideal gas equation: $PV=nRT$, combining Boyle's, Charles's and Avogadro's laws.",
+      "explanation": "Three gas laws are joined together here.<br>Boyle's law: $V\\propto\\dfrac1P$ (fixed $T$ and $n$).<br>Charles's law: $V\\propto T$ (fixed $P$ and $n$).<br>Avogadro's law: $V\\propto n$ (fixed $P$ and $T$).<br>Together: $V\\propto\\dfrac{nT}{P}$, so $PV\\propto nT$.<br>The constant of proportionality is the gas constant $R=8.31$ J mol$^{-1}$ K$^{-1}$.<br>So the ideal gas equation is $PV=nRT$, where $n$ is the number of moles and $T$ is the temperature in kelvin.",
       "trick": "Memorise ideal gas equation $PV=nRT$ directly. Combines Boyle's, Charles's, Avogadro's."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Boyle's law: $PV=$ constant, so halving $V$ doubles $P$.",
+      "explanation": "Boyle's law: at constant temperature, pressure × volume stays the same, so $P_1V_1=P_2V_2$.<br>Here $P_1=P$, $V_1=V$ and $V_2=\\dfrac V2$.<br>$P\\times V=P_2\\times\\dfrac V2$<br>$P_2=\\dfrac{2PV}{V}=2P$<br>Quick way: volume becomes half, so pressure becomes double.",
       "trick": "Boyle's law: $PV=$const at fixed $T$. Halve $V$, double $P$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "At a given density $\\rho$, $P \\propto \\overline{v^2}$, the mean square speed of the gas molecules.",
+      "explanation": "Formula: $P=\\dfrac13\\rho\\overline{v^2}$, where $\\rho$ is the density of the gas and $\\overline{v^2}$ is the mean square speed (the average of the squares of the speeds of all the molecules).<br>If the density $\\rho$ is fixed, then $\\dfrac13\\rho$ is a constant.<br>So $P\\propto\\overline{v^2}$: if $\\overline{v^2}$ doubles, the pressure doubles.<br>\"Temperature only\" and \"molar mass only\" are wrong because the formula shows that pressure depends on density as well as on the speed.",
       "trick": "$P=\\frac13\\rho\\overline{v^2}$. At fixed density, pressure tracks mean square speed."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$v_{rms}\\propto\\sqrt T$; quadrupling $T$ multiplies $v_{rms}$ by $\\sqrt4=2$.",
+      "explanation": "Formula: $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$, where $R$ is the gas constant, $T$ is the absolute temperature and $M$ is the molar mass.<br>$R$ and $M$ do not change, so $v_{rms}\\propto\\sqrt T$.<br>New temperature $=4T$.<br>$\\dfrac{v_{new}}{v_{old}}=\\sqrt{\\dfrac{4T}{T}}=\\sqrt4=2$<br>So the rms speed becomes 2 times. It is not 4 times, because the speed depends on the square root of $T$.",
       "trick": "$v_{rms}\\propto\\sqrt T$. Quadruple $T$ gives $\\sqrt4=2\\times$ speed."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$v_{rms}\\propto1/\\sqrt M$; ratio $=\\sqrt{32/2}=\\sqrt{16}=4$, so hydrogen:oxygen $=4:1$.",
+      "explanation": "Formula: $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$, where $M$ is the molar mass, $R$ is the gas constant and $T$ is the absolute temperature.<br>$R$ and $T$ are the same for both gases, so $v_{rms}\\propto\\dfrac{1}{\\sqrt M}$.<br>The masses therefore come upside down in the ratio:<br>$\\dfrac{v_{H_2}}{v_{O_2}}=\\sqrt{\\dfrac{M_{O_2}}{M_{H_2}}}=\\sqrt{\\dfrac{32}{2}}=\\sqrt{16}=4$<br>So hydrogen : oxygen $=4:1$. The lighter gas moves faster.",
       "trick": "$v_{rms}\\propto1/\\sqrt M$. Ratio $=\\sqrt{M_2/M_1}$, lighter gas is faster."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "From kinetic theory, average translational KE per molecule $=\\tfrac32k_BT$.",
+      "explanation": "Translational kinetic energy is the energy of moving from place to place.<br>Law of equipartition of energy: each degree of freedom (independent way of moving) has an average energy of $\\tfrac12k_BT$, where $k_B$ is the Boltzmann constant and $T$ is the absolute temperature.<br>A molecule can move along 3 directions ($x$, $y$ and $z$), so it has 3 translational degrees of freedom.<br>Average translational KE $=3\\times\\tfrac12k_BT=\\tfrac32k_BT$.<br>$\\tfrac12k_BT$ is the energy for only one direction.",
       "trick": "Memorise: average translational KE per molecule $=\\frac32k_BT$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Average KE per molecule $=\\tfrac32k_BT$ depends only on temperature, so it is equal for both gases at the same $T$; however rms speeds differ since $v_{rms}\\propto1/\\sqrt M$ and the masses differ.",
+      "explanation": "Average translational kinetic energy per molecule $=\\tfrac32k_BT$, where $k_B$ is the Boltzmann constant and $T$ is the absolute temperature.<br>There is no mass in this formula. So at the same $T$, hydrogen and oxygen molecules have the same average kinetic energy.<br>The rms speed is $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$, where $M$ is the molar mass.<br>This does depend on $M$. Hydrogen is lighter, so its molecules move faster.<br>So the average kinetic energy is the same but the rms speeds are different.",
       "trick": "Same $T\\Rightarrow$ same KE per molecule always; speeds differ via $1/\\sqrt M$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "3 translational + 2 rotational (about the two axes perpendicular to the bond) = 5 degrees of freedom.",
+      "explanation": "Degrees of freedom are the independent ways in which a molecule can move and store energy.<br>Translation: the molecule can move along $x$, $y$ and $z$, which gives 3.<br>Rotation: it can rotate about the 2 axes perpendicular to the line joining the two atoms, which gives 2.<br>Rotation about the line joining the atoms is not counted, because the moment of inertia about it is negligible.<br>Rigid means no vibration, so vibration gives 0.<br>Total $=3+2=5$.",
       "trick": "Rigid diatomic: 3 translational + 2 rotational $=5$ DOF. Memorise this."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Each of the 5 degrees of freedom contributes $\\tfrac12RT$ per mole, giving $U=5\\times\\tfrac12RT=\\tfrac52RT$.",
+      "explanation": "Law of equipartition of energy: each degree of freedom has an average energy of $\\tfrac12k_BT$ per molecule, where $k_B$ is the Boltzmann constant.<br>One mole has $N_A$ molecules and $N_Ak_B=R$, so each degree of freedom gives $\\tfrac12RT$ per mole.<br>A rigid diatomic molecule has 3 translational + 2 rotational $=5$ degrees of freedom.<br>$U=5\\times\\tfrac12RT=\\tfrac52RT$<br>$\\tfrac32RT$ is the value for a monatomic gas, which has only 3 degrees of freedom.",
       "trick": "Equipartition: $U=\\frac f2RT$ per mole. Plug $f=5$ for rigid diatomic."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\lambda \\propto 1/n$, so doubling the number density halves the mean free path.",
+      "explanation": "Mean free path $\\lambda$ is the average distance a molecule travels between two collisions.<br>Formula: $\\lambda=\\dfrac{1}{\\sqrt2\\,n\\pi d^2}$, where $n$ is the number of molecules per unit volume and $d$ is the diameter of a molecule.<br>$d$ does not change, so $\\lambda\\propto\\dfrac1n$.<br>When $n$ becomes $2n$: $\\lambda'=\\dfrac{1}{\\sqrt2\\,(2n)\\pi d^2}=\\dfrac{\\lambda}{2}$.<br>So the mean free path becomes half. More crowded molecules collide after a shorter distance.",
       "trick": "$\\lambda\\propto1/n$. Double the number density, halve the mean free path."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "At constant pressure, number density $n=P/(k_BT)$ decreases as $T$ increases, and since $\\lambda\\propto1/n$, the mean free path increases.",
+      "explanation": "Mean free path is the average distance a molecule travels between two collisions: $\\lambda=\\dfrac{1}{\\sqrt2\\,n\\pi d^2}$, where $n$ is the number of molecules per unit volume and $d$ is the molecular diameter.<br>From the gas equation $P=nk_BT$, we get $n=\\dfrac{P}{k_BT}$, where $k_B$ is the Boltzmann constant.<br>Put this in: $\\lambda=\\dfrac{k_BT}{\\sqrt2\\,\\pi d^2P}$.<br>At fixed $P$, $\\lambda\\propto T$.<br>So when $T$ increases, the gas expands, the molecules are farther apart, and the mean free path increases.",
       "trick": "At fixed $P$, $n=P/(k_BT)$ falls as $T$ rises $\\Rightarrow\\lambda\\propto1/n$ increases."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Kinetic theory assumes molecules undergo perfectly elastic collisions with each other and the walls, and are point masses with negligible volume and no intermolecular forces except during collision.",
+      "explanation": "A perfectly elastic collision is one in which the total kinetic energy does not change.<br>Kinetic theory assumes that all collisions (molecule with molecule, and molecule with wall) are perfectly elastic. If they were not, the molecules would keep losing energy, and the gas would cool and lose pressure by itself.<br>Why the others are wrong:<br>Strong attraction: the theory assumes no force between molecules except during a collision.<br>Comparable volume: the theory takes the volume of the molecules as negligible.<br>Same speed: the molecules move randomly with many different speeds.",
       "trick": "Kinetic theory core assumption: molecular collisions are perfectly elastic."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "From $P=\\tfrac13\\rho v_{rms}^2$, at fixed $P$, $v_{rms}=\\sqrt{3P/\\rho}\\propto1/\\sqrt\\rho$.",
+      "explanation": "Formula: $P=\\dfrac13\\rho\\overline{v^2}$, where $\\rho$ is the density and $\\overline{v^2}$ is the mean square speed.<br>The rms speed is the square root of the mean square speed: $v_{rms}=\\sqrt{\\overline{v^2}}$.<br>So $P=\\dfrac13\\rho v_{rms}^2$.<br>Rearrange: $v_{rms}^2=\\dfrac{3P}{\\rho}$, so $v_{rms}=\\sqrt{\\dfrac{3P}{\\rho}}$.<br>At fixed $P$, $v_{rms}\\propto\\dfrac{1}{\\sqrt\\rho}$.<br>So the rms speed is inversely proportional to $\\sqrt{\\text{density}}$. The denser gas has slower molecules.",
       "trick": "From $P=\\frac13\\rho v_{rms}^2$ at fixed $P$: $v_{rms}\\propto1/\\sqrt\\rho$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "At constant volume, $P\\propto T$ (Gay-Lussac's law), so doubling absolute temperature doubles pressure.",
+      "explanation": "Gay-Lussac's law: at constant volume, pressure is directly proportional to absolute temperature, so $\\dfrac{P_1}{T_1}=\\dfrac{P_2}{T_2}$.<br>Here $T_1=300$ K and $T_2=600$ K.<br>$P_2=P_1\\times\\dfrac{T_2}{T_1}=P_1\\times\\dfrac{600}{300}=2P_1$<br>So the pressure doubles.<br>The temperature must be in kelvin when you use this law.",
       "trick": "Constant volume: $P\\propto T$ (Gay-Lussac). Doubling $T$ doubles $P$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$k_B = R/N_A = 8.31/(6.022\\times10^{23}) \\approx 1.38\\times10^{-23}$ J K$^{-1}$.",
+      "explanation": "The Boltzmann constant $k_B$ is the gas constant for one molecule.<br>Formula: $k_B=\\dfrac{R}{N_A}$, where $R=8.31$ J mol$^{-1}$ K$^{-1}$ is the gas constant for one mole and $N_A=6.022\\times10^{23}$ mol$^{-1}$ is Avogadro's number.<br>$k_B=\\dfrac{8.31}{6.022\\times10^{23}}\\approx1.38\\times10^{-23}$ J K$^{-1}$<br>In the other options, 8.31 is the value of $R$, $6.02\\times10^{23}$ is the value of $N_A$, and $1.6\\times10^{-19}$ is the charge of an electron in coulomb.",
       "trick": "Memorise $k_B=1.38\\times10^{-23}$ J K$^{-1}$ $=R/N_A$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Since average KE $=\\tfrac32k_BT$, at $T=0$ K the average translational kinetic energy of the molecules becomes zero (ignoring quantum effects), consistent with molecular motion ceasing at absolute zero.",
+      "explanation": "Average translational kinetic energy per molecule $=\\tfrac32k_BT$, where $k_B$ is the Boltzmann constant and $T$ is the absolute temperature in kelvin.<br>Absolute zero means $T=0$ K.<br>Average KE $=\\tfrac32\\times k_B\\times0=0$<br>So in kinetic theory the molecules stop moving at absolute zero, and their average kinetic energy is zero.",
       "trick": "KE $=\\frac32k_BT\\to0$ as $T\\to0$ K: motion ceases at absolute zero."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Average KE per molecule $=\\tfrac32k_BT$ depends only on the common temperature $T$, not on the molecular mass, so it is the same for both gases.",
+      "explanation": "Average translational kinetic energy per molecule $=\\tfrac32k_BT$, where $k_B$ is the Boltzmann constant and $T$ is the absolute temperature.<br>The mass of the molecule does not appear in this formula. Only $T$ matters.<br>Both gases are in the same vessel at the same $T$, so the average kinetic energy per molecule is the same.<br>\"Greater\" is tempting because KE $=\\tfrac12mv^2$ has mass in it. But the heavier molecules move slower, and this exactly balances their larger mass.",
       "trick": "KE per molecule $=\\frac32k_BT$ depends only on $T$, mass is irrelevant."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Moles $=8/32=0.25$; number of molecules $=0.25\\times6.022\\times10^{23}\\approx1.5\\times10^{23}$.",
+      "explanation": "Step 1: number of moles $n=\\dfrac{\\text{mass}}{\\text{molar mass}}=\\dfrac{8\\text{ g}}{32\\text{ g mol}^{-1}}=0.25$ mol<br>Step 2: one mole contains $N_A=6.022\\times10^{23}$ molecules (Avogadro's number), so number of molecules $N=n\\times N_A$.<br>$N=0.25\\times6.022\\times10^{23}=1.5055\\times10^{23}$<br>So $N\\approx1.5\\times10^{23}$ molecules.",
       "trick": "Moles $=$ mass/molar mass, then molecules $=$ moles $\\times N_A$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$v_{rms}=\\sqrt{3RT/M}=\\sqrt{(3\\times8.3\\times300)/0.028}=\\sqrt{266786}\\approx517$ m/s.",
+      "explanation": "Formula: $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$, where $R$ is the gas constant, $T$ is the temperature in kelvin and $M$ is the molar mass in kg mol$^{-1}$.<br>Here $M=28\\times10^{-3}=0.028$ kg mol$^{-1}$.<br>$3RT=3\\times8.3\\times300=7470$ J mol$^{-1}$<br>$\\dfrac{3RT}{M}=\\dfrac{7470}{0.028}\\approx266786$ m$^2$ s$^{-2}$<br>$v_{rms}=\\sqrt{266786}\\approx517$ m/s<br>Quick check: $500^2=250000$, so the answer must be a little more than 500 m/s.",
       "trick": "$v_{rms}=\\sqrt{3RT/M}$. Convert molar mass to kg mol$^{-1}$ before plugging."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Charles's law: $V\\propto T$ at constant pressure; doubling $T$ doubles $V$ to 4 L.",
+      "explanation": "Charles's law: at constant pressure, volume is directly proportional to absolute temperature, so $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.<br>Here $V_1=2$ L, $T_1=300$ K and $T_2=600$ K.<br>$V_2=V_1\\times\\dfrac{T_2}{T_1}=2\\times\\dfrac{600}{300}=4$ L<br>Quick way: the kelvin temperature doubles, so the volume doubles from 2 L to 4 L.",
       "trick": "Charles's law: $V\\propto T$ at constant $P$. Doubling $T$ doubles $V$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The $b$ term corrects for the finite volume occupied by real molecules, and the $a/V^2$ term accounts for mutual attraction between molecules, both neglected in the ideal gas model.",
+      "explanation": "The ideal gas equation $PV=nRT$ assumes two things that are not fully true for a real gas.<br>1. It assumes that molecules have no size. Real molecules take up space, so the free volume is less than $V$. The term $nb$ is subtracted to correct this: $(V-nb)$.<br>2. It assumes that molecules do not attract each other. Real molecules do, and this pulls them back as they reach the wall, so the measured pressure $P$ is a little low. The term $\\dfrac{an^2}{V^2}$ is added to correct this.<br>So $b$ is for the finite size of the molecules and $a$ is for the attraction between them.",
       "trick": "Van der Waals: $b$ fixes molecule size, $a/V^2$ fixes intermolecular attraction."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Graham's law: rate of diffusion $r\\propto1/\\sqrt M$, consistent with lighter molecules (higher rms speed) diffusing faster.",
+      "explanation": "Diffusion is the spreading of a gas from one region into another because its molecules keep moving.<br>Graham's law: rate of diffusion $r\\propto\\dfrac{1}{\\sqrt M}$, where $M$ is the molar mass (at the same temperature and pressure).<br>Reason: the rate of diffusion depends on the speed of the molecules, and $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$, so speed is also proportional to $\\dfrac{1}{\\sqrt M}$.<br>So a lighter gas diffuses faster, and the rate is inversely proportional to the square root of the molar mass.",
       "trick": "Graham's law: diffusion rate $\\propto1/\\sqrt M$. Lighter gas diffuses faster."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{r_{H_2}}{r_{O_2}}=\\sqrt{\\dfrac{M_{O_2}}{M_{H_2}}}=\\sqrt{\\dfrac{32}{2}}=\\sqrt{16}=4$, so the ratio is 4:1.",
+      "explanation": "Graham's law: rate of diffusion $r\\propto\\dfrac{1}{\\sqrt M}$, where $M$ is the molar mass.<br>Because $M$ is in the denominator, the masses come upside down in the ratio:<br>$\\dfrac{r_{H_2}}{r_{O_2}}=\\sqrt{\\dfrac{M_{O_2}}{M_{H_2}}}$<br>$=\\sqrt{\\dfrac{32}{2}}=\\sqrt{16}=4$<br>So hydrogen : oxygen $=4:1$. Hydrogen is lighter, so it diffuses 4 times faster.",
       "trick": "$r_1/r_2=\\sqrt{M_2/M_1}$ (Graham's law). Square-root the mass ratio."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "3 translational + 3 rotational degrees of freedom (since a nonlinear molecule can rotate about all three axes) $=6$.",
+      "explanation": "Degrees of freedom are the independent ways in which a molecule can move and store energy.<br>Translation along the 3 axes gives 3.<br>In a nonlinear molecule the atoms are not all on one straight line, so it can rotate about all 3 axes. This gives 3 more.<br>Total $=3+3=6$.<br>5 is the value for a rigid diatomic molecule, where the atoms lie on one line and only 2 rotations count.",
       "trick": "Nonlinear polyatomic: 3 translational + 3 rotational $=6$ DOF (all axes rotate)."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\gamma=1+\\dfrac2f=1+\\dfrac26=1+0.33=1.33$ (i.e. $4/3$).",
+      "explanation": "$\\gamma$ is the ratio of the two molar specific heats of a gas, $C_P$ (constant pressure) and $C_V$ (constant volume).<br>With $f$ degrees of freedom, $C_V=\\dfrac f2R$ and $C_P=C_V+R$.<br>So $\\gamma=\\dfrac{C_P}{C_V}=1+\\dfrac{R}{C_V}=1+\\dfrac2f$.<br>Put $f=6$: $\\gamma=1+\\dfrac26=1+0.33=1.33$<br>For comparison, 1.67 is for a monatomic gas ($f=3$) and 1.4 is for a rigid diatomic gas ($f=5$).",
       "trick": "$\\gamma=1+2/f$. Plug degrees of freedom directly to get $\\gamma$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{v_{avg}}{v_{rms}}=\\sqrt{\\dfrac{8/\\pi}{3}}=\\sqrt{\\dfrac{8}{3\\pi}}\\approx\\sqrt{0.849}\\approx0.92$.",
+      "explanation": "Formulas: $v_{avg}=\\sqrt{\\dfrac{8RT}{\\pi M}}$ and $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$, where $R$ is the gas constant, $T$ is the absolute temperature and $M$ is the molar mass.<br>Divide them under one square root:<br>$\\dfrac{v_{avg}}{v_{rms}}=\\sqrt{\\dfrac{8RT}{\\pi M}\\times\\dfrac{M}{3RT}}$<br>$R$, $T$ and $M$ cancel: $\\dfrac{v_{avg}}{v_{rms}}=\\sqrt{\\dfrac{8}{3\\pi}}$<br>$3\\pi=3\\times3.14=9.42$, and $\\dfrac{8}{9.42}\\approx0.849$<br>$\\sqrt{0.849}\\approx0.92$",
       "trick": "$v_{avg}/v_{rms}=\\sqrt{8/(3\\pi)}\\approx0.92$. A fixed numeric ratio, memorise."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Numerically $v_{rms}:v_{avg}:v_p\\approx1.73:1.60:1.41$ (in units of $\\sqrt{RT/M}$), so $v_{rms}$ is the largest and $v_p$ the smallest.",
+      "explanation": "The three speeds differ only in the number under the square root. $R$ is the gas constant, $T$ is the absolute temperature and $M$ is the molar mass.<br>Rms speed: $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}=1.73\\sqrt{\\dfrac{RT}{M}}$<br>Average speed: $v_{avg}=\\sqrt{\\dfrac{8RT}{\\pi M}}=1.60\\sqrt{\\dfrac{RT}{M}}$<br>Most probable speed (the speed that most molecules are close to): $v_p=\\sqrt{\\dfrac{2RT}{M}}=1.41\\sqrt{\\dfrac{RT}{M}}$<br>Since $1.73>1.60>1.41$, we get $v_{rms}>v_{avg}>v_p$.",
       "trick": "Memorise order: $v_{rms}>v_{avg}>v_p$ (1.73:1.60:1.41 in $\\sqrt{RT/M}$ units)."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$v_p=\\sqrt{2RT/M}=\\sqrt{(2\\times8.3\\times300)/0.032}=\\sqrt{155625}\\approx395$ m/s.",
+      "explanation": "The most probable speed $v_p$ is the speed that the largest number of molecules are close to.<br>Formula: $v_p=\\sqrt{\\dfrac{2RT}{M}}$, where $R$ is the gas constant, $T$ is the temperature in kelvin and $M$ is the molar mass in kg mol$^{-1}$.<br>$2RT=2\\times8.3\\times300=4980$ J mol$^{-1}$<br>$\\dfrac{2RT}{M}=\\dfrac{4980}{0.032}=155625$ m$^2$ s$^{-2}$<br>$v_p=\\sqrt{155625}\\approx395$ m/s<br>483 m/s is the rms speed, which you get if you use 3 in place of 2.",
       "trick": "$v_p=\\sqrt{2RT/M}$, smallest of the three speed formulas, coefficient 2."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$v_{rms}=\\sqrt{3P/\\rho}=\\sqrt{(3\\times1.5\\times10^5)/1.2}=\\sqrt{375000}\\approx612$ m/s.",
+      "explanation": "Formula: $P=\\dfrac13\\rho v_{rms}^2$, where $P$ is the pressure, $\\rho$ is the density and $v_{rms}$ is the rms speed.<br>Multiply both sides by 3 and divide by $\\rho$: $v_{rms}^2=\\dfrac{3P}{\\rho}$<br>$v_{rms}^2=\\dfrac{3\\times1.5\\times10^5}{1.2}=\\dfrac{4.5\\times10^5}{1.2}=375000$ m$^2$ s$^{-2}$<br>$v_{rms}=\\sqrt{375000}\\approx612$ m/s<br>Quick check: $600^2=360000$, so the answer is a little more than 600 m/s.",
       "trick": "$v_{rms}=\\sqrt{3P/\\rho}$, direct from pressure-density kinetic theory relation."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Kinetic theory treats gas molecules as point-like particles whose own volume is negligible compared to the container's volume, an assumption that breaks down for real gases at high pressure.",
+      "explanation": "In a gas, the molecules are very far apart compared to their own size. Most of the container is empty space.<br>So kinetic theory treats each molecule as a point and takes the total volume of the molecules as negligible compared to the volume of the container.<br>Why the others are wrong:<br>Same velocity: the molecules move randomly, with different speeds and directions.<br>Strong attraction: the theory assumes no force between molecules except during a collision.<br>Comparable volume: this is the opposite of the assumption.",
       "trick": "Kinetic theory assumption: molecular volume is negligible vs container volume."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At low pressure (large intermolecular spacing) and high temperature (high kinetic energy relative to intermolecular attraction), the volume of the molecules and their mutual attractions become negligible, so real gas behaviour approaches ideal gas behaviour.",
+      "explanation": "An ideal gas has two features: its molecules have negligible volume, and they do not attract each other. A real gas behaves ideally when both are nearly true.<br>Low pressure: the molecules are far apart, so their own volume is tiny compared to the container, and the attraction between them is weak.<br>High temperature: the molecules move fast, so the small attraction has very little effect on their motion.<br>So the best conditions are low pressure and high temperature.<br>At high pressure and low temperature the molecules are close and slow, so the gas deviates the most and may even become a liquid.",
       "trick": "Real gas $\\to$ ideal gas behaviour at low pressure and high temperature."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{P_1V_1}{T_1}=\\dfrac{P_2V_2}{T_2} \\Rightarrow P_2=\\dfrac{P_1V_1T_2}{T_1V_2}=\\dfrac{10^5\\times4\\times450}{300\\times2}=3\\times10^5$ Pa.",
+      "explanation": "Combined gas law (fixed amount of gas): $\\dfrac{P_1V_1}{T_1}=\\dfrac{P_2V_2}{T_2}$, where $P$ is pressure, $V$ is volume and $T$ is temperature in kelvin.<br>Rearrange: $P_2=P_1\\times\\dfrac{V_1}{V_2}\\times\\dfrac{T_2}{T_1}$<br>Here $P_1=1\\times10^5$ Pa, $V_1=4$ L, $V_2=2$ L, $T_1=300$ K and $T_2=450$ K.<br>$P_2=1\\times10^5\\times\\dfrac42\\times\\dfrac{450}{300}$<br>$P_2=1\\times10^5\\times2\\times1.5=3\\times10^5$ Pa",
       "trick": "Combined gas law: $P_1V_1/T_1=P_2V_2/T_2$. Solve for the unknown $P_2$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "3 translational + 2 rotational + 2 vibrational $=7$ degrees of freedom at sufficiently high temperature.",
+      "explanation": "Degrees of freedom are the independent ways in which a molecule can store energy.<br>Translation along $x$, $y$ and $z$ gives 3.<br>Rotation about the 2 axes perpendicular to the bond gives 2.<br>Vibration along the bond gives 2, because a vibrating molecule has both kinetic energy and potential energy, like a mass on a spring.<br>Total $=3+2+2=7$.<br>5 is the value without vibration, at ordinary temperatures.",
       "trick": "Add 2 vibrational DOF to rigid diatomic's 5 $\\Rightarrow$ 7 DOF at high $T$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$N=\\dfrac{PV}{k_BT}=\\dfrac{10^5\\times10^{-3}}{1.38\\times10^{-23}\\times300}=\\dfrac{100}{4.14\\times10^{-21}}\\approx2.4\\times10^{22}$.",
+      "explanation": "Formula: $PV=Nk_BT$, where $N$ is the number of molecules, $k_B$ is the Boltzmann constant and $T$ is the temperature in kelvin.<br>Rearrange: $N=\\dfrac{PV}{k_BT}$<br>Top: $PV=1\\times10^5\\times1\\times10^{-3}=100$ J<br>Bottom: $k_BT=1.38\\times10^{-23}\\times300=4.14\\times10^{-21}$ J<br>$N=\\dfrac{100}{4.14\\times10^{-21}}\\approx2.4\\times10^{22}$ molecules",
       "trick": "$N=PV/(k_BT)$. Rearrange $PV=Nk_BT$ and substitute directly."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "This is the statement of the equipartition theorem, which underlies the calculation of specific heats from the number of degrees of freedom.",
+      "explanation": "A degree of freedom is an independent way in which a molecule can store energy, such as moving along $x$ or rotating about an axis.<br>Law of equipartition of energy: in thermal equilibrium the energy is shared equally among all of these ways. Each one gets an average of $\\tfrac12k_BT$ per molecule, where $k_B$ is the Boltzmann constant and $T$ is the absolute temperature.<br>\"Quadratic\" means that the energy has a squared term, such as $\\tfrac12mv_x^2$.<br>Example: a monatomic molecule has 3 degrees of freedom, so its average energy is $3\\times\\tfrac12k_BT=\\tfrac32k_BT$.<br>The sharing does not depend on the mass, and it is not limited to translation or rotation alone.",
       "trick": "Equipartition: each quadratic DOF gets exactly $\\frac12k_BT$ average energy."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Higher temperature means higher average molecular speed; both the collision frequency with the walls and the momentum transferred per collision increase, raising the pressure, consistent with $P\\propto T$ at constant volume.",
+      "explanation": "The pressure of a gas comes from its molecules hitting the walls. Pressure is the force on unit area, and force is the change in momentum per second.<br>When the temperature rises, the average speed of the molecules increases.<br>Effect 1: faster molecules cross the container in less time, so they hit the walls more often.<br>Effect 2: each hit is harder. A molecule of mass $m$ and speed $v$ that bounces straight back changes its momentum by $2mv$, which is larger when $v$ is larger.<br>Both effects raise the pressure.<br>The number of molecules and their size do not change on heating.",
       "trick": "Higher $T\\Rightarrow$ faster molecules $\\Rightarrow$ more frequent, harder wall collisions $\\Rightarrow P$ up."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$v_{rms}\\propto\\sqrt T$; to double $v_{rms}$, $T$ must increase by a factor of $2^2=4$: $T_2=4\\times300=1200$ K.",
+      "explanation": "Formula: $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$, where $R$ is the gas constant, $T$ is the absolute temperature and $M$ is the molar mass.<br>For the same gas, $R$ and $M$ are fixed, so $\\dfrac{v_2}{v_1}=\\sqrt{\\dfrac{T_2}{T_1}}$.<br>The speed must double: $2=\\sqrt{\\dfrac{T_2}{300}}$<br>Square both sides: $4=\\dfrac{T_2}{300}$<br>$T_2=4\\times300=1200$ K<br>600 K is a common mistake. Doubling $T$ makes the speed only $\\sqrt2$ times.",
       "trick": "$v_{rms}\\propto\\sqrt T$. To double speed, need $T\\times4$ (square the speed factor)."
     }
   ]

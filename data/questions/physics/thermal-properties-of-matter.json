@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$F = \\dfrac{9}{5}C+32 = \\dfrac{9}{5}(100)+32 = 212^\\circ$F.",
+      "explanation": "Formula to change Celsius to Fahrenheit: $F=\\dfrac{9}{5}C+32$<br>Here $C$ is the reading in °C and $F$ is the reading in °F.<br>Put $C=100$: $F=\\dfrac{9}{5}\\times100+32$<br>$\\dfrac{9}{5}\\times100=180$<br>$F=180+32=212^\\circ$F.<br>The option 180°F comes from forgetting to add 32.",
       "trick": "$F=\\frac95C+32$. 100°C is a nice round number, gives 212°F."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Absolute zero (0 K) is $-273.15^\\circ$C by definition of the Kelvin scale.",
+      "explanation": "Formula linking the two scales: $T=t+273.15$<br>Here $T$ is the temperature in kelvin and $t$ is the temperature in °C.<br>Put $T=0$: $0=t+273.15$<br>$t=-273.15^\\circ$C.<br>This is called absolute zero, the lowest possible temperature. Note that 0°C is a different point: it equals 273.15 K.",
       "trick": "Memorise: 0 K $=-273.15^\\circ$C exactly, by definition of Kelvin scale."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\Delta L = L_0\\alpha\\Delta T = 2\\times2\\times10^{-5}\\times50 = 2\\times10^{-3}$ m $=2$ mm.",
+      "explanation": "Formula for linear expansion: $\\Delta L=L_0\\alpha\\Delta T$<br>Here $\\Delta L$ is the increase in length, $L_0$ is the original length, $\\alpha$ is the coefficient of linear expansion and $\\Delta T$ is the rise in temperature.<br>$\\Delta L=2\\times(2\\times10^{-5})\\times50$<br>$\\Delta L=200\\times10^{-5}=2\\times10^{-3}$ m<br>Since 1 m = 1000 mm, $\\Delta L=2$ mm.",
       "trick": "$\\Delta L=L_0\\alpha\\Delta T$: straight substitution, no conversion needed here."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For small expansions $\\gamma = 3\\alpha$ (and $\\beta = 2\\alpha$ for area).",
+      "explanation": "The coefficient of linear expansion $\\alpha$ is the fractional increase in length per degree. The coefficient of volume expansion $\\gamma$ is the fractional increase in volume per degree.<br>Take a cube of side $L$. Its volume is $V=L^3$.<br>When heated by $\\Delta T$, each side becomes $L(1+\\alpha\\Delta T)$.<br>New volume $=L^3(1+\\alpha\\Delta T)^3\\approx L^3(1+3\\alpha\\Delta T)$, because $\\alpha\\Delta T$ is very small and its square and cube can be ignored.<br>Compare with $V(1+\\gamma\\Delta T)$: $\\gamma=3\\alpha$.<br>Quick way: length has 1 dimension ($\\alpha$), area has 2 ($2\\alpha$), volume has 3 ($3\\alpha$).",
       "trick": "Memorise: $\\gamma=3\\alpha$ (volume), $\\beta=2\\alpha$ (area), linear is just $\\alpha$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$Q = mc\\Delta T = 0.5\\times4200\\times60 = 126000$ J $= 126$ kJ.",
+      "explanation": "Formula for heat when the temperature changes: $Q=mc\\Delta T$<br>Here $Q$ is the heat, $m$ is the mass, $c$ is the specific heat and $\\Delta T$ is the rise in temperature.<br>Mass: $m=500$ g $=0.5$ kg<br>Rise in temperature: $\\Delta T=80-20=60^\\circ$C $=60$ K<br>$Q=0.5\\times4200\\times60$<br>$Q=2100\\times60=126000$ J<br>Divide by 1000: $Q=126$ kJ.",
       "trick": "$Q=mc\\Delta T$. Convert grams to kg, multiply straight through."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$Q = mL = 0.01\\times3.34\\times10^5 = 3340$ J. No temperature change occurs during melting.",
+      "explanation": "Formula for heat during melting: $Q=mL$<br>Here $m$ is the mass and $L$ is the latent heat of fusion, which is the heat needed to melt 1 kg of ice without changing its temperature.<br>Mass: $m=10$ g $=0.01$ kg<br>$Q=0.01\\times3.34\\times10^5$<br>$Q=3340$ J.<br>There is no $mc\\Delta T$ part because the ice and the water are both at 0°C.",
       "trick": "$Q=mL$ for phase change: no $\\Delta T$ term, temperature stays fixed."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Equal masses of the same liquid: heat lost by hot water = heat gained by cold water, so final temperature is the simple average $=(90+10)/2 = 50^\\circ$C.",
+      "explanation": "Principle of calorimetry: with no heat loss, heat lost by the hot body = heat gained by the cold body.<br>Heat lost or gained is $mc\\Delta T$, where $m$ is mass, $c$ is specific heat and $\\Delta T$ is the change in temperature. Let the final temperature be $T$.<br>Hot water loses $100\\times c\\times(90-T)$.<br>Cold water gains $100\\times c\\times(T-10)$.<br>Make them equal and cancel $100c$: $90-T=T-10$<br>$2T=100$, so $T=50^\\circ$C.<br>Quick way: for equal masses of the same liquid, take the average, $\\dfrac{90+10}{2}=50^\\circ$C.",
       "trick": "Equal masses, same liquid $\\Rightarrow$ final temp is just the simple average."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Heat needed to melt ice $=50\\times80=4000$ cal. Heat available if water cools from 80°C to 0°C $=50\\times1\\times80=4000$ cal, exactly enough to melt all the ice with nothing left to raise temperature further, so the mixture settles at 0°C.",
+      "explanation": "Compare the heat needed to melt the ice with the heat the hot water can give.<br>Heat to melt ice: $Q=mL$, where $m$ is mass and $L$ is the latent heat of fusion.<br>$Q=50\\times80=4000$ cal<br>Heat given by water in cooling from 80°C to 0°C: $Q=mc\\Delta T$, where $c$ is specific heat and $\\Delta T$ is the fall in temperature.<br>$Q=50\\times1\\times80=4000$ cal<br>The two are equal. All the ice melts and no heat is left to warm the water above 0°C.<br>Final temperature = 0°C. The average 40°C is wrong because it ignores the heat used for melting.",
       "trick": "Check heat to melt ice vs heat water can give. Equal means final $T=0$°C."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In steady state the same heat current flows through both; $\\dfrac{dT}{dx} \\propto \\dfrac1K$, so the rod with conductivity $K$ has twice the temperature gradient of the rod with conductivity $2K$.",
+      "explanation": "Formula for heat conduction: $H=KA\\dfrac{\\Delta T}{L}$<br>Here $H$ is the heat current (heat flowing per second), $K$ is thermal conductivity, $A$ is the area of cross-section and $\\dfrac{\\Delta T}{L}$ is the temperature gradient (fall in temperature per metre).<br>Rods in series in steady state carry the same $H$. The area $A$ is also the same.<br>So gradient $=\\dfrac{H}{KA}$, which means gradient $\\propto\\dfrac{1}{K}$.<br>Rod $K$: gradient $=\\dfrac{H}{KA}$. Rod $2K$: gradient $=\\dfrac{H}{2KA}$.<br>The gradient is twice as large in the rod of conductivity $K$. The poorer conductor needs a steeper temperature fall to pass the same heat.",
       "trick": "Steady state: same heat current $\\Rightarrow dT/dx\\propto1/K$ (lower $K$, steeper gradient)."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Radiation is the only mode of heat transfer that can occur through vacuum, as electromagnetic waves.",
+      "explanation": "Heat can travel in three ways.<br>Conduction: heat passes from particle to particle in a material, so it needs a medium.<br>Convection: heated liquid or gas itself moves and carries the heat, so it needs a medium.<br>Radiation: heat travels as electromagnetic waves, which can cross empty space. This is how the Sun's heat reaches the Earth.<br>So the answer is radiation. Diffusion is the mixing of particles, not a mode of heat transfer.",
       "trick": "Only radiation needs no medium: it travels as EM waves, even through vacuum."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Stefan-Boltzmann law: $E = \\sigma T^4$.",
+      "explanation": "Stefan-Boltzmann law: $E=\\sigma T^4$<br>Here $E$ is the energy radiated per second per unit area by a black body, $\\sigma$ is Stefan's constant and $T$ is the absolute temperature in kelvin.<br>A black body is a body that absorbs all the radiation falling on it. It is also the best emitter.<br>Since $\\sigma$ is a constant, $E\\propto T^4$.",
       "trick": "Stefan-Boltzmann: $E=\\sigma T^4$, fourth power, not squared or cubed."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$E \\propto T^4$, so doubling $T$ increases $E$ by a factor of $2^4 = 16$.",
+      "explanation": "Stefan-Boltzmann law: the rate of radiation of a black body is proportional to the fourth power of its absolute temperature, $E\\propto T^4$.<br>So $\\dfrac{E_2}{E_1}=\\left(\\dfrac{T_2}{T_1}\\right)^4$<br>The temperature is doubled: $T_2=2T_1$<br>$\\dfrac{E_2}{E_1}=2^4=2\\times2\\times2\\times2=16$<br>The new rate is $16E$.",
       "trick": "$E\\propto T^4$: doubling $T$ multiplies power by $2^4=16$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since $\\lambda_m T$ is constant, $\\lambda_m \\propto 1/T$; a hotter body has its peak emission shifted to a shorter wavelength (e.g. from red to blue-white).",
+      "explanation": "Wien's displacement law: $\\lambda_mT=$ constant<br>Here $\\lambda_m$ is the wavelength at which the body radiates the most energy and $T$ is its absolute temperature.<br>So $\\lambda_m=\\dfrac{\\text{constant}}{T}$.<br>If $T$ increases, $\\lambda_m$ must decrease so that the product stays the same.<br>Example: a heated iron piece first glows red (longer wavelength). When hotter, its glow turns yellow and then white as shorter wavelengths are added.",
       "trick": "Wien: $\\lambda_m T=$const $\\Rightarrow\\lambda_m\\propto1/T$. Hotter body, shorter peak wavelength."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Newton's law of cooling (rate of loss of heat $\\propto$ excess temperature over surroundings) is an approximation valid only for small temperature differences.",
+      "explanation": "Newton's law of cooling: the rate of loss of heat of a body is proportional to $(T-T_s)$.<br>Here $T$ is the temperature of the body and $T_s$ is the temperature of the surroundings.<br>Heat loss by radiation actually depends on $T^4-T_s^4$. This becomes nearly proportional to $(T-T_s)$ only when $T$ is close to $T_s$.<br>So the law holds when the temperature difference is small. The body does not have to be a perfect black body.",
       "trick": "Newton's cooling law only holds for small body-surroundings temperature difference."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Newton's law of cooling states the rate of cooling is proportional to the difference between the (average) body temperature and the surrounding temperature.",
+      "explanation": "Newton's law of cooling: rate of fall of temperature $=k(T_{avg}-T_s)$<br>Here $T_{avg}$ is the average temperature of the body, $T_s$ is the temperature of the surroundings and $k$ is a constant for the given body.<br>Average temperature $=\\dfrac{60+50}{2}=55^\\circ$C<br>Excess over surroundings $=55-30=25^\\circ$C<br>The rate depends on this excess of 25°C, not on the body temperature alone. So the right option is the excess of average body temperature over surrounding temperature.",
       "trick": "Rate of cooling $\\propto$ (average body temp $-$ surrounding temp), per Newton's law."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "On heating, brass (higher $\\alpha$) elongates more than iron, forcing the strip to curve with brass forming the outer (longer) arc, i.e. the strip bends towards the iron side.",
+      "explanation": "Linear expansion: $\\Delta L=L_0\\alpha\\Delta T$<br>Here $\\Delta L$ is the increase in length, $L_0$ is the original length, $\\alpha$ is the coefficient of linear expansion and $\\Delta T$ is the rise in temperature.<br>Both strips have the same $L_0$ and $\\Delta T$, but brass has the higher $\\alpha$. So brass becomes longer than iron.<br>The strips are fixed together, so they must bend to fit the two different lengths.<br>On a curve, the outer side is longer than the inner side. Brass takes the outside and iron the inside.<br>So the strip bends towards the iron side. Iron also expands on heating, but less than brass.",
       "trick": "Higher-$\\alpha$ metal (brass) elongates more, forming the outer arc of the curve."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "From $Q/t = KA\\Delta T/L$, $K = \\dfrac{Q L}{t A \\Delta T}$, giving units W m$^{-1}$K$^{-1}$ = J s$^{-1}$m$^{-1}$K$^{-1}$.",
+      "explanation": "Heat conduction formula: $\\dfrac{Q}{t}=\\dfrac{KA\\Delta T}{L}$<br>Here $Q$ is the heat, $t$ is time, $K$ is thermal conductivity, $A$ is area, $\\Delta T$ is the temperature difference and $L$ is the length.<br>Make $K$ the subject: $K=\\dfrac{QL}{tA\\Delta T}$<br>Put in the units: $\\dfrac{\\text{J}\\times\\text{m}}{\\text{s}\\times\\text{m}^2\\times\\text{K}}$<br>Cancel one m: J s$^{-1}$ m$^{-1}$ K$^{-1}$.<br>Since 1 J s$^{-1}$ = 1 W, this is the same as W m$^{-1}$ K$^{-1}$. The option J kg$^{-1}$K$^{-1}$ is the unit of specific heat.",
       "trick": "Derive $K$'s unit from $Q/t=KA\\Delta T/L$: comes out W m$^{-1}$K$^{-1}$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By international agreement, the triple point of water (where ice, water and water vapour coexist in equilibrium) is assigned the value 273.16 K exactly.",
+      "explanation": "The triple point of water is the one temperature and pressure at which ice, liquid water and water vapour exist together in equilibrium.<br>Its temperature was fixed as 273.16 K to define the Kelvin scale.<br>In Celsius this is $273.16-273.15=0.01^\\circ$C.<br>So it is slightly above the normal melting point of ice, which is 0°C or 273.15 K. That is why the option 0°C exactly is wrong.",
       "trick": "Memorise: triple point of water is fixed at exactly 273.16 K."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\gamma_{apparent} = \\gamma_{real} - \\gamma_{vessel} = 180\\times10^{-6}-27\\times10^{-6}=153\\times10^{-6}\\,{}^\\circ\\text{C}^{-1}$.",
+      "explanation": "When a liquid is heated in a vessel, the vessel also expands and makes extra room. So the liquid seems to expand less than it really does.<br>Formula: $\\gamma_{apparent}=\\gamma_{real}-\\gamma_{vessel}$<br>Here $\\gamma$ is the coefficient of cubical (volume) expansion.<br>$\\gamma_{apparent}=180\\times10^{-6}-27\\times10^{-6}$<br>$\\gamma_{apparent}=(180-27)\\times10^{-6}=153\\times10^{-6}\\,{}^\\circ\\text{C}^{-1}$.<br>Adding the two values gives the wrong option $207\\times10^{-6}$.",
       "trick": "Apparent $\\gamma=$ real $\\gamma-$ vessel $\\gamma$. Subtract the two coefficients."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\beta=2\\alpha=4\\times10^{-5}\\,{}^\\circ\\text{C}^{-1}$; $\\Delta A=A_0\\beta\\Delta T=1\\times4\\times10^{-5}\\times100=4\\times10^{-3}$ m$^2$.",
+      "explanation": "Formula for area expansion: $\\Delta A=A_0\\beta\\Delta T$<br>Here $A_0$ is the original area, $\\Delta T$ is the rise in temperature and $\\beta$ is the coefficient of area expansion. An area has two dimensions, so $\\beta=2\\alpha$, where $\\alpha$ is the coefficient of linear expansion.<br>Original area: $A_0=1\\times1=1$ m$^2$<br>$\\beta=2\\times2\\times10^{-5}=4\\times10^{-5}\\,{}^\\circ\\text{C}^{-1}$<br>$\\Delta T=120-20=100^\\circ$C<br>$\\Delta A=1\\times4\\times10^{-5}\\times100=4\\times10^{-3}$ m$^2$ $=0.004$ m$^2$.",
       "trick": "Area expansion: $\\Delta A=A_0(2\\alpha)\\Delta T$, double $\\alpha$, not triple."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Invar's very small $\\alpha$ means its length barely changes with temperature, keeping measurements and pendulum periods accurate despite temperature fluctuations.",
+      "explanation": "Linear expansion: $\\Delta L=L_0\\alpha\\Delta T$<br>Here $\\Delta L$ is the change in length, $L_0$ is the original length, $\\alpha$ is the coefficient of linear expansion and $\\Delta T$ is the change in temperature.<br>For Invar, $\\alpha$ is nearly zero, so $\\Delta L$ is nearly zero even when the temperature changes.<br>A measuring tape made of Invar keeps its correct length in hot and cold weather.<br>The time period of a pendulum depends on its length, so an Invar pendulum keeps correct time.",
       "trick": "Invar = near-zero $\\alpha$, so its length stays stable across temperature: precision use."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Water equivalent accounts for the calorimeter's own heat capacity as if it were extra water; effective mass $=180+20=200$ g, so $Q=200\\times1\\times10=2000$ cal.",
+      "explanation": "Water equivalent of a calorimeter is the mass of water that needs the same heat as the calorimeter for the same rise in temperature. Here the calorimeter acts like 20 g of extra water.<br>Total effective mass: $m=180+20=200$ g<br>Rise in temperature: $\\Delta T=35-25=10^\\circ$C<br>Formula: $Q=mc\\Delta T$, where $Q$ is the heat and $c$ is the specific heat of water.<br>$Q=200\\times1\\times10=2000$ cal.<br>The option 1800 cal comes from forgetting the calorimeter.",
       "trick": "Water equivalent adds directly to mass: use $(m_{water}+W)c\\Delta T$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$Q=mL=0.005\\times2.26\\times10^6=11300$ J $=11.3$ kJ.",
+      "explanation": "Formula for heat during boiling: $Q=mL$<br>Here $m$ is the mass and $L$ is the latent heat of vaporisation, which is the heat needed to turn 1 kg of water into steam without changing its temperature.<br>Mass: $m=5$ g $=0.005$ kg<br>$Q=0.005\\times2.26\\times10^6$<br>$Q=11300$ J<br>Divide by 1000: $Q=11.3$ kJ.",
       "trick": "$Q=mL_{vap}$ for boiling: no temperature-rise term, just latent heat."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Heat current $=KA\\Delta T/L \\propto A$ for fixed $K,L,\\Delta T$, so the ratio of currents equals the ratio of areas, $A:2A=1:2$.",
+      "explanation": "Formula for heat current: $H=\\dfrac{KA\\Delta T}{L}$<br>Here $H$ is the heat flowing per second, $K$ is thermal conductivity, $A$ is the area of cross-section, $\\Delta T$ is the temperature difference and $L$ is the length.<br>The rods have the same material (same $K$), same $L$ and same $\\Delta T$. So $H\\propto A$.<br>$\\dfrac{H_{thin}}{H_{thick}}=\\dfrac{A}{2A}=\\dfrac{1}{2}$<br>The ratio is 1:2. The thicker rod carries twice the heat.",
       "trick": "Parallel rods: heat current $\\propto A$ (same $K,L,\\Delta T$). Ratio equals area ratio."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Specific heat capacity $c$ is a per-unit-mass material property, while the heat capacity of a particular body is $mc$, which scales with the amount of substance present.",
+      "explanation": "Specific heat capacity $c$ is the heat needed to raise the temperature of 1 kg of a material by 1 K. Its unit is J kg$^{-1}$K$^{-1}$. It depends on the material, not on the size of the object.<br>Heat capacity is the heat needed to raise the temperature of the whole body by 1 K. It equals $mc$, where $m$ is the mass. Its unit is J K$^{-1}$.<br>Example: 2 kg of water has twice the heat capacity of 1 kg of water, but both have the same $c=4200$ J kg$^{-1}$K$^{-1}$.<br>A property that grows with mass is called extensive. One that does not is called intensive.<br>So heat capacity is extensive and specific heat capacity is intensive.",
       "trick": "Heat capacity $=mc$ scales with mass; specific heat $c$ is per-unit-mass, material-only."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Ice's anomalous behaviour (water being denser than ice) means applied pressure favours melting, lowering the melting point slightly. The ice refreezes once the pressure is released and it recools.",
+      "explanation": "Melting point is the temperature at which a solid turns into liquid. For ice it depends on the pressure.<br>Water is denser than ice, so the same mass takes less space as water than as ice.<br>High pressure favours the state that takes less space, which here is liquid water. So ice under pressure melts more easily, at a temperature a little below 0°C.<br>When the pressure is removed, the melting point goes back to 0°C. The water is slightly colder than this, so it freezes again.<br>This melting and refreezing is regelation. The option that ice always melts at exactly 0°C is wrong, because that is true only at normal pressure.",
       "trick": "Regelation: ice is less dense than water, so pressure favours melting, lowering melting point."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\lambda_m = b/T = (2.9\\times10^{-3})/5800 \\approx 5\\times10^{-7}$ m $= 500$ nm, in the visible range, consistent with the Sun appearing yellow-white.",
+      "explanation": "Wien's displacement law: $\\lambda_mT=b$<br>Here $\\lambda_m$ is the wavelength of maximum energy, $T$ is the absolute temperature and $b$ is Wien's constant.<br>So $\\lambda_m=\\dfrac{b}{T}=\\dfrac{2.9\\times10^{-3}}{5800}$<br>Write $5800=5.8\\times10^3$: $\\lambda_m=\\dfrac{2.9}{5.8}\\times10^{-6}=0.5\\times10^{-6}$ m<br>Since 1 nm $=10^{-9}$ m, $0.5\\times10^{-6}$ m $=500\\times10^{-9}$ m $=500$ nm.<br>This lies in visible light, as expected for the Sun.",
       "trick": "$\\lambda_m=b/T$. Plug Wien's constant and $T$, get order of visible light."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$P=e\\sigma(4\\pi r^2)T^4 \\propto r^2T^4$. $\\dfrac{P_A}{P_B}=\\dfrac{1^2\\times2^4}{2^2\\times1^4}=\\dfrac{16}{4}=4$, so $P_A:P_B=4:1$.",
+      "explanation": "Stefan-Boltzmann law for a whole body: $P=e\\sigma AT^4$<br>Here $P$ is the power radiated, $e$ is the emissivity, $\\sigma$ is Stefan's constant, $A$ is the surface area and $T$ is the absolute temperature.<br>For a sphere of radius $r$, $A=4\\pi r^2$. Both spheres are of the same material, so $e$ is the same.<br>So $P\\propto r^2T^4$ and $\\dfrac{P_A}{P_B}=\\left(\\dfrac{r_A}{r_B}\\right)^2\\left(\\dfrac{T_A}{T_B}\\right)^4$<br>$\\dfrac{P_A}{P_B}=\\left(\\dfrac{1}{2}\\right)^2\\times\\left(\\dfrac{2}{1}\\right)^4$<br>$\\dfrac{P_A}{P_B}=\\dfrac{1}{4}\\times16=4$<br>$P_A:P_B=4:1$.",
       "trick": "$P\\propto r^2T^4$. Combine both ratios raised to their respective powers."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Emissivity is a dimensionless ratio comparing a surface's emission to that of an ideal black body at the same temperature, so $0\\le e\\le1$, with $e=1$ only for a perfect black body.",
+      "explanation": "Emissivity: $e=\\dfrac{\\text{energy radiated by the surface}}{\\text{energy radiated by a black body}}$, for the same area, time and temperature.<br>A perfect black body is the best possible emitter, so for it $e=1$.<br>Every real surface emits less than a black body, so its $e$ is less than 1. It cannot be negative.<br>So $0\\le e\\le1$.<br>It is a ratio of two similar quantities, so it has no unit. Shiny polished surfaces are poor emitters, so their $e$ is close to 0, not above 1.",
       "trick": "Emissivity is dimensionless, bounded $0\\le e\\le1$, with $e=1$ only for black body."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "During a phase change, supplied heat is used entirely to break/form intermolecular bonds (latent heat), so the temperature stays constant even as heat continues to flow in.",
+      "explanation": "On this graph, a flat line means the temperature stays the same while heat is still being supplied.<br>This happens when the substance changes state, that is, during melting or boiling.<br>The heat supplied is used to loosen or separate the molecules against the forces holding them together. It does not make them move faster, so the temperature does not rise.<br>This heat is called latent heat, $Q=mL$, where $m$ is the mass and $L$ is the latent heat per kg.<br>The first flat part is melting and the second is boiling. On the sloping parts the heat raises the temperature.",
       "trick": "Flat plateaus on a heating curve = phase change, all heat going into latent heat."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Melting: $Q_1=mL=0.1\\times3.34\\times10^5=33400$ J. Heating: $Q_2=mc\\Delta T=0.1\\times4200\\times20=8400$ J. Total $=41800$ J $=41.8$ kJ.",
+      "explanation": "There are two steps: first melt the ice at 0°C, then warm the water from 0°C to 20°C. Mass $m=100$ g $=0.1$ kg.<br>Step 1, melting: $Q_1=mL$, where $L$ is the latent heat of fusion.<br>$Q_1=0.1\\times3.34\\times10^5=33400$ J<br>Step 2, warming: $Q_2=mc\\Delta T$, where $c$ is the specific heat of water and $\\Delta T$ is the rise in temperature.<br>$Q_2=0.1\\times4200\\times20=8400$ J<br>Total: $Q=33400+8400=41800$ J $=41.8$ kJ.<br>The options 33.4 kJ and 8.4 kJ each count only one step.",
       "trick": "Two-step sum: melting ($Q=mL$) plus heating ($Q=mc\\Delta T$). Add both."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Setting $C=F=x$ in $C=\\dfrac{5}{9}(F-32)$ gives $x=\\dfrac59(x-32) \\Rightarrow 9x=5x-160 \\Rightarrow x=-40$.",
+      "explanation": "Formula linking the two scales: $C=\\dfrac{5}{9}(F-32)$<br>Here $C$ is the reading in °C and $F$ is the reading in °F.<br>The readings are the same, so put $C=F=x$: $x=\\dfrac{5}{9}(x-32)$<br>Multiply both sides by 9: $9x=5x-160$<br>Subtract $5x$: $4x=-160$<br>$x=-40$<br>So $-40^\\circ$C and $-40^\\circ$F are the same temperature.",
       "trick": "Set $C=F=x$ in the conversion formula and solve. Memorise the answer $-40°$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Molar specific heat $C=Mc=0.028\\times700=19.6$ J mol$^{-1}$K$^{-1}$.",
+      "explanation": "Specific heat capacity $c$ is the heat needed to warm 1 kg by 1 K. Molar specific heat capacity $C$ is the heat needed to warm 1 mole by 1 K.<br>One mole has a mass equal to the molar mass $M$, so $C=Mc$.<br>$C=0.028\\text{ kg mol}^{-1}\\times700\\text{ J kg}^{-1}\\text{K}^{-1}$<br>The kg cancels: $C=19.6$ J mol$^{-1}$K$^{-1}$.",
       "trick": "Molar specific heat $C=Mc$. Multiply specific heat by molar mass."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$V_0=1000$ cm$^3$; $\\gamma=3\\alpha=3.6\\times10^{-5}\\,{}^\\circ\\text{C}^{-1}$; $\\Delta V=V_0\\gamma\\Delta T=1000\\times3.6\\times10^{-5}\\times100=3.6$ cm$^3$.",
+      "explanation": "Formula for volume expansion: $\\Delta V=V_0\\gamma\\Delta T$<br>Here $V_0$ is the original volume, $\\Delta T$ is the rise in temperature and $\\gamma$ is the coefficient of volume expansion. For a solid, $\\gamma=3\\alpha$, where $\\alpha$ is the coefficient of linear expansion.<br>Original volume: $V_0=10\\times10\\times10=1000$ cm$^3$<br>$\\gamma=3\\times1.2\\times10^{-5}=3.6\\times10^{-5}\\,{}^\\circ\\text{C}^{-1}$<br>$\\Delta V=1000\\times3.6\\times10^{-5}\\times100$<br>$\\Delta V=3.6$ cm$^3$.<br>Using $\\alpha$ in place of $3\\alpha$ gives the wrong option 1.2 cm$^3$.",
       "trick": "Volume expansion: $\\Delta V=V_0(3\\alpha)\\Delta T$. Cube the side first for $V_0$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Since the rod cannot expand, the would-be strain converts entirely to stress: $F=YA\\alpha\\Delta T=2\\times10^{11}\\times2\\times10^{-4}\\times1.2\\times10^{-5}\\times40=1.92\\times10^4$ N.",
+      "explanation": "If the rod were free, it would expand by $\\Delta L=L\\alpha\\Delta T$, where $L$ is its length, $\\alpha$ is the coefficient of linear expansion and $\\Delta T$ is the rise in temperature.<br>The supports stop this, so the rod is compressed by the same amount: strain $=\\dfrac{\\Delta L}{L}=\\alpha\\Delta T$<br>Young's modulus: $Y=\\dfrac{\\text{stress}}{\\text{strain}}$, and stress $=\\dfrac{F}{A}$, where $F$ is the force and $A$ is the area.<br>So $\\dfrac{F}{A}=Y\\alpha\\Delta T$, which gives $F=YA\\alpha\\Delta T$<br>$YA=2\\times10^{11}\\times2\\times10^{-4}=4\\times10^7$ N<br>$\\alpha\\Delta T=1.2\\times10^{-5}\\times40=4.8\\times10^{-4}$<br>$F=4\\times10^7\\times4.8\\times10^{-4}=1.92\\times10^4$ N.",
       "trick": "Fixed rod: thermal force $F=YA\\alpha\\Delta T$, same trick as thermal-stress problems."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Kirchhoff's law states that the emissivity of a surface at a given temperature equals its absorptivity at that temperature, so good absorbers (like black surfaces) are also good emitters.",
+      "explanation": "Kirchhoff's law of radiation: at a given temperature, the emissivity of a surface equals its absorptivity.<br>Absorptivity is the fraction of the falling radiation that the surface absorbs. Emissivity tells how well the surface emits compared with a perfect black body.<br>Since the two are equal, a high absorptivity means a high emissivity. So a good absorber is also a good emitter.<br>Example: a dull black surface absorbs and emits heat well. A shiny polished surface does both poorly.",
       "trick": "Kirchhoff's law: good absorber $=$ good emitter at that same temperature."
     }
   ]

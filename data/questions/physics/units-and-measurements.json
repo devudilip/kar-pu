@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$E = h\\nu \\Rightarrow h = E/\\nu = [ML^2T^{-2}]/[T^{-1}] = [ML^2T^{-1}]$. Same as angular momentum.",
+      "explanation": "Energy of a photon: $E = h\\nu$, where $h$ is Planck's constant and $\\nu$ is the frequency.<br>So $h = \\dfrac{E}{\\nu}$.<br>Energy has the dimensions of work (force $\\times$ distance): $[MLT^{-2}][L] = [ML^2T^{-2}]$.<br>Frequency is the number of oscillations per second: $[T^{-1}]$.<br>$[h] = \\dfrac{[ML^2T^{-2}]}{[T^{-1}]} = [ML^2T^{-1}]$.<br>Quick check: this is the same as angular momentum, $mvr$.",
       "tip": "Planck's constant and angular momentum share dimensions, a favourite KCET question.",
       "trick": "Planck's constant shares dimensions with angular momentum: $[ML^2T^{-1}]$."
     },
@@ -27,7 +27,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Work $= F\\cdot d$ and torque $= F\\times r$ are both $[ML^2T^{-2}]$. Pressure is force per area, power is energy per time.",
+      "explanation": "Find the dimensions from the formula of each quantity. Force is $ma = [MLT^{-2}]$.<br>Work = force $\\times$ distance $= [MLT^{-2}][L] = [ML^2T^{-2}]$.<br>Torque = force $\\times$ perpendicular distance $= [MLT^{-2}][L] = [ML^2T^{-2}]$. This is the same as work.<br>The other pairs do not match:<br>Power = energy/time $= [ML^2T^{-3}]$, but energy $= [ML^2T^{-2}]$.<br>Momentum = mass $\\times$ velocity $= [MLT^{-1}]$, but energy $= [ML^2T^{-2}]$.<br>Pressure = force/area $= [ML^{-1}T^{-2}]$, but force $= [MLT^{-2}]$.",
       "trick": "Work and torque are both force $\\times$ length: same dimensions."
     },
     {
@@ -41,7 +41,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Leading zeros are not significant. 5, 0, 8 and the trailing 0 after the decimal are significant → 4.",
+      "explanation": "Significant figures are the digits that carry real information about a measurement.<br>Rule 1: zeros before the first non-zero digit are not significant. They only fix the decimal point. So the zeros in $0.00$ are not counted.<br>Rule 2: a zero between two non-zero digits is significant. So the 0 between 5 and 8 counts.<br>Rule 3: a zero at the end, after the decimal point, is significant. So the last 0 counts.<br>The significant digits are 5, 0, 8, 0, which makes 4.",
       "trick": "Leading zeros never count; count digits from first non-zero onward."
     },
     {
@@ -55,7 +55,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$K = \\tfrac12 mv^2 \\Rightarrow \\dfrac{\\Delta K}{K} = \\dfrac{\\Delta m}{m} + 2\\dfrac{\\Delta v}{v} = 2\\% + 2(3\\%) = 8\\%$.",
+      "explanation": "Kinetic energy: $K = \\tfrac12 mv^2$, where $m$ is mass and $v$ is speed.<br>Error rule: when quantities are multiplied, their percentage errors add. A power multiplies the percentage error of that quantity.<br>The number $\\tfrac12$ is exact, so it adds no error. $v$ has power 2, so its error is counted twice.<br>$\\dfrac{\\Delta K}{K} = \\dfrac{\\Delta m}{m} + 2\\,\\dfrac{\\Delta v}{v}$<br>$= 2\\% + 2 \\times 3\\%$<br>$= 2\\% + 6\\% = 8\\%$.",
       "trick": "$K\\propto mv^2$: add %error in $m$ + 2$\\times$%error in $v$."
     },
     {
@@ -69,7 +69,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "From Stokes' law $F = 6\\pi\\eta r v$: $\\eta = F/(rv) = [MLT^{-2}]/([L][LT^{-1}]) = [ML^{-1}T^{-1}]$.",
+      "explanation": "Stokes' law: $F = 6\\pi\\eta r v$. Here $F$ is the viscous force on a ball of radius $r$ moving with speed $v$ in a fluid of viscosity $\\eta$.<br>$6\\pi$ is a pure number, so it has no dimensions.<br>So $[\\eta] = \\dfrac{[F]}{[r][v]}$.<br>$[F] = [MLT^{-2}]$, $[r] = [L]$, $[v] = [LT^{-1}]$.<br>$[\\eta] = \\dfrac{[MLT^{-2}]}{[L][LT^{-1}]} = \\dfrac{[MLT^{-2}]}{[L^2T^{-1}]} = [ML^{-1}T^{-1}]$.",
       "trick": "$\\eta = F/(rv)$ from Stokes' law gives $[ML^{-1}T^{-1}]$ directly."
     },
     {
@@ -83,7 +83,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Pressure = force/area = $[MLT^{-2}]/[L^2] = [ML^{-1}T^{-2}]$. Stress, Young's modulus and energy density share this.",
+      "explanation": "Pressure = force/area.<br>Force $= ma = [MLT^{-2}]$ and area $= [L^2]$.<br>Pressure $= \\dfrac{[MLT^{-2}]}{[L^2]} = [ML^{-1}T^{-2}]$. This matches.<br>The others do not match:<br>Impulse = force $\\times$ time $= [MLT^{-1}]$.<br>Power = work/time $= [ML^2T^{-3}]$.<br>Force $= [MLT^{-2}]$.<br>Stress, Young's modulus and energy density also have the dimensions of pressure.",
       "trick": "$[ML^{-1}T^{-2}]$ = pressure/stress/Young's modulus family."
     },
     {
@@ -111,7 +111,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$1\\,\\text{N} = 1\\,\\text{kg m s}^{-2} = 10^3\\,\\text{g}\\times 10^2\\,\\text{cm s}^{-2} = 10^5$ dyne.",
+      "explanation": "Newton's second law: force = mass $\\times$ acceleration. The newton is the SI unit of force and the dyne is the CGS unit.<br>$1$ N $= 1$ kg $\\times\\ 1$ m s$^{-2}$ and $1$ dyne $= 1$ g $\\times\\ 1$ cm s$^{-2}$.<br>Change the units: $1$ kg $= 10^3$ g and $1$ m $= 10^2$ cm.<br>$1$ N $= 10^3$ g $\\times\\ 10^2$ cm s$^{-2}$<br>$= 10^{3+2}$ g cm s$^{-2} = 10^5$ dyne.",
       "trick": "1 N = $10^5$ dyne. Remember kg$\\to$g ($10^3$) and m$\\to$cm ($10^2$)."
     },
     {
@@ -125,7 +125,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$F = ma \\Rightarrow m = F/a = [F a^{-1}]$. Velocity does not enter.",
+      "explanation": "We need mass written in terms of $F$, $v$ and $a$ only.<br>Newton's second law links them: $F = ma$, where $F$ is force, $m$ is mass and $a$ is acceleration.<br>So $m = \\dfrac{F}{a}$.<br>In dimensions, $[m] = [F a^{-1}]$.<br>Velocity is not needed, so its power is 0.<br>Check: $\\dfrac{[MLT^{-2}]}{[LT^{-2}]} = [M]$, which is mass.",
       "trick": "$F=ma\\Rightarrow m=F/a$; velocity is irrelevant, eliminate it."
     },
     {
@@ -139,7 +139,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Angular velocity has dimensions $[T^{-1}]$ (rad s$^{-1}$; the radian is dimensionless). The others are ratios of like quantities.",
+      "explanation": "A quantity is dimensionless when it is a ratio of two quantities of the same kind, because the units cancel.<br>Relative density = density of substance/density of water. No dimensions.<br>Refractive index = speed of light in vacuum/speed in the medium. No dimensions.<br>Strain = change in length/original length. No dimensions.<br>Angular velocity = angle/time. An angle has no dimensions, but time does, so angular velocity $= \\dfrac{1}{[T]} = [T^{-1}]$.<br>So angular velocity is NOT dimensionless.",
       "trick": "Angular velocity = rad/s = $[T^{-1}]$, not dimensionless like the ratios."
     },
     {
@@ -153,7 +153,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "When the digit to be dropped is exactly 5, the preceding digit is left unchanged if it is even: 2.745 → 2.74. (2.735 would also become 2.74.)",
+      "explanation": "To keep three significant figures in 2.745, we drop the last digit, 5.<br>Rounding rule when the dropped digit is exactly 5:<br>If the digit before it is even, leave that digit unchanged.<br>If the digit before it is odd, increase that digit by 1.<br>Here the digit before 5 is 4, which is even, so it stays 4.<br>2.745 becomes 2.74.<br>The option 2.75 comes from always rounding 5 up, which is not the rule used here. Compare 2.735: the 3 is odd, so it also becomes 2.74.",
       "trick": "Digit dropped is exactly 5 → round to make preceding digit even."
     },
     {
@@ -167,7 +167,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$a$ has the dimensions of $t^2 = [T^2]$. $b = \\dfrac{a}{Px} = \\dfrac{[T^2]}{[ML^{-1}T^{-2}][L]} = [M^{-1}T^4]$. So $a/b = [T^2]/[M^{-1}T^4] = [MT^{-2}]$.",
+      "explanation": "Principle of homogeneity: only quantities with the same dimensions can be added or subtracted.<br>In $a - t^2$, $a$ must have the dimensions of $t^2$, so $[a] = [T^2]$.<br>The top of the fraction is therefore $[T^2]$, and $[P] = \\dfrac{[T^2]}{[b][x]}$, so $[b] = \\dfrac{[T^2]}{[P][x]}$.<br>Pressure = force/area, so $[P] = [ML^{-1}T^{-2}]$. Distance $[x] = [L]$.<br>$[b] = \\dfrac{[T^2]}{[ML^{-1}T^{-2}][L]} = \\dfrac{[T^2]}{[MT^{-2}]} = [M^{-1}T^4]$.<br>$\\left[\\dfrac{a}{b}\\right] = \\dfrac{[T^2]}{[M^{-1}T^4]} = [MT^{-2}]$.<br>Quick way: $\\dfrac{a}{b}$ has the dimensions of $Px = [ML^{-1}T^{-2}][L] = [MT^{-2}]$.",
       "tip": "Only like quantities can be added: $a$ must have dimensions of $t^2$.",
       "trick": "Only like quantities add: $a$ must share dimensions with $t^2$, i.e. $[T^2]$."
     },
@@ -182,7 +182,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$F = Gm_1m_2/r^2 \\Rightarrow G = Fr^2/m^2 = [MLT^{-2}][L^2]/[M^2] = [M^{-1}L^3T^{-2}]$.",
+      "explanation": "Newton's law of gravitation: $F = \\dfrac{Gm_1m_2}{r^2}$. Here $F$ is the force between masses $m_1$ and $m_2$ kept a distance $r$ apart.<br>So $G = \\dfrac{Fr^2}{m_1m_2}$.<br>$[F] = [MLT^{-2}]$, $[r^2] = [L^2]$, $[m_1m_2] = [M^2]$.<br>$[G] = \\dfrac{[MLT^{-2}][L^2]}{[M^2]} = \\dfrac{[ML^3T^{-2}]}{[M^2]}$<br>$= [M^{-1}L^3T^{-2}]$.",
       "trick": "$G=Fr^2/m^2\\Rightarrow[M^{-1}L^3T^{-2}]$. Memorise this one, it recurs."
     },
     {
@@ -196,7 +196,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{\\Delta X}{X} = 2(1\\%) + \\tfrac12(2\\%) + \\tfrac13(3\\%) + 3(4\\%) = 2 + 1 + 1 + 12 = 16\\%$.",
+      "explanation": "Error rule: multiply the percentage error of each quantity by its power, then add them all.<br>Errors are added even for quantities in the denominator, because we want the maximum error.<br>Powers: $A$ is 2, $B$ is $\\tfrac12$, $C$ is $\\tfrac13$, $D$ is 3.<br>$\\dfrac{\\Delta X}{X} = 2\\dfrac{\\Delta A}{A} + \\dfrac12\\dfrac{\\Delta B}{B} + \\dfrac13\\dfrac{\\Delta C}{C} + 3\\dfrac{\\Delta D}{D}$<br>$= 2(1\\%) + \\tfrac12(2\\%) + \\tfrac13(3\\%) + 3(4\\%)$<br>$= 2\\% + 1\\% + 1\\% + 12\\% = 16\\%$.",
       "trick": "Powers of variables become multipliers on their %error; sum them."
     },
     {
@@ -210,7 +210,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Candela (cd) is the SI base unit of luminous intensity; lumen and lux are derived units of luminous flux and illuminance.",
+      "explanation": "Luminous intensity tells how bright a source is in a given direction.<br>It is one of the seven SI base quantities, and its unit is the candela (cd).<br>Why the others are wrong:<br>Lumen is the unit of luminous flux, the total light given out per second.<br>Lux is the unit of illuminance, the light falling on each square metre (lumen per m$^2$).<br>Mole is the unit of amount of substance.",
       "trick": "Candela = base unit; lumen/lux are derived. Pick the base one."
     },
     {
@@ -238,7 +238,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Since the coefficient 9.1 is greater than 5, the power is rounded up: order of magnitude $= 10^{-31+1} = 10^{-30}$ kg.",
+      "explanation": "Order of magnitude means the power of 10 nearest to the number.<br>Write the number as $a \\times 10^b$, with $a$ between 1 and 10.<br>Rule: if $a \\le 5$, the order is $10^b$. If $a > 5$, $a$ is taken as 10, so the order is $10^{b+1}$.<br>Here $a = 9.1$ and $b = -31$.<br>9.1 is greater than 5, so the order is $10^{-31+1} = 10^{-30}$ kg.<br>Check: $9.1 \\times 10^{-31}$ is close to $10 \\times 10^{-31} = 10^{-30}$.",
       "trick": "Coefficient $>5$ rounds the power of ten up by one."
     },
     {
@@ -252,7 +252,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$4.2\\times1.15 = 4.83$, but 4.2 has only 2 significant figures, so the result must be rounded to 2 s.f.: 4.8.",
+      "explanation": "Rule for multiplication and division: the answer keeps as many significant figures (s.f.) as the number that has the fewest.<br>$4.2$ has 2 s.f. and $1.15$ has 3 s.f., so the answer must have 2 s.f.<br>$4.2 \\times 1.15 = 4.83$<br>To keep 2 s.f., drop the 3. It is less than 5, so the 8 stays the same.<br>Answer: 4.8.",
       "trick": "Result keeps as many sig figs as the least-precise factor (2 s.f. here)."
     },
     {
@@ -266,7 +266,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For subtraction, absolute errors add: $a-b = 2.0$ cm and $\\Delta(a-b) = \\Delta a + \\Delta b = 0.2+0.1 = 0.3$ cm.",
+      "explanation": "Error rule: when two quantities are added or subtracted, their absolute errors add.<br>Here $\\Delta a = 0.2$ cm and $\\Delta b = 0.1$ cm are the absolute errors.<br>Value: $a - b = 5.0 - 3.0 = 2.0$ cm.<br>Error: $\\Delta a + \\Delta b = 0.2 + 0.1 = 0.3$ cm.<br>Result: $(2.0 \\pm 0.3)$ cm.<br>Why errors are not subtracted: in the worst case $a$ is too big and $b$ is too small, giving $5.2 - 2.9 = 2.3$ cm, which is 0.3 cm off.",
       "trick": "Subtraction: absolute errors always add, never subtract."
     },
     {
@@ -280,7 +280,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$c = Q/(m\\Delta T) = [ML^2T^{-2}]/([M][K]) = [L^2T^{-2}K^{-1}]$; the mass cancels out.",
+      "explanation": "Heat formula: $Q = mc\\Delta T$. Here $Q$ is heat, $m$ is mass, $c$ is specific heat capacity and $\\Delta T$ is the change in temperature.<br>So $c = \\dfrac{Q}{m\\,\\Delta T}$.<br>Heat is a form of energy, so $[Q] = [ML^2T^{-2}]$. Also $[m] = [M]$ and $[\\Delta T] = [K]$.<br>$[c] = \\dfrac{[ML^2T^{-2}]}{[M][K]}$<br>The $M$ cancels, so $[c] = [L^2T^{-2}K^{-1}]$.",
       "trick": "Divide out mass: $c=Q/(m\\Delta T)$ leaves $[L^2T^{-2}K^{-1}]$."
     },
     {
@@ -294,7 +294,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$[\\rho vd/\\eta] = \\dfrac{[ML^{-3}][LT^{-1}][L]}{[ML^{-1}T^{-1}]} = [M^0L^0T^0]$, so Reynolds number $= \\rho vd/\\eta$ is dimensionless.",
+      "explanation": "A dimensionless combination is one where all powers of $M$, $L$ and $T$ cancel.<br>Density: $[\\rho] = [ML^{-3}]$. Velocity: $[v] = [LT^{-1}]$. Diameter: $[d] = [L]$. Viscosity: $[\\eta] = [ML^{-1}T^{-1}]$.<br>Top: $[\\rho v d] = [ML^{-3}][LT^{-1}][L] = [ML^{-1}T^{-1}]$.<br>This is the same as $[\\eta]$.<br>So $\\left[\\dfrac{\\rho v d}{\\eta}\\right] = \\dfrac{[ML^{-1}T^{-1}]}{[ML^{-1}T^{-1}]} = [M^0L^0T^0]$, which has no dimensions.<br>This combination is the Reynolds number. It tells whether a flow is smooth or turbulent.",
       "trick": "Reynolds number $\\rho vd/\\eta$ is the only combo that's dimensionless. Check by cancelling units."
     },
     {
@@ -308,7 +308,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "When the vernier zero is displaced to the right (positive side) of the main scale zero on closing the jaws, it is a positive zero error, and this reading must be subtracted from all measurements.",
+      "explanation": "Zero error: with the jaws closed the reading should be 0. If the two zeros do not coincide, the instrument has a zero error.<br>If the vernier zero is to the right of the main scale zero, the caliper already shows a reading greater than 0. This is a positive zero error.<br>If the vernier zero is to the left, the reading is less than 0. This is a negative zero error.<br>Here it is to the right, so the zero error is positive.<br>Every reading is then too large, so the error is subtracted: true reading = observed reading $-$ zero error.",
       "trick": "Vernier zero right of main-scale zero on closing = positive zero error (subtract it)."
     },
     {
@@ -322,7 +322,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "L.C. $= 0.5/50 = 0.01$ mm. Observed reading $= 3 + 20\\times0.01 = 3.20$ mm. True reading $=$ observed $-$ zero error $= 3.20 - 0.02 = 3.18$ mm.",
+      "explanation": "Least count (L.C.) is the smallest length the gauge can read.<br>L.C. $= \\dfrac{\\text{pitch}}{\\text{number of circular divisions}} = \\dfrac{0.5}{50} = 0.01$ mm.<br>Observed reading = main scale reading + (circular scale reading $\\times$ L.C.)<br>$= 3 + (20 \\times 0.01) = 3 + 0.20 = 3.20$ mm.<br>A positive zero error means the gauge reads too much, so subtract it.<br>True diameter = observed reading $-$ zero error $= 3.20 - 0.02 = 3.18$ mm.",
       "trick": "True reading = observed $-$ zero error (positive error is always subtracted)."
     },
     {
@@ -336,7 +336,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Only $\\sqrt{l/g}$ has the dimension $[T]$: $[L/(LT^{-2})]^{1/2} = [T^2]^{1/2} = [T]$, consistent with $T = 2\\pi\\sqrt{l/g}$.",
+      "explanation": "A time period is a time, so the right side must have the dimension $[T]$.<br>Length: $[l] = [L]$. Acceleration due to gravity: $[g] = [LT^{-2}]$.<br>$\\left[\\dfrac{l}{g}\\right] = \\dfrac{[L]}{[LT^{-2}]} = [T^2]$. This is time squared, so $l/g$ is wrong.<br>Take the square root: $\\left[\\sqrt{l/g}\\right] = [T]$. This is a time, so it is right.<br>The others fail: $[lg] = [L^2T^{-2}]$ and $\\left[\\sqrt{g/l}\\right] = [T^{-1}]$.<br>This agrees with the full formula $T = 2\\pi\\sqrt{l/g}$. Dimensions cannot give the number $2\\pi$.",
       "trick": "Only $\\sqrt{l/g}$ gives dimension $[T]$. Match dimensions, don't derive the formula."
     },
     {
@@ -350,7 +350,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$72\\,\\text{km/h} = 72\\times\\dfrac{5}{18}\\,\\text{m/s} = 20\\,\\text{m/s}$.",
+      "explanation": "Speed = distance/time, so change km to m and hours to seconds.<br>$1$ km $= 1000$ m and $1$ h $= 60 \\times 60 = 3600$ s.<br>So $1$ km/h $= \\dfrac{1000}{3600}$ m/s $= \\dfrac{5}{18}$ m/s.<br>$72$ km/h $= 72 \\times \\dfrac{5}{18}$ m/s<br>$= 4 \\times 5 = 20$ m/s.<br>Quick way: to go from km/h to m/s, multiply by $\\dfrac{5}{18}$.",
       "trick": "km/h to m/s: multiply by $5/18$."
     },
     {
@@ -378,7 +378,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "By observing the apparent shift (parallax angle) of a nearby star against distant background stars from two positions of Earth's orbit, its distance can be calculated.",
+      "explanation": "Parallax is the apparent shift of an object against its background when you look at it from two different places.<br>A nearby star is seen from two positions of the Earth in its orbit. It appears to shift against the very distant stars.<br>The distance between the two positions is the basis $b$, and the angle of shift is the parallax angle $\\theta$ (in radian).<br>The distance of the star is $D = \\dfrac{b}{\\theta}$.<br>So parallax gives the distance of a nearby star. It does not measure mass, temperature or luminosity.<br>For very far stars $\\theta$ is too small to measure, so the method works only for nearby stars.",
       "trick": "Parallax method → distance of nearby stars, not luminosity or mass."
     },
     {
@@ -392,7 +392,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The principle of homogeneity states that terms being added, subtracted or equated in a valid physical equation must all have the same dimensions; dimensional analysis cannot fix dimensionless constants or guarantee physical correctness.",
+      "explanation": "Principle of homogeneity: every term that is added, subtracted or equated in an equation must have the same dimensions. You can add metres to metres, but not metres to seconds.<br>Example: in $v = u + at$, each of $v$, $u$ and $at$ has dimensions $[LT^{-1}]$.<br>Why the others are wrong:<br>A dimensionally correct equation can still be physically wrong. For example, $K = mv^2$ has the right dimensions, but the correct formula is $\\tfrac12 mv^2$.<br>Numbers such as $\\tfrac12$ or $2\\pi$ have no dimensions, so this method cannot find them.<br>The last option says the opposite of the principle.",
       "trick": "Homogeneity: only same-dimension terms can add/subtract/equate. It never proves an equation physically true."
     },
     {
@@ -406,7 +406,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For division, percentage errors add: $\\dfrac{\\Delta R}{R}\\times100 = \\dfrac{5}{100}\\times100 + \\dfrac{0.2}{10}\\times100 = 5\\% + 2\\% = 7\\%$.",
+      "explanation": "Error rule: when quantities are multiplied or divided, their percentage errors add.<br>Percentage error = (absolute error/measured value) $\\times 100$.<br>For $V$: $\\dfrac{5}{100} \\times 100 = 5\\%$.<br>For $I$: $\\dfrac{0.2}{10} \\times 100 = 2\\%$.<br>For $R = \\dfrac{V}{I}$: percentage error $= 5\\% + 2\\% = 7\\%$.<br>The errors are not subtracted in a division, because we want the maximum possible error.",
       "trick": "Division: percentage errors of $V$ and $I$ simply add."
     },
     {
@@ -420,7 +420,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Mole is one of the seven SI base units (amount of substance); newton, joule and watt are all derived from the base units.",
+      "explanation": "A base unit is defined on its own. A derived unit is made by combining base units.<br>The seven SI base units are metre, kilogram, second, ampere, kelvin, mole and candela.<br>Mole is in this list. It is the unit of amount of substance.<br>The others are derived:<br>newton $=$ kg m s$^{-2}$ (force)<br>joule $=$ N m $=$ kg m$^2$ s$^{-2}$ (energy)<br>watt $=$ J s$^{-1} =$ kg m$^2$ s$^{-3}$ (power)",
       "trick": "Mole is one of the 7 SI base units; N, J, W are all derived."
     },
     {
@@ -434,7 +434,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Both angular momentum and Planck's constant have dimensions $[ML^2T^{-1}]$, while torque and work share $[ML^2T^{-2}]$ and power is $[ML^2T^{-3}]$.",
+      "explanation": "Angular momentum of a particle $= mvr$, where $m$ is mass, $v$ is velocity and $r$ is the distance from the axis.<br>Its dimensions are $[M][LT^{-1}][L] = [ML^2T^{-1}]$.<br>Planck's constant, from $E = h\\nu$ ($E$ is energy, $\\nu$ is frequency): $[h] = \\dfrac{[ML^2T^{-2}]}{[T^{-1}]} = [ML^2T^{-1}]$. This is the same.<br>The others differ: torque and work are force $\\times$ distance $= [ML^2T^{-2}]$, and power is work/time $= [ML^2T^{-3}]$.<br>Memory aid: Bohr's rule $mvr = \\dfrac{nh}{2\\pi}$ equates angular momentum to $h$ times a number.",
       "trick": "Angular momentum = Planck's constant's dimensional twin, $[ML^2T^{-1}]$."
     },
     {
@@ -462,7 +462,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$B = F/(IL) = [MLT^{-2}]/([A][L]) = [MT^{-2}A^{-1}]$.",
+      "explanation": "Force on a current-carrying conductor: $F = BIL$. Here $B$ is the magnetic field, $I$ is the current and $L$ is the length of the wire, at right angles to the field.<br>So $B = \\dfrac{F}{IL}$.<br>$[F] = [MLT^{-2}]$, current $= [A]$, length $= [L]$.<br>$[B] = \\dfrac{[MLT^{-2}]}{[A][L]}$<br>The $L$ cancels, so $[B] = [MT^{-2}A^{-1}]$.",
       "trick": "$B=F/(IL)$ from $F=BIL$ gives $[MT^{-2}A^{-1}]$ directly."
     },
     {
@@ -476,7 +476,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "1 VSD $= 0.9$ MSD $= 0.9$ mm. Least count $= 1$ MSD $-$ 1 VSD $= 1 - 0.9 = 0.1$ mm.",
+      "explanation": "Least count is the smallest length the instrument can read.<br>For a vernier caliper: least count $= 1$ MSD $-\\ 1$ VSD.<br>10 VSD cover the same length as 9 MSD, so $1$ VSD $= \\dfrac{9}{10}$ MSD.<br>$1$ MSD $= 1$ mm, so $1$ VSD $= 0.9$ mm.<br>Least count $= 1 - 0.9 = 0.1$ mm.<br>Quick way: least count $= \\dfrac{1\\ \\text{MSD}}{\\text{number of vernier divisions}} = \\dfrac{1}{10} = 0.1$ mm.",
       "trick": "L.C. = 1 MSD $-$ 1 VSD; find 1 VSD from the coincidence ratio first."
     },
     {
@@ -490,7 +490,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A zero error is reproducible in every reading (a systematic error) and can be corrected for, unlike random errors, which fluctuate unpredictably and are reduced by averaging.",
+      "explanation": "A systematic error has a definite cause and always shifts the readings in the same direction.<br>A zero error does this. If a scale reads 0.02 mm when it should read 0, every reading is wrong by the same 0.02 mm. It can be corrected by subtracting it.<br>Why the others are wrong:<br>A careless mistake in one reading is a personal slip. It does not repeat in every reading.<br>Errors from unpredictable changes are random errors. They are sometimes too big and sometimes too small, so averaging many readings reduces them.<br>Averaging does not remove a zero error, because it is the same in every reading.",
       "trick": "Zero error repeats every reading. That's the signature of a systematic error."
     },
     {
@@ -504,7 +504,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Writing $T \\propto \\rho^a r^b S^c$ and matching $[M^0L^0T^1]$ with $[\\rho]=[ML^{-3}]$, $[r]=[L]$, $[S]=[MT^{-2}]$ gives $a=\\tfrac12$, $b=\\tfrac32$, $c=-\\tfrac12$, so $T \\propto \\sqrt{\\rho r^3/S}$.",
+      "explanation": "Let $T \\propto \\rho^a r^b S^c$. Both sides must have the same dimensions (principle of homogeneity).<br>Density $[\\rho] = [ML^{-3}]$, radius $[r] = [L]$, surface tension = force/length, so $[S] = [MT^{-2}]$.<br>$[M^0L^0T^1] = [ML^{-3}]^a\\,[L]^b\\,[MT^{-2}]^c = [M^{a+c}\\,L^{-3a+b}\\,T^{-2c}]$<br>Compare powers of $T$: $-2c = 1$, so $c = -\\tfrac12$.<br>Compare powers of $M$: $a + c = 0$, so $a = \\tfrac12$.<br>Compare powers of $L$: $-3a + b = 0$, so $b = \\tfrac32$.<br>$T \\propto \\rho^{1/2}\\, r^{3/2}\\, S^{-1/2} = \\sqrt{\\dfrac{\\rho r^3}{S}}$.",
       "trick": "Set up $T\\propto\\rho^aS^br^c$, match $M^0L^0T^1$ to solve for exponents."
     },
     {
@@ -518,7 +518,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Frequency has dimension $[T^{-1}]$ and SI unit hertz (Hz) $= $ s$^{-1}$.",
+      "explanation": "Frequency is the number of oscillations (or cycles) in one second.<br>Frequency $= \\dfrac{1}{T}$, where $T$ is the time period in seconds.<br>So its unit is $\\dfrac{1}{\\text{s}} = $ s$^{-1}$, which is called the hertz (Hz).<br>Example: 50 Hz means 50 cycles every second.<br>The others are units of different quantities: watt for power, joule for energy, newton for force.",
       "trick": "Hertz = s$^{-1}$ is the SI unit of frequency, not any energy/force/power unit."
     },
     {
@@ -532,7 +532,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Impulse $= F\\Delta t$ has dimension $[MLT^{-1}]$, identical to momentum $mv$; by the impulse-momentum theorem, impulse equals the change in momentum.",
+      "explanation": "Impulse = force $\\times$ time: $J = F\\,\\Delta t$.<br>$[J] = [MLT^{-2}][T] = [MLT^{-1}]$.<br>Momentum = mass $\\times$ velocity: $p = mv$.<br>$[p] = [M][LT^{-1}] = [MLT^{-1}]$. This is the same as impulse.<br>Reason: the impulse-momentum theorem says impulse equals the change in momentum, so the two must have the same dimensions.<br>The others differ: pressure $= [ML^{-1}T^{-2}]$, energy $= [ML^2T^{-2}]$, power $= [ML^2T^{-3}]$.",
       "trick": "Impulse = $F\\Delta t$ = change in momentum, identical dimensions to momentum."
     },
     {
@@ -546,7 +546,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{\\Delta X}{X} = 3(2\\%)+2(1\\%)+1(3\\%)+\\tfrac12(4\\%) = 6+2+3+2 = 13\\%$.",
+      "explanation": "Error rule: multiply the percentage error of each quantity by its power, then add them all.<br>Errors are added even for quantities in the denominator, because we want the maximum error.<br>Powers: $A$ is 3, $B$ is 2, $C$ is 1, and $\\sqrt{D} = D^{1/2}$, so $D$ is $\\tfrac12$.<br>$\\dfrac{\\Delta X}{X} = 3\\dfrac{\\Delta A}{A} + 2\\dfrac{\\Delta B}{B} + \\dfrac{\\Delta C}{C} + \\dfrac12\\dfrac{\\Delta D}{D}$<br>$= 3(2\\%) + 2(1\\%) + 3\\% + \\tfrac12(4\\%)$<br>$= 6\\% + 2\\% + 3\\% + 2\\% = 13\\%$.",
       "trick": "Exponent (or its reciprocal for roots) multiplies that variable's %error; sum all terms."
     },
     {
@@ -560,7 +560,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In the coefficient 6.020, all digits, including the trailing zero after the decimal point, are significant, giving 4 significant figures.",
+      "explanation": "In scientific notation $a \\times 10^b$, only the digits of $a$ are counted. The power of 10 shows the size of the number, not how precisely it was measured.<br>Here $a = 6.020$.<br>6 and 2 are non-zero digits, so they count.<br>The 0 between 6 and 2 counts, because it lies between non-zero digits.<br>The last 0 counts, because it is at the end and after the decimal point.<br>The digits 6, 0, 2, 0 give 4 significant figures.",
       "trick": "Trailing zero after decimal in the coefficient of scientific notation is always significant."
     }
   ]

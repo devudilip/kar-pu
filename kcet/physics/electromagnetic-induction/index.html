@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>25 J</li><li>5 J</li><li>50 J</li><li>10 J</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 25 J</p>
-<p class="trick"><b>Trick:</b> $U=\frac12LI^2$, same $\frac12$ pattern as capacitor and kinetic energy.</p><div>$U = \dfrac12LI^2 = \dfrac12\times2\times25 = 25$ J.</div>
+<p class="trick"><b>Trick:</b> $U=\frac12LI^2$, same $\frac12$ pattern as capacitor and kinetic energy.</p><div>Energy stored in the magnetic field of an inductor: $U = \dfrac12LI^2$, where $L$ is the inductance and $I$ is the current.<br>Here $L=2$ H and $I=5$ A.<br>Square the current first: $I^2 = 5^2 = 25$.<br>$U = \dfrac12\times2\times25 = 25$ J.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>V/A</li><li>V s/A</li><li>V/(A s)</li><li>A/(V s)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> V s/A</p>
-<p class="trick"><b>Trick:</b> Henry $=$ V$\cdot$s/A, from $\varepsilon=-L\,dI/dt$. Rearrange units directly.</p><div>From $\varepsilon=-L\,dI/dt$, $L$ has unit V/(A/s) = V s/A, defined as the henry.</div>
+<p class="trick"><b>Trick:</b> Henry $=$ V$\cdot$s/A, from $\varepsilon=-L\,dI/dt$. Rearrange units directly.</p><div>Self-induction formula: $\varepsilon = -L\dfrac{dI}{dt}$, where $\varepsilon$ is the emf in volt, $L$ is the self-inductance and $\dfrac{dI}{dt}$ is the rate of change of current in A/s.<br>The minus sign shows only direction, so leave it out for units.<br>Rearrange: $L = \dfrac{\varepsilon}{dI/dt}$.<br>Unit of $L$ = $\dfrac{\text{V}}{\text{A/s}} = \dfrac{\text{V s}}{\text{A}}$.<br>So 1 henry = 1 V s/A. The option V/A is the ohm, the unit of resistance.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>50% of the initial value</li><li>37% of the initial value</li><li>zero</li><li>63% of the initial value</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 37% of the initial value</p>
-<p class="trick"><b>Trick:</b> LR decay: 37% of initial current remains after one time constant ($e^{-1}\approx0.37$).</p><div>Decay follows $i=i_0e^{-t/\tau}$; at $t=\tau$, $i=i_0e^{-1}\approx0.37\,i_0$, i.e. 37%.</div>
+<p class="trick"><b>Trick:</b> LR decay: 37% of initial current remains after one time constant ($e^{-1}\approx0.37$).</p><div>When the battery is removed, the current in an LR circuit does not stop at once. It falls slowly because the inductor opposes the change.<br>Decay formula: $i = i_0e^{-t/\tau}$, where $i_0$ is the initial current, $t$ is the time and $\tau = \dfrac{L}{R}$ is the time constant.<br>Put $t = \tau$: $i = i_0e^{-1}$.<br>$e^{-1} = \dfrac{1}{2.718} \approx 0.37$.<br>So $i \approx 0.37\,i_0$, which is 37% of the initial value. The 63% is the part that has been lost.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>50 V</li><li>10 V</li><li>100 V</li><li>200 V</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 100 V</p>
-<p class="trick"><b>Trick:</b> AC generator peak emf: $\varepsilon_0=NBA\omega$. Multiply all four factors directly.</p><div>$\varepsilon_0 = NBA\omega = 100\times0.2\times0.1\times50 = 100$ V.</div>
+<p class="trick"><b>Trick:</b> AC generator peak emf: $\varepsilon_0=NBA\omega$. Multiply all four factors directly.</p><div>The emf of a rotating coil is $\varepsilon = NBA\omega\sin\omega t$, where $N$ is the number of turns, $B$ the field, $A$ the area of the coil and $\omega$ the angular speed.<br>The largest value of $\sin\omega t$ is 1, so the peak emf is $\varepsilon_0 = NBA\omega$.<br>Put in the values: $\varepsilon_0 = 100\times0.2\times0.1\times50$.<br>$100\times0.2 = 20$, then $20\times0.1 = 2$, then $2\times50 = 100$.<br>So $\varepsilon_0 = 100$ V.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>less than $g$, due to the retarding force from induced eddy currents</li><li>zero</li><li>equal to $g$</li><li>greater than $g$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> less than $g$, due to the retarding force from induced eddy currents</p>
-<p class="trick"><b>Trick:</b> Falling magnet through a ring: eddy currents oppose motion, so acceleration is always $\lt g$.</p><div>The changing flux induces a current in the ring which, by Lenz's law, opposes the magnet's motion, providing an upward retarding force so the net acceleration is less than $g$.</div>
+<p class="trick"><b>Trick:</b> Falling magnet through a ring: eddy currents oppose motion, so acceleration is always $\lt g$.</p><div>As the magnet falls near the ring, the magnetic flux through the ring changes, so a current is induced in the ring.<br>Lenz's law: this current opposes the change that causes it, which here is the motion of the magnet.<br>While the magnet comes closer, the ring repels it. After it passes through, the ring attracts it back. Both forces act upwards on the magnet.<br>If this upward force is $F$ and the mass is $m$, then $ma = mg - F$, so $a = g - \dfrac{F}{m}$.<br>So the acceleration is less than $g$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>2 s, 3 A</li><li>8 s, 3 A</li><li>0.5 s, 6 A</li><li>0.5 s, 3 A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 0.5 s, 3 A</p>
-<p class="trick"><b>Trick:</b> LR circuit: $\tau=L/R$ and steady current $=\varepsilon/R$. Two separate, simple formulas.</p><div>Time constant $\tau=L/R=2/4=0.5$ s; steady current $i_{max}=\varepsilon/R=12/4=3$ A.</div>
+<p class="trick"><b>Trick:</b> LR circuit: $\tau=L/R$ and steady current $=\varepsilon/R$. Two separate, simple formulas.</p><div>Time constant of an LR circuit: $\tau = \dfrac{L}{R}$, where $L$ is the inductance and $R$ is the resistance. It tells how quickly the current builds up.<br>$\tau = \dfrac{2}{4} = 0.5$ s.<br>In the steady state the current no longer changes, so the inductor has no emf across it. Only $R$ limits the current.<br>Ohm's law: $i_{max} = \dfrac{\varepsilon}{R} = \dfrac{12}{4} = 3$ A.<br>So the answer is 0.5 s, 3 A.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$1.26\times10^{-2}$ V</li><li>$5\times10^{-3}$ V</li><li>$2.5\times10^{-3}$ V</li><li>$1.26\times10^{-3}$ V</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $2.5\times10^{-3}$ V</p>
-<p class="trick"><b>Trick:</b> Expanding loop: $\varepsilon=B\,dA/dt=B\times2\pi r\,(dr/dt)$. Differentiate area, not radius directly.</p><div>$\varepsilon = B\dfrac{dA}{dt} = B\times2\pi r\dfrac{dr}{dt} = 0.2\times2\pi\times0.1\times0.02 \approx 2.5\times10^{-3}$ V.</div>
+<p class="trick"><b>Trick:</b> Expanding loop: $\varepsilon=B\,dA/dt=B\times2\pi r\,(dr/dt)$. Differentiate area, not radius directly.</p><div>Faraday's law: emf = rate of change of flux. Here flux $\phi = BA$, and $B$ is constant while the area $A$ grows.<br>So $\varepsilon = B\dfrac{dA}{dt}$.<br>Area of a circle: $A = \pi r^2$, so $\dfrac{dA}{dt} = 2\pi r\dfrac{dr}{dt}$.<br>Change to metres: $r = 0.1$ m and $\dfrac{dr}{dt} = 0.02$ m/s.<br>$\dfrac{dA}{dt} = 2\times3.14\times0.1\times0.02 = 0.01256$ m$^2$/s.<br>$\varepsilon = 0.2\times0.01256 \approx 2.5\times10^{-3}$ V.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/physics/electromagnetic-induction?tab=practice">Practise all 40 questions free →</a></p>

@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|x|$ has left derivative $-1$ and right derivative $+1$ at $0$, unequal so not differentiable; but $\\lim_{x\\to0}|x|=0=f(0)$, so it is continuous.",
+      "explanation": "Continuous at $x=a$ means $\\lim_{x\\to a}f(x)=f(a)$. Differentiable means the left and right derivatives (slopes) at $a$ are equal.<br>$|x|=x$ for $x\\ge0$ and $|x|=-x$ for $x\\lt0$.<br>Continuity: $\\lim_{x\\to0}|x|=0$ and $f(0)=0$. They are equal, so $f$ is continuous at $0$.<br>Left derivative at $0$: slope of $-x$ is $-1$.<br>Right derivative at $0$: slope of $x$ is $+1$.<br>These are not equal, so $f$ is not differentiable at $0$. The graph has a sharp corner there.<br>So $f$ is continuous but not differentiable.",
       "trick": "$|x|$ is always continuous but never differentiable at the corner point."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Need $5k+1=3(5)-5=10\\Rightarrow5k=9\\Rightarrow k=9/5$.",
+      "explanation": "For continuity at $x=5$: left limit = right limit = $f(5)$.<br>Left side ($x\\le5$) uses $kx+1$, so the left limit and $f(5)$ are $5k+1$.<br>Right side ($x\\gt5$) uses $3x-5$, so the right limit is $3(5)-5=10$.<br>Make them equal: $5k+1=10$.<br>$5k=9$, so $k=\\dfrac95$.",
       "trick": "Equate the left piece and right piece at the join point, then solve."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "By the chain rule, $\\dfrac{d}{dx}\\sin(x^2)=\\cos(x^2)\\cdot2x$.",
+      "explanation": "Chain rule: $\\dfrac{d}{dx}f(g(x))=f'(g(x))\\cdot g'(x)$. Differentiate the outer function, keep the inside as it is, then multiply by the derivative of the inside.<br>Outer function is sine: its derivative is cosine, giving $\\cos(x^2)$.<br>Inner function is $x^2$: its derivative is $2x$.<br>Multiply: $\\dfrac{d}{dx}\\sin(x^2)=2x\\cos(x^2)$.",
       "trick": "Chain rule: derivative of the outer function times derivative of the inner."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Take $\\ln$: $\\ln y=x\\ln x$. Differentiate: $y'/y=\\ln x+1$, so $y'=x^x(\\ln x+1)$.",
+      "explanation": "Here $x$ is in both the base and the power, so the rule $\\dfrac{d}{dx}x^n=nx^{n-1}$ cannot be used (it needs a constant power). Use logarithmic differentiation: take $\\ln$ on both sides first.<br>$\\ln y=\\ln(x^x)=x\\ln x$, using $\\ln a^b=b\\ln a$.<br>Differentiate the left side by the chain rule: $\\dfrac1y\\dfrac{dy}{dx}$.<br>Differentiate the right side by the product rule: $1\\cdot\\ln x+x\\cdot\\dfrac1x=\\ln x+1$.<br>So $\\dfrac1y\\dfrac{dy}{dx}=\\ln x+1$.<br>Multiply by $y=x^x$: $\\dfrac{dy}{dx}=x^x(\\ln x+1)$.",
       "trick": "Variable base AND exponent $\\Rightarrow$ take $\\ln$ first (logarithmic differentiation)."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$dx/dt=2at$, $dy/dt=2a$. $\\dfrac{dy}{dx}=\\dfrac{2a}{2at}=\\dfrac{1}{t}$.",
+      "explanation": "$x$ and $y$ are both given in terms of a third variable $t$ (the parameter). Parametric rule: $\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$.<br>$x=at^2$ gives $\\dfrac{dx}{dt}=2at$.<br>$y=2at$ gives $\\dfrac{dy}{dt}=2a$.<br>$\\dfrac{dy}{dx}=\\dfrac{2a}{2at}=\\dfrac1t$.",
       "trick": "Parametric: divide $dy/dt$ by $dx/dt$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Differentiating implicitly: $2x+2y\\dfrac{dy}{dx}=0\\Rightarrow\\dfrac{dy}{dx}=-x/y=-3/4$.",
+      "explanation": "Implicit differentiation: differentiate every term with respect to $x$. Since $y$ depends on $x$, the chain rule gives $\\dfrac{d}{dx}(y^2)=2y\\dfrac{dy}{dx}$.<br>$x^2+y^2=25$ becomes $2x+2y\\dfrac{dy}{dx}=0$ (the derivative of a constant is $0$).<br>$2y\\dfrac{dy}{dx}=-2x$<br>$\\dfrac{dy}{dx}=-\\dfrac xy$<br>At $(3,4)$, put $x=3$, $y=4$: $\\dfrac{dy}{dx}=-\\dfrac34$.",
       "trick": "Implicit differentiation on a circle gives $dy/dx=-x/y$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Standard derivative formula: $\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^2}$.",
+      "explanation": "This is a standard formula, and it can be derived like this.<br>Let $y=\\tan^{-1}x$, so $x=\\tan y$.<br>Differentiate with respect to $y$: $\\dfrac{dx}{dy}=\\sec^2y$.<br>Use $\\sec^2y=1+\\tan^2y=1+x^2$.<br>Take the reciprocal: $\\dfrac{dy}{dx}=\\dfrac{1}{1+x^2}$.<br>Do not mix it up with $\\dfrac{1}{\\sqrt{1-x^2}}$, which is the derivative of $\\sin^{-1}x$.",
       "trick": "Memorize: $\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac1{1+x^2}$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f(1)=0=f(3)$, so Rolle's applies. $f'(x)=2x-4=0\\Rightarrow x=2\\in(1,3)$.",
+      "explanation": "Rolle's theorem: if $f$ is continuous on $[a,b]$, differentiable on $(a,b)$ and $f(a)=f(b)$, then $f'(c)=0$ for some $c$ between $a$ and $b$.<br>A polynomial is continuous and differentiable everywhere.<br>$f(1)=1-4+3=0$ and $f(3)=9-12+3=0$, so $f(1)=f(3)$.<br>$f'(x)=2x-4$<br>$f'(c)=0$ gives $2c-4=0$, so $c=2$.<br>$2$ lies between $1$ and $3$, so $c=2$.",
       "trick": "Rolle's: after checking $f(a)=f(b)$, just solve $f'(x)=0$ inside $(a,b)$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f'(c)=\\dfrac{f(4)-f(1)}{4-1}=\\dfrac{16-1}{3}=5$. Since $f'(x)=2x$, $2c=5\\Rightarrow c=2.5$.",
+      "explanation": "Mean Value Theorem: if $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then for some $c$ in $(a,b)$, $f'(c)=\\dfrac{f(b)-f(a)}{b-a}$.<br>Here $a=1$, $b=4$, $f(1)=1$, $f(4)=16$.<br>$f'(c)=\\dfrac{16-1}{4-1}=\\dfrac{15}{3}=5$<br>$f(x)=x^2$ gives $f'(x)=2x$, so $f'(c)=2c$.<br>$2c=5$, so $c=2.5$, which lies between $1$ and $4$.",
       "trick": "MVT: set $f'(c)$ equal to the average slope $\\dfrac{f(b)-f(a)}{b-a}$, solve."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{d}{dx}\\log(\\sin x)=\\dfrac{\\cos x}{\\sin x}=\\cot x$.",
+      "explanation": "Chain rule for a log: $\\dfrac{d}{dx}\\log(u)=\\dfrac1u\\cdot\\dfrac{du}{dx}$, where $u$ is the function inside the log.<br>Here $u=\\sin x$, so $\\dfrac{du}{dx}=\\cos x$.<br>$\\dfrac{dy}{dx}=\\dfrac{1}{\\sin x}\\cdot\\cos x=\\dfrac{\\cos x}{\\sin x}=\\cot x$.<br>The option $\\dfrac{1}{\\sin x}$ is wrong because it leaves out the derivative of the inside.",
       "trick": "$\\dfrac{d}{dx}\\log(\\sin x)=\\dfrac{\\cos x}{\\sin x}=\\cot x$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$y'=2e^{2x}$, $y''=4e^{2x}$.",
+      "explanation": "Rule: $\\dfrac{d}{dx}e^{ax}=a\\,e^{ax}$, where $a$ is a constant. The second derivative $\\dfrac{d^2y}{dx^2}$ means differentiate twice.<br>First time ($a=2$): $\\dfrac{dy}{dx}=2e^{2x}$.<br>Second time: $\\dfrac{d^2y}{dx^2}=2\\cdot2e^{2x}=4e^{2x}$.",
       "trick": "Differentiate twice; each chain-rule step brings down another factor of $2$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "For $|x|\\le1$, $\\sin^{-1}\\left(\\dfrac{2x}{1+x^2}\\right)=2\\tan^{-1}x$, so $\\dfrac{dy}{dx}=\\dfrac{2}{1+x^2}$.",
+      "explanation": "Substitute $x=\\tan\\theta$, so $\\theta=\\tan^{-1}x$.<br>Identity: $\\sin2\\theta=\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}=\\dfrac{2x}{1+x^2}$.<br>So $y=\\sin^{-1}(\\sin2\\theta)$.<br>For $|x|\\le1$, $2\\theta$ lies between $-\\dfrac{\\pi}{2}$ and $\\dfrac{\\pi}{2}$, so $y=2\\theta=2\\tan^{-1}x$.<br>Use $\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^2}$.<br>$\\dfrac{dy}{dx}=\\dfrac{2}{1+x^2}$.",
       "trick": "Spot the disguised double-angle: $\\sin^{-1}\\left(\\tfrac{2x}{1+x^2}\\right)=2\\tan^{-1}x$ for $|x|\\le1$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{dy}{dx}=3u^2\\cdot3=9u^2$. At $x=1$, $u=2$, so $\\dfrac{dy}{dx}=9\\times4=36$.",
+      "explanation": "Chain rule: $\\dfrac{dy}{dx}=\\dfrac{dy}{du}\\cdot\\dfrac{du}{dx}$.<br>$y=u^3$ gives $\\dfrac{dy}{du}=3u^2$.<br>$u=3x-1$ gives $\\dfrac{du}{dx}=3$.<br>$\\dfrac{dy}{dx}=3u^2\\cdot3=9u^2$.<br>At $x=1$: $u=3(1)-1=2$.<br>$\\dfrac{dy}{dx}=9(2)^2=9\\times4=36$.",
       "trick": "Chain rule $dy/dx=dy/du\\cdot du/dx$, then substitute the $x$-value last."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\log_{10}x=\\dfrac{\\ln x}{\\ln10}$, so its derivative is $\\dfrac{1}{x\\ln10}$.",
+      "explanation": "The formula $\\dfrac{d}{dx}\\ln x=\\dfrac1x$ works only for the natural log (base $e$). So first change the base.<br>Change of base: $\\log_{a}x=\\dfrac{\\ln x}{\\ln a}$. With $a=10$, $\\log_{10}x=\\dfrac{\\ln x}{\\ln10}$.<br>$\\ln10$ is a constant number, so it stays as it is.<br>$\\dfrac{d}{dx}\\log_{10}x=\\dfrac{1}{\\ln10}\\cdot\\dfrac1x=\\dfrac{1}{x\\ln10}$.",
       "trick": "Convert $\\log_a x$ to $\\ln x/\\ln a$ before differentiating."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1$, so $k$ must equal $1$ for continuity.",
+      "explanation": "For continuity at $x=0$, the limit must equal the value: $\\lim_{x\\to0}f(x)=f(0)$.<br>Standard limit: $\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1$ ($x$ in radians).<br>The value at $x=0$ is given as $f(0)=k$.<br>So $k=1$.",
       "trick": "Standard limit $\\sin x/x\\to1$ as $x\\to0$ fixes $k$ for continuity."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$y=(\\sin x)^{1/2}$; by chain rule $y'=\\dfrac12(\\sin x)^{-1/2}\\cos x=\\dfrac{\\cos x}{2\\sqrt{\\sin x}}$.",
+      "explanation": "Chain rule for a square root: $\\dfrac{d}{dx}\\sqrt u=\\dfrac{1}{2\\sqrt u}\\cdot\\dfrac{du}{dx}$, where $u$ is the function under the root.<br>Here $u=\\sin x$, so $\\dfrac{du}{dx}=\\cos x$.<br>$\\dfrac{dy}{dx}=\\dfrac{1}{2\\sqrt{\\sin x}}\\cdot\\cos x=\\dfrac{\\cos x}{2\\sqrt{\\sin x}}$.",
       "trick": "Write as $(\\sin x)^{1/2}$ and apply the chain rule with the power rule."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "For $x\\ge0$, $f(x)=x^2$; for $x<0$, $f(x)=-x^2$. Both left and right derivatives at $0$ equal $0$, so $f$ is differentiable there with $f'(0)=0$.",
+      "explanation": "Use $|x|=x$ for $x\\ge0$ and $|x|=-x$ for $x\\lt0$.<br>So $f(x)=x^2$ for $x\\ge0$ and $f(x)=-x^2$ for $x\\lt0$.<br>Definition of derivative at $0$: $f'(0)=\\lim_{h\\to0}\\dfrac{f(0+h)-f(0)}{h}$, and the limits from both sides must agree.<br>Right side ($h\\gt0$): $\\dfrac{h^2-0}{h}=h\\to0$.<br>Left side ($h\\lt0$): $\\dfrac{-h^2-0}{h}=-h\\to0$.<br>Both are $0$, so $f$ is differentiable with $f'(0)=0$.",
       "trick": "Split into cases ($x\\ge0$, $x<0$) and check that left/right derivatives match."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$[x]$ jumps at every integer; within the open interval $(0,4)$ the integers are $1,2,3$, giving 3 points of discontinuity.",
+      "explanation": "$[x]$ means the greatest integer less than or equal to $x$. For example $[1.9]=1$ and $[2]=2$.<br>Between two integers the value stays constant, so there is no break.<br>At an integer $n$, the left limit is $n-1$ and the right limit is $n$. They are not equal, so $[x]$ is discontinuous at every integer.<br>The open interval $(0,4)$ does not include $0$ and $4$. The integers inside it are $1,2,3$.<br>So there are $3$ points of discontinuity.",
       "trick": "The greatest integer function jumps at every integer inside the interval."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Putting $x=\\cos\\theta$, $2x^2-1=\\cos2\\theta$, so $y=2\\theta=2\\cos^{-1}x$. Then $\\dfrac{dy}{dx}=\\dfrac{-2}{\\sqrt{1-x^2}}$.",
+      "explanation": "Substitute $x=\\cos\\theta$, so $\\theta=\\cos^{-1}x$.<br>Identity: $\\cos2\\theta=2\\cos^2\\theta-1=2x^2-1$.<br>So $y=\\cos^{-1}(\\cos2\\theta)$. For $0\\lt x\\lt1$, $2\\theta$ lies between $0$ and $\\pi$, so $y=2\\theta=2\\cos^{-1}x$.<br>Use $\\dfrac{d}{dx}\\cos^{-1}x=\\dfrac{-1}{\\sqrt{1-x^2}}$.<br>$\\dfrac{dy}{dx}=\\dfrac{-2}{\\sqrt{1-x^2}}$.",
       "trick": "Spot the disguised double-angle: $\\cos^{-1}(2x^2-1)=2\\cos^{-1}x$ for $0\\lt x<1$."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Since $\\left|x^2\\sin\\frac1x\\right|\\le x^2\\to0$ as $x\\to0$, $f$ is continuous at $0$. Also $f'(0)=\\lim_{h\\to0}\\dfrac{h^2\\sin(1/h)}{h}=\\lim_{h\\to0}h\\sin(1/h)=0$ exists, so $f$ is differentiable at $0$ too.",
+      "explanation": "The value of $\\sin$ always lies between $-1$ and $1$.<br>Continuity: $x^2\\sin\\dfrac1x$ lies between $-x^2$ and $x^2$. Both go to $0$ as $x\\to0$, so the limit is $0$ (sandwich theorem). This equals $f(0)=0$, so $f$ is continuous at $0$.<br>Differentiability: use $f'(0)=\\lim_{h\\to0}\\dfrac{f(h)-f(0)}{h}$.<br>$f'(0)=\\lim_{h\\to0}\\dfrac{h^2\\sin(1/h)-0}{h}=\\lim_{h\\to0}h\\sin\\dfrac1h$.<br>This lies between $-|h|$ and $|h|$, so it is $0$. The limit exists, so $f$ is differentiable.<br>So $f$ is both continuous and differentiable at $x=0$.",
       "trick": "Squeeze theorem: bounded $\\times\\,x^2\\to0$ gives both continuity and differentiability at $0$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By the product rule: $\\dfrac{dy}{dx}=e^x\\cos x+e^x(-\\sin x)=e^x(\\cos x-\\sin x)$.",
+      "explanation": "Product rule: $\\dfrac{d}{dx}(uv)=u'v+uv'$, where $u$ and $v$ are functions of $x$.<br>Take $u=e^x$, so $u'=e^x$.<br>Take $v=\\cos x$, so $v'=-\\sin x$.<br>$\\dfrac{dy}{dx}=e^x\\cos x+e^x(-\\sin x)$<br>$=e^x(\\cos x-\\sin x)$.",
       "trick": "Product rule: $(uv)'=u'v+uv'$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{1+\\frac{x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}=\\dfrac{\\frac{\\sqrt{x^2+1}+x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}=\\dfrac{1}{\\sqrt{x^2+1}}$.",
+      "explanation": "Chain rule for a log: $\\dfrac{d}{dx}\\log u=\\dfrac1u\\cdot\\dfrac{du}{dx}$, with $u=x+\\sqrt{x^2+1}$.<br>Derivative of the root: $\\dfrac{1}{2\\sqrt{x^2+1}}\\cdot2x=\\dfrac{x}{\\sqrt{x^2+1}}$.<br>So $\\dfrac{du}{dx}=1+\\dfrac{x}{\\sqrt{x^2+1}}=\\dfrac{\\sqrt{x^2+1}+x}{\\sqrt{x^2+1}}$.<br>$\\dfrac{dy}{dx}=\\dfrac{1}{x+\\sqrt{x^2+1}}\\cdot\\dfrac{\\sqrt{x^2+1}+x}{\\sqrt{x^2+1}}$.<br>The factor $x+\\sqrt{x^2+1}$ cancels, leaving $\\dfrac{dy}{dx}=\\dfrac{1}{\\sqrt{x^2+1}}$.",
       "trick": "This is essentially $\\sinh^{-1}x$. Its derivative simplifies to $1/\\sqrt{x^2+1}$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{dx}{d\\theta}=-a\\sin\\theta$, $\\dfrac{dy}{d\\theta}=a\\cos\\theta$, so $\\dfrac{dy}{dx}=\\dfrac{a\\cos\\theta}{-a\\sin\\theta}=-\\cot\\theta$.",
+      "explanation": "$x$ and $y$ are both given in terms of the parameter $\\theta$. Parametric rule: $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$.<br>$x=a\\cos\\theta$ gives $\\dfrac{dx}{d\\theta}=-a\\sin\\theta$.<br>$y=a\\sin\\theta$ gives $\\dfrac{dy}{d\\theta}=a\\cos\\theta$.<br>$\\dfrac{dy}{dx}=\\dfrac{a\\cos\\theta}{-a\\sin\\theta}=-\\cot\\theta$.",
       "trick": "Parametric circle: $dy/dx=-\\cot\\theta$, the ratio of the $\\theta$-derivatives."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "When the variable appears in both the base and exponent (as in $y^x=x^y$), taking logarithms first (logarithmic differentiation) makes the differentiation tractable.",
+      "explanation": "The power rule $\\dfrac{d}{dx}x^n=nx^{n-1}$ needs a constant power. The rule $\\dfrac{d}{dx}a^x=a^x\\ln a$ needs a constant base.<br>In $y^x=x^y$ both the base and the power are variables, so neither rule works directly.<br>Take log on both sides and use $\\log a^b=b\\log a$: $x\\log y=y\\log x$.<br>The powers have become ordinary products, so each side can be differentiated by the product rule.<br>This method is called logarithmic differentiation.<br>Parametric differentiation is wrong here because there is no third variable such as $t$.",
       "trick": "Variable exponents on both sides $\\Rightarrow$ logarithmic differentiation."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Since $\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$ (a constant) for all $x\\in[-1,1]$, its derivative is $0$.",
+      "explanation": "Identity: $\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$ for every $x$ in $[-1,1]$.<br>So $y=\\dfrac{\\pi}{2}$, which is a constant.<br>The derivative of a constant is $0$, so $\\dfrac{dy}{dx}=0$.<br>Check with the formulas: $\\dfrac{1}{\\sqrt{1-x^2}}+\\dfrac{-1}{\\sqrt{1-x^2}}=0$.",
       "trick": "Constant function ($\\pi/2$) has derivative $0$. No computation needed."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Using the substitution $x=\\tan\\phi$, $\\tan^{-1}\\dfrac{2x}{1-x^2}=2\\tan^{-1}x$, so $y=2\\tan^{-1}x$ and $\\dfrac{dy}{dx}=\\dfrac{2}{1+x^2}$.",
+      "explanation": "Substitute $x=\\tan\\theta$, so $\\theta=\\tan^{-1}x$.<br>Identity: $\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}=\\dfrac{2x}{1-x^2}$.<br>So $y=\\tan^{-1}(\\tan2\\theta)$. For $|x|\\lt1$, $2\\theta$ lies between $-\\dfrac{\\pi}{2}$ and $\\dfrac{\\pi}{2}$, so $y=2\\theta=2\\tan^{-1}x$.<br>Use $\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^2}$.<br>$\\dfrac{dy}{dx}=\\dfrac{2}{1+x^2}$.",
       "trick": "Spot the disguised double-angle: $\\tan^{-1}\\left(\\tfrac{2x}{1-x^2}\\right)=2\\tan^{-1}x$ for $|x|<1$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Differentiating implicitly: $2+3\\dfrac{dy}{dx}=\\cos y\\dfrac{dy}{dx}\\Rightarrow \\dfrac{dy}{dx}(\\cos y-3)=2\\Rightarrow\\dfrac{dy}{dx}=\\dfrac{2}{\\cos y-3}=\\dfrac{-2}{3-\\cos y}$.",
+      "explanation": "Implicit differentiation: differentiate each term with respect to $x$. For a term in $y$, multiply by $\\dfrac{dy}{dx}$ (chain rule).<br>$2+3\\dfrac{dy}{dx}=\\cos y\\,\\dfrac{dy}{dx}$<br>Bring the $\\dfrac{dy}{dx}$ terms together: $3\\dfrac{dy}{dx}-\\cos y\\,\\dfrac{dy}{dx}=-2$.<br>Take it common: $(3-\\cos y)\\dfrac{dy}{dx}=-2$.<br>$\\dfrac{dy}{dx}=\\dfrac{-2}{3-\\cos y}$.",
       "trick": "Differentiate both sides w.r.t. $x$, then collect all $dy/dx$ terms on one side."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since the base and exponent both involve $x$ (a variable raised to a variable power), taking logarithm first (logarithmic differentiation) is the standard technique.",
+      "explanation": "The power rule needs a constant power, and the rule for $a^x$ needs a constant base. Here the base $\\sin x$ and the power $\\cos x$ both change with $x$, so neither rule works directly.<br>Logarithmic differentiation means taking log on both sides first, using $\\log a^b=b\\log a$.<br>$\\log y=\\cos x\\cdot\\log(\\sin x)$<br>The power is now an ordinary product, which can be differentiated.<br>The product rule and chain rule are used after this step, but alone they cannot handle a variable power. So logarithmic differentiation is the essential technique.",
       "trick": "Variable base AND variable exponent $\\Rightarrow$ logarithmic differentiation is essential."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "These are exactly the conditions of Rolle's Theorem, which concludes that some $c\\in(a,b)$ has $f'(c)=0$.",
+      "explanation": "Rolle's Theorem has three conditions: $f$ is continuous on $[a,b]$, $f$ is differentiable on $(a,b)$, and $f(a)=f(b)$.<br>Its result: there is some $c$ between $a$ and $b$ with $f'(c)=0$, which means the tangent there is horizontal.<br>All three conditions are given in the question, so this is Rolle's Theorem.<br>The Mean Value Theorem is tempting, but it needs only the first two conditions. The extra condition $f(a)=f(b)$ belongs to Rolle's Theorem.",
       "trick": "$f(a)=f(b)$ plus continuity/differentiability is exactly Rolle's setup."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "By the chain rule, $\\dfrac{dy}{dx}=\\dfrac{1}{\\log x}\\cdot\\dfrac{1}{x}=\\dfrac{1}{x\\log x}$.",
+      "explanation": "Chain rule for a log: $\\dfrac{d}{dx}\\log u=\\dfrac1u\\cdot\\dfrac{du}{dx}$, where $u$ is the function inside.<br>Here $u=\\log x$, so $\\dfrac{du}{dx}=\\dfrac1x$.<br>$\\dfrac{dy}{dx}=\\dfrac{1}{\\log x}\\cdot\\dfrac1x=\\dfrac{1}{x\\log x}$.",
       "trick": "Chain rule twice: outer log, then inner log, multiply the two factors."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For $y=a^x$, $\\dfrac{dy}{dx}=a^x\\ln a$; here $a=3$, giving $3^x\\ln3$.",
+      "explanation": "Formula for a constant base and variable power: $\\dfrac{d}{dx}a^x=a^x\\ln a$, where $a$ is a positive constant.<br>Reason: $a^x=e^{x\\ln a}$, and differentiating brings down the factor $\\ln a$.<br>Here $a=3$, so $\\dfrac{dy}{dx}=3^x\\ln3$.<br>The option $x\\cdot3^{x-1}$ is wrong because the power rule works only when the power is a constant.",
       "trick": "$\\dfrac{d}{dx}a^x=a^x\\ln a$. Don't forget the $\\ln a$ factor."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\lim_{x\\to2}\\dfrac{x^2-4}{x-2}=\\lim_{x\\to2}(x+2)=4$, so for continuity $k=4$.",
+      "explanation": "For continuity at $x=2$, the limit must equal the value: $\\lim_{x\\to2}f(x)=f(2)=k$.<br>Putting $x=2$ directly gives $\\dfrac00$, so factorise first.<br>$x^2-4=(x-2)(x+2)$<br>$\\dfrac{x^2-4}{x-2}=\\dfrac{(x-2)(x+2)}{x-2}=x+2$ for $x\\ne2$.<br>$\\lim_{x\\to2}(x+2)=2+2=4$<br>So $k=4$.",
       "trick": "Factor and cancel to find the removable-discontinuity limit value."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "By the chain rule, $\\dfrac{dy}{dx}=\\cos(\\log x)\\cdot\\dfrac1x=\\dfrac{\\cos(\\log x)}{x}$.",
+      "explanation": "Chain rule: $\\dfrac{d}{dx}\\sin u=\\cos u\\cdot\\dfrac{du}{dx}$, where $u$ is the function inside.<br>Here $u=\\log x$, so $\\dfrac{du}{dx}=\\dfrac1x$.<br>$\\dfrac{dy}{dx}=\\cos(\\log x)\\cdot\\dfrac1x=\\dfrac{\\cos(\\log x)}{x}$.",
       "trick": "Chain rule: $\\cos(\\log x)$ times the derivative of $\\log x$ (which is $1/x$)."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}=\\lim_{x\\to0}\\dfrac{2\\sin^2(x/2)}{x^2}=\\lim_{x\\to0}\\dfrac12\\left(\\dfrac{\\sin(x/2)}{x/2}\\right)^2=\\dfrac12$, so $k=\\dfrac12$.",
+      "explanation": "For continuity at $x=0$: $k=\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}$.<br>Facts needed: $1-\\cos x=2\\sin^2\\dfrac x2$ and $\\lim_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1$.<br>$\\dfrac{1-\\cos x}{x^2}=\\dfrac{2\\sin^2(x/2)}{x^2}$<br>Write $x^2=4\\left(\\dfrac x2\\right)^2$ to match the angle: $\\dfrac{2\\sin^2(x/2)}{4(x/2)^2}=\\dfrac12\\left(\\dfrac{\\sin(x/2)}{x/2}\\right)^2$.<br>As $x\\to0$, the bracket goes to $1$, so the limit is $\\dfrac12\\times1^2=\\dfrac12$.<br>So $k=\\dfrac12$.",
       "trick": "Use $1-\\cos x=2\\sin^2(x/2)$ to reduce to the standard limit $\\sin\\theta/\\theta\\to1$."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\cos x=0$ at $x=\\pi/2$, where $\\cos x$ changes sign, giving $|\\cos x|$ a sharp corner there; left and right derivatives are $\\mp\\sin x=\\mp1$, unequal. At $x=0,\\pi,2\\pi$, $\\cos x=\\pm1$ and $|\\cos x|$ is smooth.",
+      "explanation": "$|u|$ can have a sharp corner only where $u=0$ and changes sign. So look for the point where $\\cos x=0$.<br>$\\cos0=1$, $\\cos\\pi=-1$, $\\cos2\\pi=1$. None is zero, so $|\\cos x|$ is smooth at these points.<br>$\\cos\\dfrac{\\pi}{2}=0$, so check this point.<br>Left of $\\dfrac{\\pi}{2}$, $\\cos x$ is positive: $f(x)=\\cos x$, and the derivative $-\\sin x$ becomes $-1$.<br>Right of $\\dfrac{\\pi}{2}$, $\\cos x$ is negative: $f(x)=-\\cos x$, and the derivative $\\sin x$ becomes $+1$.<br>The two derivatives are not equal, so $f$ is not differentiable at $x=\\dfrac{\\pi}{2}$.",
       "trick": "$|\\cos x|$ has corners exactly where $\\cos x=0$."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Let $u=\\log x$. Then $\\dfrac{d(\\sin x)}{du}=\\dfrac{d(\\sin x)/dx}{du/dx}=\\dfrac{\\cos x}{1/x}=x\\cos x$.",
+      "explanation": "To differentiate one function $u$ with respect to another function $v$: $\\dfrac{du}{dv}=\\dfrac{du/dx}{dv/dx}$.<br>Take $u=\\sin x$, so $\\dfrac{du}{dx}=\\cos x$.<br>Take $v=\\log x$, so $\\dfrac{dv}{dx}=\\dfrac1x$.<br>$\\dfrac{du}{dv}=\\cos x\\div\\dfrac1x=x\\cos x$.",
       "trick": "Derivative of $f$ w.r.t. $g$ equals $f'(x)/g'(x)$."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{dx}{d\\theta}=-3a\\cos^2\\theta\\sin\\theta$, $\\dfrac{dy}{d\\theta}=3a\\sin^2\\theta\\cos\\theta$. Dividing gives $\\dfrac{dy}{dx}=-\\dfrac{\\sin\\theta}{\\cos\\theta}=-\\tan\\theta$.",
+      "explanation": "Parametric rule: $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$. Use the chain rule for the cubes.<br>$\\dfrac{dx}{d\\theta}=a\\cdot3\\cos^2\\theta\\cdot(-\\sin\\theta)=-3a\\cos^2\\theta\\sin\\theta$<br>$\\dfrac{dy}{d\\theta}=a\\cdot3\\sin^2\\theta\\cdot\\cos\\theta=3a\\sin^2\\theta\\cos\\theta$<br>$\\dfrac{dy}{dx}=\\dfrac{3a\\sin^2\\theta\\cos\\theta}{-3a\\cos^2\\theta\\sin\\theta}$<br>Cancel $3a\\sin\\theta\\cos\\theta$: $\\dfrac{dy}{dx}=-\\dfrac{\\sin\\theta}{\\cos\\theta}=-\\tan\\theta$.",
       "trick": "Astroid-type parametric curve: $dy/dx=-\\tan\\theta$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Differentiating $f(x+y)=f(x)f(y)$ with respect to $y$ and setting $y=0$ gives $f'(x)=f(x)f'(0)$. So $f'(3)=f(3)\\cdot f'(0)=2\\times4=8$.",
+      "explanation": "Definition of derivative: $f'(3)=\\lim_{h\\to0}\\dfrac{f(3+h)-f(3)}{h}$.<br>The given rule $f(x+y)=f(x)f(y)$ gives $f(3+h)=f(3)f(h)$.<br>Find $f(0)$: put $x=y=0$ to get $f(0)=f(0)^2$. Since $f(0)\\ne0$, $f(0)=1$.<br>$f'(3)=\\lim_{h\\to0}\\dfrac{f(3)f(h)-f(3)}{h}=f(3)\\lim_{h\\to0}\\dfrac{f(h)-1}{h}$<br>Since $1=f(0)$, the last limit is $\\lim_{h\\to0}\\dfrac{f(h)-f(0)}{h}=f'(0)$.<br>$f'(3)=f(3)\\cdot f'(0)=2\\times4=8$.",
       "trick": "For $f(x+y)=f(x)f(y)$, always $f'(x)=f(x)f'(0)$."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\cot x=\\cos x/\\sin x$ is undefined wherever $\\sin x=0$, i.e. at $x=n\\pi$, $n\\in\\mathbb Z$.",
+      "explanation": "$\\cot x=\\dfrac{\\cos x}{\\sin x}$. A fraction is not defined where its denominator is $0$, so it is discontinuous there.<br>The denominator is $0$ when $\\sin x=0$.<br>$\\sin x=0$ at $x=0,\\pm\\pi,\\pm2\\pi,\\dots$, which is $x=n\\pi$ with $n$ any integer ($n\\in\\mathbb Z$).<br>So $\\cot x$ is discontinuous on the set $\\{x=n\\pi:n\\in\\mathbb Z\\}$.<br>The set $x=(2n+1)\\dfrac{\\pi}{2}$ is where $\\cos x=0$. That is for $\\tan x$, not $\\cot x$.",
       "trick": "$\\cot x$ blows up where $\\sin x=0$: integer multiples of $\\pi$."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$f(f(x))=\\dfrac{1}{\\frac{1}{x-1}-1}=\\dfrac{x-1}{2-x}$. This fails at $x=1$ (where $f(x)$ itself is undefined) and at $x=2$ (where the simplified denominator vanishes).",
+      "explanation": "$f(f(x))$ means put $f(x)$ in place of $x$ in $f$. It fails where the inside $f(x)$ is not defined, or where the outer denominator is $0$.<br>Inside: $f(x)=\\dfrac{1}{x-1}$ is not defined at $x=1$.<br>Outside: $f(f(x))=\\dfrac{1}{f(x)-1}$ is not defined when $f(x)=1$.<br>$\\dfrac{1}{x-1}=1$ gives $x-1=1$, so $x=2$.<br>So $f(f(x))$ is discontinuous at $x=1$ and $x=2$.<br>The option $x=2$ only is tempting because the simplified form $\\dfrac{x-1}{2-x}$ hides the problem at $x=1$.",
       "trick": "For $f(f(x))$, check both the original singularity and the new one after simplifying."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$y'=3\\cos x-4\\sin x$. Then $y^2+y'^2=(3\\sin x+4\\cos x)^2+(3\\cos x-4\\sin x)^2=9+16=25$, since the cross terms cancel and $\\sin^2x+\\cos^2x=1$.",
+      "explanation": "Use $\\dfrac{d}{dx}\\sin x=\\cos x$, $\\dfrac{d}{dx}\\cos x=-\\sin x$ and $\\sin^2x+\\cos^2x=1$.<br>$\\dfrac{dy}{dx}=3\\cos x-4\\sin x$<br>$y^2=9\\sin^2x+24\\sin x\\cos x+16\\cos^2x$<br>$\\left(\\dfrac{dy}{dx}\\right)^2=9\\cos^2x-24\\sin x\\cos x+16\\sin^2x$<br>Add them. The terms $+24\\sin x\\cos x$ and $-24\\sin x\\cos x$ cancel.<br>Sum $=9(\\sin^2x+\\cos^2x)+16(\\cos^2x+\\sin^2x)=9+16=25$.",
       "trick": "For $y=a\\sin x+b\\cos x$, $y^2+y'^2=a^2+b^2$, a constant."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Take $\\ln$: $\\ln y=x\\ln(\\sin x)$. Differentiating, $y'/y=\\ln(\\sin x)+x\\cdot\\dfrac{\\cos x}{\\sin x}=\\ln(\\sin x)+x\\cot x$, so $y'=(\\sin x)^x[\\ln(\\sin x)+x\\cot x]$.",
+      "explanation": "Both the base $\\sin x$ and the power $x$ are variables, so use logarithmic differentiation: take $\\ln$ on both sides first.<br>$\\ln y=x\\ln(\\sin x)$, using $\\ln a^b=b\\ln a$.<br>Left side by the chain rule: $\\dfrac1y\\dfrac{dy}{dx}$.<br>Right side by the product rule: $1\\cdot\\ln(\\sin x)+x\\cdot\\dfrac{\\cos x}{\\sin x}=\\ln(\\sin x)+x\\cot x$.<br>Multiply both sides by $y=(\\sin x)^x$:<br>$\\dfrac{dy}{dx}=(\\sin x)^x\\left(\\ln(\\sin x)+x\\cot x\\right)$.",
       "trick": "Variable base and exponent: take log first, then use the product rule."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "At $x=0$: $e^y=e\\Rightarrow y=1$. Differentiating implicitly: $e^yy'+y+xy'=0\\Rightarrow y'(e^y+x)=-y$. At $x=0,y=1$: $y'\\cdot e=-1\\Rightarrow y'=-1/e$.",
+      "explanation": "Use implicit differentiation: differentiate each term with respect to $x$, treating $y$ as a function of $x$.<br>First find $y$ at $x=0$: $e^y+0=e$, so $y=1$.<br>Derivative of $e^y$ is $e^y\\dfrac{dy}{dx}$ (chain rule).<br>Derivative of $xy$ is $y+x\\dfrac{dy}{dx}$ (product rule). Derivative of the constant $e$ is $0$.<br>So $e^y\\dfrac{dy}{dx}+y+x\\dfrac{dy}{dx}=0$.<br>Put $x=0$, $y=1$: $e\\dfrac{dy}{dx}+1+0=0$.<br>$\\dfrac{dy}{dx}=-\\dfrac1e$.",
       "trick": "Find the point first (here $y=1$ when $x=0$), then differentiate implicitly."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "For $|x|\\le1/2$, $\\sin^{-1}(3x-4x^3)=3\\sin^{-1}x$ (triple-angle identity), so $\\dfrac{dy}{dx}=\\dfrac{3}{\\sqrt{1-x^2}}$.",
+      "explanation": "Substitute $x=\\sin\\theta$, so $\\theta=\\sin^{-1}x$.<br>Triple angle identity: $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta=3x-4x^3$.<br>So $y=\\sin^{-1}(\\sin3\\theta)$. For $|x|\\le\\dfrac12$, $3\\theta$ lies between $-\\dfrac{\\pi}{2}$ and $\\dfrac{\\pi}{2}$, so $y=3\\theta=3\\sin^{-1}x$.<br>Use $\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}$.<br>$\\dfrac{dy}{dx}=\\dfrac{3}{\\sqrt{1-x^2}}$.",
       "trick": "Spot the disguised triple-angle: $\\sin^{-1}(3x-4x^3)=3\\sin^{-1}x$ for $|x|\\le\\tfrac12$."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$f(1^-)=1=f(1^+)$, so $f$ is continuous. Left derivative $2x\\to2$ and right derivative $2\\to2$ agree, so $f$ is differentiable at $x=1$ with $f'(1)=2$.",
+      "explanation": "At the joining point $x=1$, check two things: the two pieces meet (continuity) and their slopes match (differentiability).<br>Left piece $x^2$ at $x=1$: $1^2=1$, and this is also $f(1)$.<br>Right piece $2x-1$ at $x=1$: $2-1=1$.<br>The values are equal, so $f$ is continuous.<br>Left derivative: $\\dfrac{d}{dx}x^2=2x$, which is $2$ at $x=1$.<br>Right derivative: $\\dfrac{d}{dx}(2x-1)=2$.<br>The slopes are equal, so $f$ is differentiable with $f'(1)=2$.",
       "trick": "Check that left and right derivatives are numerically equal, not just continuity."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f'(c)=\\dfrac{f(e)-f(1)}{e-1}=\\dfrac{1-0}{e-1}=\\dfrac{1}{e-1}$. Since $f'(x)=1/x$, $1/c=1/(e-1)\\Rightarrow c=e-1$.",
+      "explanation": "Mean Value Theorem: for some $c$ in $(a,b)$, $f'(c)=\\dfrac{f(b)-f(a)}{b-a}$.<br>Here $a=1$, $b=e$, $f(1)=\\ln1=0$ and $f(e)=\\ln e=1$.<br>$f'(c)=\\dfrac{1-0}{e-1}=\\dfrac{1}{e-1}$<br>$f(x)=\\ln x$ gives $f'(x)=\\dfrac1x$, so $f'(c)=\\dfrac1c$.<br>$\\dfrac1c=\\dfrac{1}{e-1}$, so $c=e-1$.<br>Check: $e-1\\approx1.72$ lies between $1$ and $e\\approx2.72$.",
       "trick": "MVT slope for $\\ln x$ over $[1,e]$ is $1/(e-1)$; solve $f'(c)=$ that."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Let $u=x^2$. Then $\\dfrac{d(e^x)}{du}=\\dfrac{d(e^x)/dx}{du/dx}=\\dfrac{e^x}{2x}$.",
+      "explanation": "To differentiate one function $u$ with respect to another function $v$: $\\dfrac{du}{dv}=\\dfrac{du/dx}{dv/dx}$.<br>Take $u=e^x$, so $\\dfrac{du}{dx}=e^x$.<br>Take $v=x^2$, so $\\dfrac{dv}{dx}=2x$.<br>$\\dfrac{du}{dv}=\\dfrac{e^x}{2x}$.",
       "trick": "Derivative of $f$ w.r.t. $g$: divide $f'(x)$ by $g'(x)$."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Differentiating: $2x+2yy'=0\\Rightarrow y'=-x/y$. At $(0,1)$, $y'=0$. Differentiating again, $y''=-\\dfrac{y-xy'}{y^2}$; at $(0,1)$, $y''=-\\dfrac{1-0}{1}=-1$.",
+      "explanation": "Use implicit differentiation twice, treating $y$ as a function of $x$. Write $y'$ for $\\dfrac{dy}{dx}$ and $y''$ for $\\dfrac{d^2y}{dx^2}$.<br>First time: $2x+2yy'=0$, so $x+yy'=0$.<br>At $(0,1)$: $0+1\\cdot y'=0$, so $y'=0$.<br>Differentiate $x+yy'=0$ again, with the product rule on $yy'$: $1+(y')^2+yy''=0$.<br>Put $y=1$, $y'=0$: $1+0+y''=0$.<br>So $y''=-1$.",
       "trick": "Differentiate implicitly twice; substitute the point only at the end."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "By the product rule, $y'=e^{x^2}\\cdot2x\\ln x+e^{x^2}\\cdot\\dfrac1x$. At $x=1$, $\\ln1=0$, so $y'=e^1(0+1)=e$.",
+      "explanation": "Product rule: $\\dfrac{d}{dx}(uv)=u'v+uv'$.<br>$u=e^{x^2}$, so $u'=e^{x^2}\\cdot2x$ (chain rule).<br>$v=\\ln x$, so $v'=\\dfrac1x$.<br>$\\dfrac{dy}{dx}=2x\\,e^{x^2}\\ln x+\\dfrac{e^{x^2}}{x}$<br>At $x=1$, $\\ln1=0$ and $e^{1}=e$.<br>$\\dfrac{dy}{dx}=2e\\cdot0+\\dfrac e1=e$.",
       "trick": "At $x=1$, $\\ln x=0$ kills the first term. Only $1/x$ survives."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Standard derivative formula: $\\dfrac{d}{dx}\\cos^{-1}x=\\dfrac{-1}{\\sqrt{1-x^2}}$, opposite in sign to $\\sin^{-1}x$'s derivative.",
+      "explanation": "This is a standard formula, and it can be derived like this.<br>Let $y=\\cos^{-1}x$, so $x=\\cos y$.<br>Differentiate with respect to $y$: $\\dfrac{dx}{dy}=-\\sin y$.<br>Use $\\sin y=\\sqrt{1-\\cos^2y}=\\sqrt{1-x^2}$ (positive, since $y$ lies between $0$ and $\\pi$).<br>Take the reciprocal: $\\dfrac{dy}{dx}=\\dfrac{-1}{\\sqrt{1-x^2}}$.<br>The same answer without the minus sign is the derivative of $\\sin^{-1}x$.",
       "trick": "$\\sin^{-1}x$ and $\\cos^{-1}x$ have equal-magnitude, opposite-sign derivatives."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$g'(x)=x^3+x^2+x+1$. At $x=0$, $g'(0)=1$.",
+      "explanation": "Power rule: $\\dfrac{d}{dx}x^n=nx^{n-1}$. The derivative of a constant is $0$.<br>$\\dfrac{x^4}{4}$ gives $x^3$, $\\dfrac{x^3}{3}$ gives $x^2$, $\\dfrac{x^2}{2}$ gives $x$, $x$ gives $1$ and $9$ gives $0$.<br>$g'(x)=x^3+x^2+x+1$<br>Put $x=0$: $g'(0)=0+0+0+1=1$.<br>The option $9$ is $g(0)$, not $g'(0)$.",
       "trick": "Differentiate term by term. Only the linear term 'x' survives at $x=0$."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Differentiating $f(-x)=f(x)$ using the chain rule gives $-f'(-x)=f'(x)$, i.e. $f'(-x)=-f'(x)$, the definition of an odd function.",
+      "explanation": "Even function: $f(-x)=f(x)$. Odd function: $g(-x)=-g(x)$.<br>Differentiate both sides of $f(-x)=f(x)$ with respect to $x$.<br>Left side by the chain rule: $f'(-x)\\cdot(-1)=-f'(-x)$, since the derivative of $-x$ is $-1$.<br>So $-f'(-x)=f'(x)$, which gives $f'(-x)=-f'(x)$.<br>This is the definition of an odd function, so $f'$ is odd.<br>Example: $x^2$ is even and its derivative $2x$ is odd.",
       "trick": "Differentiate the even-function identity $f(-x)=f(x)$ to see the sign flip."
     },
     {
@@ -852,7 +852,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$e^{3\\log x}=e^{\\log x^3}=x^3$. So $\\dfrac{dy}{dx}=3x^2$.",
+      "explanation": "Log rules needed: $n\\log x=\\log x^n$ and $e^{\\log u}=u$ (here $\\log$ is the natural log, base $e$).<br>$3\\log x=\\log x^3$<br>$y=e^{\\log x^3}=x^3$<br>Power rule: $\\dfrac{d}{dx}x^n=nx^{n-1}$.<br>$\\dfrac{dy}{dx}=3x^2$.",
       "trick": "Simplify first: $e^{n\\log x}=x^n$ for $x>0$."
     },
     {
@@ -866,7 +866,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\displaystyle\\lim_{x\\to0}\\dfrac{e^{4x}-1}{\\sin2x}=\\dfrac{4}{2}=2$. So $k+1=2$ and $k=1$.",
+      "explanation": "For continuity at $x=0$, the limit must equal $f(0)=k+1$.<br>Standard limits: $\\lim_{t\\to0}\\dfrac{e^t-1}{t}=1$ and $\\lim_{t\\to0}\\dfrac{\\sin t}{t}=1$.<br>Divide the top and bottom by $x$: $\\dfrac{(e^{4x}-1)/x}{(\\sin2x)/x}$.<br>Top: $\\dfrac{e^{4x}-1}{x}=4\\cdot\\dfrac{e^{4x}-1}{4x}\\to4$.<br>Bottom: $\\dfrac{\\sin2x}{x}=2\\cdot\\dfrac{\\sin2x}{2x}\\to2$.<br>Limit $=\\dfrac42=2$.<br>So $k+1=2$, which gives $k=1$.",
       "trick": "Near $x=0$, $e^{ax}-1\\approx ax$ and $\\sin bx\\approx bx$, so the ratio tends to $\\dfrac ab$."
     },
     {
@@ -880,7 +880,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At $x=1$: $a+b=4$. At $x=4$: $4a+b=13$. Subtract to get $3a=9$, so $a=3$ and $b=1$.",
+      "explanation": "A continuous function has no jump, so neighbouring pieces must give the same value where they meet (at $x=1$ and $x=4$).<br>At $x=1$: left piece is $4$, middle piece is $a(1)+b$. So $a+b=4$.<br>At $x=4$: middle piece is $a(4)+b$, right piece is $13$. So $4a+b=13$.<br>Subtract the first equation from the second: $3a=9$, so $a=3$.<br>Then $b=4-a=4-3=1$.<br>So $a=3,\\ b=1$.",
       "trick": "Continuity at each joining point gives one equation. Two joining points give two equations."
     },
     {
@@ -894,7 +894,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$|x|$, $|x-1|$ and $|x-2|$ have corners at $x=0$, $x=1$ and $x=2$. At each of these points only one term has a corner and the other two are differentiable. So $f$ is not differentiable at $3$ points.",
+      "explanation": "$|x-a|$ has a sharp corner at $x=a$: its slope is $-1$ on the left and $+1$ on the right. So it is not differentiable at $x=a$.<br>$|x|$ has a corner at $x=0$, $|x-1|$ at $x=1$ and $|x-2|$ at $x=2$.<br>Slope of $f$ in each part (add the three slopes):<br>$x\\lt0$: $-1-1-1=-3$<br>$0\\lt x\\lt1$: $1-1-1=-1$<br>$1\\lt x\\lt2$: $1+1-1=1$<br>$x\\gt2$: $1+1+1=3$<br>The slope changes suddenly at $x=0,1,2$, so $f$ is not differentiable at $3$ points.",
       "trick": "A sum of terms $|x-a|$ with different values of $a$ has one corner at each $a$."
     },
     {
@@ -908,7 +908,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\log(1+3x)}{x}=3$ and $\\displaystyle\\lim_{x\\to0}\\dfrac{\\log(1-2x)}{x}=-2$. So the limit is $3-(-2)=5$.",
+      "explanation": "For continuity, $f(0)$ must equal $\\lim_{x\\to0}f(x)$.<br>Standard limit: $\\lim_{t\\to0}\\dfrac{\\log(1+t)}{t}=1$.<br>First term: $\\dfrac{\\log(1+3x)}{x}=3\\cdot\\dfrac{\\log(1+3x)}{3x}\\to3$.<br>Second term: $\\dfrac{\\log(1-2x)}{x}=-2\\cdot\\dfrac{\\log(1-2x)}{-2x}\\to-2$.<br>Limit $=3-(-2)=3+2=5$.<br>So $f(0)=5$.",
       "trick": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\log(1+ax)}{x}=a$. Keep the sign of $a$."
     },
     {
@@ -922,7 +922,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Equal derivatives at $x=1$: $2(1)+3=b$, so $b=5$. Continuity at $x=1$: $1+3+a=b+2=7$, so $a=3$.",
+      "explanation": "If $f$ is differentiable at $x=1$, the slopes of the two pieces match there. $f$ is also continuous there, so the values match too.<br>Slopes: $\\dfrac{d}{dx}(x^2+3x+a)=2x+3$ and $\\dfrac{d}{dx}(bx+2)=b$.<br>At $x=1$: $2(1)+3=b$, so $b=5$.<br>Values at $x=1$: $1+3+a=b+2$.<br>$4+a=5+2=7$, so $a=3$.<br>So $a=3,\\ b=5$.",
       "trick": "Differentiable at a joining point means two conditions: equal values and equal slopes."
     },
     {
@@ -936,7 +936,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{dy}{dx}=f'(x^3)\\cdot3x^2$. At $x=2$ this is $f'(8)\\times12=2\\times12=24$.",
+      "explanation": "Chain rule: $\\dfrac{d}{dx}f(u)=f'(u)\\cdot\\dfrac{du}{dx}$, where $u$ is the function inside.<br>Here $u=x^3$, so $\\dfrac{du}{dx}=3x^2$.<br>$\\dfrac{dy}{dx}=f'(x^3)\\cdot3x^2$<br>At $x=2$: $x^3=8$ and $3x^2=3\\times4=12$.<br>$\\dfrac{dy}{dx}=f'(8)\\times12=2\\times12=24$.",
       "trick": "Chain rule: the derivative of $f(g(x))$ is $f'(g(x))\\,g'(x)$. Do not forget $g'(x)$."
     },
     {
@@ -950,7 +950,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The inner root repeats, so $y^2=\\cos x+y$. Differentiate: $2y\\dfrac{dy}{dx}=-\\sin x+\\dfrac{dy}{dx}$. So $\\dfrac{dy}{dx}=\\dfrac{-\\sin x}{2y-1}$.",
+      "explanation": "The pattern goes on forever, so the part after the first $\\cos x$ under the root is the same as $y$ itself.<br>So $y=\\sqrt{\\cos x+y}$.<br>Square both sides: $y^2=\\cos x+y$.<br>Differentiate with respect to $x$ (chain rule on $y^2$): $2y\\dfrac{dy}{dx}=-\\sin x+\\dfrac{dy}{dx}$.<br>Collect the $\\dfrac{dy}{dx}$ terms: $(2y-1)\\dfrac{dy}{dx}=-\\sin x$.<br>$\\dfrac{dy}{dx}=\\dfrac{-\\sin x}{2y-1}$.",
       "trick": "If $y=\\sqrt{g(x)+\\sqrt{g(x)+\\cdots\\infty}}$, then $\\dfrac{dy}{dx}=\\dfrac{g'(x)}{2y-1}$."
     },
     {
@@ -964,7 +964,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{\\sec x\\tan x+\\sec^2x}{\\sec x+\\tan x}=\\dfrac{\\sec x(\\tan x+\\sec x)}{\\sec x+\\tan x}=\\sec x$.",
+      "explanation": "Chain rule for a log: $\\dfrac{d}{dx}\\log u=\\dfrac1u\\cdot\\dfrac{du}{dx}$, with $u=\\sec x+\\tan x$.<br>Use $\\dfrac{d}{dx}\\sec x=\\sec x\\tan x$ and $\\dfrac{d}{dx}\\tan x=\\sec^2x$.<br>$\\dfrac{du}{dx}=\\sec x\\tan x+\\sec^2x=\\sec x(\\tan x+\\sec x)$<br>$\\dfrac{dy}{dx}=\\dfrac{\\sec x(\\tan x+\\sec x)}{\\sec x+\\tan x}$<br>The bracket cancels, so $\\dfrac{dy}{dx}=\\sec x$.",
       "trick": "The derivative of $\\log g(x)$ is $\\dfrac{g'(x)}{g(x)}$. Then look for a common factor to cancel."
     },
     {
@@ -978,7 +978,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Take log: $y\\log x=x-y$, so $y=\\dfrac{x}{1+\\log x}$. Then $\\dfrac{dy}{dx}=\\dfrac{(1+\\log x)-1}{(1+\\log x)^2}=\\dfrac{\\log x}{(1+\\log x)^2}$. At $x=e$, $\\log x=1$, so the value is $\\dfrac14$.",
+      "explanation": "There are variables in the powers, so take log on both sides, using $\\log a^b=b\\log a$ and $\\log e=1$.<br>$y\\log x=x-y$<br>Collect $y$: $y(1+\\log x)=x$, so $y=\\dfrac{x}{1+\\log x}$.<br>Quotient rule: $\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}$, with $u=x$ and $v=1+\\log x$, so $u'=1$ and $v'=\\dfrac1x$.<br>$\\dfrac{dy}{dx}=\\dfrac{(1+\\log x)-x\\cdot\\frac1x}{(1+\\log x)^2}=\\dfrac{\\log x}{(1+\\log x)^2}$<br>At $x=e$, $\\log e=1$: $\\dfrac{dy}{dx}=\\dfrac{1}{(1+1)^2}=\\dfrac14$.",
       "trick": "When the variable is in the power, take log on both sides first. Then make $y$ the subject if you can."
     },
     {
@@ -992,7 +992,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Divide the top and bottom by $\\cos x$: $\\dfrac{1-\\tan x}{1+\\tan x}=\\tan\\left(\\dfrac{\\pi}{4}-x\\right)$. So $y=\\dfrac{\\pi}{4}-x$ and $\\dfrac{dy}{dx}=-1$.",
+      "explanation": "Try to turn the inside into a single $\\tan$, so that $\\tan^{-1}$ cancels it.<br>Divide the top and bottom by $\\cos x$: $\\dfrac{\\cos x-\\sin x}{\\cos x+\\sin x}=\\dfrac{1-\\tan x}{1+\\tan x}$.<br>Identity: $\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$. With $A=\\dfrac{\\pi}{4}$ ($\\tan A=1$) and $B=x$, this is $\\tan\\left(\\dfrac{\\pi}{4}-x\\right)$.<br>So $y=\\tan^{-1}\\left(\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right)=\\dfrac{\\pi}{4}-x$. This holds because $\\dfrac{\\pi}{4}-x$ lies between $-\\dfrac{\\pi}{4}$ and $\\dfrac{\\pi}{4}$.<br>$\\dfrac{\\pi}{4}$ is a constant, so $\\dfrac{dy}{dx}=0-1=-1$.",
       "trick": "$\\dfrac{1-\\tan x}{1+\\tan x}=\\tan\\left(\\dfrac{\\pi}{4}-x\\right)$ and $\\dfrac{1+\\tan x}{1-\\tan x}=\\tan\\left(\\dfrac{\\pi}{4}+x\\right)$."
     },
     {
@@ -1006,7 +1006,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For $|x|<1$, $\\sin^{-1}\\left(\\dfrac{2x}{1+x^2}\\right)=2\\tan^{-1}x$. If $v=\\tan^{-1}x$, the function is $2v$, so its derivative with respect to $v$ is $2$.",
+      "explanation": "Let $u=\\sin^{-1}\\left(\\dfrac{2x}{1+x^2}\\right)$ and $v=\\tan^{-1}x$. We need $\\dfrac{du}{dv}$.<br>Put $x=\\tan\\theta$, so $\\theta=\\tan^{-1}x=v$.<br>Identity: $\\sin2\\theta=\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}=\\dfrac{2x}{1+x^2}$.<br>So $u=\\sin^{-1}(\\sin2\\theta)=2\\theta$, because for $|x|\\lt1$, $2\\theta$ lies between $-\\dfrac{\\pi}{2}$ and $\\dfrac{\\pi}{2}$.<br>This means $u=2v$, so $\\dfrac{du}{dv}=2$.<br>The option $\\dfrac{2}{1+x^2}$ is the derivative with respect to $x$, not with respect to $\\tan^{-1}x$.",
       "trick": "To differentiate $u$ with respect to $v$, first try to write $u$ in terms of $v$. Otherwise use $\\dfrac{du/dx}{dv/dx}$."
     },
     {
@@ -1020,7 +1020,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The derivative is $f'(f(x))f'(x)+3(f(x))^2f'(x)$. At $x=1$: $f'(1)\\cdot f'(1)+3(1)^2(2)=4+6=10$.",
+      "explanation": "Chain rule: differentiate the outer function, then multiply by the derivative of the inside.<br>$\\dfrac{d}{dx}f(f(x))=f'(f(x))\\cdot f'(x)$<br>$\\dfrac{d}{dx}(f(x))^3=3(f(x))^2\\cdot f'(x)$<br>At $x=1$, $f(1)=1$ and $f'(1)=2$.<br>First term: $f'(f(1))\\cdot f'(1)=f'(1)\\cdot f'(1)=2\\times2=4$.<br>Second term: $3(1)^2\\times2=6$.<br>Total $=4+6=10$.",
       "trick": "The derivative of $f(f(x))$ is $f'(f(x))\\cdot f'(x)$, and the derivative of $(f(x))^n$ is $n(f(x))^{n-1}f'(x)$."
     },
     {
@@ -1034,7 +1034,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{2\\sin^{-1}x}{\\sqrt{1-x^2}}$, so $\\sqrt{1-x^2}\\,\\dfrac{dy}{dx}=2\\sin^{-1}x$. Differentiate again: $\\sqrt{1-x^2}\\,\\dfrac{d^2y}{dx^2}-\\dfrac{x}{\\sqrt{1-x^2}}\\dfrac{dy}{dx}=\\dfrac{2}{\\sqrt{1-x^2}}$. Multiply by $\\sqrt{1-x^2}$ to get $2$.",
+      "explanation": "Use the chain rule and $\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}$. Write $y'$ and $y''$ for the first and second derivatives.<br>$y'=2\\sin^{-1}x\\cdot\\dfrac{1}{\\sqrt{1-x^2}}$<br>Multiply by the root to remove the fraction: $\\sqrt{1-x^2}\\;y'=2\\sin^{-1}x$.<br>Differentiate again, with the product rule on the left. The derivative of $\\sqrt{1-x^2}$ is $\\dfrac{-x}{\\sqrt{1-x^2}}$.<br>$\\sqrt{1-x^2}\\;y''-\\dfrac{x}{\\sqrt{1-x^2}}\\,y'=\\dfrac{2}{\\sqrt{1-x^2}}$<br>Multiply every term by $\\sqrt{1-x^2}$: $(1-x^2)y''-xy'=2$.<br>So the value is $2$.",
       "trick": "Clear the square root from the denominator before you differentiate the second time."
     },
     {
@@ -1048,7 +1048,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Write $f(x)=(x-2)\\,g(x)$ with $g(x)=x(x-1)(x-3)(x-4)$. Then $f'(x)=g(x)+(x-2)g'(x)$, so $f'(2)=g(2)=2\\cdot1\\cdot(-1)\\cdot(-2)=4$.",
+      "explanation": "Expanding is long. We need $f'(2)$, so separate the factor $(x-2)$, which is $0$ at $x=2$.<br>$f(x)=(x-2)\\,g(x)$, where $g(x)=x(x-1)(x-3)(x-4)$.<br>Product rule, $(uv)'=u'v+uv'$: $f'(x)=1\\cdot g(x)+(x-2)g'(x)$.<br>At $x=2$ the second term is $0$, so $f'(2)=g(2)$.<br>$g(2)=2(2-1)(2-3)(2-4)=2\\cdot1\\cdot(-1)\\cdot(-2)=4$<br>So $f'(2)=4$.",
       "trick": "If $f(x)=(x-a)g(x)$, then $f'(a)=g(a)$. Drop the zero factor and put $x=a$ in the rest."
     },
     {
@@ -1062,7 +1062,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{2a}{2at}=\\dfrac1t$. Then $\\dfrac{d^2y}{dx^2}=\\dfrac{d}{dt}\\left(\\dfrac1t\\right)\\div\\dfrac{dx}{dt}=-\\dfrac{1}{t^2}\\cdot\\dfrac{1}{2at}=-\\dfrac{1}{2at^3}$.",
+      "explanation": "Parametric rule: $\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$.<br>$\\dfrac{dx}{dt}=2at$ and $\\dfrac{dy}{dt}=2a$, so $\\dfrac{dy}{dx}=\\dfrac{2a}{2at}=\\dfrac1t$.<br>For the second derivative we must differentiate $\\dfrac1t$ with respect to $x$, not $t$. By the chain rule: $\\dfrac{d^2y}{dx^2}=\\dfrac{d}{dt}\\left(\\dfrac1t\\right)\\cdot\\dfrac{dt}{dx}$.<br>$\\dfrac{d}{dt}\\left(\\dfrac1t\\right)=-\\dfrac{1}{t^2}$ and $\\dfrac{dt}{dx}=\\dfrac{1}{2at}$.<br>$\\dfrac{d^2y}{dx^2}=-\\dfrac{1}{t^2}\\cdot\\dfrac{1}{2at}=-\\dfrac{1}{2at^3}$.<br>The option $-\\dfrac{1}{t^2}$ is wrong because it leaves out $\\dfrac{dt}{dx}$.",
       "trick": "For parametric curves, $\\dfrac{d^2y}{dx^2}=\\dfrac{d}{dt}\\left(\\dfrac{dy}{dx}\\right)\\div\\dfrac{dx}{dt}$. Do not forget to divide by $\\dfrac{dx}{dt}$ again."
     },
     {
@@ -1076,7 +1076,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Divide both sides by $x^5$ and put $v=\\dfrac yx$: $(1+v)^5=40v^3$. So $v$ is a constant, which means $y=vx$. Hence $\\dfrac{dy}{dx}=v=\\dfrac yx$.",
+      "explanation": "There are powers and products, so take log on both sides: $5\\log(x+y)=\\log40+2\\log x+3\\log y$.<br>Differentiate with respect to $x$, writing $y'$ for $\\dfrac{dy}{dx}$: $\\dfrac{5(1+y')}{x+y}=\\dfrac2x+\\dfrac{3y'}{y}$.<br>Collect the $y'$ terms: $y'\\left(\\dfrac{5}{x+y}-\\dfrac3y\\right)=\\dfrac2x-\\dfrac{5}{x+y}$.<br>Simplify each side: $y'\\cdot\\dfrac{2y-3x}{y(x+y)}=\\dfrac{2y-3x}{x(x+y)}$.<br>Cancel the common factors: $\\dfrac{y'}{y}=\\dfrac1x$, so $\\dfrac{dy}{dx}=\\dfrac yx$. (Here $2y\\ne3x$, because $2y=3x$ does not satisfy the given equation.)<br>Quick way: the powers match ($5=2+3$), and for $(x+y)^{m+n}=k\\,x^my^n$ the answer is always $\\dfrac yx$.",
       "trick": "If $x^my^n=k(x+y)^{m+n}$ with $k$ constant, then $\\dfrac{dy}{dx}=\\dfrac yx$ for all $m$ and $n$."
     },
     {
@@ -1090,7 +1090,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$x=\\dfrac{\\sin y}{\\sin(a+y)}$. So $\\dfrac{dx}{dy}=\\dfrac{\\sin(a+y)\\cos y-\\sin y\\cos(a+y)}{\\sin^2(a+y)}=\\dfrac{\\sin a}{\\sin^2(a+y)}$. Take the reciprocal to get $\\dfrac{dy}{dx}=\\dfrac{\\sin^2(a+y)}{\\sin a}$.",
+      "explanation": "It is easier to write $x$ in terms of $y$, find $\\dfrac{dx}{dy}$, and then use $\\dfrac{dy}{dx}=\\dfrac{1}{dx/dy}$.<br>$x=\\dfrac{\\sin y}{\\sin(a+y)}$<br>Quotient rule, $\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}$: $\\dfrac{dx}{dy}=\\dfrac{\\cos y\\sin(a+y)-\\sin y\\cos(a+y)}{\\sin^2(a+y)}$.<br>Identity: $\\sin A\\cos B-\\cos A\\sin B=\\sin(A-B)$. With $A=a+y$ and $B=y$, the top is $\\sin(a+y-y)=\\sin a$.<br>$\\dfrac{dx}{dy}=\\dfrac{\\sin a}{\\sin^2(a+y)}$<br>Take the reciprocal: $\\dfrac{dy}{dx}=\\dfrac{\\sin^2(a+y)}{\\sin a}$.",
       "trick": "If $x$ is easy to separate, find $\\dfrac{dx}{dy}$ first and then take its reciprocal."
     },
     {
@@ -1104,7 +1104,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{dx}{dt}=1-\\dfrac1{t^2}=\\dfrac34$ and $\\dfrac{dy}{dt}=1+\\dfrac1{t^2}=\\dfrac54$ at $t=2$. So $\\dfrac{dy}{dx}=\\dfrac54\\div\\dfrac34=\\dfrac53$.",
+      "explanation": "Parametric rule: $\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$. Also $\\dfrac{d}{dt}\\left(\\dfrac1t\\right)=-\\dfrac{1}{t^2}$.<br>$\\dfrac{dx}{dt}=1-\\dfrac{1}{t^2}$. At $t=2$: $1-\\dfrac14=\\dfrac34$.<br>$\\dfrac{dy}{dt}=1+\\dfrac{1}{t^2}$. At $t=2$: $1+\\dfrac14=\\dfrac54$.<br>$\\dfrac{dy}{dx}=\\dfrac54\\div\\dfrac34=\\dfrac54\\times\\dfrac43=\\dfrac53$.",
       "trick": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$. The derivative of $\\dfrac1t$ is $-\\dfrac1{t^2}$."
     },
     {
@@ -1118,7 +1118,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Near $x=\\dfrac{\\pi}{3}$, $\\sin x>\\cos x$, so $f(x)=\\sin x-\\cos x$. Then $f'(x)=\\cos x+\\sin x$, and $f'\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac12+\\dfrac{\\sqrt3}{2}=\\dfrac{1+\\sqrt3}{2}$.",
+      "explanation": "Remove the modulus first: $|u|=u$ if $u\\ge0$ and $|u|=-u$ if $u\\lt0$.<br>At $x=\\dfrac{\\pi}{3}$: $\\cos x=\\dfrac12$ and $\\sin x=\\dfrac{\\sqrt3}{2}$, so $\\cos x-\\sin x$ is negative.<br>So near $\\dfrac{\\pi}{3}$, $f(x)=-(\\cos x-\\sin x)=\\sin x-\\cos x$.<br>Differentiate: $f'(x)=\\cos x+\\sin x$.<br>$f'\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac12+\\dfrac{\\sqrt3}{2}=\\dfrac{1+\\sqrt3}{2}$.",
       "trick": "Find the sign of the inside at the given point first. Then remove the modulus and differentiate."
     }
   ]

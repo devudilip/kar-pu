@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$qvB = \\dfrac{mv^2}{r} \\Rightarrow r = \\dfrac{mv}{qB}$.",
+      "explanation": "Magnetic force on a charge moving at right angles to the field: $F=qvB$, where $q$ is the charge, $v$ the speed and $B$ the field.<br>Centripetal force needed to move in a circle: $F=\\dfrac{mv^2}{r}$, where $m$ is the mass and $r$ the radius.<br>The magnetic force provides the centripetal force, so $qvB=\\dfrac{mv^2}{r}$.<br>Cancel one $v$ from both sides: $qB=\\dfrac{mv}{r}$.<br>Rearrange: $r=\\dfrac{mv}{qB}$.",
       "trick": "$qvB=mv^2/r$ gives $r=mv/qB$. Memorise this one formula cold."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T = 2\\pi m/(qB)$ has no $v$ or $r$ dependence, which is why a fixed-frequency oscillator can accelerate the particle throughout.",
+      "explanation": "The period $T$ is the time for one full circle: $T=\\dfrac{\\text{distance}}{\\text{speed}}=\\dfrac{2\\pi r}{v}$.<br>The radius of the path in a magnetic field is $r=\\dfrac{mv}{qB}$, where $m$ is the mass, $q$ the charge and $B$ the field.<br>Put this in: $T=\\dfrac{2\\pi}{v}\\times\\dfrac{mv}{qB}=\\dfrac{2\\pi m}{qB}$.<br>The speed $v$ cancels, so $T$ is independent of speed.<br>Reason in words: a faster particle moves in a bigger circle, so it takes the same time for each turn.",
       "trick": "Cyclotron period $T=2\\pi m/qB$ has no $v$: always independent of speed."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$F/l = \\mu_0I_1I_2/(2\\pi d) = (4\\pi\\times10^{-7}\\times3\\times5)/(2\\pi\\times0.02) = (2\\times10^{-7}\\times15)/0.02 = 1.5\\times10^{-4}$ N/m; currents in the same direction attract.",
+      "explanation": "Force per unit length between two long parallel wires: $\\dfrac{F}{l}=\\dfrac{\\mu_0I_1I_2}{2\\pi d}$, where $I_1$, $I_2$ are the currents and $d$ is the distance between the wires.<br>Since $\\mu_0=4\\pi\\times10^{-7}$ T m/A, $\\dfrac{\\mu_0}{2\\pi}=2\\times10^{-7}$ T m/A.<br>Convert the distance: $d=2$ cm $=0.02$ m.<br>$\\dfrac{F}{l}=\\dfrac{2\\times10^{-7}\\times3\\times5}{0.02}=\\dfrac{30\\times10^{-7}}{0.02}=1.5\\times10^{-4}$ N/m.<br>Parallel currents in the same direction attract, so the force is $1.5\\times10^{-4}$ N/m, attractive.",
       "trick": "$F/l=\\mu_0I_1I_2/2\\pi d$; same direction currents ALWAYS attract."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$F = BIl = 0.2\\times4\\times0.5 = 0.4$ N.",
+      "explanation": "Force on a current-carrying wire in a magnetic field: $F=BIl\\sin\\theta$.<br>Here $B$ is the field, $I$ the current, $l$ the length and $\\theta$ the angle between the wire and the field.<br>The wire is perpendicular to the field, so $\\theta=90^\\circ$ and $\\sin90^\\circ=1$.<br>$F=0.2\\text{ T}\\times4\\text{ A}\\times0.5\\text{ m}\\times1=0.4$ N.",
       "trick": "$F=BIl$: perpendicular case, no $\\sin\\theta$ factor needed."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$B = \\mu_0NI/(2R) = (4\\pi\\times10^{-7}\\times20\\times5)/(2\\times0.1) = (1.2566\\times10^{-4})/0.2 = 6.28\\times10^{-4}$ T.",
+      "explanation": "Field at the centre of a circular coil: $B=\\dfrac{\\mu_0NI}{2R}$.<br>Here $\\mu_0=4\\pi\\times10^{-7}$ T m/A, $N$ is the number of turns, $I$ the current and $R$ the radius.<br>Convert the radius: $R=10$ cm $=0.1$ m.<br>$B=\\dfrac{4\\pi\\times10^{-7}\\times20\\times5}{2\\times0.1}=\\dfrac{4\\pi\\times10^{-5}}{0.2}$.<br>$B=2\\pi\\times10^{-4}$ T.<br>With $\\pi=3.14$, $B=6.28\\times10^{-4}$ T.",
       "trick": "$B=\\mu_0NI/2R$ at coil centre. Multiply by turns, don't forget."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$B = \\mu_0nI = 4\\pi\\times10^{-7}\\times2000\\times5 = 4\\pi\\times10^{-3}$ T.",
+      "explanation": "Field inside a long solenoid: $B=\\mu_0nI$.<br>Here $\\mu_0=4\\pi\\times10^{-7}$ T m/A, $n$ is the number of turns per metre and $I$ is the current.<br>$B=4\\pi\\times10^{-7}\\times2000\\times5$.<br>$2000\\times5=10^4$, so $B=4\\pi\\times10^{-7}\\times10^4=4\\pi\\times10^{-3}$ T.",
       "trick": "Solenoid: $B=\\mu_0nI$, with $n$ = turns PER METRE, not total turns."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Undeflected when $qE=qvB \\Rightarrow v=E/B = 4\\times10^4/0.2 = 2\\times10^5$ m/s.",
+      "explanation": "In a velocity selector, the electric force $qE$ and the magnetic force $qvB$ act in opposite directions on the charge.<br>Here $q$ is the charge, $E$ the electric field, $B$ the magnetic field and $v$ the speed.<br>The particle goes straight only when the two forces are equal: $qE=qvB$.<br>Cancel $q$: $v=\\dfrac{E}{B}$.<br>$v=\\dfrac{4\\times10^4}{0.2}=2\\times10^5$ m/s.",
       "trick": "Velocity selector: undeflected speed is always $v=E/B$, simple ratio."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "When the loop's plane is parallel to $B$, its normal (and $\\vec m$) is perpendicular to $B$, so $\\theta=90^\\circ$: $\\tau = mB\\sin90^\\circ = mB$, the maximum value.",
+      "explanation": "Torque on a current loop: $\\tau=mB\\sin\\theta$.<br>Here $m$ is the magnetic moment, $B$ the field and $\\theta$ the angle between $\\vec m$ and $\\vec B$.<br>$\\vec m$ points along the normal, which is the line perpendicular to the plane of the loop.<br>The plane is parallel to $\\vec B$, so $\\vec m$ is perpendicular to $\\vec B$ and $\\theta=90^\\circ$.<br>$\\tau=mB\\sin90^\\circ=mB$, the largest possible torque.<br>Common mistake: using $\\theta=0^\\circ$ because the plane is parallel to the field. That gives zero, which is wrong.",
       "trick": "Plane parallel to $B$ means $\\vec m\\perp\\vec B$: torque is maximum, $\\tau=mB$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$S = \\dfrac{I_gG}{I-I_g} = \\dfrac{10^{-3}\\times100}{1-10^{-3}} \\approx \\dfrac{0.1}{1} = 0.1\\,\\Omega$.",
+      "explanation": "An ammeter is a galvanometer with a small resistance $S$ (the shunt) in parallel. The extra current goes through the shunt.<br>The voltage across both is the same: $I_gG=(I-I_g)S$.<br>Here $I_g$ is the full-scale galvanometer current, $G$ its resistance and $I$ the ammeter range.<br>So $S=\\dfrac{I_gG}{I-I_g}$.<br>Put $I_g=1$ mA $=0.001$ A, $G=100\\ \\Omega$, $I=1$ A.<br>$S=\\dfrac{0.001\\times100}{1-0.001}=\\dfrac{0.1}{0.999}\\approx0.1\\ \\Omega$.",
       "trick": "Shunt $S=I_gG/(I-I_g)$, always much smaller than $G$ for ammeter conversion."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$R = V/I_g - G = 10/(2\\times10^{-3}) - 50 = 5000-50 = 4950\\,\\Omega$.",
+      "explanation": "A voltmeter is a galvanometer with a large resistance $R$ in series.<br>At full scale, Ohm's law gives $V=I_g(R+G)$, so $R=\\dfrac{V}{I_g}-G$.<br>Here $V$ is the voltmeter range, $I_g$ the full-scale current and $G$ the galvanometer resistance.<br>Put $I_g=2$ mA $=2\\times10^{-3}$ A.<br>Total resistance needed: $\\dfrac{V}{I_g}=\\dfrac{10}{2\\times10^{-3}}=5000\\ \\Omega$.<br>The galvanometer already gives $50\\ \\Omega$, so $R=5000-50=4950\\ \\Omega$.",
       "trick": "Series resistance $R=V/I_g-G$, always much bigger than $G$ for voltmeter conversion."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Ampere's law: $\\oint\\vec{B}\\cdot d\\vec{l} = \\mu_0I_{enc}$, where $I_{enc}$ is only the current passing through the surface bounded by the loop.",
+      "explanation": "Ampere's circuital law: $\\oint\\vec B\\cdot d\\vec l=\\mu_0I_{enc}$.<br>The left side means: go once around a closed loop and add up (field along the path) $\\times$ (small length of path).<br>$\\mu_0$ is the permeability of free space. $I_{enc}$ is the total current passing through the area inside the loop.<br>So the answer is $\\mu_0$ times the total current enclosed.<br>The option with the total current in the circuit is wrong because a current passing outside the loop is not counted.<br>The option with $\\varepsilon_0$ and charge is a mix-up with Gauss's law.",
       "trick": "Ampere's law uses only ENCLOSED current, ignore currents outside the loop."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$F = qvB\\sin\\theta$; when velocity is parallel to $B$, $\\theta=0$, so $F=0$.",
+      "explanation": "Magnetic force on a moving charge: $F=qvB\\sin\\theta$.<br>Here $q$ is the charge, $v$ the speed, $B$ the field and $\\theta$ the angle between the velocity and the field.<br>The electron moves parallel to the field, so $\\theta=0^\\circ$ and $\\sin0^\\circ=0$.<br>$F=qvB\\times0=0$.<br>The value $qvB$ is the maximum force. It acts only when the electron moves perpendicular to the field.",
       "trick": "Velocity parallel to $B$ → $\\sin\\theta=0$ → force is always zero."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$B = \\mu_0NI/(2\\pi r) = (4\\pi\\times10^{-7}\\times1000\\times2)/(2\\pi\\times0.2) = (8\\pi\\times10^{-4})/(0.4\\pi) = 2\\times10^{-3}$ T.",
+      "explanation": "A toroid is a solenoid bent into a ring. The field inside its core is $B=\\dfrac{\\mu_0NI}{2\\pi r}$.<br>Here $N$ is the total number of turns, $I$ the current and $r$ the mean radius.<br>Since $\\mu_0=4\\pi\\times10^{-7}$ T m/A, $\\dfrac{\\mu_0}{2\\pi}=2\\times10^{-7}$ T m/A.<br>Convert the radius: $r=20$ cm $=0.2$ m.<br>$B=\\dfrac{2\\times10^{-7}\\times1000\\times2}{0.2}=\\dfrac{4\\times10^{-4}}{0.2}=2\\times10^{-3}$ T.",
       "trick": "Toroid: $B=\\mu_0NI/2\\pi r$, same form as straight wire but with total turns $N$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$B = \\mu_0NIR^2/[2(R^2+x^2)^{3/2}]$; for $x\\gg R$, this reduces to $B \\propto R^2/x^3$, i.e. $1/x^3$, similar to a magnetic dipole field.",
+      "explanation": "Field on the axis of a circular loop: $B=\\dfrac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}$.<br>Here $I$ is the current, $R$ the radius and $x$ the distance from the centre along the axis.<br>Far away, $x$ is much bigger than $R$, so $R^2$ can be ignored next to $x^2$: $R^2+x^2\\approx x^2$.<br>Then $(x^2)^{3/2}=x^3$.<br>So $B\\approx\\dfrac{\\mu_0IR^2}{2x^3}$.<br>$\\mu_0$, $I$ and $R$ are fixed, so $B$ falls off as $1/x^3$.",
       "trick": "Far axial field of a loop falls as $1/x^3$. Dipole-like, remember the cube."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "As the coil swings, eddy currents induced in the conducting (non-magnetic) frame oppose the motion, damping oscillations so the pointer comes to rest quickly without overshooting.",
+      "explanation": "Damping means reducing the swinging of the coil so that the pointer stops quickly.<br>The aluminium frame is a conductor. When it swings in the magnetic field, the magnetic flux through it changes.<br>This induces currents in the frame, called eddy currents.<br>By Lenz's law, these currents oppose the motion that produces them, so they act like a brake.<br>The pointer then settles quickly at its reading. This is electromagnetic (eddy current) damping.<br>Aluminium is not used to strengthen the field. The soft iron core does that job.",
       "trick": "Aluminium frame in galvanometer = eddy-current damping, for quick, non-oscillating settling."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The velocity component along $B$ is unaffected (uniform motion) while the perpendicular component causes circular motion; combined, the path is a helix.",
+      "explanation": "Split the velocity $v$ into two parts, using the angle $\\theta$ with the field $\\vec B$.<br>Part along the field: $v\\cos\\theta$. The magnetic force on this part is zero, so the particle keeps moving forward at a steady speed.<br>Part perpendicular to the field: $v\\sin\\theta$. The magnetic force on this part makes the particle go round in a circle.<br>Moving forward and going round at the same time gives a spiral path like a spring, called a helix.<br>A circle alone needs $\\theta=90^\\circ$, and a straight line needs $\\theta=0^\\circ$.",
       "trick": "Velocity at an angle (not 0/90) to $B$ → path is always a helix."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "The two fields are equal in magnitude ($B_0$) and mutually perpendicular, so the resultant is $\\sqrt{B_0^2+B_0^2} = B_0\\sqrt2$.",
+      "explanation": "The field at the centre of a circular coil points along its axis, which is perpendicular to the plane of the coil.<br>The two planes are perpendicular, so the two fields are also at $90^\\circ$ to each other.<br>Vectors at right angles add by $B=\\sqrt{B_1^2+B_2^2}$.<br>Each field is $B_0$, so $B=\\sqrt{B_0^2+B_0^2}=\\sqrt{2B_0^2}=B_0\\sqrt2$.<br>The answer $2B_0$ would be right only if both fields pointed in the same direction.",
       "trick": "Perpendicular equal fields combine as $B_0\\sqrt2$ (Pythagoras), same trick as force addition."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Potential energy $U=-mB\\cos\\theta$ is minimum (stable) when $\\theta=0$, i.e. $\\vec m$ parallel to $\\vec B$.",
+      "explanation": "Potential energy of a magnetic dipole in a field: $U=-mB\\cos\\theta$.<br>Here $m$ is the magnetic moment, $B$ the field and $\\theta$ the angle between $\\vec m$ and $\\vec B$.<br>Stable equilibrium means the torque is zero and the potential energy is the lowest.<br>Parallel, $\\theta=0^\\circ$: $U=-mB$, the lowest value, so it is stable.<br>Antiparallel, $\\theta=180^\\circ$: $U=+mB$, the highest value. The torque is zero here too, but a small push makes the loop turn over, so it is unstable.<br>So $\\vec m$ must be parallel to $\\vec B$.",
       "trick": "Stable equilibrium: $\\vec m\\parallel\\vec B$ (minimum $U=-mB\\cos\\theta$), same logic as dipoles."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Current sensitivity $= NAB/k$; it increases with more turns $N$, larger area $A$, stronger field $B$, and a smaller torsional constant $k$.",
+      "explanation": "Current sensitivity is the deflection for each unit of current.<br>In a galvanometer, the magnetic torque $NIAB$ is balanced by the spring torque $k\\phi$, where $\\phi$ is the deflection.<br>So $NIAB=k\\phi$, which gives $\\dfrac{\\phi}{I}=\\dfrac{NAB}{k}$.<br>Here $N$ is the number of turns, $A$ the coil area, $B$ the field and $k$ the torsional constant (stiffness) of the spring.<br>$N$, $A$ and $B$ are on top, so increasing them raises the sensitivity. $k$ is at the bottom, so it must be decreased.<br>Only the option with larger $B$ and $N$ and smaller $k$ fits. The other three options all lower the sensitivity.",
       "trick": "Sensitivity $=NAB/k$: more turns/area/field, weaker spring, all raise sensitivity."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The Lorentz force combines the electric and magnetic contributions: $\\vec F=q(\\vec E+\\vec v\\times\\vec B)$.",
+      "explanation": "Electric force on a charge $q$ in an electric field $\\vec E$: $\\vec F_E=q\\vec E$. It acts even when the charge is at rest.<br>Magnetic force on a charge moving with velocity $\\vec v$ in a field $\\vec B$: $\\vec F_B=q(\\vec v\\times\\vec B)$.<br>When both fields are present, the total force is the vector sum of the two.<br>$\\vec F=q\\vec E+q(\\vec v\\times\\vec B)=q(\\vec E+\\vec v\\times\\vec B)$.<br>This is called the Lorentz force. The options $q\\vec E$ and $q\\vec v\\times\\vec B$ each give only one part of it.",
       "trick": "Lorentz force is the SUM of electric and magnetic parts: $q(\\vec E+\\vec v\\times\\vec B)$."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The Biot-Savart law gives $dB\\propto\\dfrac{Idl\\sin\\theta}{r^2}$, forming the basis for calculating fields due to current distributions.",
+      "explanation": "The Biot-Savart law gives the small field $dB$ made by a small piece of a current-carrying wire: $dB=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl\\sin\\theta}{r^2}$.<br>Here $I$ is the current, $dl$ the length of the small piece, $r$ the distance to the point, and $\\theta$ the angle between the piece and the line joining it to the point.<br>$\\dfrac{\\mu_0}{4\\pi}$ is a constant, so $dB\\propto\\dfrac{I\\,dl\\sin\\theta}{r^2}$.<br>Remember two things: the distance is squared, as in Coulomb's law, and the angle comes as $\\sin\\theta$, not $\\cos\\theta$.",
       "trick": "Biot-Savart: $dB\\propto Idl\\sin\\theta/r^2$, same $\\sin\\theta$ pattern as force law."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$f=\\dfrac{qB}{2\\pi m}=\\dfrac{1.6\\times10^{-19}\\times0.5}{2\\pi\\times1.6\\times10^{-27}}\\approx8\\times10^6$ Hz.",
+      "explanation": "Cyclotron frequency is the number of circles made per second: $f=\\dfrac{qB}{2\\pi m}$.<br>Here $q$ is the charge, $B$ the field and $m$ the mass.<br>$f=\\dfrac{1.6\\times10^{-19}\\times0.5}{2\\pi\\times1.6\\times10^{-27}}$.<br>Cancel 1.6: $\\dfrac{10^{-19}}{10^{-27}}=10^8$, so $f=\\dfrac{0.5\\times10^8}{2\\pi}$.<br>$f=\\dfrac{0.5\\times10^8}{6.28}\\approx0.08\\times10^8=8\\times10^6$ Hz.",
       "trick": "Cyclotron frequency $f=qB/2\\pi m$: the 1.6s in $q$ and $m$ cancel, leaving $f=10^8\\times0.5/2\\pi\\approx8\\times10^6$ Hz."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$r=mv/(qB)$; with the same $v$, $B$, and charge magnitude, $r\\propto m$, so the much heavier proton follows a much larger radius.",
+      "explanation": "Radius of the circular path in a magnetic field: $r=\\dfrac{mv}{qB}$.<br>Here $m$ is the mass, $v$ the speed, $q$ the size of the charge and $B$ the field.<br>The proton and the electron have the same $v$, the same $B$ and the same size of charge.<br>So only the mass is different, and $r\\propto m$.<br>The proton is about 1836 times heavier than the electron, so its radius is about 1836 times larger.<br>The proton's path is much larger than that of the electron.",
       "trick": "$r\\propto m$ (same $v,B,q$): heavier particle always curves in a bigger circle."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The particle is accelerated once in each half of a revolution (twice per full revolution), gaining $qV$ each time, for a total of $2qV$ per revolution.",
+      "explanation": "When a charge $q$ moves through a voltage $V$, it gains kinetic energy $qV$.<br>In a cyclotron, the voltage acts only in the gap between the two dees (the D-shaped metal boxes).<br>In one full revolution, the particle crosses the gap twice: once going from the first dee to the second, and once coming back.<br>The voltage reverses in between, so the particle is speeded up both times.<br>Energy gained per revolution $=qV+qV=2qV$.",
       "trick": "Two accelerations per revolution (once per dee gap): total energy gain $=2qV$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Because of their small mass, electrons quickly reach speeds where relativistic mass increase becomes significant, changing their cyclotron frequency and desynchronising them from the fixed oscillator frequency.",
+      "explanation": "Frequency of circular motion in a cyclotron: $f=\\dfrac{qB}{2\\pi m}$, where $q$ is the charge, $B$ the field and $m$ the mass.<br>The oscillator voltage has a fixed frequency. It must match $f$, so that the particle is pushed forward at every crossing. This matching is called resonance.<br>An electron is very light, so it soon reaches a speed close to the speed of light.<br>At such speeds its mass increases (a relativistic effect), so $f$ becomes smaller.<br>The electron then reaches the gap late and falls out of resonance, so it stops gaining energy.<br>The negative charge is not the reason. It only reverses the direction of turning.",
       "trick": "Electrons fail in cyclotrons: light mass → quickly relativistic → falls out of sync with fixed frequency."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Voltage sensitivity $=\\theta/V=\\dfrac{NAB}{kR}$, obtained by dividing the current sensitivity $NAB/k$ by the coil resistance $R$ (since $V=IR$).",
+      "explanation": "Voltage sensitivity is the deflection $\\phi$ for each unit of voltage across the galvanometer: $\\dfrac{\\phi}{V}$.<br>In a galvanometer, magnetic torque equals spring torque: $NIAB=k\\phi$, so $\\phi=\\dfrac{NAB}{k}I$.<br>Here $N$ is the number of turns, $A$ the area, $B$ the field and $k$ the torsional constant of the spring.<br>By Ohm's law, $I=\\dfrac{V}{R}$, so $\\phi=\\dfrac{NAB}{kR}V$.<br>So $\\dfrac{\\phi}{V}=\\dfrac{NAB}{kR}$.<br>Deflection per unit current is a different quantity, called current sensitivity.",
       "trick": "Voltage sensitivity = current sensitivity$/R$: divide $NAB/k$ by coil resistance."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A radial field keeps the coil's plane always parallel to $B$ ($\\theta=90^\\circ$ throughout), so $\\tau=NIAB$ stays proportional to $I$ at every deflection, giving a linear (uniform) scale.",
+      "explanation": "Torque on the coil: $\\tau=NIAB\\sin\\theta$, where $N$ is the number of turns, $I$ the current, $A$ the area, $B$ the field and $\\theta$ the angle between the normal to the coil and the field.<br>A radial field points along the radii of the core, so the plane of the coil stays parallel to the field at every position.<br>So $\\theta=90^\\circ$ always and $\\tau=NIAB$.<br>The spring torque $k\\phi$ balances it: $k\\phi=NIAB$, where $\\phi$ is the deflection and $k$ the spring constant.<br>So $\\phi\\propto I$. Equal steps of current give equal steps on the scale, which is a linear scale.<br>In a field that is not radial, $\\sin\\theta$ would change as the coil turns and the scale would be uneven.",
       "trick": "Radial field keeps coil plane parallel to $B$ always → linear (uniform) scale."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Around a long straight current-carrying wire, the magnetic field lines form concentric circles centred on the wire, in planes perpendicular to it, with direction given by the right-hand thumb rule.",
+      "explanation": "Field of a long straight wire: $B=\\dfrac{\\mu_0I}{2\\pi r}$, where $I$ is the current and $r$ the distance from the wire.<br>$B$ depends only on $r$, so all points at the same distance have the same field. These points form a circle around the wire.<br>The direction comes from the right-hand thumb rule: point the thumb along the current, and the curled fingers show the field going round the wire.<br>So the field lines are concentric circles (circles with the same centre) in a plane perpendicular to the wire.<br>Lines going radially outward belong to the electric field of a charged wire, not to a magnetic field.",
       "trick": "Straight wire's field: concentric circles in a plane perpendicular to the wire, by right-hand rule."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$B=\\mu_0I/(2\\pi r)\\propto1/r$; increasing $r$ by a factor of 4 (5 cm to 20 cm) reduces $B$ to $B/4$.",
+      "explanation": "Field of a long straight wire: $B=\\dfrac{\\mu_0I}{2\\pi r}$, where $I$ is the current and $r$ the distance from the wire.<br>The current is the same, so $B\\propto\\dfrac1r$. A larger distance gives a smaller field.<br>So $\\dfrac{B_{new}}{B}=\\dfrac{r_{old}}{r_{new}}=\\dfrac{5\\text{ cm}}{20\\text{ cm}}=\\dfrac14$.<br>$B_{new}=\\dfrac{B}{4}$.",
       "trick": "$B\\propto1/r$ for a straight wire: distance $\\times4$ means field $\\to B/4$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In a uniform field, the forces on different current elements of a closed loop sum to zero net force, although a net torque can still act unless the loop's plane is perpendicular to the field.",
+      "explanation": "Force on a small piece of wire: $d\\vec F=I\\,d\\vec l\\times\\vec B$, where $I$ is the current, $d\\vec l$ the small length and $\\vec B$ the field.<br>In a uniform field, $I$ and $\\vec B$ are the same for every piece, so the total force is $\\vec F=I\\left(\\oint d\\vec l\\right)\\times\\vec B$.<br>In a closed loop, we come back to the starting point, so all the small lengths add up as vectors to zero.<br>So $\\vec F=0$ for a loop of any shape.<br>The forces on different sides can still act along different lines and turn the loop. So a net torque is possible.<br>$BIL$ is for a straight wire. The perimeter cannot be used in it for a closed loop.",
       "trick": "Uniform field on a closed loop: net force is always zero, torque may still exist."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$r=mv/(qB)$. $r_p=\\dfrac{m v}{qB}$, $r_\\alpha=\\dfrac{4m\\,v}{2qB}=\\dfrac{2mv}{qB}=2r_p$. So $r_p:r_\\alpha=1:2$.",
+      "explanation": "Radius of the circular path: $r=\\dfrac{mv}{qB}$, where $m$ is the mass, $v$ the speed, $q$ the charge and $B$ the field.<br>Proton (mass $m$, charge $q$): $r_p=\\dfrac{mv}{qB}$.<br>Alpha particle (mass $4m$, charge $2q$, same $v$ and $B$): $r_\\alpha=\\dfrac{4mv}{2qB}=2\\times\\dfrac{mv}{qB}=2r_p$.<br>So $r_p:r_\\alpha=r_p:2r_p=1:2$.",
       "trick": "$r\\propto m/q$: compute the mass/charge ratio for each particle, then compare directly."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$B=\\dfrac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}$; at $x=R$, $B=\\dfrac{\\mu_0IR^2}{2(2R^2)^{3/2}}=\\dfrac{\\mu_0I}{2\\times2^{3/2}R}=\\dfrac{B_0}{2^{3/2}}\\approx0.354B_0$, since $B_0=\\mu_0I/2R$.",
+      "explanation": "Field on the axis of a loop: $B=\\dfrac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}$, where $I$ is the current, $R$ the radius and $x$ the distance from the centre.<br>At the centre $x=0$, so $B_0=\\dfrac{\\mu_0I}{2R}$.<br>At $x=R$: $R^2+x^2=2R^2$, and $(2R^2)^{3/2}=2^{3/2}R^3$.<br>So $B=\\dfrac{\\mu_0IR^2}{2\\times2^{3/2}R^3}=\\dfrac{1}{2^{3/2}}\\times\\dfrac{\\mu_0I}{2R}=\\dfrac{B_0}{2^{3/2}}$.<br>$2^{3/2}=2\\sqrt2\\approx2.83$, so $B=\\dfrac{B_0}{2.83}\\approx0.354\\,B_0$.",
       "trick": "At $x=R$ on axis, field drops to $B_0/2^{3/2}\\approx0.354B_0$, a value worth remembering."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Magnetic flux is measured in weber (Wb); tesla (Wb/m$^2$) is the unit of magnetic field.",
+      "explanation": "Magnetic flux is the field multiplied by the area it passes through at right angles: $\\phi=BA$.<br>Here $B$ is the magnetic field in tesla and $A$ is the area in m$^2$.<br>The unit of flux is tesla $\\times$ m$^2$, which is named weber (Wb).<br>Tesla is a tempting wrong option. It is the unit of the field $B$, and $1$ T $=1$ Wb/m$^2$.<br>Henry is the unit of inductance.",
       "trick": "Magnetic flux unit is weber; tesla is flux PER AREA. Don't swap them."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The winding confines the field entirely within the toroid's core; an Amperian loop drawn outside encloses zero net current, so $B=0$ outside an ideal toroid.",
+      "explanation": "Use Ampere's law: $\\oint\\vec B\\cdot d\\vec l=\\mu_0I_{enc}$, where $I_{enc}$ is the net current passing through the chosen loop.<br>Draw a circle of radius $r$ outside the toroid, with the same centre.<br>Each turn of the winding passes through this circle twice: once going up and once coming down. The two currents cancel.<br>So $I_{enc}=0$, and $B\\times2\\pi r=0$.<br>This gives $B=0$ outside. The field of an ideal toroid stays only inside its core.",
       "trick": "Ideal toroid: all field is confined inside the core, zero outside, always."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Using $F/l=\\mu_0I_1I_2/(2\\pi d)$ with $I_1=I_2=1$ A and $d=1$ m gives $F/l=2\\times10^{-7}$ N/m, which defines the ampere.",
+      "explanation": "Force per unit length between two long parallel wires: $\\dfrac{F}{l}=\\dfrac{\\mu_0I_1I_2}{2\\pi d}$.<br>Here $I_1$, $I_2$ are the currents, $d$ is the distance between the wires and $\\mu_0=4\\pi\\times10^{-7}$ T m/A.<br>Put $I_1=I_2=1$ A and $d=1$ m.<br>$\\dfrac{F}{l}=\\dfrac{4\\pi\\times10^{-7}\\times1\\times1}{2\\pi\\times1}=2\\times10^{-7}$ N/m.<br>The option $4\\pi\\times10^{-7}$ is the number in $\\mu_0$. It still has to be divided by $2\\pi$.",
       "trick": "Ampere's definition: $2\\times10^{-7}$ N/m per amp-pair at 1 m, the defining number."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\vec\\tau=\\vec m\\times\\vec B$, so $\\tau=mB\\sin\\theta$, where $\\theta$ is the angle between $\\vec m$ and $\\vec B$.",
+      "explanation": "Torque on a current loop in a magnetic field: $\\vec\\tau=\\vec m\\times\\vec B$, where $\\vec m$ is the magnetic moment and $\\vec B$ the field.<br>The size of a cross product is (first) $\\times$ (second) $\\times$ sine of the angle between them.<br>So $\\tau=mB\\sin\\theta$.<br>Check: when $\\vec m$ is along $\\vec B$, $\\theta=0^\\circ$ and the torque is zero. When $\\theta=90^\\circ$, the torque is the largest, $mB$.<br>$\\cos\\theta$ appears in the potential energy $U=-mB\\cos\\theta$, not in the torque.",
       "trick": "Torque on a loop is always $mB\\sin\\theta$, never $\\cos\\theta$ or $\\tan\\theta$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Currents in opposite directions in parallel wires repel each other; currents in the same direction attract.",
+      "explanation": "Each wire lies in the magnetic field made by the other wire, so each wire feels a force.<br>Let wire 1 (left) carry current up the page and wire 2 (right) carry current down the page.<br>By the right-hand thumb rule, the field of wire 1 at wire 2 points into the page.<br>The force on wire 2 is along $\\vec l\\times\\vec B$, that is (down) $\\times$ (into the page), which points to the right, away from wire 1.<br>In the same way, wire 1 is pushed to the left. So the wires repel.<br>Rule to remember: currents in the same direction attract, currents in opposite directions repel. This is the reverse of the rule for charges.",
       "trick": "Opposite-direction currents in parallel wires ALWAYS repel."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$B=\\mu_0nI$ with $n=N/l$; doubling $N$ (at fixed $l$) doubles $n$ and hence $B$.",
+      "explanation": "Field inside a long solenoid: $B=\\mu_0nI$, where $n$ is the number of turns per unit length and $I$ is the current.<br>$n=\\dfrac{N}{l}$, so $B=\\dfrac{\\mu_0NI}{l}$, where $N$ is the total number of turns and $l$ the length.<br>Now $N$ becomes $2N$, while $l$ and $I$ stay the same.<br>$B'=\\dfrac{\\mu_0(2N)I}{l}=2\\times\\dfrac{\\mu_0NI}{l}=2B$.",
       "trick": "$B=\\mu_0nI$, $n=N/l$: doubling turns (fixed length) directly doubles $B$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Between the wires, the fields due to the two equal, same-direction currents point in opposite directions (by the right-hand rule); being equidistant, they are equal in magnitude at the midpoint and exactly cancel.",
+      "explanation": "Field of a long straight wire: $B=\\dfrac{\\mu_0I}{2\\pi r}$, where $I$ is the current and $r$ the distance from the wire.<br>The midpoint is 10 cm from each wire and the currents are equal, so the two fields have the same size.<br>Direction by the right-hand thumb rule: let both currents go up the page. At the midpoint, the left wire gives a field into the page and the right wire gives a field out of the page.<br>The two fields are equal and opposite, so $B_{net}=B-B=0$.<br>If the currents were in opposite directions, the fields would add and give twice the field of one wire.",
       "trick": "Same-direction wires: fields between them point opposite ways and cancel at the midpoint."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$m=NIA=50\\times2\\times0.02=2$ A m$^2$.",
+      "explanation": "Magnetic moment of a flat coil: $m=NIA$.<br>Here $N$ is the number of turns, $I$ the current and $A$ the area of one turn.<br>$m=50\\times2\\text{ A}\\times0.02\\text{ m}^2$.<br>$50\\times2=100$, and $100\\times0.02=2$.<br>So $m=2$ A m$^2$.",
       "trick": "Magnetic moment of a coil: $m=NIA$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Take a circular Ampere loop of radius $R/2$ inside the pipe. All the current is in the wall, so the loop encloses no current. By symmetry $B\\times2\\pi r=0$, so $B=0$.",
+      "explanation": "Ampere's law: $\\oint\\vec B\\cdot d\\vec l=\\mu_0I_{enc}$, where $I_{enc}$ is the current passing through the chosen loop.<br>Take a circle of radius $r=\\dfrac R2$ around the axis, inside the hollow part of the pipe.<br>The current is spread evenly, so $B$ has the same size all along this circle. The left side becomes $B\\times2\\pi r$.<br>All the current flows in the wall at radius $R$, which is outside this circle. So $I_{enc}=0$.<br>$B\\times2\\pi r=0$, so $B=0$.<br>The formula $\\dfrac{\\mu_0I}{2\\pi r}$ works only outside the pipe, where the circle encloses the full current.",
       "trick": "Inside a hollow pipe carrying current along its length, $B=0$. Outside, $B=\\mu_0I/2\\pi r$."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\vec F=I\\vec l\\times\\vec B$. Take east as $\\hat i$, north as $\\hat j$ and up as $\\hat k$. Then $\\hat i\\times\\hat j=\\hat k$, so the force is vertically upward.",
+      "explanation": "Force on a current-carrying wire: $\\vec F=I\\vec l\\times\\vec B$, where $I$ is the current, $\\vec l$ the length along the current and $\\vec B$ the field.<br>The force is perpendicular to both the wire and the field. The wire (east) and the field (north) are horizontal, so the force must be vertical.<br>To find up or down, take east as $\\hat i$, north as $\\hat j$ and up as $\\hat k$.<br>$\\hat i\\times\\hat j=\\hat k$, so the force is vertically upward.<br>Check with Fleming's left-hand rule: first finger north (field), middle finger east (current), and the thumb points up (force).",
       "trick": "Use $\\vec l\\times\\vec B$ with east $\\hat i$, north $\\hat j$, up $\\hat k$."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "By the Biot-Savart law, $dB\\propto\\dfrac{I\\,dl\\sin\\theta}{r^2}$. On the line of the element $\\theta=0^\\circ$ or $180^\\circ$, so $\\sin\\theta=0$ and $dB=0$.",
+      "explanation": "Biot-Savart law: $dB=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl\\sin\\theta}{r^2}$.<br>Here $I\\,dl$ is the current element, $r$ the distance to P, and $\\theta$ the angle between the element and the line joining it to P.<br>The field is zero when $\\sin\\theta=0$, that is when $\\theta=0^\\circ$ or $180^\\circ$.<br>This means P lies on the line along the length of the element, in front of it or behind it.<br>On the perpendicular line, $\\theta=90^\\circ$ and $\\sin\\theta=1$, so the field there is the largest, not zero.",
       "trick": "A straight current gives no field at points on its own line."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$r=\\dfrac{\\sqrt{2mK}}{qB}$, so for the same $K$ and $B$, $r\\propto\\dfrac{\\sqrt m}{q}$. Deuteron: $\\dfrac{\\sqrt2}{1}$. Alpha: $\\dfrac{\\sqrt4}{2}=1$. The ratio is $\\sqrt2:1$.",
+      "explanation": "Radius of the path: $r=\\dfrac{mv}{qB}$, where $m$ is the mass, $v$ the speed, $q$ the charge and $B$ the field.<br>Kinetic energy $K=\\dfrac12mv^2$ gives $mv=\\sqrt{2mK}$, so $r=\\dfrac{\\sqrt{2mK}}{qB}$.<br>$K$ and $B$ are the same for both, so $r\\propto\\dfrac{\\sqrt m}{q}$.<br>Deuteron (mass 2 units, charge 1 unit): $\\dfrac{\\sqrt2}{1}=\\sqrt2$.<br>Alpha particle (mass 4 units, charge 2 units): $\\dfrac{\\sqrt4}{2}=1$.<br>So the ratio of the radii is $\\sqrt2:1$.",
       "trick": "Same kinetic energy: $r\\propto\\sqrt m/q$."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Here $K=qV$, so $r=\\dfrac{\\sqrt{2mqV}}{qB}=\\dfrac1B\\sqrt{\\dfrac{2mV}{q}}$. For the same $V$ and $B$, $r\\propto\\sqrt{m/q}$. Proton: $\\sqrt{1/1}=1$. Alpha: $\\sqrt{4/2}=\\sqrt2$. The ratio is $1:\\sqrt2$.",
+      "explanation": "A charge $q$ accelerated from rest through a potential difference $V$ gains kinetic energy $K=qV$.<br>Radius of the path: $r=\\dfrac{mv}{qB}=\\dfrac{\\sqrt{2mK}}{qB}$, because $mv=\\sqrt{2mK}$. Here $m$ is the mass and $B$ the field.<br>Put $K=qV$: $r=\\dfrac{\\sqrt{2mqV}}{qB}=\\dfrac1B\\sqrt{\\dfrac{2mV}{q}}$.<br>$V$ and $B$ are the same for both, so $r\\propto\\sqrt{\\dfrac mq}$.<br>Proton (mass 1 unit, charge 1 unit): $\\sqrt{\\dfrac11}=1$.<br>Alpha particle (mass 4 units, charge 2 units): $\\sqrt{\\dfrac42}=\\sqrt2$.<br>So the ratio of the radii is $1:\\sqrt2$.",
       "trick": "Same accelerating voltage: $r\\propto\\sqrt{m/q}$."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The shunt carries 95% of the current. The voltage across both is the same: $0.05I\\times95=0.95I\\times S$. So $S=\\dfrac{0.05\\times95}{0.95}=5\\ \\Omega$.",
+      "explanation": "A shunt is a small resistance $S$ connected in parallel with the galvanometer, so both have the same voltage across them.<br>Let the main current be $I$. The galvanometer gets 5%, which is $0.05I$. The shunt gets the remaining 95%, which is $0.95I$.<br>By Ohm's law (voltage $=$ current $\\times$ resistance): $0.05I\\times95=0.95I\\times S$.<br>Cancel $I$: $S=\\dfrac{0.05\\times95}{0.95}=\\dfrac{4.75}{0.95}=5\\ \\Omega$.<br>The option $4.75\\ \\Omega$ comes from wrongly using the full current $I$ for the shunt.",
       "trick": "$S=\\dfrac{I_gG}{I-I_g}$. Use the shunt current below, not the total current."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The length of wire is fixed, so 4 turns means the radius becomes $R/4$. Then $B'=\\dfrac{\\mu_0(4)I}{2(R/4)}=16\\,\\dfrac{\\mu_0I}{2R}=16B$.",
+      "explanation": "Field at the centre of a circular coil: $B=\\dfrac{\\mu_0NI}{2R}$, where $N$ is the number of turns, $I$ the current and $R$ the radius.<br>With one turn: $B=\\dfrac{\\mu_0I}{2R}$, and the length of the wire is $2\\pi R$.<br>The same wire now makes 4 turns of radius $R'$: $4\\times2\\pi R'=2\\pi R$, so $R'=\\dfrac R4$.<br>New field: $B'=\\dfrac{\\mu_0\\times4\\times I}{2(R/4)}=4\\times4\\times\\dfrac{\\mu_0I}{2R}=16B$.<br>The field rises 4 times because of more turns, and 4 times again because of the smaller radius. The option $4B$ forgets the change in radius.",
       "trick": "Same wire, same current: field at the centre $\\propto n^2$."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$n=\\dfrac{500}{0.5}=1000$ turns per metre. Field at one end is $\\dfrac{\\mu_0nI}{2}=\\dfrac{4\\pi\\times10^{-7}\\times1000\\times4}{2}=8\\pi\\times10^{-4}$ T.",
+      "explanation": "Field at the middle of a long solenoid: $B=\\mu_0nI$, where $n$ is the number of turns per metre and $I$ the current.<br>At one end the field is half of this: $B_{end}=\\dfrac{\\mu_0nI}{2}$. The reason is that a point at the end has turns on one side only, while a point in the middle has turns on both sides.<br>Turns per metre: $n=\\dfrac{500}{0.5\\text{ m}}=1000$ per metre.<br>$\\mu_0nI=4\\pi\\times10^{-7}\\times1000\\times4=16\\pi\\times10^{-4}$ T.<br>$B_{end}=\\dfrac{16\\pi\\times10^{-4}}{2}=8\\pi\\times10^{-4}$ T.",
       "trick": "Field at the end of a long solenoid is half the field at its middle."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The point is inside the wire, so $B=\\dfrac{\\mu_0Ir}{2\\pi R^2}=\\dfrac{2\\times10^{-7}\\times10\\times2\\times10^{-3}}{(4\\times10^{-3})^2}=2.5\\times10^{-4}$ T.",
+      "explanation": "The point (2 mm) is inside the wire (radius $R=4$ mm), so only the current within radius $r=2$ mm counts in Ampere's law: $B\\times2\\pi r=\\mu_0I_{enc}$.<br>The current is spread evenly, so it is shared in the ratio of areas: $I_{enc}=I\\times\\dfrac{\\pi r^2}{\\pi R^2}=10\\times\\dfrac{2^2}{4^2}=2.5$ A.<br>So $B=\\dfrac{\\mu_0I_{enc}}{2\\pi r}$, with $\\dfrac{\\mu_0}{2\\pi}=2\\times10^{-7}$ T m/A.<br>$B=\\dfrac{2\\times10^{-7}\\times2.5}{2\\times10^{-3}}=2.5\\times10^{-4}$ T.<br>Using the full 10 A gives $1\\times10^{-3}$ T, which is wrong for a point inside the wire.",
       "trick": "Inside a solid wire $B\\propto r$. Outside it $B\\propto1/r$. It is greatest at the surface."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The straight parts point through the centre, so they give no field there. The semicircle gives $B=\\dfrac{\\mu_0I}{4R}=\\dfrac{4\\pi\\times10^{-7}\\times6}{4\\times\\pi\\times10^{-2}}=6\\times10^{-5}$ T.",
+      "explanation": "Straight parts: the centre lies on their own line. In the Biot-Savart law, $dB\\propto\\sin\\theta$, and here $\\theta=0^\\circ$ or $180^\\circ$. So they give no field at the centre.<br>A full circular loop gives $B=\\dfrac{\\mu_0I}{2R}$ at its centre, where $I$ is the current and $R$ the radius.<br>A semicircle is half a loop, so it gives half the field: $B=\\dfrac{\\mu_0I}{4R}$.<br>Convert the radius: $R=\\pi$ cm $=\\pi\\times10^{-2}$ m.<br>$B=\\dfrac{4\\pi\\times10^{-7}\\times6}{4\\times\\pi\\times10^{-2}}$. Cancel $4\\pi$: $B=6\\times10^{-5}$ T.",
       "trick": "An arc of angle $\\theta$ gives $\\dfrac{\\theta}{2\\pi}$ of the full loop field $\\dfrac{\\mu_0I}{2R}$."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Current sensitivity is $\\dfrac{NAB}{k}$, so it doubles when $N$ doubles. Voltage sensitivity is $\\dfrac{NAB}{kR}$. The resistance $R$ also doubles with the wire length, so voltage sensitivity does not change.",
+      "explanation": "Current sensitivity (deflection per unit current) $=\\dfrac{NAB}{k}$.<br>Voltage sensitivity (deflection per unit voltage) $=\\dfrac{NAB}{kR}$.<br>Here $N$ is the number of turns, $A$ the area of a turn, $B$ the field, $k$ the spring constant and $R$ the resistance of the coil.<br>When $N$ becomes $2N$, current sensitivity becomes $\\dfrac{2NAB}{k}$, so it doubles.<br>The wire is twice as long, and resistance is proportional to length, so $R$ becomes $2R$.<br>Voltage sensitivity becomes $\\dfrac{2NAB}{k(2R)}=\\dfrac{NAB}{kR}$, so it stays the same.",
       "trick": "More turns raise current sensitivity, but $R$ also rises, so voltage sensitivity stays the same."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Angular speed $\\omega=\\dfrac{qB}{m}=10^7\\times0.1=10^6$ rad s$^{-1}$. The angle is $60^\\circ=\\dfrac{\\pi}{3}$ rad. So $t=\\dfrac{\\theta}{\\omega}=\\dfrac{\\pi}{3}\\times10^{-6}$ s.",
+      "explanation": "Specific charge means charge divided by mass: $\\dfrac qm=10^7$ C kg$^{-1}$.<br>In a magnetic field $B$, the particle moves in a circle with angular speed $\\omega=\\dfrac vr=\\dfrac{qB}{m}$, because $r=\\dfrac{mv}{qB}$.<br>$\\omega=10^7\\times0.1=10^6$ rad/s.<br>Change the angle to radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac\\pi3$ rad.<br>Time $=\\dfrac{\\text{angle}}{\\text{angular speed}}$, so $t=\\dfrac{\\pi/3}{10^6}=\\dfrac\\pi3\\times10^{-6}$ s.",
       "trick": "Turning angle in a magnetic field: $\\theta=\\dfrac{qB}{m}t$. Speed does not matter."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Between the wires the two fields are opposite. Let the point be $x$ cm from the 2 A wire. Then $\\dfrac{2}{x}=\\dfrac{6}{40-x}$. So $80-2x=6x$ and $x=10$ cm.",
+      "explanation": "Field of a long straight wire: $B=\\dfrac{\\mu_0I}{2\\pi r}$, where $I$ is the current and $r$ the distance from the wire.<br>For currents in the same direction, the two fields between the wires point in opposite directions. They cancel where they are equal in size.<br>Let the point be $x$ cm from the 2 A wire. It is then $(40-x)$ cm from the 6 A wire.<br>Equal fields: $\\dfrac{\\mu_0\\times2}{2\\pi x}=\\dfrac{\\mu_0\\times6}{2\\pi(40-x)}$, so $\\dfrac2x=\\dfrac{6}{40-x}$.<br>Cross multiply: $2(40-x)=6x$, so $80=8x$ and $x=10$ cm.<br>Check: $\\dfrac{2}{10}=\\dfrac{6}{30}$. The option 30 cm is the distance from the 6 A wire.",
       "trick": "For currents in the same direction, the zero field point lies between the wires and closer to the smaller current."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{B_{axis}}{B_{centre}}=\\dfrac{R^3}{(R^2+x^2)^{3/2}}=\\dfrac1{27}$. Taking the cube root, $\\dfrac{R}{\\sqrt{R^2+x^2}}=\\dfrac13$. So $R^2+x^2=9R^2$ and $x=\\sqrt8\\,R=2\\sqrt2\\,R$.",
+      "explanation": "Field on the axis of a coil: $B_{axis}=\\dfrac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}$. Field at the centre: $B_{centre}=\\dfrac{\\mu_0I}{2R}$.<br>Here $I$ is the current, $R$ the radius and $x$ the distance from the centre.<br>Divide the two: $\\dfrac{B_{axis}}{B_{centre}}=\\dfrac{R^3}{(R^2+x^2)^{3/2}}=\\dfrac1{27}$.<br>Take the cube root of both sides: $\\dfrac{R}{\\sqrt{R^2+x^2}}=\\dfrac13$, so $\\sqrt{R^2+x^2}=3R$.<br>Square both sides: $R^2+x^2=9R^2$, so $x^2=8R^2$.<br>$x=\\sqrt8\\,R=2\\sqrt2\\,R$.",
       "trick": "If the axis field is $1/k^3$ of the centre field, then $x=R\\sqrt{k^2-1}$."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "In $\\tau=NIAB\\sin\\theta$, $\\theta$ is the angle between the normal to the coil and the field. Here $\\theta=90^\\circ-60^\\circ=30^\\circ$. So $\\tau=100\\times3\\times20\\times10^{-4}\\times0.5\\times\\sin30^\\circ=0.15$ N m.",
+      "explanation": "Torque on a coil: $\\tau=NIAB\\sin\\theta$.<br>Here $N$ is the number of turns, $I$ the current, $A$ the area of one turn, $B$ the field and $\\theta$ the angle between the normal to the coil and the field.<br>The question gives the angle with the plane of the coil. The normal is at $90^\\circ$ to the plane, so $\\theta=90^\\circ-60^\\circ=30^\\circ$.<br>Convert the area: $A=20$ cm$^2=20\\times10^{-4}$ m$^2$.<br>$NIAB=100\\times3\\times20\\times10^{-4}\\times0.5=0.3$ N m.<br>$\\tau=0.3\\times\\sin30^\\circ=0.3\\times0.5=0.15$ N m.<br>Using $\\sin60^\\circ$ by mistake gives 0.26 N m, which is a wrong option.",
       "trick": "If the angle is given with the plane of the coil, use $\\cos$. If it is given with the normal, use $\\sin$."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Near side (10 cm away): $F_1=\\dfrac{2\\times10^{-7}\\times10\\times5\\times0.1}{0.1}=1\\times10^{-5}$ N, attraction. Far side (20 cm away): $F_2=0.5\\times10^{-5}$ N, repulsion. Forces on the other two sides cancel. Net force $=5\\times10^{-6}$ N towards the wire.",
+      "explanation": "Force between two parallel currents: $F=\\dfrac{\\mu_0I_1I_2l}{2\\pi d}$, with $\\dfrac{\\mu_0}{2\\pi}=2\\times10^{-7}$ T m/A. Here $I_1$, $I_2$ are the currents, $l$ is the length of the side and $d$ its distance from the wire.<br>Near side, $d=0.1$ m: $F_1=\\dfrac{2\\times10^{-7}\\times10\\times5\\times0.1}{0.1}=1\\times10^{-5}$ N. The currents are in the same direction, so it is attracted.<br>Far side, $d=0.1+0.1=0.2$ m: $F_2=\\dfrac{2\\times10^{-7}\\times10\\times5\\times0.1}{0.2}=0.5\\times10^{-5}$ N. Its current is in the opposite direction, so it is repelled.<br>The forces on the other two sides are equal and opposite, so they cancel.<br>Net force $=1\\times10^{-5}-0.5\\times10^{-5}=5\\times10^{-6}$ N.<br>The attraction is larger, so the net force is towards the wire.",
       "trick": "The side nearer to the wire feels the larger force, so it decides attraction or repulsion."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$B_1=\\dfrac{2\\times10^{-7}\\times3}{0.02}=3\\times10^{-5}$ T and $B_2=\\dfrac{2\\times10^{-7}\\times4}{0.02}=4\\times10^{-5}$ T. Above the crossing, each field is horizontal and perpendicular to its own wire, so the two fields are at right angles. $B=\\sqrt{3^2+4^2}\\times10^{-5}=5\\times10^{-5}$ T.",
+      "explanation": "Field of a long straight wire: $B=\\dfrac{\\mu_0I}{2\\pi r}$, with $\\dfrac{\\mu_0}{2\\pi}=2\\times10^{-7}$ T m/A. Here $I$ is the current and $r$ the distance from the wire.<br>The point is $r=2$ cm $=0.02$ m from both wires.<br>$B_1=\\dfrac{2\\times10^{-7}\\times3}{0.02}=3\\times10^{-5}$ T and $B_2=\\dfrac{2\\times10^{-7}\\times4}{0.02}=4\\times10^{-5}$ T.<br>Above the crossing, each field is horizontal and perpendicular to its own wire. The wires are at right angles, so the two fields are also at right angles.<br>Add them by Pythagoras: $B=\\sqrt{B_1^2+B_2^2}=\\sqrt{3^2+4^2}\\times10^{-5}=5\\times10^{-5}$ T.<br>Adding directly to get $7\\times10^{-5}$ T is wrong, because the fields are not in the same direction.",
       "trick": "Fields at right angles add as $\\sqrt{B_1^2+B_2^2}$, not as a simple sum."
     }
   ]

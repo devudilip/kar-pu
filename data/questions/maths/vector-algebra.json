@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|\\vec a| = \\sqrt{2^2+(-3)^2+6^2} = \\sqrt{4+9+36} = \\sqrt{49} = 7$.",
+      "explanation": "Magnitude means the length of a vector. For $\\vec a=x\\hat i+y\\hat j+z\\hat k$, $|\\vec a|=\\sqrt{x^2+y^2+z^2}$.<br>Here $x=2$, $y=-3$, $z=6$.<br>$|\\vec a|=\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{4+9+36}=\\sqrt{49}$<br>$|\\vec a|=7$.<br>49 is a wrong choice because the square root is still to be taken.",
       "trick": "$|\\vec a|=\\sqrt{\\text{sum of squares of components}}$, always."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$|3\\hat i+4\\hat j| = \\sqrt{9+16} = 5$, so the unit vector is $\\dfrac{3\\hat i+4\\hat j}{5}$.",
+      "explanation": "A unit vector has length 1. To get the unit vector along $\\vec a$, divide $\\vec a$ by its own length: $\\hat a=\\dfrac{\\vec a}{|\\vec a|}$.<br>Length: $|3\\hat i+4\\hat j|=\\sqrt{3^2+4^2}=\\sqrt{9+16}=\\sqrt{25}=5$.<br>So the unit vector is $\\dfrac{3\\hat i+4\\hat j}{5}$.",
       "trick": "3-4-5 triangle: magnitude is 5 instantly, so unit vector is $\\vec a/5$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\hat a\\cdot\\hat b = |\\hat a||\\hat b|\\cos60^\\circ = 1\\times1\\times0.5 = 0.5$.",
+      "explanation": "Dot product formula: $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$, where $\\theta$ is the angle between the vectors.<br>Unit vectors have length 1, so $|\\hat a|=|\\hat b|=1$.<br>$\\hat a\\cdot\\hat b=1\\times1\\times\\cos60^\\circ$<br>$\\cos60^\\circ=0.5$, so $\\hat a\\cdot\\hat b=0.5$.",
       "trick": "For unit vectors, $\\hat a\\cdot\\hat b=\\cos\\theta$ directly. No magnitudes needed."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\vec a\\cdot\\vec b = (1)(1)+(1)(-1)+(1)(1) = 1-1+1 = 1$.",
+      "explanation": "Dot product in components: multiply the $\\hat i$ parts, the $\\hat j$ parts and the $\\hat k$ parts, then add. $\\vec a\\cdot\\vec b=a_1b_1+a_2b_2+a_3b_3$.<br>Here $\\vec a$ has components $(1,1,1)$ and $\\vec b$ has $(1,-1,1)$.<br>$\\vec a\\cdot\\vec b=(1)(1)+(1)(-1)+(1)(1)$<br>$=1-1+1=1$.",
       "trick": "Dot product: multiply matching components, then sum them."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\vec a\\cdot\\vec b = 1$, $|\\vec a|=|\\vec b|=\\sqrt2$, so $\\cos\\theta = \\dfrac{1}{2}$, giving $\\theta = 60^\\circ$.",
+      "explanation": "Angle formula: $\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}$, where $\\theta$ is the angle between the vectors.<br>Components: $\\vec a=(1,1,0)$ and $\\vec b=(0,1,1)$.<br>Dot product: $\\vec a\\cdot\\vec b=(1)(0)+(1)(1)+(0)(1)=1$.<br>Lengths: $|\\vec a|=\\sqrt{1+1}=\\sqrt2$ and $|\\vec b|=\\sqrt{1+1}=\\sqrt2$.<br>$\\cos\\theta=\\dfrac{1}{\\sqrt2\\times\\sqrt2}=\\dfrac12$.<br>Since $\\cos60^\\circ=\\dfrac12$, $\\theta=60^\\circ$.",
       "trick": "$\\cos\\theta=(\\vec a\\cdot\\vec b)/(|\\vec a||\\vec b|)$. Compute all three quickly."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\hat i\\times\\hat j = \\hat k$, so $(\\hat i\\times\\hat j)\\cdot\\hat k = \\hat k\\cdot\\hat k = 1$.",
+      "explanation": "$\\hat i,\\hat j,\\hat k$ are perpendicular unit vectors. Their cross products go in the cycle $\\hat i,\\hat j,\\hat k,\\hat i$: the product of two in order gives the next one.<br>So $\\hat i\\times\\hat j=\\hat k$.<br>Then $(\\hat i\\times\\hat j)\\cdot\\hat k=\\hat k\\cdot\\hat k$.<br>A unit vector dotted with itself gives $1\\times1\\times\\cos0^\\circ=1$.<br>So the value is $1$. It cannot be $\\hat k$, because a dot product is a number.",
       "trick": "$\\hat i\\times\\hat j=\\hat k$ identity, then $\\hat k\\cdot\\hat k=1$. Memorise the cyclic triad."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\vec a\\times\\vec b = \\hat i(1\\cdot3-(-1)\\cdot2) - \\hat j(2\\cdot3-(-1)\\cdot1) + \\hat k(2\\cdot2-1\\cdot1) = 5\\hat i-7\\hat j+3\\hat k$.",
+      "explanation": "The cross product is found from a determinant, with the components of $\\vec a$ in row 2 and of $\\vec b$ in row 3:<br>$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&1&-1\\\\1&2&3\\end{vmatrix}$<br>For each unit vector, cover its row and column and cross multiply. The $\\hat j$ term takes a minus sign.<br>$\\hat i$: $(1)(3)-(-1)(2)=3+2=5$<br>$\\hat j$: $-[(2)(3)-(-1)(1)]=-(6+1)=-7$<br>$\\hat k$: $(2)(2)-(1)(1)=4-1=3$<br>So $\\vec a\\times\\vec b=5\\hat i-7\\hat j+3\\hat k$.",
       "trick": "Cross product = determinant of $\\hat i,\\hat j,\\hat k$ rows; expand along the top."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$(\\hat i+\\hat j)\\times(\\hat i-\\hat j) = -2\\hat k$, magnitude $2$; area of triangle $= \\dfrac12(2) = 1$.",
+      "explanation": "Area of a triangle with adjacent sides $\\vec a$ and $\\vec b$ is $\\dfrac12|\\vec a\\times\\vec b|$.<br>Expand the cross product: $(\\hat i+\\hat j)\\times(\\hat i-\\hat j)=\\hat i\\times\\hat i-\\hat i\\times\\hat j+\\hat j\\times\\hat i-\\hat j\\times\\hat j$.<br>Use $\\hat i\\times\\hat i=\\hat j\\times\\hat j=\\vec 0$, $\\hat i\\times\\hat j=\\hat k$ and $\\hat j\\times\\hat i=-\\hat k$.<br>This gives $-\\hat k-\\hat k=-2\\hat k$, whose magnitude is $2$.<br>Area $=\\dfrac12\\times2=1$ square unit.<br>The value 2 is the area of the parallelogram, not the triangle.",
       "trick": "Cross first, then halve the magnitude for triangle area (not parallelogram)."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The cross product vanishes only when $\\sin\\theta = 0$, i.e. $\\theta = 0^\\circ$ or $180^\\circ$, so the vectors are parallel.",
+      "explanation": "The size of the cross product is $|\\vec a\\times\\vec b|=|\\vec a||\\vec b|\\sin\\theta$, where $\\theta$ is the angle between the vectors.<br>Here $|\\vec a||\\vec b|\\sin\\theta=0$.<br>The vectors are nonzero, so $|\\vec a|$ and $|\\vec b|$ are not 0. That leaves $\\sin\\theta=0$.<br>So $\\theta=0^\\circ$ or $180^\\circ$. The vectors point in the same or opposite directions, which means they are parallel.<br>Perpendicular is wrong: at $90^\\circ$ it is the dot product that becomes 0.",
       "trick": "Zero cross product $\\Rightarrow$ parallel vectors, since $\\sin\\theta=0$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The dot product vanishes only when $\\cos\\theta=0$, i.e. $\\theta = 90^\\circ$, so the vectors are perpendicular.",
+      "explanation": "Dot product formula: $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$, where $\\theta$ is the angle between the vectors.<br>Here $|\\vec a||\\vec b|\\cos\\theta=0$.<br>The vectors are nonzero, so $|\\vec a|$ and $|\\vec b|$ are not 0. That leaves $\\cos\\theta=0$.<br>So $\\theta=90^\\circ$, and the vectors are perpendicular.<br>Parallel is wrong: for parallel vectors it is the cross product that becomes zero.",
       "trick": "Zero dot product $\\Rightarrow$ perpendicular vectors, since $\\cos\\theta=0$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\vec a\\cdot\\vec b = 2-2+1 = 1$, $|\\vec b| = \\sqrt{4+4+1}=3$, so the projection $= \\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|} = \\dfrac13$.",
+      "explanation": "The projection of $\\vec a$ on $\\vec b$ is the length of the shadow of $\\vec a$ along the direction of $\\vec b$. Formula: projection $=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}$.<br>Dot product: $\\vec a\\cdot\\vec b=(1)(2)+(1)(-2)+(1)(1)=2-2+1=1$.<br>Length of $\\vec b$: $|\\vec b|=\\sqrt{2^2+(-2)^2+1^2}=\\sqrt{9}=3$.<br>Projection $=\\dfrac13$.<br>Divide by the length of $\\vec b$, the vector you project on, and not by its square.",
       "trick": "Projection of $\\vec a$ on $\\vec b$ is $(\\vec a\\cdot\\vec b)/|\\vec b|$, divide by $|\\vec b|$ only."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\hat j\\times\\hat k = \\hat i$, so $\\hat i\\cdot(\\hat j\\times\\hat k) = \\hat i\\cdot\\hat i = 1$.",
+      "explanation": "Cross products of $\\hat i,\\hat j,\\hat k$ go in the cycle $\\hat i,\\hat j,\\hat k,\\hat i$: the product of two in order gives the next one.<br>So $\\hat j\\times\\hat k=\\hat i$.<br>Then $\\hat i\\cdot(\\hat j\\times\\hat k)=\\hat i\\cdot\\hat i$.<br>A unit vector dotted with itself gives $1\\times1\\times\\cos0^\\circ=1$.<br>So the value is $1$. It is also the volume of a cube of side 1.",
       "trick": "$\\hat j\\times\\hat k=\\hat i$, so $\\hat i\\cdot(\\hat j\\times\\hat k)=1$ (basis triple product)."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "The scalar triple product $\\begin{vmatrix}1&1&1\\\\1&2&3\\\\2&3&4\\end{vmatrix} = 1(8-9)-1(4-6)+1(3-4) = -1+2-1 = 0$, so the vectors are coplanar.",
+      "explanation": "Coplanar vectors lie in one plane. Test: three vectors are coplanar when their scalar triple product $\\vec a\\cdot(\\vec b\\times\\vec c)$ is 0. This is the determinant of their components.<br>$\\begin{vmatrix}1&1&1\\\\1&2&3\\\\2&3&4\\end{vmatrix}=1(2\\cdot4-3\\cdot3)-1(1\\cdot4-3\\cdot2)+1(1\\cdot3-2\\cdot2)$<br>$=1(-1)-1(-2)+1(-1)$<br>$=-1+2-1=0$<br>So the vectors are coplanar.<br>Quick check: $\\vec a+\\vec b=2\\hat i+3\\hat j+4\\hat k=\\vec c$, so $\\vec c$ lies in the plane of $\\vec a$ and $\\vec b$.",
       "trick": "Coplanar test: the $3\\times3$ scalar triple product determinant equals zero."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$|\\hat i+\\hat j+\\hat k| = \\sqrt3$, so each direction cosine is $\\dfrac{1}{\\sqrt3}$.",
+      "explanation": "Direction cosines are the cosines of the angles a vector makes with the X, Y and Z axes. Formula: divide each component by the length, $\\left(\\dfrac{x}{|\\vec r|},\\dfrac{y}{|\\vec r|},\\dfrac{z}{|\\vec r|}\\right)$.<br>Components: $(1,1,1)$.<br>Length: $\\sqrt{1^2+1^2+1^2}=\\sqrt3$.<br>Direction cosines: $\\left(\\dfrac{1}{\\sqrt3},\\dfrac{1}{\\sqrt3},\\dfrac{1}{\\sqrt3}\\right)$.<br>Check: their squares must add to 1, and $\\dfrac13+\\dfrac13+\\dfrac13=1$.<br>$(1,1,1)$ gives direction ratios, not direction cosines.",
       "trick": "Divide each component by the magnitude to get direction cosines."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\vec{AB} = (3,4,0)$, so $|\\vec{AB}| = \\sqrt{9+16+0} = 5$.",
+      "explanation": "The vector from $A$ to $B$ is $\\vec{AB}=$ position of $B$ $-$ position of $A$.<br>$\\vec{AB}=(4-1,\\ 6-2,\\ 3-3)=(3,4,0)$.<br>Magnitude (length) $=\\sqrt{x^2+y^2+z^2}$.<br>$|\\vec{AB}|=\\sqrt{3^2+4^2+0^2}=\\sqrt{9+16}=\\sqrt{25}=5$.",
       "trick": "$\\vec{AB}=B-A$; then magnitude is $\\sqrt{\\text{sum of squares}}$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Using $\\dfrac{m\\vec b+n\\vec a}{m+n}$ with $m:n=2:1$: $\\dfrac{2(4,5,6)+1(2,3,4)}{3} = \\dfrac{(10,13,16)}{3}$.",
+      "explanation": "Section formula (internal division): the point dividing $AB$ in the ratio $m:n$ is $\\dfrac{m\\vec b+n\\vec a}{m+n}$, where $\\vec a$ and $\\vec b$ are the position vectors of $A$ and $B$.<br>Here $m=2$, $n=1$, $\\vec a=(2,3,4)$, $\\vec b=(4,5,6)$.<br>Point $=\\dfrac{2(4,5,6)+1(2,3,4)}{2+1}$<br>$=\\dfrac{(8+2,\\ 10+3,\\ 12+4)}{3}=\\dfrac{(10,13,16)}{3}$<br>$=\\left(\\dfrac{10}{3},\\dfrac{13}{3},\\dfrac{16}{3}\\right)$.<br>Note that $m$ multiplies $B$, the far point. Swapping them gives the wrong option $\\left(\\dfrac83,\\dfrac{11}3,\\dfrac{14}3\\right)$.",
       "trick": "Internal division ratio $m{:}n$: point $=(m\\vec b+n\\vec a)/(m+n)$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$|\\vec a+\\vec b|^2 = |\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b = 9+16+0=25$, so $|\\vec a+\\vec b|=5$.",
+      "explanation": "Formula: $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b$.<br>Perpendicular vectors have $\\vec a\\cdot\\vec b=0$, because $\\cos90^\\circ=0$.<br>$|\\vec a+\\vec b|^2=3^2+4^2+0=9+16=25$<br>$|\\vec a+\\vec b|=\\sqrt{25}=5$.<br>Adding $3+4=7$ is wrong here. Lengths add directly only when the vectors point the same way.",
       "trick": "Perpendicular vectors: $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2$, like Pythagoras."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$|\\vec a-2\\vec b|^2 = |\\vec a|^2+4|\\vec b|^2-4\\vec a\\cdot\\vec b = 1+4-0=5$, so $|\\vec a-2\\vec b|=\\sqrt5$.",
+      "explanation": "The square of a length is the vector dotted with itself: $|\\vec v|^2=\\vec v\\cdot\\vec v$.<br>So $|\\vec a-2\\vec b|^2=(\\vec a-2\\vec b)\\cdot(\\vec a-2\\vec b)=|\\vec a|^2-4\\vec a\\cdot\\vec b+4|\\vec b|^2$.<br>This is like $(x-2y)^2=x^2-4xy+4y^2$.<br>Put $|\\vec a|=|\\vec b|=1$ and $\\vec a\\cdot\\vec b=0$: $1-0+4=5$.<br>So $|\\vec a-2\\vec b|=\\sqrt5$.",
       "trick": "Expand $|\\vec a-2\\vec b|^2=|\\vec a|^2+4|\\vec b|^2-4\\vec a\\cdot\\vec b$, use $\\vec a\\cdot\\vec b=0$."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$|\\vec a+\\vec b+\\vec c|^2=0=|\\vec a|^2+|\\vec b|^2+|\\vec c|^2+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a) = 83+2S$, so $S=-83/2$.",
+      "explanation": "Use the square of a sum: $|\\vec a+\\vec b+\\vec c|^2=|\\vec a|^2+|\\vec b|^2+|\\vec c|^2+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)$.<br>Let $S=\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a$, the value we want.<br>Since $\\vec a+\\vec b+\\vec c=\\vec 0$, the left side is 0.<br>$0=3^2+5^2+7^2+2S$<br>$0=9+25+49+2S=83+2S$<br>$2S=-83$, so $S=-\\dfrac{83}{2}$.",
       "trick": "$|\\vec a+\\vec b+\\vec c|^2=0$ expands to sum of squares $+2(\\text{dot terms})$. Solve for the sum."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|\\vec a|=\\sqrt{9+16+144}=\\sqrt{169}=13$.",
+      "explanation": "Magnitude means the length of a vector. For $\\vec a=x\\hat i+y\\hat j+z\\hat k$, $|\\vec a|=\\sqrt{x^2+y^2+z^2}$.<br>Here $x=3$, $y=-4$, $z=12$.<br>$|\\vec a|=\\sqrt{3^2+(-4)^2+12^2}=\\sqrt{9+16+144}=\\sqrt{169}$<br>$|\\vec a|=13$.<br>169 is a wrong choice because the square root is still to be taken.",
       "trick": "3-4-12 form a Pythagorean-style triple: $\\sqrt{9+16+144}=13$ instantly."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$|-\\hat i+\\hat j|=\\sqrt{1+1}=\\sqrt2$, so the unit vector is $\\dfrac{-\\hat i+\\hat j}{\\sqrt2}$.",
+      "explanation": "A unit vector has length 1. To get the unit vector along $\\vec a$, divide $\\vec a$ by its own length: $\\hat a=\\dfrac{\\vec a}{|\\vec a|}$.<br>Length: $|-\\hat i+\\hat j|=\\sqrt{(-1)^2+1^2}=\\sqrt2$.<br>So the unit vector is $\\dfrac{-\\hat i+\\hat j}{\\sqrt2}$.<br>$\\dfrac{\\hat i-\\hat j}{\\sqrt2}$ also has length 1, but it points in the opposite direction.",
       "trick": "Magnitude of $(-1,1,0)$-type vectors is $\\sqrt2$, a standard shortcut."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b=25+144+0=169$, so $|\\vec a+\\vec b|=13$.",
+      "explanation": "Formula: $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b$.<br>Perpendicular vectors have $\\vec a\\cdot\\vec b=0$, because $\\cos90^\\circ=0$.<br>$|\\vec a+\\vec b|^2=5^2+12^2+0=25+144=169$<br>$|\\vec a+\\vec b|=\\sqrt{169}=13$.<br>Adding $5+12=17$ is wrong here. Lengths add directly only when the vectors point the same way.",
       "trick": "5-12-13 triple: perpendicular vectors add via Pythagoras to give 13."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Each term equals 1 since $\\hat i,\\hat j,\\hat k$ are unit vectors, so the sum is $3$.",
+      "explanation": "A vector dotted with itself gives the square of its length: $\\vec a\\cdot\\vec a=|\\vec a||\\vec a|\\cos0^\\circ=|\\vec a|^2$.<br>$\\hat i,\\hat j,\\hat k$ are unit vectors, so each has length 1.<br>So $\\hat i\\cdot\\hat i=1$, $\\hat j\\cdot\\hat j=1$ and $\\hat k\\cdot\\hat k=1$.<br>Sum $=1+1+1=3$.",
       "trick": "Each basis dot-itself equals 1, so the sum is simply 3."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\hat i\\times\\hat j=\\hat k$, $\\hat j\\times\\hat k=\\hat i$, $\\hat k\\times\\hat i=\\hat j$; summing gives $\\hat i+\\hat j+\\hat k$.",
+      "explanation": "Cross products of $\\hat i,\\hat j,\\hat k$ go in the cycle $\\hat i,\\hat j,\\hat k,\\hat i$: the product of two in order gives the next one.<br>$\\hat i\\times\\hat j=\\hat k$<br>$\\hat j\\times\\hat k=\\hat i$<br>$\\hat k\\times\\hat i=\\hat j$<br>Adding the three gives $\\hat i+\\hat j+\\hat k$.<br>All three products are in cyclic order, so no minus sign appears.",
       "trick": "$\\hat i\\times\\hat j+\\hat j\\times\\hat k+\\hat k\\times\\hat i$ cycles to $\\hat i+\\hat j+\\hat k$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\vec{AB}=B-A=(0-1,1-0,1-0)=(-1,1,1)$.",
+      "explanation": "The direction ratios of a vector are its components, the numbers with $\\hat i$, $\\hat j$ and $\\hat k$.<br>The vector from $A$ to $B$ is $\\vec{AB}=$ position of $B$ $-$ position of $A$.<br>$\\vec{AB}=(0-1,\\ 1-0,\\ 1-0)=(-1,1,1)$.<br>So the direction ratios are $(-1,1,1)$.",
       "trick": "DRs of $\\vec{AB}=B-A$, component-wise subtraction, no need to normalise."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|\\vec a|=\\sqrt{4+9}=\\sqrt{13}$, so $|3\\vec a|=3\\sqrt{13}$.",
+      "explanation": "Multiplying a vector by a number $k$ multiplies its length by $|k|$: $|k\\vec a|=|k||\\vec a|$.<br>Length of $\\vec a$: $|\\vec a|=\\sqrt{2^2+3^2}=\\sqrt{4+9}=\\sqrt{13}$.<br>So $|3\\vec a|=3\\times\\sqrt{13}=3\\sqrt{13}$.<br>Check: $3\\vec a=6\\hat i+9\\hat j$ and $\\sqrt{36+81}=\\sqrt{117}=3\\sqrt{13}$.",
       "trick": "$|k\\vec v|=|k|\\cdot|\\vec v|$. Pull the scalar out of the magnitude."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\vec a\\cdot\\vec b=2-2\\lambda+3=5-2\\lambda=0\\Rightarrow\\lambda=\\dfrac52$.",
+      "explanation": "Condition for perpendicular vectors: their dot product is 0, because $\\cos90^\\circ=0$.<br>Dot product: multiply matching components and add.<br>$\\vec a\\cdot\\vec b=(2)(1)+(\\lambda)(-2)+(1)(3)$<br>$=2-2\\lambda+3=5-2\\lambda$<br>Set it equal to 0: $5-2\\lambda=0$, so $2\\lambda=5$.<br>$\\lambda=\\dfrac52$.",
       "trick": "Perpendicular $\\Rightarrow$ set the dot product to zero and solve for the unknown."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Direction $=(4-1,5-2,6-3)=(3,3,3)$, parallel to $(1,1,1)$; the line through $(1,2,3)$ is $\\vec r=(\\hat i+2\\hat j+3\\hat k)+t(\\hat i+\\hat j+\\hat k)$.",
+      "explanation": "The line through a point $\\vec a$ in the direction $\\vec b$ is $\\vec r=\\vec a+t\\vec b$, where $t$ is any real number.<br>Point: take $\\vec a=\\hat i+2\\hat j+3\\hat k$.<br>Direction: subtract the two points, $(4-1,\\ 5-2,\\ 6-3)=(3,3,3)$.<br>$(3,3,3)=3(1,1,1)$, so $\\hat i+\\hat j+\\hat k$ gives the same direction.<br>So $\\vec r=(\\hat i+2\\hat j+3\\hat k)+t(\\hat i+\\hat j+\\hat k)$.<br>The option with $t(4\\hat i+5\\hat j+6\\hat k)$ is wrong because it uses the second point as the direction instead of the difference.",
       "trick": "Direction vector = difference of the two position vectors; use either point in the line."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Squaring both sides: $|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b=|\\vec a|^2+|\\vec b|^2-2\\vec a\\cdot\\vec b\\Rightarrow \\vec a\\cdot\\vec b=0$, so they are perpendicular.",
+      "explanation": "Formulas: $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b$ and $|\\vec a-\\vec b|^2=|\\vec a|^2+|\\vec b|^2-2\\vec a\\cdot\\vec b$.<br>The two lengths are equal, so their squares are equal:<br>$|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b=|\\vec a|^2+|\\vec b|^2-2\\vec a\\cdot\\vec b$<br>Cancel the common terms: $4\\vec a\\cdot\\vec b=0$, so $\\vec a\\cdot\\vec b=0$.<br>For nonzero vectors, a zero dot product means $\\cos\\theta=0$ and $\\theta=90^\\circ$.<br>So $\\vec a$ is perpendicular to $\\vec b$.",
       "trick": "Equal magnitudes on both sides forces $\\vec a\\cdot\\vec b=0$: perpendicular vectors."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "By definition, this is the vector equation of the straight line through the point with position vector $\\vec a$, in the direction of $\\vec b$.",
+      "explanation": "$\\vec r$ is the position vector of a moving point, $\\vec a$ is a fixed point and $t$ can be any real number.<br>At $t=0$, $\\vec r=\\vec a$. So the path passes through the point $\\vec a$.<br>For any other $t$, we move from $\\vec a$ by $t\\vec b$, which is always along the direction of $\\vec b$.<br>So all the points lie on a straight line through $\\vec a$, parallel to $\\vec b$.<br>It is not a plane, because a plane needs two different directions. It need not pass through the origin, because $\\vec a$ can be any point.",
       "trick": "$\\vec r=\\vec a+t\\vec b$ is a line through point $\\vec a$, direction $\\vec b$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\vec{AB}\\times\\vec{AC}=(1,0,0)\\times(0,1,0)=(0,0,1)$, magnitude 1; area $=\\dfrac12(1)=\\dfrac12$.",
+      "explanation": "Area of a triangle $=\\dfrac12|\\vec{AB}\\times\\vec{AC}|$, where $\\vec{AB}$ and $\\vec{AC}$ are two sides from the same vertex.<br>$\\vec{AB}=B-A=(1,0,0)=\\hat i$<br>$\\vec{AC}=C-A=(0,1,0)=\\hat j$<br>$\\vec{AB}\\times\\vec{AC}=\\hat i\\times\\hat j=\\hat k$, whose magnitude is 1.<br>Area $=\\dfrac12\\times1=\\dfrac12$.<br>Check: it is a right triangle with base 1 and height 1, so the area is $\\dfrac12\\times1\\times1=\\dfrac12$.",
       "trick": "Cross $\\vec{AB}\\times\\vec{AC}$, halve the magnitude. Works for any 3D triangle."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Setting the scalar triple product $\\begin{vmatrix}2&-1&1\\\\1&2&-3\\\\3&\\lambda&5\\end{vmatrix}=0$ gives $28+7\\lambda=0\\Rightarrow\\lambda=-4$.",
+      "explanation": "Coplanar vectors lie in one plane. Condition: their scalar triple product, which is the determinant of their components, is 0.<br>$\\begin{vmatrix}2&-1&1\\\\1&2&-3\\\\3&\\lambda&5\\end{vmatrix}=0$<br>Expand along row 1: $2[(2)(5)-(-3)\\lambda]-(-1)[(1)(5)-(-3)(3)]+1[\\lambda-(2)(3)]=0$<br>$2(10+3\\lambda)+(5+9)+(\\lambda-6)=0$<br>$20+6\\lambda+14+\\lambda-6=0$<br>$28+7\\lambda=0$, so $\\lambda=-4$.",
       "trick": "Set the $3\\times3$ scalar triple product determinant to zero, solve for the unknown."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$|\\vec a\\times\\vec b|^2=|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2=144-36=108$, so $|\\vec a\\times\\vec b|=\\sqrt{108}=6\\sqrt3$.",
+      "explanation": "Lagrange's identity: $|\\vec a\\times\\vec b|^2+(\\vec a\\cdot\\vec b)^2=|\\vec a|^2|\\vec b|^2$.<br>It is true because $|\\vec a\\times\\vec b|=|\\vec a||\\vec b|\\sin\\theta$, $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$ and $\\sin^2\\theta+\\cos^2\\theta=1$.<br>$|\\vec a\\times\\vec b|^2=(3^2)(4^2)-6^2$<br>$=9\\times16-36=144-36=108$<br>$|\\vec a\\times\\vec b|=\\sqrt{108}=\\sqrt{36\\times3}=6\\sqrt3$.",
       "trick": "$|\\vec a\\times\\vec b|^2=|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2$ links dot and cross."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\vec a\\times\\vec b=(1,1,0)\\times(0,1,1)=(1,-1,1)=\\hat i-\\hat j+\\hat k$.",
+      "explanation": "The cross product $\\vec a\\times\\vec b$ is always perpendicular to both $\\vec a$ and $\\vec b$, so find it.<br>$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&1&0\\\\0&1&1\\end{vmatrix}$<br>$=\\hat i(1\\cdot1-0\\cdot1)-\\hat j(1\\cdot1-0\\cdot0)+\\hat k(1\\cdot1-1\\cdot0)$<br>$=\\hat i-\\hat j+\\hat k$<br>Check with dot products, which must be 0: with $\\vec a$, $1-1+0=0$. With $\\vec b$, $0-1+1=0$.",
       "trick": "A vector perpendicular to two given vectors is their cross product, or any multiple of it."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Work $=\\vec F\\cdot\\vec d=2-3+2=1$.",
+      "explanation": "Work done by a constant force: $W=\\vec F\\cdot\\vec d$, the dot product of force $\\vec F$ and displacement $\\vec d$.<br>For a dot product, multiply matching components and add.<br>$W=(2)(1)+(3)(-1)+(1)(2)$<br>$=2-3+2=1$<br>So the work done is $1$ unit.",
       "trick": "Work done by a force $=\\vec F\\cdot\\vec d$ (dot product), never cross product."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\vec b\\times\\vec c=(1,1,-1)$; $\\vec a\\cdot(\\vec b\\times\\vec c)=(1)(1)+(1)(1)+(0)(-1)=2$, so the volume is $2$.",
+      "explanation": "A parallelepiped is a slanted box. If its three edges from one corner are $\\vec a,\\vec b,\\vec c$, its volume is $|\\vec a\\cdot(\\vec b\\times\\vec c)|$. This is the size of the determinant of the components.<br>Components: $\\vec a=(1,1,0)$, $\\vec b=(0,1,1)$, $\\vec c=(1,0,1)$.<br>$\\begin{vmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{vmatrix}=1(1\\cdot1-1\\cdot0)-1(0\\cdot1-1\\cdot1)+0$<br>$=1(1)-1(-1)=1+1=2$<br>So the volume is $2$ cubic units.",
       "trick": "Volume of a parallelepiped = scalar triple product $\\vec a\\cdot(\\vec b\\times\\vec c)$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\vec a\\times\\vec b=(7,7,-7)$, magnitude $7\\sqrt3$; the unit vector is $\\dfrac{\\hat i+\\hat j-\\hat k}{\\sqrt3}$.",
+      "explanation": "$\\vec a\\times\\vec b$ is perpendicular to both vectors. Dividing it by its length makes it a unit vector: $\\hat n=\\dfrac{\\vec a\\times\\vec b}{|\\vec a\\times\\vec b|}$.<br>$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&2&3\\\\3&-1&2\\end{vmatrix}$<br>$=\\hat i(4+3)-\\hat j(2-9)+\\hat k(-1-6)=7\\hat i+7\\hat j-7\\hat k$<br>Length $=\\sqrt{49+49+49}=\\sqrt{49\\times3}=7\\sqrt3$.<br>$\\hat n=\\dfrac{7(\\hat i+\\hat j-\\hat k)}{7\\sqrt3}=\\dfrac{\\hat i+\\hat j-\\hat k}{\\sqrt3}$.",
       "trick": "Perpendicular vector = cross product; normalise by dividing by its magnitude."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\vec a\\times\\vec b=(1,7,5)$, magnitude $\\sqrt{75}=5\\sqrt3$; area $=\\dfrac12(5\\sqrt3)=\\dfrac{5\\sqrt3}{2}$.",
+      "explanation": "Area of a triangle with adjacent sides $\\vec a$ and $\\vec b$ is $\\dfrac12|\\vec a\\times\\vec b|$.<br>$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&-1&1\\\\1&2&-3\\end{vmatrix}$<br>$=\\hat i(3-2)-\\hat j(-6-1)+\\hat k(4+1)=\\hat i+7\\hat j+5\\hat k$<br>Magnitude $=\\sqrt{1+49+25}=\\sqrt{75}=\\sqrt{25\\times3}=5\\sqrt3$.<br>Area $=\\dfrac12\\times5\\sqrt3=\\dfrac{5\\sqrt3}{2}$.<br>$5\\sqrt3$ is the area of the parallelogram, not the triangle.",
       "trick": "Area of triangle $=\\tfrac12|\\vec a\\times\\vec b|$. Compute cross, take magnitude, halve."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Expanding using the scalar triple product's multilinearity, all repeated-vector terms vanish, leaving exactly $2[\\vec a\\ \\vec b\\ \\vec c]$.",
+      "explanation": "$[\\vec a\\ \\vec b\\ \\vec c]$ means the scalar triple product $\\vec a\\cdot(\\vec b\\times\\vec c)$. It is 0 if any vector is repeated, and it does not change when the vectors move round in a cycle.<br>Expand the cross product first: $(\\vec b+\\vec c)\\times(\\vec c+\\vec a)=\\vec b\\times\\vec c+\\vec b\\times\\vec a+\\vec c\\times\\vec c+\\vec c\\times\\vec a$, and $\\vec c\\times\\vec c=\\vec 0$.<br>Dot with $\\vec a$: only $\\vec a\\cdot(\\vec b\\times\\vec c)=[\\vec a\\ \\vec b\\ \\vec c]$ is left. The other terms repeat $\\vec a$, so they are 0.<br>Dot with $\\vec b$: only $\\vec b\\cdot(\\vec c\\times\\vec a)=[\\vec b\\ \\vec c\\ \\vec a]$ is left. The other terms repeat $\\vec b$.<br>By the cycle rule, $[\\vec b\\ \\vec c\\ \\vec a]=[\\vec a\\ \\vec b\\ \\vec c]$.<br>Total $=2[\\vec a\\ \\vec b\\ \\vec c]$.",
       "trick": "This identity always simplifies to exactly $2[\\vec a\\ \\vec b\\ \\vec c]$. Memorise the factor 2."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$|\\vec a\\times\\vec b|^2+(\\vec a\\cdot\\vec b)^2=|\\vec a|^2|\\vec b|^2$. So $9|\\vec b|^2=225$, which gives $|\\vec b|^2=25$ and $|\\vec b|=5$.",
+      "explanation": "Lagrange's identity: $|\\vec a\\times\\vec b|^2+(\\vec a\\cdot\\vec b)^2=|\\vec a|^2|\\vec b|^2$.<br>It is true because $|\\vec a\\times\\vec b|=|\\vec a||\\vec b|\\sin\\theta$, $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$ and $\\sin^2\\theta+\\cos^2\\theta=1$.<br>So $|\\vec a|^2|\\vec b|^2=225$.<br>Put $|\\vec a|=3$: $9|\\vec b|^2=225$.<br>$|\\vec b|^2=\\dfrac{225}{9}=25$, so $|\\vec b|=5$.",
       "trick": "Cross squared plus dot squared is always $|\\vec a|^2|\\vec b|^2$."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$|\\vec a||\\vec b|\\sin\\theta=|\\vec a||\\vec b|\\cos\\theta$, so $\\tan\\theta=1$. Since $0\\le\\theta\\le180^\\circ$, $\\theta=45^\\circ$.",
+      "explanation": "Formulas: $|\\vec a\\times\\vec b|=|\\vec a||\\vec b|\\sin\\theta$ and $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$, where $\\theta$ is the angle between the vectors.<br>They are given equal: $|\\vec a||\\vec b|\\sin\\theta=|\\vec a||\\vec b|\\cos\\theta$.<br>The vectors are nonzero, so cancel $|\\vec a||\\vec b|$: $\\sin\\theta=\\cos\\theta$.<br>Divide by $\\cos\\theta$: $\\tan\\theta=1$.<br>The angle between vectors is from $0^\\circ$ to $180^\\circ$, so $\\theta=45^\\circ$.<br>$135^\\circ$ is wrong because $\\tan135^\\circ=-1$.",
       "trick": "$\\tan\\theta=\\dfrac{|\\vec a\\times\\vec b|}{\\vec a\\cdot\\vec b}$ when $\\vec a\\cdot\\vec b\\neq0$."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|2\\hat i-\\hat j+2\\hat k|=\\sqrt{4+1+4}=3$. So $|x|\\cdot3=1$, which gives $x=\\pm\\dfrac13$.",
+      "explanation": "A unit vector has length 1. Also, multiplying a vector by a number $x$ multiplies its length by $|x|$: $|x\\vec a|=|x||\\vec a|$.<br>Length of the given vector: $\\sqrt{2^2+(-1)^2+2^2}=\\sqrt{4+1+4}=\\sqrt9=3$.<br>So $|x|\\times3=1$, which gives $|x|=\\dfrac13$.<br>$x$ can be positive or negative, since both give length 1.<br>$x=\\pm\\dfrac13$.",
       "trick": "If $x\\vec a$ is a unit vector, then $x=\\pm\\dfrac{1}{|\\vec a|}$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Collinear vectors have proportional components. $\\dfrac{-4}{2}=\\dfrac{6}{-3}=-2$, so $\\lambda=4\\times(-2)=-8$.",
+      "explanation": "Collinear vectors lie along the same or opposite directions, so one is a number times the other. Their matching components are in the same ratio.<br>Ratio of $\\hat i$ parts: $\\dfrac{-4}{2}=-2$.<br>Ratio of $\\hat j$ parts: $\\dfrac{6}{-3}=-2$.<br>So the second vector is $-2$ times the first.<br>The $\\hat k$ parts must follow the same ratio: $\\lambda=-2\\times4=-8$.",
       "trick": "For collinear vectors, one vector is a number times the other, so all component ratios are equal."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\vec a\\cdot\\vec b=0$ and $|\\vec a|=|\\vec b|=1$. So the product is $8|\\vec a|^2-3|\\vec b|^2=8-3=5$.",
+      "explanation": "Facts: perpendicular vectors have $\\vec a\\cdot\\vec b=0$. A unit vector has length 1, so $\\vec a\\cdot\\vec a=|\\vec a|^2=1$ and $\\vec b\\cdot\\vec b=|\\vec b|^2=1$.<br>Multiply out the brackets as in algebra:<br>$(2\\vec a+3\\vec b)\\cdot(4\\vec a-\\vec b)=8|\\vec a|^2-2\\vec a\\cdot\\vec b+12\\vec b\\cdot\\vec a-3|\\vec b|^2$<br>The two middle terms are 0.<br>$=8(1)-3(1)=5$.",
       "trick": "For perpendicular unit vectors, multiply matching coefficients and add. The mixed terms are zero."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The magnitude of the given vector is $\\sqrt{1+4+4}=3$. Required vector $=9\\cdot\\dfrac{\\hat i-2\\hat j+2\\hat k}{3}=3\\hat i-6\\hat j+6\\hat k$.",
+      "explanation": "To get a vector of a given length in the direction of $\\vec a$, first make the unit vector $\\dfrac{\\vec a}{|\\vec a|}$ (length 1), then multiply by the length needed.<br>Length of $\\hat i-2\\hat j+2\\hat k$: $\\sqrt{1^2+(-2)^2+2^2}=\\sqrt9=3$.<br>Unit vector: $\\dfrac{\\hat i-2\\hat j+2\\hat k}{3}$.<br>Multiply by 9: $9\\times\\dfrac{\\hat i-2\\hat j+2\\hat k}{3}=3(\\hat i-2\\hat j+2\\hat k)$<br>$=3\\hat i-6\\hat j+6\\hat k$.<br>$9\\hat i-18\\hat j+18\\hat k$ is wrong: it skips the division by 3, so its length is 27.",
       "trick": "Required vector $=$ magnitude $\\times$ unit vector in that direction."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The median vector is $\\dfrac{\\vec{AB}+\\vec{AC}}{2}=\\dfrac{6\\hat i+4\\hat j+4\\hat k}{2}=3\\hat i+2\\hat j+2\\hat k$. Its length is $\\sqrt{9+4+4}=\\sqrt{17}$.",
+      "explanation": "The median through $A$ joins $A$ to the midpoint $D$ of $BC$. With $A$ as the starting point, the midpoint formula gives $\\vec{AD}=\\dfrac{\\vec{AB}+\\vec{AC}}{2}$.<br>Add: $\\vec{AB}+\\vec{AC}=(2+4)\\hat i+(4+0)\\hat j+(-1+5)\\hat k=6\\hat i+4\\hat j+4\\hat k$.<br>Halve: $\\vec{AD}=3\\hat i+2\\hat j+2\\hat k$.<br>Length: $|\\vec{AD}|=\\sqrt{3^2+2^2+2^2}=\\sqrt{9+4+4}=\\sqrt{17}$.<br>$2\\sqrt{17}$ is what you get if you forget to halve.",
       "trick": "Median through $A$ is half of $\\vec{AB}+\\vec{AC}$."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\vec a+\\vec b=-\\vec c$. Squaring, $4+9+2(2)(3)\\cos\\theta=19$. So $12\\cos\\theta=6$, $\\cos\\theta=\\dfrac12$ and $\\theta=60^\\circ$.",
+      "explanation": "Formula: $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2+2|\\vec a||\\vec b|\\cos\\theta$, where $\\theta$ is the angle between $\\vec a$ and $\\vec b$.<br>From $\\vec a+\\vec b+\\vec c=\\vec 0$, we get $\\vec a+\\vec b=-\\vec c$. So $|\\vec a+\\vec b|=|\\vec c|=\\sqrt{19}$.<br>Square and put in the values: $2^2+3^2+2(2)(3)\\cos\\theta=19$<br>$13+12\\cos\\theta=19$<br>$12\\cos\\theta=6$, so $\\cos\\theta=\\dfrac12$.<br>$\\theta=60^\\circ$.",
       "trick": "If $\\vec a+\\vec b+\\vec c=\\vec 0$, then $|\\vec c|^2=|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b$."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\vec a\\cdot\\vec c=3+1+2=6$ and $\\vec b\\cdot\\vec c=2-1+2=3$. The condition is $6+3\\lambda=0$, so $\\lambda=-2$.",
+      "explanation": "Condition for perpendicular vectors: their dot product is 0.<br>So $(\\vec a+\\lambda\\vec b)\\cdot\\vec c=0$, which means $\\vec a\\cdot\\vec c+\\lambda(\\vec b\\cdot\\vec c)=0$.<br>$\\vec a\\cdot\\vec c=(3)(1)+(1)(1)+(1)(2)=6$<br>$\\vec b\\cdot\\vec c=(2)(1)+(-1)(1)+(1)(2)=3$<br>So $6+3\\lambda=0$, which gives $3\\lambda=-6$.<br>$\\lambda=-2$.",
       "trick": "If $(\\vec a+\\lambda\\vec b)\\perp\\vec c$, then $\\lambda=-\\dfrac{\\vec a\\cdot\\vec c}{\\vec b\\cdot\\vec c}$."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\vec d_1\\times\\vec d_2=-2\\hat i-14\\hat j-10\\hat k$. Its magnitude is $\\sqrt{4+196+100}=10\\sqrt3$. Area $=\\dfrac12|\\vec d_1\\times\\vec d_2|=5\\sqrt3$.",
+      "explanation": "When the diagonals $\\vec d_1$ and $\\vec d_2$ of a parallelogram are given, area $=\\dfrac12|\\vec d_1\\times\\vec d_2|$.<br>$\\vec d_1\\times\\vec d_2=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\3&1&-2\\\\1&-3&4\\end{vmatrix}$<br>$=\\hat i(4-6)-\\hat j(12+2)+\\hat k(-9-1)=-2\\hat i-14\\hat j-10\\hat k$<br>Magnitude $=\\sqrt{4+196+100}=\\sqrt{300}=10\\sqrt3$.<br>Area $=\\dfrac12\\times10\\sqrt3=5\\sqrt3$ square units.<br>$10\\sqrt3$ is wrong because the $\\dfrac12$ is missing. The formula without $\\dfrac12$ is for adjacent sides.",
       "trick": "With diagonals, area is half of $|\\vec d_1\\times\\vec d_2|$. With adjacent sides, there is no half."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$(\\vec a+2\\vec b)\\times(3\\vec a+\\vec b)=\\vec a\\times\\vec b+6(\\vec b\\times\\vec a)=-5(\\vec a\\times\\vec b)$. So the area is $5\\times8=40$.",
+      "explanation": "Area of a parallelogram with adjacent sides $\\vec a$ and $\\vec b$ is $|\\vec a\\times\\vec b|$. So $|\\vec a\\times\\vec b|=8$.<br>Facts: $\\vec a\\times\\vec a=\\vec 0$, $\\vec b\\times\\vec b=\\vec 0$ and $\\vec b\\times\\vec a=-(\\vec a\\times\\vec b)$.<br>Expand: $(\\vec a+2\\vec b)\\times(3\\vec a+\\vec b)=3(\\vec a\\times\\vec a)+\\vec a\\times\\vec b+6(\\vec b\\times\\vec a)+2(\\vec b\\times\\vec b)$<br>$=\\vec 0+\\vec a\\times\\vec b-6(\\vec a\\times\\vec b)+\\vec 0=-5(\\vec a\\times\\vec b)$<br>Area is the magnitude, so the minus sign goes: $5\\times8=40$ square units.",
       "trick": "For sides $p\\vec a+q\\vec b$ and $r\\vec a+s\\vec b$, multiply the old area by $|ps-qr|$."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\cos^2 45^\\circ+\\cos^2 60^\\circ+\\cos^2\\gamma=1$. So $\\cos^2\\gamma=1-\\dfrac12-\\dfrac14=\\dfrac14$. As $\\gamma$ is acute, $\\cos\\gamma=\\dfrac12$ and $\\gamma=60^\\circ$.",
+      "explanation": "If a vector makes angles $\\alpha,\\beta,\\gamma$ with the X, Y and Z axes, then $\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1$. (The squares of the direction cosines add to 1.)<br>Here $\\alpha=45^\\circ$ and $\\beta=60^\\circ$.<br>$\\left(\\dfrac{1}{\\sqrt2}\\right)^2+\\left(\\dfrac12\\right)^2+\\cos^2\\gamma=1$<br>$\\dfrac12+\\dfrac14+\\cos^2\\gamma=1$, so $\\cos^2\\gamma=\\dfrac14$.<br>$\\gamma$ is acute, so $\\cos\\gamma$ is positive: $\\cos\\gamma=\\dfrac12$.<br>$\\gamma=60^\\circ$.<br>Do not use $180^\\circ-45^\\circ-60^\\circ=75^\\circ$. These are not the angles of a triangle.",
       "trick": "Direction angles always satisfy $\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1$."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$|\\vec a+\\vec b|^2+|\\vec a-\\vec b|^2=2(|\\vec a|^2+|\\vec b|^2)=4$. So $|\\vec a-\\vec b|^2=4-1=3$ and $|\\vec a-\\vec b|=\\sqrt3$.",
+      "explanation": "Parallelogram law: $|\\vec a+\\vec b|^2+|\\vec a-\\vec b|^2=2(|\\vec a|^2+|\\vec b|^2)$.<br>It comes from adding the expansions of $|\\vec a+\\vec b|^2$ and $|\\vec a-\\vec b|^2$. The $2\\vec a\\cdot\\vec b$ terms cancel.<br>Unit vectors have length 1, so $|\\vec a|=|\\vec b|=|\\vec a+\\vec b|=1$.<br>$1^2+|\\vec a-\\vec b|^2=2(1+1)=4$<br>$|\\vec a-\\vec b|^2=4-1=3$<br>$|\\vec a-\\vec b|=\\sqrt3$.",
       "trick": "$|\\vec a+\\vec b|^2+|\\vec a-\\vec b|^2=2|\\vec a|^2+2|\\vec b|^2$ for any two vectors."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "(I) gives only $\\vec a\\cdot(\\vec b-\\vec c)=0$, so $\\vec b-\\vec c$ can be a nonzero vector perpendicular to $\\vec a$. (I) is false. In (II), $|\\vec a|^2|\\vec b|^2=(\\vec a\\cdot\\vec b)^2+|\\vec a\\times\\vec b|^2=0$. Since $\\vec a\\ne\\vec 0$, $\\vec b=\\vec 0$. (II) is true.",
+      "explanation": "Facts: $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$ and $|\\vec a\\times\\vec b|=|\\vec a||\\vec b|\\sin\\theta$, where $\\theta$ is the angle between the vectors.<br>Statement (I): we cannot cancel $\\vec a$ in a dot product. The condition gives only $\\vec a\\cdot(\\vec b-\\vec c)=0$, so $\\vec b-\\vec c$ may be a nonzero vector perpendicular to $\\vec a$.<br>Example: $\\vec a=\\hat i$, $\\vec b=\\hat j$, $\\vec c=\\hat k$. Both dot products are 0, but $\\vec b\\ne\\vec c$. So (I) is false.<br>Statement (II): suppose $\\vec b$ is not zero. Then $\\vec a\\cdot\\vec b=0$ needs $\\cos\\theta=0$, and $\\vec a\\times\\vec b=\\vec 0$ needs $\\sin\\theta=0$.<br>Both cannot be 0 together, because $\\sin^2\\theta+\\cos^2\\theta=1$. So $\\vec b=\\vec 0$ and (II) is true.<br>Statement (I) is false but Statement (II) is true.",
       "trick": "You cannot cancel a vector from a dot product."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\vec{AB}=(1,-2,2)$ and $\\vec{AC}=(p-2,-8,8)$. So $\\vec{AC}=4\\vec{AB}$, which gives $p-2=4$ and $p=6$.",
+      "explanation": "Collinear points lie on one line. Then $\\vec{AC}$ is a number times $\\vec{AB}$, so their components are in the same ratio.<br>$\\vec{AB}=B-A=(3-2,\\ -1-1,\\ 5-3)=(1,-2,2)$<br>$\\vec{AC}=C-A=(p-2,\\ -7-1,\\ 11-3)=(p-2,-8,8)$<br>Compare the known parts: $\\dfrac{-8}{-2}=4$ and $\\dfrac{8}{2}=4$. So $\\vec{AC}=4\\vec{AB}$.<br>First components: $p-2=4\\times1=4$.<br>$p=6$.",
       "trick": "Points $A,B,C$ are collinear when $\\vec{AC}$ is a number times $\\vec{AB}$."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Position vector $=\\dfrac{2\\vec b-1\\vec a}{2-1}=(6-1,\\ 2-2,\\ 4+1)=(5,0,5)$.",
+      "explanation": "Section formula (external division): the point dividing $AB$ externally in the ratio $m:n$ is $\\dfrac{m\\vec b-n\\vec a}{m-n}$, where $\\vec a$ and $\\vec b$ are the position vectors of $A$ and $B$.<br>Here $m=2$, $n=1$, $\\vec a=(1,2,-1)$, $\\vec b=(3,1,2)$.<br>Point $=\\dfrac{2(3,1,2)-1(1,2,-1)}{2-1}$<br>$=(6-1,\\ 2-2,\\ 4+1)=(5,0,5)$.<br>$\\left(\\dfrac73,\\dfrac43,1\\right)$ is the answer for internal division, which uses plus signs.",
       "trick": "External division in the ratio $m:n$ is $\\dfrac{m\\vec b-n\\vec a}{m-n}$. Use minus signs in both places."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\vec b_1=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a=\\dfrac{18}{9}\\vec a=2\\hat i+4\\hat j+4\\hat k$. So $\\vec b_2=\\vec b-\\vec b_1=2\\hat i-3\\hat j+2\\hat k$. Check: $\\vec b_2\\cdot\\vec a=2-6+4=0$.",
+      "explanation": "The part of $\\vec b$ parallel to $\\vec a$ (its projection vector on $\\vec a$) is $\\vec b_1=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\,\\vec a$. The rest, $\\vec b_2=\\vec b-\\vec b_1$, is perpendicular to $\\vec a$.<br>$\\vec a\\cdot\\vec b=(1)(4)+(2)(1)+(2)(6)=4+2+12=18$<br>$|\\vec a|^2=1^2+2^2+2^2=9$<br>$\\vec b_1=\\dfrac{18}{9}\\vec a=2\\vec a=2\\hat i+4\\hat j+4\\hat k$<br>$\\vec b_2=(4-2)\\hat i+(1-4)\\hat j+(6-4)\\hat k=2\\hat i-3\\hat j+2\\hat k$<br>Check: $\\vec b_2\\cdot\\vec a=2-6+4=0$, so it is perpendicular to $\\vec a$.",
       "trick": "Parallel part is $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a$. Subtract it from $\\vec b$ to get the perpendicular part."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "New volume $=$ old volume $\\times\\left|\\begin{matrix}1&2&0\\\\0&1&2\\\\2&0&1\\end{matrix}\\right|$. The determinant is $1(1-0)-2(0-4)=9$. So the volume is $3\\times9=27$.",
+      "explanation": "Volume of a parallelepiped (slanted box) with edges $\\vec a,\\vec b,\\vec c$ is $|[\\vec a\\ \\vec b\\ \\vec c]|$, the size of the scalar triple product $\\vec a\\cdot(\\vec b\\times\\vec c)$. Here it is 3.<br>If the new edges are combinations of $\\vec a,\\vec b,\\vec c$, the new volume is the old volume times the size of the determinant of the coefficients.<br>Coefficients of $\\vec a,\\vec b,\\vec c$: $\\vec a+2\\vec b$ gives $(1,2,0)$, $\\vec b+2\\vec c$ gives $(0,1,2)$, $\\vec c+2\\vec a$ gives $(2,0,1)$.<br>$\\begin{vmatrix}1&2&0\\\\0&1&2\\\\2&0&1\\end{vmatrix}=1(1-0)-2(0-4)+0=1+8=9$<br>New volume $=3\\times9=27$ cubic units.",
       "trick": "Write the coefficients of $\\vec a,\\vec b,\\vec c$ as rows of a determinant. Multiply its size by the old volume."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "The conditions are $\\vec a\\cdot(\\vec b+\\vec c)=0$, $\\vec b\\cdot(\\vec c+\\vec a)=0$ and $\\vec c\\cdot(\\vec a+\\vec b)=0$. Adding them gives $2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)=0$. So $|\\vec a+\\vec b+\\vec c|^2=4+9+36=49$ and the magnitude is 7.",
+      "explanation": "Perpendicular vectors have dot product 0. So:<br>$\\vec a\\cdot(\\vec b+\\vec c)=0$, $\\vec b\\cdot(\\vec c+\\vec a)=0$ and $\\vec c\\cdot(\\vec a+\\vec b)=0$.<br>Add the three. Each pair appears twice: $2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)=0$.<br>Now use $|\\vec a+\\vec b+\\vec c|^2=|\\vec a|^2+|\\vec b|^2+|\\vec c|^2+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)$.<br>$=2^2+3^2+6^2+0=4+9+36=49$<br>$|\\vec a+\\vec b+\\vec c|=\\sqrt{49}=7$.<br>Adding $2+3+6=11$ is wrong, because the vectors do not point the same way.",
       "trick": "If each vector is perpendicular to the sum of the other two, then $|\\vec a+\\vec b+\\vec c|=\\sqrt{|\\vec a|^2+|\\vec b|^2+|\\vec c|^2}$."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\vec d=t(\\vec a\\times\\vec b)=t(\\hat i+\\hat j+\\hat k)$. Then $\\vec c\\cdot\\vec d=t(2+1+3)=6t=12$, so $t=2$ and $\\vec d=2\\hat i+2\\hat j+2\\hat k$.",
+      "explanation": "$\\vec a\\times\\vec b$ is perpendicular to both $\\vec a$ and $\\vec b$. So any vector perpendicular to both is $\\vec d=t(\\vec a\\times\\vec b)$ for some number $t$.<br>$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&-1&0\\\\0&1&-1\\end{vmatrix}$<br>$=\\hat i(1-0)-\\hat j(-1-0)+\\hat k(1-0)=\\hat i+\\hat j+\\hat k$<br>So $\\vec d=t(\\hat i+\\hat j+\\hat k)$.<br>Use $\\vec c\\cdot\\vec d=12$: $t(2\\cdot1+1\\cdot1+3\\cdot1)=6t=12$, so $t=2$.<br>$\\vec d=2\\hat i+2\\hat j+2\\hat k$.",
       "trick": "A vector perpendicular to two non-parallel vectors $\\vec a$ and $\\vec b$ is $t(\\vec a\\times\\vec b)$. Use the extra condition to find $t$."
     }
   ]

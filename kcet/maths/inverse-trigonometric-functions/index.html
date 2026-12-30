@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$\pi$</li><li>$\pi/2$</li><li>$2\pi$</li><li>$0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\pi/2$</p>
-<p class="trick"><b>Trick:</b> $\sin^{-1}x+\cos^{-1}x=\pi/2$ always. Instant answer, no computation.</p><div>This is a standard identity valid for all $x\in[-1,1]$.</div>
+<p class="trick"><b>Trick:</b> $\sin^{-1}x+\cos^{-1}x=\pi/2$ always. Instant answer, no computation.</p><div>This uses the fact that $\cos\left(\dfrac{\pi}{2}-\theta\right)=\sin\theta$.<br>Let $\sin^{-1}x=\theta$, where $x\in[-1,1]$. Then $x=\sin\theta=\cos\left(\dfrac{\pi}{2}-\theta\right)$.<br>The angle $\dfrac{\pi}{2}-\theta$ lies in $[0,\pi]$, so $\cos^{-1}x=\dfrac{\pi}{2}-\theta$.<br>Adding, $\sin^{-1}x+\cos^{-1}x=\theta+\dfrac{\pi}{2}-\theta=\dfrac{\pi}{2}$.<br>Check with $x=\dfrac12$: $\dfrac{\pi}{6}+\dfrac{\pi}{3}=\dfrac{\pi}{2}$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>$\pi/2$</li><li>$\pi/3$</li><li>$\pi/6$</li><li>$\pi/4$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\pi/6$</p>
-<p class="trick"><b>Trick:</b> $\csc\theta=2\Rightarrow\sin\theta=1/2\Rightarrow\theta=\pi/6$.</p><div>$\csc(\pi/6)=1/\sin(\pi/6)=1/(1/2)=2$, and $\pi/6$ lies in the principal range.</div>
+<p class="trick"><b>Trick:</b> $\csc\theta=2\Rightarrow\sin\theta=1/2\Rightarrow\theta=\pi/6$.</p><div>$\csc^{-1}(2)$ is the angle $\theta$ with $\csc\theta=2$. The principal range is $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ without $0$.<br>Cosecant is the reciprocal of sine: $\csc\theta=\dfrac{1}{\sin\theta}$.<br>So $\dfrac{1}{\sin\theta}=2$, which gives $\sin\theta=\dfrac12$.<br>From the standard table, $\sin\dfrac{\pi}{6}=\dfrac12$, and $\dfrac{\pi}{6}$ is in the range.<br>So $\csc^{-1}(2)=\dfrac{\pi}{6}$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>$[0,\pi]$</li><li>$\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]-\{0\}$</li><li>$[0,\pi]-\left\{\dfrac{\pi}{2}\right\}$</li><li>$(0,\pi)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $[0,\pi]-\left\{\dfrac{\pi}{2}\right\}$</p>
-<p class="trick"><b>Trick:</b> $\sec^{-1}$ range is $[0,\pi]$ minus the undefined point $\pi/2$.</p><div>The principal branch of $\sec^{-1}x$ has range $[0,\pi]$ excluding $\dfrac{\pi}{2}$ (where secant is undefined).</div>
+<p class="trick"><b>Trick:</b> $\sec^{-1}$ range is $[0,\pi]$ minus the undefined point $\pi/2$.</p><div>The principal branch is the interval of angles chosen so that each allowed $x$ gives exactly one angle.<br>$\sec\theta=\dfrac{1}{\cos\theta}$, so $\sec^{-1}$ uses the same interval as $\cos^{-1}$, which is $[0,\pi]$.<br>At $\theta=\dfrac{\pi}{2}$, $\cos\theta=0$, so $\sec\theta$ is not defined. This angle must be removed.<br>So the range is $[0,\pi]-\left\{\dfrac{\pi}{2}\right\}$.<br>$\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]-\{0\}$ is the range of $\csc^{-1}x$.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$\sqrt3/2$</li><li>$0$</li><li>$1$</li><li>$1/2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $1$</p>
-<p class="trick"><b>Trick:</b> Evaluate the inner inverse first, then simply add the angles.</p><div>$\sin^{-1}(-1/2)=-\pi/6$, so expression $=\sin(\pi/3+\pi/6)=\sin(\pi/2)=1$.</div>
+<p class="trick"><b>Trick:</b> Evaluate the inner inverse first, then simply add the angles.</p><div>Work out the inner inverse first, using $\sin^{-1}(-x)=-\sin^{-1}x$.<br>$\sin\dfrac{\pi}{6}=\dfrac12$, so $\sin^{-1}\left(-\dfrac12\right)=-\dfrac{\pi}{6}$.<br>Put it in: $\dfrac{\pi}{3}-\left(-\dfrac{\pi}{6}\right)=\dfrac{\pi}{3}+\dfrac{\pi}{6}$.<br>$\dfrac{2\pi}{6}+\dfrac{\pi}{6}=\dfrac{3\pi}{6}=\dfrac{\pi}{2}$.<br>So the value is $\sin\dfrac{\pi}{2}=1$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>It passes through $(1,\pi)$</li><li>It has vertical asymptotes at $x=\pm\dfrac{\pi}{2}$</li><li>It is bounded between $-\pi$ and $\pi$ and is decreasing</li><li>It has horizontal asymptotes at $y=\pm\dfrac{\pi}{2}$ and is increasing</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> It has horizontal asymptotes at $y=\pm\dfrac{\pi}{2}$ and is increasing</p>
-<p class="trick"><b>Trick:</b> $\tan^{-1}x$ is increasing with horizontal asymptotes $y=\pm\pi/2$, no vertical ones.</p><div>$\tan^{-1}x$ is strictly increasing on $\mathbb{R}$ with $\displaystyle\lim_{x\to\pm\infty}\tan^{-1}x=\pm\dfrac{\pi}{2}$, giving horizontal asymptotes $y=\pm\dfrac{\pi}{2}$.</div>
+<p class="trick"><b>Trick:</b> $\tan^{-1}x$ is increasing with horizontal asymptotes $y=\pm\pi/2$, no vertical ones.</p><div>An asymptote is a line that the graph gets closer and closer to but never touches.<br>$\tan^{-1}x$ is an angle between $-\dfrac{\pi}{2}$ and $\dfrac{\pi}{2}$. As $x$ becomes very large, the angle gets close to $\dfrac{\pi}{2}$. As $x$ becomes very large and negative, it gets close to $-\dfrac{\pi}{2}$.<br>So the horizontal lines $y=\pm\dfrac{\pi}{2}$ are asymptotes.<br>A bigger tangent value means a bigger angle in this range, so the graph is increasing.<br>The vertical lines $x=\pm\dfrac{\pi}{2}$ are asymptotes of $y=\tan x$, not of $y=\tan^{-1}x$.<br>The graph passes through $\left(1,\dfrac{\pi}{4}\right)$, not $(1,\pi)$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$-5\pi/6$</li><li>$7\pi/6$</li><li>$\pi/6$</li><li>$5\pi/6$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $5\pi/6$</p>
-<p class="trick"><b>Trick:</b> Reduce the angle into $[0,\pi]$ using cosine symmetry before reading it off.</p><div>$7\pi/6$ is outside $[0,\pi]$. Using $\cos(2\pi-\theta)=\cos\theta$, $\cos(7\pi/6)=\cos(2\pi-7\pi/6)=\cos(5\pi/6)$, and $5\pi/6\in[0,\pi]$, so the answer is $5\pi/6$.</div>
+<p class="trick"><b>Trick:</b> Reduce the angle into $[0,\pi]$ using cosine symmetry before reading it off.</p><div>$\cos^{-1}(\cos\theta)=\theta$ is true only when $\theta$ lies in $[0,\pi]$, the principal range of $\cos^{-1}$.<br>$\dfrac{7\pi}{6}$ is bigger than $\pi$, so the answer is not $\dfrac{7\pi}{6}$.<br>Use $\cos(2\pi-\theta)=\cos\theta$ to get an angle inside the range.<br>$2\pi-\dfrac{7\pi}{6}=\dfrac{12\pi-7\pi}{6}=\dfrac{5\pi}{6}$, so $\cos\dfrac{7\pi}{6}=\cos\dfrac{5\pi}{6}$.<br>$\dfrac{5\pi}{6}$ is in $[0,\pi]$, so the answer is $\dfrac{5\pi}{6}$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$\dfrac{56}{33}$</li><li>$\dfrac{63}{16}$</li><li>$\dfrac{33}{56}$</li><li>$\dfrac{16}{63}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{63}{16}$</p>
-<p class="trick"><b>Trick:</b> Convert each term to $\tan^{-1}$ form via a triangle, then apply $\tan(A+B)$.</p><div>$\sin^{-1}\frac{5}{13}=\tan^{-1}\frac{5}{12}$ and $\cos^{-1}\frac35=\tan^{-1}\frac43$. Using $\tan(A+B)=\dfrac{\frac{5}{12}+\frac{4}{3}}{1-\frac{5}{12}\cdot\frac{4}{3}}=\dfrac{\frac{5+16}{12}}{1-\frac{20}{36}}=\dfrac{\frac{21}{12}}{\frac{16}{36}}=\dfrac{21}{12}\times\dfrac{36}{16}=\dfrac{63}{16}$.</div>
+<p class="trick"><b>Trick:</b> Convert each term to $\tan^{-1}$ form via a triangle, then apply $\tan(A+B)$.</p><div>Let $A=\sin^{-1}\dfrac{5}{13}$ and $B=\cos^{-1}\dfrac35$. We need $\tan(A+B)=\dfrac{\tan A+\tan B}{1-\tan A\tan B}$.<br>$\sin A=\dfrac{5}{13}$, so $\cos A=\sqrt{1-\dfrac{25}{169}}=\dfrac{12}{13}$ and $\tan A=\dfrac{\sin A}{\cos A}=\dfrac{5}{12}$.<br>$\cos B=\dfrac35$, so $\sin B=\sqrt{1-\dfrac{9}{25}}=\dfrac45$ and $\tan B=\dfrac43$.<br>Top: $\dfrac{5}{12}+\dfrac43=\dfrac{5+16}{12}=\dfrac{21}{12}=\dfrac74$.<br>Bottom: $1-\dfrac{5}{12}\times\dfrac43=1-\dfrac{20}{36}=\dfrac{16}{36}=\dfrac49$.<br>$\tan(A+B)=\dfrac74\div\dfrac49=\dfrac74\times\dfrac94=\dfrac{63}{16}$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/inverse-trigonometric-functions?tab=practice">Practise all 40 questions free →</a></p>

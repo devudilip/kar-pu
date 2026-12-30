@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$50\,\Omega$</li><li>25 $\Omega$</li><li>$100\,\Omega$</li><li>$157\,\Omega$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $157\,\Omega$</p>
-<p class="trick"><b>Trick:</b> $X_L=2\pi fL$. Plug in directly, don't forget the $2\pi$.</p><div>$X_L = \omega L = 2\pi fL = 2\pi\times50\times0.5 = 157\,\Omega$.</div>
+<p class="trick"><b>Trick:</b> $X_L=2\pi fL$. Plug in directly, don't forget the $2\pi$.</p><div>Inductive reactance is the opposition an inductor offers to ac: $X_L=\omega L=2\pi fL$.<br>Here $f$ is the frequency in Hz and $L$ is the inductance in henry.<br>$f=50$ Hz and $L=0.5$ H.<br>$X_L=2\times3.14\times50\times0.5$<br>$X_L=314\times0.5=157\,\Omega$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>maximum</li><li>infinite</li><li>half of maximum</li><li>zero</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> zero</p>
-<p class="trick"><b>Trick:</b> LC oscillation: all energy in C means zero magnetic energy, so current is exactly zero.</p><div>Energy oscillates between $C$ (as $Q^2/2C$) and $L$ (as $LI^2/2$); when all energy is electrical (in $C$), the magnetic energy and hence current is zero.</div>
+<p class="trick"><b>Trick:</b> LC oscillation: all energy in C means zero magnetic energy, so current is exactly zero.</p><div>In an LC circuit with no resistance, the total energy stays constant. It moves back and forth between the capacitor and the inductor.<br>Energy in the capacitor $=\dfrac{Q^2}{2C}$, where $Q$ is the charge. Energy in the inductor $=\dfrac12LI^2$, where $I$ is the current.<br>When all the energy is in the capacitor, the inductor has none: $\dfrac12LI^2=0$.<br>$L$ is not zero, so $I=0$.<br>The current is maximum at the opposite moment, when all the energy is in the inductor.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$10^3$ rad/s</li><li>$10^5$ rad/s</li><li>$3.14\times10^4$ rad/s</li><li>$10^4$ rad/s</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $10^4$ rad/s</p>
-<p class="trick"><b>Trick:</b> $\omega=1/\sqrt{LC}$. Same formula whether asked as $f_0$ or $\omega$, watch which is wanted.</p><div>$\omega=\dfrac{1}{\sqrt{LC}}=\dfrac{1}{\sqrt{0.01\times10^{-6}}}=\dfrac{1}{\sqrt{10^{-8}}}=\dfrac{1}{10^{-4}}=10^4$ rad/s.</div>
+<p class="trick"><b>Trick:</b> $\omega=1/\sqrt{LC}$. Same formula whether asked as $f_0$ or $\omega$, watch which is wanted.</p><div>The natural angular frequency of an LC circuit is $\omega=\dfrac{1}{\sqrt{LC}}$, where $L$ is the inductance and $C$ is the capacitance.<br>$L=0.01$ H $=10^{-2}$ H and $C=1\,\mu$F $=10^{-6}$ F.<br>$LC=10^{-2}\times10^{-6}=10^{-8}$.<br>$\sqrt{LC}=\sqrt{10^{-8}}=10^{-4}$ s.<br>$\omega=\dfrac{1}{10^{-4}}=10^4$ rad/s.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>800 V, 1.25 A</li><li>50 V, 16 A</li><li>800 V, 1 A</li><li>50 V, 20 A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 800 V, 1 A</p>
-<p class="trick"><b>Trick:</b> Get voltage from the turns ratio. Get current from output power, which is efficiency times input power.</p><div>$V_s=200\times\dfrac{400}{100}=800$ V. Input power $=200\times5=1000$ W. Output power $=0.8\times1000=800$ W. So $I_s=\dfrac{800}{800}=1$ A.</div>
+<p class="trick"><b>Trick:</b> Get voltage from the turns ratio. Get current from output power, which is efficiency times input power.</p><div>Turns rule: $\dfrac{V_s}{V_p}=\dfrac{N_s}{N_p}$, where $N$ is the number of turns, $p$ means primary and $s$ means secondary.<br>$V_s=200\times\dfrac{400}{100}=800$ V.<br>Input power $=V_pI_p=200\times5=1000$ W.<br>Efficiency $=\dfrac{\text{output power}}{\text{input power}}$, so output power $=0.8\times1000=800$ W.<br>Output power $=V_sI_s$, so $I_s=\dfrac{800}{800}=1$ A.<br>The value 1.25 A is for an ideal transformer (100% efficiency), so it is wrong here.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>100 W</li><li>200 W</li><li>800 W</li><li>400 W</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 400 W</p>
-<p class="trick"><b>Trick:</b> If the LR and CR parts give equal phase angles, then $X_L=X_C$ and the LCR circuit is at resonance.</p><div>Without C: $X_L=R\tan60^\circ$. Without L: $X_C=R\tan60^\circ$. So $X_L=X_C$ and the full circuit is at resonance with $Z=R$. $P=\dfrac{V^2}{R}=\dfrac{200^2}{100}=400$ W.</div>
+<p class="trick"><b>Trick:</b> If the LR and CR parts give equal phase angles, then $X_L=X_C$ and the LCR circuit is at resonance.</p><div>The phase angle $\phi$ between voltage and current is given by $\tan\phi=\dfrac{\text{reactance}}{R}$.<br>Capacitor removed (only $L$ and $R$): $\tan60^\circ=\dfrac{X_L}{R}$, so $X_L=R\tan60^\circ$.<br>Inductor removed (only $C$ and $R$): $\tan60^\circ=\dfrac{X_C}{R}$, so $X_C=R\tan60^\circ$.<br>So $X_L=X_C$. The full LCR circuit is at resonance and its impedance is $Z=R=100\,\Omega$.<br>At resonance the power is $P=\dfrac{V_{rms}^2}{R}=\dfrac{200\times200}{100}=400$ W.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$160\,\Omega$</li><li>$240\,\Omega$</li><li>$320\,\Omega$</li><li>$400\,\Omega$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $320\,\Omega$</p>
-<p class="trick"><b>Trick:</b> The voltages of a resistor and a pure inductor in series add as $V^2=V_R^2+V_L^2$, not directly.</p><div>Lamp current $I=\dfrac{60}{120}=0.5$ A. Voltage across the inductor $V_L=\sqrt{200^2-120^2}=160$ V. So $X_L=\dfrac{160}{0.5}=320\,\Omega$.</div>
+<p class="trick"><b>Trick:</b> The voltages of a resistor and a pure inductor in series add as $V^2=V_R^2+V_L^2$, not directly.</p><div>To glow normally, the lamp must get its rated 120 V and its rated current.<br>Lamp current: $I=\dfrac{P}{V}=\dfrac{60}{120}=0.5$ A. The inductor is in series, so it carries the same 0.5 A.<br>The lamp is a resistor. Its voltage $V_R$ and the inductor voltage $V_L$ are $90^\circ$ out of phase, so $V^2=V_R^2+V_L^2$.<br>$V_L=\sqrt{200^2-120^2}=\sqrt{40000-14400}=\sqrt{25600}=160$ V.<br>Reactance: $X_L=\dfrac{V_L}{I}=\dfrac{160}{0.5}=320\,\Omega$.<br>Taking $V_L=200-120=80$ V gives $160\,\Omega$. This is wrong because the two voltages are not in phase.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/physics/alternating-current?tab=practice">Practise all 60 questions free →</a></p>

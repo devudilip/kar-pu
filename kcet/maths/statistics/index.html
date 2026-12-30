@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>20%</li><li>25%</li><li>50%</li><li>5%</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 20%</p>
-<p class="trick"><b>Trick:</b> $CV=\dfrac{\sigma}{\bar x}\times100\%$. Plug straight in.</p><div>$CV=\dfrac{\sigma}{\bar x}\times100=\dfrac{5}{25}\times100=20\%$.</div>
+<p class="trick"><b>Trick:</b> $CV=\dfrac{\sigma}{\bar x}\times100\%$. Plug straight in.</p><div>Coefficient of variation (CV) gives the standard deviation as a percentage of the mean.<br>$CV=\dfrac{\sigma}{\bar x}\times100$, where $\sigma$ is the standard deviation and $\bar x$ is the mean.<br>Here $\sigma=5$ and $\bar x=25$.<br>$CV=\dfrac{5}{25}\times100=20\%$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>4</li><li>256</li><li>8</li><li>16</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 4</p>
-<p class="trick"><b>Trick:</b> SD $=\sqrt{\text{variance}}$, just take the square root.</p><div>$\sigma=\sqrt{\text{variance}}=\sqrt{16}=4$.</div>
+<p class="trick"><b>Trick:</b> SD $=\sqrt{\text{variance}}$, just take the square root.</p><div>Standard deviation is the positive square root of variance: $\sigma=\sqrt{\text{variance}}$.<br>Here the variance is $16$.<br>$\sigma=\sqrt{16}=4$.<br>The option 256 comes from squaring 16, which is the wrong direction.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>zero</li><li>a fraction</li><li>positive</li><li>negative</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> negative</p>
-<p class="trick"><b>Trick:</b> SD is a square root of a non-negative number: never negative.</p><div>SD is the non-negative square root of variance, so it can never be negative.</div>
+<p class="trick"><b>Trick:</b> SD is a square root of a non-negative number: never negative.</p><div>Standard deviation is defined as the non-negative square root of variance: $\sigma=\sqrt{\dfrac1n\sum(x_i-\bar x)^2}$, where $\bar x$ is the mean and $n$ is the number of values.<br>The squares under the root are never negative, and the symbol $\sqrt{\ }$ always gives the value that is 0 or positive.<br>So SD can never be negative.<br>It can be zero (when all values are equal), and it can be a fraction or any positive number.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>remains unchanged</li><li>becomes 3 times the original</li><li>becomes 9 times the original</li><li>becomes 6 times the original</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> becomes 9 times the original</p>
-<p class="trick"><b>Trick:</b> Scaling data by $k$ multiplies variance by $k^2$.</p><div>Multiplying each value by $k$ multiplies every deviation by $k$, so variance (a squared quantity) scales by $k^2=9$.</div>
+<p class="trick"><b>Trick:</b> Scaling data by $k$ multiplies variance by $k^2$.</p><div>Rule: if every value is multiplied by $k$, the variance is multiplied by $k^2$.<br>Reason: the mean $\bar x$ also becomes $3\bar x$, so each new deviation is $3x_i-3\bar x=3(x_i-\bar x)$.<br>Variance uses squared deviations: $[3(x_i-\bar x)]^2=9(x_i-\bar x)^2$.<br>Every square becomes 9 times, so the variance becomes 9 times the original.<br>The tempting answer "3 times" is true for the standard deviation, not the variance.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>1</li><li>0.2</li><li>5</li><li>25</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 1</p>
-<p class="trick"><b>Trick:</b> Dividing by $k$ scales variance by $1/k^2$.</p><div>Dividing by a constant $k$ scales variance by $k^2$: $25\times(1/5)^2=25/25=1$.</div>
+<p class="trick"><b>Trick:</b> Dividing by $k$ scales variance by $1/k^2$.</p><div>Rule: if every value is multiplied by $k$, the variance is multiplied by $k^2$, because variance uses squared deviations.<br>Dividing by 5 is the same as multiplying by $k=\dfrac15$.<br>New variance $=\left(\dfrac15\right)^2\times25=\dfrac{1}{25}\times25=1$.<br>The tempting answer 5 comes from dividing the variance by 5 instead of by $5^2$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\sum x^2}{n}-\left(\dfrac{\sum x}{n}\right)^2$</li><li>$\left(\dfrac{\sum x}{n}\right)^2-\dfrac{\sum x^2}{n}$</li><li>$\dfrac{\sum x}{n}-\dfrac{\sum x^2}{n}$</li><li>$\dfrac{\sum x^2}{n}+\left(\dfrac{\sum x}{n}\right)^2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{\sum x^2}{n}-\left(\dfrac{\sum x}{n}\right)^2$</p>
-<p class="trick"><b>Trick:</b> Shortcut variance formula: mean of squares minus square of mean.</p><div>Variance equals the mean of the squares minus the square of the mean: $\sigma^2=\dfrac{\sum x^2}{n}-\bar x^2$.</div>
+<p class="trick"><b>Trick:</b> Shortcut variance formula: mean of squares minus square of mean.</p><div>Start from the definition: $\sigma^2=\dfrac1n\sum(x-\bar x)^2$, where $\bar x=\dfrac{\sum x}{n}$ is the mean.<br>Expand the square: $\sigma^2=\dfrac{\sum x^2}{n}-2\bar x\cdot\dfrac{\sum x}{n}+\bar x^2$.<br>Since $\dfrac{\sum x}{n}=\bar x$, this becomes $\dfrac{\sum x^2}{n}-2\bar x^2+\bar x^2=\dfrac{\sum x^2}{n}-\bar x^2$.<br>So $\sigma^2=\dfrac{\sum x^2}{n}-\left(\dfrac{\sum x}{n}\right)^2$.<br>In words: mean of the squares minus square of the mean. The reverse order would give a negative or zero value, which a variance with any spread cannot be.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>12 and 32</li><li>12 and 20</li><li>8 and 16</li><li>12 and 16</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 12 and 16</p>
-<p class="trick"><b>Trick:</b> Adding a constant shifts the mean by that amount but leaves variance untouched.</p><div>Adding a constant shifts the mean by that constant (new mean $=8+4=12$) but leaves the variance unchanged (still 16).</div>
+<p class="trick"><b>Trick:</b> Adding a constant shifts the mean by that amount but leaves variance untouched.</p><div>Rule: adding a constant $a$ to every value adds $a$ to the mean but does not change the variance.<br>New mean $=8+4=12$.<br>Variance depends on the deviations from the mean: $(x_i+4)-(\bar x+4)=x_i-\bar x$, where $\bar x$ is the old mean.<br>The deviations are the same as before, so the variance stays $16$.<br>New mean and variance: 12 and 16.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$2\sigma^2$</li><li>$\sigma^2$</li><li>$\sigma^2/2$</li><li>$4\sigma^2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $4\sigma^2$</p>
-<p class="trick"><b>Trick:</b> Multiplying every term by $k$ multiplies variance by $k^2$.</p><div>Multiplying every observation by $k$ multiplies variance by $k^2$; here $k=2$, so the new variance is $4\sigma^2$.</div>
+<p class="trick"><b>Trick:</b> Multiplying every term by $k$ multiplies variance by $k^2$.</p><div>Variance is the average of the squared deviations $(x_i-\bar x)^2$, where $\bar x$ is the mean.<br>When every value is doubled, the new mean is $2\bar x$.<br>New deviation $=2x_i-2\bar x=2(x_i-\bar x)$.<br>Its square $=4(x_i-\bar x)^2$, so every square becomes 4 times.<br>New variance $=4\sigma^2$.<br>Quick rule: multiplying the data by $k$ multiplies the variance by $k^2$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/statistics?tab=practice">Practise all 40 questions free →</a></p>

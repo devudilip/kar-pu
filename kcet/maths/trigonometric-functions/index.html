@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$\dfrac12$</li><li>$0$</li><li>$\dfrac{1}{\sqrt2}$</li><li>$1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $1$</p>
-<p class="trick"><b>Trick:</b> Identify the standard angle first, then apply $\sin2x=2\sin x\cos x$.</p><div>$x = \pi/4$ (since $\sin x = 1/\sqrt2$ in QI), so $\sin2x = \sin(\pi/2) = 1$.</div>
+<p class="trick"><b>Trick:</b> Identify the standard angle first, then apply $\sin2x=2\sin x\cos x$.</p><div>Formula (sine of a double angle): $\sin2x = 2\sin x\cos x$.<br>Find $\cos x$ from $\cos^2x = 1-\sin^2x = 1-\dfrac12 = \dfrac12$. In the first quadrant cosine is positive, so $\cos x = \dfrac{1}{\sqrt2}$.<br>$\sin2x = 2\times\dfrac{1}{\sqrt2}\times\dfrac{1}{\sqrt2} = 1$.<br>Quick way: $\sin x = \dfrac{1}{\sqrt2}$ in the first quadrant means $x = 45^\circ$, so $\sin2x = \sin90^\circ = 1$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>$(-1,1)$</li><li>$\mathbb R$</li><li>$[-1,1]$</li><li>$[0,1]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $[-1,1]$</p>
-<p class="trick"><b>Trick:</b> $\cos x$ range is always the closed interval $[-1,1]$.</p><div>Cosine takes all values from $-1$ to $1$, inclusive.</div>
+<p class="trick"><b>Trick:</b> $\cos x$ range is always the closed interval $[-1,1]$.</p><div>The range is the set of all values the function can take.<br>On the unit circle (radius 1), $\cos x$ is the x-coordinate of a point, so it can never be less than $-1$ or more than $1$.<br>The end values are reached: $\cos0 = 1$ and $\cos\pi = -1$.<br>So both ends are included, and we use square brackets: $[-1,1]$.<br>$(-1,1)$ is wrong because round brackets leave out $-1$ and $1$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1+\tan^2\theta}{1-\tan^2\theta}$</li><li>$\dfrac{1-\tan^2\theta}{1+\tan^2\theta}$</li><li>$\dfrac{2\tan\theta}{1+\tan^2\theta}$</li><li>$\dfrac{\tan^2\theta-1}{\tan^2\theta+1}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{1-\tan^2\theta}{1+\tan^2\theta}$</p>
-<p class="trick"><b>Trick:</b> Divide $\cos2\theta=\cos^2-\sin^2$ by $1$ written as $\cos^2+\sin^2$, in terms of $\tan$.</p><div>Dividing $\cos2\theta = \cos^2\theta-\sin^2\theta$ by $\cos^2\theta+\sin^2\theta=1$ and dividing num/denom by $\cos^2\theta$ gives $\cos2\theta = \dfrac{1-\tan^2\theta}{1+\tan^2\theta}$.</div>
+<p class="trick"><b>Trick:</b> Divide $\cos2\theta=\cos^2-\sin^2$ by $1$ written as $\cos^2+\sin^2$, in terms of $\tan$.</p><div>Start with the double angle formula: $\cos2\theta = \cos^2\theta - \sin^2\theta$.<br>Since $\cos^2\theta + \sin^2\theta = 1$, dividing by it changes nothing: $\cos2\theta = \dfrac{\cos^2\theta - \sin^2\theta}{\cos^2\theta + \sin^2\theta}$.<br>Divide every term on top and bottom by $\cos^2\theta$, and use $\dfrac{\sin\theta}{\cos\theta} = \tan\theta$.<br>$\cos2\theta = \dfrac{1-\tan^2\theta}{1+\tan^2\theta}$.<br>The option $\dfrac{2\tan\theta}{1+\tan^2\theta}$ is the formula for $\sin2\theta$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$-\dfrac{\sqrt3}{2}$</li><li>$\dfrac{\sqrt3}{2}$</li><li>$-\dfrac12$</li><li>$\dfrac12$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac12$</p>
-<p class="trick"><b>Trick:</b> Cosine is even: $\cos(-\theta)=\cos\theta$.</p><div>Cosine is an even function, so $\cos(-60^\circ) = \cos60^\circ = \dfrac12$.</div>
+<p class="trick"><b>Trick:</b> Cosine is even: $\cos(-\theta)=\cos\theta$.</p><div>Fact: cosine is an even function. This means $\cos(-\theta) = \cos\theta$, so the minus sign inside makes no difference.<br>So $\cos(-60^\circ) = \cos60^\circ$.<br>$\cos60^\circ = \dfrac12$.<br>$-\dfrac12$ is a common mistake. The minus sign comes outside for sine, $\sin(-\theta) = -\sin\theta$, but not for cosine.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$2$</li><li>$3$</li><li>$4$</li><li>$1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $3$</p>
-<p class="trick"><b>Trick:</b> In $[0, 2\pi]$, $\sin x = k$ has two solutions when $0 < k < 1$, but only one when $k = 1$.</p><div>Factorise: $(2\sin x - 1)(\sin x - 1) = 0$. $\sin x = \dfrac12$ gives $x = \dfrac{\pi}{6}, \dfrac{5\pi}{6}$. $\sin x = 1$ gives $x = \dfrac{\pi}{2}$. There are $3$ solutions.</div>
+<p class="trick"><b>Trick:</b> In $[0, 2\pi]$, $\sin x = k$ has two solutions when $0 < k < 1$, but only one when $k = 1$.</p><div>Treat it as a quadratic. Put $s = \sin x$: $2s^2-3s+1 = 0$.<br>Split the middle term: $2s^2-2s-s+1 = 0$, so $(2s-1)(s-1) = 0$.<br>So $\sin x = \dfrac12$ or $\sin x = 1$.<br>$\sin x = \dfrac12$: sine is positive in the first and second quadrants, so $x = \dfrac{\pi}{6}$ or $x = \pi-\dfrac{\pi}{6} = \dfrac{5\pi}{6}$.<br>$\sin x = 1$: only $x = \dfrac{\pi}{2}$ in $[0,2\pi]$.<br>Total: $2+1 = 3$ solutions.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$\dfrac{63}{65}$</li><li>$\dfrac{16}{65}$</li><li>$\dfrac{33}{65}$</li><li>$\dfrac{56}{65}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{63}{65}$</p>
-<p class="trick"><b>Trick:</b> Find missing ratios via Pythagoras, then apply $\sin(A+B)$.</p><div>$\cos A = 4/5$, $\sin B = 12/13$. $\sin(A+B) = \sin A\cos B+\cos A\sin B = \dfrac{3}{5}\cdot\dfrac{5}{13}+\dfrac{4}{5}\cdot\dfrac{12}{13} = \dfrac{15+48}{65} = \dfrac{63}{65}$.</div>
+<p class="trick"><b>Trick:</b> Find missing ratios via Pythagoras, then apply $\sin(A+B)$.</p><div>Formula (sine of a sum): $\sin(A+B) = \sin A\cos B+\cos A\sin B$. We still need $\cos A$ and $\sin B$.<br>Use $\sin^2\theta+\cos^2\theta = 1$. Both angles are acute, so take positive roots.<br>$\cos A = \sqrt{1-\dfrac{9}{25}} = \sqrt{\dfrac{16}{25}} = \dfrac45$.<br>$\sin B = \sqrt{1-\dfrac{25}{169}} = \sqrt{\dfrac{144}{169}} = \dfrac{12}{13}$.<br>$\sin(A+B) = \dfrac35\cdot\dfrac{5}{13}+\dfrac45\cdot\dfrac{12}{13} = \dfrac{15}{65}+\dfrac{48}{65} = \dfrac{63}{65}$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$x = 2n\pi + \dfrac{\pi}{3}$</li><li>$x = n\pi + \dfrac{\pi}{6}$</li><li>$x = 2n\pi + \dfrac{\pi}{6}$</li><li>$x = 2n\pi \pm \dfrac{\pi}{6}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $x = 2n\pi + \dfrac{\pi}{6}$</p>
-<p class="trick"><b>Trick:</b> For $a\sin x + b\cos x = c$, divide both sides by $\sqrt{a^2+b^2}$. Then write the left side as a single cosine.</p><div>Divide by 2: $\dfrac12\sin x + \dfrac{\sqrt3}{2}\cos x = 1$. This is $\cos\left(x - \dfrac{\pi}{6}\right) = 1$. So $x - \dfrac{\pi}{6} = 2n\pi$ and $x = 2n\pi + \dfrac{\pi}{6}$.</div>
+<p class="trick"><b>Trick:</b> For $a\sin x + b\cos x = c$, divide both sides by $\sqrt{a^2+b^2}$. Then write the left side as a single cosine.</p><div>Method: for $a\sin x+b\cos x$, divide by $\sqrt{a^2+b^2}$. Here it is $\sqrt{1+3} = 2$.<br>This gives $\dfrac12\sin x+\dfrac{\sqrt3}{2}\cos x = 1$.<br>Since $\cos\dfrac{\pi}{6} = \dfrac{\sqrt3}{2}$ and $\sin\dfrac{\pi}{6} = \dfrac12$, the left side is $\cos x\cos\dfrac{\pi}{6}+\sin x\sin\dfrac{\pi}{6}$.<br>By the formula $\cos(A-B) = \cos A\cos B+\sin A\sin B$, this is $\cos\left(x-\dfrac{\pi}{6}\right) = 1$.<br>Cosine is 1 only at $0, \pm2\pi, \pm4\pi, \ldots$, so $x-\dfrac{\pi}{6} = 2n\pi$.<br>So $x = 2n\pi+\dfrac{\pi}{6}$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/trigonometric-functions?tab=practice">Practise all 60 questions free →</a></p>

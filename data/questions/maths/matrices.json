@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$(3\\times4)(4\\times2) = 3\\times2$. Note $BA$ is not defined.",
+      "explanation": "Rule: $AB$ is defined only when the number of columns of $A$ equals the number of rows of $B$. Then the order of $AB$ is (rows of $A$) $\\times$ (columns of $B$).<br>$A$ is $3\\times4$, so it has 3 rows and 4 columns.<br>$B$ is $4\\times2$, so it has 4 rows and 2 columns.<br>Columns of $A$ = 4 = rows of $B$, so $AB$ is defined.<br>Order of $AB$ = $3\\times2$.<br>Note that $BA$ is not defined, because $B$ has 2 columns but $A$ has 3 rows.",
       "trick": "Order of $AB=$ (rows of $A)\\times$(cols of $B$); cols of $A$ must equal rows of $B$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "4 entries, each with 2 choices: $2^4 = 16$.",
+      "explanation": "Counting rule: if each of $r$ places can be filled in $k$ ways, the total number of ways is $k\\times k\\times\\dots$ ($r$ times) $=k^r$.<br>A $2\\times2$ matrix has $2\\times2=4$ entries.<br>Each entry can be 0 or 1, so there are 2 choices for each.<br>Number of matrices $=2\\times2\\times2\\times2=2^4=16$.",
       "trick": "Count matrices: $2^{(\\text{number of entries})}$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$a_{ii} = -a_{ii} \\Rightarrow a_{ii} = 0$.",
+      "explanation": "Definition: $A$ is skew-symmetric if $A'=-A$, where $A'$ is the transpose (rows and columns interchanged).<br>In terms of entries, $a_{ji}=-a_{ij}$, where $a_{ij}$ is the entry in row $i$, column $j$.<br>On the diagonal the row and column numbers are equal, so put $j=i$: $a_{ii}=-a_{ii}$.<br>So $2a_{ii}=0$, which gives $a_{ii}=0$.<br>Every diagonal element is zero.",
       "trick": "Skew-symmetric $\\Rightarrow$ diagonal entries always $0$ (since $a_{ii}=-a_{ii}$)."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Reversal law for transpose of a product.",
+      "explanation": "Reversal law for transpose: the transpose of a product is the product of the transposes in reverse order, $(AB)'=B'A'$.<br>Here $A'$ means $A$ with its rows and columns interchanged.<br>Check with orders: let $A$ be $2\\times3$ and $B$ be $3\\times4$. Then $AB$ is $2\\times4$ and $(AB)'$ is $4\\times2$.<br>$B'$ is $4\\times3$ and $A'$ is $3\\times2$, so $B'A'$ is $4\\times2$, which matches.<br>$A'B'$ would be $(3\\times2)(4\\times3)$, which is not even defined. So $A'B'$ is wrong in general.",
       "trick": "Reversal law: $(AB)'=B'A'$. Order flips on transpose of a product."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$|A| = 4 - 6 = -2$. $A^{-1} = \\dfrac{1}{-2}\\begin{pmatrix}4 & -2\\\\ -3 & 1\\end{pmatrix} = \\begin{pmatrix}-2 & 1\\\\ 3/2 & -1/2\\end{pmatrix}$.",
+      "explanation": "Formula for the inverse: $A^{-1}=\\dfrac{1}{|A|}\\,\\text{adj}\\,A$, where $|A|$ is the determinant and $\\text{adj}\\,A$ is the adjoint.<br>For $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, $|A|=ad-bc$ and $\\text{adj}\\,A=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$ (swap the diagonal entries, change the signs of the other two).<br>$|A|=1\\times4-2\\times3=4-6=-2$.<br>$\\text{adj}\\,A=\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}$.<br>Divide each entry by $-2$: $A^{-1}=\\dfrac{1}{-2}\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}=\\begin{pmatrix}-2&1\\\\3/2&-1/2\\end{pmatrix}$.",
       "trick": "$A^{-1}=\\dfrac1{|A|}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$. Swap diagonal, negate off-diagonal."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$(I-A)^2 = I - 2A + A^2 = I - 2A + A = I - A$. Both $A$ and $I - A$ are idempotent.",
+      "explanation": "Facts used: $I$ is the identity matrix, so $IA=AI=A$ and $I^2=I$.<br>Expand: $(I-A)^2=(I-A)(I-A)=I^2-IA-AI+A^2$.<br>$=I-A-A+A^2=I-2A+A^2$.<br>It is given that $A^2=A$, so this becomes $I-2A+A$.<br>So $(I-A)^2=I-A$.",
       "trick": "Idempotent $A$ means $I-A$ is idempotent too; expand $(I-A)^2$ and simplify with $A^2=A$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|\\text{adj}A| = |A|^{n-1} = 5^2 = 25$.",
+      "explanation": "Formula: $|\\text{adj}\\,A|=|A|^{n-1}$, where $n$ is the order of the square matrix $A$ and $\\text{adj}\\,A$ is its adjoint.<br>Here $n=3$ and $|A|=5$.<br>$|\\text{adj}\\,A|=5^{3-1}=5^2=25$.<br>The option 125 is $5^3$, which comes from forgetting to subtract 1 from the power.",
       "trick": "$|\\text{adj}\\,A|=|A|^{n-1}$. Plug in $n$ and the given $|A|$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$AA' = \\begin{pmatrix}\\cos^2\\theta+\\sin^2\\theta & 0\\\\ 0 & \\sin^2\\theta+\\cos^2\\theta\\end{pmatrix} = I$. $A$ is orthogonal.",
+      "explanation": "$A'$ is the transpose of $A$: write the rows of $A$ as columns.<br>$A'=\\begin{pmatrix}\\cos\\theta&\\sin\\theta\\\\-\\sin\\theta&\\cos\\theta\\end{pmatrix}$.<br>Multiply each row of $A$ by each column of $A'$:<br>Row 1, column 1: $\\cos^2\\theta+\\sin^2\\theta=1$.<br>Row 1, column 2: $-\\cos\\theta\\sin\\theta+\\sin\\theta\\cos\\theta=0$.<br>Row 2, column 1: $\\sin\\theta\\cos\\theta-\\cos\\theta\\sin\\theta=0$.<br>Row 2, column 2: $\\sin^2\\theta+\\cos^2\\theta=1$.<br>So $AA'=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}=I$. A matrix with $AA'=I$ is called orthogonal.",
       "trick": "$\\cos^2\\theta+\\sin^2\\theta=1$ kills off-diagonal terms: rotation matrices are orthogonal."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$x + y = 6$, $xy = 8$ → $x^2 + y^2 = (x+y)^2 - 2xy = 36 - 16 = 20$.",
+      "explanation": "Rule: two matrices are equal when the entries in the same positions are equal.<br>Row 1, column 1 gives $x+y=6$.<br>Row 2, column 2 gives $xy=8$.<br>Identity: $(x+y)^2=x^2+2xy+y^2$, so $x^2+y^2=(x+y)^2-2xy$.<br>$x^2+y^2=6^2-2\\times8=36-16=20$.",
       "trick": "Use $(x+y)^2-2xy=x^2+y^2$ instead of solving for $x,y$ separately."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$A' = A$ and $A' = -A \\Rightarrow A = -A \\Rightarrow A = 0$.",
+      "explanation": "Symmetric means $A'=A$. Skew-symmetric means $A'=-A$. Here $A'$ is the transpose of $A$.<br>If both are true, the two values of $A'$ must be equal: $A=-A$.<br>Add $A$ to both sides: $2A=0$, so $A=0$.<br>So the matrix must be a zero matrix.<br>Diagonal, scalar and identity matrices are symmetric, but they are not skew-symmetric unless all their entries are 0.",
       "trick": "Only the zero matrix can be both symmetric and skew-symmetric."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$A^2 = \\begin{pmatrix}0\\cdot0+1\\cdot0 & 0\\cdot1+1\\cdot0\\\\ 0 & 0\\end{pmatrix} = 0$. $A$ is nilpotent.",
+      "explanation": "$A^2$ means $A\\times A$. Multiply each row of the first matrix by each column of the second and add.<br>Row 1, column 1: $0\\times0+1\\times0=0$.<br>Row 1, column 2: $0\\times1+1\\times0=0$.<br>Row 2, column 1: $0\\times0+0\\times0=0$.<br>Row 2, column 2: $0\\times1+0\\times0=0$.<br>So $A^2=\\begin{pmatrix}0&0\\\\0&0\\end{pmatrix}=0$, the zero matrix.<br>A matrix with some power equal to the zero matrix is called nilpotent.",
       "trick": "A $2\\times2$ matrix with only one non-zero entry, off the main diagonal, always squares to zero. (A $3\\times3$ strictly triangular matrix may need $A^3$ to reach zero.)"
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Powers of a diagonal matrix are obtained by raising each diagonal entry to that power.",
+      "explanation": "A diagonal matrix has zeros everywhere except on the main diagonal.<br>Find $A^2$: $\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}=\\begin{pmatrix}2\\times2+0&0\\\\0&0+3\\times3\\end{pmatrix}=\\begin{pmatrix}2^2&0\\\\0&3^2\\end{pmatrix}$.<br>Multiply by $A$ again: $A^3=\\begin{pmatrix}2^3&0\\\\0&3^3\\end{pmatrix}$.<br>Each multiplication by $A$ gives one more factor 2 in the first place and one more factor 3 in the last place.<br>So $A^n=\\begin{pmatrix}2^n&0\\\\0&3^n\\end{pmatrix}$.",
       "trick": "Diagonal matrix power: raise each diagonal entry to that power."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$|kA| = k^n|A| = 27\\times2 = 54$.",
+      "explanation": "Formula: $|kA|=k^n|A|$, where $k$ is a number and $n$ is the order of the square matrix $A$.<br>Reason: in $kA$ every row is multiplied by $k$, and each of the $n$ rows gives one factor $k$ in the determinant.<br>Here $k=3$, $n=3$ and $|A|=2$.<br>$|3A|=3^3\\times2=27\\times2=54$.<br>The option 6 is $3\\times2$, which takes out the factor 3 only once instead of three times.",
       "tip": "Multiplying a matrix by $k$ multiplies every row, hence $k^n$.",
       "trick": "$|kA|=k^n|A|$ for an $n\\times n$ matrix. Don't forget the power on $k$."
     },
@@ -195,7 +195,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$A(\\text{adj}A) = (\\text{adj}A)A = |A|I$, which gives $A^{-1} = \\text{adj}A/|A|$.",
+      "explanation": "Theorem: $A(\\text{adj}\\,A)=(\\text{adj}\\,A)A=|A|\\,I$. Here $\\text{adj}\\,A$ is the adjoint (transpose of the cofactor matrix), $|A|$ is the determinant and $I$ is the identity matrix.<br>Check with $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, for which $\\text{adj}\\,A=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.<br>$A(\\text{adj}\\,A)=\\begin{pmatrix}ad-bc&-ab+ba\\\\cd-dc&-cb+da\\end{pmatrix}=\\begin{pmatrix}ad-bc&0\\\\0&ad-bc\\end{pmatrix}$.<br>Since $|A|=ad-bc$, this is $|A|\\,I$.<br>It equals $I$ only in the special case $|A|=1$.",
       "trick": "$A\\cdot\\text{adj}\\,A=|A|I$ always holds, even when $A$ isn't invertible."
     },
     {
@@ -209,7 +209,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = I$.",
+      "explanation": "Reversal law for inverse: $(AB)^{-1}=B^{-1}A^{-1}$. The order is reversed.<br>Meaning of inverse: $X$ is the inverse of $AB$ if $(AB)X=I$, where $I$ is the identity matrix.<br>Test $X=B^{-1}A^{-1}$:<br>$(AB)(B^{-1}A^{-1})=A(BB^{-1})A^{-1}$<br>$=A\\,I\\,A^{-1}$, because $BB^{-1}=I$<br>$=AA^{-1}=I$.<br>So $(AB)^{-1}=B^{-1}A^{-1}$. The option $A^{-1}B^{-1}$ fails because $B$ and $A^{-1}$ are not next to their own inverses, so nothing cancels in general.",
       "trick": "$(AB)^{-1}=B^{-1}A^{-1}$. Order reverses, just like transpose."
     },
     {
@@ -223,7 +223,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$A^2 = \\begin{pmatrix}1 & 2\\\\ 0 & 1\\end{pmatrix}$, $A^3 = \\begin{pmatrix}1 & 3\\\\ 0 & 1\\end{pmatrix}$, so $A^n = \\begin{pmatrix}1 & n\\\\ 0 & 1\\end{pmatrix}$.",
+      "explanation": "Find the first few powers and look for a pattern.<br>$A^2=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}=\\begin{pmatrix}1+0&1+1\\\\0+0&0+1\\end{pmatrix}=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}$.<br>$A^3=A^2A=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}=\\begin{pmatrix}1&1+2\\\\0&1\\end{pmatrix}=\\begin{pmatrix}1&3\\\\0&1\\end{pmatrix}$.<br>Each time we multiply by $A$, the top right entry goes up by 1 and the other entries do not change.<br>So $A^n=\\begin{pmatrix}1&n\\\\0&1\\end{pmatrix}$.<br>Put $n=10$: $A^{10}=\\begin{pmatrix}1&10\\\\0&1\\end{pmatrix}$.",
       "trick": "Spot the pattern: $\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}^n=\\begin{pmatrix}1&n\\\\0&1\\end{pmatrix}$."
     },
     {
@@ -251,7 +251,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By definition, $A$ is idempotent when $A^2=A$.",
+      "explanation": "Definition: a square matrix $A$ is idempotent if multiplying it by itself gives the same matrix, so $A^2=A$.<br>Example: $A=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$ gives $A^2=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}=A$.<br>The other options have different names:<br>$A^2=I$ is an involutory matrix.<br>$A'=A$ is a symmetric matrix.<br>$A^2=0$ is a nilpotent matrix.",
       "trick": "Idempotent means $A^2=A$, by definition."
     },
     {
@@ -265,7 +265,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For any square matrix $A$, $(A+A')'=A'+A=A+A'$, so $A+A'$ is always symmetric.",
+      "explanation": "Definition: a matrix $M$ is symmetric if $M'=M$, where $M'$ is the transpose (rows and columns interchanged).<br>$A'=\\begin{pmatrix}3&1\\\\5&-1\\end{pmatrix}$.<br>$A+A'=\\begin{pmatrix}3+3&5+1\\\\1+5&-1-1\\end{pmatrix}=\\begin{pmatrix}6&6\\\\6&-2\\end{pmatrix}$.<br>The two off-diagonal entries are both 6, so the transpose is the same matrix. Hence $A+A'$ is symmetric.<br>This is true for any square matrix, because $(A+A')'=A'+A=A+A'$.",
       "trick": "$A+A'$ is always symmetric since $(A+A')'=A'+A=A+A'$."
     },
     {
@@ -279,7 +279,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$A=\\dfrac12(A+A')+\\dfrac12(A-A')$, where $\\dfrac12(A+A')$ is symmetric and $\\dfrac12(A-A')$ is skew-symmetric.",
+      "explanation": "Symmetric means the transpose is the same matrix ($P'=P$). Skew-symmetric means the transpose is the negative ($Q'=-Q$).<br>Let $P=\\dfrac12(A+A')$ and $Q=\\dfrac12(A-A')$.<br>$P'=\\dfrac12(A'+A)=P$, so $P$ is symmetric.<br>$Q'=\\dfrac12(A'-A)=-Q$, so $Q$ is skew-symmetric.<br>Add them: $P+Q=\\dfrac12(A+A'+A-A')=\\dfrac12(2A)=A$.<br>So every square matrix is the sum of a symmetric and a skew-symmetric matrix.",
       "trick": "Any square $A=$ symmetric part $\\tfrac12(A+A')$ + skew part $\\tfrac12(A-A')$."
     },
     {
@@ -307,7 +307,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A matrix satisfying $A^2=I$ (i.e. $A$ is its own inverse) is called involutory.",
+      "explanation": "Definition: a square matrix $A$ is involutory if $A^2=I$, where $I$ is the identity matrix.<br>$A^2=I$ means $A\\times A=I$, so $A$ is its own inverse.<br>Example: $A=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$ gives $A^2=I$.<br>The other names mean different things:<br>Nilpotent: some power of $A$ is the zero matrix.<br>Orthogonal: $AA'=I$, where $A'$ is the transpose.<br>Idempotent: $A^2=A$.",
       "trick": "$A^2=I$ defines an involutory matrix (its own inverse)."
     },
     {
@@ -321,7 +321,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "There are $3\\times2=6$ entries, each with 2 choices (1 or 2), giving $2^6=64$ matrices.",
+      "explanation": "Counting rule: if each of $r$ places can be filled in $k$ ways, the total number of ways is $k^r$.<br>A $3\\times2$ matrix has $3\\times2=6$ entries, so $r=6$.<br>Each entry is either 1 or 2, so there are $k=2$ choices for each.<br>Number of matrices $=2\\times2\\times2\\times2\\times2\\times2=2^6$ (which is 64).",
       "trick": "$k$ choices per entry over $m\\times n$ entries gives $k^{mn}$ matrices."
     },
     {
@@ -349,7 +349,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$(AB-BA)'=B'A'-A'B'=BA-AB=-(AB-BA)$, so $AB-BA$ is skew-symmetric.",
+      "explanation": "$A$ and $B$ are symmetric, so $A'=A$ and $B'=B$ (the transpose is the same matrix).<br>Reversal law for transpose: $(AB)'=B'A'$.<br>Take the transpose of $AB-BA$:<br>$(AB-BA)'=(AB)'-(BA)'=B'A'-A'B'$<br>$=BA-AB$, using $A'=A$ and $B'=B$<br>$=-(AB-BA)$.<br>A matrix whose transpose is its own negative is skew-symmetric. So $AB-BA$ is skew-symmetric.",
       "trick": "For symmetric $A,B$: $AB-BA$ is always skew-symmetric (transpose flips its sign)."
     },
     {
@@ -377,7 +377,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$|A|=4-3=1$. $A^{-1}=\\dfrac{1}{|A|}\\text{adj}(A)=\\dfrac{1}{1}\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$.",
+      "explanation": "Formula: $A^{-1}=\\dfrac{1}{|A|}\\,\\text{adj}\\,A$, where $|A|$ is the determinant and $\\text{adj}\\,A$ is the adjoint.<br>For $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, $|A|=ad-bc$ and $\\text{adj}\\,A=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$ (swap the diagonal entries, change the signs of the other two).<br>$|A|=2\\times2-3\\times1=4-3=1$.<br>$\\text{adj}\\,A=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$.<br>$A^{-1}=\\dfrac{1}{1}\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$.",
       "trick": "When $|A|=1$, $A^{-1}=\\text{adj}(A)$ directly. No division needed."
     },
     {
@@ -391,7 +391,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The standard identity is $|\\text{adj}\\,A|=|A|^{n-1}$ for an $n\\times n$ matrix.",
+      "explanation": "Start from the theorem $A(\\text{adj}\\,A)=|A|\\,I$, where $\\text{adj}\\,A$ is the adjoint and $I$ is the identity matrix of order $n$.<br>Take determinants on both sides. Use $|XY|=|X||Y|$ on the left.<br>On the right, $|A|\\,I$ is a diagonal matrix with $|A|$ in all $n$ diagonal places, so its determinant is $|A|^n$.<br>So $|A|\\,|\\text{adj}\\,A|=|A|^n$.<br>$A$ is non-singular, which means $|A|\\neq0$, so we can divide by $|A|$.<br>$|\\text{adj}\\,A|=|A|^{n-1}$.",
       "trick": "Memorize $|\\text{adj}\\,A|=|A|^{n-1}$, a standard one-liner result."
     },
     {
@@ -405,7 +405,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$|A^{-1}|=\\dfrac{1}{|A|}=\\dfrac{1}{4}$.",
+      "explanation": "Formula: $|A^{-1}|=\\dfrac{1}{|A|}$, where $A^{-1}$ is the inverse of $A$.<br>Reason: $AA^{-1}=I$. Taking determinants, $|A|\\,|A^{-1}|=|I|=1$.<br>Here $|A|=4$, so $4\\times|A^{-1}|=1$.<br>$|A^{-1}|=\\dfrac{1}{4}$.<br>The order 2 is not needed for this answer.",
       "trick": "$|A^{-1}|=1/|A|$: reciprocal, no matrix computation needed."
     },
     {
@@ -419,7 +419,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since matrix multiplication is not commutative in general, $(A+B)^2=A^2+AB+BA+B^2$ is always true, but it simplifies to $A^2+2AB+B^2$ only when $AB=BA$. The other statements can fail.",
+      "explanation": "Key fact: for matrices, $AB$ and $BA$ are usually different, so the order of multiplication must be kept.<br>Expand: $(A+B)^2=(A+B)(A+B)=A^2+AB+BA+B^2$. This is always true.<br>Why the others fail:<br>$AB=BA$ is not true for all matrices.<br>$(A+B)^2=A^2+2AB+B^2$ needs $AB+BA=2AB$, which is true only when $AB=BA$.<br>$AB=0$ does not force $A=0$ or $B=0$. For example, $A=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$ and $B=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$ are both non-zero, but $AB=0$.",
       "trick": "$(A+B)^2=A^2+AB+BA+B^2$ always; it collapses to $A^2+2AB+B^2$ only if $AB=BA$."
     },
     {
@@ -433,7 +433,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$A'=A$ (symmetric), and $AA'=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}=I$, so $A$ is orthogonal as well.",
+      "explanation": "Definitions: $A$ is symmetric if $A'=A$, and orthogonal if $AA'=I$. Here $A'$ is the transpose and $I$ is the identity matrix.<br>Interchange rows and columns: $A'=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}=A$. So $A$ is symmetric.<br>$AA'=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}=\\begin{pmatrix}1&0\\\\0&(-1)(-1)\\end{pmatrix}=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}=I$. So $A$ is orthogonal.<br>Hence $A$ is symmetric and orthogonal.<br>It is not skew-symmetric, because its diagonal entries are not 0. It is not nilpotent, because $A^2=I$ and so no power of $A$ is zero.",
       "trick": "Check $A'=A$ (symmetric) and $AA'=I$ (orthogonal) separately for diagonal $\\pm1$ matrices."
     },
     {
@@ -461,7 +461,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$A\\cdot\\text{adj}\\,A=|A|I$, so $|A\\cdot\\text{adj}\\,A|=|A|^3=|A|^n=3^3=27$ for $n=3$.",
+      "explanation": "Theorem: $A\\cdot\\text{adj}\\,A=|A|\\,I$, where $\\text{adj}\\,A$ is the adjoint and $I$ is the identity matrix.<br>Here $|A|=3$ and the order is 3, so $A\\cdot\\text{adj}\\,A=3I=\\begin{pmatrix}3&0&0\\\\0&3&0\\\\0&0&3\\end{pmatrix}$.<br>The determinant of a diagonal matrix is the product of its diagonal entries.<br>$|A\\cdot\\text{adj}\\,A|=3\\times3\\times3=27$.<br>In general, $|A\\cdot\\text{adj}\\,A|=|A|^n$ for a matrix of order $n$.<br>Do not mix this up with $|\\text{adj}\\,A|=|A|^{n-1}$, which gives 9 here.",
       "trick": "$|A\\cdot\\text{adj}\\,A|=|A|^n$ since $A\\cdot\\text{adj}\\,A=|A|I$."
     },
     {
@@ -475,7 +475,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$A'=-A$ means $A$ is skew-symmetric, so $a_{ii}=-a_{ii}\\Rightarrow 2a_{ii}=0\\Rightarrow a_{ii}=0$ for every diagonal entry.",
+      "explanation": "$A'$ is the transpose of $A$ (rows and columns interchanged). $A'=-A$ means $A$ is skew-symmetric.<br>Let $a_{ii}$ be the diagonal entry in row $i$, column $i$. Transposing does not move the diagonal entries.<br>So in $A'$ this entry is $a_{ii}$, and in $-A$ it is $-a_{ii}$.<br>These must be equal: $a_{ii}=-a_{ii}$.<br>So $2a_{ii}=0$ and $a_{ii}=0$.<br>All diagonal entries are $0$.",
       "trick": "$A'=-A$ (skew-symmetric) forces every diagonal entry to be zero."
     },
     {
@@ -489,7 +489,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By definition, if $AB=BA=I$, then $B=A^{-1}$, the inverse of $A$.",
+      "explanation": "Definition: if $A$ and $B$ are square matrices of the same order with $AB=BA=I$, then $B$ is the inverse of $A$, written $A^{-1}$. Here $I$ is the identity matrix.<br>This is like numbers: $5\\times\\frac15=1$, so $\\frac15$ is the inverse of 5. For matrices, $I$ does the work of 1.<br>The adjoint is a tempting option, but $A(\\text{adj}\\,A)=|A|\\,I$, which equals $I$ only when $|A|=1$.<br>So $B$ is the inverse of $A$.",
       "trick": "$AB=BA=I$ defines $B$ as $A$'s inverse, by definition."
     },
     {
@@ -503,7 +503,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The transpose of $\\begin{pmatrix}0&2\\\\-2&0\\end{pmatrix}$ is $\\begin{pmatrix}0&-2\\\\2&0\\end{pmatrix}$, which equals $-A$, confirming both the definition (R) and the assertion (A).",
+      "explanation": "Definition: $A$ is skew-symmetric if $A'=-A$, where $A'$ is the transpose. So Reason (R) is true.<br>Check the matrix $A=\\begin{pmatrix}0&2\\\\-2&0\\end{pmatrix}$.<br>Interchange rows and columns: $A'=\\begin{pmatrix}0&-2\\\\2&0\\end{pmatrix}$.<br>Change all the signs of $A$: $-A=\\begin{pmatrix}0&-2\\\\2&0\\end{pmatrix}$.<br>So $A'=-A$ and Assertion (A) is true.<br>We used the condition in R to show A, so R correctly explains A.",
       "trick": "Transpose the given matrix and compare to $-A$ to confirm skew-symmetry."
     },
     {
@@ -531,7 +531,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A matrix $A$ for which some positive power $A^k=0$ is called nilpotent.",
+      "explanation": "Definition: a square matrix $A$ is nilpotent if some positive power of it is the zero matrix, $A^k=0$.<br>Here $A^3=0$, so $A$ is nilpotent. Since $A^2\\neq0$, 3 is the smallest such power.<br>The other names do not fit:<br>Idempotent means $A^2=A$. Then $A^3$ would also be $A$, not 0.<br>Involutory means $A^2=I$. Then $A^3$ would be $A$, which is not 0.<br>Orthogonal means $AA'=I$. Such a matrix has an inverse, so no power of it can be 0.",
       "trick": "Some power $=0$ (but not the one before) $\\Rightarrow$ nilpotent, by definition."
     },
     {
@@ -559,7 +559,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$A'$ has order $5\\times3$. For $A'B$, $B$ must have 3 rows. For $BA'$, $B$ must have 5 columns. So $B$ is $3\\times5$.",
+      "explanation": "Rule: a product $XY$ is defined only when the number of columns of $X$ equals the number of rows of $Y$.<br>$A$ is $3\\times5$. The transpose $A'$ interchanges rows and columns, so $A'$ is $5\\times3$.<br>For $A'B$: columns of $A'$ = 3, so $B$ must have 3 rows.<br>For $BA'$: rows of $A'$ = 5, so $B$ must have 5 columns.<br>So the order of $B$ is $3\\times5$.",
       "trick": "If $A'B$ and $BA'$ are both defined, $B$ has the same order as $A$."
     },
     {
@@ -587,7 +587,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A^2=\\begin{pmatrix}8&8\\\\8&8\\end{pmatrix}=4A$. Each extra multiplication by $A$ gives one more factor 4. So $A^5=4^4A=256A$.",
+      "explanation": "First find $A^2$. Each entry is (row) $\\times$ (column) $=2\\times2+2\\times2=8$.<br>$A^2=\\begin{pmatrix}8&8\\\\8&8\\end{pmatrix}=4\\begin{pmatrix}2&2\\\\2&2\\end{pmatrix}=4A$.<br>Now use $A^2=4A$ again and again:<br>$A^3=A^2\\cdot A=4A\\cdot A=4A^2=4(4A)=4^2A$.<br>$A^4=4^2A\\cdot A=4^2A^2=4^3A$.<br>$A^5=4^3A\\cdot A=4^3A^2=4^4A$.<br>So $k=4^4=256$.",
       "trick": "If $A^2=cA$, then $A^n=c^{\\,n-1}A$."
     },
     {
@@ -601,7 +601,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "From the equation, $A^2+3A=2I$, so $A(A+3I)=2I$. Hence $A\\cdot\\dfrac{1}{2}(A+3I)=I$ and $A^{-1}=\\dfrac{1}{2}(A+3I)$.",
+      "explanation": "Idea: if $A\\times(\\text{some matrix})=I$, that matrix is $A^{-1}$. Here $I$ is the identity matrix.<br>Given: $A^2+3A-2I=0$.<br>Take $2I$ to the other side: $A^2+3A=2I$.<br>Take $A$ common, using $3A=A(3I)$: $A(A+3I)=2I$.<br>Divide both sides by 2: $A\\cdot\\dfrac12(A+3I)=I$.<br>So $A^{-1}=\\dfrac12(A+3I)$.",
       "trick": "Take the $I$ term to one side, take $A$ common on the other side, then divide by the number with $I$."
     },
     {
@@ -615,7 +615,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$A$ and $I$ commute, so $(A-I)^3+(A+I)^3=2A^3+6A$. Since $A^2=I$, $A^3=A$. The sum is $8A$, and $8A-7A=A$.",
+      "explanation": "Since $AI=IA=A$, the usual cube formulas work for $A$ and $I$:<br>$(A+I)^3=A^3+3A^2+3A+I$<br>$(A-I)^3=A^3-3A^2+3A-I$<br>Add them. The $3A^2$ and $I$ terms cancel: sum $=2A^3+6A$.<br>Given $A^2=I$, so $A^3=A^2\\cdot A=IA=A$.<br>Sum $=2A+6A=8A$.<br>So the expression $=8A-7A=A$.",
       "trick": "If $A^2=I$, every odd power of $A$ is $A$ and every even power is $I$."
     },
     {
@@ -629,7 +629,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Skew-symmetric part $=\\dfrac{1}{2}(A-A')=\\dfrac{1}{2}\\begin{pmatrix}0&6\\\\-6&0\\end{pmatrix}=\\begin{pmatrix}0&3\\\\-3&0\\end{pmatrix}$.",
+      "explanation": "Formula: every square matrix is $A=\\dfrac12(A+A')+\\dfrac12(A-A')$, where $A'$ is the transpose. The first part is symmetric and the second part, $\\dfrac12(A-A')$, is skew-symmetric.<br>Interchange rows and columns: $A'=\\begin{pmatrix}4&1\\\\7&3\\end{pmatrix}$.<br>$A-A'=\\begin{pmatrix}4-4&7-1\\\\1-7&3-3\\end{pmatrix}=\\begin{pmatrix}0&6\\\\-6&0\\end{pmatrix}$.<br>Multiply by $\\dfrac12$: skew-symmetric part $=\\begin{pmatrix}0&3\\\\-3&0\\end{pmatrix}$.<br>The option with 6 and $-6$ comes from forgetting the $\\dfrac12$.",
       "trick": "Symmetric part is $\\frac12(A+A')$. Skew-symmetric part is $\\frac12(A-A')$."
     },
     {
@@ -643,7 +643,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$a_{11}=2-1=1$, $a_{12}=2-2=0$, $a_{21}=4-1=3$, $a_{22}=4-2=2$.",
+      "explanation": "In $a_{ij}$, $i$ is the row number and $j$ is the column number. Put these into $a_{ij}=2i-j$.<br>Row 1, column 1: $a_{11}=2(1)-1=1$.<br>Row 1, column 2: $a_{12}=2(1)-2=0$.<br>Row 2, column 1: $a_{21}=2(2)-1=3$.<br>Row 2, column 2: $a_{22}=2(2)-2=2$.<br>So $A=\\begin{pmatrix}a_{11}&a_{12}\\\\a_{21}&a_{22}\\end{pmatrix}=\\begin{pmatrix}1&0\\\\3&2\\end{pmatrix}$.",
       "trick": "In $a_{ij}$, $i$ is the row number and $j$ is the column number."
     },
     {
@@ -657,7 +657,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$(A^2)'=(A')^2=(-A)^2=A^2$. So $A^2$ is symmetric.",
+      "explanation": "Skew-symmetric means $A'=-A$, where $A'$ is the transpose. Symmetric means the transpose is the same matrix.<br>Take the transpose of $A^2$, using $(AB)'=B'A'$ with $B=A$:<br>$(A^2)'=(A\\cdot A)'=A'A'$<br>$=(-A)(-A)=A^2$, because minus times minus is plus.<br>So $A^2$ equals its own transpose, and it is a symmetric matrix.<br>It is not always zero. For $A=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix}$, $A^2=\\begin{pmatrix}-1&0\\\\0&-1\\end{pmatrix}$.",
       "trick": "For a skew-symmetric matrix, even powers are symmetric and odd powers are skew-symmetric."
     },
     {
@@ -671,7 +671,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$A$ is the rotation matrix with $\\theta=\\dfrac{\\pi}{3}$. So $A^n$ is the rotation matrix with angle $\\dfrac{n\\pi}{3}$. It is $I$ when $\\dfrac{n\\pi}{3}=2\\pi$, so the least $n$ is 6.",
+      "explanation": "Fact: a matrix $\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix}$ is called a rotation matrix, and $A^n=\\begin{pmatrix}\\cos n\\theta&-\\sin n\\theta\\\\\\sin n\\theta&\\cos n\\theta\\end{pmatrix}$.<br>Compare with $A$: $\\cos\\theta=\\dfrac12$ and $\\sin\\theta=\\dfrac{\\sqrt3}{2}$, so $\\theta=\\dfrac{\\pi}{3}$.<br>For $A^n=I$ we need $\\cos n\\theta=1$ and $\\sin n\\theta=0$.<br>This happens when $n\\theta=2\\pi,\\ 4\\pi,\\dots$ The smallest is $2\\pi$.<br>$n\\times\\dfrac{\\pi}{3}=2\\pi$, so $n=6$.<br>Note that $n=3$ gives angle $\\pi$, and then $A^3=-I$, not $I$.",
       "trick": "For a rotation matrix, $A^n$ has angle $n\\theta$. It becomes $I$ when $n\\theta$ is a multiple of $2\\pi$."
     },
     {
@@ -699,7 +699,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$A+A'=\\begin{pmatrix}2\\cos\\alpha&0\\\\0&2\\cos\\alpha\\end{pmatrix}$. So $2\\cos\\alpha=\\sqrt3$ and $\\cos\\alpha=\\dfrac{\\sqrt3}{2}$. Hence $\\alpha=\\dfrac{\\pi}{6}$.",
+      "explanation": "$A'$ is the transpose: interchange rows and columns to get $A'=\\begin{pmatrix}\\cos\\alpha&\\sin\\alpha\\\\-\\sin\\alpha&\\cos\\alpha\\end{pmatrix}$.<br>Add entry by entry. The $\\sin\\alpha$ terms cancel: $A+A'=\\begin{pmatrix}2\\cos\\alpha&0\\\\0&2\\cos\\alpha\\end{pmatrix}$.<br>Given $A+A'=\\sqrt3\\,I=\\begin{pmatrix}\\sqrt3&0\\\\0&\\sqrt3\\end{pmatrix}$.<br>Equal matrices have equal entries, so $2\\cos\\alpha=\\sqrt3$ and $\\cos\\alpha=\\dfrac{\\sqrt3}{2}$.<br>$\\alpha$ lies between $0$ and $\\dfrac{\\pi}{2}$, and $\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}$.<br>So $\\alpha=\\dfrac{\\pi}{6}$.",
       "trick": "For a $2\\times2$ rotation matrix, $A+A'=2\\cos\\alpha\\,I$."
     },
     {
@@ -713,7 +713,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$B^2=(BA)B=B(AB)=BA=B$.",
+      "explanation": "Rule used: matrix multiplication is associative, so $(BA)B=B(AB)$. We can move the brackets but not change the order.<br>Given: $AB=A$ and $BA=B$.<br>$B^2=B\\cdot B$.<br>Replace the first $B$ by $BA$: $B^2=(BA)B$.<br>Move the brackets: $=B(AB)$.<br>Use $AB=A$: $=BA$.<br>Use $BA=B$: $=B$.<br>So $B^2=B$.",
       "trick": "If $AB=A$ and $BA=B$, both $A$ and $B$ are idempotent: $A^2=A$ and $B^2=B$."
     },
     {
@@ -727,7 +727,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Subtracting, $2B=(A+B)-(A-B)=\\begin{pmatrix}2&-4\\\\0&10\\end{pmatrix}$. So $B=\\begin{pmatrix}1&-2\\\\0&5\\end{pmatrix}$.",
+      "explanation": "To find $B$, remove $A$ by subtracting the two equations.<br>$(A+B)-(A-B)=A+B-A+B=2B$.<br>Subtract entry by entry: $2B=\\begin{pmatrix}5-3&2-6\\\\0-0&9-(-1)\\end{pmatrix}=\\begin{pmatrix}2&-4\\\\0&10\\end{pmatrix}$.<br>Divide every entry by 2: $B=\\begin{pmatrix}1&-2\\\\0&5\\end{pmatrix}$.",
       "trick": "Add the two equations to get $2A$. Subtract them to get $2B$."
     },
     {
@@ -741,7 +741,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The first product is $\\begin{pmatrix}x+3&2x+6\\end{pmatrix}$. Multiplying by the column gives $x(x+3)+2x+6=x^2+5x+6=0$. So $(x+2)(x+3)=0$ and $x=-2$ or $x=-3$.",
+      "explanation": "Multiply in steps, row by column.<br>First two matrices: $\\begin{pmatrix}x&1\\end{pmatrix}\\begin{pmatrix}1&2\\\\3&6\\end{pmatrix}=\\begin{pmatrix}x\\cdot1+1\\cdot3&x\\cdot2+1\\cdot6\\end{pmatrix}=\\begin{pmatrix}x+3&2x+6\\end{pmatrix}$.<br>Now multiply by the column: $\\begin{pmatrix}x+3&2x+6\\end{pmatrix}\\begin{pmatrix}x\\\\1\\end{pmatrix}=(x+3)x+(2x+6)1$.<br>$=x^2+3x+2x+6=x^2+5x+6$.<br>Put this equal to 0: $x^2+5x+6=0$.<br>Factorise (2 and 3 add to 5 and multiply to 6): $(x+2)(x+3)=0$.<br>So $x=-2$ or $x=-3$.",
       "trick": "Row times square matrix times column gives a single number, so you get one equation in $x$."
     },
     {
@@ -755,7 +755,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Write $A=I+N$ with $N=\\begin{pmatrix}2&-4\\\\1&-2\\end{pmatrix}$. Here $N^2=0$, so $A^{50}=I+50N=\\begin{pmatrix}101&-200\\\\50&-99\\end{pmatrix}$.",
+      "explanation": "Idea: split $A$ into the identity matrix $I$ plus a matrix $N$ whose square is zero.<br>$N=A-I=\\begin{pmatrix}3-1&-4\\\\1&-1-1\\end{pmatrix}=\\begin{pmatrix}2&-4\\\\1&-2\\end{pmatrix}$.<br>$N^2=\\begin{pmatrix}4-4&-8+8\\\\2-2&-4+4\\end{pmatrix}=0$.<br>Then $A^2=(I+N)^2=I+2N+N^2=I+2N$.<br>$A^3=(I+2N)(I+N)=I+3N+2N^2=I+3N$. In the same way, $A^n=I+nN$.<br>Put $n=50$: $A^{50}=I+50N=\\begin{pmatrix}1+100&-200\\\\50&1-100\\end{pmatrix}$.<br>$A^{50}=\\begin{pmatrix}101&-200\\\\50&-99\\end{pmatrix}$.",
       "trick": "If $A=I+N$ and $N^2=0$, then $A^n=I+nN$."
     },
     {
@@ -769,7 +769,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$(A^{-1})'=(A')^{-1}=A^{-1}$, because $A'=A$. So $A^{-1}$ is symmetric.",
+      "explanation": "Symmetric means $A'=A$, where $A'$ is the transpose.<br>Rule: transpose and inverse can be done in either order, $(A^{-1})'=(A')^{-1}$.<br>Reason: take the transpose of $AA^{-1}=I$ to get $(A^{-1})'A'=I$. So $(A^{-1})'$ is the inverse of $A'$.<br>Now put $A'=A$: $(A^{-1})'=(A)^{-1}=A^{-1}$.<br>The transpose of $A^{-1}$ is $A^{-1}$ itself, so $A^{-1}$ is a symmetric matrix.",
       "trick": "Transpose and inverse can be done in any order: $(A^{-1})'=(A')^{-1}$."
     },
     {
@@ -783,7 +783,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A^2=\\begin{pmatrix}18&7\\\\14&11\\end{pmatrix}$. From the entry in row 1, column 2, $p=7$. From the entry in row 1, column 1, $18=4(7)+q$, so $q=-10$.",
+      "explanation": "First find $A^2$, row by column:<br>$A^2=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}=\\begin{pmatrix}16+2&4+3\\\\8+6&2+9\\end{pmatrix}=\\begin{pmatrix}18&7\\\\14&11\\end{pmatrix}$.<br>The right side is $pA+qI=\\begin{pmatrix}4p+q&p\\\\2p&3p+q\\end{pmatrix}$, where $I$ is the identity matrix.<br>Equal matrices have equal entries.<br>Row 1, column 2: $p=7$.<br>Row 1, column 1: $4p+q=18$, so $28+q=18$ and $q=-10$.<br>Check row 2, column 2: $3(7)-10=11$, which is correct.<br>So $(p,q)=(7,-10)$.",
       "trick": "For any $2\\times2$ matrix, $A^2=(\\text{sum of diagonal entries})A-|A|I$."
     },
     {
@@ -797,7 +797,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A scalar matrix is a diagonal matrix with all diagonal entries equal, so Statement I is true. $\\begin{pmatrix}1&0\\\\0&2\\end{pmatrix}$ is diagonal but not scalar, so Statement II is false.",
+      "explanation": "Diagonal matrix: a square matrix in which all entries outside the main diagonal are 0.<br>Scalar matrix: a diagonal matrix in which all the diagonal entries are also equal, such as $\\begin{pmatrix}5&0\\\\0&5\\end{pmatrix}$.<br>So every scalar matrix is already a diagonal matrix. Statement I is true.<br>But $\\begin{pmatrix}1&0\\\\0&2\\end{pmatrix}$ is diagonal and its diagonal entries 1 and 2 are not equal, so it is not scalar. Statement II is false.<br>Statement I is true and Statement II is false.",
       "trick": "Identity matrices are scalar, and scalar matrices are diagonal. The reverse need not be true."
     },
     {
@@ -825,7 +825,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The diagonal entries must be 0. The 3 entries above the diagonal can each be chosen in 3 ways. The entries below the diagonal are then fixed as their negatives. So the number is $3^3=27$.",
+      "explanation": "Skew-symmetric means $a_{ji}=-a_{ij}$, where $a_{ij}$ is the entry in row $i$, column $j$.<br>On the diagonal this gives $a_{ii}=-a_{ii}$, so all diagonal entries are 0.<br>So the matrix looks like $\\begin{pmatrix}0&a&b\\\\-a&0&c\\\\-b&-c&0\\end{pmatrix}$.<br>Once $a$, $b$ and $c$ are chosen, the entries below the diagonal are fixed.<br>Each of $a$, $b$, $c$ can be $-1$, $0$ or $1$, which is 3 choices. The negatives are also in the set, so every choice is allowed.<br>Number of matrices $=3\\times3\\times3=27$.",
       "trick": "A skew-symmetric matrix of order $n$ is fixed by the $\\frac{n(n-1)}{2}$ entries above the diagonal."
     }
   ]

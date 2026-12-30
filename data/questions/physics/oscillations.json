@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "SHM requires a restoring acceleration $a=-\\omega^2x$, i.e. proportional to displacement and always directed towards the equilibrium (mean) position.",
+      "explanation": "Condition for simple harmonic motion (SHM): $a=-\\omega^2x$<br>Here $a$ is acceleration, $x$ is displacement from the mean position and $\\omega$ is the angular frequency, a constant.<br>Since $\\omega^2$ is constant, $a\\propto x$. The acceleration grows in step with the displacement.<br>The minus sign means $a$ points opposite to $x$, so it always points back towards the mean position.<br>Both parts are needed, so the acceleration is directly proportional to displacement and directed towards the mean position.",
       "trick": "SHM test: $a\\propto-x$, always pointing back toward mean position."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$v=A\\omega\\cos(\\omega t+\\phi)$ has maximum value $A\\omega$, occurring at the mean position.",
+      "explanation": "Displacement in SHM: $x=A\\sin(\\omega t+\\phi)$, where $A$ is amplitude, $\\omega$ is angular frequency and $\\phi$ is the initial phase.<br>Velocity is the rate of change of displacement: $v=\\dfrac{dx}{dt}=A\\omega\\cos(\\omega t+\\phi)$<br>The largest value a cosine can have is 1.<br>So $v_{max}=A\\omega\\times1=A\\omega$<br>The particle has this speed at the mean position ($x=0$).",
       "trick": "$v_{max}=A\\omega$. Occurs exactly at the mean position ($x=0$)."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$a=-\\omega^2x$, magnitude maximum when $|x|$ is maximum, i.e. at the extreme positions ($x=\\pm A$), where $a_{max}=A\\omega^2$.",
+      "explanation": "Acceleration in SHM: $a=-\\omega^2x$, where $\\omega$ is the angular frequency (constant) and $x$ is the displacement from the mean position.<br>So the size of $a$ is largest where the size of $x$ is largest.<br>The largest displacement is the amplitude $A$, reached at the extreme positions $x=\\pm A$.<br>There $a_{max}=\\omega^2A$.<br>At the mean position $x=0$, so $a=0$. The speed is maximum there, not the acceleration.<br>So the maximum acceleration occurs at the extreme position.",
       "trick": "$a_{max}=A\\omega^2$ at extremes: acceleration peaks where displacement peaks."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$T\\propto\\sqrt l$; quadrupling $l$ doubles $T$.",
+      "explanation": "Time period of a simple pendulum: $T=2\\pi\\sqrt{\\dfrac{l}{g}}$, where $l$ is the length and $g$ is the acceleration due to gravity.<br>The new length is $4l$ and $g$ is the same.<br>New period: $T'=2\\pi\\sqrt{\\dfrac{4l}{g}}$<br>Take $\\sqrt4=2$ outside: $T'=2\\times2\\pi\\sqrt{\\dfrac{l}{g}}=2T$<br>Quick way: $T\\propto\\sqrt l$, so 4 times the length gives $\\sqrt4=2$ times the period.",
       "trick": "$T\\propto\\sqrt l$: quadrupling length doubles the period."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$T=2\\pi\\sqrt{m/k}\\propto\\sqrt m$; doubling $m$ multiplies $T$ by $\\sqrt2$.",
+      "explanation": "Time period of a mass on a spring: $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, where $m$ is the mass and $k$ is the force constant of the spring.<br>The new mass is $2m$ and $k$ is the same.<br>New period: $T'=2\\pi\\sqrt{\\dfrac{2m}{k}}$<br>Take $\\sqrt2$ outside: $T'=\\sqrt2\\times2\\pi\\sqrt{\\dfrac{m}{k}}=T\\sqrt2$<br>Quick way: $T\\propto\\sqrt m$, so 2 times the mass gives $\\sqrt2$ times the period.",
       "trick": "$T=2\\pi\\sqrt{m/k}\\propto\\sqrt m$: doubling mass scales $T$ by $\\sqrt2$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$T=2\\pi\\sqrt{l/g}=2\\pi\\sqrt{1/10}\\approx2\\pi\\times0.316\\approx2$ s.",
+      "explanation": "Time period of a simple pendulum: $T=2\\pi\\sqrt{\\dfrac{l}{g}}$, where $l$ is the length and $g$ is the acceleration due to gravity.<br>Put $l=1$ m and $g=10$ m s$^{-2}$: $T=2\\pi\\sqrt{\\dfrac{1}{10}}$<br>$\\sqrt{0.1}\\approx0.316$ and $2\\pi\\approx6.28$<br>$T\\approx6.28\\times0.316\\approx1.99$ s<br>So $T\\approx2$ s.",
       "trick": "$T=2\\pi\\sqrt{l/g}$. With $l=1,g=10$, gives $T\\approx2$ s (memorable case)."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Effective gravity becomes $g_{eff}=g+a$ (greater than $g$); since $T=2\\pi\\sqrt{l/g_{eff}}$, a larger $g_{eff}$ gives a smaller time period.",
+      "explanation": "Time period of a simple pendulum: $T=2\\pi\\sqrt{\\dfrac{l}{g_{eff}}}$, where $l$ is the length and $g_{eff}$ is the effective gravity felt inside the lift.<br>When the lift accelerates upward with $a$, everything inside feels heavier, so $g_{eff}=g+a$.<br>New period: $T'=2\\pi\\sqrt{\\dfrac{l}{g+a}}$<br>The bottom of the fraction is now bigger than $g$, so the value of $T'$ is smaller than before.<br>So the time period decreases.",
       "trick": "Lift accelerating up: $g_{eff}=g+a$ increases $\\Rightarrow T=2\\pi\\sqrt{l/g_{eff}}$ decreases."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$T\\propto1/\\sqrt g$; with $g$ reduced to $1/6$, $T$ increases by a factor of $\\sqrt6$.",
+      "explanation": "Time period of a simple pendulum: $T=2\\pi\\sqrt{\\dfrac{l}{g}}$, where $l$ is the length and $g$ is the acceleration due to gravity.<br>On the Moon the length is the same, but gravity is $\\dfrac{g}{6}$.<br>$T_{moon}=2\\pi\\sqrt{\\dfrac{l}{g/6}}=2\\pi\\sqrt{\\dfrac{6l}{g}}$<br>Take $\\sqrt6$ outside: $T_{moon}=\\sqrt6\\times2\\pi\\sqrt{\\dfrac{l}{g}}=\\sqrt6\\,T$<br>So the period becomes $\\sqrt6$ times. It is not 6 times, because $g$ is inside a square root.",
       "trick": "$T\\propto1/\\sqrt g$: smaller $g$ (Moon) means $T$ grows by $\\sqrt6$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "At the mean position $x=0$, PE$=\\tfrac12m\\omega^2x^2=0$, so all the total energy is kinetic: KE$=E=\\tfrac12m\\omega^2A^2$.",
+      "explanation": "Potential energy in SHM: $PE=\\tfrac12m\\omega^2x^2$, where $m$ is mass, $\\omega$ is angular frequency and $x$ is displacement from the mean position.<br>Total energy: $E=\\tfrac12m\\omega^2A^2$, where $A$ is the amplitude. It stays constant.<br>At the mean position $x=0$, so $PE=0$.<br>Kinetic energy is what remains: $KE=E-PE=E-0=E$<br>KE can never be more than $E$, so here it is maximum and equal to the total energy.",
       "trick": "At mean position $x=0\\Rightarrow$ PE$=0\\Rightarrow$ all energy is KE $=E$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{KE}{E}=1-\\dfrac{x^2}{A^2}=1-\\dfrac14=\\dfrac34$.",
+      "explanation": "Kinetic energy in SHM: $KE=\\tfrac12m\\omega^2(A^2-x^2)$<br>Total energy: $E=\\tfrac12m\\omega^2A^2$<br>Here $m$ is mass, $\\omega$ is angular frequency, $A$ is amplitude and $x$ is displacement.<br>Divide the two. The common part $\\tfrac12m\\omega^2$ cancels: $\\dfrac{KE}{E}=\\dfrac{A^2-x^2}{A^2}=1-\\dfrac{x^2}{A^2}$<br>Put $x=\\dfrac A2$, so $\\dfrac{x^2}{A^2}=\\dfrac14$<br>$\\dfrac{KE}{E}=1-\\dfrac14=\\dfrac34$",
       "trick": "$KE/E=1-x^2/A^2$. Plug $x=A/2$ directly for the ratio."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$E=\\tfrac12m\\omega^2A^2 \\propto A^2$ (for fixed $\\omega$).",
+      "explanation": "Total energy in SHM: $E=\\tfrac12m\\omega^2A^2$, where $m$ is mass, $\\omega$ is angular frequency and $A$ is amplitude.<br>For a given particle and a given frequency, $m$ and $\\omega$ are fixed.<br>So only $A$ can change, and $E\\propto A^2$.<br>For example, if the amplitude is doubled, the energy becomes $2^2=4$ times.<br>So the total energy is proportional to the square of the amplitude.",
       "trick": "$E=\\frac12m\\omega^2A^2\\propto A^2$: energy scales with amplitude squared."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "In series, $1/k_{eff}=1/k+1/k=2/k \\Rightarrow k_{eff}=k/2$.",
+      "explanation": "Springs in series (joined end to end): $\\dfrac{1}{k_{eff}}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}$<br>Here $k_1$ and $k_2$ are the force constants of the springs and $k_{eff}$ is that of the combination.<br>Reason: both springs feel the same force and their extensions add up, so the combination is easier to stretch.<br>Put $k_1=k_2=k$: $\\dfrac{1}{k_{eff}}=\\dfrac1k+\\dfrac1k=\\dfrac2k$<br>Turn both sides upside down: $k_{eff}=\\dfrac k2$",
       "trick": "Series springs: $1/k_{eff}=1/k_1+1/k_2$. Equal $k$'s give $k_{eff}=k/2$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "In parallel, $k_{eff}=k_1+k_2=2k$.",
+      "explanation": "Springs in parallel (side by side, sharing the load): $k_{eff}=k_1+k_2$<br>Here $k_1$ and $k_2$ are the force constants of the springs and $k_{eff}$ is that of the combination.<br>Reason: both springs stretch by the same $x$ and their forces add up, so $F=k_1x+k_2x=(k_1+k_2)x$.<br>Put $k_1=k_2=k$: $k_{eff}=k+k=2k$<br>The answer $k/2$ is for springs in series, not parallel.",
       "trick": "Parallel springs: $k_{eff}=k_1+k_2$. Just add the constants."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "From $x=A\\sin\\omega t$, $v=A\\omega\\cos\\omega t=A\\omega\\sqrt{1-\\sin^2\\omega t}=\\omega\\sqrt{A^2-x^2}$.",
+      "explanation": "Displacement: $x=A\\sin\\omega t$, where $A$ is amplitude and $\\omega$ is angular frequency. So $\\sin\\omega t=\\dfrac xA$<br>Velocity is the rate of change of displacement: $v=\\dfrac{dx}{dt}=A\\omega\\cos\\omega t$<br>Use $\\sin^2\\theta+\\cos^2\\theta=1$: $\\cos\\omega t=\\sqrt{1-\\sin^2\\omega t}=\\sqrt{1-\\dfrac{x^2}{A^2}}$<br>So $v=A\\omega\\sqrt{1-\\dfrac{x^2}{A^2}}$<br>Take $A$ inside the root as $A^2$: $v=\\omega\\sqrt{A^2-x^2}$<br>Check: at $x=A$ this gives $v=0$, as it should at the extreme position.",
       "trick": "Memorise $v=\\omega\\sqrt{A^2-x^2}$. Comes straight from $\\sin^2+\\cos^2=1$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "A resistive (damping) force dissipates energy continuously, causing the amplitude to decrease exponentially with time.",
+      "explanation": "Damped oscillations are oscillations in which a resistive force, such as air drag, acts against the motion.<br>This force keeps taking energy away from the system, so the swings get smaller.<br>Amplitude at time $t$: $A(t)=A_0e^{-bt/2m}$, where $A_0$ is the starting amplitude, $b$ is the damping constant and $m$ is the mass.<br>The negative power of $e$ means the amplitude falls exponentially.<br>So the amplitude decreases exponentially with time. It would remain constant only if there were no damping.",
       "trick": "Damping $\\Rightarrow$ amplitude decays exponentially, $A(t)=A_0e^{-bt/2m}$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "This is the condition of resonance: when the frequency of the external periodic force matches the natural frequency of the system, the amplitude of forced oscillation becomes maximum.",
+      "explanation": "Natural frequency is the frequency at which a system oscillates when left on its own.<br>In forced oscillations, an outside periodic force drives the system. Its frequency is the driving frequency.<br>When the two frequencies are equal, each push comes in step with the motion, so energy is added in every cycle and the amplitude grows to its maximum. This is called resonance.<br>Example: a swing goes highest when you push it in time with its own motion.<br>More damping makes the amplitude smaller, and a driving frequency far from the natural one also gives a small amplitude.",
       "trick": "Resonance: driving frequency $=$ natural frequency $\\Rightarrow$ amplitude is maximum."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since $a=-\\omega^2x$, acceleration is always opposite in sign (direction) to displacement, corresponding to a phase difference of $\\pi$ radians.",
+      "explanation": "Acceleration in SHM: $a=-\\omega^2x$, where $\\omega$ is angular frequency and $x$ is displacement.<br>Take $x=A\\sin\\omega t$. Then $a=-A\\omega^2\\sin\\omega t$<br>A minus sign on a sine is the same as adding $\\pi$ to its angle: $-\\sin\\omega t=\\sin(\\omega t+\\pi)$<br>So $a=A\\omega^2\\sin(\\omega t+\\pi)$<br>Comparing the angles of $x$ and $a$, the phase difference is $\\pi$.<br>The value $\\pi/2$ is the phase difference between displacement and velocity.",
       "trick": "$a=-\\omega^2x$ flips sign of $x$ $\\Rightarrow$ phase difference of $\\pi$ always."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$x=A\\sin\\omega t$; at $x=A/2$, $\\sin\\omega t=1/2 \\Rightarrow \\omega t=\\pi/6 \\Rightarrow t=\\dfrac{\\pi/6}{2\\pi/T}=T/12$.",
+      "explanation": "Starting from the mean position: $x=A\\sin\\omega t$, where $A$ is amplitude and $\\omega=\\dfrac{2\\pi}{T}$ is angular frequency.<br>Put $x=\\dfrac A2$: $\\dfrac A2=A\\sin\\omega t$, so $\\sin\\omega t=\\dfrac12$<br>Since $\\sin30^\\circ=\\dfrac12$, $\\omega t=\\dfrac\\pi6$<br>Put $\\omega=\\dfrac{2\\pi}{T}$: $\\dfrac{2\\pi}{T}\\,t=\\dfrac\\pi6$<br>$t=\\dfrac\\pi6\\times\\dfrac{T}{2\\pi}=\\dfrac{T}{12}$<br>It is less than half of $T/4$ because the particle moves fastest near the mean position.",
       "trick": "Solve $\\sin\\omega t=1/2\\Rightarrow\\omega t=\\pi/6\\Rightarrow t=T/12$ (not $T/6$)."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "SHM is defined by a restoring force directly proportional to displacement but oppositely directed: $F=-kx$, giving $a=-\\omega^2x$ with $\\omega^2=k/m$.",
+      "explanation": "Force law for SHM: $F=-kx$, where $F$ is the restoring force, $k$ is a positive constant (the force constant) and $x$ is displacement from the mean position.<br>The size of the force is proportional to $x$, so it grows as the particle moves away.<br>The minus sign shows that the force points opposite to $x$, back towards the mean position.<br>$F=kx$ is wrong because without the minus sign the force would push the particle further away.<br>$F=-kx^2$ is wrong because the force must be proportional to $x$, not $x^2$.",
       "trick": "SHM's defining equation: restoring force $F=-kx$, always opposing displacement."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$x=A\\sin\\omega t$ gives $v=A\\omega\\cos\\omega t$; sine and cosine differ in phase by $\\pi/2$.",
+      "explanation": "Displacement in SHM: $x=A\\sin\\omega t$, where $A$ is amplitude and $\\omega$ is angular frequency.<br>Velocity is the rate of change of displacement: $v=\\dfrac{dx}{dt}=A\\omega\\cos\\omega t$<br>A cosine can be written as a sine: $\\cos\\omega t=\\sin\\left(\\omega t+\\dfrac\\pi2\\right)$<br>So $v=A\\omega\\sin\\left(\\omega t+\\dfrac\\pi2\\right)$<br>Comparing the angles of $x$ and $v$, the phase difference is $\\dfrac\\pi2$. Velocity is ahead of displacement.",
       "trick": "$x\\propto\\sin$, $v\\propto\\cos$: sine and cosine are always $\\pi/2$ apart."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "KE=PE when $\\tfrac12m\\omega^2(A^2-x^2)=\\tfrac12m\\omega^2x^2 \\Rightarrow x^2=A^2/2 \\Rightarrow x=A/\\sqrt2$.",
+      "explanation": "Energies in SHM: $KE=\\tfrac12m\\omega^2(A^2-x^2)$ and $PE=\\tfrac12m\\omega^2x^2$<br>Here $m$ is mass, $\\omega$ is angular frequency, $A$ is amplitude and $x$ is displacement.<br>Set them equal: $\\tfrac12m\\omega^2(A^2-x^2)=\\tfrac12m\\omega^2x^2$<br>Cancel $\\tfrac12m\\omega^2$ on both sides: $A^2-x^2=x^2$<br>So $2x^2=A^2$ and $x^2=\\dfrac{A^2}{2}$<br>$x=\\dfrac{A}{\\sqrt2}$<br>$x=A/2$ is a common wrong guess. There KE is $\\tfrac34$ of the total and PE is only $\\tfrac14$.",
       "trick": "Set KE$=$PE: $A^2-x^2=x^2\\Rightarrow x=A/\\sqrt2$. Memorise this crossover point."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$T=2\\pi\\sqrt{l/g_{eff}}$; with $g_{eff}=0$, $T\\to\\infty$, i.e. the pendulum does not oscillate about the mean position at all.",
+      "explanation": "Time period of a simple pendulum: $T=2\\pi\\sqrt{\\dfrac{l}{g_{eff}}}$, where $l$ is the length and $g_{eff}$ is the effective gravity.<br>A pendulum swings back because gravity pulls the bob towards the mean position.<br>In the satellite $g_{eff}=0$, so there is no force to bring the bob back.<br>In the formula, as $g_{eff}$ gets closer to 0, $\\dfrac{l}{g_{eff}}$ becomes larger and larger without limit, so $T\\to\\infty$.<br>So the time period becomes infinite, which means the pendulum does not oscillate.",
       "trick": "$g_{eff}=0$ (free fall/orbit) $\\Rightarrow T=2\\pi\\sqrt{l/0}\\to\\infty$: no oscillation."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Cutting a spring in half doubles its force constant to $2k$ for each half; $T'=2\\pi\\sqrt{m/2k}=T/\\sqrt2$.",
+      "explanation": "Time period of a mass on a spring: $T=2\\pi\\sqrt{\\dfrac mk}$, where $m$ is the mass and $k$ is the force constant.<br>For the same force, half a spring stretches only half as much as the full spring.<br>Since $k=\\dfrac{\\text{force}}{\\text{extension}}$, half the extension means each half has force constant $2k$.<br>New period: $T'=2\\pi\\sqrt{\\dfrac{m}{2k}}$<br>Take $\\dfrac{1}{\\sqrt2}$ outside: $T'=\\dfrac{1}{\\sqrt2}\\times2\\pi\\sqrt{\\dfrac mk}=\\dfrac{T}{\\sqrt2}$",
       "trick": "Cutting a spring in half doubles $k$ for each piece $\\Rightarrow T'=T/\\sqrt2$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\omega=2\\pi/T=2\\pi/0.5=4\\pi$ rad/s.",
+      "explanation": "Angular frequency: $\\omega=\\dfrac{2\\pi}{T}$, where $T$ is the time period. One full oscillation is an angle of $2\\pi$ radians covered in time $T$.<br>Put $T=0.5$ s: $\\omega=\\dfrac{2\\pi}{0.5}$<br>Dividing by 0.5 is the same as multiplying by 2.<br>$\\omega=4\\pi$ rad/s",
       "trick": "$\\omega=2\\pi/T$. Plug $T=0.5$ s directly to get $4\\pi$ rad/s."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At equilibrium $ke=mg \\Rightarrow k/m=g/e$; since $\\omega=\\sqrt{k/m}$, $\\omega=\\sqrt{g/e}$.",
+      "explanation": "Angular frequency of a mass on a spring: $\\omega=\\sqrt{\\dfrac km}$, where $k$ is the force constant and $m$ is the mass.<br>When the mass hangs at rest, the upward spring force balances its weight: $ke=mg$, where $e$ is the static extension.<br>Divide both sides by $me$: $\\dfrac km=\\dfrac ge$<br>Put this in the first formula: $\\omega=\\sqrt{\\dfrac ge}$<br>Unit check: $\\dfrac ge$ has unit $\\dfrac{\\text{m s}^{-2}}{\\text{m}}=\\text{s}^{-2}$, so its square root is in s$^{-1}$, which is right for $\\omega$.",
       "trick": "Static extension trick: $\\omega=\\sqrt{g/e}$ since $k/m=g/e$ at equilibrium."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Resultant amplitude $=\\sqrt{A^2+(2A)^2+2A(2A)\\cos\\pi}=\\sqrt{A^2+4A^2-4A^2}=A$.",
+      "explanation": "Resultant amplitude of two SHMs of the same frequency along the same line: $R=\\sqrt{A_1^2+A_2^2+2A_1A_2\\cos\\phi}$<br>Here $A_1$ and $A_2$ are the two amplitudes and $\\phi$ is the phase difference.<br>Put $A_1=A$, $A_2=2A$ and $\\cos\\pi=-1$:<br>$R=\\sqrt{A^2+4A^2+2(A)(2A)(-1)}$<br>$R=\\sqrt{5A^2-4A^2}=\\sqrt{A^2}=A$<br>Quick way: a phase difference of $\\pi$ means the two motions are always opposite, so subtract the amplitudes: $2A-A=A$.",
       "trick": "Phase $\\pi$ opposition: resultant $=|A_2-A_1|$. Subtract, don't add amplitudes."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "KE$=E\\cos^2\\omega t$; averaged over a full cycle, $\\langle\\cos^2\\omega t\\rangle=1/2$, so average KE $=E/2$.",
+      "explanation": "Take $x=A\\sin\\omega t$, so $v=A\\omega\\cos\\omega t$. Here $A$ is amplitude and $\\omega$ is angular frequency.<br>Kinetic energy: $KE=\\tfrac12mv^2=\\tfrac12m\\omega^2A^2\\cos^2\\omega t$<br>Total energy is $E=\\tfrac12m\\omega^2A^2$, so $KE=E\\cos^2\\omega t$<br>Over a full cycle, $\\sin^2$ and $\\cos^2$ take the same set of values, so their averages are equal. They always add up to 1, so each average is $\\dfrac12$.<br>Average $KE=E\\times\\dfrac12=\\dfrac E2$<br>The average potential energy is also $\\dfrac E2$.",
       "trick": "Average of $\\cos^2$ or $\\sin^2$ over a cycle is $1/2$ $\\Rightarrow$ mean KE $=E/2$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "From extreme to mean position is a quarter of one complete oscillation, so time $=T/4$.",
+      "explanation": "The time period $T$ is the time for one complete oscillation.<br>One complete oscillation from an extreme position has four parts:<br>1. extreme to mean<br>2. mean to the other extreme<br>3. other extreme back to mean<br>4. mean to the starting extreme<br>By symmetry each part takes the same time, $\\dfrac T4$.<br>Extreme to mean is one part, so the time is $\\dfrac T4$.",
       "trick": "Extreme to mean is a quarter cycle $\\Rightarrow$ time $=T/4$, always."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For an ideal SHM (e.g. spring-mass or simple pendulum for small angles), the time period is independent of amplitude; the other three statements are correct.",
+      "explanation": "We need the wrong statement, so check each one.<br>Time period: for a spring, $T=2\\pi\\sqrt{\\dfrac mk}$ ($m$ is mass, $k$ is force constant). There is no amplitude $A$ in it, so $T$ does not depend on amplitude. This statement is incorrect.<br>Acceleration: $a=-\\omega^2x$. At the mean position $x=0$, so $a=0$. Correct.<br>Total energy: $E=\\tfrac12m\\omega^2A^2$ is constant when there is no damping. Correct.<br>Velocity: $v=\\omega\\sqrt{A^2-x^2}$. At the extremes $x=\\pm A$, so $v=0$. Correct.<br>So the incorrect statement is that the time period depends on the amplitude.",
       "trick": "Spot the false one: ideal SHM's time period never depends on amplitude."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$T=2\\pi\\sqrt{l/g} \\Rightarrow l=\\dfrac{T^2g}{4\\pi^2}=\\dfrac{4\\times9.8}{4\\pi^2}\\approx0.993$ m.",
+      "explanation": "Time period of a simple pendulum: $T=2\\pi\\sqrt{\\dfrac lg}$, where $l$ is the length and $g$ is the acceleration due to gravity.<br>Square both sides: $T^2=\\dfrac{4\\pi^2l}{g}$<br>Make $l$ the subject: $l=\\dfrac{gT^2}{4\\pi^2}$<br>Put $T=2$ s and $g=9.8$ m s$^{-2}$: $l=\\dfrac{9.8\\times4}{4\\pi^2}=\\dfrac{9.8}{\\pi^2}$<br>With $\\pi^2\\approx9.87$: $l\\approx\\dfrac{9.8}{9.87}\\approx0.99$ m",
       "trick": "Rearrange $T=2\\pi\\sqrt{l/g}\\Rightarrow l=T^2g/(4\\pi^2)$, seconds pendulum classic."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$x=A\\sin\\omega t \\Rightarrow v=A\\omega\\cos\\omega t$; velocity is a cosine curve, ahead of displacement in phase by $\\pi/2$, i.e. a quarter period.",
+      "explanation": "Displacement: $x=A\\sin\\omega t$, where $A$ is amplitude and $\\omega$ is angular frequency.<br>Velocity is the rate of change of displacement: $v=\\dfrac{dx}{dt}=A\\omega\\cos\\omega t$. So the velocity graph is a cosine curve.<br>At $t=0$, $x=0$ but $v$ is already maximum. The displacement reaches its maximum only at $t=\\dfrac T4$.<br>So velocity peaks a quarter period earlier than displacement. We say it leads by a quarter period, which is a phase of $\\dfrac\\pi2$.<br>So the graph is a cosine curve, leading the displacement by a quarter period.",
       "trick": "$x=\\sin\\Rightarrow v=\\cos$: velocity graph leads displacement by a quarter period."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "At $t=0$: $\\sin\\phi=1/2$, giving $\\phi=\\pi/6$ or $5\\pi/6$. Since velocity $v=A\\omega\\cos\\phi$ is positive, $\\cos\\phi>0$, which selects $\\phi=\\pi/6$.",
+      "explanation": "Displacement: $x=A\\sin(\\omega t+\\phi)$, where $A$ is amplitude, $\\omega$ is angular frequency and $\\phi$ is the initial phase.<br>Put $t=0$ and $x=\\dfrac A2$: $\\dfrac A2=A\\sin\\phi$, so $\\sin\\phi=\\dfrac12$<br>This gives two possible angles: $\\phi=\\dfrac\\pi6$ or $\\phi=\\dfrac{5\\pi}{6}$<br>Use the direction of motion to choose. Velocity is $v=A\\omega\\cos(\\omega t+\\phi)$, so at $t=0$, $v=A\\omega\\cos\\phi$.<br>The particle moves in the positive direction, so $\\cos\\phi$ must be positive.<br>$\\cos\\dfrac\\pi6$ is positive and $\\cos\\dfrac{5\\pi}{6}$ is negative, so $\\phi=\\dfrac\\pi6$.",
       "trick": "$\\sin\\phi=1/2$ and $\\cos\\phi>0$ (moving positive) together pick $\\phi=\\pi/6$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "SHM is periodic motion with a specific restoring-force law ($F\\propto-x$); other periodic motions (e.g. a bouncing ball) do not obey this law and hence are not SHM.",
+      "explanation": "Periodic motion is any motion that repeats itself after a fixed interval of time.<br>SHM is a special periodic motion in which the restoring force follows $F=-kx$. The force is proportional to the displacement $x$ and points towards the mean position.<br>SHM repeats after every time period $T$, so every SHM is periodic.<br>The reverse is not true. The Earth going round the Sun repeats every year, but it does not move to and fro about a mean position under $F=-kx$, so it is not SHM.<br>So every SHM is periodic, but not every periodic motion is SHM.",
       "trick": "All SHM is periodic, but not all periodic motion obeys $F\\propto-x$ (SHM)."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a_{max}=A\\omega^2$. Doubling $A$ gives factor 2; doubling $\\omega$ (hence $f$) gives factor $2^2=4$ in $\\omega^2$. Net factor $=2\\times4=8$.",
+      "explanation": "Maximum acceleration in SHM: $a_{max}=A\\omega^2$, where $A$ is amplitude and $\\omega$ is angular frequency.<br>Angular frequency is $\\omega=2\\pi f$, so doubling the frequency $f$ also doubles $\\omega$.<br>New values: amplitude $2A$ and angular frequency $2\\omega$.<br>$a'_{max}=(2A)(2\\omega)^2=2A\\times4\\omega^2$<br>$a'_{max}=8A\\omega^2=8\\,a_{max}$<br>So it becomes 8 times. Remember to square the 2 that goes with $\\omega$.",
       "trick": "$a_{max}=A\\omega^2$: doubling $A$ and $\\omega$ gives factor $2\\times2^2=8$."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Total energy $E=\\tfrac12m\\omega^2A^2$ is constant; only the split between KE and PE changes with position/time (KE and PE oscillate at twice the frequency of displacement, but their sum stays fixed).",
+      "explanation": "Energies in SHM: $KE=\\tfrac12m\\omega^2(A^2-x^2)$ and $PE=\\tfrac12m\\omega^2x^2$<br>Here $m$ is mass, $\\omega$ is angular frequency, $A$ is amplitude and $x$ is displacement.<br>Add them. The $x^2$ parts cancel: $E=KE+PE=\\tfrac12m\\omega^2A^2$<br>There is no $x$ or $t$ in this result, so the total energy stays constant.<br>KE and PE each change as $x$ changes. When one goes up, the other goes down by the same amount.<br>At the mean position only PE is zero. The total energy is not zero there, because KE is maximum.",
       "trick": "Total energy $E=\\frac12m\\omega^2A^2$ is fixed; only the KE/PE split shifts with $x$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T=2\\pi\\sqrt{m/k}=2\\pi\\sqrt{0.1/10}=2\\pi\\times0.1\\approx0.628$ s.",
+      "explanation": "Time period of a mass on a spring: $T=2\\pi\\sqrt{\\dfrac mk}$, where $m$ is the mass and $k$ is the force constant.<br>Put $m=0.1$ kg and $k=10$ N/m: $T=2\\pi\\sqrt{\\dfrac{0.1}{10}}$<br>$\\dfrac{0.1}{10}=0.01$ and $\\sqrt{0.01}=0.1$<br>$T=2\\pi\\times0.1=6.28\\times0.1$<br>$T\\approx0.628$ s",
       "trick": "$T=2\\pi\\sqrt{m/k}$. Plug values directly, $\\sqrt{0.1/10}=0.1$ gives clean answer."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\omega=2\\pi/T=\\pi$ rad/s; $v=\\omega\\sqrt{A^2-x^2}=\\pi\\sqrt{25-9}=\\pi\\times4=4\\pi$ cm/s.",
+      "explanation": "Speed in SHM at displacement $x$: $v=\\omega\\sqrt{A^2-x^2}$, where $A$ is amplitude and $\\omega$ is angular frequency.<br>First find $\\omega$ from the time period $T=2$ s: $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{2}=\\pi$ rad/s<br>Put $A=5$ cm and $x=3$ cm: $v=\\pi\\sqrt{5^2-3^2}$<br>$v=\\pi\\sqrt{25-9}=\\pi\\sqrt{16}$<br>$v=4\\pi$ cm/s",
       "trick": "$v=\\omega\\sqrt{A^2-x^2}$ with $\\omega=2\\pi/T=\\pi$, classic 3-4-5 triangle numbers."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$T\\propto\\sqrt{m/k}$; new $T'=T\\sqrt{(m/2)/(2k)}=T\\sqrt{1/4}=T/2$.",
+      "explanation": "Time period of a mass on a spring: $T=2\\pi\\sqrt{\\dfrac mk}$, where $m$ is the mass and $k$ is the spring constant.<br>The new mass is $\\dfrac m2$ and the new spring constant is $2k$.<br>New period: $T'=2\\pi\\sqrt{\\dfrac{m/2}{2k}}=2\\pi\\sqrt{\\dfrac{m}{4k}}$<br>Take $\\sqrt{\\dfrac14}=\\dfrac12$ outside: $T'=\\dfrac12\\times2\\pi\\sqrt{\\dfrac mk}$<br>$T'=\\dfrac T2$",
       "trick": "$T\\propto\\sqrt{m/k}$. Halve $m$, double $k$: ratio becomes $1/4$ inside root, $T/2$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Angular frequency $\\omega=2\\pi f$ is measured in radians per second (rad s$^{-1}$).",
+      "explanation": "Angular frequency: $\\omega=\\dfrac{2\\pi}{T}$, where $T$ is the time period.<br>$2\\pi$ is an angle in radians and $T$ is a time in seconds.<br>So the unit of $\\omega$ is radian divided by second, which is radian per second (rad s$^{-1}$).<br>Hertz is tempting, but it is the unit of ordinary frequency $f$, the number of oscillations per second. The two are linked by $\\omega=2\\pi f$.",
       "trick": "$\\omega$'s SI unit is always radian per second, like any angular frequency."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T\\propto\\sqrt l$, so $T_1:T_2=\\sqrt l:\\sqrt{4l}=1:2$.",
+      "explanation": "Time period of a simple pendulum: $T=2\\pi\\sqrt{\\dfrac lg}$, where $l$ is the length and $g$ is the acceleration due to gravity.<br>Both pendulums are at the same place, so $g$ is the same and $T\\propto\\sqrt l$.<br>Divide the two periods. $2\\pi$ and $g$ cancel: $\\dfrac{T_1}{T_2}=\\sqrt{\\dfrac{l_1}{l_2}}$<br>Put $l_1=l$ and $l_2=4l$: $\\dfrac{T_1}{T_2}=\\sqrt{\\dfrac{l}{4l}}=\\sqrt{\\dfrac14}=\\dfrac12$<br>So $T_1:T_2=1:2$. The ratio 1:4 is that of the lengths, before taking the square root.",
       "trick": "$T\\propto\\sqrt l$: ratio of periods is square root of the length ratio."
     }
   ]

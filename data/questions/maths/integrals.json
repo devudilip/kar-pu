@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Standard result: $\\dfrac{d}{dx}\\tan^{-1}x = \\dfrac{1}{1+x^2}$.",
+      "explanation": "Integration is the reverse of differentiation, so look for the function whose derivative is $\\dfrac{1}{1+x^2}$.<br>Standard derivative: $\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^2}$.<br>So $\\displaystyle\\int\\dfrac{dx}{1+x^2}=\\tan^{-1}x+C$, where $C$ is the constant of integration.<br>$\\ln(1+x^2)$ is wrong because its derivative is $\\dfrac{2x}{1+x^2}$, which has an extra $2x$ on top.",
       "trick": "Memorize: $\\int\\dfrac{dx}{1+x^2}=\\tan^{-1}x$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Of the form $\\int e^x[f(x) + f'(x)]dx$ with $f = \\sin x$, $f' = \\cos x$ → $e^x\\sin x$.",
+      "explanation": "Rule: $\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$, where $f'(x)$ is the derivative of $f(x)$.<br>It works because the product rule gives $\\dfrac{d}{dx}[e^xf(x)]=e^xf(x)+e^xf'(x)$.<br>Here take $f(x)=\\sin x$. Then $f'(x)=\\cos x$.<br>So the bracket $\\sin x+\\cos x$ is $f(x)+f'(x)$.<br>The integral is $e^x\\sin x+C$.",
       "trick": "Spot the $e^x[f(x)+f'(x)]$ form $\\Rightarrow$ answer is $e^xf(x)$ directly."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\int_0^{\\pi/2}\\sin^2x\\,dx = \\int_0^{\\pi/2}\\cos^2x\\,dx$ (King's rule) and their sum is $\\pi/2$, so each is $\\pi/4$.",
+      "explanation": "Identity: $\\cos2x=1-2\\sin^2x$, so $\\sin^2x=\\dfrac{1-\\cos2x}{2}$.<br>$\\displaystyle\\int_0^{\\pi/2}\\sin^2x\\,dx=\\int_0^{\\pi/2}\\dfrac{1-\\cos2x}{2}\\,dx=\\left[\\dfrac x2-\\dfrac{\\sin2x}{4}\\right]_0^{\\pi/2}$<br>At $x=\\dfrac\\pi2$: $\\dfrac\\pi4-\\dfrac{\\sin\\pi}{4}=\\dfrac\\pi4$. At $x=0$: $0$.<br>The integral is $\\dfrac\\pi4$.<br>Quick way: replacing $x$ by $\\dfrac\\pi2-x$ changes $\\sin^2x$ to $\\cos^2x$, so both integrals are equal. Their sum is $\\displaystyle\\int_0^{\\pi/2}1\\,dx=\\dfrac\\pi2$, so each is $\\dfrac\\pi4$.",
       "trick": "$\\sin^2$ and $\\cos^2$ integrals over $[0,\\pi/2]$ are equal by King's rule $\\Rightarrow$ each is $\\pi/4$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$x^3\\cos x$ is odd (odd × even), so the integral over a symmetric interval is zero.",
+      "explanation": "A function is odd if $f(-x)=-f(x)$. For an odd function, $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=0$, because the area on the left cancels the area on the right.<br>Here $f(x)=x^3\\cos x$.<br>$f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x=-f(x)$, using $\\cos(-x)=\\cos x$.<br>So $f$ is odd, and the limits $-1$ and $1$ are symmetric about $0$.<br>The integral is $0$.",
       "trick": "Odd function over symmetric limits $\\to$ integral is $0$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Multiply and divide by $(\\sec x + \\tan x)$; the numerator becomes the derivative of the denominator.",
+      "explanation": "Rule used: $\\displaystyle\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C$ (top is the derivative of the bottom).<br>Multiply top and bottom by $\\sec x+\\tan x$:<br>$\\displaystyle\\int\\sec x\\,dx=\\int\\dfrac{\\sec^2x+\\sec x\\tan x}{\\sec x+\\tan x}\\,dx$<br>The derivative of $\\sec x$ is $\\sec x\\tan x$, and the derivative of $\\tan x$ is $\\sec^2x$. So the top is the derivative of the bottom.<br>The integral is $\\ln|\\sec x+\\tan x|+C$.",
       "trick": "Memorize: $\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\int\\dfrac{dx}{\\sqrt{a^2 - x^2}} = \\sin^{-1}\\dfrac xa$ with $a = 3$ (no $1/a$ factor here).",
+      "explanation": "Standard formula: $\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa+C$, where $a$ is a positive constant.<br>Here $9-x^2=3^2-x^2$, so $a=3$.<br>The integral is $\\sin^{-1}\\dfrac x3+C$.<br>Do not put $\\dfrac13$ in front. The factor $\\dfrac1a$ belongs to the formula $\\displaystyle\\int\\dfrac{dx}{a^2+x^2}=\\dfrac1a\\tan^{-1}\\dfrac xa+C$.",
       "trick": "$\\int dx/\\sqrt{a^2-x^2}=\\sin^{-1}(x/a)$. No $1/a$ factor, unlike the $\\tan^{-1}$ form."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Let $I$ be the integral. By $\\int_0^a f(x)dx = \\int_0^a f(a-x)dx$, $I = \\int_0^{\\pi/2}\\dfrac{\\sqrt{\\cos x}}{\\sqrt{\\cos x}+\\sqrt{\\sin x}}dx$. Adding, $2I = \\pi/2$.",
+      "explanation": "Property: $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$. Here $a=\\dfrac\\pi2$.<br>Let $I=\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}\\,dx$.<br>Replace $x$ by $\\dfrac\\pi2-x$. Then $\\sin x$ becomes $\\cos x$ and $\\cos x$ becomes $\\sin x$:<br>$I=\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\sqrt{\\cos x}}{\\sqrt{\\cos x}+\\sqrt{\\sin x}}\\,dx$<br>Add the two forms. The bottoms are the same and the tops add up to the bottom, so the fraction is $1$:<br>$2I=\\displaystyle\\int_0^{\\pi/2}1\\,dx=\\dfrac\\pi2$<br>So $I=\\dfrac\\pi4$.",
       "trick": "Add $I$ to its $(a-x)$-mirror to cancel the messy roots (King's rule classic)."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By parts with $u = x$, $dv = e^x dx$: $xe^x - \\int e^x dx = (x-1)e^x$.",
+      "explanation": "Integration by parts: $\\displaystyle\\int u\\,dv=uv-\\int v\\,du$. It is used for a product of two functions.<br>Take $u=x$, so $du=dx$. Take $dv=e^x\\,dx$, so $v=e^x$.<br>$\\displaystyle\\int xe^x\\,dx=xe^x-\\int e^x\\,dx$<br>$=xe^x-e^x+C$<br>$=(x-1)e^x+C$",
       "trick": "By-parts shortcut: $\\int xe^x dx=(x-1)e^x$. Memorize directly."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Partial fractions: $\\dfrac{1}{x^2-a^2} = \\dfrac1{2a}\\left(\\dfrac1{x-a} - \\dfrac1{x+a}\\right)$.",
+      "explanation": "Factorise the bottom: $x^2-a^2=(x-a)(x+a)$.<br>Split into partial fractions: $\\dfrac{1}{x^2-a^2}=\\dfrac1{2a}\\left(\\dfrac1{x-a}-\\dfrac1{x+a}\\right)$.<br>Check: $\\dfrac1{x-a}-\\dfrac1{x+a}=\\dfrac{(x+a)-(x-a)}{x^2-a^2}=\\dfrac{2a}{x^2-a^2}$.<br>Integrate using $\\displaystyle\\int\\dfrac{dx}{x+c}=\\ln|x+c|$ (here $c$ is a constant):<br>$\\dfrac1{2a}\\left(\\ln|x-a|-\\ln|x+a|\\right)+C$<br>Since $\\ln m-\\ln n=\\ln\\dfrac mn$, this is $\\dfrac1{2a}\\ln\\left|\\dfrac{x-a}{x+a}\\right|+C$.",
       "trick": "Partial fractions: $\\dfrac1{x^2-a^2}=\\dfrac1{2a}\\left(\\dfrac1{x-a}-\\dfrac1{x+a}\\right)$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\int\\dfrac{\\sin x}{\\cos x}dx = -\\ln|\\cos x| = \\ln|\\sec x|$.",
+      "explanation": "Write $\\tan x=\\dfrac{\\sin x}{\\cos x}$.<br>Put $t=\\cos x$. Then $dt=-\\sin x\\,dx$, so $\\sin x\\,dx=-dt$.<br>$\\displaystyle\\int\\dfrac{\\sin x}{\\cos x}\\,dx=-\\int\\dfrac{dt}{t}=-\\ln|t|+C$<br>Put back $t=\\cos x$: the integral is $-\\ln|\\cos x|+C$.<br>This is the same as $\\ln|\\sec x|+C$. The option $\\ln|\\cos x|$ misses the minus sign.",
       "trick": "Memorize: $\\int\\tan x\\,dx=-\\ln|\\cos x|=\\ln|\\sec x|$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\tfrac12\\int_0^1\\dfrac{2x}{1+x^2}dx = \\tfrac12[\\ln(1+x^2)]_0^1 = \\tfrac12\\ln2$.",
+      "explanation": "Rule: $\\displaystyle\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C$ (top is the derivative of the bottom).<br>The derivative of $1+x^2$ is $2x$, but the top is only $x$. So write $x=\\dfrac12(2x)$:<br>$\\displaystyle\\int_0^1\\dfrac{x}{1+x^2}\\,dx=\\dfrac12\\int_0^1\\dfrac{2x}{1+x^2}\\,dx=\\dfrac12\\left[\\ln(1+x^2)\\right]_0^1$<br>Put in the limits: $\\dfrac12(\\ln2-\\ln1)$.<br>Since $\\ln1=0$, the answer is $\\dfrac12\\ln2$.",
       "trick": "Substitute $t=1+x^2$; the numerator matches $dt/2$ exactly."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Put $t = \\ln x$, $dt = dx/x$: $\\int dt/t = \\ln|t|$.",
+      "explanation": "Use substitution. The derivative of $\\ln x$ is $\\dfrac1x$, and $\\dfrac1x$ is present in the question.<br>Put $t=\\ln x$. Then $dt=\\dfrac{dx}{x}$.<br>$\\displaystyle\\int\\dfrac{dx}{x\\ln x}=\\int\\dfrac{1}{\\ln x}\\cdot\\dfrac{dx}{x}=\\int\\dfrac{dt}{t}$<br>Standard formula: $\\displaystyle\\int\\dfrac{dt}{t}=\\ln|t|+C$.<br>Put back $t=\\ln x$: the integral is $\\ln|\\ln x|+C$.",
       "trick": "Substitute $t=\\ln x$, reduces to $\\int dt/t=\\ln|t|$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$I = \\int_0^\\pi(\\pi - x)\\sin x\\,dx \\Rightarrow 2I = \\pi\\int_0^\\pi\\sin x\\,dx = 2\\pi \\Rightarrow I = \\pi$.",
+      "explanation": "Property: $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$. Here $a=\\pi$.<br>Let $I=\\displaystyle\\int_0^\\pi x\\sin x\\,dx$. Replace $x$ by $\\pi-x$ and use $\\sin(\\pi-x)=\\sin x$:<br>$I=\\displaystyle\\int_0^\\pi(\\pi-x)\\sin x\\,dx$<br>Add the two forms. The $x\\sin x$ terms cancel:<br>$2I=\\pi\\displaystyle\\int_0^\\pi\\sin x\\,dx=\\pi\\left[-\\cos x\\right]_0^\\pi=\\pi(1+1)=2\\pi$<br>So $I=\\pi$.",
       "trick": "Use $\\int_0^a f=\\int_0^a f(a-x)$ for $x\\sin x$-type integrals over $[0,\\pi]$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\sin^7x$ is an odd function, so the integral over $[-a, a]$ is zero.",
+      "explanation": "A function is odd if $f(-x)=-f(x)$. For an odd function, $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=0$, because the areas on the two sides of $0$ cancel.<br>Here $f(x)=\\sin^7x$ and $\\sin(-x)=-\\sin x$.<br>$f(-x)=(-\\sin x)^7=-\\sin^7x=-f(x)$, since an odd power keeps the minus sign.<br>So $f$ is odd and the limits $-\\dfrac\\pi2$ and $\\dfrac\\pi2$ are symmetric about $0$.<br>The integral is $0$.",
       "trick": "An odd power of $\\sin x$ is an odd function, so its integral over symmetric limits is $0$ instantly. This does not work for $\\cos x$, whose powers are all even functions."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Put $t = \\sin x$: $\\int dt/t^2 = -1/t = -\\text{cosec}\\,x$.",
+      "explanation": "Use substitution, because $\\cos x$ is the derivative of $\\sin x$.<br>Put $t=\\sin x$. Then $dt=\\cos x\\,dx$.<br>$\\displaystyle\\int\\dfrac{\\cos x}{\\sin^2x}\\,dx=\\int\\dfrac{dt}{t^2}=\\int t^{-2}\\,dt$<br>Power rule $\\displaystyle\\int t^n\\,dt=\\dfrac{t^{n+1}}{n+1}+C$ with $n=-2$: $\\dfrac{t^{-1}}{-1}+C=-\\dfrac1t+C$.<br>Put back $t=\\sin x$: $-\\dfrac{1}{\\sin x}+C=-\\text{cosec}\\,x+C$.",
       "trick": "Substitute $t=\\sin x$; power rule gives $-1/t=-\\csc x$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Split at $x = 1$: $\\int_0^1(1-x)dx + \\int_1^2(x-1)dx = \\tfrac12 + \\tfrac12 = 1$.",
+      "explanation": "The modulus $|x-1|$ means the positive value of $x-1$. It changes form at $x=1$.<br>From $0$ to $1$, $x-1$ is negative, so $|x-1|=1-x$.<br>From $1$ to $2$, $x-1$ is positive, so $|x-1|=x-1$.<br>First part: $\\displaystyle\\int_0^1(1-x)\\,dx=\\left[x-\\dfrac{x^2}{2}\\right]_0^1=\\dfrac12$<br>Second part: $\\displaystyle\\int_1^2(x-1)\\,dx=\\left[\\dfrac{x^2}{2}-x\\right]_1^2=0-\\left(-\\dfrac12\\right)=\\dfrac12$<br>Total: $\\dfrac12+\\dfrac12=1$.",
       "trick": "Split $|x-a|$ integral at $x=a$ and integrate each linear piece separately."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By parts with $u = \\ln x$, $dv = dx$: $x\\ln x - \\int x\\cdot\\dfrac1x dx = x\\ln x - x$.",
+      "explanation": "Integration by parts: $\\displaystyle\\int u\\,dv=uv-\\int v\\,du$.<br>Write $\\ln x$ as $\\ln x\\cdot1$.<br>Take $u=\\ln x$, so $du=\\dfrac1x\\,dx$. Take $dv=dx$, so $v=x$.<br>$\\displaystyle\\int\\ln x\\,dx=x\\ln x-\\int x\\cdot\\dfrac1x\\,dx$<br>$=x\\ln x-\\displaystyle\\int1\\,dx=x\\ln x-x+C$<br>The option $\\dfrac1x$ is the derivative of $\\ln x$, not its integral.",
       "trick": "Memorize: $\\int\\ln x\\,dx=x\\ln x-x$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "A standard result: $I = \\int_0^{\\pi/2}\\ln\\sin x\\,dx = \\int_0^{\\pi/2}\\ln\\cos x\\,dx$; adding gives $2I = \\int_0^{\\pi/2}\\ln\\dfrac{\\sin2x}{2}dx = I - \\dfrac\\pi2\\ln2$.",
+      "explanation": "Property: $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$. With $a=\\dfrac\\pi2$, $\\sin x$ changes to $\\cos x$.<br>So $I=\\displaystyle\\int_0^{\\pi/2}\\ln(\\sin x)\\,dx=\\int_0^{\\pi/2}\\ln(\\cos x)\\,dx$.<br>Add them and use $\\sin x\\cos x=\\dfrac{\\sin2x}{2}$:<br>$2I=\\displaystyle\\int_0^{\\pi/2}\\ln\\dfrac{\\sin2x}{2}\\,dx=\\int_0^{\\pi/2}\\ln(\\sin2x)\\,dx-\\dfrac\\pi2\\ln2$<br>Put $t=2x$ in the first part: $\\dfrac12\\displaystyle\\int_0^{\\pi}\\ln(\\sin t)\\,dt$. As $\\sin t$ takes the same values on both halves of $[0,\\pi]$, this is $\\dfrac12\\cdot2I=I$.<br>So $2I=I-\\dfrac\\pi2\\ln2$, which gives $I=-\\dfrac\\pi2\\ln2$.",
       "trick": "Standard result: $\\int_0^{\\pi/2}\\ln(\\sin x)dx=-\\dfrac\\pi2\\ln2$. Just recall it."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$x^3$ is an odd function and the interval $[-2,2]$ is symmetric about $0$, so the definite integral is $0$.",
+      "explanation": "A function is odd if $f(-x)=-f(x)$. Here $(-x)^3=-x^3$, so $x^3$ is odd.<br>For an odd function, $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=0$, because the negative area on the left cancels the positive area on the right.<br>The limits $-2$ and $2$ are symmetric about $0$, so the integral is $0$.<br>Check: $\\left[\\dfrac{x^4}{4}\\right]_{-2}^{2}=\\dfrac{16}{4}-\\dfrac{16}{4}=0$.",
       "trick": "$x^3$ is odd $\\Rightarrow$ integral over $[-a,a]$ is $0$ instantly."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Using $\\int_0^1 x(1-x)^4dx=\\int_0^1[(1-x)^4-(1-x)^5]dx=\\left[\\dfrac15-\\dfrac16\\right]=\\dfrac{6-5}{30}=\\dfrac{1}{30}$ (substituting $u=1-x$ so $x=1-u$).",
+      "explanation": "Property: $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$. Here $a=1$, so replace $x$ by $1-x$.<br>Then $x$ becomes $1-x$, and $1-x$ becomes $x$:<br>$\\displaystyle\\int_0^1x(1-x)^4\\,dx=\\int_0^1(1-x)x^4\\,dx=\\int_0^1(x^4-x^5)\\,dx$<br>Power rule: $\\left[\\dfrac{x^5}{5}-\\dfrac{x^6}{6}\\right]_0^1=\\dfrac15-\\dfrac16$<br>$=\\dfrac{6-5}{30}=\\dfrac{1}{30}$",
       "trick": "Substitute $u=1-x$ and expand as a difference of two pure power terms."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "This is a standard integral: $\\int\\dfrac{dx}{x\\sqrt{x^2-1}}=\\sec^{-1}x+C$.",
+      "explanation": "Integration is the reverse of differentiation, so look for the function with this derivative.<br>Standard derivative, for $x>1$: $\\dfrac{d}{dx}\\sec^{-1}x=\\dfrac{1}{x\\sqrt{x^2-1}}$.<br>So $\\displaystyle\\int\\dfrac{dx}{x\\sqrt{x^2-1}}=\\sec^{-1}x+C$.<br>$\\csc^{-1}x$ is tempting, but its derivative is $-\\dfrac{1}{x\\sqrt{x^2-1}}$, with a minus sign.",
       "trick": "Memorize the standard form: $\\int dx/(x\\sqrt{x^2-1})=\\sec^{-1}x$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\int_0^{\\pi/2}\\cos^2x\\,dx=\\int_0^{\\pi/2}\\dfrac{1+\\cos2x}{2}dx=\\left[\\dfrac x2+\\dfrac{\\sin2x}{4}\\right]_0^{\\pi/2}=\\dfrac{\\pi}{4}$.",
+      "explanation": "Identity: $\\cos2x=2\\cos^2x-1$, so $\\cos^2x=\\dfrac{1+\\cos2x}{2}$.<br>$\\displaystyle\\int_0^{\\pi/2}\\cos^2x\\,dx=\\int_0^{\\pi/2}\\dfrac{1+\\cos2x}{2}\\,dx=\\left[\\dfrac x2+\\dfrac{\\sin2x}{4}\\right]_0^{\\pi/2}$<br>At $x=\\dfrac\\pi2$: $\\dfrac\\pi4+\\dfrac{\\sin\\pi}{4}=\\dfrac\\pi4+0$.<br>At $x=0$: $0+0=0$.<br>The integral is $\\dfrac\\pi4$.",
       "trick": "$\\cos^2$ and $\\sin^2$ integrals over $[0,\\pi/2]$ both equal $\\pi/4$ by symmetry."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "By parts with $u=\\ln x, dv=x\\,dx$: $\\int x\\ln x\\,dx=\\dfrac{x^2}2\\ln x-\\int\\dfrac{x^2}2\\cdot\\dfrac1x\\,dx=\\dfrac{x^2}2\\ln x-\\dfrac{x^2}4+C$.",
+      "explanation": "Integration by parts: $\\displaystyle\\int u\\,dv=uv-\\int v\\,du$.<br>Take $u=\\ln x$, so $du=\\dfrac1x\\,dx$. Take $dv=x\\,dx$, so $v=\\dfrac{x^2}{2}$.<br>$\\displaystyle\\int x\\ln x\\,dx=\\dfrac{x^2}{2}\\ln x-\\int\\dfrac{x^2}{2}\\cdot\\dfrac1x\\,dx$<br>$=\\dfrac{x^2}{2}\\ln x-\\dfrac12\\displaystyle\\int x\\,dx$<br>$=\\dfrac{x^2}{2}\\ln x-\\dfrac12\\cdot\\dfrac{x^2}{2}+C=\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{4}+C$",
       "trick": "By parts with $u=\\ln x,\\,dv=x\\,dx$: a standard combo, memorize the result form."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\int\\cos^3x\\,dx=\\int\\cos x(1-\\sin^2x)dx$. With $t=\\sin x$: $\\int(1-t^2)dt=t-\\dfrac{t^3}3+C=\\sin x-\\dfrac{\\sin^3x}3+C$.",
+      "explanation": "Identity: $\\cos^2x=1-\\sin^2x$. Keep one $\\cos x$ aside:<br>$\\cos^3x=\\cos^2x\\cdot\\cos x=(1-\\sin^2x)\\cos x$<br>Put $t=\\sin x$. Then $dt=\\cos x\\,dx$.<br>$\\displaystyle\\int(1-\\sin^2x)\\cos x\\,dx=\\int(1-t^2)\\,dt=t-\\dfrac{t^3}{3}+C$<br>Put back $t=\\sin x$: the integral is $\\sin x-\\dfrac{\\sin^3x}{3}+C$.",
       "trick": "Odd power of $\\cos$: peel off one $\\cos x$, then substitute $t=\\sin x$."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Substitute $u=x+5$; the limits become $u=2$ and $u=9$, matching the given integral exactly, so the value is unchanged at $11$.",
+      "explanation": "Use substitution and change the limits too.<br>Put $u=x+5$. Then $du=dx$.<br>When $x=-3$, $u=2$. When $x=4$, $u=9$.<br>So $\\displaystyle\\int_{-3}^{4}f(x+5)\\,dx=\\int_2^9f(u)\\,du$.<br>The letter used inside a definite integral does not matter, so this is the same as $\\displaystyle\\int_2^9f(x)\\,dx=11$.",
       "trick": "A shift $x\\to x+c$ inside $f$ just shifts the limits by $c$. Value unchanged."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Write $\\dfrac{\\sin^3x}{\\cos^5x}=\\tan^3x\\sec^2x$; with $t=\\tan x$, $dt=\\sec^2x\\,dx$ gives $\\int t^3dt=\\dfrac{t^4}{4}=\\dfrac{\\tan^4x}{4}+C$.",
+      "explanation": "Use $\\tan x=\\dfrac{\\sin x}{\\cos x}$ and $\\sec x=\\dfrac{1}{\\cos x}$.<br>$\\dfrac{\\sin^3x}{\\cos^5x}=\\dfrac{\\sin^3x}{\\cos^3x}\\cdot\\dfrac{1}{\\cos^2x}=\\tan^3x\\sec^2x$<br>Put $t=\\tan x$. Then $dt=\\sec^2x\\,dx$.<br>$\\displaystyle\\int\\tan^3x\\sec^2x\\,dx=\\int t^3\\,dt=\\dfrac{t^4}{4}+C$<br>Put back $t=\\tan x$: the integral is $\\dfrac{\\tan^4x}{4}+C$.",
       "trick": "$\\sin^m x/\\cos^{m+2}x$ always reduces to $\\tan^{m+1}x/(m+1)$ via $t=\\tan x$."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\sin^5x$ is odd and $\\cos^4x$ is even, so their product is odd; the integral of an odd function over $[-1,1]$ is zero.",
+      "explanation": "A function is odd if $f(-x)=-f(x)$. For an odd function, $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=0$, because the areas on the two sides of $0$ cancel.<br>Here $f(x)=\\sin^5x\\cos^4x$. Use $\\sin(-x)=-\\sin x$ and $\\cos(-x)=\\cos x$.<br>$f(-x)=(-\\sin x)^5(\\cos x)^4=-\\sin^5x\\cos^4x=-f(x)$<br>So $f$ is odd and the limits $-1$ and $1$ are symmetric about $0$.<br>The integral is $0$.",
       "trick": "odd × even = odd function ⇒ symmetric-limit integral is 0, no computation needed."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "With $I$ the given integral, substituting $x\\to6-x$ swaps the two exponents, giving the complementary fraction; adding, $2I=\\int_1^5 1\\,dx=4$, so $I=2$.",
+      "explanation": "Property: $\\displaystyle\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$. Here $a+b=1+5=6$, so replace $x$ by $6-x$.<br>$\\sqrt{x-1}$ becomes $\\sqrt{5-x}$, and $\\sqrt{5-x}$ becomes $\\sqrt{x-1}$.<br>So $I=\\displaystyle\\int_1^5\\dfrac{5^{\\sqrt{5-x}}}{5^{\\sqrt{5-x}}+5^{\\sqrt{x-1}}}\\,dx$.<br>Add this to the given form. The bottoms are the same and the tops add up to the bottom, so the fraction is $1$:<br>$2I=\\displaystyle\\int_1^5 1\\,dx=5-1=4$<br>So $I=2$.",
       "trick": "Numerator + swapped-numerator = denominator ⇒ sum of $I$ and its mirror is just the interval length."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "With $f(x)=\\tan(x/2)$, $f'(x)=\\tfrac12\\sec^2(x/2)$, and $\\dfrac{1+\\sin x}{1+\\cos x}=\\tan\\dfrac x2+\\tfrac12\\sec^2\\dfrac x2=f(x)+f'(x)$, so the integral is $e^xf(x)=e^x\\tan(x/2)+C$.",
+      "explanation": "Rule: $\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$, where $f'(x)$ is the derivative of $f(x)$.<br>Half-angle identities: $1+\\cos x=2\\cos^2\\dfrac x2$ and $\\sin x=2\\sin\\dfrac x2\\cos\\dfrac x2$.<br>$\\dfrac{1+\\sin x}{1+\\cos x}=\\dfrac{1}{2\\cos^2\\frac x2}+\\dfrac{2\\sin\\frac x2\\cos\\frac x2}{2\\cos^2\\frac x2}=\\dfrac12\\sec^2\\dfrac x2+\\tan\\dfrac x2$<br>Take $f(x)=\\tan\\dfrac x2$. Then $f'(x)=\\dfrac12\\sec^2\\dfrac x2$, so the bracket is $f(x)+f'(x)$.<br>The integral is $e^x\\tan\\left(\\dfrac x2\\right)+C$.",
       "trick": "Rewrite $(1+\\sin x)/(1+\\cos x)$ as $\\tan(x/2)+\\tfrac12\\sec^2(x/2)$ (matches $e^x[f+f']$)."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Take $f(x)=\\dfrac{e^x}{x+1}$; then $f'(x)=\\dfrac{e^x(x+1)-e^x}{(x+1)^2}=\\dfrac{xe^x}{(x+1)^2}$, exactly the integrand, so the integral is $f(x)=\\dfrac{e^x}{x+1}+C$.",
+      "explanation": "Rule: $\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$, where $f'(x)$ is the derivative of $f(x)$.<br>Write the top $x$ as $(x+1)-1$:<br>$\\dfrac{x}{(x+1)^2}=\\dfrac{x+1}{(x+1)^2}-\\dfrac{1}{(x+1)^2}=\\dfrac{1}{x+1}-\\dfrac{1}{(x+1)^2}$<br>Take $f(x)=\\dfrac{1}{x+1}$. Then $f'(x)=-\\dfrac{1}{(x+1)^2}$.<br>So the integrand is $e^x[f(x)+f'(x)]$.<br>The integral is $e^xf(x)+C=\\dfrac{e^x}{x+1}+C$.",
       "trick": "Guess $f=e^x/(x+1)$ and differentiate to confirm: a classic disguised $e^xf'$ form."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "With $I=\\int_0^1\\ln\\!\\left(\\frac1x-1\\right)dx$, substituting $x\\to1-x$ gives $I=\\int_0^1\\ln\\!\\left(\\frac{x}{1-x}\\right)dx=-I$, so $2I=0$ and $I=0$.",
+      "explanation": "Property: $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$. Here $a=1$.<br>First write $\\dfrac1x-1=\\dfrac{1-x}{x}$, so $I=\\displaystyle\\int_0^1\\ln\\dfrac{1-x}{x}\\,dx$.<br>Replace $x$ by $1-x$: $I=\\displaystyle\\int_0^1\\ln\\dfrac{x}{1-x}\\,dx$.<br>Add the two forms using $\\ln m+\\ln n=\\ln(mn)$:<br>$2I=\\displaystyle\\int_0^1\\ln\\left(\\dfrac{1-x}{x}\\cdot\\dfrac{x}{1-x}\\right)dx=\\int_0^1\\ln1\\,dx=0$<br>So $I=0$.",
       "trick": "If $f(1-x)=-f(x)$ on $[0,1]$, the integral is $0$ instantly."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$x^5$, $4x^3$ and $x\\cos x$ (odd × even) are all odd functions and vanish over $[-1,1]$; only the constant $2$ contributes: $\\int_{-1}^1 2\\,dx=4$.",
+      "explanation": "A function is odd if $f(-x)=-f(x)$. For an odd function, $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=0$, because the areas on the two sides of $0$ cancel.<br>$x^5$ and $4x^3$ are odd, since odd powers keep the minus sign.<br>$x\\cos x$ is odd, since $(-x)\\cos(-x)=-x\\cos x$.<br>So these three terms give $0$. Only the constant $2$ is left:<br>$\\displaystyle\\int_{-1}^{1}2\\,dx=\\left[2x\\right]_{-1}^{1}=2-(-2)=4$",
       "trick": "Strip out odd terms first. Only the constant survives symmetric-limit integration."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$[x]=0,1,2$ on the intervals $[0,1),[1,2),[2,3)$ respectively, each of length $1$, so the integral is $0+1+2=3$.",
+      "explanation": "$[x]$ is the greatest integer not greater than $x$. For example, $[1.7]=1$. So it stays constant between two whole numbers.<br>From $0$ to $1$: $[x]=0$, so the integral is $0\\times1=0$.<br>From $1$ to $2$: $[x]=1$, so the integral is $1\\times1=1$.<br>From $2$ to $3$: $[x]=2$, so the integral is $2\\times1=2$.<br>Each part is (constant value) $\\times$ (length of the interval).<br>Total: $0+1+2=3$.",
       "trick": "Split at each integer; $[x]$ is constant on every unit interval."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$I_n+I_{n-2}=\\int_0^{\\pi/4}\\tan^{n-2}x(\\tan^2x+1)dx=\\int_0^{\\pi/4}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\pi/4}=\\dfrac1{n-1}$; here $n=5$ gives $\\dfrac14$.",
+      "explanation": "Identity: $\\tan^2x+1=\\sec^2x$.<br>$I_5+I_3=\\displaystyle\\int_0^{\\pi/4}(\\tan^5x+\\tan^3x)\\,dx=\\int_0^{\\pi/4}\\tan^3x(\\tan^2x+1)\\,dx$<br>$=\\displaystyle\\int_0^{\\pi/4}\\tan^3x\\sec^2x\\,dx$<br>Put $t=\\tan x$. Then $dt=\\sec^2x\\,dx$. When $x=0$, $t=0$. When $x=\\dfrac\\pi4$, $t=1$.<br>$\\displaystyle\\int_0^1t^3\\,dt=\\left[\\dfrac{t^4}{4}\\right]_0^1=\\dfrac14$<br>In general, $I_n+I_{n-2}=\\dfrac{1}{n-1}$. With $n=5$ this is $\\dfrac14$.",
       "trick": "$\\tan^2x=\\sec^2x-1$ turns $I_n+I_{n-2}$ into a simple power-rule integral, $=1/(n-1)$."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Using $\\sin3x=3\\sin x-4\\sin^3x$, $\\dfrac{\\sin3x}{\\sin x}=3-4\\sin^2x=1+2\\cos2x$, so the integral is $\\int(1+2\\cos2x)dx=x+\\sin2x+C$.",
+      "explanation": "Identity: $\\sin3x=3\\sin x-4\\sin^3x$.<br>Divide by $\\sin x$: $\\dfrac{\\sin3x}{\\sin x}=3-4\\sin^2x$.<br>Now use $2\\sin^2x=1-\\cos2x$:<br>$3-4\\sin^2x=3-2(1-\\cos2x)=1+2\\cos2x$<br>Integrate, using $\\displaystyle\\int\\cos2x\\,dx=\\dfrac{\\sin2x}{2}$:<br>$\\displaystyle\\int(1+2\\cos2x)\\,dx=x+2\\cdot\\dfrac{\\sin2x}{2}+C=x+\\sin2x+C$",
       "trick": "$\\sin3x/\\sin x$ always simplifies to $1+2\\cos2x$. Memorize this identity."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Partial fractions give $\\dfrac1{(x+1)(x^2+1)}=\\dfrac{1/2}{x+1}+\\dfrac{-x/2+1/2}{x^2+1}$, so $p=-\\dfrac14$ and $q=\\dfrac12$; thus $p+q=\\dfrac14$.",
+      "explanation": "Use partial fractions. For the factor $x^2+1$, the top has the form $Bx+D$:<br>$\\dfrac{1}{(x+1)(x^2+1)}=\\dfrac{A}{x+1}+\\dfrac{Bx+D}{x^2+1}$, so $1=A(x^2+1)+(Bx+D)(x+1)$.<br>Put $x=-1$: $1=2A$, so $A=\\dfrac12$.<br>Compare $x^2$ terms: $0=A+B$, so $B=-\\dfrac12$. Compare constants: $1=A+D$, so $D=\\dfrac12$.<br>First part: $-\\dfrac12\\displaystyle\\int\\dfrac{x}{x^2+1}\\,dx=-\\dfrac14\\ln(x^2+1)$, so $p=-\\dfrac14$.<br>Second part: $\\dfrac12\\displaystyle\\int\\dfrac{dx}{x^2+1}=\\dfrac12\\tan^{-1}x$, so $q=\\dfrac12$.<br>$p+q=-\\dfrac14+\\dfrac12=\\dfrac14$",
       "trick": "Match coefficients after partial fractions with an irreducible quadratic factor."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "With $t=\\sin\\theta$, $\\cos^3\\theta\\,d\\theta=(1-t^2)dt$, so the integral becomes $\\int_0^1(t^{1/2}-t^{5/2})dt=\\dfrac23-\\dfrac27=\\dfrac{8}{21}$.",
+      "explanation": "Use $\\cos^2\\theta=1-\\sin^2\\theta$, so $\\cos^3\\theta=(1-\\sin^2\\theta)\\cos\\theta$.<br>Put $t=\\sin\\theta$. Then $dt=\\cos\\theta\\,d\\theta$. When $\\theta=0$, $t=0$. When $\\theta=\\dfrac\\pi2$, $t=1$.<br>The integral is $\\displaystyle\\int_0^1\\sqrt t\\,(1-t^2)\\,dt=\\int_0^1(t^{1/2}-t^{5/2})\\,dt$.<br>Power rule $\\displaystyle\\int t^n\\,dt=\\dfrac{t^{n+1}}{n+1}$: $\\left[\\dfrac23t^{3/2}-\\dfrac27t^{7/2}\\right]_0^1=\\dfrac23-\\dfrac27$<br>$=\\dfrac{14-6}{21}=\\dfrac{8}{21}$",
       "trick": "Odd power of $\\cos$ ⇒ substitute $t=\\sin\\theta$ and expand $(1-t^2)$."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Splitting at $x=2$ and $x=3$: the integral equals $\\int_0^2(5-2x)dx+\\int_2^3 1\\,dx+\\int_3^4(2x-5)dx=6+1+2=9$.",
+      "explanation": "A modulus $|x-a|$ equals $x-a$ when $x$ is more than $a$, and $a-x$ when $x$ is less than $a$. So split at $x=2$ and $x=3$.<br>From $0$ to $2$: $(2-x)+(3-x)=5-2x$, and $\\left[5x-x^2\\right]_0^2=10-4=6$.<br>From $2$ to $3$: $(x-2)+(3-x)=1$, and the integral is $1$.<br>From $3$ to $4$: $(x-2)+(x-3)=2x-5$, and $\\left[x^2-5x\\right]_3^4=(-4)-(-6)=2$.<br>Total: $6+1+2=9$.",
       "trick": "Break at each critical point of the moduli, then integrate each linear piece."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Put $t=\\ln x$, $dt=dx/x$; factor $2t^2+3t+1=(2t+1)(t+1)$ and use partial fractions $\\dfrac{1}{(2t+1)(t+1)}=\\dfrac{2}{2t+1}-\\dfrac1{t+1}$ to get $\\ln|2t+1|-\\ln|t+1|+C$.",
+      "explanation": "Put $t=\\ln x$. Then $dt=\\dfrac{dx}{x}$, and the integral becomes $\\displaystyle\\int\\dfrac{dt}{2t^2+3t+1}$.<br>Factorise: $2t^2+3t+1=(2t+1)(t+1)$.<br>Partial fractions: $\\dfrac{1}{(2t+1)(t+1)}=\\dfrac{2}{2t+1}-\\dfrac{1}{t+1}$.<br>Check the top: $2(t+1)-(2t+1)=1$.<br>Integrate. In the first term, $2$ is the derivative of $2t+1$, so it gives $\\ln|2t+1|$:<br>$\\ln|2t+1|-\\ln|t+1|+C$<br>Put back $t=\\ln x$: $\\ln|2\\ln x+1|-\\ln|\\ln x+1|+C$.",
       "trick": "Substitute $t=\\ln x$ to turn a log-quadratic denominator into a factorable partial-fraction problem."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "With $f(x)=\\cot x$, $f'(x)=-\\csc^2x$, so $\\cot x-\\csc^2x=f(x)+f'(x)$, giving $\\int e^x[f+f']dx=e^xf(x)=e^x\\cot x+C$.",
+      "explanation": "Rule: $\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$, where $f'(x)$ is the derivative of $f(x)$.<br>It works because the product rule gives $\\dfrac{d}{dx}[e^xf(x)]=e^xf(x)+e^xf'(x)$.<br>Take $f(x)=\\cot x$. Its derivative is $f'(x)=-\\csc^2x$.<br>So $\\cot x-\\csc^2x=f(x)+f'(x)$.<br>The integral is $e^x\\cot x+C$.",
       "trick": "Spot $\\cot x$ and its derivative $-\\csc^2x$ together ⇒ instant $e^x\\cot x$."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Write $x\\sin x\\cos x=\\tfrac{x}{2}\\sin2x$; integrating by parts with $u=x/2,\\,dv=\\sin2x\\,dx$ gives $\\left[-\\tfrac{x}{4}\\cos2x+\\tfrac18\\sin2x\\right]_0^{\\pi/2}=\\tfrac{\\pi}{8}$.",
+      "explanation": "Identity: $\\sin2x=2\\sin x\\cos x$, so $x\\sin x\\cos x=\\dfrac x2\\sin2x$.<br>Integration by parts: $\\displaystyle\\int u\\,dv=uv-\\int v\\,du$.<br>Take $u=\\dfrac x2$, so $du=\\dfrac12\\,dx$. Take $dv=\\sin2x\\,dx$, so $v=-\\dfrac{\\cos2x}{2}$.<br>$\\displaystyle\\int\\dfrac x2\\sin2x\\,dx=-\\dfrac x4\\cos2x+\\dfrac14\\int\\cos2x\\,dx=-\\dfrac x4\\cos2x+\\dfrac18\\sin2x$<br>At $x=\\dfrac\\pi2$: $-\\dfrac\\pi8\\cos\\pi+\\dfrac18\\sin\\pi=\\dfrac\\pi8+0$. At $x=0$: $0$.<br>The integral is $\\dfrac\\pi8$.",
       "trick": "Convert $\\sin x\\cos x$ to $\\tfrac12\\sin2x$ first, then integrate by parts."
     },
     {
@@ -852,7 +852,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$1+\\cos2x=2\\cos^2x$. So the integral is $\\dfrac12\\displaystyle\\int\\sec^2x\\,dx=\\dfrac12\\tan x+C$.",
+      "explanation": "Identity: $\\cos2x=2\\cos^2x-1$, so $1+\\cos2x=2\\cos^2x$.<br>$\\displaystyle\\int\\dfrac{dx}{1+\\cos2x}=\\int\\dfrac{dx}{2\\cos^2x}=\\dfrac12\\int\\sec^2x\\,dx$, because $\\dfrac{1}{\\cos x}=\\sec x$.<br>Standard formula: $\\displaystyle\\int\\sec^2x\\,dx=\\tan x+C$.<br>The integral is $\\dfrac12\\tan x+C$.",
       "trick": "$1+\\cos2x=2\\cos^2x$ and $1-\\cos2x=2\\sin^2x$."
     },
     {
@@ -866,7 +866,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$x^4-1=(x^2-1)(x^2+1)$. The fraction becomes $x^2-1$. Its integral is $\\dfrac{x^3}{3}-x+C$.",
+      "explanation": "Use $a^2-b^2=(a-b)(a+b)$ with $a=x^2$ and $b=1$:<br>$x^4-1=(x^2-1)(x^2+1)$<br>Cancel $x^2+1$ from top and bottom: $\\dfrac{x^4-1}{x^2+1}=x^2-1$.<br>Power rule: $\\displaystyle\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C$.<br>$\\displaystyle\\int(x^2-1)\\,dx=\\dfrac{x^3}{3}-x+C$",
       "trick": "Factorise and cancel first. Then integrate term by term."
     },
     {
@@ -880,7 +880,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "For $x<0$, $\\dfrac{|x|}{x}=-1$. For $x>0$, it is $1$. So the integral is $(-1)(2)+(1)(5)=3$.",
+      "explanation": "The modulus $|x|$ equals $x$ when $x$ is positive and $-x$ when $x$ is negative.<br>So $\\dfrac{|x|}{x}=-1$ for negative $x$, and $\\dfrac{|x|}{x}=1$ for positive $x$. Split at $x=0$.<br>From $-2$ to $0$: $\\displaystyle\\int_{-2}^{0}(-1)\\,dx=-1\\times2=-2$<br>From $0$ to $5$: $\\displaystyle\\int_0^5 1\\,dx=1\\times5=5$<br>Total: $-2+5=3$.",
       "trick": "For $a,b>0$, $\\displaystyle\\int_{-a}^{b}\\dfrac{|x|}{x}\\,dx=b-a$."
     },
     {
@@ -894,7 +894,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Put $t=x^3$. Then $x^2dx=\\dfrac{dt}{3}$. The integral is $\\dfrac13\\displaystyle\\int\\dfrac{dt}{\\sqrt{1-t^2}}=\\dfrac13\\sin^{-1}(x^3)+C$.",
+      "explanation": "Standard formula: $\\displaystyle\\int\\dfrac{dt}{\\sqrt{1-t^2}}=\\sin^{-1}t+C$.<br>Notice that $x^6=(x^3)^2$. So put $t=x^3$.<br>Then $dt=3x^2\\,dx$, which gives $x^2\\,dx=\\dfrac{dt}{3}$.<br>$\\displaystyle\\int\\dfrac{x^2}{\\sqrt{1-x^6}}\\,dx=\\dfrac13\\int\\dfrac{dt}{\\sqrt{1-t^2}}=\\dfrac13\\sin^{-1}t+C$<br>Put back $t=x^3$: the integral is $\\dfrac13\\sin^{-1}(x^3)+C$.",
       "trick": "If $x^2dx$ is present with $x^6$, put $t=x^3$."
     },
     {
@@ -908,7 +908,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\tan^2x=\\sec^2x-1$. So the integral is $\\left[\\tan x-x\\right]_0^{\\pi/4}=1-\\dfrac{\\pi}{4}$.",
+      "explanation": "There is no direct formula for $\\tan^2x$, so use the identity $\\tan^2x=\\sec^2x-1$.<br>Standard formula: $\\displaystyle\\int\\sec^2x\\,dx=\\tan x+C$.<br>$\\displaystyle\\int_0^{\\pi/4}(\\sec^2x-1)\\,dx=\\left[\\tan x-x\\right]_0^{\\pi/4}$<br>At $x=\\dfrac\\pi4$: $\\tan\\dfrac\\pi4-\\dfrac\\pi4=1-\\dfrac\\pi4$. At $x=0$: $0$.<br>The integral is $1-\\dfrac\\pi4$.",
       "trick": "Change $\\tan^2x$ to $\\sec^2x-1$ before you integrate."
     },
     {
@@ -922,7 +922,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Multiply top and bottom by $e^x$ to get $\\displaystyle\\int\\dfrac{e^x}{e^{2x}+1}\\,dx$. Put $t=e^x$. The integral is $\\displaystyle\\int\\dfrac{dt}{t^2+1}=\\tan^{-1}(e^x)+C$.",
+      "explanation": "Multiply top and bottom by $e^x$. Since $e^x\\cdot e^x=e^{2x}$ and $e^x\\cdot e^{-x}=1$:<br>$\\displaystyle\\int\\dfrac{dx}{e^x+e^{-x}}=\\int\\dfrac{e^x}{e^{2x}+1}\\,dx$<br>Put $t=e^x$. Then $dt=e^x\\,dx$ and $e^{2x}=t^2$.<br>The integral becomes $\\displaystyle\\int\\dfrac{dt}{t^2+1}=\\tan^{-1}t+C$ (standard formula).<br>Put back $t=e^x$: the integral is $\\tan^{-1}(e^x)+C$.",
       "trick": "When $e^x$ and $e^{-x}$ are both present, multiply by $e^x$ and put $t=e^x$."
     },
     {
@@ -936,7 +936,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Replace $x$ by $-x$. The integral is also $I=\\displaystyle\\int_{-1}^{1}\\dfrac{x^2e^x}{1+e^x}\\,dx$. Adding, $2I=\\displaystyle\\int_{-1}^{1}x^2\\,dx=\\dfrac23$. So $I=\\dfrac13$.",
+      "explanation": "Property: $\\displaystyle\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$. Here $a+b=-1+1=0$, so replace $x$ by $-x$.<br>$I=\\displaystyle\\int_{-1}^{1}\\dfrac{x^2}{1+e^{-x}}\\,dx$<br>Multiply top and bottom by $e^x$: $I=\\displaystyle\\int_{-1}^{1}\\dfrac{x^2e^x}{e^x+1}\\,dx$.<br>Add this to the given form: $\\dfrac{x^2+x^2e^x}{1+e^x}=\\dfrac{x^2(1+e^x)}{1+e^x}=x^2$.<br>$2I=\\displaystyle\\int_{-1}^{1}x^2\\,dx=\\left[\\dfrac{x^3}{3}\\right]_{-1}^{1}=\\dfrac13+\\dfrac13=\\dfrac23$<br>So $I=\\dfrac13$.",
       "trick": "If $f$ is even, $\\displaystyle\\int_{-a}^{a}\\dfrac{f(x)}{1+e^x}\\,dx=\\displaystyle\\int_0^a f(x)\\,dx$."
     },
     {
@@ -950,7 +950,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Divide top and bottom by $\\cos^2x$ and put $t=\\tan x$. The integral is $\\displaystyle\\int_0^{\\infty}\\dfrac{dt}{4t^2+9}=\\left[\\dfrac16\\tan^{-1}\\dfrac{2t}{3}\\right]_0^{\\infty}=\\dfrac16\\cdot\\dfrac{\\pi}{2}=\\dfrac{\\pi}{12}$.",
+      "explanation": "Divide top and bottom by $\\cos^2x$. Use $\\dfrac{1}{\\cos^2x}=\\sec^2x$ and $\\dfrac{\\sin^2x}{\\cos^2x}=\\tan^2x$:<br>$\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\sec^2x}{4\\tan^2x+9}\\,dx$<br>Put $t=\\tan x$, $dt=\\sec^2x\\,dx$. As $x$ goes from $0$ to $\\dfrac\\pi2$, $t$ goes from $0$ to $\\infty$.<br>$\\displaystyle\\int_0^\\infty\\dfrac{dt}{4t^2+9}=\\dfrac14\\int_0^\\infty\\dfrac{dt}{t^2+\\left(\\frac32\\right)^2}$<br>Formula $\\displaystyle\\int\\dfrac{dt}{t^2+a^2}=\\dfrac1a\\tan^{-1}\\dfrac ta$ with $a=\\dfrac32$: $\\dfrac14\\cdot\\dfrac23\\left[\\tan^{-1}\\dfrac{2t}{3}\\right]_0^\\infty$<br>$=\\dfrac16\\left(\\dfrac\\pi2-0\\right)=\\dfrac{\\pi}{12}$",
       "trick": "For $a,b>0$, $\\displaystyle\\int_0^{\\pi/2}\\dfrac{dx}{a^2\\sin^2x+b^2\\cos^2x}=\\dfrac{\\pi}{2ab}$."
     },
     {
@@ -964,7 +964,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$3x+5=A(x+3)+B(x-1)$. Put $x=1$: $8=4A$, so $A=2$. Put $x=-3$: $-4=-4B$, so $B=1$.",
+      "explanation": "Use partial fractions. $A$ and $B$ are constants with<br>$\\dfrac{3x+5}{(x-1)(x+3)}=\\dfrac{A}{x-1}+\\dfrac{B}{x+3}$<br>Integrating the right side gives $A\\ln|x-1|+B\\ln|x+3|$, so these are the $A$ and $B$ we need.<br>Multiply both sides by $(x-1)(x+3)$: $3x+5=A(x+3)+B(x-1)$.<br>Put $x=1$ to remove $B$: $3+5=4A$, so $A=2$.<br>Put $x=-3$ to remove $A$: $-9+5=-4B$, so $B=1$.<br>Answer: $A=2,\\ B=1$.",
       "trick": "To find $A$ over $(x-a)$, cover that factor and put $x=a$ in the rest."
     },
     {
@@ -978,7 +978,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$1-\\sin2x=(\\cos x-\\sin x)^2$, so the root is $|\\cos x-\\sin x|$. The sign changes at $\\dfrac{\\pi}{4}$. Each half gives $\\sqrt2-1$. The total is $2(\\sqrt2-1)$.",
+      "explanation": "Use $1=\\cos^2x+\\sin^2x$ and $\\sin2x=2\\sin x\\cos x$:<br>$1-\\sin2x=(\\cos x-\\sin x)^2$, so $\\sqrt{1-\\sin2x}=|\\cos x-\\sin x|$. The root is never negative.<br>$\\cos x$ is bigger from $0$ to $\\dfrac\\pi4$, and $\\sin x$ is bigger from $\\dfrac\\pi4$ to $\\dfrac\\pi2$. So split at $\\dfrac\\pi4$.<br>First part: $\\displaystyle\\int_0^{\\pi/4}(\\cos x-\\sin x)\\,dx=\\left[\\sin x+\\cos x\\right]_0^{\\pi/4}=\\sqrt2-1$<br>Second part: $\\displaystyle\\int_{\\pi/4}^{\\pi/2}(\\sin x-\\cos x)\\,dx=\\left[-\\cos x-\\sin x\\right]_{\\pi/4}^{\\pi/2}=-1+\\sqrt2$<br>Total: $2(\\sqrt2-1)$.",
       "trick": "$\\sqrt{a^2}=|a|$. Split the integral where the inside changes sign."
     },
     {
@@ -992,7 +992,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Let $I$ be the integral. Replace $x$ by $1+4-x=5-x$: $I=\\displaystyle\\int_1^4(5-x)f(x)\\,dx$. Adding, $2I=5\\times6=30$. So $I=15$.",
+      "explanation": "Property: $\\displaystyle\\int_a^b g(x)\\,dx=\\int_a^b g(a+b-x)\\,dx$. Here $a+b=1+4=5$, so replace $x$ by $5-x$.<br>Let $I=\\displaystyle\\int_1^4x\\,f(x)\\,dx$. Then $I=\\displaystyle\\int_1^4(5-x)f(5-x)\\,dx$.<br>It is given that $f(5-x)=f(x)$, so $I=\\displaystyle\\int_1^4(5-x)f(x)\\,dx$.<br>Add the two forms. Since $x+(5-x)=5$:<br>$2I=5\\displaystyle\\int_1^4f(x)\\,dx=5\\times6=30$<br>So $I=15$.",
       "trick": "If $f(a+b-x)=f(x)$, then $\\displaystyle\\int_a^b x f(x)\\,dx=\\dfrac{a+b}{2}\\displaystyle\\int_a^b f(x)\\,dx$."
     },
     {
@@ -1006,7 +1006,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$x^2+4x+13=(x+2)^2+3^2$. Use the $\\sqrt{t^2+a^2}$ formula with $t=x+2$ and $a=3$. The log term has $\\dfrac{a^2}{2}=\\dfrac92$.",
+      "explanation": "Standard formula ($a$ is a constant): $\\displaystyle\\int\\sqrt{t^2+a^2}\\,dt=\\dfrac t2\\sqrt{t^2+a^2}+\\dfrac{a^2}{2}\\ln\\left|t+\\sqrt{t^2+a^2}\\right|+C$.<br>Complete the square: $x^2+4x+13=(x^2+4x+4)+9=(x+2)^2+3^2$.<br>So $t=x+2$, $dt=dx$ and $a=3$.<br>Then $\\sqrt{t^2+a^2}=\\sqrt{x^2+4x+13}$ and $\\dfrac{a^2}{2}=\\dfrac92$.<br>Put these in the formula:<br>$\\dfrac{x+2}{2}\\sqrt{x^2+4x+13}+\\dfrac92\\ln\\left|x+2+\\sqrt{x^2+4x+13}\\right|+C$",
       "trick": "$\\displaystyle\\int\\sqrt{t^2+a^2}\\,dt=\\dfrac t2\\sqrt{t^2+a^2}+\\dfrac{a^2}{2}\\ln|t+\\sqrt{t^2+a^2}|+C$. Complete the square first."
     },
     {
@@ -1020,7 +1020,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Write $x^2+1=(x^2-1)+2$. The integrand is $e^x\\left[\\dfrac{x-1}{x+1}+\\dfrac{2}{(x+1)^2}\\right]$. Here $f(x)=\\dfrac{x-1}{x+1}$ and $f'(x)=\\dfrac{2}{(x+1)^2}$. So the answer is $e^xf(x)+C$.",
+      "explanation": "Rule: $\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$, where $f'(x)$ is the derivative of $f(x)$.<br>Write the top as $x^2+1=(x^2-1)+2$, and use $x^2-1=(x-1)(x+1)$:<br>$\\dfrac{x^2+1}{(x+1)^2}=\\dfrac{(x-1)(x+1)}{(x+1)^2}+\\dfrac{2}{(x+1)^2}=\\dfrac{x-1}{x+1}+\\dfrac{2}{(x+1)^2}$<br>Take $f(x)=\\dfrac{x-1}{x+1}$. By the quotient rule, $f'(x)=\\dfrac{(x+1)-(x-1)}{(x+1)^2}=\\dfrac{2}{(x+1)^2}$.<br>So the integrand is $e^x[f(x)+f'(x)]$.<br>The integral is $e^x\\left(\\dfrac{x-1}{x+1}\\right)+C$.",
       "trick": "$\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$. Split the fraction to find $f$ and $f'$."
     },
     {
@@ -1034,7 +1034,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Multiply top and bottom by $x^3$ and put $t=x^4$. The integral is $\\dfrac14\\displaystyle\\int\\dfrac{dt}{t(t+1)}=\\dfrac14\\ln\\left(\\dfrac{t}{t+1}\\right)+C$ with $t=x^4$.",
+      "explanation": "Multiply top and bottom by $x^3$, so that the top becomes part of the derivative of $x^4$:<br>$\\displaystyle\\int\\dfrac{x^3}{x^4(x^4+1)}\\,dx$<br>Put $t=x^4$. Then $dt=4x^3\\,dx$, so $x^3\\,dx=\\dfrac{dt}{4}$. The integral is $\\dfrac14\\displaystyle\\int\\dfrac{dt}{t(t+1)}$.<br>Partial fractions: $\\dfrac{1}{t(t+1)}=\\dfrac1t-\\dfrac{1}{t+1}$.<br>Integrate: $\\dfrac14\\left(\\ln|t|-\\ln|t+1|\\right)+C=\\dfrac14\\ln\\left|\\dfrac{t}{t+1}\\right|+C$<br>Put back $t=x^4$: $\\dfrac14\\ln\\left(\\dfrac{x^4}{x^4+1}\\right)+C$.",
       "trick": "$\\displaystyle\\int\\dfrac{dx}{x(x^n+1)}=\\dfrac1n\\ln\\left|\\dfrac{x^n}{x^n+1}\\right|+C$."
     },
     {
@@ -1048,7 +1048,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Write $\\sin x=\\sin[(x-a)+a]=\\sin(x-a)\\cos a+\\cos(x-a)\\sin a$. The integrand becomes $\\cos a+\\sin a\\cot(x-a)$. Integrate to get $x\\cos a+\\sin a\\,\\ln|\\sin(x-a)|+C$.",
+      "explanation": "Formula: $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.<br>Write $x=(x-a)+a$, so that the top contains the same angle as the bottom:<br>$\\sin x=\\sin(x-a)\\cos a+\\cos(x-a)\\sin a$<br>Divide by $\\sin(x-a)$: the integrand is $\\cos a+\\sin a\\cot(x-a)$.<br>Here $\\cos a$ and $\\sin a$ are constants, and $\\displaystyle\\int\\cot(x-a)\\,dx=\\ln|\\sin(x-a)|$.<br>The integral is $x\\cos a+\\sin a\\,\\ln|\\sin(x-a)|+C$.",
       "trick": "Write the angle on top as (angle below) $\\pm\\,a$, then expand."
     },
     {
@@ -1062,7 +1062,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$[x^2]=0$ on $(0,1)$, $1$ on $(1,\\sqrt2)$ and $2$ on $\\left(\\sqrt2,\\dfrac32\\right)$. The integral is $(\\sqrt2-1)+2\\left(\\dfrac32-\\sqrt2\\right)=2-\\sqrt2$.",
+      "explanation": "$[x^2]$ is the greatest integer not greater than $x^2$. It changes when $x^2$ reaches a whole number, that is at $x=1$ and $x=\\sqrt2$.<br>The upper limit gives $x^2=\\dfrac94=2.25$, so the value never reaches $3$.<br>From $0$ to $1$: $[x^2]=0$, so the integral is $0$.<br>From $1$ to $\\sqrt2$: $[x^2]=1$, so the integral is $1\\times(\\sqrt2-1)=\\sqrt2-1$.<br>From $\\sqrt2$ to $\\dfrac32$: $[x^2]=2$, so the integral is $2\\left(\\dfrac32-\\sqrt2\\right)=3-2\\sqrt2$.<br>Total: $\\sqrt2-1+3-2\\sqrt2=2-\\sqrt2$.",
       "trick": "For $[x^2]$, split at $1,\\sqrt2,\\sqrt3,\\ldots$ where $x^2$ is a whole number."
     },
     {
@@ -1076,7 +1076,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Use parts with $1$ as the second function: $\\left[x\\tan^{-1}x\\right]_0^1-\\displaystyle\\int_0^1\\dfrac{x}{1+x^2}\\,dx=\\dfrac{\\pi}{4}-\\dfrac12\\ln2$.",
+      "explanation": "Integration by parts: $\\displaystyle\\int u\\,dv=uv-\\int v\\,du$.<br>Write $\\tan^{-1}x$ as $\\tan^{-1}x\\cdot1$. Take $u=\\tan^{-1}x$, so $du=\\dfrac{dx}{1+x^2}$. Take $dv=dx$, so $v=x$.<br>$\\displaystyle\\int_0^1\\tan^{-1}x\\,dx=\\left[x\\tan^{-1}x\\right]_0^1-\\int_0^1\\dfrac{x}{1+x^2}\\,dx$<br>First part: $1\\cdot\\tan^{-1}1-0=\\dfrac\\pi4$.<br>Second part: $2x$ is the derivative of $1+x^2$, so $\\displaystyle\\int_0^1\\dfrac{x}{1+x^2}\\,dx=\\dfrac12\\left[\\ln(1+x^2)\\right]_0^1=\\dfrac12\\ln2$.<br>The answer is $\\dfrac\\pi4-\\dfrac12\\ln2$.",
       "trick": "For a single inverse trig function or log, take $1$ as the second function and use parts."
     },
     {
@@ -1090,7 +1090,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Replace $x$ by $\\pi-x$ and add: $2I=\\pi\\displaystyle\\int_0^{\\pi}\\dfrac{dx}{1+\\sin x}$. Now $\\dfrac{1}{1+\\sin x}=\\sec^2x-\\sec x\\tan x$, and $\\displaystyle\\int_0^{\\pi}\\dfrac{dx}{1+\\sin x}=2$. So $2I=2\\pi$ and $I=\\pi$.",
+      "explanation": "Property: $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$. Here $a=\\pi$ and $\\sin(\\pi-x)=\\sin x$.<br>So $I=\\displaystyle\\int_0^\\pi\\dfrac{\\pi-x}{1+\\sin x}\\,dx$. Add this to the given form: $2I=\\pi\\displaystyle\\int_0^\\pi\\dfrac{dx}{1+\\sin x}$.<br>Multiply top and bottom by $1-\\sin x$ and use $1-\\sin^2x=\\cos^2x$:<br>$\\dfrac{1}{1+\\sin x}=\\dfrac{1-\\sin x}{\\cos^2x}=\\sec^2x-\\sec x\\tan x$<br>Its integral is $\\tan x-\\sec x$. (This tends to $0$ at $x=\\dfrac\\pi2$ from both sides, so there is no break there.)<br>$\\left[\\tan x-\\sec x\\right]_0^\\pi=(0+1)-(0-1)=2$<br>So $2I=2\\pi$ and $I=\\pi$.",
       "trick": "$\\displaystyle\\int_0^{\\pi}x\\,f(\\sin x)\\,dx=\\dfrac{\\pi}{2}\\displaystyle\\int_0^{\\pi}f(\\sin x)\\,dx$."
     },
     {
@@ -1104,7 +1104,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Divide top and bottom by $x^2$: $\\displaystyle\\int\\dfrac{1+\\frac{1}{x^2}}{x^2+\\frac{1}{x^2}}\\,dx$. Put $t=x-\\dfrac1x$. Then $x^2+\\dfrac{1}{x^2}=t^2+2$. The integral is $\\displaystyle\\int\\dfrac{dt}{t^2+2}=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{t}{\\sqrt2}+C$, where $t=\\dfrac{x^2-1}{x}$.",
+      "explanation": "Divide top and bottom by $x^2$: $\\displaystyle\\int\\dfrac{1+\\frac{1}{x^2}}{x^2+\\frac{1}{x^2}}\\,dx$.<br>Put $t=x-\\dfrac1x$. Then $dt=\\left(1+\\dfrac{1}{x^2}\\right)dx$, which is the top.<br>Square $t$: $t^2=x^2-2+\\dfrac{1}{x^2}$, so the bottom is $x^2+\\dfrac{1}{x^2}=t^2+2$.<br>Formula: $\\displaystyle\\int\\dfrac{dt}{t^2+a^2}=\\dfrac1a\\tan^{-1}\\dfrac ta+C$ with $a=\\sqrt2$.<br>$\\displaystyle\\int\\dfrac{dt}{t^2+2}=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{t}{\\sqrt2}+C$<br>Since $t=x-\\dfrac1x=\\dfrac{x^2-1}{x}$, the integral is $\\dfrac{1}{\\sqrt2}\\tan^{-1}\\left(\\dfrac{x^2-1}{\\sqrt2\\,x}\\right)+C$.",
       "trick": "With $x^2+1$ on top of $x^4+1$, divide by $x^2$ and put $t=x-\\dfrac1x$. With $x^2-1$ on top, put $t=x+\\dfrac1x$."
     },
     {

@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$A \cap B$</li><li>$A' \cap B'$</li><li>$A' - B'$</li><li>$A' \cup B'$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $A' \cap B'$</p>
-<p class="trick"><b>Trick:</b> De Morgan: complement of union = intersection of complements.</p><div>De Morgan's law.</div>
+<p class="trick"><b>Trick:</b> De Morgan: complement of union = intersection of complements.</p><div>The complement $X'$ means all elements of the universal set $U$ that are not in $X$.<br>$(A\cup B)'$ is the set of elements that are not in "$A$ or $B$".<br>Such an element is not in $A$ and also not in $B$, so it lies in both $A'$ and $B'$.<br>So $(A\cup B)' = A'\cap B'$. This is De Morgan's law.<br>$A'\cup B'$ is tempting, but it equals $(A\cap B)'$, which is the other De Morgan law.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>3</li><li>4</li><li>5</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 5</p>
-<p class="trick"><b>Trick:</b> List all distinct elements once; that count is $n(A\cup B\cup C)$.</p><div>$A\cup B\cup C = \{1,2,3,4,5\}$, which has 5 elements.</div>
+<p class="trick"><b>Trick:</b> List all distinct elements once; that count is $n(A\cup B\cup C)$.</p><div>$A\cup B\cup C$ is the set of all elements that are in at least one of the three sets. An element that repeats is written only once.<br>Start with $A$: 1, 2, 3.<br>From $B = \{2,3,4\}$, the only new element is 4.<br>From $C = \{3,4,5\}$, the only new element is 5.<br>$A\cup B\cup C = \{1,2,3,4,5\}$<br>So $n(A\cup B\cup C) = 5$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>8</li><li>5</li><li>40</li><li>13</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 13</p>
-<p class="trick"><b>Trick:</b> Union is largest when the sets are disjoint. Just add.</p><div>The union is largest when $A$ and $B$ are disjoint: $n(A\cup B) = 5 + 8 = 13$.</div>
+<p class="trick"><b>Trick:</b> Union is largest when the sets are disjoint. Just add.</p><div>Formula for the union of two sets: $n(A\cup B) = n(A) + n(B) - n(A\cap B)$, where $A\cap B$ is the set of common elements.<br>$n(A\cup B) = 5 + 8 - n(A\cap B) = 13 - n(A\cap B)$<br>This is largest when we subtract the least. The least value of $n(A\cap B)$ is 0, when the sets have no common element (disjoint sets).<br>Maximum $n(A\cup B) = 13 - 0 = 13$.<br>40 is $5\times8$, which is $n(A\times B)$, not the union.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>4</li><li>15</li><li>16</li><li>8</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 8</p>
-<p class="trick"><b>Trick:</b> Fix one element; remaining $n-1$ are free $\Rightarrow 2^{n-1}$ subsets.</p><div>Fix that element; the remaining 3 elements can each be included or not, giving $2^3 = 8$ such subsets.</div>
+<p class="trick"><b>Trick:</b> Fix one element; remaining $n-1$ are free $\Rightarrow 2^{n-1}$ subsets.</p><div>To build a subset, each element has 2 choices: in or out. So $n$ free elements give $2^n$ subsets.<br>Here one fixed element must be in the subset, so it has only 1 choice.<br>Elements still free to choose $= 4 - 1 = 3$.<br>Number of subsets $= 1\times2^3 = 2\times2\times2 = 8$.<br>16 is tempting, but it is the count of all subsets ($2^4$), including those without the fixed element.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$\{x : x \text{ is even}\}$ and $\{2,4,6\}$</li><li>$\{1,2,3\}$ and $\{3,4,5\}$</li><li>$\{2,4,6\}$ and $\{1,3,5\}$</li><li>$\mathbb N$ and $\mathbb Z$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\{2,4,6\}$ and $\{1,3,5\}$</p>
-<p class="trick"><b>Trick:</b> Evens and odds share nothing: the classic disjoint pair.</p><div>$\{2,4,6\}$ (even numbers) and $\{1,3,5\}$ (odd numbers) share no common element; the other pairs all overlap.</div>
+<p class="trick"><b>Trick:</b> Evens and odds share nothing: the classic disjoint pair.</p><div>Two sets are disjoint if they have no common element, that is, $A\cap B = \phi$. Check each pair.<br>Even numbers and $\{2,4,6\}$: 2, 4 and 6 are common.<br>$\{1,2,3\}$ and $\{3,4,5\}$: 3 is common.<br>$\{2,4,6\}$ and $\{1,3,5\}$: no element is common, so they are disjoint.<br>$\mathbb N$ (natural numbers) and $\mathbb Z$ (integers): every natural number is an integer, so they overlap.<br>The disjoint pair is $\{2,4,6\}$ and $\{1,3,5\}$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>3</li><li>5</li><li>8</li><li>13</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 8</p>
-<p class="trick"><b>Trick:</b> Union is smallest when the smaller set sits inside the bigger one.</p><div>The union is smallest when $A \subseteq B$, giving $n(A\cup B) = n(B) = 8$.</div>
+<p class="trick"><b>Trick:</b> Union is smallest when the smaller set sits inside the bigger one.</p><div>Formula for the union of two sets: $n(A\cup B) = n(A) + n(B) - n(A\cap B)$, where $A\cap B$ is the set of common elements.<br>$n(A\cup B) = 5 + 8 - n(A\cap B) = 13 - n(A\cap B)$<br>This is smallest when $n(A\cap B)$ is as large as possible.<br>$A$ has only 5 elements, so at most 5 can be common. This happens when all of $A$ is inside $B$ ($A\subseteq B$).<br>Minimum $n(A\cup B) = 13 - 5 = 8$.<br>5 is not possible, because the union must contain all 8 elements of $B$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>5</li><li>81</li><li>24</li><li>19</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 19</p>
-<p class="trick"><b>Trick:</b> Inclusion-exclusion: $+$singles $-$pairs$+$triple, then subtract from total.</p><div>$n(P\cup C\cup M) = 40+30+30-10-8-6+5 = 81$. Students studying none $= 100 - 81 = 19$.</div>
+<p class="trick"><b>Trick:</b> Inclusion-exclusion: $+$singles $-$pairs$+$triple, then subtract from total.</p><div>Formula for three sets: $n(P\cup C\cup M) = n(P)+n(C)+n(M)-n(P\cap C)-n(C\cap M)-n(P\cap M)+n(P\cap C\cap M)$.<br>It gives the number who study at least one subject. We subtract the pairs because they are counted twice, then add back those who study all three because they got removed fully.<br>Singles: $40 + 30 + 30 = 100$<br>Pairs: $10 + 8 + 6 = 24$<br>At least one subject $= 100 - 24 + 5 = 81$<br>None $=$ total $-$ at least one $= 100 - 81 = 19$ students.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$n(A\cup B) \le q$</li><li>$n(A\cap B) \ge p$</li><li>$n(A\cap B) = 0$</li><li>$n(A\cap B) \le p$ and $n(A\cup B) \ge q$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $n(A\cap B) \le p$ and $n(A\cup B) \ge q$</p>
-<p class="trick"><b>Trick:</b> $A\cap B\subseteq$ smaller set; $A\cup B\supseteq$ bigger set, always.</p><div>Since $A\cap B \subseteq A$, $n(A\cap B) \le n(A) = p$; since $B \subseteq A\cup B$, $n(A\cup B) \ge n(B) = q$. These hold regardless of how $A$ and $B$ overlap.</div>
+<p class="trick"><b>Trick:</b> $A\cap B\subseteq$ smaller set; $A\cup B\supseteq$ bigger set, always.</p><div>Fact used: if $X\subseteq Y$ (every element of $X$ is in $Y$), then $n(X)\le n(Y)$.<br>The common part is always inside $A$: $A\cap B\subseteq A$, so $n(A\cap B)\le n(A) = p$.<br>$B$ is always inside the union: $B\subseteq A\cup B$, so $n(A\cup B)\ge n(B) = q$.<br>So $n(A\cap B)\le p$ and $n(A\cup B)\ge q$ are always true.<br>The other options can fail. Take $A = \{1\}$, $B = \{2,3\}$: the union has 3 elements, more than $q = 2$, and the intersection has 0, less than $p = 1$.<br>$n(A\cap B) = 0$ is true only when the sets have no common element.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/sets?tab=practice">Practise all 40 questions free →</a></p>

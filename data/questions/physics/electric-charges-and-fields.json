@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$F = k\\dfrac{q_1q_2}{r^2} = \\dfrac{9\\times10^9\\times2\\times10^{-6}\\times8\\times10^{-6}}{0.09} = \\dfrac{0.144}{0.09} = 1.6\\,\\text{N}$.",
+      "explanation": "Coulomb's law: $F = \\dfrac{kq_1q_2}{r^2}$, where $q_1, q_2$ are the charges, $r$ is the distance between them and $k = 9\\times10^9$ N m$^2$C$^{-2}$.<br>Change to SI units: $q_1 = 2\\times10^{-6}$ C, $q_2 = 8\\times10^{-6}$ C, $r = 30$ cm $= 0.3$ m.<br>$r^2 = 0.3\\times0.3 = 0.09$ m$^2$.<br>$kq_1q_2 = 9\\times10^9\\times2\\times10^{-6}\\times8\\times10^{-6} = 144\\times10^{-3} = 0.144$ N m$^2$.<br>$F = \\dfrac{0.144}{0.09} = 1.6$ N.",
       "trick": "Plug into $F=kq_1q_2/r^2$ directly; convert cm to m first, don't forget."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Force in a medium reduces by the dielectric constant: $F_{medium} = F/K = F/5$.",
+      "explanation": "Coulomb's law in vacuum: $F = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q^2}{r^2}$, where $r$ is the distance between the charges.<br>In a medium, $\\varepsilon_0$ is replaced by $K\\varepsilon_0$, where $K$ is the dielectric constant.<br>So $F_{medium} = \\dfrac{1}{4\\pi K\\varepsilon_0}\\dfrac{q^2}{r^2} = \\dfrac{F}{K}$.<br>The charges and the distance are the same, and $K = 5$.<br>New force $= \\dfrac{F}{5}$.",
       "trick": "Medium always divides force by $K$: $F/K$, never multiplies."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$E = F/q = 0.8/(4\\times10^{-6}) = 2\\times10^5$ N/C.",
+      "explanation": "Electric field is the force on each unit of charge: $E = \\dfrac{F}{q}$, where $F$ is the force on the charge $q$.<br>Here $F = 0.8$ N and $q = 4\\,\\mu$C $= 4\\times10^{-6}$ C.<br>$E = \\dfrac{0.8}{4\\times10^{-6}} = 0.2\\times10^6$ N/C.<br>$E = 2\\times10^5$ N/C.",
       "trick": "$E=F/q$. Just divide, no geometry needed."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$E \\propto 1/r^2$, so field reduces to $1/9$ when distance triples: $r' = 3r$.",
+      "explanation": "Field of a point charge: $E = \\dfrac{kq}{r^2}$, where $r$ is the distance from the charge $q$ and $k$ is Coulomb's constant.<br>Let the field be $E/9$ at distance $r'$. Then $\\dfrac{kq}{r'^2} = \\dfrac{1}{9}\\times\\dfrac{kq}{r^2}$.<br>Cancel $kq$: $r'^2 = 9r^2$.<br>Take the square root: $r' = 3r$.<br>$9r$ is a common wrong choice. At $9r$ the field would be $E/81$.",
       "trick": "$E\\propto1/r^2$: field $\\to E/9$ means $r\\to3r$ (square root of 9)."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\tau = pE\\sin\\theta = pE\\sin60^\\circ = pE\\sqrt3/2$.",
+      "explanation": "Torque on a dipole in a uniform field: $\\tau = pE\\sin\\theta$, where $p$ is the dipole moment, $E$ is the field and $\\theta$ is the angle between them.<br>Here $\\theta = 60^\\circ$ and $\\sin60^\\circ = \\dfrac{\\sqrt3}{2}$.<br>$\\tau = pE\\times\\dfrac{\\sqrt3}{2} = pE\\sqrt3/2$.",
       "trick": "$\\tau=pE\\sin\\theta$; $\\sin60^\\circ=\\sqrt3/2$, memorise the standard angles."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$E_{axial} = 2kp/r^3$ and $E_{eq} = kp/r^3$, so $E_{eq} = E_{axial}/2$.",
+      "explanation": "The axial line passes through both charges of the dipole. The equatorial line is perpendicular to it, through the middle of the dipole.<br>For a short dipole of moment $p$, at distance $r$ from its centre:<br>Axial field: $E_{axial} = \\dfrac{2kp}{r^3}$.<br>Equatorial field: $E_{eq} = \\dfrac{kp}{r^3}$.<br>Divide at the same $r$: $\\dfrac{E_{eq}}{E_{axial}} = \\dfrac{1}{2}$.<br>Since $E_{axial} = E$, the equatorial field is $E/2$.",
       "trick": "Axial is always $2\\times$ equatorial for same $r$: halve it."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$W = U(180^\\circ)-U(0^\\circ) = pE - (-pE) = 2pE = 2\\times2\\times10^{-8}\\times5\\times10^4 = 2\\times10^{-3}$ J.",
+      "explanation": "Potential energy of a dipole in a uniform field: $U = -pE\\cos\\theta$, where $p$ is the dipole moment, $E$ is the field and $\\theta$ is the angle between them.<br>At the start, $\\theta = 0^\\circ$ and $\\cos0^\\circ = 1$, so $U_1 = -pE$.<br>At the end, $\\theta = 180^\\circ$ and $\\cos180^\\circ = -1$, so $U_2 = +pE$.<br>Work done = change in energy: $W = U_2 - U_1 = pE - (-pE) = 2pE$.<br>$W = 2\\times2\\times10^{-8}\\times5\\times10^4 = 20\\times10^{-4}$ J.<br>$W = 2\\times10^{-3}$ J.",
       "trick": "$180^\\circ$ flip work is always $2pE$, a shortcut worth memorising."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Gauss's law states $\\phi = q_{enc}/\\varepsilon_0$, independent of the surface's shape or size and unaffected by charges outside it.",
+      "explanation": "Gauss's law: $\\phi = \\dfrac{q_{enc}}{\\varepsilon_0}$, where $\\phi$ is the total electric flux through a closed surface, $q_{enc}$ is the net charge inside it and $\\varepsilon_0$ is a constant.<br>Flux tells us how many field lines pass out through the surface.<br>The only charge in the formula is the charge inside. Size and shape do not appear in it.<br>Field lines of an outside charge enter the surface and also leave it, so they add zero net flux.<br>So the flux depends on the total charge enclosed only.",
       "trick": "Gauss's law: flux depends ONLY on enclosed charge. Ignore shape/size/outside charges."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Total flux $= q/\\varepsilon_0 = 8.85\\times10^{-6}/8.85\\times10^{-12} = 1\\times10^6$; by symmetry one of 6 faces gets $1/6$ of it $= 1.67\\times10^5$ N m$^2$/C.",
+      "explanation": "Gauss's law: total flux through a closed surface is $\\phi = \\dfrac{q}{\\varepsilon_0}$, where $q$ is the charge inside and $\\varepsilon_0 = 8.85\\times10^{-12}$ C$^2$N$^{-1}$m$^{-2}$.<br>$\\phi = \\dfrac{8.85\\times10^{-6}}{8.85\\times10^{-12}} = 1\\times10^6$ N m$^2$/C. This is for the whole cube.<br>The charge is at the centre, so all 6 faces are placed in the same way and get equal flux.<br>Flux through one face $= \\dfrac{1\\times10^6}{6} = 1.67\\times10^5$ N m$^2$/C.<br>The side of the cube (1 m) is not needed.",
       "trick": "By symmetry a cube face gets $\\frac16$ of total flux $q/\\varepsilon_0$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For a conductor surface, $E = \\sigma/\\varepsilon_0$ (twice the field of an isolated infinite sheet of the same $\\sigma$).",
+      "explanation": "Use Gauss's law: flux $= \\dfrac{q_{enc}}{\\varepsilon_0}$, where $q_{enc}$ is the charge inside a closed surface.<br>Take a small closed cylinder of face area $A$, with one face outside the conductor and one face inside it.<br>Inside a conductor the field is zero, so flux passes only through the outer face: flux $= EA$.<br>The charge enclosed is $\\sigma A$, where $\\sigma$ is the charge per unit area.<br>So $EA = \\dfrac{\\sigma A}{\\varepsilon_0}$, which gives $E = \\sigma/\\varepsilon_0$.<br>Do not mix this up with $\\sigma/2\\varepsilon_0$. That is for a thin sheet, where flux passes out on both sides.",
       "trick": "Conductor surface field is $\\sigma/\\varepsilon_0$, double the isolated-sheet value."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "All charge resides on the outer surface; a Gaussian surface inside encloses zero charge, so $E=0$ inside.",
+      "explanation": "In a conductor, charges are free to move. They repel each other and settle on the outer surface.<br>Gauss's law: $\\oint\\vec E\\cdot d\\vec A = \\dfrac{q_{enc}}{\\varepsilon_0}$, where $q_{enc}$ is the charge inside a closed surface.<br>Draw an imaginary sphere of radius $r$ inside the hollow sphere. It has no charge inside it, so $q_{enc} = 0$.<br>By symmetry $E$ is the same all over this sphere, so $E\\times4\\pi r^2 = 0$ and $E = 0$.<br>This is true for every $r$ inside, so the field is zero everywhere inside.",
       "trick": "Hollow conductor: charge only on outer surface → inside field is always zero."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Fields from both sheets ($\\sigma/2\\varepsilon_0$ each) add up between the plates: total $= \\sigma/\\varepsilon_0$; outside the plates they cancel to zero.",
+      "explanation": "Field of one infinite charged sheet: $E = \\dfrac{\\sigma}{2\\varepsilon_0}$, where $\\sigma$ is the charge per unit area. It points away from a positive sheet and towards a negative sheet.<br>Between the sheets, the field of the positive sheet points towards the negative sheet.<br>The field of the negative sheet also points towards the negative sheet.<br>Both are in the same direction, so they add: $E = \\dfrac{\\sigma}{2\\varepsilon_0} + \\dfrac{\\sigma}{2\\varepsilon_0} = \\sigma/\\varepsilon_0$.<br>Outside the sheets the two fields are opposite, so the field there is zero.",
       "trick": "Opposite charged plates: fields ADD between them ($\\sigma/\\varepsilon_0$), cancel outside."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By Gauss's law with a cylindrical surface, $E(2\\pi r l) = \\lambda l/\\varepsilon_0 \\Rightarrow E = \\lambda/(2\\pi\\varepsilon_0 r)$, falling as $1/r$ (not $1/r^2$).",
+      "explanation": "Gauss's law: flux $= \\dfrac{q_{enc}}{\\varepsilon_0}$, where $q_{enc}$ is the charge inside a closed surface.<br>Take a cylinder of radius $r$ and length $l$ with the line charge as its axis.<br>The field points straight out from the line, so flux passes only through the curved surface of area $2\\pi rl$. Flux $= E\\times2\\pi rl$.<br>$\\lambda$ is the charge per unit length, so the charge inside is $\\lambda l$.<br>$E\\times2\\pi rl = \\dfrac{\\lambda l}{\\varepsilon_0}$. Cancel $l$.<br>$E = \\dfrac{\\lambda}{2\\pi\\varepsilon_0r}$. It falls as $1/r$. The $1/r^2$ rule is for a point charge.",
       "trick": "Line charge field falls as $1/r$, not $1/r^2$. A common trap."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Field lines originate on positive charge and point radially outward in all directions.",
+      "explanation": "The direction of an electric field line is the direction of the force on a small positive test charge.<br>An isolated positive charge repels a positive test charge.<br>So the force is straight away from the charge, whichever side the test charge is on.<br>The field lines are therefore straight lines going radially outward (like spokes from a centre).<br>Radially inward lines belong to a negative charge.",
       "trick": "Positive point charge: field lines are straight and radially outward, always."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Total flux through a closed surface depends only on enclosed charge ($q/\\varepsilon_0$), regardless of the charge's position inside.",
+      "explanation": "Gauss's law: the total flux through a closed surface is $\\phi = \\dfrac{q}{\\varepsilon_0}$, where $q$ is the charge inside it.<br>The formula has only the charge inside. It does not have the position of the charge.<br>After the move, the charge $q$ is still inside the cube.<br>So the total flux remains the same, $q/\\varepsilon_0$.<br>What changes is the share of each face. Faces near the charge get more flux and far faces get less, but the total is the same.",
       "trick": "Total flux depends only on enclosed charge, not its position inside: unchanged."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "On contact, identical conductors share total charge equally: $(6+(-2))/2 = 2\\,\\mu$C each.",
+      "explanation": "Conservation of charge: the total charge of the two spheres stays the same when they touch.<br>Total charge $= 6 + (-2) = 4\\,\\mu$C.<br>The spheres are identical, so the total charge is shared equally.<br>Charge on each $= \\dfrac{4}{2} = 2\\,\\mu$C.<br>So the charges are $2\\,\\mu$C and $2\\,\\mu$C. The option with $4\\,\\mu$C on each is wrong because $4\\,\\mu$C is the total for both.",
       "trick": "Identical conductors touching: charge splits equally, total$/2$ each."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Inside a uniformly charged solid sphere, $E = kQr/R^3$. At $r=R/2$: $E = kQ(R/2)/R^3 = kQ/(2R^2)$.",
+      "explanation": "Inside a solid sphere, only the charge within radius $r$ gives a field at distance $r$ from the centre.<br>Charge is spread evenly through the volume, so the charge within $r$ is $q = Q\\times\\dfrac{r^3}{R^3}$.<br>By Gauss's law, this charge acts as if it were at the centre: $E = \\dfrac{kq}{r^2} = \\dfrac{kQr}{R^3}$, where $k = \\dfrac{1}{4\\pi\\varepsilon_0}$.<br>Put $r = \\dfrac{R}{2}$: $E = \\dfrac{kQ}{R^3}\\times\\dfrac{R}{2}$.<br>$E = \\dfrac{kQ}{2R^2}$.<br>The field is zero inside a hollow charged sphere, not inside this solid one.",
       "trick": "Inside solid sphere $E\\propto r$: use $E=kQr/R^3$, not $kQ/r^2$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$p = q\\times(2a)$, product of charge (C) and separation (m), so unit is C m.",
+      "explanation": "Electric dipole moment: $p = q\\times2a$, where $q$ is the size of either charge and $2a$ is the distance between the two charges.<br>The unit of charge is coulomb (C) and the unit of distance is metre (m).<br>So the unit of $p$ is C $\\times$ m $=$ C m.<br>N/C is the unit of electric field, and N m is the unit of torque.",
       "trick": "Dipole moment unit: charge $\\times$ distance = C m, remember it's not C m$^2$."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At the midpoint, fields due to $+q$ (pointing away, toward $-q$) and $-q$ (pointing toward it, same direction) add up: each contributes $kq/(r_0/2)^2 = 4kq/r_0^2$, total $8kq/r_0^2$, directed from $+q$ towards $-q$.",
+      "explanation": "Field of a point charge: $E = \\dfrac{kq}{r^2}$, where $r$ is the distance from the charge. It points away from a positive charge and towards a negative charge.<br>At the midpoint, the field of $+q$ points away from $+q$, which is towards $-q$.<br>The field of $-q$ also points towards $-q$. Both are in the same direction, so they add and do not cancel.<br>The distance to each charge is $\\dfrac{r_0}{2}$, so each field is $\\dfrac{kq}{(r_0/2)^2} = \\dfrac{4kq}{r_0^2}$.<br>Total $= \\dfrac{4kq}{r_0^2} + \\dfrac{4kq}{r_0^2} = \\dfrac{8kq}{r_0^2}$, directed from $+q$ to $-q$.",
       "trick": "Midpoint of $+q,-q$: both fields point the same way (+ to −), so they ADD, not cancel."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$n = q/e = 3.2\\times10^{-18}/1.6\\times10^{-19} = 20$.",
+      "explanation": "Quantisation of charge: $q = ne$, where $q$ is the size of the charge, $n$ is the number of electrons and $e = 1.6\\times10^{-19}$ C is the charge of one electron.<br>So $n = \\dfrac{q}{e} = \\dfrac{3.2\\times10^{-18}}{1.6\\times10^{-19}}$.<br>$\\dfrac{3.2}{1.6} = 2$ and $\\dfrac{10^{-18}}{10^{-19}} = 10$.<br>$n = 2\\times10 = 20$ electrons.",
       "trick": "$n=q/e$. Divide charge by $1.6\\times10^{-19}$ C."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Charge is a conserved, quantised, additive scalar quantity; like charges repel, they do not attract.",
+      "explanation": "Law of conservation of charge: the total charge of an isolated system does not change. An isolated system is one that no charge can enter or leave.<br>Charge can move from one body to another inside the system, but the total stays the same. So the correct property is that the total charge of an isolated system remains conserved.<br>The option that says charge is not conserved is wrong for the same reason.<br>Like charges repel each other, so the option that says they attract is wrong.<br>Charge is quantised. It is always a whole number times $e = 1.6\\times10^{-19}$ C, so it cannot take any arbitrary value.",
       "trick": "Charge properties: quantised, additive, conserved; like charges REPEL not attract."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "In electrostatics, field lines never form closed loops since the electrostatic field is conservative; the other three statements are correct.",
+      "explanation": "The question asks for the wrong statement.<br>Electrostatic field lines start on positive charges and end on negative charges. Since they have a start and an end, they cannot form closed loops.<br>Another reason: the electrostatic field is conservative, which means the work done in moving a charge round any closed path is zero. Along a closed field line the work would not be zero.<br>So the statement about closed loops is the incorrect one.<br>The other three are true. For example, two lines cannot cross, because the field would then have two directions at one point.",
       "trick": "Field lines never form closed loops in electrostatics. The one false-statement trap."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$k=1/(4\\pi\\varepsilon_0)\\approx9\\times10^9$ N m$^2$C$^{-2}$ in vacuum/air.",
+      "explanation": "$k = \\dfrac{1}{4\\pi\\varepsilon_0}$, where $\\varepsilon_0 = 8.85\\times10^{-12}$ C$^2$N$^{-1}$m$^{-2}$ is the permittivity of free space.<br>$4\\pi\\varepsilon_0 = 4\\times3.14\\times8.85\\times10^{-12} \\approx 1.11\\times10^{-10}$.<br>$k = \\dfrac{1}{1.11\\times10^{-10}} \\approx 9\\times10^9$ N m$^2$C$^{-2}$.<br>The other numbers belong to other constants: $8.85\\times10^{-12}$ is $\\varepsilon_0$, $1.6\\times10^{-19}$ is the electron charge and $6.6\\times10^{-11}$ is the gravitational constant $G$.",
       "trick": "$k=9\\times10^9$; don't confuse with $\\varepsilon_0=8.85\\times10^{-12}$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$F\\propto1/r^2$; halving $r$ quadruples the force.",
+      "explanation": "Coulomb's law: $F = \\dfrac{kq_1q_2}{r^2}$, where $q_1, q_2$ are the charges and $r$ is the distance between them.<br>The new distance is $\\dfrac{r}{2}$, and $\\left(\\dfrac{r}{2}\\right)^2 = \\dfrac{r^2}{4}$.<br>New force $= \\dfrac{kq_1q_2}{r^2/4} = 4\\times\\dfrac{kq_1q_2}{r^2}$.<br>New force $= 4F$.<br>$2F$ is wrong because the force depends on the square of the distance.",
       "trick": "$F\\propto1/r^2$: halve $r$ → force becomes $4F$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "The resultant of two equal, mutually perpendicular vectors of magnitude $F$ is $\\sqrt{F^2+F^2}=F\\sqrt2$.",
+      "explanation": "Force is a vector, so the two forces must be added with their directions.<br>For two perpendicular forces $F_1$ and $F_2$, the resultant is $F_{net} = \\sqrt{F_1^2 + F_2^2}$ (Pythagoras theorem).<br>Here $F_1 = F_2 = F$.<br>$F_{net} = \\sqrt{F^2 + F^2} = \\sqrt{2F^2}$.<br>$F_{net} = F\\sqrt2$.<br>$2F$ would be right only if both forces were in the same direction.",
       "trick": "Perpendicular equal forces combine as $F\\sqrt2$ (Pythagoras), not $2F$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Both the axial ($2kp/r^3$) and equatorial ($kp/r^3$) dipole fields fall off as $1/r^3$, faster than a monopole's $1/r^2$.",
+      "explanation": "A short dipole is two equal and opposite charges very close together. At distance $r$ its fields are:<br>On the axial line (through both charges): $E = \\dfrac{2kp}{r^3}$.<br>On the equatorial line (perpendicular, through the middle): $E = \\dfrac{kp}{r^3}$.<br>Here $p$ is the dipole moment and $k$ is Coulomb's constant. Both have $r^3$ below, so the field falls as $1/r^3$.<br>Reason: from far away, the fields of $+q$ and $-q$ nearly cancel. So the dipole field falls faster than the $1/r^2$ field of a single charge.",
       "trick": "Dipole field always falls as $1/r^3$, one power faster than monopole's $1/r^2$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\tau=pE\\sin\\theta$ is maximum at $\\theta=90^\\circ$, where $\\sin\\theta=1$.",
+      "explanation": "Torque on a dipole in a uniform field: $\\tau = pE\\sin\\theta$, where $p$ is the dipole moment, $E$ is the field and $\\theta$ is the angle between them.<br>$p$ and $E$ are fixed, so the torque is largest when $\\sin\\theta$ is largest.<br>The largest value of $\\sin\\theta$ is 1, at $\\theta = 90^\\circ$. Then $\\tau = pE$.<br>At $0^\\circ$ and $180^\\circ$, $\\sin\\theta = 0$, so the torque is zero.<br>The answer is 90°.",
       "trick": "Torque max at $90^\\circ$ (where $\\sin\\theta=1$); energy min at $0^\\circ$. Don't mix them up."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$U=-pE\\cos\\theta$ is minimum (most stable) at $\\theta=0^\\circ$, when $\\vec p$ is aligned with $\\vec E$.",
+      "explanation": "In equilibrium the torque is zero. Torque is $\\tau = pE\\sin\\theta$, where $\\theta$ is the angle between $\\vec p$ and $\\vec E$. It is zero at $0^\\circ$ and at $180^\\circ$.<br>Stable equilibrium is the position with the lowest potential energy. If the dipole is turned a little, it comes back.<br>Potential energy: $U = -pE\\cos\\theta$.<br>At $0^\\circ$, $\\cos0^\\circ = 1$ and $U = -pE$, the lowest value. This is stable.<br>At $180^\\circ$, $\\cos180^\\circ = -1$ and $U = +pE$, the highest value. This is unstable.<br>So the answer is 0°.",
       "trick": "Stable equilibrium: $\\vec p\\parallel\\vec E$, i.e. $\\theta=0^\\circ$, minimum $U=-pE$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "In a non-uniform field the forces on the two ends of the dipole are unequal, producing a net force, and in general also a net torque (in a uniform field only a torque acts, with zero net force).",
+      "explanation": "The force on a charge in a field is $F = qE$. A dipole has charges $+q$ and $-q$ at two different points.<br>In a non-uniform field, $E$ is different at these two points. So the two opposite forces are not equal and do not cancel. This gives a net force.<br>The two forces also act along different lines in general, so they turn the dipole. This gives a torque.<br>So it experiences both a net force and (in general) a torque.<br>The option with only a torque is for a uniform field, where the two forces are equal and opposite.",
       "trick": "Non-uniform field on a dipole: net force AND torque both act (uniform field: only torque)."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$E=\\dfrac{\\sigma}{2\\varepsilon_0}=\\dfrac{4\\times10^{-6}}{2\\times8.85\\times10^{-12}}\\approx2.26\\times10^5$ N/C.",
+      "explanation": "Field near an infinite plane sheet: $E = \\dfrac{\\sigma}{2\\varepsilon_0}$, where $\\sigma$ is the charge per unit area and $\\varepsilon_0 = 8.85\\times10^{-12}$ C$^2$N$^{-1}$m$^{-2}$.<br>$2\\varepsilon_0 = 2\\times8.85\\times10^{-12} = 17.7\\times10^{-12}$.<br>$E = \\dfrac{4\\times10^{-6}}{17.7\\times10^{-12}} = 0.226\\times10^6$ N/C.<br>$E \\approx 2.26\\times10^5$ N/C.",
       "trick": "Sheet field is $\\sigma/2\\varepsilon_0$. The factor of 2 is easy to forget."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "At the neutral point, distance $x$ from $9q$: $\\dfrac{9q}{x^2}=\\dfrac{q}{(40-x)^2} \\Rightarrow 3(40-x)=x \\Rightarrow x=30$ cm.",
+      "explanation": "Field of a point charge: $E = \\dfrac{kQ}{r^2}$, where $r$ is the distance from the charge $Q$.<br>Both charges are positive, so between them their fields are opposite. The net field is zero where the two fields are equal in size.<br>Let this point be $x$ cm from $+9q$. Its distance from $+q$ is $(40 - x)$ cm.<br>$\\dfrac{k\\times9q}{x^2} = \\dfrac{kq}{(40-x)^2}$. Cancel $kq$: $\\dfrac{9}{x^2} = \\dfrac{1}{(40-x)^2}$.<br>Take the square root: $\\dfrac{3}{x} = \\dfrac{1}{40-x}$.<br>Cross multiply: $120 - 3x = x$, so $4x = 120$.<br>$x = 30$ cm.",
       "trick": "Like charges: null point lies BETWEEN them, closer to the smaller charge."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By the superposition principle, the resultant field is the vector sum of the fields each charge would independently produce at that point.",
+      "explanation": "Superposition principle: the field due to each charge is not affected by the other charges. So find the field of each charge as if the others were absent.<br>Electric field is a vector. It has both size and direction.<br>So the fields must be added as vectors: $\\vec E = \\vec E_1 + \\vec E_2 + \\vec E_3 + \\ldots$<br>Adding only the sizes (scalar addition) is wrong, because fields in opposite directions cancel each other.",
       "trick": "Superposition = vector sum of individual fields, each as if others didn't exist."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\lambda=q/l=4\\times10^{-6}/0.2=2\\times10^{-5}$ C/m.",
+      "explanation": "Linear charge density is the charge on each unit of length: $\\lambda = \\dfrac{q}{l}$, where $q$ is the total charge and $l$ is the length.<br>$q = 4\\,\\mu$C $= 4\\times10^{-6}$ C and $l = 20$ cm $= 0.2$ m.<br>$\\lambda = \\dfrac{4\\times10^{-6}}{0.2} = 20\\times10^{-6}$ C/m.<br>$\\lambda = 2\\times10^{-5}$ C/m.",
       "trick": "$\\lambda=q/l$. Straightforward division, watch cm-to-m conversion."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The two fields are perpendicular, so the resultant $=\\sqrt{3^2+4^2}=5$ N/C.",
+      "explanation": "Electric field is a vector, so the two fields must be added with their directions.<br>The x-axis and y-axis are perpendicular, so use $E = \\sqrt{E_A^2 + E_B^2}$ (Pythagoras theorem).<br>$E = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25}$.<br>$E = 5$ N/C.<br>7 N/C is wrong because $3 + 4$ can be used only when both fields are in the same direction.",
       "trick": "Perpendicular fields combine via Pythagoras: $\\sqrt{3^2+4^2}=5$ (3-4-5 triangle)."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The flux through a closed surface depends only on the charge enclosed, not on any charges outside it, so this statement is incorrect; the other three are true.",
+      "explanation": "Gauss's law: the total flux through a closed surface is $\\phi = \\dfrac{q_{enc}}{\\varepsilon_0}$, where $q_{enc}$ is the net charge inside the surface.<br>Field lines of an outside charge enter the surface and leave it again, so their net flux is zero.<br>So the statement that flux depends on outside charges is incorrect.<br>The other three are true. The law holds for a closed surface of any shape. It follows from the $1/r^2$ form of Coulomb's law. Using it on a sphere around a point charge gives back Coulomb's law.",
       "trick": "Spot the false statement: flux never depends on outside charges. That's the trap option."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "At distance $x$ from $+q$: $\\dfrac{q}{x^2}=\\dfrac{4q}{(30-x)^2} \\Rightarrow 30-x=2x \\Rightarrow x=10$ cm.",
+      "explanation": "Field of a point charge: $E = \\dfrac{kQ}{r^2}$, where $r$ is the distance from the charge $Q$.<br>Both charges are positive, so between them their fields are opposite. The net field is zero where the two fields are equal in size.<br>Let this point be $x$ cm from $+q$. Its distance from $+4q$ is $(30 - x)$ cm.<br>$\\dfrac{kq}{x^2} = \\dfrac{k\\times4q}{(30-x)^2}$. Cancel $kq$: $\\dfrac{1}{x^2} = \\dfrac{4}{(30-x)^2}$.<br>Take the square root: $\\dfrac{1}{x} = \\dfrac{2}{30-x}$.<br>Cross multiply: $30 - x = 2x$, so $3x = 30$.<br>$x = 10$ cm. The point is nearer to the smaller charge.",
       "trick": "Between like charges, set $q/x^2=Q/(d-x)^2$ and solve the ratio, not a quadratic guess."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "After C touches A, each has $q/2$. Then C with $q/2$ touches B with $q$. Each gets $\\dfrac{q/2 + q}{2} = \\dfrac{3q}{4}$. The distance is the same, so the new force is $\\dfrac12\\times\\dfrac34\\,F = \\dfrac{3F}{8}$.",
+      "explanation": "When two identical spheres touch, the total charge is shared equally between them.<br>C (0) touches A ($q$): each gets $\\dfrac{0 + q}{2} = \\dfrac q2$. So A has $\\dfrac q2$ and C has $\\dfrac q2$.<br>C ($\\frac q2$) touches B ($q$): each gets $\\dfrac{q/2 + q}{2} = \\dfrac{3q}{4}$. So B has $\\dfrac{3q}{4}$.<br>Coulomb's law: $F = \\dfrac{kq_1q_2}{r^2}$, where $r$ is the distance. At first, $F = \\dfrac{kq^2}{r^2}$.<br>Now $F' = \\dfrac{k}{r^2}\\times\\dfrac q2\\times\\dfrac{3q}{4} = \\dfrac38\\times\\dfrac{kq^2}{r^2}$.<br>$F' = \\dfrac{3F}{8}$.",
       "trick": "When identical spheres touch, each takes the average of the two charges. Do the contacts one by one, in order."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The total charge is $Q = 4\\pi R^2\\sigma$. Outside the sphere, $E = \\dfrac{Q}{4\\pi\\varepsilon_0r^2} = \\dfrac{\\sigma R^2}{\\varepsilon_0r^2}$. At $r = 2R$, $E = \\dfrac{\\sigma}{4\\varepsilon_0}$.",
+      "explanation": "Surface charge density $\\sigma$ is the charge per unit area. The area of a sphere is $4\\pi R^2$, so the total charge is $Q = 4\\pi R^2\\sigma$.<br>Outside a charged sphere, the field is the same as if all the charge were at the centre: $E = \\dfrac{Q}{4\\pi\\varepsilon_0r^2}$, where $r$ is the distance from the centre.<br>Put in $Q$: $E = \\dfrac{4\\pi R^2\\sigma}{4\\pi\\varepsilon_0r^2} = \\dfrac{\\sigma R^2}{\\varepsilon_0r^2}$.<br>Put $r = 2R$, so $r^2 = 4R^2$: $E = \\dfrac{\\sigma R^2}{\\varepsilon_0\\times4R^2}$.<br>$E = \\dfrac{\\sigma}{4\\varepsilon_0}$.",
       "trick": "The field at the surface of a charged conducting sphere is $\\sigma/\\varepsilon_0$. Outside, multiply it by $(R/r)^2$."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Split $-2q$ into two charges of $-q$. This gives two dipoles, each of moment $qa$. One is along the X axis and the other is along the Y axis. They are perpendicular, so the net moment is $\\sqrt{(qa)^2 + (qa)^2} = \\sqrt2\\,qa$.",
+      "explanation": "Dipole moment of a pair $+q$ and $-q$ is $p = q\\times$ (distance between them). It is a vector that points from $-q$ to $+q$.<br>Split the $-2q$ at the origin into $-q$ and $-q$. Pair each one with a $+q$.<br>Pair 1: $-q$ at the origin and $+q$ at $(a, 0)$. $p_1 = qa$ along the X axis.<br>Pair 2: $-q$ at the origin and $+q$ at $(0, a)$. $p_2 = qa$ along the Y axis.<br>These are perpendicular, so $p = \\sqrt{p_1^2 + p_2^2} = \\sqrt{(qa)^2 + (qa)^2}$.<br>$p = \\sqrt2\\,qa$.",
       "trick": "If the total charge is zero, split the charges into pairs of $+q$ and $-q$. Then add the dipole moments as vectors."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Momentum after time $t$ is $P = qEt$. So kinetic energy is $\\dfrac{P^2}{2m} = \\dfrac{q^2E^2t^2}{2m}$, which is proportional to $\\dfrac{q^2}{m}$. For the proton this is $\\dfrac{1^2}{1} = 1$ and for the alpha particle it is $\\dfrac{2^2}{4} = 1$. The ratio is $1:1$.",
+      "explanation": "Force on a charge $q$ in a field $E$ is $F = qE$. So the acceleration is $a = \\dfrac{qE}{m}$, where $m$ is the mass.<br>Starting from rest, the speed after time $t$ is $v = at = \\dfrac{qEt}{m}$.<br>Kinetic energy $= \\dfrac12mv^2 = \\dfrac12m\\times\\dfrac{q^2E^2t^2}{m^2} = \\dfrac{q^2E^2t^2}{2m}$.<br>$E$ and $t$ are the same for both, so kinetic energy is proportional to $\\dfrac{q^2}{m}$.<br>Take the proton as charge 1 and mass 1: $\\dfrac{1^2}{1} = 1$.<br>The alpha particle has charge 2 and mass 4: $\\dfrac{2^2}{4} = 1$.<br>The ratio is $1:1$.",
       "trick": "From rest in the same field: for equal distance, kinetic energy depends on $q$. For equal time, it depends on $q^2/m$."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "The forces on $Q$ cancel by symmetry for any value of $Q$. For one of the $+q$ charges, the net force must be zero: $\\dfrac{kq^2}{d^2} + \\dfrac{kqQ}{(d/2)^2} = 0$. This gives $q + 4Q = 0$, so $Q = -\\dfrac q4$.",
+      "explanation": "Coulomb's law: $F = \\dfrac{kq_1q_2}{r^2}$, where $r$ is the distance between the two charges.<br>$Q$ is at the midpoint, so the two $+q$ charges give it equal and opposite forces. The force on $Q$ is zero for any value of $Q$.<br>Now take one $+q$. The other $+q$ is at distance $d$ and $Q$ is at distance $\\dfrac d2$. The net force must be zero:<br>$\\dfrac{kq^2}{d^2} + \\dfrac{kqQ}{(d/2)^2} = 0$.<br>Since $(d/2)^2 = \\dfrac{d^2}{4}$, this becomes $\\dfrac{kq^2}{d^2} + \\dfrac{4kqQ}{d^2} = 0$.<br>Cancel $\\dfrac{kq}{d^2}$: $q + 4Q = 0$.<br>$Q = -\\dfrac q4$. The minus sign means $Q$ must attract the outer charges.",
       "trick": "To make like charges stay in balance, the middle charge must have the opposite sign. Write zero force on an outer charge, not on the middle one."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Only the two faces perpendicular to the X axis have flux. The area of each is $0.2\\times0.2 = 0.04$ m$^2$. At $x = 0.2$ m, $E = 100$ N/C and the inward flux is $4$. At $x = 0.4$ m, $E = 200$ N/C and the outward flux is $8$. Net flux $= 8 - 4 = 4$ N m$^2$/C.",
+      "explanation": "Flux through a flat face perpendicular to the field is $\\phi = EA$, where $E$ is the field at the face and $A$ is its area.<br>The field is along the X axis, so it passes only through the two faces perpendicular to X. The other four faces are parallel to the field and have zero flux.<br>Area of each face: $A = 0.2\\times0.2 = 0.04$ m$^2$.<br>At $x = 0.2$ m: $E = 500\\times0.2 = 100$ N/C. Flux going in $= 100\\times0.04 = 4$ N m$^2$/C.<br>At $x = 0.4$ m: $E = 500\\times0.4 = 200$ N/C. Flux going out $= 200\\times0.04 = 8$ N m$^2$/C.<br>Net flux = flux out minus flux in $= 8 - 4 = 4$ N m$^2$/C.",
       "trick": "Net flux through a cube = flux going out minus flux coming in. In a non-uniform field these two need not be equal."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The electric force gives the centripetal force: $\\dfrac{e\\lambda}{2\\pi\\varepsilon_0r} = \\dfrac{mv^2}{r}$. The radius $r$ cancels, so $v = \\sqrt{\\dfrac{e\\lambda}{2\\pi\\varepsilon_0m}}$. The speed does not depend on the radius, so it stays $v$.",
+      "explanation": "Field of a long charged wire: $E = \\dfrac{\\lambda}{2\\pi\\varepsilon_0r}$, where $\\lambda$ is the charge per unit length and $r$ is the distance from the wire.<br>The force on the electron is $eE = \\dfrac{e\\lambda}{2\\pi\\varepsilon_0r}$, towards the wire.<br>This force provides the centripetal force $\\dfrac{mv^2}{r}$ needed for the circle, where $m$ is the electron mass.<br>$\\dfrac{e\\lambda}{2\\pi\\varepsilon_0r} = \\dfrac{mv^2}{r}$. Cancel $r$ on both sides.<br>$v = \\sqrt{\\dfrac{e\\lambda}{2\\pi\\varepsilon_0m}}$.<br>There is no $r$ in this result, so at radius $2r$ the speed is still $v$.",
       "trick": "The field of a long wire falls as $1/r$, and centripetal force also has $1/r$. So the orbit speed around a long wire is the same at every radius."
     }
   ]

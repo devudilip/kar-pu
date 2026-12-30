@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For equal vectors, $R = 2A\\cos(\\theta/2) = 2\\times5\\times\\cos30^\\circ = 10\\times\\dfrac{\\sqrt3}{2} = 5\\sqrt3$ N.",
+      "explanation": "Law of vector addition: $R = \\sqrt{A^2+B^2+2AB\\cos\\theta}$, where $A$ and $B$ are the two forces and $\\theta$ is the angle between them.<br>Put in $A = B = 5$ N, $\\theta = 60^\\circ$, $\\cos60^\\circ = 0.5$:<br>$R = \\sqrt{25+25+2\\times5\\times5\\times0.5} = \\sqrt{75}$<br>$\\sqrt{75} = \\sqrt{25\\times3} = 5\\sqrt3$ N.<br>Quick way: for two equal vectors the law becomes $R = 2A\\cos(\\theta/2)$, so $R = 2\\times5\\times\\cos30^\\circ = 10\\times\\dfrac{\\sqrt3}{2} = 5\\sqrt3$ N.",
       "trick": "Equal vectors: $R=2A\\cos(\\theta/2)$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$R = \\sqrt{3^2+4^2} = \\sqrt{25} = 5$ units (Pythagoras, since $\\theta=90^\\circ$).",
+      "explanation": "Law of vector addition: $R = \\sqrt{A^2+B^2+2AB\\cos\\theta}$, where $\\theta$ is the angle between the vectors $A$ and $B$.<br>At right angles, $\\theta = 90^\\circ$ and $\\cos90^\\circ = 0$, so the last term is zero.<br>This leaves $R = \\sqrt{A^2+B^2}$, the same as Pythagoras' theorem.<br>$R = \\sqrt{3^2+4^2} = \\sqrt{9+16} = \\sqrt{25} = 5$ units.<br>Adding $3+4 = 7$ is wrong here, because that works only when both vectors point the same way.",
       "trick": "Perpendicular vectors → Pythagoras: $R=\\sqrt{A^2+B^2}$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$R = \\sqrt{P^2+Q^2+2PQ\\cos\\theta}$ is largest when $\\cos\\theta = 1$, i.e. $\\theta = 0^\\circ$, giving $R = P+Q$.",
+      "explanation": "Law of vector addition: $R = \\sqrt{P^2+Q^2+2PQ\\cos\\theta}$, where $\\theta$ is the angle between the forces $P$ and $Q$.<br>$P$ and $Q$ are fixed, so $R$ is largest when $\\cos\\theta$ is largest.<br>The largest value of $\\cos\\theta$ is 1, and this happens at $\\theta = 0^\\circ$.<br>Then $R = \\sqrt{P^2+Q^2+2PQ} = \\sqrt{(P+Q)^2} = P+Q$.<br>In words: two forces help each other most when they pull in the same direction.",
       "trick": "Resultant is max at $\\theta=0^\\circ$: $R=P+Q$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\cos\\theta = -1$ at $\\theta=180^\\circ$ gives the smallest resultant, $R = |P-Q|$.",
+      "explanation": "Law of vector addition: $R = \\sqrt{P^2+Q^2+2PQ\\cos\\theta}$, where $\\theta$ is the angle between the forces $P$ and $Q$.<br>$P$ and $Q$ are fixed, so $R$ is smallest when $\\cos\\theta$ is smallest.<br>The smallest value of $\\cos\\theta$ is $-1$, and this happens at $\\theta = 180^\\circ$.<br>Then $R = \\sqrt{P^2+Q^2-2PQ} = |P-Q|$, the difference of the two forces.<br>In words: the forces pull in opposite directions, so they cancel each other as much as possible.",
       "trick": "Resultant is min at $\\theta=180^\\circ$: $R=|P-Q|$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$A_y = A\\sin\\theta = 10\\times\\sin30^\\circ = 10\\times0.5 = 5$ units.",
+      "explanation": "Components of a vector: $A_x = A\\cos\\theta$ and $A_y = A\\sin\\theta$, where $A$ is the magnitude and $\\theta$ is the angle with the x-axis.<br>We need the y-component, so use $\\sin\\theta$.<br>$A_y = 10\\times\\sin30^\\circ = 10\\times0.5 = 5$ units.<br>The option 8.66 units is the x-component, $10\\cos30^\\circ$.",
       "trick": "y-component $=A\\sin\\theta$; x-component $=A\\cos\\theta$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\cos\\theta = \\dfrac{\\vec A\\cdot\\vec B}{AB} = \\dfrac{6}{12} = 0.5 \\Rightarrow \\theta = 60^\\circ$.",
+      "explanation": "Dot product formula: $\\vec A\\cdot\\vec B = AB\\cos\\theta$, where $A$ and $B$ are the magnitudes and $\\theta$ is the angle between the vectors.<br>Rearrange: $\\cos\\theta = \\dfrac{\\vec A\\cdot\\vec B}{AB}$<br>Put in the values: $\\cos\\theta = \\dfrac{6}{4\\times3} = \\dfrac{6}{12} = 0.5$<br>Since $\\cos60^\\circ = 0.5$, $\\theta = 60^\\circ$.",
       "trick": "$\\cos\\theta=\\vec A\\cdot\\vec B/(AB)$. Solve for $\\theta$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$|\\vec A\\times\\vec B| = AB\\sin\\theta = 2\\times3\\times\\sin30^\\circ = 6\\times0.5 = 3$.",
+      "explanation": "Magnitude of the cross product: $|\\vec A\\times\\vec B| = AB\\sin\\theta$, where $A$ and $B$ are the magnitudes and $\\theta$ is the angle between the vectors.<br>Put in $A = 2$, $B = 3$, $\\theta = 30^\\circ$:<br>$|\\vec A\\times\\vec B| = 2\\times3\\times\\sin30^\\circ = 6\\times0.5 = 3$.<br>The option 5.2 comes from using $\\cos30^\\circ$, which belongs to the dot product.",
       "trick": "$|\\vec A\\times\\vec B|=AB\\sin\\theta$. Plug in directly."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$R = \\dfrac{u^2\\sin2\\theta}{g} = \\dfrac{400\\times\\sin90^\\circ}{10} = 40$ m.",
+      "explanation": "Range formula: $R = \\dfrac{u^2\\sin2\\theta}{g}$, where $u$ is the speed of projection, $\\theta$ is the angle with the horizontal and $g = 10$ m s$^{-2}$.<br>Find the angle part: $2\\theta = 2\\times45^\\circ = 90^\\circ$ and $\\sin90^\\circ = 1$.<br>Put in the values: $R = \\dfrac{20^2\\times1}{10} = \\dfrac{400}{10} = 40$ m.",
       "trick": "Range $R=u^2\\sin2\\theta/g$; at $45^\\circ$, $\\sin2\\theta=1$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$T = \\dfrac{2u\\sin\\theta}{g} = \\dfrac{2\\times20\\times0.5}{10} = 2$ s.",
+      "explanation": "Time of flight is the total time the projectile stays in the air: $T = \\dfrac{2u\\sin\\theta}{g}$.<br>Here $u$ is the speed of projection, $\\theta$ is the angle with the horizontal and $g = 10$ m s$^{-2}$.<br>$u\\sin\\theta$ is the upward part of the velocity: $20\\times\\sin30^\\circ = 20\\times0.5 = 10$ m s$^{-1}$.<br>$T = \\dfrac{2\\times10}{10} = 2$ s.<br>The option 1 s is only the time to go up. Coming down takes another 1 s.",
       "trick": "$T=2u\\sin\\theta/g$: direct substitution."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$H = \\dfrac{u^2\\sin^2\\theta}{2g} = \\dfrac{400\\times0.25}{20} = 5$ m.",
+      "explanation": "Maximum height formula: $H = \\dfrac{u^2\\sin^2\\theta}{2g}$, where $u$ is the speed of projection, $\\theta$ is the angle with the horizontal and $g$ is the acceleration due to gravity.<br>$u^2 = 20^2 = 400$<br>$\\sin^2 30^\\circ = (0.5)^2 = 0.25$<br>$H = \\dfrac{400\\times0.25}{2\\times10} = \\dfrac{100}{20} = 5$ m.",
       "trick": "$H=u^2\\sin^2\\theta/2g$: direct substitution."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Time to fall: $t=\\sqrt{2h/g}=\\sqrt{40/10}=2$ s. Horizontal range $= v_0t = 10\\times2 = 20$ m.",
+      "explanation": "Treat the vertical and horizontal motions separately. Take $g = 10$ m s$^{-2}$.<br>Vertical: the ball starts with no downward velocity, so $h = \\dfrac12 gt^2$, where $h$ is the height and $t$ is the time to fall.<br>This gives $t = \\sqrt{\\dfrac{2h}{g}} = \\sqrt{\\dfrac{2\\times20}{10}} = \\sqrt4 = 2$ s.<br>Horizontal: no force acts sideways, so the speed stays 10 m s$^{-1}$.<br>Distance $=$ speed $\\times$ time $= 10\\times2 = 20$ m.",
       "trick": "Horizontal projectile: find fall time $t=\\sqrt{2h/g}$, then range $=v_0t$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$R = u^2\\sin2\\theta/g$ is maximum when $\\sin2\\theta = 1$, i.e. $\\theta = 45^\\circ$.",
+      "explanation": "Range formula: $R = \\dfrac{u^2\\sin2\\theta}{g}$, where $u$ is the speed of projection, $\\theta$ is the angle of projection and $g$ is the acceleration due to gravity.<br>$u$ and $g$ are fixed, so $R$ is largest when $\\sin2\\theta$ is largest.<br>The largest value of sine is 1, and $\\sin90^\\circ = 1$.<br>So $2\\theta = 90^\\circ$, which gives $\\theta = 45^\\circ$.<br>At $90^\\circ$ the ball goes straight up and comes back to the same place, so its range is zero.",
       "trick": "Range is maximum at $\\theta=45^\\circ$. Memorise this constant."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Range depends on $\\sin2\\theta$, which is the same for complementary angles $\\theta$ and $(90^\\circ-\\theta)$; here $90^\\circ - 30^\\circ = 60^\\circ$.",
+      "explanation": "Range formula: $R = \\dfrac{u^2\\sin2\\theta}{g}$, where $u$ is the speed of projection and $\\theta$ is the angle of projection.<br>For the same $u$, two ranges are equal when $\\sin2\\theta$ is equal.<br>At $30^\\circ$: $\\sin(2\\times30^\\circ) = \\sin60^\\circ = \\dfrac{\\sqrt3}{2}$<br>At $60^\\circ$: $\\sin(2\\times60^\\circ) = \\sin120^\\circ = \\dfrac{\\sqrt3}{2}$, the same value.<br>So the other angle is $60^\\circ$.<br>Quick way: angles that add up to $90^\\circ$ give the same range, so $90^\\circ - 30^\\circ = 60^\\circ$.",
       "trick": "Complementary angles ($\\theta$, $90^\\circ-\\theta$) give equal range."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$y = x\\tan\\theta - \\dfrac{gx^2}{2u^2\\cos^2\\theta}$ is quadratic in $x$, i.e. a parabola.",
+      "explanation": "The trajectory is the path followed by the projectile. To find it, write $x$ and $y$ at time $t$ and remove $t$.<br>Horizontal (constant velocity): $x = (u\\cos\\theta)t$, so $t = \\dfrac{x}{u\\cos\\theta}$<br>Vertical (gravity pulls down): $y = (u\\sin\\theta)t - \\dfrac12 gt^2$<br>Put $t$ into $y$: $y = x\\tan\\theta - \\dfrac{gx^2}{2u^2\\cos^2\\theta}$<br>This has the form $y = ax - bx^2$, where $a$ and $b$ are constants. An equation of this form is a parabola.",
       "trick": "No air resistance → trajectory is always a parabola."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a = \\dfrac{v^2}{r} = \\dfrac{100}{5} = 20$ m s$^{-2}$.",
+      "explanation": "Centripetal acceleration is the acceleration towards the centre of the circle: $a = \\dfrac{v^2}{r}$, where $v$ is the speed and $r$ is the radius.<br>Put in $v = 10$ m s$^{-1}$ and $r = 5$ m:<br>$a = \\dfrac{10^2}{5} = \\dfrac{100}{5} = 20$ m s$^{-2}$.<br>The option 2 comes from forgetting to square the speed.",
       "trick": "Centripetal acceleration: $a=v^2/r$, direct plug-in."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$v = r\\omega = 2\\times5 = 10$ m s$^{-1}$.",
+      "explanation": "Relation between linear and angular speed: $v = r\\omega$.<br>Here $v$ is the linear speed along the circle, $r$ is the radius and $\\omega$ is the angular velocity (angle turned per second, in radians).<br>Put in $r = 2$ m and $\\omega = 5$ rad s$^{-1}$:<br>$v = 2\\times5 = 10$ m s$^{-1}$.",
       "trick": "Linear speed: $v=r\\omega$, direct plug-in."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The velocity is always tangent to the circular path; only its direction (not magnitude) keeps changing.",
+      "explanation": "Instantaneous velocity always points along the direction of motion at that instant, which is along the tangent to the path.<br>A tangent is a line that touches the circle at one point and is at $90^\\circ$ to the radius there.<br>So the velocity is tangential. Example: a stone tied to a string flies off along the tangent if the string breaks.<br>The inward direction is tempting, but that is the direction of the acceleration.<br>The direction is not fixed either, because the tangent changes from point to point on the circle.",
       "trick": "Velocity in circular motion is always tangential, never radial."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Even though speed is constant, velocity direction changes continuously, producing a centripetal acceleration directed towards the centre.",
+      "explanation": "Acceleration is the rate of change of velocity. Velocity has both magnitude and direction, so a change in direction alone is also an acceleration.<br>In uniform circular motion the speed is constant, but the direction of velocity changes all the time. So the acceleration is not zero.<br>The change in velocity over a very short time points towards the centre of the circle.<br>So the acceleration is towards the centre. It is called centripetal acceleration and its size is $\\dfrac{v^2}{r}$.<br>If it had a part along the velocity, the speed would change, which does not happen here.",
       "trick": "Constant speed but changing direction → acceleration points to centre."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "At $45^\\circ$, $H = u^2/4g$ and $R = u^2/g$, so $H:R = 1:4$.",
+      "explanation": "Maximum height: $H = \\dfrac{u^2\\sin^2\\theta}{2g}$. Range: $R = \\dfrac{u^2\\sin2\\theta}{g}$. Here $u$ is the speed and $\\theta$ is the angle of projection.<br>At $45^\\circ$, $\\sin^2 45^\\circ = \\left(\\dfrac{1}{\\sqrt2}\\right)^2 = \\dfrac12$, so $H = \\dfrac{u^2}{2g}\\times\\dfrac12 = \\dfrac{u^2}{4g}$<br>At $45^\\circ$, $\\sin2\\theta = \\sin90^\\circ = 1$, so $R = \\dfrac{u^2}{g}$<br>Divide: $\\dfrac{H}{R} = \\dfrac{u^2}{4g}\\times\\dfrac{g}{u^2} = \\dfrac14$<br>So $H:R = 1:4$.",
       "trick": "At $45^\\circ$: $H=R/4$ is a fixed ratio. Memorise it."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$R = 2A\\cos(\\theta/2) = 2A\\cos60^\\circ = 2A\\times0.5 = A$.",
+      "explanation": "Law of vector addition: $R = \\sqrt{A^2+B^2+2AB\\cos\\theta}$, where $\\theta$ is the angle between the vectors.<br>Both magnitudes are $A$, and $\\cos120^\\circ = -\\dfrac12$.<br>$R = \\sqrt{A^2+A^2+2A^2\\times\\left(-\\dfrac12\\right)}$<br>$R = \\sqrt{2A^2-A^2} = \\sqrt{A^2} = A$.<br>Quick way: for equal vectors $R = 2A\\cos(\\theta/2) = 2A\\cos60^\\circ = 2A\\times0.5 = A$.",
       "trick": "Equal vectors at 120°: $R=2A\\cos60^\\circ=A$, a classic KCET trap value."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A unit vector has magnitude exactly 1 and is used only to indicate direction; $\\hat n = \\vec A/|\\vec A|$.",
+      "explanation": "A unit vector is a vector of magnitude 1. It has no unit and is used only to show a direction.<br>To get the unit vector along $\\vec A$, divide the vector by its own magnitude: $\\hat n = \\dfrac{\\vec A}{|\\vec A|}$.<br>Dividing by the magnitude makes the length equal to 1 and keeps the direction the same. Examples are $\\hat i$, $\\hat j$ and $\\hat k$ along the x, y and z axes.<br>A vector whose magnitude is zero is a different thing, called the null (zero) vector.",
       "trick": "Unit vector: magnitude exactly 1, direction only."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\vec v_{rain,man} = \\vec v_{rain} - \\vec v_{man}$, with perpendicular components 8 and 6: magnitude $=\\sqrt{8^2+6^2}=\\sqrt{100}=10$ m s$^{-1}$.",
+      "explanation": "Relative velocity formula: $\\vec v_{rm} = \\vec v_r - \\vec v_m$, where $\\vec v_r$ is the velocity of rain, $\\vec v_m$ is the velocity of the man and $\\vec v_{rm}$ is the velocity of rain as seen by the man.<br>Subtracting $\\vec v_m$ means adding a velocity of 6 m s$^{-1}$ in the direction opposite to his walk.<br>So the man sees rain with 8 m s$^{-1}$ downward and 6 m s$^{-1}$ horizontal. These two are at $90^\\circ$, so use Pythagoras' theorem.<br>$v_{rm} = \\sqrt{8^2+6^2} = \\sqrt{64+36} = \\sqrt{100} = 10$ m s$^{-1}$.",
       "trick": "Rain vs man velocities are perpendicular → combine via Pythagoras."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\tan\\theta = \\dfrac{\\text{horizontal component}}{\\text{vertical component}} = \\dfrac{6}{8} = 0.75 \\Rightarrow \\theta \\approx 37^\\circ$ from the vertical.",
+      "explanation": "The umbrella must point against the rain as the man sees it, that is, along the relative velocity of rain.<br>To the walking man, the rain has two parts: 8 m s$^{-1}$ vertically down and 6 m s$^{-1}$ horizontally towards him from the front.<br>If $\\theta$ is the angle with the vertical, $\\tan\\theta = \\dfrac{\\text{horizontal part}}{\\text{vertical part}}$<br>$\\tan\\theta = \\dfrac{6}{8} = 0.75$<br>Since $\\tan37^\\circ \\approx 0.75$, $\\theta \\approx 37^\\circ$ from the vertical, tilted forward.<br>The option 53° is the angle measured from the horizontal.",
       "trick": "Umbrella tilt angle: $\\tan\\theta=$ horizontal/vertical component."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "At the highest point only the horizontal component survives: $v = u\\cos\\theta = 20\\times\\cos60^\\circ = 10$ m s$^{-1}$.",
+      "explanation": "Split the velocity into two parts: horizontal $u\\cos\\theta$ and vertical $u\\sin\\theta$, where $u$ is the speed of projection and $\\theta$ is the angle with the horizontal.<br>Gravity acts only downward, so the horizontal part never changes.<br>At the highest point the ball stops rising, so the vertical part is zero. Only the horizontal part is left.<br>$v = u\\cos\\theta = 20\\times\\cos60^\\circ = 20\\times0.5 = 10$ m s$^{-1}$.<br>The option 0 is tempting, but only the vertical part is zero at the top.",
       "trick": "At the top, only horizontal component survives: $v=u\\cos\\theta$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$t = \\dfrac{u\\sin\\theta}{g} = \\dfrac{30\\times0.5}{10} = 1.5$ s.",
+      "explanation": "Use $v = u_y - gt$ for the vertical motion, where $u_y = u\\sin\\theta$ is the upward part of the velocity and $g = 10$ m s$^{-2}$.<br>At the maximum height the vertical velocity is zero: $0 = u\\sin\\theta - gt$<br>So the time to reach the top is $t = \\dfrac{u\\sin\\theta}{g}$<br>$t = \\dfrac{30\\times\\sin30^\\circ}{10} = \\dfrac{30\\times0.5}{10} = \\dfrac{15}{10} = 1.5$ s.<br>The option 3 s is the full time of flight, which is twice this.",
       "trick": "Time to max height: $t=u\\sin\\theta/g$ (half the flight time)."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\vec A+\\vec B = 6\\hat i + 0\\hat j$, whose magnitude is $\\sqrt{6^2+0^2} = 6$.",
+      "explanation": "To add vectors in component form, add the $\\hat i$ parts together and the $\\hat j$ parts together.<br>$\\hat i$ part: $4+2 = 6$<br>$\\hat j$ part: $3+(-3) = 0$<br>So $\\vec A+\\vec B = 6\\hat i + 0\\hat j$.<br>The magnitude of a vector $x\\hat i + y\\hat j$ is $\\sqrt{x^2+y^2}$.<br>$|\\vec A+\\vec B| = \\sqrt{6^2+0^2} = \\sqrt{36} = 6$.",
       "trick": "Add components separately, then take magnitude of the resultant vector."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A zero resultant only requires that the vectors, drawn head to tail in sequence, close up into a polygon; individual vectors need not be zero, equal, or parallel.",
+      "explanation": "To add many vectors by drawing, place the tail of each vector at the head of the one before it (polygon law).<br>The resultant is the line from the first tail to the last head.<br>If the resultant is zero, the last head falls exactly on the first tail. The figure closes, so the vectors form a closed polygon.<br>The vectors need not be equal, parallel or zero. Example: forces of 3 N, 4 N and 5 N can form a closed triangle and add up to zero.",
       "trick": "Zero resultant of several vectors = they form a closed polygon head-to-tail."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$F = \\dfrac{mv^2}{r} = \\dfrac{1000\\times10^2}{50} = 2000$ N.",
+      "explanation": "Centripetal force is the force towards the centre that keeps a body moving in a circle: $F = \\dfrac{mv^2}{r}$.<br>Here $m$ is the mass, $v$ is the speed and $r$ is the radius of the circle.<br>Put in $m = 1000$ kg, $v = 10$ m s$^{-1}$, $r = 50$ m:<br>$F = \\dfrac{1000\\times10^2}{50} = \\dfrac{1000\\times100}{50} = \\dfrac{100000}{50} = 2000$ N.",
       "trick": "Centripetal force: $F=mv^2/r$, direct plug-in."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$n = 1/T = 1/0.5 = 2$ Hz.",
+      "explanation": "Frequency is the number of revolutions made in one second. The period $T$ is the time for one revolution.<br>They are related by $n = \\dfrac{1}{T}$, where $n$ is the frequency.<br>Put in $T = 0.5$ s: $n = \\dfrac{1}{0.5} = 2$ Hz.<br>Check: one revolution takes half a second, so two revolutions fit in one second.",
       "trick": "Frequency $n=1/T$. Invert the period."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$180^\\circ = \\pi$ rad $\\approx 3.14$ rad.",
+      "explanation": "One full circle is $360^\\circ$, and it equals $2\\pi$ radians.<br>Half of this gives $180^\\circ = \\pi$ rad.<br>Since $\\pi \\approx 3.14$, $180^\\circ \\approx 3.14$ rad.<br>The option 6.28 rad is a full circle ($360^\\circ$), and 1.57 rad is a quarter circle ($90^\\circ$).",
       "trick": "$180^\\circ=\\pi$ rad $\\approx3.14$ rad, a fixed conversion to memorise."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$300$ rpm $= 5$ rev/s; $\\omega = 2\\pi n = 2\\pi\\times5 \\approx 31.4$ rad/s.",
+      "explanation": "Angular velocity formula: $\\omega = 2\\pi n$, where $n$ is the number of revolutions per second. Each revolution is an angle of $2\\pi$ radians.<br>First change minutes to seconds: $n = \\dfrac{300}{60} = 5$ revolutions per second.<br>$\\omega = 2\\pi\\times5 = 10\\pi$<br>$\\omega = 10\\times3.14 = 31.4$ rad/s.<br>The option 5 is the number of revolutions per second, not the angle in radians.",
       "trick": "Convert rpm to rev/s, then $\\omega=2\\pi n$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$y = x\\tan\\theta - \\dfrac{gx^2}{2u^2\\cos^2\\theta} = 10(1) - \\dfrac{10\\times100}{2\\times400\\times0.5} = 10 - 2.5 = 7.5$ m.",
+      "explanation": "Equation of the path: $y = x\\tan\\theta - \\dfrac{gx^2}{2u^2\\cos^2\\theta}$.<br>Here $y$ is the height at horizontal distance $x$, $u$ is the speed of projection, $\\theta$ is the angle and $g = 10$ m s$^{-2}$.<br>For $45^\\circ$: $\\tan45^\\circ = 1$ and $\\cos^2 45^\\circ = \\left(\\dfrac{1}{\\sqrt2}\\right)^2 = 0.5$<br>First term: $x\\tan\\theta = 10\\times1 = 10$ m<br>Second term: $\\dfrac{10\\times10^2}{2\\times20^2\\times0.5} = \\dfrac{1000}{400} = 2.5$ m<br>$y = 10 - 2.5 = 7.5$ m.",
       "trick": "Use the trajectory equation $y=x\\tan\\theta-\\dfrac{gx^2}{2u^2\\cos^2\\theta}$ directly."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\vec A\\cdot\\vec B = AB\\cos\\theta = 0$ with $A,B\\neq0$ requires $\\cos\\theta = 0$, i.e. $\\theta = 90^\\circ$.",
+      "explanation": "Dot product formula: $\\vec A\\cdot\\vec B = AB\\cos\\theta$, where $A$ and $B$ are the magnitudes and $\\theta$ is the angle between the vectors.<br>The dot product is zero, so $AB\\cos\\theta = 0$.<br>Neither vector is a null vector, so $A$ and $B$ are not zero. That means $\\cos\\theta$ must be zero.<br>$\\cos\\theta = 0$ at $\\theta = 90^\\circ$, so the vectors are perpendicular.<br>At $0^\\circ$ the dot product is $AB$ and at $180^\\circ$ it is $-AB$, so these are not zero.",
       "trick": "Zero dot product with nonzero vectors → they're perpendicular ($90^\\circ$)."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$|\\vec A\\times\\vec B| = AB\\sin\\theta = 0$ with $A,B\\neq0$ requires $\\sin\\theta=0$, i.e. $\\theta = 0^\\circ$ or $180^\\circ$.",
+      "explanation": "Magnitude of the cross product: $|\\vec A\\times\\vec B| = AB\\sin\\theta$, where $A$ and $B$ are the magnitudes and $\\theta$ is the angle between the vectors.<br>The cross product is zero, so $AB\\sin\\theta = 0$.<br>$A$ and $B$ are not zero, so $\\sin\\theta$ must be zero.<br>$\\sin\\theta = 0$ at $\\theta = 0^\\circ$ (parallel, same direction) or $\\theta = 180^\\circ$ (antiparallel, opposite directions).<br>Perpendicular is tempting, but that makes the dot product zero. At $90^\\circ$ the cross product has its largest value, $AB$.",
       "trick": "Zero cross product with nonzero vectors → they're parallel/antiparallel ($0^\\circ$/$180^\\circ$)."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The two velocities are perpendicular, so $v_{resultant}=\\sqrt{4^2+3^2}=\\sqrt{25}=5$ m s$^{-1}$.",
+      "explanation": "The velocity of the boat relative to the ground is the vector sum of its velocity in still water and the velocity of the river.<br>The boat moves at 4 m s$^{-1}$ across the river, and the water carries it at 3 m s$^{-1}$ along the river.<br>These two velocities are at $90^\\circ$, so use Pythagoras' theorem: $v = \\sqrt{v_{boat}^2+v_{river}^2}$<br>$v = \\sqrt{4^2+3^2} = \\sqrt{16+9} = \\sqrt{25} = 5$ m/s.<br>Adding $4+3 = 7$ would be right only if the boat moved along the flow.",
       "trick": "Perpendicular velocities combine via Pythagoras: $\\sqrt{v_{boat}^2+v_{river}^2}$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Time to cross $= 100/4 = 25$ s (only the perpendicular component matters). Drift $=$ flow speed $\\times$ time $= 3\\times25 = 75$ m.",
+      "explanation": "Drift is the distance the river carries the boat downstream while it is crossing.<br>Use time $=$ distance $\\div$ speed for each direction separately.<br>Across the river: only the boat's own speed of 4 m s$^{-1}$ takes it across, so $t = \\dfrac{100}{4} = 25$ s.<br>Along the river: the water carries the boat at 3 m s$^{-1}$ for these 25 s.<br>Drift $=$ river speed $\\times$ time $= 3\\times25 = 75$ m.",
       "trick": "Crossing time uses only the boat's own speed; drift = river speed $\\times$ that time."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "At the highest point the vertical velocity component is zero, so the velocity is purely horizontal, i.e. at $0^\\circ$ to the horizontal.",
+      "explanation": "The velocity of a projectile has two parts: horizontal $v_x$ and vertical $v_y$. Its angle $\\alpha$ with the horizontal is given by $\\tan\\alpha = \\dfrac{v_y}{v_x}$.<br>At the highest point the projectile has stopped rising and has not started to fall, so $v_y = 0$.<br>The horizontal part $v_x = u\\cos\\theta$ stays the same throughout, because gravity acts only downward.<br>$\\tan\\alpha = \\dfrac{0}{v_x} = 0$, so $\\alpha = 0^\\circ$. The velocity is horizontal.<br>The angle equals the angle of projection only at the start, not at the top.",
       "trick": "At the highest point, velocity is purely horizontal → angle is $0^\\circ$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For antiparallel equal vectors, $R=\\sqrt{A^2+A^2+2A^2\\cos180^\\circ}=\\sqrt{2A^2-2A^2}=0$, the null vector.",
+      "explanation": "Law of vector addition: $R = \\sqrt{A^2+B^2+2AB\\cos\\theta}$, where $\\theta$ is the angle between the vectors.<br>The magnitudes are equal, so $B = A$. Opposite directions mean $\\theta = 180^\\circ$, and $\\cos180^\\circ = -1$.<br>$R = \\sqrt{A^2+A^2-2A^2} = \\sqrt0 = 0$.<br>A vector of zero magnitude is called the zero (null) vector.<br>Example: two equal and opposite pulls on a ring cancel each other. Twice the magnitude comes only when both act in the same direction.",
       "trick": "Equal, opposite vectors always cancel to the null vector."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\omega = \\dfrac{2\\pi}{T} = \\dfrac{2\\pi}{24\\times3600} \\approx 7.27\\times10^{-5}$ rad/s.",
+      "explanation": "Angular velocity formula: $\\omega = \\dfrac{2\\pi}{T}$, where $T$ is the time for one full rotation and $2\\pi$ is the angle of one full rotation in radians.<br>Change 24 hours to seconds: $T = 24\\times60\\times60 = 86400$ s.<br>$\\omega = \\dfrac{2\\times3.14}{86400} = \\dfrac{6.28}{86400}$<br>$\\omega \\approx 7.27\\times10^{-5}$ rad/s.<br>The option $1.16\\times10^{-5}$ is $\\dfrac{1}{86400}$, which leaves out the $2\\pi$.",
       "trick": "$\\omega=2\\pi/T$ with $T=24\\times3600$ s gives Earth's spin rate."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Setting $\\dfrac{u^2\\sin^2\\theta}{2g} = \\dfrac{u^2\\sin2\\theta}{g}$ gives $\\dfrac{\\sin\\theta}{2} = 2\\cos\\theta$, so $\\tan\\theta = 4$.",
+      "explanation": "Maximum height: $H = \\dfrac{u^2\\sin^2\\theta}{2g}$. Range: $R = \\dfrac{u^2\\sin2\\theta}{g}$. Here $u$ is the speed and $\\theta$ is the angle of projection.<br>Set $H = R$: $\\dfrac{u^2\\sin^2\\theta}{2g} = \\dfrac{u^2\\sin2\\theta}{g}$<br>Cancel $u^2$ and $g$ on both sides: $\\dfrac{\\sin^2\\theta}{2} = \\sin2\\theta$<br>Use $\\sin2\\theta = 2\\sin\\theta\\cos\\theta$: $\\dfrac{\\sin^2\\theta}{2} = 2\\sin\\theta\\cos\\theta$<br>Divide both sides by $\\sin\\theta$ and multiply by 2: $\\sin\\theta = 4\\cos\\theta$<br>Divide by $\\cos\\theta$: $\\tan\\theta = 4$.",
       "trick": "Set $H=R$ using the formulas, solve. Gives $\\tan\\theta=4$."
     }
   ]

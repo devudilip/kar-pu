@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$A=\\int_0^2 x^2\\,dx=\\left[\\dfrac{x^3}{3}\\right]_0^2=\\dfrac{8}{3}$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, where $y$ is the height of the curve and $x=a$, $x=b$ are the two boundary lines.<br>Here $y=x^2$, $a=0$, $b=2$, so $A=\\int_0^2 x^2\\,dx$.<br>Power rule: $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$, so $\\int x^2\\,dx=\\dfrac{x^3}{3}$.<br>Put in the limits (upper minus lower): $A=\\dfrac{2^3}{3}-\\dfrac{0^3}{3}=\\dfrac{8}{3}$ sq units.",
       "trick": "$\\int_a^b f(x)dx$ with $f=x^2$ gives the area directly."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$A=\\int_0^4 x\\,dx=\\left[\\dfrac{x^2}{2}\\right]_0^4=8$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, where $x=a$ and $x=b$ are the boundary lines.<br>Here $y=x$, $a=0$, $b=4$, so $A=\\int_0^4 x\\,dx$.<br>By the power rule, $\\int x\\,dx=\\dfrac{x^2}{2}$.<br>Put in the limits: $A=\\dfrac{4^2}{2}-\\dfrac{0^2}{2}=\\dfrac{16}{2}=8$ sq units.<br>Check: the region is a triangle with base 4 and height 4, so its area is $\\dfrac12\\times4\\times4=8$.",
       "trick": "$y=x$ is a line: check $\\frac12\\times\\text{base}\\times\\text{height}$ against the integral."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Full circle area $=\\pi r^2=16\\pi$; first quadrant is a quarter: $16\\pi/4=4\\pi$.",
+      "explanation": "A circle with centre at the origin is $x^2+y^2=r^2$, where $r$ is the radius. Its area is $\\pi r^2$.<br>Here $r^2=16$, so $r=4$.<br>Full circle area $=\\pi\\times16=16\\pi$.<br>The x-axis and y-axis cut the circle into 4 equal parts, one in each quadrant.<br>First quadrant area $=\\dfrac{16\\pi}{4}=4\\pi$ sq units.",
       "trick": "Quadrant of a circle is always $\\pi r^2/4$. No integration needed."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Area of ellipse $=\\pi ab=\\pi(3)(2)=6\\pi$.",
+      "explanation": "Area of the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ is $\\pi ab$, where $a$ and $b$ are the semi-axes (the distances from the centre to the curve along the x-axis and y-axis).<br>Here $a^2=9$, so $a=3$.<br>Also $b^2=4$, so $b=2$.<br>Area $=\\pi\\times3\\times2=6\\pi$ sq units.<br>Take the square roots first. Using $9\\times4$ gives the wrong option $36\\pi$.",
       "trick": "Full ellipse area $=\\pi ab$; memorise it, skip integration."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$A=2\\int_0^4\\sqrt{4x}\\,dx=4\\int_0^4\\sqrt x\\,dx=4\\left[\\dfrac{2}{3}x^{3/2}\\right]_0^4=4\\times\\dfrac{2}{3}\\times8=\\dfrac{64}{3}$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$.<br>From $y^2=4x$, the upper half of the parabola is $y=\\sqrt{4x}=2\\sqrt x$. The lower half is its mirror image in the x-axis, so we find the upper area and double it.<br>The curve starts at $x=0$ and the line is $x=4$, so $A=2\\int_0^4 2\\sqrt x\\,dx=4\\int_0^4 x^{1/2}\\,dx$.<br>Power rule: $\\int x^{1/2}\\,dx=\\dfrac{x^{3/2}}{3/2}=\\dfrac23x^{3/2}$.<br>At $x=4$: $4^{3/2}=(\\sqrt4)^3=8$. At $x=0$ the value is 0.<br>$A=4\\times\\dfrac23\\times8=\\dfrac{64}{3}$ sq units.",
       "trick": "$y^2=4ax$ area: double the one-sided integral by symmetry about the x-axis."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$A=\\int_0^\\pi\\sin x\\,dx=[-\\cos x]_0^\\pi=(-(-1))-(-1)=1+1=2$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$. From $0$ to $\\pi$, $\\sin x$ is never negative, so the integral gives the area directly.<br>$A=\\int_0^\\pi\\sin x\\,dx$.<br>Standard integral: $\\int\\sin x\\,dx=-\\cos x$.<br>Put in the limits: $A=(-\\cos\\pi)-(-\\cos0)$.<br>Use $\\cos\\pi=-1$ and $\\cos0=1$: $A=1-(-1)=2$ sq units.",
       "trick": "$\\sin x$ stays positive on $[0,\\pi]$, so integrate directly. No splitting needed."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Intersections at $x=0,1$. $A=\\int_0^1(x-x^2)\\,dx=\\left[\\dfrac{x^2}{2}-\\dfrac{x^3}{3}\\right]_0^1=\\dfrac12-\\dfrac13=\\dfrac16$.",
+      "explanation": "Area between two curves: $A=\\int_a^b(\\text{upper curve}-\\text{lower curve})\\,dx$, where $a$ and $b$ are the x-values at which they meet.<br>Meeting points: $x^2=x$ gives $x(x-1)=0$, so $x=0$ and $x=1$.<br>Which is upper? At $x=\\dfrac12$, the line gives $\\dfrac12$ and the parabola gives $\\dfrac14$, so the line is on top.<br>$A=\\int_0^1(x-x^2)\\,dx=\\left[\\dfrac{x^2}{2}-\\dfrac{x^3}{3}\\right]_0^1$.<br>$A=\\left(\\dfrac12-\\dfrac13\\right)-0=\\dfrac{3-2}{6}=\\dfrac16$ sq units.",
       "trick": "Between two curves: find intersections first, then $\\int(\\text{top}-\\text{bottom})$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Quarter circle area $=\\pi r^2/4=\\pi(4)/4=\\pi$.",
+      "explanation": "Squaring $y=\\sqrt{4-x^2}$ gives $x^2+y^2=4$. This is a circle $x^2+y^2=r^2$ with radius $r=2$.<br>The square root makes $y$ positive or zero, and $x$ goes from 0 to 2, so the region is the first-quadrant quarter of the circle.<br>Area of a full circle $=\\pi r^2=\\pi\\times2^2=4\\pi$.<br>Quarter circle area $=\\dfrac{4\\pi}{4}=\\pi$ sq units.",
       "trick": "Quarter-circle shortcut: $\\pi r^2/4$, here with $r=2$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A=\\int_0^1 e^x\\,dx=[e^x]_0^1=e-1$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, where $x=a$ and $x=b$ are the boundary lines.<br>Here $y=e^x$, $a=0$, $b=1$, so $A=\\int_0^1 e^x\\,dx$.<br>Standard integral: $\\int e^x\\,dx=e^x$.<br>Put in the limits: $A=e^1-e^0$.<br>Any non-zero number to the power 0 is 1, so $e^0=1$ and $A=e-1$ sq units.",
       "trick": "$\\int e^x=e^x$: just plug in the limits and subtract."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Integrating w.r.t. $y$: $A=\\int_0^3 y^2\\,dy=\\left[\\dfrac{y^3}{3}\\right]_0^3=9$.",
+      "explanation": "When the region is between a curve and the y-axis, use $A=\\int_c^d x\\,dy$, where $x$ is the distance of the curve from the y-axis and $y=c$, $y=d$ are the boundary lines.<br>Here $x=y^2$, $c=0$, $d=3$, so $A=\\int_0^3 y^2\\,dy$.<br>By the power rule, $\\int y^2\\,dy=\\dfrac{y^3}{3}$.<br>Put in the limits: $A=\\dfrac{3^3}{3}-0=\\dfrac{27}{3}=9$ sq units.",
       "trick": "Bounded by the y-axis? Integrate w.r.t. $y$ instead of $x$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The line crosses the x-axis at $x=-2/3$. For $x\\in[-1,-2/3]$, $y<0$, giving $\\left|\\int_{-1}^{-2/3}(3x+2)dx\\right|=\\dfrac16$; for $x\\in[-2/3,1]$, $y>0$, giving $\\int_{-2/3}^{1}(3x+2)dx=\\dfrac{25}{6}$. Total area $=\\dfrac16+\\dfrac{25}{6}=\\dfrac{26}{6}=\\dfrac{13}{3}$.",
+      "explanation": "Area is always positive, so where the graph is below the x-axis we take the absolute value of the integral. First find where the line crosses the axis.<br>$3x+2=0$ gives $x=-\\dfrac23$. The line is below the axis from $-1$ to $-\\dfrac23$ and above it from $-\\dfrac23$ to $1$.<br>Let $F(x)=\\int(3x+2)\\,dx=\\dfrac{3x^2}{2}+2x$. Then $F(-1)=-\\dfrac12$, $F\\left(-\\dfrac23\\right)=-\\dfrac23$ and $F(1)=\\dfrac72$.<br>Part below: $\\left|-\\dfrac23-\\left(-\\dfrac12\\right)\\right|=\\dfrac16$.<br>Part above: $\\dfrac72-\\left(-\\dfrac23\\right)=\\dfrac{25}{6}$.<br>Total area $=\\dfrac16+\\dfrac{25}{6}=\\dfrac{26}{6}=\\dfrac{13}{3}$ sq units.<br>Integrating from $-1$ to $1$ without splitting gives 4, which is a wrong option.",
       "trick": "Line crosses the axis: split at the root, take $|{\\cdot}|$ of each piece, add."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$A=\\int_1^4\\sqrt{4x}\\,dx=2\\int_1^4\\sqrt x\\,dx=2\\left[\\dfrac23x^{3/2}\\right]_1^4=\\dfrac43(8-1)=\\dfrac{28}{3}$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$.<br>In the first quadrant $y$ is positive, so $y^2=4x$ gives $y=2\\sqrt x$.<br>With $a=1$ and $b=4$: $A=2\\int_1^4 x^{1/2}\\,dx$.<br>Power rule: $\\int x^{1/2}\\,dx=\\dfrac23x^{3/2}$, so $A=2\\times\\dfrac23\\left[x^{3/2}\\right]_1^4=\\dfrac43\\left(4^{3/2}-1^{3/2}\\right)$.<br>Here $4^{3/2}=(\\sqrt4)^3=8$ and $1^{3/2}=1$.<br>$A=\\dfrac43(8-1)=\\dfrac{28}{3}$ sq units.",
       "trick": "$\\sqrt{4x}$ integral: pull out the constant, use the $x^{3/2}$ power rule."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Area $=2\\int_1^2\\sqrt{4-x^2}\\,dx=2\\left[\\dfrac{x}{2}\\sqrt{4-x^2}+2\\sin^{-1}\\dfrac{x}{2}\\right]_1^2=2\\left[\\pi-\\left(\\dfrac{\\sqrt3}{2}+\\dfrac{\\pi}{3}\\right)\\right]=\\dfrac{4\\pi}{3}-\\sqrt3$.",
+      "explanation": "The circle has radius 2, so the region runs from the line $x=1$ to the edge $x=2$. The upper half is $y=\\sqrt{4-x^2}$ and the lower half is equal, so $A=2\\int_1^2\\sqrt{4-x^2}\\,dx$.<br>Standard integral: $\\int\\sqrt{a^2-x^2}\\,dx=\\dfrac x2\\sqrt{a^2-x^2}+\\dfrac{a^2}{2}\\sin^{-1}\\dfrac xa$. Here $a=2$, so $\\dfrac{a^2}{2}=2$.<br>At $x=2$: $0+2\\sin^{-1}1=2\\times\\dfrac\\pi2=\\pi$.<br>At $x=1$: $\\dfrac12\\sqrt3+2\\sin^{-1}\\dfrac12=\\dfrac{\\sqrt3}{2}+2\\times\\dfrac\\pi6=\\dfrac{\\sqrt3}{2}+\\dfrac\\pi3$.<br>$A=2\\left[\\pi-\\dfrac{\\sqrt3}{2}-\\dfrac\\pi3\\right]=2\\left[\\dfrac{2\\pi}{3}-\\dfrac{\\sqrt3}{2}\\right]$.<br>$A=\\dfrac{4\\pi}{3}-\\sqrt3$ sq units.",
       "trick": "Circular segment $=2\\int\\sqrt{a^2-x^2}dx$ using the standard antiderivative formula."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Since $f(x)<0$ there, the plain integral is negative; taking its absolute value gives the (positive) area.",
+      "explanation": "The integral $\\int_a^b f(x)\\,dx$ adds up strips of height $f(x)$ and width $dx$.<br>Below the x-axis, $f(x)$ is negative, so every strip counts as negative and the integral is negative.<br>Area must be positive, so we take the absolute value: $A=\\left|\\int_a^b f(x)\\,dx\\right|$.<br>The option $-\\int_b^a f(x)\\,dx$ is tempting because of its minus sign. But swapping the limits also changes the sign, so it equals $\\int_a^b f(x)\\,dx$, which is still negative.<br>Squaring $f(x)$ changes the heights of the strips, so it does not give the area.",
       "trick": "Absolute value converts a negative below-axis integral into true positive area."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$A=\\int_0^{\\pi/2}\\cos x\\,dx=[\\sin x]_0^{\\pi/2}=1-0=1$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$. From $0$ to $\\dfrac\\pi2$, $\\cos x$ is never negative, so the integral gives the area directly.<br>$A=\\int_0^{\\pi/2}\\cos x\\,dx$.<br>Standard integral: $\\int\\cos x\\,dx=\\sin x$.<br>Put in the limits: $A=\\sin\\dfrac\\pi2-\\sin0$.<br>Use $\\sin\\dfrac\\pi2=1$ and $\\sin0=0$: $A=1-0=1$ sq unit.",
       "trick": "$\\int\\cos x=\\sin x$: plug in limits directly."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "By symmetry the areas on either side are equal in magnitude but opposite in sign; total area (using absolute values) $=2\\int_0^1x^3dx=2\\times\\dfrac14=\\dfrac12$ (the plain integral over $[-1,1]$ would wrongly give 0).",
+      "explanation": "Area is always positive, so a part below the x-axis must be counted as positive.<br>For $y=x^3$, the curve is below the axis from $x=-1$ to $0$ and above it from $0$ to $1$.<br>Since $(-x)^3=-x^3$, the two parts have the same size. So find the right part and double it.<br>Right part: $\\int_0^1x^3\\,dx=\\left[\\dfrac{x^4}{4}\\right]_0^1=\\dfrac14$.<br>Total area $=2\\times\\dfrac14=\\dfrac12$ sq unit.<br>The integral from $-1$ to $1$ gives 0 because the negative and positive parts cancel. That is not the area.",
       "trick": "Odd function about the x-axis flips sign. Double one side, never subtract across it."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Intersections at $x=\\pm2$. $A=\\int_{-2}^2(4-x^2)\\,dx=2\\int_0^2(4-x^2)\\,dx=2\\left[4x-\\dfrac{x^3}{3}\\right]_0^2=2\\left(8-\\dfrac83\\right)=2\\times\\dfrac{16}{3}=\\dfrac{32}{3}$.",
+      "explanation": "Area between two curves: $A=\\int_a^b(\\text{upper}-\\text{lower})\\,dx$, where $a$ and $b$ are the x-values at which they meet.<br>Meeting points: $x^2=4$ gives $x=-2$ and $x=2$. Between them the line $y=4$ is above the parabola.<br>$A=\\int_{-2}^2(4-x^2)\\,dx$. The region is the same on both sides of the y-axis, so $A=2\\int_0^2(4-x^2)\\,dx$.<br>Integrate: $A=2\\left[4x-\\dfrac{x^3}{3}\\right]_0^2$.<br>Put in the limits: $A=2\\left(8-\\dfrac83\\right)=2\\times\\dfrac{16}{3}=\\dfrac{32}{3}$ sq units.",
       "trick": "Curve vs. horizontal line: integrate (line$-$curve) between the two intersection x-values."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Since which function is on top switches at the crossing point, the interval must be split there and the areas added, each taken as a positive quantity.",
+      "explanation": "Area between two curves $=\\int(\\text{upper}-\\text{lower})\\,dx$. The difference must be positive.<br>When the curves cross at a point $c$ inside $[a,b]$, the upper curve becomes the lower one. So $f-g$ is positive on one side of $c$ and negative on the other.<br>Split at $c$ and make each part positive: $A=\\int_a^c|f-g|\\,dx+\\int_c^b|f-g|\\,dx$.<br>Integrating $(f-g)$ over $[a,b]$ without splitting is wrong, because the negative part cancels some of the positive part and the answer is too small.<br>$(f+g)$ is wrong because the gap between two curves is a difference, not a sum.",
       "trick": "Curves crossing mid-interval: split there, or the areas wrongly cancel."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A=\\int_0^9\\sqrt x\\,dx=\\left[\\dfrac23x^{3/2}\\right]_0^9=\\dfrac23(27)=18$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$. (Ordinates here means the vertical lines $x=0$ and $x=9$.)<br>$A=\\int_0^9\\sqrt x\\,dx=\\int_0^9x^{1/2}\\,dx$.<br>Power rule: $\\int x^{1/2}\\,dx=\\dfrac{x^{3/2}}{3/2}=\\dfrac23x^{3/2}$.<br>At $x=9$: $9^{3/2}=(\\sqrt9)^3=3^3=27$. At $x=0$ the value is 0.<br>$A=\\dfrac23\\times27=18$ sq units.",
       "trick": "$\\int\\sqrt x\\,dx=\\tfrac23x^{3/2}$. Apply the power rule to the fractional exponent."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Curve meets x-axis at $x=\\pm2$. $A=\\int_{-2}^2(4-x^2)\\,dx=2\\left[4x-\\dfrac{x^3}{3}\\right]_0^2=2\\left(8-\\dfrac83\\right)=\\dfrac{32}{3}$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$. Here $a$ and $b$ are the points where the curve meets the x-axis.<br>Put $y=0$: $4-x^2=0$ gives $x=-2$ and $x=2$. Between them $y$ is positive.<br>$A=\\int_{-2}^2(4-x^2)\\,dx$. The curve is the same on both sides of the y-axis, so $A=2\\int_0^2(4-x^2)\\,dx$.<br>Integrate: $A=2\\left[4x-\\dfrac{x^3}{3}\\right]_0^2$.<br>Put in the limits: $A=2\\left(8-\\dfrac83\\right)=2\\times\\dfrac{16}{3}=\\dfrac{32}{3}$ sq units.",
       "trick": "Symmetric parabola: double the integral from $0$ to the root instead of the full range."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$A=\\int_1^2 3x^2\\,dx=[x^3]_1^2=8-1=7$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, where $x=a$ and $x=b$ are the boundary lines.<br>Here $y=3x^2$, $a=1$, $b=2$, so $A=\\int_1^2 3x^2\\,dx$.<br>By the power rule, $\\int3x^2\\,dx=3\\times\\dfrac{x^3}{3}=x^3$.<br>Put in the limits: $A=2^3-1^3=8-1=7$ sq units.",
       "trick": "$\\int 3x^2=x^3$: plug in limits, subtract the cubes."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Since $y=x+2>0$ throughout $[-1,1]$, $A=\\int_{-1}^1(x+2)\\,dx=\\left[\\dfrac{x^2}{2}+2x\\right]_{-1}^1=2.5-(-1.5)=4$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, when $y$ is not negative between $a$ and $b$.<br>At $x=-1$, $y=1$, and at $x=1$, $y=3$. The line stays above the x-axis, so there is no need to split.<br>$A=\\int_{-1}^1(x+2)\\,dx=\\left[\\dfrac{x^2}{2}+2x\\right]_{-1}^1$.<br>At $x=1$: $\\dfrac12+2=\\dfrac52$.<br>At $x=-1$: $\\dfrac12-2=-\\dfrac32$.<br>$A=\\dfrac52-\\left(-\\dfrac32\\right)=4$ sq units.",
       "trick": "Check the sign first: if $f(x)>0$ throughout, integrate directly, no splitting."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Full circle area $=\\pi(3)^2=9\\pi$; a quadrant is one-fourth of this, $\\dfrac{9\\pi}{4}$.",
+      "explanation": "A circle with centre at the origin is $x^2+y^2=r^2$, where $r$ is the radius. Its area is $\\pi r^2$.<br>Here $r^2=9$, so $r=3$ and the full area is $9\\pi$.<br>The x-axis and y-axis cut the circle into 4 equal parts, so every quadrant has the same area.<br>Second quadrant area $=\\dfrac{9\\pi}{4}$ sq units. It is positive even though $x$ is negative there, because area is never negative.",
       "trick": "Any quadrant of a circle is exactly $\\tfrac14$ of $\\pi r^2$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Full ellipse area $=\\pi ab=\\pi(4)(3)=12\\pi$; the first-quadrant quarter is $3\\pi$.",
+      "explanation": "Area of the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ is $\\pi ab$, where $a$ and $b$ are the semi-axes.<br>Here $a^2=16$, so $a=4$. Also $b^2=9$, so $b=3$.<br>Full area $=\\pi\\times4\\times3=12\\pi$.<br>The x-axis and y-axis cut the ellipse into 4 equal parts.<br>First quadrant area $=\\dfrac{12\\pi}{4}=3\\pi$ sq units.",
       "trick": "Quarter-ellipse $=\\tfrac14\\pi ab$, the same shortcut as for a circle."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The region is two right triangles each of area $\\dfrac12(2)(2)=2$, giving a total of $4$.",
+      "explanation": "$|x|$ means the positive size of $x$: it equals $x$ when $x$ is positive and $-x$ when $x$ is negative. So the graph is a V with its tip at the origin.<br>The x-axis and the lines $x=-2$, $x=2$ then make two right triangles, one on each side of the y-axis.<br>Each has base 2. The height is $|2|=|-2|=2$.<br>Area of one triangle $=\\dfrac12\\times\\text{base}\\times\\text{height}=\\dfrac12\\times2\\times2=2$.<br>Total area $=2+2=4$ sq units.",
       "trick": "$|x|$ bounded region = two identical right triangles; skip integration."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$A=\\int_2^5 x\\,dx=\\left[\\dfrac{x^2}{2}\\right]_2^5=\\dfrac{25-4}{2}=\\dfrac{21}{2}$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, where $x=a$ and $x=b$ are the boundary lines.<br>Here $y=x$, $a=2$, $b=5$, so $A=\\int_2^5x\\,dx$.<br>By the power rule, $\\int x\\,dx=\\dfrac{x^2}{2}$.<br>Put in the limits: $A=\\dfrac{5^2}{2}-\\dfrac{2^2}{2}=\\dfrac{25-4}{2}=\\dfrac{21}{2}$ sq units.",
       "trick": "$\\int x\\,dx=x^2/2$: plug in limits and subtract."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "They meet where $x^2=4x-x^2\\Rightarrow x=0,2$. $A=\\int_0^2[(4x-x^2)-x^2]dx=\\int_0^2(4x-2x^2)dx=\\left[2x^2-\\dfrac{2x^3}{3}\\right]_0^2=8-\\dfrac{16}{3}=\\dfrac{8}{3}$.",
+      "explanation": "Area between two curves: $A=\\int_a^b(\\text{upper}-\\text{lower})\\,dx$, where $a$ and $b$ are the x-values at which they meet.<br>Meeting points: $x^2=4x-x^2$ gives $2x^2-4x=0$, so $2x(x-2)=0$ and $x=0$ or $x=2$.<br>Which is upper? At $x=1$, $4x-x^2=3$ and $x^2=1$, so $y=4x-x^2$ is on top.<br>$A=\\int_0^2[(4x-x^2)-x^2]\\,dx=\\int_0^2(4x-2x^2)\\,dx$.<br>Integrate: $A=\\left[2x^2-\\dfrac{2x^3}{3}\\right]_0^2$.<br>Put in the limits: $A=8-\\dfrac{16}{3}=\\dfrac83$ sq units.",
       "trick": "Two parabolas: equate to find intersections, then $\\int(\\text{upper}-\\text{lower})$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "They intersect at $(0,0)$ and $(4,4)$. $A=\\int_0^4\\left(2\\sqrt x-\\dfrac{x^2}{4}\\right)dx=\\left[\\dfrac43x^{3/2}-\\dfrac{x^3}{12}\\right]_0^4=\\dfrac{32}{3}-\\dfrac{16}{3}=\\dfrac{16}{3}$.",
+      "explanation": "Area between two curves: $A=\\int_a^b(\\text{upper}-\\text{lower})\\,dx$, where $a$ and $b$ are the x-values at which they meet.<br>Meeting points: put $y=\\dfrac{x^2}{4}$ in $y^2=4x$. This gives $\\dfrac{x^4}{16}=4x$, so $x=0$ or $x^3=64$, that is $x=4$.<br>Which is upper? At $x=1$, $y^2=4x$ gives $y=2\\sqrt x=2$ and $x^2=4y$ gives $y=\\dfrac14$. So $2\\sqrt x$ is on top.<br>$A=\\int_0^4\\left(2\\sqrt x-\\dfrac{x^2}{4}\\right)dx=\\left[\\dfrac43x^{3/2}-\\dfrac{x^3}{12}\\right]_0^4$.<br>Use $4^{3/2}=8$ and $4^3=64$: $A=\\dfrac{32}{3}-\\dfrac{64}{12}=\\dfrac{32}{3}-\\dfrac{16}{3}$.<br>$A=\\dfrac{16}{3}$ sq units.",
       "trick": "Symmetric parabolas about $y=x$: find intersections, integrate $\\left(2\\sqrt x-\\tfrac{x^2}{4}\\right)$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$A=\\int_1^2x^3\\,dx=\\left[\\dfrac{x^4}{4}\\right]_1^2=\\dfrac{16-1}{4}=\\dfrac{15}{4}$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, where $x=a$ and $x=b$ are the boundary lines.<br>Here $y=x^3$, $a=1$, $b=2$, so $A=\\int_1^2x^3\\,dx$.<br>By the power rule, $\\int x^3\\,dx=\\dfrac{x^4}{4}$.<br>Put in the limits: $A=\\dfrac{2^4}{4}-\\dfrac{1^4}{4}=\\dfrac{16-1}{4}=\\dfrac{15}{4}$ sq units.",
       "trick": "$\\int x^3=x^4/4$: plug in limits, subtract."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A=\\int_1^e\\dfrac1x\\,dx=[\\ln x]_1^e=\\ln e-\\ln1=1$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$, where $x=a$ and $x=b$ are the boundary lines.<br>Here $y=\\dfrac1x$, $a=1$, $b=e$, so $A=\\int_1^e\\dfrac1x\\,dx$.<br>Standard integral: $\\int\\dfrac1x\\,dx=\\ln x$ for positive $x$, where $\\ln$ is the log to base $e$. The power rule does not work for $\\dfrac1x$.<br>Put in the limits: $A=\\ln e-\\ln1$.<br>Use $\\ln e=1$ and $\\ln1=0$: $A=1-0=1$ sq unit.",
       "trick": "$\\int(1/x)dx=\\ln x$: limits $1$ to $e$ always give exactly $1$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "They meet at $x=-2,1$. $A=\\int_{-2}^1[(4-x^2)-(x+2)]dx=\\int_{-2}^1(2-x-x^2)dx=\\dfrac{9}{2}$.",
+      "explanation": "Area between two curves: $A=\\int_a^b(\\text{upper}-\\text{lower})\\,dx$, where $a$ and $b$ are the x-values at which they meet.<br>Meeting points: $4-x^2=x+2$ gives $x^2+x-2=0$, so $(x+2)(x-1)=0$ and $x=-2$ or $x=1$.<br>Which is upper? At $x=0$, the curve gives 4 and the line gives 2, so the curve is on top.<br>$A=\\int_{-2}^1(2-x-x^2)\\,dx=\\left[2x-\\dfrac{x^2}{2}-\\dfrac{x^3}{3}\\right]_{-2}^1$.<br>At $x=1$: $2-\\dfrac12-\\dfrac13=\\dfrac76$.<br>At $x=-2$: $-4-2+\\dfrac83=-\\dfrac{10}{3}$.<br>$A=\\dfrac76+\\dfrac{10}{3}=\\dfrac{27}{6}=\\dfrac92$ sq units.",
       "trick": "Line vs. parabola: solve the intersection quadratic, integrate (parabola$-$line), since the parabola is on top here."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Since $\\sqrt x\\ge x$ on $[0,1]$, $A=\\int_0^1(\\sqrt x-x)dx=\\left[\\dfrac23x^{3/2}-\\dfrac{x^2}{2}\\right]_0^1=\\dfrac23-\\dfrac12=\\dfrac16$.",
+      "explanation": "Area between two curves: $A=\\int_a^b(\\text{upper}-\\text{lower})\\,dx$.<br>Which is upper? At $x=\\dfrac14$, $\\sqrt x=\\dfrac12$, which is more than $\\dfrac14$. So $y=\\sqrt x$ is above $y=x$ between 0 and 1.<br>$A=\\int_0^1(\\sqrt x-x)\\,dx$.<br>By the power rule, $\\int x^{1/2}\\,dx=\\dfrac23x^{3/2}$ and $\\int x\\,dx=\\dfrac{x^2}{2}$.<br>$A=\\left[\\dfrac23x^{3/2}-\\dfrac{x^2}{2}\\right]_0^1=\\dfrac23-\\dfrac12=\\dfrac{4-3}{6}=\\dfrac16$ sq units.",
       "trick": "Compare $\\sqrt x$ and $x$ on $[0,1]$: $\\sqrt x$ is always on top."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$A=\\int_0^4(4-x)\\,dx=\\left[4x-\\dfrac{x^2}{2}\\right]_0^4=16-8=8$, matching $\\dfrac12(4)(4)=8$.",
+      "explanation": "Area under a curve: $A=\\int_a^b y\\,dx$. First find where the line meets the axes.<br>Put $y=0$: $4-x=0$ gives $x=4$. Put $x=0$: $y=4$. So $x$ runs from 0 to 4.<br>$A=\\int_0^4(4-x)\\,dx=\\left[4x-\\dfrac{x^2}{2}\\right]_0^4$.<br>Put in the limits: $A=16-\\dfrac{16}{2}=8$ sq units.<br>Quick way: it is a right triangle with base 4 and height 4, so the area is $\\dfrac12\\times4\\times4=8$.",
       "trick": "Line $+$ axes forms a right triangle. Check $\\tfrac12\\text{base}\\times\\text{height}$ before integrating."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since $y\\le0$ on $[-2,2]$, area $=\\left|\\int_{-2}^2(x^2-4)dx\\right|=\\left|\\left[\\dfrac{x^3}{3}-4x\\right]_{-2}^2\\right|=\\left|-\\dfrac{32}{3}\\right|=\\dfrac{32}{3}$.",
+      "explanation": "When a curve is below the x-axis, the integral is negative, so area $=\\left|\\int_a^b y\\,dx\\right|$.<br>At $x=0$, $y=-4$, and $y=0$ only at $x=-2$ and $x=2$. So the curve is below the axis between them.<br>$\\int_{-2}^2(x^2-4)\\,dx=\\left[\\dfrac{x^3}{3}-4x\\right]_{-2}^2$.<br>At $x=2$: $\\dfrac83-8=-\\dfrac{16}{3}$.<br>At $x=-2$: $-\\dfrac83+8=\\dfrac{16}{3}$.<br>Integral $=-\\dfrac{16}{3}-\\dfrac{16}{3}=-\\dfrac{32}{3}$, so the area is $\\dfrac{32}{3}$ sq units.",
       "trick": "Curve dips below the axis: take $|\\int|$, don't report the negative raw value."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Quarter-ellipse area $=\\dfrac{\\pi(2)(1)}{4}=\\dfrac{\\pi}{2}$; the triangle formed by the chord and axes has area $\\dfrac12(2)(1)=1$. The region between the arc and the chord is $\\dfrac{\\pi}{2}-1$.",
+      "explanation": "Area of the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ is $\\pi ab$, where $a$ and $b$ are the semi-axes. Here $a=2$ and $b=1$.<br>The line $\\dfrac x2+y=1$ meets the axes at $(2,0)$ and $(0,1)$. The ellipse passes through the same two points, so the region lies between the curved arc and this line.<br>Quarter of the ellipse in the first quadrant $=\\dfrac{\\pi\\times2\\times1}{4}=\\dfrac\\pi2$.<br>Triangle between the line and the axes $=\\dfrac12\\times2\\times1=1$.<br>Required area $=$ quarter ellipse $-$ triangle $=\\left(\\dfrac\\pi2-1\\right)$ sq units.",
       "trick": "Segment between an ellipse arc and its chord $=$ quarter ellipse $-$ triangle."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$A=2\\int_0^a\\sqrt{4ax}\\,dx=4\\sqrt a\\left[\\dfrac23x^{3/2}\\right]_0^a=\\dfrac{8}{3}a\\sqrt a\\cdot\\sqrt a=\\dfrac{8a^2}{3}$.",
+      "explanation": "The latus rectum is the chord through the focus $(a,0)$ at right angles to the axis of the parabola. It is the line $x=a$, so $x$ runs from 0 to $a$.<br>The upper half of $y^2=4ax$ is $y=2\\sqrt a\\,\\sqrt x$. The lower half is its mirror image, so we double the upper area.<br>$A=2\\int_0^a2\\sqrt a\\,\\sqrt x\\,dx=4\\sqrt a\\int_0^ax^{1/2}\\,dx$.<br>By the power rule, $\\int x^{1/2}\\,dx=\\dfrac23x^{3/2}$, so $A=4\\sqrt a\\times\\dfrac23a^{3/2}$.<br>Add the powers of $a$: $a^{1/2}\\times a^{3/2}=a^2$.<br>$A=\\dfrac{8a^2}{3}$ sq units.",
       "trick": "Latus-rectum area for $y^2=4ax$ is the standard $\\tfrac{8a^2}{3}$. Memorise it."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Summing the integrals of the three side-lines (or using $\\tfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$) gives $\\tfrac12|2(2)+4(3)+6(-5)|=\\tfrac12(14)=7$.",
+      "explanation": "Line through two points: $y-y_1=\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$. Call the vertices $A(2,0)$, $B(4,5)$, $C(6,3)$.<br>$AB$: $y=\\dfrac52(x-2)$. $BC$: $y=9-x$. $AC$: $y=\\dfrac34(x-2)$.<br>$AB$ and $BC$ are the top sides and $AC$ is the bottom side. So area $=$ (area under $AB$) $+$ (area under $BC$) $-$ (area under $AC$).<br>Under $AB$: $\\int_2^4\\dfrac52(x-2)\\,dx=\\dfrac54\\left[(x-2)^2\\right]_2^4=5$.<br>Under $BC$: $\\int_4^6(9-x)\\,dx=\\left[9x-\\dfrac{x^2}{2}\\right]_4^6=36-28=8$.<br>Under $AC$: $\\int_2^6\\dfrac34(x-2)\\,dx=\\dfrac38\\left[(x-2)^2\\right]_2^6=6$.<br>Area $=5+8-6=7$ sq units.<br>Quick check: $\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\\dfrac12|4+12-30|=7$.",
       "trick": "Triangle area via vertices: $\\tfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$ beats 3 integrals."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "This is the minor segment cut off by the chord $x+y=2$: quarter-circle area $\\pi$ minus the right triangle of area $2$ (vertices $(0,0),(2,0),(0,2)$), giving $\\pi-2$.",
+      "explanation": "$x^2+y^2\\le4$ means the inside of a circle with centre at the origin and radius $r=2$.<br>$x+y\\ge2$ means the side of the line $x+y=2$ away from the origin. The line cuts the circle at $(2,0)$ and $(0,2)$.<br>So the region lies in the first quadrant, between the arc and the line.<br>Quarter circle area $=\\dfrac{\\pi r^2}{4}=\\dfrac{4\\pi}{4}=\\pi$.<br>Triangle with vertices $(0,0)$, $(2,0)$, $(0,2)$: area $=\\dfrac12\\times2\\times2=2$.<br>Required area $=$ quarter circle $-$ triangle $=(\\pi-2)$ sq units.",
       "trick": "Region above a chord inside a circle $=$ quarter circle $-$ chord's triangle."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Since $|x|\\ge x^2$ on $[-1,1]$, $A=2\\int_0^1(x-x^2)dx=2\\left(\\dfrac12-\\dfrac13\\right)=2\\times\\dfrac16=\\dfrac13$.",
+      "explanation": "Area between two curves: $A=\\int_a^b(\\text{upper}-\\text{lower})\\,dx$.<br>Both graphs are the same on the two sides of the y-axis. So find the area from $x=0$ to $x=1$ and double it.<br>For positive $x$, $|x|=x$. At $x=\\dfrac12$, $|x|=\\dfrac12$ and $x^2=\\dfrac14$, so $y=|x|$ is on top.<br>$A=2\\int_0^1(x-x^2)\\,dx=2\\left[\\dfrac{x^2}{2}-\\dfrac{x^3}{3}\\right]_0^1$.<br>Put in the limits: $A=2\\left(\\dfrac12-\\dfrac13\\right)=2\\times\\dfrac16=\\dfrac13$ sq units.",
       "trick": "By symmetry compute for $x\\ge0$ and double: check which curve sits on top."
     }
   ]

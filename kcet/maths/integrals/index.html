@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$(x + 1)e^x + C$</li><li>$\dfrac{x^2}{2}e^x + C$</li><li>$xe^x + C$</li><li>$(x - 1)e^x + C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $(x - 1)e^x + C$</p>
-<p class="trick"><b>Trick:</b> By-parts shortcut: $\int xe^x dx=(x-1)e^x$. Memorize directly.</p><div>By parts with $u = x$, $dv = e^x dx$: $xe^x - \int e^x dx = (x-1)e^x$.</div>
+<p class="trick"><b>Trick:</b> By-parts shortcut: $\int xe^x dx=(x-1)e^x$. Memorize directly.</p><div>Integration by parts: $\displaystyle\int u\,dv=uv-\int v\,du$. It is used for a product of two functions.<br>Take $u=x$, so $du=dx$. Take $dv=e^x\,dx$, so $v=e^x$.<br>$\displaystyle\int xe^x\,dx=xe^x-\int e^x\,dx$<br>$=xe^x-e^x+C$<br>$=(x-1)e^x+C$</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{2}$</li><li>$0$</li><li>$\dfrac{\pi}{4}$</li><li>$1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{\pi}{4}$</p>
-<p class="trick"><b>Trick:</b> $\cos^2$ and $\sin^2$ integrals over $[0,\pi/2]$ both equal $\pi/4$ by symmetry.</p><div>$\int_0^{\pi/2}\cos^2x\,dx=\int_0^{\pi/2}\dfrac{1+\cos2x}{2}dx=\left[\dfrac x2+\dfrac{\sin2x}{4}\right]_0^{\pi/2}=\dfrac{\pi}{4}$.</div>
+<p class="trick"><b>Trick:</b> $\cos^2$ and $\sin^2$ integrals over $[0,\pi/2]$ both equal $\pi/4$ by symmetry.</p><div>Identity: $\cos2x=2\cos^2x-1$, so $\cos^2x=\dfrac{1+\cos2x}{2}$.<br>$\displaystyle\int_0^{\pi/2}\cos^2x\,dx=\int_0^{\pi/2}\dfrac{1+\cos2x}{2}\,dx=\left[\dfrac x2+\dfrac{\sin2x}{4}\right]_0^{\pi/2}$<br>At $x=\dfrac\pi2$: $\dfrac\pi4+\dfrac{\sin\pi}{4}=\dfrac\pi4+0$.<br>At $x=0$: $0+0=0$.<br>The integral is $\dfrac\pi4$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$\sec^{-1}x+C$</li><li>$\tan^{-1}x+C$</li><li>$\csc^{-1}x+C$</li><li>$\sin^{-1}x+C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\sec^{-1}x+C$</p>
-<p class="trick"><b>Trick:</b> Memorize the standard form: $\int dx/(x\sqrt{x^2-1})=\sec^{-1}x$.</p><div>This is a standard integral: $\int\dfrac{dx}{x\sqrt{x^2-1}}=\sec^{-1}x+C$.</div>
+<p class="trick"><b>Trick:</b> Memorize the standard form: $\int dx/(x\sqrt{x^2-1})=\sec^{-1}x$.</p><div>Integration is the reverse of differentiation, so look for the function with this derivative.<br>Standard derivative, for $x>1$: $\dfrac{d}{dx}\sec^{-1}x=\dfrac{1}{x\sqrt{x^2-1}}$.<br>So $\displaystyle\int\dfrac{dx}{x\sqrt{x^2-1}}=\sec^{-1}x+C$.<br>$\csc^{-1}x$ is tempting, but its derivative is $-\dfrac{1}{x\sqrt{x^2-1}}$, with a minus sign.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>0</li><li>2</li><li>8</li><li>4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 4</p>
-<p class="trick"><b>Trick:</b> Strip out odd terms first. Only the constant survives symmetric-limit integration.</p><div>$x^5$, $4x^3$ and $x\cos x$ (odd × even) are all odd functions and vanish over $[-1,1]$; only the constant $2$ contributes: $\int_{-1}^1 2\,dx=4$.</div>
+<p class="trick"><b>Trick:</b> Strip out odd terms first. Only the constant survives symmetric-limit integration.</p><div>A function is odd if $f(-x)=-f(x)$. For an odd function, $\displaystyle\int_{-a}^{a}f(x)\,dx=0$, because the areas on the two sides of $0$ cancel.<br>$x^5$ and $4x^3$ are odd, since odd powers keep the minus sign.<br>$x\cos x$ is odd, since $(-x)\cos(-x)=-x\cos x$.<br>So these three terms give $0$. Only the constant $2$ is left:<br>$\displaystyle\int_{-1}^{1}2\,dx=\left[2x\right]_{-1}^{1}=2-(-2)=4$</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$30$</li><li>$6$</li><li>$15$</li><li>$\dfrac52$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $15$</p>
-<p class="trick"><b>Trick:</b> If $f(a+b-x)=f(x)$, then $\displaystyle\int_a^b x f(x)\,dx=\dfrac{a+b}{2}\displaystyle\int_a^b f(x)\,dx$.</p><div>Let $I$ be the integral. Replace $x$ by $1+4-x=5-x$: $I=\displaystyle\int_1^4(5-x)f(x)\,dx$. Adding, $2I=5\times6=30$. So $I=15$.</div>
+<p class="trick"><b>Trick:</b> If $f(a+b-x)=f(x)$, then $\displaystyle\int_a^b x f(x)\,dx=\dfrac{a+b}{2}\displaystyle\int_a^b f(x)\,dx$.</p><div>Property: $\displaystyle\int_a^b g(x)\,dx=\int_a^b g(a+b-x)\,dx$. Here $a+b=1+4=5$, so replace $x$ by $5-x$.<br>Let $I=\displaystyle\int_1^4x\,f(x)\,dx$. Then $I=\displaystyle\int_1^4(5-x)f(5-x)\,dx$.<br>It is given that $f(5-x)=f(x)$, so $I=\displaystyle\int_1^4(5-x)f(x)\,dx$.<br>Add the two forms. Since $x+(5-x)=5$:<br>$2I=5\displaystyle\int_1^4f(x)\,dx=5\times6=30$<br>So $I=15$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$e^x\left(\dfrac{x-1}{x+1}\right)+C$</li><li>$e^x\left(\dfrac{x+1}{x-1}\right)+C$</li><li>$\dfrac{e^x}{x+1}+C$</li><li>$\dfrac{2e^x}{(x+1)^2}+C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $e^x\left(\dfrac{x-1}{x+1}\right)+C$</p>
-<p class="trick"><b>Trick:</b> $\displaystyle\int e^x[f(x)+f'(x)]\,dx=e^xf(x)+C$. Split the fraction to find $f$ and $f'$.</p><div>Write $x^2+1=(x^2-1)+2$. The integrand is $e^x\left[\dfrac{x-1}{x+1}+\dfrac{2}{(x+1)^2}\right]$. Here $f(x)=\dfrac{x-1}{x+1}$ and $f'(x)=\dfrac{2}{(x+1)^2}$. So the answer is $e^xf(x)+C$.</div>
+<p class="trick"><b>Trick:</b> $\displaystyle\int e^x[f(x)+f'(x)]\,dx=e^xf(x)+C$. Split the fraction to find $f$ and $f'$.</p><div>Rule: $\displaystyle\int e^x[f(x)+f'(x)]\,dx=e^xf(x)+C$, where $f'(x)$ is the derivative of $f(x)$.<br>Write the top as $x^2+1=(x^2-1)+2$, and use $x^2-1=(x-1)(x+1)$:<br>$\dfrac{x^2+1}{(x+1)^2}=\dfrac{(x-1)(x+1)}{(x+1)^2}+\dfrac{2}{(x+1)^2}=\dfrac{x-1}{x+1}+\dfrac{2}{(x+1)^2}$<br>Take $f(x)=\dfrac{x-1}{x+1}$. By the quotient rule, $f'(x)=\dfrac{(x+1)-(x-1)}{(x+1)^2}=\dfrac{2}{(x+1)^2}$.<br>So the integrand is $e^x[f(x)+f'(x)]$.<br>The integral is $e^x\left(\dfrac{x-1}{x+1}\right)+C$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/integrals?tab=practice">Practise all 80 questions free →</a></p>

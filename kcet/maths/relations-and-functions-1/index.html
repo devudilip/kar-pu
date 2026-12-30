@@ -48,7 +48,7 @@
 <ol class="opts" type="A"><li>$\{(1,2),(3,4)\}$</li><li>$\{(1,1),(2,2),(3,3),(4,4)\}$</li><li>$\{(1,3),(1,4),(2,3),(2,4)\}$</li><li>$\{(3,1),(4,1),(3,2),(4,2)\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\{(1,3),(1,4),(2,3),(2,4)\}$</p>
-<p class="trick"><b>Trick:</b> $A\times B$: pair every element of $A$ (first) with every $B$ (second).</p><div>$A\times B$ pairs every element of $A$ (first) with every element of $B$ (second).</div>
+<p class="trick"><b>Trick:</b> $A\times B$: pair every element of $A$ (first) with every $B$ (second).</p><div>$A\times B$ is the set of all ordered pairs $(a,b)$ where $a$ is from $A$ and $b$ is from $B$.<br>Take $1$ from $A$: the pairs are $(1,3)$ and $(1,4)$.<br>Take $2$ from $A$: the pairs are $(2,3)$ and $(2,4)$.<br>So $A\times B = \{(1,3),(1,4),(2,3),(2,4)\}$.<br>The option with $(3,1),(4,1),(3,2),(4,2)$ is wrong because there the element of $B$ comes first. That set is $B\times A$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -57,7 +57,7 @@
 <ol class="opts" type="A"><li>$A=\{3,4\}, B=\{1,2\}$</li><li>$A=\{1,3\}, B=\{2,4\}$</li><li>$A=\{1,2,3,4\}, B=\{1,2,3,4\}$</li><li>$A=\{1,2\}, B=\{3,4\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $A=\{1,2\}, B=\{3,4\}$</p>
-<p class="trick"><b>Trick:</b> $A =$ set of first coordinates, $B =$ set of second coordinates.</p><div>The set of first components gives $A=\{1,2\}$ and the set of second components gives $B=\{3,4\}$.</div>
+<p class="trick"><b>Trick:</b> $A =$ set of first coordinates, $B =$ set of second coordinates.</p><div>In $A\times B$, every pair is $(a,b)$: the first entry is from $A$ and the second entry is from $B$.<br>First entries of the pairs: $1,1,2,2$. So $A = \{1,2\}$ (write each element once).<br>Second entries of the pairs: $3,4,3,4$. So $B = \{3,4\}$.<br>$A=\{3,4\}, B=\{1,2\}$ is wrong because it reverses the order. It would give $(3,1)$, not $(1,3)$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -66,7 +66,7 @@
 <ol class="opts" type="A"><li>each element of $A$ with at least one element of $B$</li><li>each element of $B$ with exactly one element of $A$</li><li>some elements of $A$ with elements of $B$</li><li>each element of $A$ with exactly one element of $B$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> each element of $A$ with exactly one element of $B$</p>
-<p class="trick"><b>Trick:</b> Function = exactly one image per domain element, no more, no less.</p><div>By definition, a function assigns to every element of the domain $A$ a unique (exactly one) element of $B$.</div>
+<p class="trick"><b>Trick:</b> Function = exactly one image per domain element, no more, no less.</p><div>Definition: a function $f : A \to B$ gives every element of $A$ exactly one image in $B$.<br>So two things must hold: no element of $A$ is left out, and no element of $A$ has two images.<br>"At least one" is wrong because it would allow two or more images.<br>"Some elements of $A$" is wrong because every element of $A$ must be used.<br>"Each element of $B$ with exactly one element of $A$" is wrong because an element of $B$ may be the image of many elements of $A$, or of none.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -75,7 +75,7 @@
 <ol class="opts" type="A"><li>$\{(1,4),(2,5),(3,4)\}$</li><li>$\{(1,4),(2,4),(3,5)\}$</li><li>$\{(1,4),(1,5),(2,4),(3,5)\}$</li><li>$\{(1,5),(2,5),(3,5)\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\{(1,4),(1,5),(2,4),(3,5)\}$</p>
-<p class="trick"><b>Trick:</b> Function fails if one input maps to two outputs. Scan for a repeated first entry.</p><div>In option C, $\{(1,4),(1,5),(2,4),(3,5)\}$, the element $1 \in A$ has two images ($4$ and $5$), violating the function definition (unique image for each input).</div>
+<p class="trick"><b>Trick:</b> Function fails if one input maps to two outputs. Scan for a repeated first entry.</p><div>A relation from $A$ to $B$ is a function when every element of $A$ has exactly one image in $B$. In a pair $(a,b)$, $b$ is the image of $a$.<br>In $\{(1,4),(1,5),(2,4),(3,5)\}$, the element $1$ has two images, $4$ and $5$. So it is not a function.<br>In each of the other options, $1$, $2$ and $3$ appear exactly once as the first entry, so they are functions.<br>Two different elements may share the same image. For example, $(1,4)$ and $(3,4)$ together are allowed.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -84,7 +84,7 @@
 <ol class="opts" type="A"><li>$\mathbb R$</li><li>$(-2,2)$</li><li>$[-2,2]$</li><li>$(-\infty,-2]\cup[2,\infty)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $(-\infty,-2]\cup[2,\infty)$</p>
-<p class="trick"><b>Trick:</b> Even root: need inside $\ge 0$, giving $|x|\ge$ something.</p><div>We need $x^2 \ge 4$, which holds for $x \le -2$ or $x \ge 2$.</div>
+<p class="trick"><b>Trick:</b> Even root: need inside $\ge 0$, giving $|x|\ge$ something.</p><div>Rule: the number inside a square root must be zero or positive.<br>So $x^2-4 \ge 0$, which gives $x^2 \ge 4$.<br>If $x^2 \ge a^2$ (with $a$ positive), then $x \ge a$ or $x \le -a$. Here $a = 2$.<br>So $x \le -2$ or $x \ge 2$.<br>Check: $x = 3$ gives $9-4 = 5$ (allowed), and $x = 0$ gives $0-4 = -4$ (not allowed).<br>Domain $= (-\infty,-2]\cup[2,\infty)$. The square brackets show that $-2$ and $2$ are included.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -93,7 +93,7 @@
 <ol class="opts" type="A"><li>$\mathbb R - \{0\}$</li><li>$\mathbb R$</li><li>$(0,\infty)$</li><li>$\{1\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\mathbb R - \{0\}$</p>
-<p class="trick"><b>Trick:</b> $1/x$ hits every nonzero real as $x$ ranges over nonzero reals.</p><div>As $x$ ranges over all nonzero reals, $1/x$ takes every nonzero real value, so the range is $\mathbb R - \{0\}$.</div>
+<p class="trick"><b>Trick:</b> $1/x$ hits every nonzero real as $x$ ranges over nonzero reals.</p><div>The range is the set of all values that $f(x)$ can take.<br>Let $y = \dfrac{1}{x}$. Then $x = \dfrac{1}{y}$.<br>This $x$ exists for every real $y$ except $y = 0$. So every nonzero $y$ is a value of $f$.<br>$y = 0$ is not possible, because $\dfrac{1}{x} = 0$ would mean $1 = 0$.<br>So the range is $\mathbb R - \{0\}$.<br>$(0,\infty)$ is wrong because negative values also occur. For example, $f(-2) = -\dfrac{1}{2}$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -102,7 +102,7 @@
 <ol class="opts" type="A"><li>$\{-5,-4,-3,0,3,4,5\}$</li><li>$\{-5,0,5\}$</li><li>$\{-5,-4,0,3,4,5\}$</li><li>$\{0,3,4,5\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\{-5,-4,-3,0,3,4,5\}$</p>
-<p class="trick"><b>Trick:</b> List integer $(x,y)$ pairs on the circle, then collect the $x$-values.</p><div>Integer solutions of $x^2+y^2=25$: $(\pm5,0), (0,\pm5), (\pm3,\pm4), (\pm4,\pm3)$. So $x$ takes values $\{-5,-4,-3,0,3,4,5\}$.</div>
+<p class="trick"><b>Trick:</b> List integer $(x,y)$ pairs on the circle, then collect the $x$-values.</p><div>The domain of $R$ is the set of all first entries $x$ in the pairs $(x,y)$ of $R$.<br>$x$ and $y$ must be integers, and $y^2 = 25-x^2$. So $25-x^2$ must be a perfect square.<br>$x=0$: $y^2 = 25$, $y = \pm5$ (works).<br>$x=\pm1$: $y^2 = 24$, and $x=\pm2$: $y^2 = 21$ (not perfect squares, so no).<br>$x=\pm3$: $y^2 = 16$, $y = \pm4$ (works).<br>$x=\pm4$: $y^2 = 9$, $y = \pm3$ (works).<br>$x=\pm5$: $y^2 = 0$, $y = 0$ (works).<br>Domain $= \{-5,-4,-3,0,3,4,5\}$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -111,7 +111,7 @@
 <ol class="opts" type="A"><li>6</li><li>9</li><li>8</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 6</p>
-<p class="trick"><b>Trick:</b> One-one function from a set to itself = a permutation: $n!$.</p><div>A one-one function from a 3-element set to itself is a permutation of the 3 elements: $3! = 6$.</div>
+<p class="trick"><b>Trick:</b> One-one function from a set to itself = a permutation: $n!$.</p><div>A one-one (injective) function gives different elements different images. No image is used twice.<br>The first element can go to any of the 3 elements: 3 choices.<br>The second element cannot use that image again: 2 choices.<br>The third element gets the one that is left: 1 choice.<br>Total $= 3\times 2\times 1 = 6$.<br>In general, the number of one-one functions from a set with $n$ elements to itself is $n! = n(n-1)\cdots 1$. Here $3! = 6$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/relations-and-functions-1?tab=practice">Practise all 40 questions free →</a></p>

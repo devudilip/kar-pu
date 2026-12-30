@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$x_{cm} = \\dfrac{2\\times0 + 3\\times5}{2+3} = \\dfrac{15}{5} = 3$ m.",
+      "explanation": "Centre of mass formula: $x_{cm} = \\dfrac{m_1x_1 + m_2x_2}{m_1 + m_2}$, where $m_1, m_2$ are the masses and $x_1, x_2$ are their positions.<br>Here $m_1 = 2$ kg at $x_1 = 0$, and $m_2 = 3$ kg at $x_2 = 5$ m.<br>$x_{cm} = \\dfrac{2\\times0 + 3\\times5}{2+3}$<br>$x_{cm} = \\dfrac{15}{5} = 3$ m.<br>Check: the answer lies nearer to the heavier 3 kg mass, as it should. The midpoint 2.5 m would be right only for equal masses.",
       "trick": "$x_{cm}=\\sum m_ix_i/\\sum m_i$: weighted average of positions."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\tau = F\\times(\\text{perpendicular distance}) = 10\\times0.5 = 5$ N m.",
+      "explanation": "Torque is the turning effect of a force: $\\tau = F\\,r_\\perp$.<br>$F$ is the force and $r_\\perp$ is the perpendicular distance from the pivot to the line of the force.<br>Here $F = 10$ N and $r_\\perp = 0.5$ m.<br>$\\tau = 10\\times0.5 = 5$ N m.",
       "trick": "$\\tau=F\\times r_\\perp$: direct plug-in."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For a ring, $I = MR^2 = 2\\times(0.5)^2 = 0.5$ kg m$^2$.",
+      "explanation": "Moment of inertia of a ring about its central axis: $I = MR^2$, where $M$ is the mass and $R$ is the radius.<br>Reason: every part of the ring is at the same distance $R$ from the axis.<br>Here $M = 2$ kg and $R = 0.5$ m.<br>$R^2 = 0.5\\times0.5 = 0.25$ m$^2$<br>$I = 2\\times0.25 = 0.5$ kg m$^2$.",
       "trick": "Ring: $I=MR^2$. Memorise the I-table."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "For a disc, $I = \\frac12MR^2 = \\frac12\\times2\\times0.25 = 0.25$ kg m$^2$.",
+      "explanation": "Moment of inertia of a uniform disc about its central axis: $I = \\frac12MR^2$, where $M$ is the mass and $R$ is the radius.<br>Here $M = 2$ kg and $R = 0.5$ m.<br>$R^2 = 0.5\\times0.5 = 0.25$ m$^2$<br>$I = \\frac12\\times2\\times0.25 = 0.25$ kg m$^2$.<br>The option 0.5 kg m$^2$ comes from using the ring formula $MR^2$ by mistake.",
       "trick": "Disc: $I=\\frac12MR^2$. Memorise the I-table."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "This is a standard result for a uniform solid sphere about its diameter: $I = \\frac25MR^2$.",
+      "explanation": "Moment of inertia tells how far the mass is spread from the axis. For a uniform solid sphere about a diameter, the standard result is $I = \\frac25MR^2$.<br>The other options belong to other cases:<br>$\\frac23MR^2$ is for a hollow sphere (thin shell) about a diameter.<br>$MR^2$ is for a ring about its central axis.<br>$\\frac75MR^2$ is for a solid sphere about a tangent, because $\\frac25MR^2 + MR^2 = \\frac75MR^2$ (parallel axis theorem).",
       "trick": "Solid sphere about diameter: $I=\\frac25MR^2$. Memorise."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Standard result for a thin rod about its centre: $I = \\dfrac{ML^2}{12}$.",
+      "explanation": "For a uniform thin rod of mass $M$ and length $L$, about an axis through its centre and perpendicular to it, the standard result is $I = \\dfrac{ML^2}{12}$.<br>The tempting wrong option $\\dfrac{ML^2}{3}$ is for an axis through one end of the rod.<br>The two are linked by the parallel axis theorem $I = I_{cm} + Md^2$, where the end is at distance $d = \\dfrac L2$ from the centre:<br>$\\dfrac{ML^2}{12} + M\\left(\\dfrac L2\\right)^2 = \\dfrac{ML^2}{12} + \\dfrac{ML^2}{4} = \\dfrac{ML^2}{3}$.<br>The question asks for the centre, so the answer is $\\dfrac{ML^2}{12}$.",
       "trick": "Thin rod about centre: $I=\\dfrac{ML^2}{12}$. Memorise."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Parallel axis theorem: $I = I_{cm}+Md^2 = 0.2 + 2\\times(0.5)^2 = 0.2+0.5 = 0.7$ kg m$^2$.",
+      "explanation": "Parallel axis theorem: $I = I_{cm} + Md^2$.<br>$I_{cm}$ is the moment of inertia about the axis through the centre of mass, $M$ is the mass and $d$ is the distance between the two parallel axes.<br>Here $I_{cm} = 0.2$ kg m$^2$, $M = 2$ kg and $d = 0.5$ m.<br>$Md^2 = 2\\times(0.5)^2 = 2\\times0.25 = 0.5$ kg m$^2$<br>$I = 0.2 + 0.5 = 0.7$ kg m$^2$.",
       "trick": "Parallel axis theorem: $I=I_{cm}+Md^2$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The perpendicular axis theorem is valid only for flat, plane laminas, not for general 3-D bodies like spheres or cylinders.",
+      "explanation": "Perpendicular axis theorem: $I_z = I_x + I_y$. Here the $x$ and $y$ axes lie in the plane of the body, and the $z$ axis is perpendicular to the plane through the same point.<br>For a flat body in the $xy$ plane, a particle at $(x, y)$ is at distance $r$ from the $z$ axis, where $r^2 = x^2 + y^2$. This is why $I_x$ and $I_y$ add up to $I_z$.<br>In a sphere or a cylinder, particles also have a height $z$ above the plane. This adds extra terms to $I_x$ and $I_y$, so the sum is no longer $I_z$.<br>So the theorem works only for a planar (two-dimensional) lamina, which means a thin flat sheet.",
       "trick": "Perpendicular axis theorem applies only to flat (2-D) laminas."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$L = I\\omega = 2\\times5 = 10$ kg m$^2$ s$^{-1}$.",
+      "explanation": "Angular momentum of a rotating body: $L = I\\omega$, where $I$ is the moment of inertia and $\\omega$ is the angular velocity.<br>Here $I = 2$ kg m$^2$ and $\\omega = 5$ rad s$^{-1}$.<br>$L = 2\\times5 = 10$ kg m$^2$ s$^{-1}$.",
       "trick": "$L=I\\omega$: direct plug-in."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "No external torque acts, so angular momentum $L=I\\omega$ is conserved. Pulling arms in decreases $I$, so $\\omega$ must increase to keep $L$ constant.",
+      "explanation": "Law of conservation of angular momentum: if no external torque acts, $L = I\\omega$ stays constant. Here $I$ is the moment of inertia and $\\omega$ is the angular velocity.<br>The ice gives almost no torque on the skater, so her $L$ does not change.<br>When she pulls her arms in, her mass comes closer to the axis, so $I$ decreases.<br>Since $I\\omega$ must stay the same, $\\omega$ must increase.<br>So her angular velocity increases and she spins faster.",
       "trick": "No external torque → $L$ conserved: $I$ down means $\\omega$ up."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$KE_{rot} = \\frac12I\\omega^2 = \\frac12\\times4\\times9 = 18$ J.",
+      "explanation": "Rotational kinetic energy: $KE = \\frac12I\\omega^2$, where $I$ is the moment of inertia and $\\omega$ is the angular velocity.<br>Here $I = 4$ kg m$^2$ and $\\omega = 3$ rad s$^{-1}$.<br>$\\omega^2 = 3\\times3 = 9$<br>$KE = \\frac12\\times4\\times9 = 18$ J.<br>The option 36 J comes from forgetting the $\\frac12$.",
       "trick": "Rotational KE: $\\frac12I\\omega^2$, direct plug-in."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\tau = I\\alpha \\Rightarrow \\alpha = \\tau/I = 10/2 = 5$ rad s$^{-2}$.",
+      "explanation": "Newton's second law for rotation: $\\tau = I\\alpha$, where $\\tau$ is the torque, $I$ is the moment of inertia and $\\alpha$ is the angular acceleration. It is like $F = ma$.<br>Rearrange: $\\alpha = \\dfrac{\\tau}{I}$<br>Here $\\tau = 10$ N m and $I = 2$ kg m$^2$.<br>$\\alpha = \\dfrac{10}{2} = 5$ rad s$^{-2}$.",
       "trick": "$\\tau=I\\alpha\\Rightarrow\\alpha=\\tau/I$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Rolling without slipping requires the contact point's velocity to be zero, giving $v = R\\omega$.",
+      "explanation": "Rolling without slipping means the point of the wheel touching the ground is at rest for that instant.<br>That point has two velocities: $v$ forward, because the whole wheel moves forward, and $R\\omega$ backward, because the wheel spins.<br>For the point to be at rest, these must cancel: $v - R\\omega = 0$.<br>So $v = R\\omega$.<br>Check by units: $R\\omega$ is in m $\\times$ s$^{-1}$ = m s$^{-1}$, which is a speed. The other options do not give m s$^{-1}$.",
       "trick": "Rolling without slipping: $v=R\\omega$. Memorise this link."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$KE = \\frac12mv^2 + \\frac12I\\omega^2 = \\frac12mv^2\\left(1+\\dfrac{k^2}{R^2}\\right)$; for a solid sphere $k^2/R^2 = 2/5$, giving $KE = \\frac{7}{10}mv^2$.",
+      "explanation": "A rolling body has two kinetic energies: $KE = \\frac12mv^2 + \\frac12I\\omega^2$ (moving forward + spinning).<br>For a solid sphere, the moment of inertia is $I = \\frac25mR^2$.<br>For rolling without slipping, $v = R\\omega$, so $\\omega = \\dfrac vR$.<br>Spinning part: $\\frac12\\times\\frac25mR^2\\times\\dfrac{v^2}{R^2} = \\frac15mv^2$<br>Total: $KE = \\frac12mv^2 + \\frac15mv^2 = \\frac{5}{10}mv^2 + \\frac{2}{10}mv^2 = \\frac{7}{10}mv^2$.<br>The options $\\frac12mv^2$ and $\\frac15mv^2$ are only one part each, not the total.",
       "trick": "Solid sphere rolling KE $=\\frac{7}{10}mv^2$. Memorise the rolling-KE table."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$I = Mk^2 \\Rightarrow k = \\sqrt{I/M} = \\sqrt{8/2} = \\sqrt4 = 2$ m.",
+      "explanation": "The radius of gyration $k$ is the distance from the axis at which the whole mass could be placed to give the same moment of inertia.<br>Formula: $I = Mk^2$, where $I$ is the moment of inertia and $M$ is the mass.<br>Rearrange: $k = \\sqrt{\\dfrac IM}$<br>Here $I = 8$ kg m$^2$ and $M = 2$ kg.<br>$k = \\sqrt{\\dfrac82} = \\sqrt4 = 2$ m.<br>The option 4 m comes from forgetting the square root.",
       "trick": "Radius of gyration: $k=\\sqrt{I/M}$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The cross product of two vectors is always perpendicular to the plane containing them, direction given by the right-hand rule.",
+      "explanation": "Torque is a cross product: $\\vec\\tau = \\vec r\\times\\vec F$, where $\\vec r$ is the position vector from the reference point to the particle and $\\vec F$ is the force.<br>By definition, the cross product of two vectors is perpendicular to both of them. So it is perpendicular to the plane that contains them.<br>Right-hand rule: curl the fingers of your right hand from $\\vec r$ towards $\\vec F$. Your thumb points along $\\vec\\tau$.<br>Example: if $\\vec r$ and $\\vec F$ lie on this page, $\\vec\\tau$ points straight out of the page or into it.<br>The other three options all lie in the plane of $\\vec r$ and $\\vec F$, so they are wrong.",
       "trick": "Cross product $\\vec r\\times\\vec F$ is always perpendicular to both vectors' plane."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Angular momentum is conserved: $I_1\\omega_1 = I_2\\omega_2 \\Rightarrow 6\\times2 = 3\\times\\omega_2 \\Rightarrow \\omega_2 = 4$ rad s$^{-1}$.",
+      "explanation": "Law of conservation of angular momentum: with no external torque, $I\\omega$ stays constant, so $I_1\\omega_1 = I_2\\omega_2$.<br>$I$ is the moment of inertia and $\\omega$ is the angular velocity; 1 means before and 2 means after.<br>Here $I_1 = 6$ kg m$^2$, $\\omega_1 = 2$ rad s$^{-1}$ and $I_2 = 3$ kg m$^2$.<br>$6\\times2 = 3\\times\\omega_2$<br>$\\omega_2 = \\dfrac{12}{3} = 4$ rad s$^{-1}$.<br>Quick way: $I$ becomes half, so $\\omega$ becomes double.",
       "trick": "Angular momentum conserved: $I_1\\omega_1=I_2\\omega_2$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Internal forces cannot change the motion of the centre of mass; only gravity (an external force) continues to act, so the COM keeps falling exactly as before.",
+      "explanation": "Rule for the centre of mass (COM): $\\vec F_{ext} = M\\vec a_{cm}$. Only external forces $\\vec F_{ext}$ can change the motion of the COM. $M$ is the total mass and $\\vec a_{cm}$ is the acceleration of the COM.<br>The explosion forces are internal. They act between the fragments in equal and opposite pairs, so they add up to zero.<br>The only external force is gravity, and it is the same before and after the explosion.<br>So the fragments fly in different directions, but their COM continues to fall along the same path as if no explosion had occurred.<br>It does not stop at the point of explosion, because gravity still pulls it down.",
       "trick": "Internal explosion forces can't change COM motion: it keeps falling as before."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Translational equilibrium requires zero net force; rotational equilibrium requires zero net torque. Both are needed together; the body could still be moving with constant velocity.",
+      "explanation": "Mechanical equilibrium means the body has no linear acceleration and no angular acceleration. This needs two conditions:<br>1. Net external force is zero ($\\sum\\vec F = 0$), so its linear velocity does not change.<br>2. Net external torque is zero ($\\sum\\vec\\tau = 0$), so its rotation does not change.<br>One condition alone is not enough. Example: two equal and opposite forces at the two ends of a rod give zero net force, but they still make the rod turn.<br>The body need not be at rest. It can also move with constant velocity.<br>So both the net external force and the net external torque must be zero.",
       "trick": "Equilibrium needs BOTH net force = 0 AND net torque = 0."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$I_{ring} = MR^2$ while $I_{disc} = \\frac12MR^2$, so the ring's moment of inertia is exactly twice the disc's.",
+      "explanation": "About the central axis perpendicular to the plane, with mass $M$ and radius $R$:<br>Ring: $I_{ring} = MR^2$<br>Disc: $I_{disc} = \\frac12MR^2$<br>Divide: $\\dfrac{I_{ring}}{I_{disc}} = \\dfrac{MR^2}{\\frac12MR^2} = 2$<br>So the ring's moment of inertia is twice as large.<br>Reason: all the mass of the ring is at the rim, far from the axis. The mass of the disc is spread from the centre to the rim.",
       "trick": "Same mass & radius: $I_{ring}=2\\times I_{disc}$ (memorise the ratio)."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For a thin hollow spherical shell about a diameter, $I = \\frac23MR^2$ (larger than a solid sphere's $\\frac25MR^2$ since the mass lies farther from the axis).",
+      "explanation": "For a thin hollow sphere of mass $M$ and radius $R$ about a diameter, the standard result is $I = \\frac23MR^2$.<br>The tempting wrong option $\\frac25MR^2$ is for a solid sphere.<br>How to remember which is which: moment of inertia is larger when the mass is farther from the axis.<br>In a hollow sphere all the mass is on the outer surface, so its value must be larger than that of a solid sphere. $\\frac23 \\approx 0.67$ is larger than $\\frac25 = 0.4$.<br>The option $MR^2$ is for a ring and $\\frac12MR^2$ is for a disc, both about the central axis.",
       "trick": "Hollow sphere about diameter: $I=\\frac23MR^2$ (bigger than solid sphere's $\\frac25$)."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Each mass is 0.5 m from the axis: $I = 2\\times m(L/2)^2 = 2\\times2\\times(0.5)^2 = 1$ kg m².",
+      "explanation": "Moment of inertia of point masses: $I = \\sum mr^2$, where $m$ is each mass and $r$ is its distance from the axis. The rod is light, so its own mass is ignored.<br>The axis is at the centre of the 1 m rod, so each mass is at $r = \\dfrac12 = 0.5$ m.<br>One mass: $mr^2 = 2\\times(0.5)^2 = 2\\times0.25 = 0.5$ kg m²<br>Two masses: $I = 0.5 + 0.5 = 1$ kg m².<br>The option 0.5 kg m² counts only one mass. The option 2 kg m² uses $r = 1$ m for one mass, which is wrong here.",
       "trick": "Two point masses at rod ends: $I=2\\times m(L/2)^2$, not $mL^2$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "For a particle in straight-line motion, $L = mvr_\\perp = 2\\times3\\times4 = 24$ kg m² s$^{-1}$, and it stays constant since no torque acts about O.",
+      "explanation": "Angular momentum of a moving particle about a point O: $L = mv\\,r_\\perp$.<br>$m$ is the mass, $v$ is the speed and $r_\\perp$ is the perpendicular distance from O to the line of motion.<br>Here $m = 2$ kg, $v = 3$ m s$^{-1}$ and $r_\\perp = 4$ m.<br>$L = 2\\times3\\times4 = 24$ kg m²/s.<br>Note: a particle moving in a straight line also has angular momentum about any point that is not on its line.",
       "trick": "Straight-line motion: $L=mv r_\\perp$ (perpendicular distance to the line)."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "By symmetry $I_x=I_y$ for the two perpendicular diameters, and $I_x+I_y=I_z \\Rightarrow I_x = I_z/2 = 0.5/2 = 0.25$ kg m².",
+      "explanation": "Perpendicular axis theorem for a flat body: $I_z = I_x + I_y$. Here $I_z$ is about the axis perpendicular to the disc, and $I_x, I_y$ are about two perpendicular diameters.<br>A disc looks the same about every diameter, so $I_x = I_y$.<br>Then $I_z = 2I_x$, so $I_x = \\dfrac{I_z}{2}$.<br>Given $I_z = 0.5$ kg m²:<br>$I_x = \\dfrac{0.5}{2} = 0.25$ kg m².",
       "trick": "Perpendicular axis theorem: by symmetry $I_x=I_y=I_z/2$ for a disc's diameter."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\alpha = \\Delta\\omega/t = 10/5 = 2$ rad s$^{-2}$; $\\tau = I\\alpha = 5\\times2 = 10$ N m.",
+      "explanation": "Two formulas are needed.<br>Angular acceleration: $\\alpha = \\dfrac{\\omega_2 - \\omega_1}{t}$, the change in angular velocity divided by time.<br>Torque: $\\tau = I\\alpha$, where $I$ is the moment of inertia.<br>Step 1: $\\alpha = \\dfrac{0 - 10}{5} = -2$ rad s$^{-2}$. The minus sign means the wheel is slowing down.<br>Step 2: magnitude of torque $= 5\\times2 = 10$ N m.",
       "trick": "Find $\\alpha=\\Delta\\omega/t$ first, then $\\tau=I\\alpha$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$L = I\\omega$ has units kg m$^2$ $\\times$ s$^{-1}$ = kg m$^2$ s$^{-1}$.",
+      "explanation": "Use the formula $L = I\\omega$, where $I$ is the moment of inertia and $\\omega$ is the angular velocity.<br>Unit of $I$ (from $mr^2$) is kg m².<br>Unit of $\\omega$ is rad/s. Radian has no dimensions, so this counts as 1/s.<br>Unit of $L$ = kg m² $\\times$ 1/s = kg m²/s.<br>The other options are units of other quantities: kg m/s is linear momentum, N m is torque and W is power.",
       "trick": "Angular momentum unit: kg m²/s (mass$\\times$length²$\\times$time⁻¹)."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Balancing torques: $30\\times2 = 20\\times x \\Rightarrow x = 3$ m.",
+      "explanation": "Principle of moments: a see-saw balances when the torques on the two sides of the pivot are equal.<br>Torque = weight $\\times$ distance from the pivot, so $m_1g\\,r_1 = m_2g\\,r_2$.<br>$g$ is on both sides and cancels: $m_1r_1 = m_2r_2$<br>Here $m_1 = 30$ kg, $r_1 = 2$ m and $m_2 = 20$ kg.<br>$30\\times2 = 20\\times r_2$<br>$r_2 = \\dfrac{60}{20} = 3$ m.<br>Check: the lighter child must sit farther from the pivot, and 3 m is more than 2 m.",
       "trick": "Balance torques: $m_1r_1=m_2r_2$ about the pivot."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$a = \\dfrac{g\\sin\\theta}{1+k^2/R^2} = \\dfrac{10\\times0.5}{1+2/5} = \\dfrac{5}{1.4} \\approx 3.57$ m s$^{-2}$.",
+      "explanation": "Acceleration of a body rolling down an incline without slipping: $a = \\dfrac{g\\sin\\theta}{1 + k^2/R^2}$.<br>$\\theta$ is the angle of the incline, $k$ is the radius of gyration (from $I = Mk^2$) and $R$ is the radius.<br>For a solid sphere $I = \\frac25MR^2$, so $\\dfrac{k^2}{R^2} = \\dfrac25 = 0.4$.<br>$g\\sin30^\\circ = 10\\times0.5 = 5$ m/s²<br>$a = \\dfrac{5}{1 + 0.4} = \\dfrac{5}{1.4} \\approx 3.57$ m/s².<br>The option 5 m/s² is for sliding without friction. A rolling body is slower because part of the energy goes into spinning.",
       "trick": "Rolling acceleration down incline: $a=\\dfrac{g\\sin\\theta}{1+k^2/R^2}$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Acceleration $\\propto 1/(1+k^2/R^2)$, which is largest for the sphere ($k^2/R^2=2/5$), then the disc ($1/2$), then the ring ($1$, the slowest).",
+      "explanation": "Acceleration of a body rolling down an incline: $a = \\dfrac{g\\sin\\theta}{1 + k^2/R^2}$, where $k$ is the radius of gyration (from $I = Mk^2$) and $R$ is the radius.<br>$g\\sin\\theta$ is the same for all three, so the body with the smallest $\\dfrac{k^2}{R^2}$ has the largest acceleration.<br>Sphere: $I = \\frac25MR^2$, so $\\dfrac{k^2}{R^2} = 0.4$<br>Disc: $I = \\frac12MR^2$, so $\\dfrac{k^2}{R^2} = 0.5$<br>Ring: $I = MR^2$, so $\\dfrac{k^2}{R^2} = 1$<br>So the order from fastest to slowest is sphere, disc, ring.",
       "trick": "Smaller $k^2/R^2$ rolls faster: sphere $<$ disc $<$ ring."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$W = \\tau\\theta = 5\\times2\\pi \\approx 31.4$ J.",
+      "explanation": "Work done by a constant torque: $W = \\tau\\theta$, where $\\tau$ is the torque and $\\theta$ is the angle turned in radians. It is like $W = Fd$ in linear motion.<br>Here $\\tau = 5$ N m and $\\theta = 2\\pi$ rad for one revolution.<br>$W = 5\\times2\\pi = 10\\pi$ J<br>$W = 10\\times3.14 = 31.4$ J.",
       "trick": "Rotational work: $W=\\tau\\theta$ (analogous to $W=Fd$)."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A couple consists of two equal and opposite forces whose lines of action do not coincide; it produces a net torque but zero net force, so it rotates the body without translating it.",
+      "explanation": "A couple is a pair of forces that are equal in size, opposite in direction and parallel, but act along different lines (non-collinear).<br>Net force: $F - F = 0$, so the body does not move from its place (no translation).<br>Net torque: $\\tau = F\\times d$, where $d$ is the perpendicular distance between the two lines. This is not zero, so the body rotates.<br>Example: turning a tap or a steering wheel with two hands.<br>The tempting wrong option is two equal and opposite forces along the same line. There $d = 0$, so the torque is zero and nothing turns.",
       "trick": "A couple = equal, opposite, non-collinear forces → pure rotation, zero net force."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The contact point is instantaneously at rest relative to the ground during rolling without slipping, so the friction acting there is static friction (though it may still be non-zero, e.g. down an incline).",
+      "explanation": "Static friction acts when two surfaces in contact do not slide over each other. Kinetic friction acts only when they slide.<br>In rolling without slipping, the point touching the ground has forward velocity $v$ from the motion of the body and backward velocity $R\\omega$ from its spin.<br>Since $v = R\\omega$, these cancel, so the contact point is at rest for that instant.<br>There is no sliding at the contact, so the friction is static. This rules out both kinetic friction options.<br>\"No sliding\" does not mean friction must be zero. For example, on an incline, static friction is what makes a ball roll.",
       "trick": "Rolling without slipping → friction at contact is static, not kinetic."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Angular momentum is conserved: $I_1\\omega_1 = I_2\\omega_2 \\Rightarrow 2\\times4 = 4\\times\\omega_2 \\Rightarrow \\omega_2 = 2$ rad s$^{-1}$.",
+      "explanation": "Law of conservation of angular momentum: with no external torque, $I_1\\omega_1 = I_2\\omega_2$.<br>$I$ is the moment of inertia and $\\omega$ is the angular velocity; 1 means before and 2 means after the person steps on.<br>Here $I_1 = 2$ kg m², $\\omega_1 = 4$ rad/s and $I_2 = 4$ kg m².<br>$2\\times4 = 4\\times\\omega_2$<br>$\\omega_2 = \\dfrac84 = 2$ rad/s.<br>Quick way: $I$ becomes double, so $\\omega$ becomes half.",
       "trick": "No external torque → $L$ conserved: $I_1\\omega_1=I_2\\omega_2$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$v_{cm} = \\dfrac{m_1v_1+m_2v_2}{m_1+m_2} = \\dfrac{1\\times2+3\\times6}{4} = \\dfrac{20}{4} = 5$ m s$^{-1}$.",
+      "explanation": "Velocity of the centre of mass: $v_{cm} = \\dfrac{m_1v_1 + m_2v_2}{m_1 + m_2}$, which is total momentum divided by total mass.<br>Here $m_1 = 1$ kg, $v_1 = 2$ m/s, $m_2 = 3$ kg and $v_2 = 6$ m/s. Both move the same way, so both velocities are positive.<br>$v_{cm} = \\dfrac{1\\times2 + 3\\times6}{1 + 3}$<br>$v_{cm} = \\dfrac{2 + 18}{4} = \\dfrac{20}{4} = 5$ m/s.<br>The option 4 m/s is the plain average of 2 and 6. It is wrong because the masses are not equal.",
       "trick": "$v_{cm}=(m_1v_1+m_2v_2)/(m_1+m_2)$: weighted average of velocities."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$I=\\sum m_ir_i^2$ depends on both how much mass there is and how far each part lies from the chosen axis.",
+      "explanation": "Definition of moment of inertia: $I = \\sum m_ir_i^2$, where $m_i$ is the mass of each small part and $r_i$ is its distance from the axis.<br>The formula has both $m$ and $r$. So $I$ depends on how much mass there is and on how far that mass is from the axis.<br>Example: a ring and a disc of the same mass and radius have $I = MR^2$ and $I = \\frac12MR^2$. The mass is the same but it is spread differently, so $I$ is different.<br>The other options are wrong because each one says \"only\" and leaves out something that matters.",
       "trick": "Moment of inertia depends on both mass AND its distribution about the axis."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$I = \\frac12MR^2 = \\frac12\\times3\\times(0.2)^2 = 1.5\\times0.04 = 0.06$ kg m².",
+      "explanation": "Moment of inertia of a solid cylinder about its own axis: $I = \\frac12MR^2$, where $M$ is the mass and $R$ is the radius.<br>It is the same formula as a disc, because a cylinder is like many discs stacked on one axis.<br>Here $M = 3$ kg and $R = 0.2$ m.<br>$R^2 = 0.2\\times0.2 = 0.04$ m²<br>$I = \\frac12\\times3\\times0.04 = 1.5\\times0.04 = 0.06$ kg m².<br>The option 0.12 kg m² comes from forgetting the $\\frac12$.",
       "trick": "Solid cylinder: $I=\\frac12MR^2$, same formula as a disc."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\tau = I\\alpha = 0.5\\times4 = 2$ N m.",
+      "explanation": "Newton's second law for rotation: $\\tau = I\\alpha$, where $\\tau$ is the torque, $I$ is the total moment of inertia and $\\alpha$ is the angular acceleration.<br>The question already gives the total $I = 0.5$ kg m² for the disc and the point mass together, so the masses and radius are not needed again.<br>Check: disc $\\frac12\\times2\\times(0.5)^2 = 0.25$ and point mass $1\\times(0.5)^2 = 0.25$, total 0.5 kg m².<br>$\\tau = 0.5\\times4 = 2$ N m.",
       "trick": "Given combined $I$ already, just apply $\\tau=I\\alpha$ directly."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Since $I_{ring}=MR^2=Mk^2$, the radius of gyration $k=R$: all the mass effectively acts at the rim itself.",
+      "explanation": "The radius of gyration $k$ is the distance from the axis at which the whole mass could be placed to give the same moment of inertia: $I = Mk^2$.<br>For a ring of mass $M$ and radius $R$ about its central axis, $I = MR^2$.<br>Put the two equal: $Mk^2 = MR^2$<br>$k^2 = R^2$, so $k = R$.<br>This makes sense because all the mass of a ring is already at distance $R$ from the axis.",
       "trick": "Ring's radius of gyration equals its radius: $k=R$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Moment of inertia measures a body's reluctance to change its rotational state, just as mass measures reluctance to change linear motion; compare $\\tau=I\\alpha$ with $F=ma$.",
+      "explanation": "In linear motion, mass measures how hard it is to change a body's motion: $F = ma$.<br>In rotation, the matching law is $\\tau = I\\alpha$.<br>Compare them one by one: torque $\\tau$ matches force $F$, angular acceleration $\\alpha$ matches acceleration $a$, and moment of inertia $I$ matches mass $m$.<br>So moment of inertia plays the role of mass. A larger $I$ means it is harder to start or stop the rotation.<br>The other options match other quantities: angular momentum matches linear momentum, and angular velocity matches velocity.",
       "trick": "Moment of inertia is rotational analogue of mass. Compare $\\tau=I\\alpha$ to $F=ma$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "For a disc, $k^2/R^2=\\frac12$, so total $KE = KE_{trans}(1+k^2/R^2) = 40\\times1.5 = 60$ J.",
+      "explanation": "Total kinetic energy of a rolling body = translational + rotational = $\\frac12mv^2 + \\frac12I\\omega^2$.<br>For a disc $I = \\frac12mR^2$, and rolling without slipping gives $\\omega = \\dfrac vR$.<br>Rotational part: $\\frac12\\times\\frac12mR^2\\times\\dfrac{v^2}{R^2} = \\frac12\\times\\left(\\frac12mv^2\\right)$, which is half of the translational part.<br>Translational KE = 40 J, so rotational KE = $\\frac12\\times40 = 20$ J.<br>Total KE = $40 + 20 = 60$ J.<br>Quick way: total $= KE_{trans}\\left(1 + \\dfrac{k^2}{R^2}\\right) = 40\\times1.5 = 60$ J, where $k$ is the radius of gyration and $\\dfrac{k^2}{R^2} = \\dfrac12$ for a disc.",
       "trick": "Total rolling KE $=KE_{trans}(1+k^2/R^2)$; for disc, factor is 1.5."
     }
   ]

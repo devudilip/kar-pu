@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$i_{rms} = i_0/\\sqrt2 = 10/1.414 = 7.07$ A.",
+      "explanation": "For a sine-wave current, the rms (effective) value is $i_{rms}=\\dfrac{i_0}{\\sqrt2}$, where $i_0$ is the peak (highest) value.<br>Here $i_0=10$ A and $\\sqrt2=1.414$.<br>$i_{rms}=\\dfrac{10}{1.414}=7.07$ A.<br>Quick way: $\\dfrac{1}{\\sqrt2}=0.707$, so rms $=0.707\\times$ peak.",
       "trick": "$i_{rms}=i_0/\\sqrt2\\approx0.707\\,i_0$. Memorise the 0.707 factor directly."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$P = V_{rms}^2/R = 220^2/100 = 484$ W.",
+      "explanation": "In a pure resistor, voltage and current are in phase, so the average power is $P=\\dfrac{V_{rms}^2}{R}$.<br>Here $V_{rms}$ is the rms voltage and $R$ is the resistance.<br>$V_{rms}=220$ V and $R=100\\,\\Omega$.<br>$P=\\dfrac{220\\times220}{100}=\\dfrac{48400}{100}=484$ W.<br>The value 242 W comes from dividing by 2. That is done only when the peak voltage is used, not the rms voltage.",
       "trick": "Pure resistor: $P=V_{rms}^2/R$, use rms voltage directly, no $\\cos\\phi$ needed."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For an inductor, $V=L\\,di/dt$ makes the current lag the voltage by $90^\\circ$ ('ELI').",
+      "explanation": "The voltage across an inductor is $V=L\\dfrac{di}{dt}$, where $L$ is the inductance and $\\dfrac{di}{dt}$ is how fast the current changes.<br>Let the current be $i=i_0\\sin\\omega t$.<br>Then $V=\\omega Li_0\\cos\\omega t=\\omega Li_0\\sin(\\omega t+90^\\circ)$.<br>So the voltage is ahead of the current by $90^\\circ$. This means the current lags the voltage by $90^\\circ$.<br>Current leading by $90^\\circ$ is the case of a pure capacitor.<br>Memory aid: 'ELI' means that in an inductor (L), the emf (E) comes before the current (I).",
       "trick": "Remember 'ELI': in an inductor, EMF leads current. Current LAGS by 90°."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Power factor $\\cos\\phi = \\cos90^\\circ = 0$ for a pure capacitor, so average power over a cycle is zero (wattless current).",
+      "explanation": "Average power in an ac circuit is $P=V_{rms}I_{rms}\\cos\\phi$. Here $\\phi$ is the phase angle between voltage and current, and $\\cos\\phi$ is called the power factor.<br>In a pure capacitor the current leads the voltage by $90^\\circ$, so $\\phi=90^\\circ$.<br>$\\cos90^\\circ=0$, so $P=V_{rms}I_{rms}\\times0=0$.<br>Reason: the capacitor takes energy while charging and gives all of it back while discharging. The average power over a full cycle is zero.",
       "trick": "Pure C or pure L: power factor is zero, so average power is always zero."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$X_L = \\omega L = 2\\pi fL = 2\\pi\\times50\\times0.5 = 157\\,\\Omega$.",
+      "explanation": "Inductive reactance is the opposition an inductor offers to ac: $X_L=\\omega L=2\\pi fL$.<br>Here $f$ is the frequency in Hz and $L$ is the inductance in henry.<br>$f=50$ Hz and $L=0.5$ H.<br>$X_L=2\\times3.14\\times50\\times0.5$<br>$X_L=314\\times0.5=157\\,\\Omega$.",
       "trick": "$X_L=2\\pi fL$. Plug in directly, don't forget the $2\\pi$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$X_C = 1/(2\\pi fC) = 1/(2\\pi\\times50\\times10\\times10^{-6}) = 1/(3.14\\times10^{-3}) \\approx 318\\,\\Omega$.",
+      "explanation": "Capacitive reactance is the opposition a capacitor offers to ac: $X_C=\\dfrac{1}{\\omega C}=\\dfrac{1}{2\\pi fC}$.<br>Here $f$ is the frequency and $C$ is the capacitance in farad.<br>$f=50$ Hz and $C=10\\,\\mu$F $=10\\times10^{-6}$ F $=10^{-5}$ F.<br>$2\\pi fC=2\\times3.14\\times50\\times10^{-5}=314\\times10^{-5}=3.14\\times10^{-3}$.<br>$X_C=\\dfrac{1}{3.14\\times10^{-3}}=\\dfrac{1000}{3.14}\\approx318\\,\\Omega$.",
       "trick": "$X_C=1/(2\\pi fC)$: reciprocal relation, larger $C$ means smaller $X_C$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$Z=\\sqrt{R^2+(X_L-X_C)^2}=\\sqrt{30^2+40^2}=\\sqrt{900+1600}=\\sqrt{2500}=50\\,\\Omega$.",
+      "explanation": "Impedance $Z$ is the total opposition of the circuit to ac. For a series LCR circuit, $Z=\\sqrt{R^2+(X_L-X_C)^2}$.<br>Here $R$ is the resistance, $X_L$ the inductive reactance and $X_C$ the capacitive reactance.<br>$X_L-X_C=70-30=40\\,\\Omega$.<br>$Z=\\sqrt{30^2+40^2}=\\sqrt{900+1600}=\\sqrt{2500}$.<br>$Z=50\\,\\Omega$.<br>Do not add 30 and 40 directly. The voltages across $R$ and across the reactance are $90^\\circ$ out of phase, so they combine by Pythagoras.",
       "trick": "$Z=\\sqrt{R^2+(X_L-X_C)^2}$. Subtract reactances first, then Pythagoras."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "At resonance $X_L=X_C$, so $Z=R$ (minimum possible value), the circuit is purely resistive and current is maximum.",
+      "explanation": "The impedance (total opposition to ac) of a series LCR circuit is $Z=\\sqrt{R^2+(X_L-X_C)^2}$.<br>Resonance is the condition in which the inductive reactance equals the capacitive reactance: $X_L=X_C$.<br>Then $X_L-X_C=0$, so $Z=\\sqrt{R^2}=R$.<br>This is the smallest value $Z$ can have, because the squared term can never be negative.<br>Only $R$ is left, so the circuit is purely resistive with minimum impedance. The current is then maximum.",
       "trick": "Resonance: $Z=R$ minimum, current maximum, purely resistive. The three facts to recall."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$f_0 = \\dfrac{1}{2\\pi\\sqrt{LC}} = \\dfrac{1}{2\\pi\\sqrt{1\\times10^{-6}}} = \\dfrac{1}{2\\pi\\times10^{-3}} \\approx 159$ Hz.",
+      "explanation": "The resonant frequency of a series LCR circuit is $f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}$, where $L$ is the inductance and $C$ is the capacitance.<br>$L=1$ H and $C=1\\,\\mu$F $=10^{-6}$ F.<br>$\\sqrt{LC}=\\sqrt{1\\times10^{-6}}=10^{-3}$ s.<br>$f_0=\\dfrac{1}{2\\times3.14\\times10^{-3}}=\\dfrac{1000}{6.28}\\approx159$ Hz.<br>The value 1000 is the angular frequency $\\omega_0$ in rad/s, not the frequency in Hz.",
       "trick": "$f_0=1/(2\\pi\\sqrt{LC})$. Same shape as $\\omega_0$, just divide by $2\\pi$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$N_s/N_p = V_s/V_p \\Rightarrow N_s = 1000\\times(22/220) = 100$.",
+      "explanation": "Transformer turns rule: $\\dfrac{N_s}{N_p}=\\dfrac{V_s}{V_p}$.<br>Here $N$ is the number of turns, $V$ is the voltage, $p$ means primary (input) and $s$ means secondary (output).<br>$V_p=220$ V, $V_s=22$ V, $N_p=1000$.<br>$N_s=N_p\\times\\dfrac{V_s}{V_p}=1000\\times\\dfrac{22}{220}$.<br>$N_s=1000\\times\\dfrac{1}{10}=100$ turns.<br>Check: a step-down transformer must have fewer turns in the secondary, and 100 is less than 1000.",
       "trick": "$N_s/N_p=V_s/V_p$: turns ratio equals voltage ratio directly."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For an ideal transformer, input power = output power: $V_pI_p = V_sI_s \\Rightarrow I_s = 100\\times10/1000 = 1$ A.",
+      "explanation": "An ideal transformer has no power loss, so input power = output power: $V_pI_p=V_sI_s$.<br>Here $V$ is voltage, $I$ is current, $p$ means primary and $s$ means secondary.<br>$V_p=100$ V, $I_p=10$ A, $V_s=1000$ V.<br>$100\\times10=1000\\times I_s$.<br>$I_s=\\dfrac{1000}{1000}=1$ A.<br>Quick way: the voltage goes up 10 times, so the current goes down 10 times.",
       "trick": "Ideal transformer: $V_pI_p=V_sI_s$. Power conserved, so current ratio is inverse of voltage ratio."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Laminating the core with thin, mutually insulated sheets restricts the paths available for eddy currents, reducing heating losses.",
+      "explanation": "Eddy currents are loops of current induced inside a metal core when the magnetic flux through it changes. They heat the core and waste energy.<br>A laminated core is made of thin iron sheets with an insulating layer between them.<br>The insulation stops current from flowing from sheet to sheet, so large loops cannot form. The eddy currents become small and less heat is lost.<br>A solid iron core gives wide, low-resistance paths, so eddy currents are large. A higher frequency makes the flux change faster, which also increases the loss.",
       "trick": "Eddy current fix in transformers: laminated core, same trick as in motors/generators."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "At resonance the circuit is purely resistive ($\\phi=0$), so $\\cos\\phi = 1$.",
+      "explanation": "Power factor is $\\cos\\phi=\\dfrac{R}{Z}$, where $\\phi$ is the phase angle between voltage and current, $R$ is the resistance and $Z$ is the impedance.<br>For a series LCR circuit, $Z=\\sqrt{R^2+(X_L-X_C)^2}$.<br>At resonance $X_L=X_C$, so $Z=R$.<br>$\\cos\\phi=\\dfrac{R}{R}=1$.<br>This means $\\phi=0$: voltage and current are in phase.",
       "trick": "At resonance power factor is always exactly 1: purely resistive behaviour."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "An ideal inductor (choke) has power factor $\\approx 0$, so it limits ac current via reactance while dissipating almost no power, unlike a resistor which wastes energy as heat.",
+      "explanation": "Average power used in an ac circuit is $P=V_{rms}I_{rms}\\cos\\phi$, where $\\phi$ is the phase angle between voltage and current.<br>A choke is a coil with large inductance and very small resistance. Its reactance $X_L=\\omega L$ opposes ac and limits the current.<br>In a choke $\\phi$ is nearly $90^\\circ$, so $\\cos\\phi\\approx0$ and $P\\approx0$. Almost no energy is wasted.<br>A resistor can also limit the current, but it has $\\cos\\phi=1$. It wastes energy as heat at the rate $I_{rms}^2R$.<br>So the choke is preferred because it consumes negligible average power.",
       "trick": "Choke coil: reactance limits current with near-zero power loss. That's the whole advantage over a resistor."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Energy oscillates between $C$ (as $Q^2/2C$) and $L$ (as $LI^2/2$); when all energy is electrical (in $C$), the magnetic energy and hence current is zero.",
+      "explanation": "In an LC circuit with no resistance, the total energy stays constant. It moves back and forth between the capacitor and the inductor.<br>Energy in the capacitor $=\\dfrac{Q^2}{2C}$, where $Q$ is the charge. Energy in the inductor $=\\dfrac12LI^2$, where $I$ is the current.<br>When all the energy is in the capacitor, the inductor has none: $\\dfrac12LI^2=0$.<br>$L$ is not zero, so $I=0$.<br>The current is maximum at the opposite moment, when all the energy is in the inductor.",
       "trick": "LC oscillation: all energy in C means zero magnetic energy, so current is exactly zero."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$Q = \\omega_0L/R = \\dfrac1R\\sqrt{L/C}$; a higher $Q$ means a sharper resonance curve.",
+      "explanation": "The Q-factor (quality factor) tells how sharp the resonance is. It is $Q=\\dfrac{\\omega_0L}{R}$, where $\\omega_0$ is the resonant angular frequency.<br>At resonance $\\omega_0=\\dfrac{1}{\\sqrt{LC}}$.<br>Put this in: $Q=\\dfrac{L}{R\\sqrt{LC}}$.<br>Since $\\dfrac{L}{\\sqrt{L}}=\\sqrt{L}$, we get $Q=\\dfrac{1}{R}\\sqrt{\\dfrac{L}{C}}$.<br>Check: a smaller $R$ gives a larger $Q$ and a sharper resonance. So $R$ must be in the denominator.",
       "trick": "$Q=\\frac1R\\sqrt{L/C}$. Higher $Q$ means sharper resonance peak."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$Z=\\sqrt{R^2+X_L^2}=\\sqrt{1600+900}=\\sqrt{2500}=50\\,\\Omega$; $I=V/Z=100/50=2$ A.",
+      "explanation": "Impedance $Z$ is the total opposition to ac. For $R$ and $L$ in series, $Z=\\sqrt{R^2+X_L^2}$, where $X_L$ is the inductive reactance.<br>$Z=\\sqrt{40^2+30^2}=\\sqrt{1600+900}=\\sqrt{2500}=50\\,\\Omega$.<br>Ohm's law for ac: $I=\\dfrac{V}{Z}$.<br>$I=\\dfrac{100}{50}=2$ A.<br>Adding 40 and 30 directly gives $70\\,\\Omega$ and 1.43 A. This is wrong because the voltages across $R$ and $L$ are not in phase.",
       "trick": "RL circuit (no C): $Z=\\sqrt{R^2+X_L^2}$ then $I=V/Z$, standard two-step."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\cos\\phi = R/Z = 40/50 = 0.8$.",
+      "explanation": "Power factor is $\\cos\\phi=\\dfrac{R}{Z}$. Here $\\phi$ is the phase angle between voltage and current, $R$ is the resistance and $Z$ is the impedance (total opposition to ac).<br>$R=40\\,\\Omega$ and $Z=50\\,\\Omega$.<br>$\\cos\\phi=\\dfrac{40}{50}=0.8$.<br>The value 0.6 is $\\dfrac{X_L}{Z}=\\dfrac{30}{50}$. That is $\\sin\\phi$, not the power factor.",
       "trick": "Power factor $=R/Z$ always: the resistive fraction of total impedance."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Averaging $i_0\\sin\\omega t$ over a half cycle gives $i_{avg}=\\dfrac{2i_0}{\\pi}\\approx0.637i_0$, while the average over a full cycle is zero.",
+      "explanation": "Average value over a half cycle = (area under the current-time graph for the half cycle) ÷ (time of the half cycle, $T/2$).<br>Area $=\\displaystyle\\int_0^{T/2}i_0\\sin\\omega t\\,dt=\\dfrac{2i_0}{\\omega}$.<br>Since $\\omega=\\dfrac{2\\pi}{T}$, the half cycle time is $\\dfrac{T}{2}=\\dfrac{\\pi}{\\omega}$.<br>$i_{avg}=\\dfrac{2i_0}{\\omega}\\div\\dfrac{\\pi}{\\omega}=\\dfrac{2i_0}{\\pi}\\approx0.637\\,i_0$.<br>Do not confuse this with $\\dfrac{i_0}{\\sqrt2}$, which is the rms value. Over a full cycle the average is zero, because the positive and negative halves cancel.",
       "trick": "Half-cycle average of sine is $2i_0/\\pi\\approx0.637i_0$, different from rms's 0.707."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$Z=\\sqrt{R^2+X_C^2}=\\sqrt{900+1600}=50\\,\\Omega$; $I=V/Z=100/50=2$ A.",
+      "explanation": "Impedance $Z$ is the total opposition to ac. For $R$ and $C$ in series, $Z=\\sqrt{R^2+X_C^2}$, where $X_C$ is the capacitive reactance.<br>$Z=\\sqrt{30^2+40^2}=\\sqrt{900+1600}=\\sqrt{2500}=50\\,\\Omega$.<br>Ohm's law for ac: $I_{rms}=\\dfrac{V_{rms}}{Z}$.<br>$I_{rms}=\\dfrac{100}{50}=2$ A.",
       "trick": "RC circuit: $Z=\\sqrt{R^2+X_C^2}$, same Pythagoras pattern as RL, just swap $X_L$ for $X_C$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\cos\\phi=R/Z=30/50=0.6$; in a series RC circuit, the current leads the applied voltage.",
+      "explanation": "Power factor is $\\cos\\phi=\\dfrac{R}{Z}$, where $Z$ is the impedance. For a series RC circuit, $Z=\\sqrt{R^2+X_C^2}$.<br>$Z=\\sqrt{30^2+40^2}=\\sqrt{2500}=50\\,\\Omega$.<br>$\\cos\\phi=\\dfrac{30}{50}=0.6$.<br>Phase: in a capacitor the current leads the voltage. With only $R$ and $C$ in the circuit, the current leads the source voltage.<br>So the answer is 0.6, with current leading. Current lags the voltage only when the circuit is inductive.",
       "trick": "In RC circuits, current always LEADS the voltage, opposite phase behaviour to RL."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$Z=\\sqrt{30^2+(90-50)^2}=\\sqrt{900+1600}=50\\,\\Omega$; since $X_L>X_C$, the circuit is net inductive and current lags voltage.",
+      "explanation": "The impedance (total opposition to ac) of a series LCR circuit is $Z=\\sqrt{R^2+(X_L-X_C)^2}$.<br>$X_L-X_C=90-50=40\\,\\Omega$.<br>$Z=\\sqrt{30^2+40^2}=\\sqrt{900+1600}=\\sqrt{2500}=50\\,\\Omega$.<br>Nature: here $X_L$ is greater than $X_C$, so the inductor has more effect and the circuit is inductive.<br>In an inductive circuit the current lags the voltage.<br>So $Z=50\\,\\Omega$ and the current lags the voltage.",
       "trick": "$X_L>X_C$ means net inductive circuit → current lags voltage; check the sign first."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Unlike series resonance, a parallel LCR/LC circuit at resonance offers maximum impedance to the source, so the line current drawn is minimum, even though large circulating currents exist in the L and C branches.",
+      "explanation": "In a parallel LC circuit, $L$ and $C$ have the same voltage across them. The current in $L$ lags this voltage by $90^\\circ$ and the current in $C$ leads it by $90^\\circ$. So the two branch currents are opposite in phase.<br>At resonance $X_L=X_C$, so the two branch currents are equal in size.<br>Equal and opposite currents cancel in the main line, so the current drawn from the source is minimum.<br>Since $Z=\\dfrac{V}{I}$, minimum line current means maximum impedance.<br>Large currents still flow back and forth between $L$ and $C$. This is called current magnification.<br>Minimum impedance with maximum current is the result for series resonance, not parallel.",
       "trick": "Parallel LC (tank) at resonance: impedance is MAXIMUM, current MINIMUM. Opposite of series."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$Q=\\omega_0/\\Delta\\omega=1000/20=50$; a larger $Q$ means a sharper resonance curve.",
+      "explanation": "The quality factor tells how sharp the resonance is: $Q=\\dfrac{\\omega_0}{\\Delta\\omega}$.<br>Here $\\omega_0$ is the resonant angular frequency. $\\Delta\\omega$ is the bandwidth, the width of the resonance curve between the two half-power points.<br>$\\omega_0=1000$ rad/s and $\\Delta\\omega=20$ rad/s.<br>$Q=\\dfrac{1000}{20}=50$.<br>$Q$ has no unit. A narrow curve (small $\\Delta\\omega$) gives a large $Q$.",
       "trick": "$Q=\\omega_0/\\Delta\\omega$: resonant frequency divided by bandwidth, straightforward."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Form factor $=\\dfrac{i_{rms}}{i_{avg}}=\\dfrac{i_0/\\sqrt2}{2i_0/\\pi}=\\dfrac{\\pi}{2\\sqrt2}\\approx1.11$.",
+      "explanation": "Form factor $=\\dfrac{\\text{rms value}}{\\text{average value over half a cycle}}$.<br>For a sine wave with peak value $i_0$:<br>rms value $=\\dfrac{i_0}{\\sqrt2}=0.707\\,i_0$.<br>Half-cycle average $=\\dfrac{2i_0}{\\pi}=0.637\\,i_0$.<br>Form factor $=\\dfrac{0.707\\,i_0}{0.637\\,i_0}\\approx1.11$.<br>The peak value $i_0$ cancels, so the answer is the same for every sine wave.",
       "trick": "Form factor $=\\pi/(2\\sqrt2)\\approx1.11$, a fixed number worth memorising for sine waves."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "In a purely inductive or capacitive circuit, current flows but does no net work over a cycle; such a current is called the wattless (idle) component.",
+      "explanation": "Average power in an ac circuit is $P=V_{rms}I_{rms}\\cos\\phi$, where $\\cos\\phi$ is the power factor.<br>In a pure inductor or pure capacitor, voltage and current are $90^\\circ$ out of phase. So $\\cos\\phi=\\cos90^\\circ=0$ and $P=0$.<br>Current flows, but the energy taken in one quarter cycle is returned in the next. Since it uses no power (no watts), it is called wattless current.<br>Eddy current is different: it is the current induced in a metal block by changing flux, and it does waste energy as heat.",
       "trick": "Zero-power-factor current in pure L or C circuits is called wattless (idle) current."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$V_0=V_{rms}\\times\\sqrt2=220\\times1.414\\approx311$ V.",
+      "explanation": "For a sine-wave voltage, $V_{rms}=\\dfrac{V_0}{\\sqrt2}$, where $V_0$ is the peak (highest) voltage.<br>So $V_0=\\sqrt2\\times V_{rms}$.<br>$V_0=1.414\\times220\\approx311$ V.<br>The peak must be larger than the rms value. The value 155 V comes from dividing by $\\sqrt2$ instead of multiplying.",
       "trick": "$V_0=V_{rms}\\times\\sqrt2$. For 220 V mains this gives the classic 311 V peak."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$V_L$ leads the current by 90° while $V_C$ lags it by 90°, so $V_L$ and $V_C$ are exactly 180° out of phase with each other; their phasors point in opposite directions.",
+      "explanation": "In a series circuit the same current flows through $L$ and $C$, so we compare each voltage with this current.<br>Inductor: $V_L$ leads the current by $90^\\circ$.<br>Capacitor: $V_C$ lags the current by $90^\\circ$.<br>Phase difference between them $=90^\\circ-(-90^\\circ)=180^\\circ$.<br>So $V_L$ and $V_C$ are in antiphase: when one is at its positive peak, the other is at its negative peak.<br>The $90^\\circ$ option is the phase between $V_L$ (or $V_C$) and the current, not between $V_L$ and $V_C$.",
       "trick": "$V_L$ and $V_C$ are always 180° out of phase on the phasor diagram."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P_{avg}=V_{rms}I_{rms}\\cos\\phi=100\\times2\\times\\cos60^\\circ=100\\times2\\times0.5=100$ W.",
+      "explanation": "Average power in an ac circuit is $P=V_{rms}I_{rms}\\cos\\phi$, where $\\phi$ is the phase difference between voltage and current.<br>$V_{rms}=100$ V, $I_{rms}=2$ A, $\\phi=60^\\circ$.<br>$\\cos60^\\circ=0.5$.<br>$P=100\\times2\\times0.5=100$ W.<br>The value 200 W is only $V_{rms}I_{rms}$. It leaves out the power factor $\\cos\\phi$.",
       "trick": "$P_{avg}=V_{rms}I_{rms}\\cos\\phi$. Plug in the given phase angle's cosine directly."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "A material with a thin (narrow-area) hysteresis loop, like soft iron, dissipates little energy per magnetisation cycle, minimising hysteresis loss.",
+      "explanation": "In a transformer, ac magnetises the core first one way and then the other, again and again. The energy lost as heat in doing this is called hysteresis loss.<br>The energy lost in each cycle (per unit volume) equals the area of the hysteresis loop, which is the B-H graph of the material.<br>A narrow loop has a small area, so the loss is small. Soft iron has a narrow loop.<br>Steel has high coercivity (it is hard to demagnetise) and a wide loop, so it would lose more energy. Steel suits permanent magnets, not transformer cores.",
       "trick": "Narrow hysteresis loop (soft iron) minimises hysteresis loss, same idea as electromagnet cores."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\omega=\\dfrac{1}{\\sqrt{LC}}=\\dfrac{1}{\\sqrt{0.01\\times10^{-6}}}=\\dfrac{1}{\\sqrt{10^{-8}}}=\\dfrac{1}{10^{-4}}=10^4$ rad/s.",
+      "explanation": "The natural angular frequency of an LC circuit is $\\omega=\\dfrac{1}{\\sqrt{LC}}$, where $L$ is the inductance and $C$ is the capacitance.<br>$L=0.01$ H $=10^{-2}$ H and $C=1\\,\\mu$F $=10^{-6}$ F.<br>$LC=10^{-2}\\times10^{-6}=10^{-8}$.<br>$\\sqrt{LC}=\\sqrt{10^{-8}}=10^{-4}$ s.<br>$\\omega=\\dfrac{1}{10^{-4}}=10^4$ rad/s.",
       "trick": "$\\omega=1/\\sqrt{LC}$. Same formula whether asked as $f_0$ or $\\omega$, watch which is wanted."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "At resonance, $V_L=V_C=Q\\times V_{source}$; a high-$Q$ circuit can develop voltages across $L$ and $C$ far exceeding the applied voltage, even though they cancel in the total impedance.",
+      "explanation": "At series resonance the reactances cancel, so the impedance is $R$ and the current is $I=\\dfrac{V}{R}$, where $V$ is the source voltage.<br>Voltage across the inductor: $V_L=IX_L=\\dfrac{V}{R}\\times\\omega_0L=\\dfrac{\\omega_0L}{R}\\times V$.<br>The quality factor is $Q=\\dfrac{\\omega_0L}{R}$, so $V_L=QV$. In the same way, $V_C=QV$.<br>If $Q$ is high, say 50, then $V_L$ is 50 times the source voltage. This is called voltage magnification.<br>This does not break any law. $V_L$ and $V_C$ are opposite in phase, so they cancel each other in the total.",
       "trick": "At resonance, $V_L=V_C=Q\\times V_{source}$. High Q means voltage magnification across L, C."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Impedance is minimum ($Z=R$) at resonance, so current is maximum there; it is smaller both below and above resonance, giving a peaked current-frequency graph.",
+      "explanation": "Current is $I=\\dfrac{V}{Z}$, where the impedance is $Z=\\sqrt{R^2+(X_L-X_C)^2}$.<br>$X_L=\\omega L$ increases with frequency. $X_C=\\dfrac{1}{\\omega C}$ decreases with frequency.<br>Low frequency: $X_C$ is very large, so $Z$ is large and the current is small.<br>Resonant frequency: $X_L=X_C$, so $Z=R$ is minimum and the current is maximum.<br>High frequency: $X_L$ is very large, so $Z$ is large and the current is small again.<br>So the current first increases, reaches a maximum at resonance, then decreases.",
       "trick": "Current-frequency graph always peaks at resonance: rises then falls, never monotonic."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$X_L=\\omega L\\to\\infty$ as $\\omega\\to\\infty$ (inductor blocks high-frequency ac), while $X_C=1/\\omega C\\to0$ (capacitor behaves like a short/wire).",
+      "explanation": "Reactance is the opposition to ac. For an inductor $X_L=\\omega L$ and for a capacitor $X_C=\\dfrac{1}{\\omega C}$, where $\\omega=2\\pi f$.<br>Inductor: when the frequency is very high, $X_L$ becomes very large. Almost no current passes, so it acts like an open circuit (a broken wire).<br>Capacitor: when the frequency is very high, $X_C$ becomes almost zero. Current passes easily, so it acts like a short circuit (a plain conducting wire).<br>The option 'short circuit; open circuit' is the reverse. It is true for steady dc, where $\\omega=0$.",
       "trick": "High frequency: inductor $\\to$ open circuit ($X_L\\to\\infty$), capacitor $\\to$ short circuit ($X_C\\to0$)."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$Z=\\sqrt{80^2+60^2}=100\\,\\Omega$, $I=200/100=2$ A, $\\cos\\phi=R/Z=0.8$; $P=VI\\cos\\phi=200\\times2\\times0.8=320$ W.",
+      "explanation": "Average power is $P=V_{rms}I_{rms}\\cos\\phi$, where the power factor is $\\cos\\phi=\\dfrac{R}{Z}$ and $Z$ is the impedance.<br>Step 1: $Z=\\sqrt{R^2+X_L^2}=\\sqrt{80^2+60^2}=\\sqrt{10000}=100\\,\\Omega$.<br>Step 2: $I_{rms}=\\dfrac{V_{rms}}{Z}=\\dfrac{200}{100}=2$ A.<br>Step 3: $\\cos\\phi=\\dfrac{80}{100}=0.8$.<br>Step 4: $P=200\\times2\\times0.8=320$ W.<br>Quick way: only $R$ uses power, so $P=I_{rms}^2R=2^2\\times80=320$ W.",
       "trick": "$P=VI\\cos\\phi$ with $\\cos\\phi=R/Z$. Find $Z$, then $I$, then multiply all three."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "At resonance $Z=R$, so $P=V_{rms}^2/R=100^2/25=400$ W.",
+      "explanation": "At resonance the inductive and capacitive reactances are equal and cancel. So the impedance is $Z=R$ and the power factor is 1.<br>The average power is then the same as for a pure resistor: $P=\\dfrac{V_{rms}^2}{R}$.<br>$V_{rms}=100$ V and $R=25\\,\\Omega$.<br>$P=\\dfrac{100\\times100}{25}=\\dfrac{10000}{25}=400$ W.",
       "trick": "At resonance $Z=R$, so power is simply $V_{rms}^2/R$. Skip finding $Z$ separately."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$v_{rms}=\\dfrac{282.8}{\\sqrt2}=200$ V. Also $2\\pi f=628$, so $f=\\dfrac{628}{6.28}=100$ Hz.",
+      "explanation": "The standard form of an ac voltage is $v=v_0\\sin\\omega t$, where $v_0$ is the peak voltage and $\\omega=2\\pi f$ is the angular frequency.<br>Compare with $v=282.8\\sin(628t)$: $v_0=282.8$ V and $\\omega=628$ rad/s.<br>Rms value: $v_{rms}=\\dfrac{v_0}{\\sqrt2}=\\dfrac{282.8}{1.414}=200$ V.<br>Frequency: $f=\\dfrac{\\omega}{2\\pi}=\\dfrac{628}{6.28}=100$ Hz.<br>So the answer is 200 V, 100 Hz.",
       "trick": "In $v_0\\sin\\omega t$: divide $v_0$ by $\\sqrt2$ for rms and $\\omega$ by $2\\pi$ for frequency."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$I=\\dfrac{V}{X_L}=\\dfrac{V}{2\\pi fL}$. The current is inversely proportional to $f$. When $f$ is doubled, $I$ becomes half.",
+      "explanation": "For a pure inductor, $I=\\dfrac{V}{X_L}$. Here $X_L=2\\pi fL$ is the inductive reactance (its opposition to ac), $f$ is the frequency and $L$ is the inductance.<br>So $I=\\dfrac{V}{2\\pi fL}$.<br>$V$ and $L$ stay the same. When $f$ becomes $2f$, $X_L$ becomes double.<br>New current $=\\dfrac{V}{2\\pi(2f)L}=\\dfrac12\\times\\dfrac{V}{2\\pi fL}=\\dfrac{I}{2}$.<br>The rms current becomes half.",
       "trick": "For a pure inductor at fixed voltage, $I\\propto 1/f$. For a pure capacitor, $I\\propto f$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "At low frequency $X_C=\\dfrac{1}{\\omega C}$ is large and $X_L=\\omega L$ is small. So $X_C>X_L$ below resonance. The circuit is capacitive and the current leads the voltage.",
+      "explanation": "The opposition (reactance) of a capacitor is $X_C=\\dfrac{1}{\\omega C}$ and that of an inductor is $X_L=\\omega L$, where $\\omega=2\\pi f$.<br>At the resonant frequency, $X_L=X_C$.<br>Now lower the frequency: $X_L$ becomes smaller and $X_C$ becomes larger. So $X_C$ is greater than $X_L$.<br>The capacitor now has more effect, so the circuit is capacitive.<br>In a capacitive circuit the current leads the voltage.<br>The option 'capacitive, and current lags' is wrong because lagging current belongs to an inductive circuit.",
       "trick": "In a series LCR circuit: below resonance capacitive, above resonance inductive."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Magnetic energy $\\dfrac12Li^2$ is like kinetic energy $\\dfrac12mv^2$. Current $i$ corresponds to velocity $v$, so $L$ corresponds to mass $m$.",
+      "explanation": "Compare the energies of the two systems.<br>Moving block: kinetic energy $=\\dfrac12mv^2$, where $m$ is the mass and $v$ is the velocity.<br>Inductor: magnetic energy $=\\dfrac12Li^2$, where $i$ is the current.<br>Charge $q$ matches displacement $x$. Current is the rate of change of charge and velocity is the rate of change of displacement, so $i$ matches $v$.<br>Then $L$ takes the place of $m$. Inductance opposes a change in current, as mass opposes a change in velocity.<br>The spring constant $k$ matches $\\dfrac1C$, not $L$.",
       "trick": "$L\\to m$, $\\dfrac1C\\to k$, $q\\to x$, $i\\to v$."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$V=\\sqrt{V_R^2+(V_L-V_C)^2}=\\sqrt{120^2+90^2}=\\sqrt{22500}=150$ V.",
+      "explanation": "In a series LCR circuit the voltages are not in phase, so they cannot be added directly. The rule is $V=\\sqrt{V_R^2+(V_L-V_C)^2}$.<br>$V_L$ and $V_C$ are opposite in phase, so they subtract. Their difference is at $90^\\circ$ to $V_R$, so Pythagoras is used.<br>$V_L-V_C=140-50=90$ V.<br>$V=\\sqrt{120^2+90^2}=\\sqrt{14400+8100}=\\sqrt{22500}$.<br>$V=150$ V.<br>The value 310 V comes from adding all three directly, which is wrong here.",
       "trick": "First subtract $V_L$ and $V_C$. Then combine with $V_R$ by Pythagoras."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P=\\dfrac{v_0i_0}{2}\\cos\\phi=\\dfrac{200\\times4}{2}\\cos60^\\circ=400\\times0.5=200$ W.",
+      "explanation": "Average power is $P=V_{rms}I_{rms}\\cos\\phi$, where $\\phi$ is the phase difference between voltage and current.<br>Since rms $=\\dfrac{\\text{peak}}{\\sqrt2}$, this becomes $P=\\dfrac{v_0}{\\sqrt2}\\times\\dfrac{i_0}{\\sqrt2}\\cos\\phi=\\dfrac{v_0i_0}{2}\\cos\\phi$.<br>From the equations, the peak values are $v_0=200$ V and $i_0=4$ A. The phase difference is $\\phi=\\dfrac{\\pi}{3}=60^\\circ$.<br>$P=\\dfrac{200\\times4}{2}\\times\\cos60^\\circ$<br>$P=400\\times0.5=200$ W.",
       "trick": "With peak values, use $P=\\dfrac{v_0i_0}{2}\\cos\\phi$. Do not forget the 2."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\sin\\omega t=\\dfrac12$ gives $\\omega t=\\dfrac{\\pi}{6}$. So $t=\\dfrac{\\pi/6}{2\\pi\\times50}=\\dfrac{1}{600}$ s, which is $\\dfrac{T}{12}$.",
+      "explanation": "The current is $i=i_0\\sin\\omega t$, where $i_0$ is the peak value and $\\omega=2\\pi f$.<br>We need $i=\\dfrac{i_0}{2}$, so $\\sin\\omega t=\\dfrac12$.<br>The smallest angle with sine $\\dfrac12$ is $30^\\circ=\\dfrac{\\pi}{6}$, so $\\omega t=\\dfrac{\\pi}{6}$.<br>$\\omega=2\\pi\\times50=100\\pi$ rad/s.<br>$t=\\dfrac{\\pi}{6}\\div100\\pi=\\dfrac{1}{600}$ s.<br>The value $\\dfrac{1}{400}$ s is wrong. It assumes the current rises evenly to its peak in $\\dfrac{1}{200}$ s, but a sine curve rises faster at the start.",
       "trick": "From zero: half of peak at $T/12$, rms value at $T/8$, peak at $T/4$."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$X_L=500\\times0.1=50\\,\\Omega$ and $X_C=\\dfrac{1}{500\\times10^{-4}}=20\\,\\Omega$. $Z=\\sqrt{40^2+30^2}=50\\,\\Omega$. $V_{rms}=200$ V, so $I_{rms}=\\dfrac{200}{50}=4$ A.",
+      "explanation": "Compare with $v=v_0\\sin\\omega t$: the peak voltage is $v_0=200\\sqrt2$ V and $\\omega=500$ rad/s.<br>Rms voltage: $V_{rms}=\\dfrac{v_0}{\\sqrt2}=200$ V.<br>Inductive reactance: $X_L=\\omega L=500\\times0.1=50\\,\\Omega$.<br>Capacitive reactance: $X_C=\\dfrac{1}{\\omega C}=\\dfrac{1}{500\\times100\\times10^{-6}}=\\dfrac{1}{0.05}=20\\,\\Omega$.<br>Impedance: $Z=\\sqrt{R^2+(X_L-X_C)^2}=\\sqrt{40^2+30^2}=\\sqrt{2500}=50\\,\\Omega$.<br>Current: $I_{rms}=\\dfrac{V_{rms}}{Z}=\\dfrac{200}{50}=4$ A.",
       "trick": "Read $\\omega$ from the source equation. Then find $X_L$, $X_C$, $Z$ and $I$ in that order."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At resonance $Z=R$, so $I=\\dfrac{10}{5}=2$ A. Then $V_L=IX_L=2\\times200=400$ V.",
+      "explanation": "At series resonance $X_L=X_C$, so the two reactances cancel and the impedance is $Z=R=5\\,\\Omega$.<br>Current: $I=\\dfrac{V}{R}=\\dfrac{10}{5}=2$ A.<br>Voltage across the inductor: $V_L=IX_L$, where $X_L$ is the inductive reactance.<br>$V_L=2\\times200=400$ V.<br>This is much more than the 10 V source. It is possible because $V_C$ is also 400 V and opposite in phase, so the two cancel.<br>Quick way: $Q=\\dfrac{X_L}{R}=\\dfrac{200}{5}=40$, so $V_L=QV=40\\times10=400$ V.",
       "trick": "At series resonance $V_L=V_C=QV$, where $Q=X_L/R$."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$V_s=200\\times\\dfrac{400}{100}=800$ V. Input power $=200\\times5=1000$ W. Output power $=0.8\\times1000=800$ W. So $I_s=\\dfrac{800}{800}=1$ A.",
+      "explanation": "Turns rule: $\\dfrac{V_s}{V_p}=\\dfrac{N_s}{N_p}$, where $N$ is the number of turns, $p$ means primary and $s$ means secondary.<br>$V_s=200\\times\\dfrac{400}{100}=800$ V.<br>Input power $=V_pI_p=200\\times5=1000$ W.<br>Efficiency $=\\dfrac{\\text{output power}}{\\text{input power}}$, so output power $=0.8\\times1000=800$ W.<br>Output power $=V_sI_s$, so $I_s=\\dfrac{800}{800}=1$ A.<br>The value 1.25 A is for an ideal transformer (100% efficiency), so it is wrong here.",
       "trick": "Get voltage from the turns ratio. Get current from output power, which is efficiency times input power."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The sine and cosine terms differ in phase by $90^\\circ$. Peak value $=\\sqrt{6^2+8^2}=10$ A. So $i_{rms}=\\dfrac{10}{\\sqrt2}=5\\sqrt2$ A.",
+      "explanation": "$\\cos\\omega t=\\sin(\\omega t+90^\\circ)$, so the two parts of the current differ in phase by $90^\\circ$.<br>Two parts at $90^\\circ$ combine by Pythagoras. For $a\\sin\\omega t+b\\cos\\omega t$, the peak value is $i_0=\\sqrt{a^2+b^2}$.<br>$i_0=\\sqrt{6^2+8^2}=\\sqrt{36+64}=\\sqrt{100}=10$ A.<br>Rms value: $i_{rms}=\\dfrac{i_0}{\\sqrt2}=\\dfrac{10}{\\sqrt2}=5\\sqrt2$ A.<br>Adding 6 and 8 to get a peak of 14 A is wrong, because the two parts do not reach their peaks at the same time.",
       "trick": "For $a\\sin\\omega t+b\\cos\\omega t$, the peak is $\\sqrt{a^2+b^2}$. Divide by $\\sqrt2$ for rms."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "All the electric energy becomes magnetic energy, so $\\dfrac12CV^2=\\dfrac12LI_0^2$. $I_0=V\\sqrt{\\dfrac{C}{L}}=10\\sqrt{\\dfrac{5\\times10^{-6}}{2\\times10^{-3}}}=10\\times0.05=0.5$ A.",
+      "explanation": "In an ideal LC circuit no energy is lost. The current is maximum when all the energy of the capacitor has moved to the inductor.<br>Energy in the capacitor $=\\dfrac12CV^2$. Energy in the inductor $=\\dfrac12LI_0^2$, where $I_0$ is the maximum current.<br>$\\dfrac12LI_0^2=\\dfrac12CV^2$, so $I_0^2=\\dfrac{CV^2}{L}$.<br>$C=5\\times10^{-6}$ F, $V=10$ V, $L=2\\times10^{-3}$ H.<br>$I_0^2=\\dfrac{5\\times10^{-6}\\times100}{2\\times10^{-3}}=\\dfrac{5\\times10^{-4}}{2\\times10^{-3}}=0.25$.<br>$I_0=\\sqrt{0.25}=0.5$ A.",
       "trick": "In an ideal LC circuit, $\\dfrac12CV_0^2=\\dfrac12LI_0^2$."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$X_C=\\dfrac{1}{\\omega C}=\\dfrac{1}{200\\times20\\times10^{-6}}=250\\,\\Omega$. $V_{rms}=100$ V. The ammeter reads the rms current $\\dfrac{100}{250}=0.4$ A.",
+      "explanation": "An ac ammeter reads the rms current. For a pure capacitor, $I_{rms}=\\dfrac{V_{rms}}{X_C}$, where $X_C=\\dfrac{1}{\\omega C}$ is the capacitive reactance.<br>Compare with $v=v_0\\sin\\omega t$: $v_0=100\\sqrt2$ V and $\\omega=200$ rad/s.<br>$V_{rms}=\\dfrac{v_0}{\\sqrt2}=100$ V.<br>$X_C=\\dfrac{1}{200\\times20\\times10^{-6}}=\\dfrac{1}{4\\times10^{-3}}=250\\,\\Omega$.<br>$I_{rms}=\\dfrac{100}{250}=0.4$ A.<br>The value 0.57 A is the peak current. The meter does not show that.",
       "trick": "AC meters read rms values. For a pure capacitor, $I_{rms}=V_{rms}\\,\\omega C$."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "With dc only the resistance acts: $R=\\dfrac{100}{5}=20\\,\\Omega$. With ac: $Z=\\dfrac{100}{4}=25\\,\\Omega$. So $X_L=\\sqrt{Z^2-R^2}=\\sqrt{625-400}=15\\,\\Omega$.",
+      "explanation": "A coil has resistance $R$ and inductance $L$. Its inductive reactance is $X_L=2\\pi fL$.<br>With steady dc, $f=0$, so $X_L=0$ and only $R$ opposes the current: $R=\\dfrac{V}{I}=\\dfrac{100}{5}=20\\,\\Omega$.<br>With ac, the total opposition is the impedance: $Z=\\dfrac{V}{I}=\\dfrac{100}{4}=25\\,\\Omega$.<br>For a coil, $Z^2=R^2+X_L^2$, so $X_L=\\sqrt{Z^2-R^2}$.<br>$X_L=\\sqrt{25^2-20^2}=\\sqrt{625-400}=\\sqrt{225}=15\\,\\Omega$.<br>Subtracting $25-20=5$ is wrong, because $R$ and $X_L$ combine by Pythagoras.",
       "trick": "Steady dc gives $R$ of a coil. AC gives $Z$. Then $X_L=\\sqrt{Z^2-R^2}$."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Without C: $X_L=R\\tan60^\\circ$. Without L: $X_C=R\\tan60^\\circ$. So $X_L=X_C$ and the full circuit is at resonance with $Z=R$. $P=\\dfrac{V^2}{R}=\\dfrac{200^2}{100}=400$ W.",
+      "explanation": "The phase angle $\\phi$ between voltage and current is given by $\\tan\\phi=\\dfrac{\\text{reactance}}{R}$.<br>Capacitor removed (only $L$ and $R$): $\\tan60^\\circ=\\dfrac{X_L}{R}$, so $X_L=R\\tan60^\\circ$.<br>Inductor removed (only $C$ and $R$): $\\tan60^\\circ=\\dfrac{X_C}{R}$, so $X_C=R\\tan60^\\circ$.<br>So $X_L=X_C$. The full LCR circuit is at resonance and its impedance is $Z=R=100\\,\\Omega$.<br>At resonance the power is $P=\\dfrac{V_{rms}^2}{R}=\\dfrac{200\\times200}{100}=400$ W.",
       "trick": "If the LR and CR parts give equal phase angles, then $X_L=X_C$ and the LCR circuit is at resonance."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Old: $X_L=R$, so $Z_1=\\sqrt2R$. New: $X_L=3R$, so $Z_2=\\sqrt{R^2+9R^2}=\\sqrt{10}R$. Ratio $\\dfrac{I_2}{I_1}=\\dfrac{Z_1}{Z_2}=\\sqrt{\\dfrac{2}{10}}=\\dfrac{1}{\\sqrt5}$.",
+      "explanation": "Current is $I=\\dfrac{V}{Z}$. For a series LR circuit the impedance is $Z=\\sqrt{R^2+X_L^2}$, where $X_L=2\\pi fL$ is the inductive reactance.<br>Old: $X_L=R$, so $Z_1=\\sqrt{R^2+R^2}=\\sqrt2\\,R$.<br>When $f$ becomes 3 times, $X_L$ also becomes 3 times, so $X_L=3R$. $R$ does not change.<br>New: $Z_2=\\sqrt{R^2+(3R)^2}=\\sqrt{10}\\,R$.<br>$V$ is the same, so $\\dfrac{I_2}{I_1}=\\dfrac{Z_1}{Z_2}=\\dfrac{\\sqrt2\\,R}{\\sqrt{10}\\,R}=\\dfrac{1}{\\sqrt5}$.<br>The answer is not $\\dfrac13$, because only $X_L$ becomes 3 times, not the whole impedance.",
       "trick": "Frequency changes only the reactance, not $R$. Find $Z$ again before comparing currents."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Lamp current $I=\\dfrac{60}{120}=0.5$ A. Voltage across the inductor $V_L=\\sqrt{200^2-120^2}=160$ V. So $X_L=\\dfrac{160}{0.5}=320\\,\\Omega$.",
+      "explanation": "To glow normally, the lamp must get its rated 120 V and its rated current.<br>Lamp current: $I=\\dfrac{P}{V}=\\dfrac{60}{120}=0.5$ A. The inductor is in series, so it carries the same 0.5 A.<br>The lamp is a resistor. Its voltage $V_R$ and the inductor voltage $V_L$ are $90^\\circ$ out of phase, so $V^2=V_R^2+V_L^2$.<br>$V_L=\\sqrt{200^2-120^2}=\\sqrt{40000-14400}=\\sqrt{25600}=160$ V.<br>Reactance: $X_L=\\dfrac{V_L}{I}=\\dfrac{160}{0.5}=320\\,\\Omega$.<br>Taking $V_L=200-120=80$ V gives $160\\,\\Omega$. This is wrong because the two voltages are not in phase.",
       "trick": "The voltages of a resistor and a pure inductor in series add as $V^2=V_R^2+V_L^2$, not directly."
     }
   ]

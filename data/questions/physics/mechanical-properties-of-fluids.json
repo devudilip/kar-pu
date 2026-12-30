@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$P = \\rho gh = 1000\\times10\\times5 = 5\\times10^4$ Pa.",
+      "explanation": "Pressure due to a liquid column (excess over atmospheric pressure): $P = \\rho g h$.<br>Here $\\rho$ is the density of the liquid, $g$ is the acceleration due to gravity and $h$ is the depth.<br>Given: $\\rho = 1000$ kg m$^{-3}$, $g = 10$ m s$^{-2}$, $h = 5$ m.<br>$P = 1000\\times10\\times5 = 50000$ Pa<br>$P = 5\\times10^4$ Pa.",
       "trick": "$P=\\rho gh$. Plug depth, density, $g$ directly, no atmospheric term needed."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$F_2 = F_1\\dfrac{A_2}{A_1} = 50\\times\\dfrac{500}{5} = 5000$ N.",
+      "explanation": "Pascal's law: pressure applied to an enclosed liquid is passed on equally to every part of it. So the pressure under both pistons is the same.<br>Pressure = force / area, so $\\dfrac{F_1}{A_1} = \\dfrac{F_2}{A_2}$, where 1 is the small piston and 2 is the large piston.<br>$F_2 = F_1\\times\\dfrac{A_2}{A_1}$<br>$F_2 = 50\\times\\dfrac{500}{5} = 50\\times100$ (the cm$^2$ units cancel)<br>$F_2 = 5000$ N.<br>Quick way: the area is 100 times larger, so the force is 100 times larger.",
       "trick": "Hydraulic lift: $F_2=F_1(A_2/A_1)$. Force scales with area ratio."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Fraction submerged $= \\rho_{body}/\\rho_{fluid} = 0.6$, so fraction above $= 1-0.6 = 0.4$.",
+      "explanation": "Law of floatation: a floating body displaces liquid whose weight equals the body's own weight.<br>Let $V$ be the total volume and $V_s$ the volume under water.<br>Weight of water displaced = weight of block: $\\rho_{water}V_s g = \\rho_{wood}Vg$<br>Fraction under water: $\\dfrac{V_s}{V} = \\dfrac{\\rho_{wood}}{\\rho_{water}} = \\dfrac{600}{1000} = 0.6$<br>Fraction above water $= 1 - 0.6 = 0.4$.",
       "trick": "Fraction submerged $=\\rho_{body}/\\rho_{fluid}$; fraction above $=1-$ that."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Equation of continuity: $A_1v_1 = A_2v_2 \\Rightarrow v_2 = 4\\times3/2 = 6$ m s$^{-1}$.",
+      "explanation": "Equation of continuity: $A_1v_1 = A_2v_2$, where $A$ is the area of cross-section and $v$ is the speed of flow.<br>It holds because the same volume of water must pass every section each second.<br>Given: $A_1 = 4$ cm$^2$, $v_1 = 3$ m s$^{-1}$, $A_2 = 2$ cm$^2$.<br>$4\\times3 = 2\\times v_2$<br>$v_2 = \\dfrac{12}{2} = 6$ m s$^{-1}$.<br>Quick way: the area is halved, so the speed is doubled.",
       "trick": "Continuity: $A_1v_1=A_2v_2$. Narrower area means proportionally faster flow."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By Bernoulli's theorem (Torricelli's law), $v = \\sqrt{2gH}$.",
+      "explanation": "Speed of efflux means the speed with which the liquid comes out of the hole.<br>Bernoulli's theorem: $P + \\rho gh + \\tfrac12\\rho v^2 = $ constant, where $P$ is pressure, $\\rho$ is density, $h$ is height and $v$ is speed.<br>At the water surface: pressure is atmospheric $P_0$, height is $H$, and speed is nearly 0 because the tank is wide.<br>At the hole: pressure is also $P_0$, height is 0, and speed is $v$.<br>So $P_0 + \\rho gH = P_0 + \\tfrac12\\rho v^2$<br>$v^2 = 2gH$, which gives $v = \\sqrt{2gH}$.<br>This result is called Torricelli's law. It is the same speed a body gets on falling freely through height $H$.",
       "trick": "Torricelli: efflux speed $=\\sqrt{2gh}$, same as free-fall speed formula."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For horizontal flow $P + \\tfrac12\\rho v^2 = $ constant; higher $v$ means lower $P$ (this is the principle used in a venturimeter and carburettor).",
+      "explanation": "Bernoulli's theorem: $P + \\rho gh + \\tfrac12\\rho v^2 = $ constant, where $P$ is pressure, $\\rho$ is density, $h$ is height and $v$ is speed.<br>In a horizontal pipe $h$ is the same everywhere, so $P + \\tfrac12\\rho v^2 = $ constant.<br>At a constriction (narrow part) the speed $v$ increases, so $\\tfrac12\\rho v^2$ increases.<br>The sum must stay the same, so the pressure $P$ decreases.<br>The venturimeter works on this idea.",
       "trick": "Bernoulli: speed up $\\Rightarrow$ pressure down (venturi/carburettor principle)."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$v_t \\propto r^2$, so doubling $r$ makes $v_t$ four times.",
+      "explanation": "Terminal velocity is the constant speed reached by a body falling through a viscous liquid.<br>Formula: $v_t = \\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}$, where $r$ is the radius, $\\rho$ the density of the sphere, $\\sigma$ the density of the liquid and $\\eta$ the viscosity.<br>The materials are the same, so only $r$ changes. This means $v_t \\propto r^2$.<br>New radius $= 2r$, so $\\dfrac{v_t'}{v_t} = \\left(\\dfrac{2r}{r}\\right)^2 = 4$<br>New terminal velocity $= 4v_t$.",
       "trick": "$v_t\\propto r^2$ (Stokes): double radius, quadruple terminal velocity."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "From the Stokes' law terminal velocity formula, $v_t \\propto r^2$ when all other quantities are fixed.",
+      "explanation": "Terminal velocity formula: $v_t = \\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}$.<br>Here $r$ is the radius of the drop, $\\rho$ the density of water, $\\sigma$ the density of air and $\\eta$ the viscosity of air.<br>Air is much lighter than water, so we drop $\\sigma$: $v_t = \\dfrac{2r^2\\rho g}{9\\eta}$.<br>$\\rho$, $g$ and $\\eta$ are fixed, so only $r^2$ can change.<br>So $v_t \\propto r^2$.",
       "trick": "Terminal velocity formula's $r^2$ factor directly gives $v_t\\propto r^2$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "A soap bubble has two free surfaces (inner and outer film surfaces), so $\\Delta P = 4T/r$, unlike a liquid drop which has only one surface ($2T/r$).",
+      "explanation": "Excess pressure is the pressure inside minus the pressure outside.<br>For one curved liquid surface of radius $r$ and surface tension $T$, the excess pressure is $\\dfrac{2T}{r}$.<br>A soap bubble is a thin film with air on both sides, so it has two surfaces, an inner one and an outer one.<br>Total excess pressure $= 2\\times\\dfrac{2T}{r} = \\dfrac{4T}{r}$.<br>The option $2T/r$ is for a liquid drop, which has only one surface.",
       "trick": "Soap bubble has two surfaces $\\Rightarrow\\Delta P=4T/r$ (drop: $2T/r$)."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "In vacuum the pressure inside is just $4T/r$. Isothermal (Boyle's law): $P_1V_1+P_2V_2=PV \\Rightarrow \\dfrac{4T}{r_1}\\cdot\\dfrac43\\pi r_1^3+\\dfrac{4T}{r_2}\\cdot\\dfrac43\\pi r_2^3=\\dfrac{4T}{r}\\cdot\\dfrac43\\pi r^3 \\Rightarrow r^2=r_1^2+r_2^2=9+16=25$, so $r=5$ cm.",
+      "explanation": "Excess pressure in a soap bubble: $P = \\dfrac{4T}{r}$, where $T$ is surface tension and $r$ is the radius. In vacuum the outside pressure is zero, so this is the full pressure inside.<br>Isothermal means constant temperature. The total amount of air is unchanged, so by Boyle's law $P_1V_1 + P_2V_2 = PV$.<br>Volume of a bubble: $V = \\dfrac43\\pi r^3$.<br>For each bubble, $PV = \\dfrac{4T}{r}\\times\\dfrac43\\pi r^3 = \\dfrac{16\\pi T}{3}r^2$, so $PV \\propto r^2$.<br>So $r^2 = r_1^2 + r_2^2$<br>$r^2 = 3^2 + 4^2 = 9 + 16 = 25$<br>$r = 5$ cm.",
       "trick": "Bubbles merging isothermally in vacuum: $r^2=r_1^2+r_2^2$ (from $P_1V_1+P_2V_2=PV$ with $P=4T/r$)."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$h = \\dfrac{2T\\cos\\theta}{\\rho g r} \\propto \\dfrac1r$; doubling $r$ halves $h$ to 2 cm.",
+      "explanation": "Capillary rise formula: $h = \\dfrac{2T\\cos\\theta}{\\rho g r}$.<br>Here $T$ is surface tension, $\\theta$ the angle of contact, $\\rho$ the density of the liquid and $r$ the radius of the tube.<br>The liquid is the same, so only $r$ changes. This means $h \\propto \\dfrac1r$, or $h_1r_1 = h_2r_2$.<br>$4\\times r = h_2\\times2r$<br>$h_2 = \\dfrac42 = 2$ cm.",
       "trick": "$h\\propto1/r$ (capillary rise): doubling radius halves the rise."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Mercury-glass has an obtuse angle of contact ($\\approx 140^\\circ$), which makes $\\cos\\theta$ negative, giving depression instead of rise.",
+      "explanation": "Capillary rise formula: $h = \\dfrac{2T\\cos\\theta}{\\rho g r}$, where $T$ is surface tension, $\\theta$ the angle of contact, $\\rho$ the density and $r$ the tube radius.<br>The sign of $h$ depends on $\\cos\\theta$.<br>If $\\theta$ is acute, $\\cos\\theta$ is positive and the liquid rises, like water in glass.<br>If $\\theta$ is obtuse, $\\cos\\theta$ is negative, so $h$ is negative and the liquid goes down (depression).<br>For mercury and glass $\\theta \\approx 140^\\circ$. This is obtuse (greater than 90°), so mercury is depressed.<br>At exactly 90°, $\\cos\\theta = 0$ and there would be no rise or fall.",
       "trick": "Obtuse contact angle $\\Rightarrow\\cos\\theta<0\\Rightarrow$ depression, not rise."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Molecular attraction weakens with rising temperature, so surface tension decreases (it becomes zero at the critical temperature).",
+      "explanation": "Surface tension comes from the attraction between the molecules of a liquid (cohesive force).<br>When temperature increases, the molecules move faster and this attraction becomes weaker.<br>So the surface is pulled together less strongly, and surface tension decreases.<br>It becomes zero at the critical temperature, where there is no longer a surface between liquid and vapour.",
       "trick": "Heat weakens molecular attraction $\\Rightarrow$ surface tension falls with temperature."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Volume conservation: $R^3 = 8r^3 \\Rightarrow r=R/2$. Total new area $=8(4\\pi r^2)=8\\times4\\pi (R/2)^2=8\\pi R^2$, which is $2\\times$ the original area $4\\pi R^2$, so surface energy doubles.",
+      "explanation": "Surface energy = $T\\times$ surface area, where $T$ is surface tension. $T$ is fixed, so we compare areas.<br>The total volume stays the same. Let $r$ be the radius of each small drop.<br>$\\dfrac43\\pi R^3 = 8\\times\\dfrac43\\pi r^3$, so $R^3 = 8r^3$ and $r = \\dfrac R2$<br>Original area $= 4\\pi R^2$<br>New area $= 8\\times4\\pi r^2 = 8\\times4\\pi\\times\\dfrac{R^2}{4} = 8\\pi R^2$<br>Ratio $= \\dfrac{8\\pi R^2}{4\\pi R^2} = 2$<br>So the surface energy becomes twice the original.",
       "trick": "Volume fixed, area up on splitting $\\Rightarrow$ smaller drops mean more surface energy."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For an incompressible fluid, the mass flowing per second must be the same everywhere along the tube, giving $A_1v_1=A_2v_2$.",
+      "explanation": "Conservation of mass: fluid is not created or destroyed inside the tube, so the mass entering per second equals the mass leaving per second.<br>Mass flowing per second $= \\rho Av$, where $\\rho$ is density, $A$ is area and $v$ is speed.<br>So $\\rho_1A_1v_1 = \\rho_2A_2v_2$.<br>For an incompressible fluid the density is the same everywhere, so it cancels: $A_1v_1 = A_2v_2$.<br>Do not mix this up with energy: conservation of energy gives Bernoulli's theorem.",
       "trick": "Continuity equation $Av=$const is just mass conservation for incompressible flow."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Upthrust $=20-15=5$ N $= $ weight of water displaced. Relative density $=\\dfrac{\\text{weight in air}}{\\text{upthrust}}=\\dfrac{20}{5}=4$.",
+      "explanation": "Archimedes' principle: the loss of weight of a body in water (upthrust) equals the weight of the water it displaces.<br>Relative density = density of body / density of water. A fully immersed body displaces its own volume of water, so<br>relative density $= \\dfrac{\\text{weight in air}}{\\text{loss of weight in water}}$<br>Loss of weight $= 20 - 15 = 5$ N<br>Relative density $= \\dfrac{20}{5} = 4$ (it has no unit).",
       "trick": "Relative density $=$ weight in air $\\div$ (weight in air $-$ weight in water)."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$R_e = \\rho vd/\\eta$; flow is laminar for $R_e$ below roughly 1000 and turbulent above about 2000, with an unstable region in between.",
+      "explanation": "Reynolds number tells us whether a flow is smooth or disturbed: $R_e = \\dfrac{\\rho vd}{\\eta}$.<br>Here $\\rho$ is density, $v$ the speed of flow, $d$ the pipe diameter and $\\eta$ the viscosity.<br>$R_e$ less than about 1000: laminar (smooth, layer by layer) flow.<br>$R_e$ between 1000 and 2000: unsteady flow, which may change from one type to the other.<br>$R_e$ greater than 2000: turbulent (irregular) flow.<br>So laminar flow needs $R_e$ less than about 1000. The formula contains $\\eta$, so it is not independent of viscosity.",
       "trick": "Recall cutoffs: $R_e<1000$ laminar, $R_e>2000$ turbulent, in between unstable."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "At terminal velocity, weight $=$ upthrust $+$ viscous drag, so the net force (and hence acceleration) is zero and velocity stays constant.",
+      "explanation": "Three forces act on the falling ball: weight (down), upthrust of the liquid (up) and viscous force (up).<br>The viscous force increases as the ball speeds up.<br>After some time, weight = upthrust + viscous force, so the net force on the ball is zero.<br>By Newton's laws, zero net force means zero acceleration, so the velocity stays constant. This is the terminal velocity.<br>None of the three forces becomes zero. They only balance each other.",
       "trick": "Terminal velocity $\\Rightarrow$ constant speed $\\Rightarrow$ net force $=0$ (weight $=$ upthrust $+$ drag)."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "From $F=\\eta A\\,dv/dx$, $\\eta = \\dfrac{F\\,dx}{A\\,dv}$, units N m/(m$^2$·m s$^{-1}$) = N s m$^{-2}$ = Pa s (also called poiseuille).",
+      "explanation": "Newton's formula for viscous force: $F = \\eta A\\dfrac{dv}{dx}$.<br>Here $F$ is the force, $A$ the area of the layer and $\\dfrac{dv}{dx}$ the velocity gradient (change of speed with distance between layers).<br>So $\\eta = \\dfrac{F}{A\\,(dv/dx)}$<br>Unit of $\\dfrac{dv}{dx}$ = m s$^{-1}$ / m = s$^{-1}$<br>Unit of $\\eta = \\dfrac{\\text{N}}{\\text{m}^2\\times\\text{s}^{-1}}$ = N m$^{-2}$ s<br>N m$^{-2}$ is the pascal (Pa), so the unit is Pa s.",
       "trick": "$\\eta$'s SI unit is poiseuille $=$ Pa s; derive from $F=\\eta A\\,dv/dx$."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A venturimeter uses the pressure difference between a wide and a narrow section (Bernoulli's principle) to determine the flow speed of a liquid.",
+      "explanation": "A venturimeter is a tube with a wide part and a narrow part (throat), and it is fitted in the pipe carrying the liquid.<br>The liquid moves faster in the narrow part, so by Bernoulli's theorem the pressure there is lower.<br>The pressure difference between the two parts is measured.<br>The two areas are known, so $A_1v_1 = A_2v_2$ and Bernoulli's theorem together give the speed of flow.<br>So it measures the speed of flow of a liquid, not viscosity, density or surface tension.",
       "trick": "Venturimeter uses pressure drop at a constriction to find flow speed."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "This is the statement of Pascal's law, which is the working principle of hydraulic lifts, jacks and brakes.",
+      "explanation": "Pascal's law: a change in pressure applied to an enclosed fluid is passed on undiminished (without getting smaller) to every point of the fluid and to the walls of the container.<br>A fluid at rest pushes equally in all directions, so the pressure does not act only along the direction in which it was applied.<br>It does not become weaker with distance, so the \"decreases\" option is wrong.<br>The law holds for all fluids at rest, that is, both liquids and gases.<br>Hydraulic lifts, jacks and brakes use this law.",
       "trick": "Pascal's law: pressure transmits equally, undiminished, in every direction."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "By definition, standard atmospheric pressure supports a mercury column 76 cm high.",
+      "explanation": "Pressure of a liquid column: $P = \\rho gh$, so $h = \\dfrac{P}{\\rho g}$.<br>For mercury, density $\\rho = 13.6\\times10^3$ kg m$^{-3}$ and $g = 9.8$ m s$^{-2}$.<br>$h = \\dfrac{1.013\\times10^5}{13.6\\times10^3\\times9.8}$<br>$h = \\dfrac{101300}{133280} \\approx 0.76$ m<br>$h = 76$ cm. This value is worth remembering: 1 atm = 76 cm of mercury.",
       "trick": "Memorise: 1 atm $=1.013\\times10^5$ Pa $=76$ cm of Hg."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P=\\rho gh$ depends only on the depth and density of the liquid, not on the shape or cross-section of the container. This is the hydrostatic paradox.",
+      "explanation": "Pressure due to a liquid at depth $h$: $P = \\rho gh$, where $\\rho$ is the density of the liquid and $g$ is the acceleration due to gravity.<br>The formula has no term for the shape of the vessel or the amount of water.<br>All three vessels hold water (same $\\rho$) to the same height (same $h$), so $P$ on the base is the same for all.<br>It is tempting to choose the wide vessel because it holds more water, but the extra water is supported by the sloping walls, not by the base.<br>This result is called the hydrostatic paradox.",
       "trick": "Hydrostatic paradox: $P=\\rho gh$ ignores container shape. Same base pressure everywhere."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Gauge pressure $=$ absolute pressure $-$ atmospheric pressure, so absolute pressure $=200+100=300$ kPa.",
+      "explanation": "A gauge reads only the extra pressure above atmospheric pressure. This is called gauge pressure.<br>Absolute pressure is the total pressure: $P = P_{gauge} + P_{atm}$.<br>Given: $P_{gauge} = 200$ kPa, $P_{atm} = 100$ kPa.<br>$P = 200 + 100 = 300$ kPa.",
       "trick": "Absolute $=$ gauge $+$ atmospheric. Always add the two given pressures."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\Delta P = \\frac12\\rho(v_2^2-v_1^2) = \\frac12\\times1000\\times(16-1)=7500$ Pa.",
+      "explanation": "Bernoulli's equation for a horizontal tube (same height): $P_1 + \\tfrac12\\rho v_1^2 = P_2 + \\tfrac12\\rho v_2^2$.<br>Here $P$ is pressure, $\\rho$ is density and $v$ is speed. Take 1 as the wide part and 2 as the narrow part.<br>Rearrange: $P_1 - P_2 = \\tfrac12\\rho(v_2^2 - v_1^2)$<br>Put $v_1 = 1$ m/s and $v_2 = 4$ m/s:<br>$P_1 - P_2 = \\tfrac12\\times1000\\times(4^2 - 1^2)$<br>$= 500\\times(16 - 1) = 500\\times15$<br>$= 7500$ Pa.",
       "trick": "Bernoulli (horizontal): $\\Delta P=\\frac12\\rho(v_2^2-v_1^2)$. Square the speeds, subtract, halve."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Faster flow over the top means lower pressure there (Bernoulli's theorem); the resulting pressure difference produces the net upward lift force.",
+      "explanation": "Bernoulli's principle: at nearly the same height, $P + \\tfrac12\\rho v^2 = $ constant. So where the speed $v$ is higher, the pressure $P$ is lower.<br>Air above the wing moves faster, so the pressure above is lower.<br>Air below the wing moves slower, so the pressure below is higher.<br>The higher pressure below pushes the wing up more than the lower pressure above pushes it down.<br>The result is a net upward force, called lift.",
       "trick": "Faster air on top (Bernoulli) $\\Rightarrow$ lower pressure there $\\Rightarrow$ net lift up."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Poiseuille's equation gives volume flow rate $\\propto r^4$; doubling $r$ increases the rate by $2^4=16$ times.",
+      "explanation": "Poiseuille's equation: $Q = \\dfrac{\\pi Pr^4}{8\\eta L}$.<br>Here $Q$ is the volume flowing per second, $P$ the pressure difference, $r$ the radius, $\\eta$ the viscosity and $L$ the length of the tube.<br>Only $r$ changes, so $Q \\propto r^4$.<br>New radius $= 2r$, so $\\dfrac{Q'}{Q} = \\left(\\dfrac{2r}{r}\\right)^4 = 2^4 = 16$<br>The flow rate becomes 16 times.",
       "trick": "Poiseuille: rate $\\propto r^4$. Doubling radius gives $2^4=16\\times$ flow."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\eta = \\dfrac{2r^2(\\rho-\\sigma)g}{9v_t} = \\dfrac{2\\times(10^{-3})^2\\times9000\\times10}{9\\times0.02} = \\dfrac{0.18}{0.18}=1$ Pa s.",
+      "explanation": "Terminal velocity formula: $v_t = \\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}$.<br>Here $r$ is the radius, $(\\rho-\\sigma)$ the density difference between sphere and liquid, and $\\eta$ the viscosity.<br>Rearrange: $\\eta = \\dfrac{2r^2(\\rho-\\sigma)g}{9v_t}$<br>Put $r = 1$ mm $= 10^{-3}$ m, so $r^2 = 10^{-6}$ m$^2$:<br>$\\eta = \\dfrac{2\\times10^{-6}\\times9000\\times10}{9\\times0.02}$<br>Top $= 0.18$ and bottom $= 0.18$<br>$\\eta = 1$ Pa s.",
       "trick": "Terminal velocity: $\\eta=2r^2(\\rho-\\sigma)g/(9v_t)$. Direct plug-in, watch mm$\\to$m."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Surface energy released when the area decreases on coalescence is converted mainly into heat, slightly warming the resulting drop.",
+      "explanation": "Surface energy = $T\\times$ surface area, where $T$ is the surface tension.<br>One large drop has less surface area than the many small drops that formed it, so the surface energy decreases.<br>Energy cannot be destroyed (conservation of energy). The energy released goes to the molecules of the liquid as heat.<br>So the temperature of the liquid rises slightly.<br>Surface tension depends on the liquid and its temperature, and the total mass does not change, so those options are wrong.",
       "trick": "Coalescence: lost surface energy $\\to$ heat, slightly warms the merged drop."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$h=\\dfrac{2T\\cos\\theta}{\\rho g r}$; a lower surface tension $T$ directly gives a smaller rise $h$.",
+      "explanation": "Capillary rise formula: $h = \\dfrac{2T\\cos\\theta}{\\rho g r}$.<br>Here $T$ is surface tension, $\\theta$ the angle of contact, $\\rho$ the density and $r$ the tube radius.<br>The tube is the same and the density hardly changes. For water in clean glass $\\theta$ is already near $0^\\circ$, so $\\cos\\theta$ is already close to its largest value, 1.<br>So $h \\propto T$. Detergent lowers $T$, so $h$ becomes smaller.<br>Detergent does help wetting, but this cannot raise $\\cos\\theta$ above 1, so the rise is not greater.",
       "trick": "$h\\propto T$ directly (capillary rise). Lower $T$ from detergent means smaller $h$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$v = \\dfrac{R_e\\,\\eta}{\\rho d} = \\dfrac{2000\\times10^{-3}}{1000\\times0.02} = \\dfrac{2}{20}=0.1$ m/s.",
+      "explanation": "Reynolds number: $R_e = \\dfrac{\\rho vd}{\\eta}$, where $\\rho$ is density, $v$ is speed, $d$ is pipe diameter and $\\eta$ is viscosity.<br>Turbulence starts when $R_e = 2000$, so we find $v$ at this value.<br>Rearrange: $v = \\dfrac{R_e\\,\\eta}{\\rho d}$<br>Put $d = 2$ cm $= 0.02$ m:<br>$v = \\dfrac{2000\\times10^{-3}}{1000\\times0.02} = \\dfrac{2}{20}$<br>$v = 0.1$ m/s.",
       "trick": "Set $R_e=2000$, solve $v=R_e\\eta/(\\rho d)$ for the turbulence threshold speed."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In liquids, weaker intermolecular cohesion at higher temperature lowers viscosity; in gases, viscosity arises from molecular momentum transfer, which increases with temperature, so gas viscosity rises.",
+      "explanation": "Viscosity is the internal friction between layers of a fluid moving at different speeds. Its cause is different in liquids and gases.<br>Liquids: viscosity comes mainly from attraction between molecules (cohesion). Heating weakens this attraction, so viscosity decreases.<br>Gases: viscosity comes from molecules moving from one layer to another and carrying momentum with them. Heating makes them move faster, so more momentum is exchanged and viscosity increases.<br>So the answer is: decreases; increases.",
       "trick": "Liquids: viscosity falls with heat (weaker cohesion); gases: rises (more molecular collisions)."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "At the common interface, pressures balance: $\\rho_{oil}gh_{oil}=\\rho_{water}gh_{water}$, so $\\rho_{oil}=1000\\times8/10=800$ kg m$^{-3}$.",
+      "explanation": "Pressure due to a liquid column: $P = \\rho gh$, where $\\rho$ is density and $h$ is the height of the column.<br>At the level of the common interface, the pressure is the same in both arms. Atmospheric pressure acts on both arms, so it cancels.<br>$\\rho_{oil}\\,g\\,h_{oil} = \\rho_{water}\\,g\\,h_{water}$<br>Cancel $g$: $\\rho_{oil}\\times10 = 1000\\times8$ (heights in cm on both sides)<br>$\\rho_{oil} = \\dfrac{8000}{10} = 800$ kg m$^{-3}$.<br>Check: the oil column is taller, so oil must be less dense than water.",
       "trick": "U-tube balance: $\\rho_1h_1=\\rho_2h_2$ at the common interface. Cross-multiply."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Range $=2\\sqrt{h(H-h)}$, which is maximised at $h=H/2$, giving the maximum range equal to $H$.",
+      "explanation": "Speed of water at the hole (Torricelli's law): $v = \\sqrt{2gh}$, where $h$ is the depth of the hole below the surface.<br>The hole is at height $(H-h)$ above the ground. Time to fall: $t = \\sqrt{\\dfrac{2(H-h)}{g}}$<br>Range = horizontal speed $\\times$ time $= \\sqrt{2gh}\\times\\sqrt{\\dfrac{2(H-h)}{g}} = 2\\sqrt{h(H-h)}$<br>$h$ and $(H-h)$ add up to $H$, which is fixed. The product of two numbers with a fixed sum is largest when they are equal.<br>So $h = H - h$, which gives $h = \\dfrac H2$.<br>The maximum range is $2\\sqrt{\\dfrac H2\\times\\dfrac H2} = H$.",
       "trick": "Efflux range $=2\\sqrt{h(H-h)}$ is maximised at $h=H/2$ (like projectile symmetry)."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The relative air speeds on the two sides of the spinning ball differ, so by Bernoulli's principle the pressures differ, producing a net sideways (Magnus) force that curves the path.",
+      "explanation": "Bernoulli's principle: where air moves faster, its pressure is lower.<br>A spinning ball drags a thin layer of air around with it.<br>On one side this air moves along with the air flowing past the ball, so the speed there is higher and the pressure is lower.<br>On the other side it moves against the flow, so the speed is lower and the pressure is higher.<br>The ball is pushed from the high pressure side to the low pressure side, so its path curves. This is called the Magnus effect.<br>Gravity acts the same way on a spinning or non-spinning ball, so it is not the cause.",
       "trick": "Spin makes air speeds unequal on two sides $\\Rightarrow$ Bernoulli pressure gap $\\Rightarrow$ Magnus curve."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Rate $\\propto P/L$; doubling both $P$ and $L$ leaves the ratio $P/L$, and hence the flow rate, unchanged.",
+      "explanation": "Poiseuille's equation: $Q = \\dfrac{\\pi Pr^4}{8\\eta L}$.<br>Here $Q$ is the volume flowing per second, $P$ the pressure difference, $r$ the radius, $\\eta$ the viscosity and $L$ the length of the tube.<br>$r$ and $\\eta$ are unchanged, so $Q \\propto \\dfrac PL$.<br>New pressure difference $= 2P$ and new length $= 2L$.<br>$\\dfrac{Q'}{Q} = \\dfrac{2P/2L}{P/L} = 1$<br>So the flow rate is unchanged.",
       "trick": "Poiseuille rate $\\propto P/L$. Doubling both leaves the ratio, hence rate, unchanged."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$T=\\dfrac{h\\rho g r}{2\\cos\\theta}=\\dfrac{0.03\\times1000\\times10\\times0.0005}{2}=0.075$ N/m.",
+      "explanation": "Capillary rise formula: $h = \\dfrac{2T\\cos\\theta}{\\rho g r}$.<br>Here $T$ is surface tension, $\\theta$ the angle of contact, $\\rho$ the density and $r$ the tube radius.<br>Rearrange: $T = \\dfrac{h\\rho g r}{2\\cos\\theta}$<br>Change to SI units: $h = 3$ cm $= 0.03$ m, $r = 0.5$ mm $= 0.0005$ m. Also $\\cos0^\\circ = 1$.<br>$T = \\dfrac{0.03\\times1000\\times10\\times0.0005}{2\\times1} = \\dfrac{0.15}{2}$<br>$T = 0.075$ N/m.",
       "trick": "$T=h\\rho gr/(2\\cos\\theta)$: rearranged capillary-rise formula, plug and simplify."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Fraction submerged $=\\rho_{ice}/\\rho_{sea}=900/1030\\approx0.874$; fraction above the surface $\\approx1-0.874=0.126=12.6\\%$.",
+      "explanation": "Law of floatation: the weight of the liquid displaced equals the weight of the floating body.<br>Let $V$ be the total volume and $V_s$ the volume under water.<br>$\\rho_{sea}V_s g = \\rho_{ice}Vg$, so $\\dfrac{V_s}{V} = \\dfrac{\\rho_{ice}}{\\rho_{sea}}$<br>Fraction under water $= \\dfrac{900}{1030} \\approx 0.874$, which is 87.4%.<br>Fraction above water $= 1 - 0.874 = 0.126 = 12.6\\%$.<br>Be careful: 87.4% is also an option, but it is the part under water.",
       "trick": "Fraction above $=1-\\rho_{ice}/\\rho_{sea}$. Compute the density ratio first."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Hydraulic lifts, brakes and jacks all transmit an applied pressure through an enclosed fluid (Pascal's law); a venturimeter instead measures flow speed using the pressure drop predicted by Bernoulli's theorem.",
+      "explanation": "Pascal's law: pressure applied to an enclosed fluid is passed on equally to every part of the fluid.<br>A hydraulic lift, a hydraulic jack and hydraulic brakes all use this. A small force on a small piston creates a pressure, and the same pressure on a large piston gives a large force.<br>A venturimeter does a different job. It measures the speed of a flowing liquid from the pressure drop at a narrow section.<br>That pressure drop is explained by Bernoulli's principle (higher speed, lower pressure), not by Pascal's law.<br>So the venturimeter is the answer.",
       "trick": "Pascal's law devices transmit pressure (lift, brake, jack); venturimeter is Bernoulli-based."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Since $\\Delta P=4T/r$, a smaller radius gives a larger excess pressure; air therefore flows from the high-pressure smaller bubble into the larger, lower-pressure one until the smaller bubble empties and collapses.",
+      "explanation": "Excess pressure inside a soap bubble: $\\Delta P = \\dfrac{4T}{r}$, where $T$ is surface tension and $r$ is the radius.<br>Both bubbles are made of the same soap solution, so $T$ is the same and $\\Delta P \\propto \\dfrac1r$.<br>So the smaller bubble has the higher pressure inside.<br>Air flows from high pressure to low pressure, that is, from the smaller bubble to the larger one.<br>As the smaller bubble shrinks, its $r$ decreases and its pressure rises further, so the flow continues until it collapses.",
       "trick": "Smaller bubble has higher $\\Delta P=4T/r$ $\\Rightarrow$ air flows small $\\to$ large."
     }
   ]

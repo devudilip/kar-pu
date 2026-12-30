@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$R \\propto A^{1/3}$; ratio $= \\dfrac{64^{1/3}}{8^{1/3}} = \\dfrac{4}{2} = 2$ times.",
+      "explanation": "Nuclear radius formula: $R = R_0A^{1/3}$, where $R$ is the radius, $A$ is the mass number and $R_0 \\approx 1.2$ fm is the same constant for all nuclei.<br>Divide the two radii, so $R_0$ cancels: $\\dfrac{R_1}{R_2} = \\dfrac{64^{1/3}}{8^{1/3}}$<br>The power $1/3$ means cube root: $64^{1/3} = 4$ (since $4^3 = 64$) and $8^{1/3} = 2$ (since $2^3 = 8$).<br>$\\dfrac{R_1}{R_2} = \\dfrac{4}{2} = 2$<br>So the bigger nucleus has 2 times the radius.",
       "trick": "$R\\propto A^{1/3}$. Cube-root the mass-number ratio to get the radius ratio."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "60 days $= 3$ half-lives; fraction remaining $= (1/2)^3 = 1/8$.",
+      "explanation": "Half-life $T_{1/2}$ is the time in which half of the radioactive nuclei decay.<br>Formula: $\\dfrac{N}{N_0} = \\left(\\dfrac{1}{2}\\right)^n$, where $N_0$ is the starting number, $N$ is the number left and $n$ is the number of half-lives.<br>Number of half-lives: $n = \\dfrac{t}{T_{1/2}} = \\dfrac{60 \\text{ days}}{20 \\text{ days}} = 3$<br>Fraction left: $\\left(\\dfrac{1}{2}\\right)^3 = \\dfrac{1}{8}$<br>Check: after 20 days $1/2$ is left, after 40 days $1/4$, after 60 days $1/8$.",
       "trick": "Count half-lives ($t/T_{1/2}$), then remaining fraction is $(1/2)^n$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The BE/A curve peaks near $A \\approx 56$ (iron group), which is why iron-group nuclei are the most stable.",
+      "explanation": "Binding energy per nucleon (BE/A) is the total binding energy divided by the mass number $A$. It tells how tightly each proton or neutron is held in the nucleus.<br>It is low for very light nuclei: about 1.1 MeV for $A = 2$.<br>It rises to a maximum of about 8.8 MeV near $A = 56$ (iron).<br>It then falls slowly to about 7.6 MeV for $A = 238$ (uranium), because the repulsion between the many protons weakens the binding.<br>So the maximum is around mass number 56, and nuclei near iron are the most stable.",
       "trick": "BE/A peaks near $A\\approx56$ (iron), the most stable nucleus zone."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\beta^-$ decay: $n \\to p + e^- + \\bar{\\nu}$; the atomic number increases by 1 while mass number stays the same.",
+      "explanation": "In beta-minus decay, one neutron inside the nucleus changes into a proton: $n \\to p + e^- + \\bar{\\nu}$<br>Here $e^-$ is the electron (the beta particle) and $\\bar{\\nu}$ is the antineutrino.<br>There is one more proton, so the atomic number $Z$ increases by 1.<br>One neutron is replaced by one proton, so the mass number $A$ stays the same.<br>The option with a proton changing to a neutron and emitting a positron is beta-plus decay, not beta-minus.",
       "trick": "$\\beta^-$: neutron becomes proton, so $Z$ up by 1, $A$ unchanged."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By $E = \\Delta m c^2$, 1 u $= 1.66\\times10^{-27}$ kg corresponds to 931.5 MeV.",
+      "explanation": "Einstein's mass-energy relation: $E = mc^2$, where $m$ is the mass and $c = 3\\times10^8$ m/s is the speed of light.<br>Mass: $1 \\text{ u} = 1.66\\times10^{-27}$ kg<br>Energy: $E = 1.66\\times10^{-27}\\times(3\\times10^8)^2 \\approx 1.49\\times10^{-10}$ J<br>Change to MeV using $1 \\text{ MeV} = 1.6\\times10^{-13}$ J: $E \\approx \\dfrac{1.49\\times10^{-10}}{1.6\\times10^{-13}} \\approx 931$ MeV<br>With more exact values of the constants, this comes to 931.5 MeV. Remember this number, as it is used in all binding energy problems.",
       "trick": "1 u equals 931.5 MeV, the single most memorised nuclear conversion factor."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Activity halves every half-life: after 2 half-lives, $8000\\times(1/2)^2 = 2000$ dps.",
+      "explanation": "Activity is the number of nuclei decaying per second. It is given by $R = \\lambda N$, where $\\lambda$ is the decay constant and $N$ is the number of nuclei left.<br>Since $N$ becomes half in every half-life, the activity also becomes half.<br>Formula: $R = R_0\\left(\\dfrac{1}{2}\\right)^n$, where $R_0$ is the starting activity and $n$ is the number of half-lives.<br>$R = 8000\\times\\left(\\dfrac{1}{2}\\right)^2 = \\dfrac{8000}{4} = 2000$ dps<br>Check: 8000 becomes 4000 after one half-life, then 2000 after two.",
       "trick": "Activity halves every half-life, exactly like the nuclei count itself."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\lambda = 0.693/T_{1/2}$ and $\\tau = 1/\\lambda$, so $\\tau = T_{1/2}/0.693 \\approx 1.44\\,T_{1/2}$.",
+      "explanation": "Mean life $\\tau$ is the average life of all the nuclei in the sample. Half-life $T_{1/2}$ is the time in which half of them decay. Both depend on the decay constant $\\lambda$.<br>Half-life formula: $T_{1/2} = \\dfrac{0.693}{\\lambda}$, so $\\lambda = \\dfrac{0.693}{T_{1/2}}$<br>Mean life formula: $\\tau = \\dfrac{1}{\\lambda}$<br>Put $\\lambda$ into the second formula: $\\tau = \\dfrac{T_{1/2}}{0.693} \\approx 1.44\\,T_{1/2}$<br>The option $\\tau = 0.693\\,T_{1/2}$ is wrong because it makes the mean life shorter than the half-life. The mean life is always longer.",
       "trick": "$\\tau=T_{1/2}/0.693\\approx1.44\\,T_{1/2}$. Mean life is always a bit longer."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Fission products (medium mass number) lie closer to the peak of the BE/A curve, so they are more tightly bound per nucleon than uranium; this difference in BE/A, multiplied by $A$, appears as released energy.",
+      "explanation": "Binding energy per nucleon (BE/A) is the energy needed to pull out one nucleon, on average. A higher BE/A means a more tightly bound nucleus.<br>For uranium, BE/A is about 7.6 MeV.<br>For the medium-size nuclei formed in fission, BE/A is about 8.5 MeV.<br>So the nucleons are more tightly bound in the products than they were in uranium.<br>When nucleons become more tightly bound, the extra binding energy is given out. Here it is about 0.9 MeV for each nucleon.<br>The total mass becomes slightly less, not more, and this lost mass is what appears as energy ($E = \\Delta m\\,c^2$).",
       "trick": "Fission releases energy because products sit HIGHER on the BE/A curve."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Alpha emission: $Z\\to Z-2$, $A\\to A-4$. Beta-minus emission: $Z\\to Z+1$ (mass number unchanged). Net: $A-4$, $Z-2+1 = Z-1$.",
+      "explanation": "$A$ is the mass number (protons + neutrons) and $Z$ is the atomic number (protons).<br>An alpha particle is a helium nucleus $^4_2\\text{He}$, so it takes away 4 from $A$ and 2 from $Z$.<br>After alpha emission: mass number $= A-4$, atomic number $= Z-2$<br>In beta-minus emission a neutron changes into a proton, so $Z$ increases by 1 and $A$ does not change.<br>After beta emission: mass number $= A-4$, atomic number $= Z-2+1 = Z-1$<br>The resulting nucleus is $^{A-4}_{Z-1}Y$.",
       "trick": "Alpha then beta: net $A-4$, $Z-1$. Combine the two shift rules in order."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Since $R\\propto A^{1/3}$, volume $\\propto A$, and mass $\\propto A$, so density (mass/volume) is nearly constant, independent of $A$, for all nuclei.",
+      "explanation": "Density = mass / volume. Find both for a nucleus of mass number $A$.<br>Mass $= mA$, where $m$ is the mass of one nucleon.<br>Radius: $R = R_0A^{1/3}$, where $R_0 \\approx 1.2$ fm is a constant.<br>Volume $= \\dfrac{4}{3}\\pi R^3 = \\dfrac{4}{3}\\pi R_0^3A$<br>Density $= \\dfrac{mA}{\\frac{4}{3}\\pi R_0^3A} = \\dfrac{3m}{4\\pi R_0^3}$<br>$A$ cancels, so the density does not depend on the mass number. It is about $2.3\\times10^{17}$ kg/m$^3$ for all nuclei.",
       "trick": "Nuclear density is constant for ALL nuclei, since $R\\propto A^{1/3}$ cancels volume against mass."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$N = N_0e^{-\\lambda\\tau} = N_0e^{-1} \\approx 0.37N_0$ remain, so decayed fraction $= N_0 - 0.37N_0 = 0.63N_0$.",
+      "explanation": "Law of radioactive decay: $N = N_0e^{-\\lambda t}$, where $N_0$ is the starting number of nuclei, $N$ is the number left after time $t$ and $\\lambda$ is the decay constant.<br>Mean life: $\\tau = \\dfrac{1}{\\lambda}$, so at $t = \\tau$ we get $\\lambda t = \\lambda\\times\\dfrac{1}{\\lambda} = 1$<br>Nuclei left: $N = N_0e^{-1} = \\dfrac{N_0}{2.718} \\approx 0.37N_0$<br>Nuclei decayed $= N_0 - 0.37N_0 = 0.63N_0$<br>Note: $0.37N_0$ is the number left. The question asks for the number decayed.",
       "trick": "After one mean life, about 63% has decayed ($1-1/e$), not 50%."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$R \\propto A^{1/3}$; ratio $= (1/8)^{1/3} = 1/2$, i.e. 1:2.",
+      "explanation": "Nuclear radius formula: $R = R_0A^{1/3}$, where $A$ is the mass number and $R_0$ is a constant, the same for all nuclei.<br>Divide the two radii, so $R_0$ cancels: $\\dfrac{R_1}{R_2} = \\left(\\dfrac{A_1}{A_2}\\right)^{1/3}$<br>Put in $A_1 : A_2 = 1 : 8$: $\\dfrac{R_1}{R_2} = \\left(\\dfrac{1}{8}\\right)^{1/3}$<br>The cube root of 8 is 2, so $\\dfrac{R_1}{R_2} = \\dfrac{1}{2}$<br>The ratio of the radii is 1:2.",
       "trick": "Cube-root the mass-number ratio directly for the radius ratio, no shortcuts skipped."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Mass defect $\\Delta m = Zm_p + Nm_n - M_{nucleus}$; this 'missing' mass appears as the binding energy holding the nucleus together.",
+      "explanation": "A nucleus always has a little less mass than its protons and neutrons have when they are separate. This difference is called the mass defect.<br>Formula: $\\Delta m = [Zm_p + (A-Z)m_n] - M$<br>Here $Z$ is the number of protons, $A-Z$ is the number of neutrons, $m_p$ and $m_n$ are the masses of one proton and one neutron, and $M$ is the actual mass of the nucleus.<br>The missing mass was given out as energy when the nucleus formed. This energy, $\\Delta m\\,c^2$, is the binding energy of the nucleus.<br>It is not the mass lost in radioactive decay. Even a stable nucleus has a mass defect.",
       "trick": "Mass defect is (sum of free nucleon masses) minus actual nucleus mass, always positive."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Control rods absorb neutrons, allowing the number of neutrons causing further fission to be regulated so the chain reaction proceeds at a steady, controlled rate.",
+      "explanation": "Each fission of uranium-235 is started by one neutron and gives out 2 or 3 new neutrons.<br>If all of these caused more fissions, the reaction would grow very fast and go out of control.<br>Cadmium and boron absorb neutrons easily, so rods made of them take away the extra neutrons.<br>On average, one neutron from each fission is then left to cause the next fission, and the reaction stays steady.<br>Do not mix this up with the other parts: the moderator slows down neutrons, and the coolant carries away heat.",
       "trick": "Control rods are neutron absorbers, keeping the chain reaction at $k=1$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Combining light nuclei (low BE/A) into a heavier nucleus (higher BE/A, closer to the peak) releases the difference in binding energy as energy.",
+      "explanation": "Fusion means light nuclei joining to form a heavier nucleus.<br>Binding energy per nucleon (BE/A) tells how tightly each nucleon is held. It is low for very light nuclei and higher for heavier ones, up to iron.<br>Example: BE/A is about 1.1 MeV for deuterium ($^2_1\\text{H}$) and about 7.1 MeV for helium ($^4_2\\text{He}$).<br>So when light nuclei combine, each nucleon becomes more tightly bound, and the extra binding energy is given out.<br>The option 'mass increases' is wrong. The total mass decreases, and the lost mass appears as energy ($E = \\Delta m\\,c^2$).",
       "trick": "Fusion works because the combined nucleus also sits HIGHER on the BE/A curve."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$T_{1/2} = 0.693/\\lambda = 0.693/0.0231 \\approx 30$ days.",
+      "explanation": "Half-life formula: $T_{1/2} = \\dfrac{\\ln 2}{\\lambda} = \\dfrac{0.693}{\\lambda}$, where $T_{1/2}$ is the time in which half the nuclei decay and $\\lambda$ is the decay constant.<br>Put in $\\lambda = 0.0231$ per day: $T_{1/2} = \\dfrac{0.693}{0.0231}$<br>Multiply top and bottom by 10000: $T_{1/2} = \\dfrac{6930}{231} = 30$<br>Since $\\lambda$ is in day$^{-1}$, the answer is in days: $T_{1/2} = 30$ days.",
       "trick": "$T_{1/2}=0.693/\\lambda$. Always divide 0.693 by the given decay constant."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "87.5% decayed means 12.5% $= 1/8$ remains $= (1/2)^3$, which takes 3 half-lives, i.e. $3T$.",
+      "explanation": "Half-life $T$ is the time in which half of the nuclei decay.<br>Formula: fraction left $= \\left(\\dfrac{1}{2}\\right)^n$, where $n$ is the number of half-lives.<br>Percentage left $= 100\\% - 87.5\\% = 12.5\\%$<br>As a fraction: $\\dfrac{12.5}{100} = \\dfrac{1}{8} = \\left(\\dfrac{1}{2}\\right)^3$, so $n = 3$<br>Time taken $= 3T$<br>Quick check by halving: $100\\%$, then $50\\%$ after $T$, $25\\%$ after $2T$, $12.5\\%$ after $3T$.",
       "trick": "12.5% remaining is exactly $(1/2)^3$. Always 3 half-lives, memorise the ladder."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Gamma decay is simply the emission of a high-energy photon as an excited nucleus drops to a lower energy state; no particle is ejected, so $A$ and $Z$ are both unchanged.",
+      "explanation": "$A$ is the mass number (protons + neutrons) and $Z$ is the atomic number (protons).<br>After an alpha or beta decay, the new nucleus is often left with extra energy. It is then called an excited nucleus.<br>It loses this extra energy by giving out a gamma ray, which is a high-energy photon.<br>A photon has no charge and carries away no proton or neutron.<br>So both $A$ and $Z$ remain unchanged.<br>The other options describe other decays: $A$ less by 4 and $Z$ less by 2 is alpha decay, and $Z$ more by 1 is beta-minus decay.",
       "trick": "Gamma decay changes NEITHER $A$ nor $Z$, pure de-excitation, no particle lost."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Mass number drops by $238-206=32$, requiring $32/4=8$ alpha particles, which alone would drop $Z$ by 16 (to 76). To reach $Z=82$, 6 beta particles (each raising $Z$ by 1) are also needed.",
+      "explanation": "One alpha emission lowers the mass number $A$ by 4 and the atomic number $Z$ by 2. One beta-minus emission raises $Z$ by 1 and does not change $A$.<br>Only alpha emission changes $A$, so find the alphas first.<br>Drop in $A = 238 - 206 = 32$, so number of alphas $= \\dfrac{32}{4} = 8$<br>These 8 alphas lower $Z$ by $8\\times2 = 16$, so $Z$ becomes $92 - 16 = 76$<br>But lead has $Z = 82$, so $Z$ must rise by $82 - 76 = 6$. This needs 6 betas.<br>Answer: 8 alpha and 6 beta.",
       "trick": "Decay chain: alphas equal $\\Delta A/4$ first, then betas fix the remaining $\\Delta Z$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\Delta m = (1.007825+1.008665)-2.014102 = 0.002388$ u; $BE = 0.002388\\times931.5 \\approx 2.2$ MeV.",
+      "explanation": "Binding energy = mass defect $\\times$ 931.5 MeV, because 1 u of mass is equal to 931.5 MeV of energy.<br>Mass defect $\\Delta m$ is the mass of the separate nucleons minus the mass of the nucleus. A deuteron has 1 proton and 1 neutron.<br>Mass of separate nucleons $= 1.007825 + 1.008665 = 2.016490$ u<br>Mass defect: $\\Delta m = 2.016490 - 2.014102 = 0.002388$ u<br>Binding energy $= 0.002388\\times931.5 \\approx 2.2$ MeV",
       "trick": "Deuteron binding energy is a classic ~2.2 MeV. Compute $\\Delta m\\times931.5$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$N/N_0 = e^{-t/\\tau} = e^{-2} \\approx 0.135$, i.e. about 13.5% remains.",
+      "explanation": "Law of radioactive decay: $N = N_0e^{-\\lambda t}$, where $N_0$ is the starting number of nuclei, $N$ is the number left after time $t$ and $\\lambda$ is the decay constant.<br>Mean life $\\tau = \\dfrac{1}{\\lambda}$, so $\\lambda = \\dfrac{1}{\\tau}$ and $\\dfrac{N}{N_0} = e^{-t/\\tau}$<br>Put in $t = 2\\tau$: $\\dfrac{N}{N_0} = e^{-2} = \\dfrac{1}{(2.718)^2} = \\dfrac{1}{7.39} \\approx 0.135$<br>So about 13.5% remains.<br>The option 25% is what remains after 2 half-lives, not after 2 mean lives.",
       "trick": "$t=2\\tau$ gives $N/N_0=e^{-2}\\approx13.5\\%$. Memorise this exponential value."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Fission of one uranium-235 nucleus typically releases about 200 MeV of energy, most of it as kinetic energy of the fission fragments.",
+      "explanation": "Energy released = gain in binding energy per nucleon $\\times$ number of nucleons.<br>Binding energy per nucleon of uranium is about 7.6 MeV.<br>Binding energy per nucleon of the medium-size products is about 8.5 MeV.<br>Gain per nucleon $\\approx 8.5 - 7.6 = 0.9$ MeV<br>There are about 235 nucleons, so energy released $\\approx 235\\times0.9 \\approx 210$ MeV<br>This is close to 200 MeV. Most of it appears as kinetic energy of the two fragments.",
       "trick": "U-235 fission releases about 200 MeV per nucleus, a number worth memorising."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$N/N_0 = e^{-\\lambda t} = e^{-2} \\Rightarrow \\lambda t = 2$.",
+      "explanation": "Law of radioactive decay: $N = N_0e^{-\\lambda t}$, where $N_0$ is the starting number of nuclei, $N$ is the number left after time $t$ and $\\lambda$ is the decay constant.<br>Divide by $N_0$: $\\dfrac{N}{N_0} = e^{-\\lambda t}$<br>Given: $\\dfrac{N}{N_0} = \\dfrac{1}{e^2} = e^{-2}$<br>So $e^{-\\lambda t} = e^{-2}$<br>The base $e$ is the same on both sides, so the powers must be equal: $\\lambda t = 2$",
       "trick": "Directly equate exponents: $N/N_0=e^{-\\lambda t}$, so $\\lambda t=2$ matches $e^{-2}$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "From $N=N_0e^{-\\lambda t}$, the exponent must be dimensionless, so $\\lambda$ has units of inverse time, i.e. $s^{-1}$.",
+      "explanation": "Law of radioactive decay: $N = N_0e^{-\\lambda t}$, where $N$ is the number of nuclei left after time $t$ and $\\lambda$ is the decay constant.<br>The power of $e$ must be a pure number with no unit, so $\\lambda t$ has no unit.<br>Time $t$ is in seconds (s), so $\\lambda$ must be in $\\dfrac{1}{\\text{s}} = s^{-1}$ to cancel it.<br>Meaning: $\\lambda$ is the chance that a nucleus decays in one second, so its unit is 'per second'.",
       "trick": "The decay exponent must be dimensionless, so $\\lambda$ always has units of $s^{-1}$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "In time $2T$, sample A completes 2 half-lives, so $N_A = N_0/4$; sample B completes 1 half-life, so $N_B = N_0/2$. Ratio $N_A:N_B = (1/4):(1/2) = 1:2$.",
+      "explanation": "Formula: $N = N_0\\left(\\dfrac{1}{2}\\right)^n$, where $N_0$ is the starting number of nuclei, $N$ is the number left and $n = \\dfrac{\\text{time}}{\\text{half-life}}$ is the number of half-lives.<br>Sample A: $n = \\dfrac{2T}{T} = 2$, so $N_A = N_0\\left(\\dfrac{1}{2}\\right)^2 = \\dfrac{N_0}{4}$<br>Sample B: $n = \\dfrac{2T}{2T} = 1$, so $N_B = \\dfrac{N_0}{2}$<br>Ratio: $\\dfrac{N_A}{N_B} = \\dfrac{N_0/4}{N_0/2} = \\dfrac{2}{4} = \\dfrac{1}{2}$<br>So $N_A:N_B = 1:2$. A has fewer nuclei left because its half-life is shorter.",
       "trick": "Compute each sample's remaining fraction separately from ITS OWN half-life, then take the ratio."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Total binding energy before $\\approx 240\\times7.6 = 1824$ MeV; after $\\approx 240\\times8.5 = 2040$ MeV. Energy released $\\approx 2040-1824 = 216$ MeV.",
+      "explanation": "Energy released = total binding energy after fission $-$ total binding energy before fission.<br>Total binding energy = binding energy per nucleon $\\times$ mass number.<br>Before: $240\\times7.6 = 1824$ MeV<br>After: $240\\times8.5 = 2040$ MeV<br>Energy released $= 2040 - 1824 = 216$ MeV<br>Quick way: gain per nucleon $= 8.5 - 7.6 = 0.9$ MeV, and $240\\times0.9 = 216$ MeV.<br>The option 1824 MeV is only the binding energy before fission.",
       "trick": "Fission energy equals (total BE after) minus (total BE before), using $BE/A\\times A$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "When $k=1$ (critical), the number of neutrons causing fission in successive generations stays constant, sustaining a steady chain reaction; $k<1$ is subcritical (reaction dies out) and $k>1$ is supercritical (reaction grows uncontrollably).",
+      "explanation": "The multiplication factor $k$ compares the number of fissions in one step of the chain reaction with the number in the step before it.<br>$k = \\dfrac{\\text{neutrons causing fission in one generation}}{\\text{neutrons causing fission in the previous generation}}$<br>If $k = 1$, the number stays the same, so the reaction goes on at a steady rate. This is called the critical condition.<br>If $k$ is less than 1, there are fewer fissions each time and the reaction dies out (subcritical).<br>If $k$ is more than 1, the fissions keep increasing and the reaction can go out of control (supercritical).<br>A reactor needs a steady reaction, so $k = 1$.",
       "trick": "Chain reaction: $k=1$ steady, $k<1$ dies out, $k>1$ runs away. Memorise all three."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Total binding energy $= 0.0304\\times931.5 \\approx 28.3$ MeV; per nucleon (A=4), $BE/A \\approx 28.3/4 \\approx 7.1$ MeV.",
+      "explanation": "Binding energy = mass defect $\\times$ 931.5 MeV, because 1 u of mass is equal to 931.5 MeV of energy.<br>Total binding energy $= 0.0304\\times931.5 \\approx 28.3$ MeV<br>Binding energy per nucleon = total binding energy $\\div$ mass number $A$.<br>Helium-4 has $A = 4$ (2 protons and 2 neutrons), so $\\dfrac{BE}{A} = \\dfrac{28.3}{4} \\approx 7.1$ MeV<br>The option 28.3 MeV is the total binding energy. The question asks for the value per nucleon.",
       "trick": "$BE/A=(\\Delta m\\times931.5)/A$. Compute total BE first, then divide by mass number."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In every nuclear reaction, the total mass number (nucleon number) and total charge (sum of atomic numbers) on both sides must balance, even though total rest mass and kinetic energy can be interconverted.",
+      "explanation": "Conserved means the total is the same before and after the reaction.<br>In every nuclear reaction, the total mass number $A$ (number of nucleons) and the total charge (sum of the atomic numbers $Z$) stay the same.<br>Example: $^{238}_{92}\\text{U} \\to {}^{234}_{90}\\text{Th} + {}^4_2\\text{He}$<br>Mass number: $238 = 234 + 4$<br>Charge: $92 = 90 + 2$<br>Binding energy, kinetic energy and rest mass can each change, because some mass can turn into energy or energy into mass. So the other options are wrong.",
       "trick": "Nuclear reactions always conserve $A$ and $Z$. Mass and energy can still interconvert."
     }
   ]

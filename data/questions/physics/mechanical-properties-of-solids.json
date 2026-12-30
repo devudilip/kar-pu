@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Stress $= F/A$, so its unit is N m$^{-2}$, which is the pascal (Pa).",
+      "explanation": "Stress is the internal restoring force per unit area: stress $= \\dfrac{F}{A}$, where $F$ is the force and $A$ is the area of cross-section.<br>Unit of force $F$ is newton (N) and unit of area $A$ is m$^2$.<br>So the unit of stress $= \\dfrac{\\text{N}}{\\text{m}^2} =$ N m$^{-2}$.<br>This unit is given the name pascal (Pa).<br>Newton is the unit of force alone. Strain, not stress, is the dimensionless one.",
       "trick": "Stress $=F/A$, unit N m$^{-2}$ $=$ pascal directly."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Strain is a ratio of two like quantities (e.g. $\\Delta L/L$), so all units cancel and it is dimensionless.",
+      "explanation": "Strain $= \\dfrac{\\text{change in dimension}}{\\text{original dimension}}$. For a stretched wire it is $\\dfrac{\\Delta L}{L}$, where $\\Delta L$ is the change in length and $L$ is the original length.<br>Both are lengths, so the units are $\\dfrac{\\text{m}}{\\text{m}}$, which cancel.<br>For volume strain $\\dfrac{\\Delta V}{V}$, the units $\\dfrac{\\text{m}^3}{\\text{m}^3}$ cancel in the same way.<br>So strain is a pure number with no units. Pascal is the unit of stress, not strain.",
       "trick": "Ratio of two like quantities cancels units $\\Rightarrow$ strain is dimensionless."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$Y = \\dfrac{FL}{A\\Delta L} = \\dfrac{100\\times1}{(1\\times10^{-6})(5\\times10^{-4})} = \\dfrac{100}{5\\times10^{-10}} = 2\\times10^{11}$ Pa.",
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}} = \\dfrac{F/A}{\\Delta L/L} = \\dfrac{FL}{A\\,\\Delta L}$, where $F$ is the load, $L$ the original length, $A$ the area and $\\Delta L$ the extension.<br>Change to SI units: $A = 1$ mm$^2 = 1\\times10^{-6}$ m$^2$ and $\\Delta L = 0.5$ mm $= 5\\times10^{-4}$ m.<br>Stress $= \\dfrac{F}{A} = \\dfrac{100}{1\\times10^{-6}} = 1\\times10^{8}$ Pa.<br>Strain $= \\dfrac{\\Delta L}{L} = \\dfrac{5\\times10^{-4}}{1} = 5\\times10^{-4}$.<br>$Y = \\dfrac{1\\times10^{8}}{5\\times10^{-4}} = 2\\times10^{11}$ Pa.",
       "trick": "$Y=FL/(A\\Delta L)$: plug values, watch mm$^2\\to$m$^2$ and mm$\\to$m conversions."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\Delta L = \\dfrac{FL}{AY} = \\dfrac{100\\times2}{(1\\times10^{-6})(2\\times10^{11})} = \\dfrac{200}{2\\times10^{5}} = 1\\times10^{-3}$ m = 1 mm.",
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}} = \\dfrac{F/A}{\\Delta L/L} = \\dfrac{FL}{A\\,\\Delta L}$, where $F$ is the force, $L$ the original length, $A$ the area and $\\Delta L$ the elongation.<br>Rearrange for the elongation: $\\Delta L = \\dfrac{FL}{AY}$.<br>Top: $FL = 100\\times2 = 200$ N m.<br>Bottom: $AY = (1\\times10^{-6})\\times(2\\times10^{11}) = 2\\times10^{5}$ N.<br>$\\Delta L = \\dfrac{200}{2\\times10^{5}} = 1\\times10^{-3}$ m $= 1$ mm.",
       "trick": "$\\Delta L=FL/(AY)$: direct substitution, no need to find $Y$ separately."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\Delta L = FL/(AY) \\propto L$ for fixed $F, A, Y$, so the elongations are in the ratio $L:2L = 1:2$.",
+      "explanation": "From Young's modulus $Y = \\dfrac{FL}{A\\,\\Delta L}$, the elongation is $\\Delta L = \\dfrac{FL}{AY}$, where $F$ is the load, $L$ the length and $A$ the area.<br>Same material means same $Y$. The load $F$ and area $A$ are also the same.<br>So only the length differs, and $\\Delta L \\propto L$.<br>Shorter wire: $\\Delta L_1 = \\dfrac{FL}{AY}$.<br>Longer wire: $\\Delta L_2 = \\dfrac{F(2L)}{AY} = 2\\,\\Delta L_1$.<br>Ratio (shorter : longer) $= 1 : 2$.",
       "trick": "$\\Delta L\\propto L$ for same $F,A,Y$: ratio equals length ratio."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\Delta L \\propto 1/A \\propto 1/r^2$. Ratio $= (2r)^2 : r^2 = 4:1$ for thinner to thicker.",
+      "explanation": "Elongation $\\Delta L = \\dfrac{FL}{AY}$, where $F$ is the load, $L$ the length, $A$ the area and $Y$ Young's modulus.<br>The wire is round, so $A = \\pi r^2$ and $\\Delta L = \\dfrac{FL}{\\pi r^2 Y}$.<br>$F$, $L$ and $Y$ are the same for both, so $\\Delta L \\propto \\dfrac{1}{r^2}$.<br>Thinner wire (radius $r$): $\\Delta L_1 \\propto \\dfrac{1}{r^2}$.<br>Thicker wire (radius $2r$): $\\Delta L_2 \\propto \\dfrac{1}{(2r)^2} = \\dfrac{1}{4r^2}$.<br>Ratio $\\dfrac{\\Delta L_1}{\\Delta L_2} = \\dfrac{4r^2}{r^2} = 4$, so thinner : thicker $= 4 : 1$.",
       "trick": "$\\Delta L\\propto1/r^2$: thinner wire stretches more, ratio $=(r_2/r_1)^2$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Energy density $= \\frac12\\times\\text{stress}\\times\\text{strain} = \\frac12\\times10^8\\times10^{-3} = 5\\times10^4$ J m$^{-3}$.",
+      "explanation": "Elastic energy stored per unit volume: $u = \\dfrac12\\times\\text{stress}\\times\\text{strain}$.<br>The $\\dfrac12$ is there because the stress grows from zero to its final value, so its average is half the final stress.<br>Put in the values: $u = \\dfrac12\\times(1\\times10^{8})\\times(1\\times10^{-3})$.<br>$u = \\dfrac12\\times10^{5} = 5\\times10^{4}$ J m$^{-3}$.<br>If you forget the $\\dfrac12$, you get the wrong option $1\\times10^{5}$ J m$^{-3}$.",
       "trick": "Energy density $=\\frac12\\times$stress$\\times$strain. Half, don't forget the $\\frac12$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Compressibility is defined as $1/K$, where $K$ is the bulk modulus.",
+      "explanation": "Bulk modulus $K = \\dfrac{\\text{pressure change}}{\\text{volume strain}} = \\dfrac{\\Delta P}{\\Delta V/V}$ (size only). It tells how hard it is to squeeze a substance.<br>Its reciprocal is $\\dfrac{1}{K} = \\dfrac{\\Delta V/V}{\\Delta P}$, the fractional decrease in volume for each unit rise in pressure.<br>This tells how easily the substance is compressed, so it is called compressibility.<br>Young's modulus is for change in length and rigidity modulus is for change in shape. Poisson's ratio compares sideways strain with lengthwise strain.",
       "trick": "Compressibility $=1/K$; recall it as bulk modulus's reciprocal."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Experimentally, Poisson's ratio for common metals and alloys is usually in the range 0.2 to 0.4 (theoretical limits are $-1$ to $0.5$).",
+      "explanation": "When a wire is stretched it gets longer and also a little thinner.<br>Poisson's ratio $\\sigma = \\dfrac{\\text{lateral (sideways) strain}}{\\text{longitudinal (lengthwise) strain}}$.<br>The sideways strain is smaller than the lengthwise strain, so $\\sigma$ is well below 1.<br>Measured values for common metals and alloys are about 0.2 to 0.4 (steel is about 0.3).<br>Theory allows only $-1$ to $0.5$, so \"0.5 to 1\" and \"1 to 2\" are not possible. A negative value would mean the wire gets thicker when stretched, which common materials do not do.",
       "trick": "Memorise: real materials' $\\sigma\\approx0.2$&ndash;$0.4$, theoretical cap 0.5."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Elasticity is measured by how strongly a material resists deformation; smaller strain for the same stress means a higher $Y = \\text{stress/strain}$, i.e. steel is more elastic.",
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}}$. It measures how strongly a material resists a change in length.<br>For the same stress, a smaller strain on the bottom gives a larger $Y$.<br>Steel has the smaller strain, so $Y$ of steel is higher than $Y$ of rubber.<br>In physics, \"more elastic\" means a higher modulus, so steel is more elastic than rubber.<br>In daily life we call rubber elastic because it stretches a lot, but that shows it has a low $Y$.",
       "trick": "Less strain for same stress $\\Rightarrow$ higher $Y=$stress/strain $\\Rightarrow$ more elastic."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Only solids can sustain a shearing (tangential) stress without continuously deforming; liquids and gases flow instead, so shear modulus is not defined for them.",
+      "explanation": "Shear modulus $G = \\dfrac{\\text{tangential stress}}{\\text{shear strain}}$. Tangential stress is force per unit area acting along the surface, and shear strain is the angle by which the shape is tilted.<br>To have a definite $G$, the body must tilt by a fixed amount and then push back to regain its shape.<br>A solid has a fixed shape, so it does this.<br>A liquid or gas has no fixed shape. Under a tangential force it keeps flowing, so there is no fixed shear strain and no restoring force.<br>So $G$ is defined for solids only.",
       "trick": "Shear needs a fixed shape to resist sliding $\\Rightarrow$ solids only."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Volume (hydraulic) stress can be applied to any state of matter, so bulk modulus is defined for solids, liquids and gases.",
+      "explanation": "Bulk modulus $K = \\dfrac{\\Delta P}{\\Delta V/V}$ (size only), where $\\Delta P$ is the increase in pressure and $\\Delta V/V$ is the fractional decrease in volume.<br>To define it, we need only a body whose volume shrinks when pressure is applied from all sides.<br>Solids, liquids and gases all have a volume that can be compressed, so $K$ is defined for all three.<br>Gases are the easiest to compress, so their $K$ is the smallest.<br>Do not mix this up with Young's modulus and shear modulus, which are for solids only.",
       "trick": "Bulk modulus works wherever volume can be squeezed: solids, liquids, gases."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Beyond the elastic limit the material behaves plastically, so some permanent deformation remains even after the load is removed.",
+      "explanation": "The elastic limit is the largest stress up to which a wire regains its original length when the load is removed.<br>Beyond this limit, layers of atoms slip to new positions and do not come back.<br>So when the load is removed, the wire shortens a little but stays longer than before. This leftover extension is called permanent set or plastic deformation.<br>The wire does not break at this point, because breaking happens at the fracture point, which needs further stretching.",
       "trick": "Past elastic limit $\\Rightarrow$ permanent (plastic) set remains on unloading."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$W = \\frac12F\\Delta L = \\frac12\\times200\\times0.002 = 0.2$ J.",
+      "explanation": "Work done in stretching a wire: $W = \\dfrac12 F\\,\\Delta L$, where $F$ is the final force and $\\Delta L$ is the extension.<br>The force rises evenly from 0 to $F$, so the average force is $\\dfrac{0+F}{2} = \\dfrac{F}{2}$. That is where the $\\dfrac12$ comes from.<br>Change to SI units: $\\Delta L = 2$ mm $= 0.002$ m.<br>Average force $= \\dfrac{200}{2} = 100$ N.<br>$W = 100\\times0.002 = 0.2$ J.<br>Using the full 200 N gives the wrong option 0.4 J.",
       "trick": "Linear force build-up $\\Rightarrow$ $W=\\frac12F\\Delta L$ (area of force-extension triangle)."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Only solids can sustain the tensile and shearing stresses used to define Young's modulus and shear modulus.",
+      "explanation": "Young's modulus $= \\dfrac{\\text{tensile stress}}{\\text{longitudinal strain}}$. It needs a body with a fixed length that can be pulled.<br>Shear modulus $= \\dfrac{\\text{tangential stress}}{\\text{shear strain}}$. It needs a body with a fixed shape that can be tilted.<br>Only solids have a fixed length and a fixed shape, so both are defined only for solids.<br>Liquids and gases flow and take the shape of their container. They have only a bulk modulus, which is about change in volume.",
       "trick": "Tensile and shear stresses need rigidity $\\Rightarrow$ $Y,G$ defined for solids only."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Strain $= \\text{stress}/Y$ depends only on the material's Young's modulus and the applied stress, not on the length of the rod, so both rods have equal strain.",
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}}$, so strain $= \\dfrac{\\text{stress}}{Y}$.<br>Same material means $Y$ is the same for both rods.<br>The stress is also given as the same.<br>So the strain is the same in both rods, and the ratio is $1 : 1$.<br>Length affects the elongation, not the strain: $\\Delta L = \\text{strain}\\times L$. The longer rod stretches more, but $\\Delta L/L$ is equal, so $L_1 : L_2$ is the ratio of elongations.",
       "trick": "Strain $=$ stress$/Y$, no length or area dependence at all."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "This is precisely the definition of the elastic limit; stresses beyond it cause permanent (plastic) deformation.",
+      "explanation": "The elastic limit is the largest stress up to which a body fully regains its original size when the load is removed.<br>The question states this definition. Beyond this stress some deformation stays permanently.<br>Ultimate tensile strength is the maximum stress the material can bear at all, and by then it is already permanently stretched.<br>Fracture stress is the stress at which it breaks.<br>Young's modulus is the ratio stress/strain, not a maximum stress.",
       "trick": "\"Returns exactly, still recoverable\" is the textbook definition of elastic limit."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Increasing temperature generally weakens interatomic bonding forces, reducing the material's stiffness, so Young's modulus decreases with rising temperature for most metals.",
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}}$ tells how stiff a material is. The stiffness comes from the forces between its atoms.<br>When a metal is heated, its atoms vibrate more and their average spacing increases.<br>The forces between the atoms become weaker, so the metal is easier to stretch.<br>The same stress now gives a larger strain, so $Y$ decreases as temperature increases.",
       "trick": "Heat weakens interatomic bonds $\\Rightarrow$ $Y$ falls as temperature rises."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In series, both wires carry the same load $F$; total elongation = sum of individual elongations = $\\dfrac{FL_1}{AY}+\\dfrac{FL_2}{AY}=\\dfrac{F(L_1+L_2)}{AY}$.",
+      "explanation": "Elongation of one wire: $\\Delta L = \\dfrac{FL}{AY}$, where $F$ is the load, $L$ the length, $A$ the area and $Y$ Young's modulus.<br>The wires are joined end to end, so each one carries the same full load $F$.<br>First wire: $\\Delta L_1 = \\dfrac{FL_1}{AY}$.<br>Second wire: $\\Delta L_2 = \\dfrac{FL_2}{AY}$ (same material, so same $Y$, and same $A$).<br>Total elongation $= \\Delta L_1 + \\Delta L_2 = \\dfrac{F(L_1+L_2)}{AY}$.<br>Quick way: the joined wires act like one wire of length $L_1+L_2$.",
       "trick": "Series wires: same $F$ in each, elongations add $\\Rightarrow \\Delta L\\propto(L_1+L_2)$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "With $\\Delta L = FL/(AY)$ and equal $L,Y,\\Delta L$ for both wires, $F\\propto A$; the wire with the larger area bears proportionally more load.",
+      "explanation": "Elongation $\\Delta L = \\dfrac{FL}{AY}$, where $F$ is the load on the wire, $L$ its length, $A$ its area and $Y$ Young's modulus.<br>Rearrange for the load: $F = \\dfrac{YA\\,\\Delta L}{L}$.<br>Both wires have the same $Y$ (same material), the same $L$ and the same $\\Delta L$ (they stretch together).<br>So $F \\propto A$, which means $\\dfrac{F_1}{F_2} = \\dfrac{A_1}{A_2}$.<br>The load on each wire is proportional to its cross-sectional area. The thicker wire carries more.",
       "trick": "Parallel wires: equal $\\Delta L$ forces $F\\propto A$ (same $L,Y$)."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$Y=3K(1-2\\sigma)=3\\times1.6\\times10^{11}\\times(1-0.5)=2.4\\times10^{11}$ Pa.",
+      "explanation": "The relation given is $Y = 3K(1-2\\sigma)$, where $Y$ is Young's modulus, $K$ the bulk modulus and $\\sigma$ Poisson's ratio.<br>First find the bracket: $1-2\\sigma = 1-2(0.25) = 1-0.5 = 0.5$.<br>Now put in the values: $Y = 3\\times(1.6\\times10^{11})\\times0.5$.<br>$Y = 4.8\\times10^{11}\\times0.5 = 2.4\\times10^{11}$ Pa.",
       "trick": "Recall $Y=3K(1-2\\sigma)$, a direct plug-in relation between moduli."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$G=\\dfrac{Y}{2(1+\\sigma)}=\\dfrac{2\\times10^{11}}{2\\times1.25}=8\\times10^{10}$ Pa.",
+      "explanation": "The relation given is $Y = 2G(1+\\sigma)$, where $Y$ is Young's modulus, $G$ the shear modulus and $\\sigma$ Poisson's ratio.<br>Rearrange for $G$: $G = \\dfrac{Y}{2(1+\\sigma)}$.<br>Bottom: $2(1+0.25) = 2\\times1.25 = 2.5$.<br>$G = \\dfrac{2\\times10^{11}}{2.5} = 0.8\\times10^{11} = 8\\times10^{10}$ Pa.",
       "trick": "Recall $G=Y/[2(1+\\sigma)]$, the other modulus-linking formula."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Repeated stress cycling weakens a material's elastic response over time even though each load stays within the elastic limit. This is elastic fatigue, important in the design of bridges and machine parts under cyclic loads.",
+      "explanation": "Elastic fatigue is the loss of elastic strength of a material when it is loaded and unloaded again and again, even if each load is within the elastic limit.<br>\"Fatigue\" means tiredness: the material weakens due to repeated use. This is why old bridges are declared unsafe after many years.<br>Creep is different: it is slow stretching under a steady load kept on for a long time.<br>Elastic hysteresis means the strain lags behind the stress, so the loading and unloading curves do not match.<br>Plastic flow is permanent stretching beyond the elastic limit.",
       "trick": "Repeated elastic-limit cycling weakening the material = elastic fatigue, not creep."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Breaking stress is an intrinsic property of the material and does not depend on the sample's dimensions; only the breaking force ($=$ breaking stress $\\times$ area) depends on the cross-sectional area.",
+      "explanation": "Breaking stress $= \\dfrac{\\text{breaking force}}{\\text{area}}$. It is the stress at which the material breaks.<br>It depends on how strongly the atoms of the material hold each other, so it is fixed for a given material.<br>A wire with double the area needs double the force to break it, so the ratio force/area stays the same.<br>Length does not appear in the formula, so it has no effect.<br>So breaking stress is a constant. It is the breaking force that is proportional to the area, which makes that option tempting.",
       "trick": "Breaking stress is a material constant; only breaking force scales with area."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Energy density $=\\frac12\\times\\text{stress}\\times\\text{strain}=\\frac12\\times10^8\\times10^{-3}=5\\times10^4$ J m$^{-3}$; total energy $=5\\times10^4\\times2\\times10^{-6}=0.1$ J.",
+      "explanation": "Elastic energy per unit volume: $u = \\dfrac12\\times\\text{stress}\\times\\text{strain}$.<br>Total energy $U = u\\times V$, where $V$ is the volume of the wire.<br>$u = \\dfrac12\\times(1\\times10^{8})\\times(1\\times10^{-3}) = 5\\times10^{4}$ J m$^{-3}$.<br>$U = (5\\times10^{4})\\times(2\\times10^{-6}) = 10\\times10^{-2}$ J.<br>$U = 0.1$ J.<br>If you forget the $\\dfrac12$, you get the wrong option 0.2 J.",
       "trick": "Total PE $=$ energy density $\\times$ volume. Multiply the $\\frac12$stress$\\cdot$strain result."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Ductile materials undergo considerable plastic deformation (elongation, necking) before breaking, unlike brittle materials, which fracture soon after the elastic limit with little plastic flow.",
+      "explanation": "A ductile material can be drawn into wires. A brittle material breaks without stretching much.<br>Plastic region means the part of the stress-strain curve after the yield point, where the stretching is permanent.<br>Copper is ductile, so it stretches a lot in this region before it breaks. Its plastic region is long.<br>Glass is brittle, so it breaks soon after the elastic limit with almost no plastic region. The option about fracture almost immediately describes glass, not copper.<br>Copper does have an elastic region for small loads, so \"no elastic region\" is wrong.",
       "trick": "Ductile = long plastic stretch before break; brittle snaps soon after yield."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The hysteresis loop's area equals the energy dissipated per cycle as heat, which is exactly the damping behaviour desired in shock absorbers and vibration mounts.",
+      "explanation": "Elastic hysteresis means the unloading curve does not follow the loading curve, so the two curves enclose a loop.<br>The area under the loading curve is the energy put in per unit volume. The area under the unloading curve is the energy given back.<br>The difference is the loop area. This energy is lost as heat in each cycle.<br>A shock absorber must take in the energy of a jolt and turn it into heat, so rubber suits this use.<br>Beams and cables need a high Young's modulus, and exact instruments need a straight-line response. Rubber has neither.",
       "trick": "Hysteresis loop area $=$ heat dissipated per cycle $\\Rightarrow$ ideal for dampers."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Since the length is fixed, the strain that would otherwise occur is entirely converted to stress: thermal stress $=Y\\alpha\\Delta T = 2\\times10^{11}\\times1.2\\times10^{-5}\\times50 = 1.2\\times10^8$ Pa.",
+      "explanation": "If the rod were free, it would expand by $\\Delta L = L\\alpha\\Delta T$, where $\\alpha$ is the coefficient of linear expansion and $\\Delta T$ is the rise in temperature.<br>The clamps stop this expansion, so the rod is under a compressive strain $\\dfrac{\\Delta L}{L} = \\alpha\\Delta T$.<br>Strain $= 1.2\\times10^{-5}\\times50 = 6\\times10^{-4}$.<br>Stress $= Y\\times\\text{strain}$, so thermal stress $= Y\\alpha\\Delta T$.<br>Thermal stress $= (2\\times10^{11})\\times(6\\times10^{-4}) = 12\\times10^{7} = 1.2\\times10^{8}$ Pa.",
       "trick": "Clamped ends: thermal stress $=Y\\alpha\\Delta T$, strain fully converts to stress."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Steel is stiffer (Y $\\approx 2\\times10^{11}$ Pa) than copper ($\\approx1.1\\times10^{11}$ Pa), and both are far stiffer than rubber (Y of order $10^6$ Pa).",
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}}$. A material that is harder to stretch has a higher $Y$.<br>Steel: $Y \\approx 2\\times10^{11}$ Pa.<br>Copper: $Y \\approx 1.1\\times10^{11}$ Pa.<br>Rubber: $Y$ is only of the order of $10^{6}$ Pa, because it stretches a lot for a small stress.<br>So the decreasing order is steel > copper > rubber.<br>Rubber stretches the most, but that means it has the lowest $Y$, not the highest.",
       "trick": "Stiffness order: steel $\\gg$ copper $\\gg$ rubber (rubber's $Y\\sim10^6$ Pa)."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Volumetric strain $=\\Delta P/K = (2\\times10^6)/(2\\times10^{10}) = 1\\times10^{-4}$.",
+      "explanation": "Bulk modulus $K = \\dfrac{\\Delta P}{\\Delta V/V}$ (size only), where $\\Delta P$ is the increase in pressure and $\\Delta V/V$ is the fractional decrease in volume.<br>Rearrange: $\\dfrac{\\Delta V}{V} = \\dfrac{\\Delta P}{K}$.<br>Put in the values: $\\dfrac{\\Delta V}{V} = \\dfrac{2\\times10^{6}}{2\\times10^{10}}$.<br>$\\dfrac{\\Delta V}{V} = 1\\times10^{-4}$. It is a ratio, so it has no unit.",
       "trick": "Volumetric strain $=\\Delta P/K$: direct substitution gives fractional decrease."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$F=mg=80$ N. $\\Delta L=\\dfrac{FL}{AY}=\\dfrac{80\\times2.5}{0.5\\times10^{-6}\\times2\\times10^{11}}=\\dfrac{200}{1\\times10^{5}}=2\\times10^{-3}$ m $=2$ mm.",
+      "explanation": "Elongation $\\Delta L = \\dfrac{FL}{AY}$, where $F$ is the load, $L$ the length, $A$ the area and $Y$ Young's modulus.<br>The load is the weight of the mass: $F = mg = 8\\times10 = 80$ N.<br>Top: $FL = 80\\times2.5 = 200$ N m.<br>Bottom: $AY = (0.5\\times10^{-6})\\times(2\\times10^{11}) = 1\\times10^{5}$ N.<br>$\\Delta L = \\dfrac{200}{1\\times10^{5}} = 2\\times10^{-3}$ m $= 2$ mm.",
       "trick": "$\\Delta L=FL/(AY)$ with $F=mg$. Convert mm$^2$ area to m$^2$ first."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\Delta L \\propto 1/Y$ for fixed $F,L,A$; since $Y_1=2Y_2$, $\\Delta L_1:\\Delta L_2 = Y_2:Y_1 = 1:2$.",
+      "explanation": "Elongation $\\Delta L = \\dfrac{FL}{AY}$, where $F$ is the load, $L$ the length, $A$ the area and $Y$ Young's modulus.<br>$F$, $L$ and $A$ are the same for both wires, so $\\Delta L \\propto \\dfrac{1}{Y}$.<br>So $\\dfrac{\\Delta L_1}{\\Delta L_2} = \\dfrac{Y_2}{Y_1}$. The ratio is turned upside down because $Y$ is at the bottom.<br>Put $Y_1 = 2Y_2$: $\\dfrac{\\Delta L_1}{\\Delta L_2} = \\dfrac{Y_2}{2Y_2} = \\dfrac12$.<br>So $\\Delta L_1 : \\Delta L_2 = 1:2$. The stiffer wire stretches less.",
       "trick": "$\\Delta L\\propto1/Y$ for same $F,L,A$: stiffer material stretches less."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$K=\\dfrac{\\Delta P}{\\Delta V/V}=\\dfrac{4\\times10^6}{2\\times10^{-4}}=2\\times10^{10}$ Pa.",
+      "explanation": "Bulk modulus $K = \\dfrac{\\Delta P}{\\Delta V/V}$ (size only), where $\\Delta P$ is the increase in pressure and $\\Delta V/V$ is the fractional decrease in volume.<br>Change the percentage to a fraction: $\\dfrac{\\Delta V}{V} = 0.02\\% = \\dfrac{0.02}{100} = 2\\times10^{-4}$.<br>Put in the values: $K = \\dfrac{4\\times10^{6}}{2\\times10^{-4}}$.<br>$K = 2\\times10^{6+4} = 2\\times10^{10}$ Pa.",
       "trick": "$K=\\Delta P/(\\Delta V/V)$. Convert the percentage to a fraction first."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Up to the elastic limit (which lies slightly beyond the proportional limit for many materials), the deformation is fully recoverable even though the stress-strain relation is no longer linear in this small intermediate region.",
+      "explanation": "Proportional limit: up to this point stress $\\propto$ strain (Hooke's law), so the graph is a straight line.<br>Elastic limit: up to this point the body regains its original size when the load is removed. It lies a little beyond the proportional limit.<br>Between the two points we are past the first limit, so the graph is curved and Hooke's law is not exactly obeyed.<br>But we have not crossed the second limit, so the body still returns to its original size.<br>Permanent deformation starts only after the elastic limit, and fracture comes much later.",
       "trick": "Between proportional and elastic limits: nonlinear but still fully recoverable."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\Delta L \\propto L/r^2$. $\\dfrac{\\Delta L_A}{\\Delta L_B}=\\dfrac{L_A/r_A^2}{L_B/r_B^2}=\\dfrac{1/4}{2}=\\dfrac18$, i.e. $1:8$.",
+      "explanation": "Elongation $\\Delta L = \\dfrac{FL}{AY}$ with area $A = \\pi r^2$, so $\\Delta L = \\dfrac{FL}{\\pi r^2 Y}$. Here $F$ is the load, $L$ the length, $r$ the radius and $Y$ Young's modulus.<br>Same load and same material, so $\\Delta L \\propto \\dfrac{L}{r^2}$.<br>So $\\dfrac{\\Delta L_A}{\\Delta L_B} = \\dfrac{L_A}{L_B}\\times\\left(\\dfrac{r_B}{r_A}\\right)^2$.<br>Given $\\dfrac{L_A}{L_B} = \\dfrac12$ and $\\dfrac{r_A}{r_B} = \\dfrac21$, so $\\dfrac{r_B}{r_A} = \\dfrac12$.<br>$\\dfrac{\\Delta L_A}{\\Delta L_B} = \\dfrac12\\times\\left(\\dfrac12\\right)^2 = \\dfrac12\\times\\dfrac14 = \\dfrac18$.<br>So the ratio is $1:8$.",
       "trick": "$\\Delta L\\propto L/r^2$. Combine both ratios, radius squared dominates."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "A liquid cannot sustain a static shearing stress (it flows), so its shear modulus is zero, but it strongly resists a uniform change in volume, so its bulk modulus is finite and generally large.",
+      "explanation": "Shear modulus $= \\dfrac{\\text{tangential stress}}{\\text{shear strain}}$. It measures resistance to a change in shape.<br>A liquid at rest has no fixed shape. It flows under even a tiny tangential force and does not push back, so its shear modulus is zero.<br>Bulk modulus $= \\dfrac{\\text{pressure change}}{\\text{volume strain}}$. It measures resistance to a change in volume.<br>A liquid is hard to compress, so its bulk modulus is not zero. It has a finite, large value (about $2\\times10^{9}$ Pa for water).<br>Young's modulus needs a fixed length to stretch, so it is not defined for a liquid.",
       "trick": "Liquids: zero shear modulus (flows), but finite, large bulk modulus."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Strain $=\\text{stress}/Y$ is fixed once the stress and material are fixed, independent of the sample's length or area. The other statements are false: Poisson's ratio for real materials is theoretically capped at 0.5, bulk modulus applies to solids, liquids and gases, and liquids at rest cannot sustain shear stress.",
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}}$, so strain $= \\dfrac{\\text{stress}}{Y}$.<br>Only stress and $Y$ appear here. Once the stress is given, the length and area of the wire do not matter, so this statement is correct.<br>Bulk modulus is about change in volume, so it is defined for solids, liquids and gases, not solids only.<br>Poisson's ratio (sideways strain divided by lengthwise strain) cannot be more than 0.5, so it cannot exceed 1.<br>A liquid at rest flows under a tangential force, so it has no shear modulus.",
       "trick": "Eliminate the wrong absolutes; strain depending only on stress/$Y$ is the true one."
     },
     {

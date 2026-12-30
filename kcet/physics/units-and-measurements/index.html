@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>7</li><li>6</li><li>4</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 4</p>
-<p class="trick"><b>Trick:</b> Leading zeros never count; count digits from first non-zero onward.</p><div>Leading zeros are not significant. 5, 0, 8 and the trailing 0 after the decimal are significant → 4.</div>
+<p class="trick"><b>Trick:</b> Leading zeros never count; count digits from first non-zero onward.</p><div>Significant figures are the digits that carry real information about a measurement.<br>Rule 1: zeros before the first non-zero digit are not significant. They only fix the decimal point. So the zeros in $0.00$ are not counted.<br>Rule 2: a zero between two non-zero digits is significant. So the 0 between 5 and 8 counts.<br>Rule 3: a zero at the end, after the decimal point, is significant. So the last 0 counts.<br>The significant digits are 5, 0, 8, 0, which makes 4.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>lumen</li><li>candela</li><li>lux</li><li>mole</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> candela</p>
-<p class="trick"><b>Trick:</b> Candela = base unit; lumen/lux are derived. Pick the base one.</p><div>Candela (cd) is the SI base unit of luminous intensity; lumen and lux are derived units of luminous flux and illuminance.</div>
+<p class="trick"><b>Trick:</b> Candela = base unit; lumen/lux are derived. Pick the base one.</p><div>Luminous intensity tells how bright a source is in a given direction.<br>It is one of the seven SI base quantities, and its unit is the candela (cd).<br>Why the others are wrong:<br>Lumen is the unit of luminous flux, the total light given out per second.<br>Lux is the unit of illuminance, the light falling on each square metre (lumen per m$^2$).<br>Mole is the unit of amount of substance.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$[F v^{-1} a]$</li><li>$[F a v^{-2}]$</li><li>$[F v a^{-1}]$</li><li>$[F a^{-1}]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $[F a^{-1}]$</p>
-<p class="trick"><b>Trick:</b> $F=ma\Rightarrow m=F/a$; velocity is irrelevant, eliminate it.</p><div>$F = ma \Rightarrow m = F/a = [F a^{-1}]$. Velocity does not enter.</div>
+<p class="trick"><b>Trick:</b> $F=ma\Rightarrow m=F/a$; velocity is irrelevant, eliminate it.</p><div>We need mass written in terms of $F$, $v$ and $a$ only.<br>Newton's second law links them: $F = ma$, where $F$ is force, $m$ is mass and $a$ is acceleration.<br>So $m = \dfrac{F}{a}$.<br>In dimensions, $[m] = [F a^{-1}]$.<br>Velocity is not needed, so its power is 0.<br>Check: $\dfrac{[MLT^{-2}]}{[LT^{-2}]} = [M]$, which is mass.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$lg$</li><li>$l/g$</li><li>$\sqrt{l/g}$</li><li>$\sqrt{g/l}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\sqrt{l/g}$</p>
-<p class="trick"><b>Trick:</b> Only $\sqrt{l/g}$ gives dimension $[T]$. Match dimensions, don't derive the formula.</p><div>Only $\sqrt{l/g}$ has the dimension $[T]$: $[L/(LT^{-2})]^{1/2} = [T^2]^{1/2} = [T]$, consistent with $T = 2\pi\sqrt{l/g}$.</div>
+<p class="trick"><b>Trick:</b> Only $\sqrt{l/g}$ gives dimension $[T]$. Match dimensions, don't derive the formula.</p><div>A time period is a time, so the right side must have the dimension $[T]$.<br>Length: $[l] = [L]$. Acceleration due to gravity: $[g] = [LT^{-2}]$.<br>$\left[\dfrac{l}{g}\right] = \dfrac{[L]}{[LT^{-2}]} = [T^2]$. This is time squared, so $l/g$ is wrong.<br>Take the square root: $\left[\sqrt{l/g}\right] = [T]$. This is a time, so it is right.<br>The others fail: $[lg] = [L^2T^{-2}]$ and $\left[\sqrt{g/l}\right] = [T^{-1}]$.<br>This agrees with the full formula $T = 2\pi\sqrt{l/g}$. Dimensions cannot give the number $2\pi$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>0.1 mm</li><li>1 mm</li><li>0.01 mm</li><li>0.9 mm</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 0.1 mm</p>
-<p class="trick"><b>Trick:</b> L.C. = 1 MSD $-$ 1 VSD; find 1 VSD from the coincidence ratio first.</p><div>1 VSD $= 0.9$ MSD $= 0.9$ mm. Least count $= 1$ MSD $-$ 1 VSD $= 1 - 0.9 = 0.1$ mm.</div>
+<p class="trick"><b>Trick:</b> L.C. = 1 MSD $-$ 1 VSD; find 1 VSD from the coincidence ratio first.</p><div>Least count is the smallest length the instrument can read.<br>For a vernier caliper: least count $= 1$ MSD $-\ 1$ VSD.<br>10 VSD cover the same length as 9 MSD, so $1$ VSD $= \dfrac{9}{10}$ MSD.<br>$1$ MSD $= 1$ mm, so $1$ VSD $= 0.9$ mm.<br>Least count $= 1 - 0.9 = 0.1$ mm.<br>Quick way: least count $= \dfrac{1\ \text{MSD}}{\text{number of vernier divisions}} = \dfrac{1}{10} = 0.1$ mm.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$[L^2T^{-2}K^{-1}]$</li><li>$[L^2T^{-2}]$</li><li>$[ML^2T^{-2}K^{-1}]$</li><li>$[ML^2T^{-2}]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $[L^2T^{-2}K^{-1}]$</p>
-<p class="trick"><b>Trick:</b> Divide out mass: $c=Q/(m\Delta T)$ leaves $[L^2T^{-2}K^{-1}]$.</p><div>$c = Q/(m\Delta T) = [ML^2T^{-2}]/([M][K]) = [L^2T^{-2}K^{-1}]$; the mass cancels out.</div>
+<p class="trick"><b>Trick:</b> Divide out mass: $c=Q/(m\Delta T)$ leaves $[L^2T^{-2}K^{-1}]$.</p><div>Heat formula: $Q = mc\Delta T$. Here $Q$ is heat, $m$ is mass, $c$ is specific heat capacity and $\Delta T$ is the change in temperature.<br>So $c = \dfrac{Q}{m\,\Delta T}$.<br>Heat is a form of energy, so $[Q] = [ML^2T^{-2}]$. Also $[m] = [M]$ and $[\Delta T] = [K]$.<br>$[c] = \dfrac{[ML^2T^{-2}]}{[M][K]}$<br>The $M$ cancels, so $[c] = [L^2T^{-2}K^{-1}]$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$\sqrt{Sr^3/\rho}$</li><li>$\sqrt{\rho r^3/S}$</li><li>$\sqrt{\rho S/r^3}$</li><li>$\sqrt{r^3/(\rho S)}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\sqrt{\rho r^3/S}$</p>
-<p class="trick"><b>Trick:</b> Set up $T\propto\rho^aS^br^c$, match $M^0L^0T^1$ to solve for exponents.</p><div>Writing $T \propto \rho^a r^b S^c$ and matching $[M^0L^0T^1]$ with $[\rho]=[ML^{-3}]$, $[r]=[L]$, $[S]=[MT^{-2}]$ gives $a=\tfrac12$, $b=\tfrac32$, $c=-\tfrac12$, so $T \propto \sqrt{\rho r^3/S}$.</div>
+<p class="trick"><b>Trick:</b> Set up $T\propto\rho^aS^br^c$, match $M^0L^0T^1$ to solve for exponents.</p><div>Let $T \propto \rho^a r^b S^c$. Both sides must have the same dimensions (principle of homogeneity).<br>Density $[\rho] = [ML^{-3}]$, radius $[r] = [L]$, surface tension = force/length, so $[S] = [MT^{-2}]$.<br>$[M^0L^0T^1] = [ML^{-3}]^a\,[L]^b\,[MT^{-2}]^c = [M^{a+c}\,L^{-3a+b}\,T^{-2c}]$<br>Compare powers of $T$: $-2c = 1$, so $c = -\tfrac12$.<br>Compare powers of $M$: $a + c = 0$, so $a = \tfrac12$.<br>Compare powers of $L$: $-3a + b = 0$, so $b = \tfrac32$.<br>$T \propto \rho^{1/2}\, r^{3/2}\, S^{-1/2} = \sqrt{\dfrac{\rho r^3}{S}}$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/physics/units-and-measurements?tab=practice">Practise all 40 questions free →</a></p>

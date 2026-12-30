@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>2.7 k$\Omega$ ± 10%</li><li>270 $\Omega$ ± 5%</li><li>27 k$\Omega$ ± 5%</li><li>27 k$\Omega$ ± 10%</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 27 k$\Omega$ ± 5%</p>
-<p class="trick"><b>Trick:</b> Colour code: 1st-2nd digits, 3rd=multiplier power of 10, 4th=tolerance.</p><div>Red = 2, violet = 7, orange = $10^3$ → $27\times10^3 = 27$ k$\Omega$; gold = ±5%.</div>
+<p class="trick"><b>Trick:</b> Colour code: 1st-2nd digits, 3rd=multiplier power of 10, 4th=tolerance.</p><div>In the colour code, the first two bands are digits, the third band is the power of 10 to multiply by, and the fourth band is the tolerance (possible error).<br>Digits run: black 0, brown 1, red 2, orange 3, yellow 4, green 5, blue 6, violet 7, grey 8, white 9.<br>Red = 2 and violet = 7, so the number is 27.<br>Orange = 3, so multiply by $10^3$: $27 \times 10^3\,\Omega = 27$ k$\Omega$.<br>Gold means a tolerance of $\pm 5\%$ (silver would be $\pm 10\%$).<br>Resistance = 27 k$\Omega$ $\pm 5\%$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>increases with current</li><li>increases sharply at low temperature</li><li>becomes exactly zero below a certain critical temperature</li><li>remains constant at all temperatures</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> becomes exactly zero below a certain critical temperature</p>
-<p class="trick"><b>Trick:</b> Superconductor = exactly zero resistance below its critical temperature, not just low.</p><div>Below its critical temperature, a superconductor offers zero resistance to the flow of current.</div>
+<p class="trick"><b>Trick:</b> Superconductor = exactly zero resistance below its critical temperature, not just low.</p><div>In an ordinary metal, resistance falls slowly as the temperature falls, but some resistance always remains.<br>In some materials, when the temperature goes below a certain value, the resistance suddenly drops to exactly zero.<br>This temperature is called the critical temperature, and the material is then a superconductor.<br>For example, mercury becomes a superconductor below about 4.2 K.<br>The option about a sharp increase at low temperature is the opposite of what happens.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>0.3 A</li><li>0.75 A</li><li>0.6 A</li><li>1.2 A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0.6 A</p>
-<p class="trick"><b>Trick:</b> Identical cells in parallel: use $I=E/(R+r/m)$ with $m$ = number of cells.</p><div>For $m$ identical cells in parallel, $I=\dfrac{E}{R+r/m}=\dfrac{1.5}{2+0.5}=0.6$ A.</div>
+<p class="trick"><b>Trick:</b> Identical cells in parallel: use $I=E/(R+r/m)$ with $m$ = number of cells.</p><div>For identical cells in parallel, the total emf is the same as one cell, $E = 1.5$ V.<br>The internal resistances are in parallel, so for $m$ cells the total is $\dfrac{r}{m} = \dfrac{1}{2} = 0.5\,\Omega$.<br>Current through the external resistance $R$: $I = \dfrac{E}{R + r/m}$.<br>$I = \dfrac{1.5}{2 + 0.5} = \dfrac{1.5}{2.5}$<br>$I = 0.6$ A.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -90,7 +90,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>Statement I is true, Statement II is false</li><li>Statement I is false, Statement II is true</li><li>Both statements are false</li><li>Both statements are true</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> Both statements are true</p>
-<p class="trick"><b>Trick:</b> Metals: resistivity up with T. Semiconductors: resistivity down with T. Both true here.</p><div>Metals have a positive temperature coefficient of resistivity (more lattice vibrations scatter electrons), while semiconductors have a negative one (more charge carriers are released as temperature rises). Both statements are correct.</div>
+<p class="trick"><b>Trick:</b> Metals: resistivity up with T. Semiconductors: resistivity down with T. Both true here.</p><div>Resistivity depends on two things: how many free charge carriers there are, and how often they collide.<br>Statement I (metal): the number of free electrons does not change with temperature. When the metal is hotter, its ions vibrate more and electrons collide more often, so resistivity increases. True.<br>Statement II (semiconductor): when it is hotter, more bonds break and many more electrons and holes become free. This effect is much larger than the extra collisions, so resistivity decreases. True.<br>So both statements are true.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -99,7 +99,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>2 $\Omega$</li><li>10 $\Omega$</li><li>2.4 $\Omega$</li><li>12 $\Omega$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 12 $\Omega$</p>
-<p class="trick"><b>Trick:</b> To bring $S$ down to $S'$ with a shunt, use $x = \dfrac{SS'}{S-S'}$.</p><div>For balance the effective value of $S$ must be 4 $\Omega$. So $\dfrac{1}{4} = \dfrac16+\dfrac1x$, which gives $\dfrac1x = \dfrac1{12}$ and $x = 12\,\Omega$.</div>
+<p class="trick"><b>Trick:</b> To bring $S$ down to $S'$ with a shunt, use $x = \dfrac{SS'}{S-S'}$.</p><div>The bridge is balanced when $\dfrac{P}{Q} = \dfrac{R}{S'}$, where $S'$ is the resistance needed in the fourth arm.<br>$\dfrac44 = \dfrac{4}{S'}$, so $S' = 4\,\Omega$.<br>The arm now has $S = 6\,\Omega$. A resistor $x$ in parallel must bring it down to 4 $\Omega$.<br>In parallel, reciprocals add: $\dfrac14 = \dfrac16 + \dfrac1x$.<br>$\dfrac1x = \dfrac14 - \dfrac16 = \dfrac{3 - 2}{12} = \dfrac{1}{12}$.<br>$x = 12\,\Omega$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -108,7 +108,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>12000 J</li><li>24000 J</li><li>200 J</li><li>6000 J</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 12000 J</p>
-<p class="trick"><b>Trick:</b> Heat $=I^2Rt$. Square the current, don't forget minutes to seconds.</p><div>$P=I^2R=2^2\times50=200$ W; heat $=P\times t=200\times60=12000$ J.</div>
+<p class="trick"><b>Trick:</b> Heat $=I^2Rt$. Square the current, don't forget minutes to seconds.</p><div>Joule's law of heating: $H = I^2Rt$, where $I$ is current, $R$ is resistance and $t$ is time in seconds.<br>Time: $t = 1$ minute $= 60$ s.<br>$H = 2^2 \times 50 \times 60$<br>$H = 4 \times 50 \times 60 = 200 \times 60$<br>$H = 12000$ J.<br>200 is only the heat per second (the power, 200 W), not the total heat.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -117,7 +117,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>7 $\Omega$</li><li>3 $\Omega$</li><li>2.5 $\Omega$</li><li>10 $\Omega$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 3 $\Omega$</p>
-<p class="trick"><b>Trick:</b> For two equal emfs in series, the terminal voltage of cell 1 is zero when $R = r_1 - r_2$.</p><div>Current $I = \dfrac{2E}{R+5+2}$. For the 5 $\Omega$ cell, $E - 5I = 0$, so $I = E/5$. Then $\dfrac{2E}{R+7} = \dfrac{E}{5}$, which gives $R + 7 = 10$ and $R = 3\,\Omega$.</div>
+<p class="trick"><b>Trick:</b> For two equal emfs in series, the terminal voltage of cell 1 is zero when $R = r_1 - r_2$.</p><div>Let each emf be $E$. In series and aiding, the emfs add to $2E$, and all resistances add to $R + 5 + 2 = R + 7$.<br>Current: $I = \dfrac{2E}{R + 7}$.<br>Terminal voltage of a cell is $V = E - Ir$, where $r$ is its internal resistance.<br>For the 5 $\Omega$ cell this is zero: $E - 5I = 0$, so $I = \dfrac{E}{5}$.<br>Equate the two currents: $\dfrac{2E}{R + 7} = \dfrac{E}{5}$.<br>Cancel $E$ and cross-multiply: $R + 7 = 10$.<br>$R = 3\,\Omega$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/physics/current-electricity?tab=practice">Practise all 80 questions free →</a></p>

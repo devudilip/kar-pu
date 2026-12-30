@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$a = g\\sin\\theta = 10\\times\\sin30^\\circ = 5$ m s$^{-2}$.",
+      "explanation": "On a smooth (frictionless) slope, only the part of the weight along the slope pulls the block down. This part is $mg\\sin\\theta$, where $\\theta$ is the angle of the slope.<br>Newton's second law, $F = ma$: $mg\\sin\\theta = ma$<br>The mass $m$ cancels, so $a = g\\sin\\theta$<br>$a = 10\\times\\sin30^\\circ = 10\\times\\dfrac12$<br>$a = 5$ m s$^{-2}$",
       "trick": "Smooth incline: $a=g\\sin\\theta$, direct plug-in."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Impulse $=\\Delta p = m(v - (-v)) = 0.15\\times(20+20) = 6$ N s. Direction reverses, so the change is $2mv$.",
+      "explanation": "Impulse is the change in momentum: $J = mv_2 - mv_1$, where $v_1$ is the velocity before and $v_2$ the velocity after the hit.<br>Velocity has direction. Take the direction away from the wall as positive.<br>Before the hit: $v_1 = -20$ m s$^{-1}$. After the hit: $v_2 = +20$ m s$^{-1}$.<br>$J = 0.15\\times[20 - (-20)] = 0.15\\times40$<br>$J = 6$ N s, directed away from the wall.<br>The answer is not 0, because the speed is the same but the direction has reversed.<br>Quick way: for a rebound at the same speed, impulse $= 2mv$.",
       "trick": "Rebound with same speed reverses direction → impulse $=2mv$, not zero."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$N - mg = ma \\Rightarrow N = m(g+a) = 60\\times12 = 720$ N.",
+      "explanation": "The machine reads the normal force $N$, which is the upward push it gives the man.<br>Two forces act on him: $N$ upward and his weight $mg$ downward.<br>He accelerates upward, so by Newton's second law (net force $= ma$): $N - mg = ma$<br>$N = m(g + a)$<br>$N = 60\\times(10 + 2) = 60\\times12$<br>$N = 720$ N<br>This is more than his weight of 600 N, so he feels heavier.",
       "trick": "Lift accelerating up: $N=m(g+a)$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Maximum static friction $= \\mu_s N = 0.4\\times50 = 20$ N. Since applied force (15 N) is less than this, the block does not move and static friction equals the applied force: 15 N.",
+      "explanation": "Static friction matches the applied force, but only up to a maximum value: $f_{max} = \\mu_s N$, where $\\mu_s$ is the coefficient of static friction and $N$ is the normal force.<br>On a level surface, $N = mg = 5\\times10 = 50$ N<br>$f_{max} = 0.4\\times50 = 20$ N<br>The applied force is 15 N, which is less than 20 N, so the block stays at rest.<br>At rest the net force is zero, so friction equals the applied force: $f = 15$ N.<br>20 N is a tempting answer, but that is only the largest friction possible, not the friction acting now.",
       "tip": "Static friction is self-adjusting: it equals the applied force until the limiting value.",
       "trick": "Static friction self-adjusts to match applied force, up to $\\mu_sN$. Check applied < max first."
     },
@@ -69,7 +69,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$a = \\dfrac{(m_1 - m_2)g}{m_1+m_2} = \\dfrac{2\\times10}{8} = 2.5$ m s$^{-2}$.",
+      "explanation": "Use Newton's second law, net force $= ma$, for each mass. Let $T$ be the tension in the string and $a$ the common acceleration.<br>The 5 kg mass moves down: $5g - T = 5a$<br>The 3 kg mass moves up: $T - 3g = 3a$<br>Add the two equations, and $T$ cancels: $5g - 3g = 8a$<br>$a = \\dfrac{2\\times10}{8} = 2.5$ m s$^{-2}$<br>Quick way: $a = \\dfrac{(m_1 - m_2)g}{m_1 + m_2}$, where $m_1$ is the heavier mass.",
       "trick": "Atwood machine: $a=\\dfrac{(m_1-m_2)g}{m_1+m_2}$."
     },
     {
@@ -83,7 +83,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Momentum conservation: $MV = mv \\Rightarrow V = \\dfrac{0.01\\times400}{4} = 1$ m s$^{-1}$.",
+      "explanation": "Law of conservation of momentum: if no external force acts, the total momentum (mass $\\times$ velocity) stays the same.<br>Before firing, both are at rest, so the total momentum is 0.<br>After firing, the gun's backward momentum must equal the bullet's forward momentum: $MV = mv$<br>Here $M = 4$ kg is the gun's mass, $m = 10$ g $= 0.01$ kg is the bullet's mass and $v = 400$ m s$^{-1}$.<br>$V = \\dfrac{mv}{M} = \\dfrac{0.01\\times400}{4} = \\dfrac{4}{4}$<br>$V = 1$ m s$^{-1}$, opposite to the bullet.",
       "trick": "Recoil: $MV=mv$. Momentum conservation, opposite directions."
     },
     {
@@ -97,7 +97,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$v = \\sqrt{rg\\tan\\theta} = \\sqrt{100\\times10\\times1} = \\sqrt{1000} = 10\\sqrt{10}\\approx31.6$ m s$^{-1}$.",
+      "explanation": "On a banked road without friction, the tilted normal force $N$ does two jobs. Here $\\theta$ is the banking angle and $r$ is the radius.<br>Its vertical part balances the weight: $N\\cos\\theta = mg$<br>Its horizontal part gives the centripetal force needed to turn: $N\\sin\\theta = \\dfrac{mv^2}{r}$<br>Divide the second by the first: $\\tan\\theta = \\dfrac{v^2}{rg}$, so $v = \\sqrt{rg\\tan\\theta}$<br>$v = \\sqrt{100\\times10\\times\\tan45^\\circ} = \\sqrt{1000\\times1}$<br>$v = 10\\sqrt{10}$ m s$^{-1}$ (about 31.6 m s$^{-1}$)",
       "trick": "Frictionless banking: $v=\\sqrt{rg\\tan\\theta}$."
     },
     {
@@ -111,7 +111,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "At the angle of repose $\\mu_s = \\tan\\theta = \\tan30^\\circ = 1/\\sqrt3$.",
+      "explanation": "The angle at which a body begins to slide is called the angle of repose, $\\theta$. At this angle friction has its maximum value $\\mu_s N$, where $N$ is the normal force.<br>Along the slope, the pull of gravity equals friction: $mg\\sin\\theta = \\mu_s N$<br>Perpendicular to the slope: $N = mg\\cos\\theta$<br>So $mg\\sin\\theta = \\mu_s mg\\cos\\theta$, which gives $\\mu_s = \\dfrac{\\sin\\theta}{\\cos\\theta} = \\tan\\theta$<br>$\\mu_s = \\tan30^\\circ = \\dfrac{1}{\\sqrt3}$",
       "trick": "Angle of repose: $\\mu_s=\\tan\\theta$ at the sliding point."
     },
     {
@@ -125,7 +125,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a = F/(m_1+m_2) = 10/5 = 2$ m s$^{-2}$. The contact force accelerates only the 3 kg block: $N = 3\\times2 = 6$ N.",
+      "explanation": "Use Newton's second law, $F = ma$, twice.<br>Step 1: both blocks move together, so take the total mass: $a = \\dfrac{F}{m_1 + m_2} = \\dfrac{10}{2 + 3} = 2$ m s$^{-2}$<br>Step 2: look at the 3 kg block alone. The only horizontal force on it is the contact force $N$ from the 2 kg block.<br>$N = 3\\times2 = 6$ N<br>It is not 10 N, because part of the push (4 N) is used to accelerate the 2 kg block.",
       "trick": "Contact force = mass beyond contact $\\times$ common acceleration $a=F/(m_1+m_2)$."
     },
     {
@@ -139,7 +139,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$a = F/m = 5$ m s$^{-2}$; $v = at = 15$ m s$^{-1}$. Or impulse $Ft = 30 = mv$.",
+      "explanation": "Newton's second law: $F = ma$, where $F$ is the force, $m$ the mass and $a$ the acceleration.<br>$a = \\dfrac{F}{m} = \\dfrac{10}{2} = 5$ m s$^{-2}$<br>Equation of motion: $v = u + at$, where $u$ is the starting velocity and $t$ the time. The body starts from rest, so $u = 0$.<br>$v = 0 + 5\\times3 = 15$ m s$^{-1}$<br>Quick way: impulse = change in momentum, $Ft = mv$, so $v = \\dfrac{10\\times3}{2} = 15$ m s$^{-1}$.",
       "trick": "$a=F/m$, then $v=at$, or shortcut via impulse $Ft=mv$."
     },
     {
@@ -153,7 +153,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\Delta\\vec v = 3\\hat j - 3\\hat i$, $|\\Delta v| = 3\\sqrt2$. $F = m|\\Delta v|/t = 2\\times3\\sqrt2/2 = 3\\sqrt2$ N.",
+      "explanation": "Average force = change in momentum ÷ time: $\\vec F = \\dfrac{m\\,\\Delta\\vec v}{t}$, where $\\Delta\\vec v$ is final velocity minus initial velocity.<br>$\\Delta\\vec v = 3\\hat j - 3\\hat i$<br>$\\hat i$ and $\\hat j$ are at right angles, so use Pythagoras for the size: $|\\Delta\\vec v| = \\sqrt{3^2 + 3^2} = \\sqrt{18} = 3\\sqrt2$ m s$^{-1}$<br>$F = \\dfrac{2\\times3\\sqrt2}{2} = 3\\sqrt2$ N<br>The force is not 0. The speed is the same, but the direction changed, so the velocity changed.",
       "tip": "Speed is unchanged but velocity (a vector) has changed. Force is not zero.",
       "trick": "Speed same, direction changed → find $|\\Delta \\vec v|$ via vector subtraction, not scalar difference."
     },
@@ -182,7 +182,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\mu m g \\ge \\dfrac{mv^2}{r} \\Rightarrow \\mu \\ge \\dfrac{v^2}{rg} = \\dfrac{100}{200} = 0.5$.",
+      "explanation": "To move in a circle, the cyclist needs a centripetal force $\\dfrac{mv^2}{r}$ towards the centre. On a flat track, friction supplies it.<br>The largest friction available is $\\mu N = \\mu mg$, where $\\mu$ is the coefficient of friction.<br>To avoid skidding: $\\mu mg \\ge \\dfrac{mv^2}{r}$<br>Cancel $m$: $\\mu \\ge \\dfrac{v^2}{rg}$<br>$\\dfrac{v^2}{rg} = \\dfrac{10^2}{20\\times10} = \\dfrac{100}{200} = 0.5$<br>So the minimum value of $\\mu$ is 0.5.",
       "trick": "No-skid condition: $\\mu\\ge v^2/(rg)$."
     },
     {
@@ -196,7 +196,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Ejected gases carry momentum backward; the rocket gains equal momentum forward.",
+      "explanation": "Law of conservation of linear momentum: if no external force acts on a system, its total momentum (mass $\\times$ velocity) stays the same.<br>The rocket and its fuel are one system. The burnt gases are thrown out backward at high speed, so they carry momentum backward.<br>To keep the total the same, the rocket gains an equal momentum forward.<br>Angular momentum is about rotation, so it does not explain this forward push.",
       "trick": "Rocket propulsion = conservation of linear momentum."
     },
     {
@@ -224,7 +224,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For downward acceleration, $N = m(g-a) = 50\\times(10-2) = 400$ N.",
+      "explanation": "The scale reads the normal force $N$, which is the upward push it gives the person.<br>Two forces act: the weight $mg$ downward and $N$ upward.<br>The person accelerates downward, so by Newton's second law (net force $= ma$): $mg - N = ma$<br>$N = m(g - a)$<br>$N = 50\\times(10 - 2) = 50\\times8$<br>$N = 400$ N<br>This is less than the real weight of 500 N, so the person feels lighter.",
       "trick": "Lift accelerating down: $N=m(g-a)$."
     },
     {
@@ -238,7 +238,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "In free fall, $a=g$, so $N=m(g-a)=0$: the person experiences weightlessness.",
+      "explanation": "Apparent weight is the normal force $N$ with which the floor pushes up on the person.<br>For a lift accelerating downward at $a$: $mg - N = ma$, so $N = m(g - a)$<br>In free fall, the lift and the person both fall with $a = g$.<br>$N = m(g - g) = 0$<br>The floor does not push on the person at all, so the apparent weight is zero. This is called weightlessness.<br>The real weight $mg$ still acts. Only the apparent weight is zero.",
       "trick": "Free fall of lift ⇒ $a=g$ ⇒ apparent weight $N=0$."
     },
     {
@@ -252,7 +252,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$a=\\dfrac{(m_1-m_2)g}{m_1+m_2}=2.5$ m s$^{-2}$; $T=\\dfrac{2m_1m_2g}{m_1+m_2}=\\dfrac{2\\times5\\times3\\times10}{8}=37.5$ N.",
+      "explanation": "Use Newton's second law, net force $= ma$, for each mass. $T$ is the tension and $a$ is the common acceleration.<br>5 kg mass, moving down: $5g - T = 5a$<br>3 kg mass, moving up: $T - 3g = 3a$<br>Add them: $2g = 8a$, so $a = \\dfrac{2\\times10}{8} = 2.5$ m s$^{-2}$<br>Put $a$ in the second equation: $T = 3(g + a) = 3\\times(10 + 2.5)$<br>$T = 37.5$ N<br>Quick way: $T = \\dfrac{2m_1m_2g}{m_1 + m_2} = \\dfrac{2\\times5\\times3\\times10}{8} = 37.5$ N",
       "trick": "Atwood tension: $T=\\dfrac{2m_1m_2g}{m_1+m_2}$."
     },
     {
@@ -266,7 +266,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Friction force $=\\mu_k mg$, so deceleration $=\\mu_k g = 0.3\\times10 = 3$ m s$^{-2}$ (mass cancels).",
+      "explanation": "Kinetic friction is the friction on a sliding body: $f_k = \\mu_k N$, where $\\mu_k$ is the coefficient of kinetic friction and $N$ is the normal force.<br>On a level surface, $N = mg = 10\\times10 = 100$ N<br>$f_k = 0.3\\times100 = 30$ N<br>Friction is the only horizontal force, so by $F = ma$ the deceleration is $a = \\dfrac{f_k}{m} = \\dfrac{30}{10} = 3$ m/s²<br>Quick way: $a = \\dfrac{\\mu_k mg}{m} = \\mu_k g = 0.3\\times10 = 3$ m/s². The mass cancels.",
       "trick": "Kinetic friction deceleration is just $\\mu_kg$: mass cancels out."
     },
     {
@@ -280,7 +280,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The angle of friction $\\lambda$ satisfies $\\tan\\lambda = \\mu_s$, and it equals the angle of repose.",
+      "explanation": "A surface gives two forces on a body: the normal force $N$ and friction. Their resultant is the total force from the surface.<br>The angle of friction $\\lambda$ is the angle between this resultant and $N$, when friction has its maximum value $f_{max} = \\mu_s N$.<br>$f_{max}$ is at right angles to $N$, so $\\tan\\lambda = \\dfrac{f_{max}}{N}$<br>$\\tan\\lambda = \\dfrac{\\mu_s N}{N} = \\mu_s$<br>The angle of friction is equal to the angle of repose, the slope angle at which a body begins to slide.",
       "trick": "Angle of friction: $\\tan\\lambda=\\mu_s$ (same as angle of repose)."
     },
     {
@@ -294,7 +294,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\mu_k < \\mu_s$ in general; static friction is self-adjusting (not constant), and friction is nearly independent of contact area.",
+      "explanation": "Static friction acts before a body moves. Kinetic friction acts while it slides. $\\mu_s$ and $\\mu_k$ are their coefficients.<br>It is harder to start a body moving than to keep it sliding. So $\\mu_k$ is generally less than $\\mu_s$, and this option is correct.<br>Why the others are wrong:<br>Friction is nearly independent of the area of contact.<br>Static friction is not constant. It grows to match the applied force, up to the maximum $\\mu_s N$, where $N$ is the normal force.<br>Kinetic friction is less than the maximum static friction, not greater.",
       "trick": "Remember: $\\mu_k<\\mu_s$, friction is area-independent, static friction isn't constant."
     },
     {
@@ -308,7 +308,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Friction (vertical) must balance weight: $\\mu F \\ge mg \\Rightarrow F \\ge mg/\\mu = 20/0.5 = 40$ N.",
+      "explanation": "The weight $mg$ pulls the block down. Friction from the wall acts upward and holds it.<br>Maximum friction is $f_{max} = \\mu N$, where $\\mu$ is the coefficient of friction and $N$ is the normal force from the wall.<br>The block is pushed into the wall by $F$, so $N = F$ and $f_{max} = \\mu F$.<br>To stop sliding, friction must be able to balance the weight: $\\mu F \\ge mg$<br>$F \\ge \\dfrac{mg}{\\mu} = \\dfrac{2\\times10}{0.5} = \\dfrac{20}{0.5}$<br>Minimum $F = 40$ N",
       "trick": "Vertical equilibrium: friction $\\mu F$ must balance weight $mg$. Solve $F\\ge mg/\\mu$."
     },
     {
@@ -322,7 +322,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Friction must accelerate the top block: max $a = \\mu g = 4$ m s$^{-2}$. Max $F = (m_1+m_2)a_{max} = 5\\times4 = 20$ N.",
+      "explanation": "$F$ acts on the lower block. The only horizontal force on the top 2 kg block is friction, so friction alone must accelerate it.<br>Maximum friction on the top block: $f_{max} = \\mu mg = 0.4\\times2\\times10 = 8$ N<br>Largest acceleration the top block can have (from $F = ma$): $a_{max} = \\dfrac{8}{2} = 4$ m s$^{-2}$<br>If both blocks move together, the total mass is $2 + 3 = 5$ kg. The floor is frictionless.<br>$F_{max} = 5\\times4 = 20$ N<br>With a larger $F$, the top block cannot keep up and it slips.",
       "trick": "Max common acceleration limited by friction on top block: $a_{max}=\\mu g$, then $F_{max}=(m_1+m_2)a_{max}$."
     },
     {
@@ -336,7 +336,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Impulse $=$ area of the triangle $=\\frac12\\times4\\times20=40$ N s $=\\Delta p = mv \\Rightarrow v = 40/2 = 20$ m s$^{-1}$.",
+      "explanation": "Impulse is force $\\times$ time. When the force changes, impulse is the area under the $F$-$t$ graph.<br>The force rises in a straight line from 0 to 20 N in 4 s, so the area is a triangle.<br>Impulse $= \\dfrac12\\times\\text{base}\\times\\text{height} = \\dfrac12\\times4\\times20 = 40$ N s<br>Impulse-momentum theorem: impulse = change in momentum. The body starts from rest, so the change is $mv$.<br>$40 = 2\\times v$<br>$v = 20$ m/s",
       "trick": "Impulse = area under F-t graph (here a triangle) $=\\Delta p=mv$."
     },
     {
@@ -350,7 +350,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Kinetic friction $f_k=\\mu_kN$ depends on the normal force and the surfaces (through $\\mu_k$), but is essentially independent of the apparent area of contact.",
+      "explanation": "Formula for kinetic (sliding) friction: $f_k = \\mu_k N$, where $\\mu_k$ is the coefficient of kinetic friction and $N$ is the normal reaction.<br>So $f_k$ depends on $N$ and on $\\mu_k$.<br>The value of $\\mu_k$ depends on the nature of the surfaces, such as rough or smooth. So friction depends on that too.<br>The area of contact does not appear in the formula. The same block sliding on its large face or its small face has nearly the same friction.",
       "trick": "Kinetic friction $f_k=\\mu_kN$ is independent of contact area. The odd one out."
     },
     {
@@ -364,7 +364,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Momentum $p=mv$ has SI unit kg m s$^{-1}$.",
+      "explanation": "Momentum is mass $\\times$ velocity: $p = mv$<br>The SI unit of mass is kg and the SI unit of velocity is m/s.<br>So the unit of momentum is kg $\\times$ m/s = kg m/s.<br>Do not confuse it with kg m/s². That is the unit of force (mass $\\times$ acceleration), also called the newton (N).",
       "trick": "Momentum unit: kg m/s (not to be confused with force's N)."
     },
     {
@@ -378,7 +378,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Momentum conservation: $mv = (m+m)v' \\Rightarrow v' = v/2$.",
+      "explanation": "In a perfectly inelastic collision, the bodies stick together and move with one common velocity, $v'$.<br>Law of conservation of momentum: total momentum before = total momentum after.<br>Before: $mv + m\\times0 = mv$<br>After: the joined mass is $m + m = 2m$, so the momentum is $2mv'$<br>$mv = 2mv'$<br>$v' = \\dfrac{v}{2}$",
       "trick": "Perfectly inelastic collision, equal masses: common velocity halves."
     },
     {
@@ -392,7 +392,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Total momentum was zero: $M V = mv \\Rightarrow V = \\dfrac{50\\times2}{100} = 1$ m s$^{-1}$, in the direction opposite to the man.",
+      "explanation": "Law of conservation of momentum: if no external force acts, the total momentum (mass $\\times$ velocity) stays the same.<br>At first the man and the boat are at rest, so the total momentum is 0.<br>After the jump, the two momenta must be equal and opposite: $MV = mv$<br>Here $M = 100$ kg is the boat's mass, $m = 50$ kg is the man's mass and $v = 2$ m/s is his speed.<br>$V = \\dfrac{mv}{M} = \\dfrac{50\\times2}{100}$<br>$V = 1$ m/s, opposite to the man's jump.",
       "trick": "Zero initial momentum system: $MV=mv$ gives boat's recoil speed."
     },
     {
@@ -406,7 +406,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$a=\\dfrac{m_2g}{m_1+m_2}=\\dfrac{1\\times10}{5}=2$ m s$^{-2}$; $T=m_1a=4\\times2=8$ N (also $=m_2(g-a)=1\\times8=8$ N).",
+      "explanation": "Use Newton's second law, net force $= ma$, for each block. $T$ is the tension and $a$ is the common acceleration.<br>4 kg block on the smooth table, pulled only by the string: $T = 4a$<br>1 kg block moving down: $1\\times g - T = 1\\times a$, so $10 - T = a$<br>Put $T = 4a$ in the second equation: $10 - 4a = a$, so $5a = 10$ and $a = 2$ m s$^{-2}$<br>$T = 4\\times2 = 8$ N<br>It is not 10 N. The hanging block accelerates down, so the tension must be less than its weight.",
       "trick": "Pulley with hanging mass: $a=\\dfrac{m_2g}{m_1+m_2}$, then $T=m_1a$."
     },
     {
@@ -420,7 +420,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "At constant velocity, $F = mg(\\sin\\theta+\\mu\\cos\\theta) = 20\\times(0.6+0.5\\times0.8) = 20\\times1.0 = 20$ N.",
+      "explanation": "Constant velocity means zero acceleration, so the net force along the slope is zero.<br>The block moves up, so two forces act down the slope: the weight component $mg\\sin\\theta$ and friction $\\mu N$, with normal force $N = mg\\cos\\theta$.<br>The push must balance both: $F = mg\\sin\\theta + \\mu mg\\cos\\theta$<br>Weight: $mg = 2\\times10 = 20$ N<br>$mg\\sin\\theta = 20\\times0.6 = 12$ N<br>Friction $= 0.5\\times20\\times0.8 = 8$ N<br>$F = 12 + 8 = 20$ N",
       "trick": "Constant velocity up incline: $F=mg(\\sin\\theta+\\mu\\cos\\theta)$ (friction opposes motion, acts down)."
     },
     {
@@ -434,7 +434,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\vec F = d(m\\vec v)/dt = m\\,d\\vec v/dt + \\vec v\\,dm/dt$; this reduces to $m\\vec a$ only when $dm/dt=0$, i.e. constant mass.",
+      "explanation": "Newton's second law says that force is the rate of change of momentum: $\\vec F = \\dfrac{d\\vec p}{dt}$, where $\\vec p = m\\vec v$.<br>If the mass $m$ is constant, it can be taken out of the derivative: $\\vec F = m\\dfrac{d\\vec v}{dt}$<br>$\\dfrac{d\\vec v}{dt}$ is the acceleration $\\vec a$, so $\\vec F = m\\vec a$.<br>If the mass changes, as in a rocket burning fuel, this step is not allowed.<br>So the condition is that the mass of the body remains constant. The path and the velocity do not matter.",
       "trick": "$F=ma$ is valid only when mass is constant. Watch for variable-mass traps."
     },
     {
@@ -448,7 +448,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The block remains at rest as long as the applied force does not exceed limiting friction: $F_{max}=\\mu_smg=0.6\\times5\\times10=30$ N.",
+      "explanation": "The block stays at rest as long as the applied force is not more than the maximum static friction, called limiting friction.<br>Limiting friction: $f_{max} = \\mu_s N$, where $\\mu_s$ is the coefficient of static friction and $N$ is the normal force.<br>On a level surface, $N = mg = 5\\times10 = 50$ N<br>$f_{max} = 0.6\\times50 = 30$ N<br>So the maximum horizontal force without sliding is 30 N.",
       "trick": "Max force before sliding = limiting friction $\\mu_smg$."
     },
     {
@@ -462,7 +462,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$T=2\\pi\\sqrt{\\dfrac{L\\cos\\theta}{g}}=2\\pi\\sqrt{\\dfrac{0.2\\times0.5}{10}}=2\\pi\\sqrt{0.01}=2\\pi(0.1)\\approx0.63$ s.",
+      "explanation": "The bob moves in a circle of radius $r = L\\sin\\theta$, where $L$ is the string length and $\\theta$ is its angle with the vertical. Let $F$ be the string tension and $\\omega$ the angular speed.<br>Vertical: $F\\cos\\theta = mg$<br>Horizontal (centripetal force): $F\\sin\\theta = m\\omega^2 L\\sin\\theta$, so $F = m\\omega^2 L$<br>Put this $F$ in the first equation: $\\omega^2 = \\dfrac{g}{L\\cos\\theta}$<br>Time period: $T = \\dfrac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\dfrac{L\\cos\\theta}{g}}$<br>$T = 2\\pi\\sqrt{\\dfrac{0.2\\times0.5}{10}} = 2\\pi\\sqrt{0.01} = 2\\pi\\times0.1$<br>$T \\approx 0.63$ s",
       "trick": "Conical pendulum period: $T=2\\pi\\sqrt{L\\cos\\theta/g}$."
     },
     {
@@ -476,7 +476,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$a=g(\\sin\\theta-\\mu\\cos\\theta)=10\\times(0.6-0.25\\times0.8)=10\\times0.4=4$ m s$^{-2}$.",
+      "explanation": "Two forces act along the slope. The weight component $mg\\sin\\theta$ pulls the block down. Friction $\\mu N$ acts up the slope, because it opposes the sliding.<br>The normal force is $N = mg\\cos\\theta$, so friction $= \\mu mg\\cos\\theta$.<br>Newton's second law: $mg\\sin\\theta - \\mu mg\\cos\\theta = ma$<br>Cancel $m$: $a = g(\\sin\\theta - \\mu\\cos\\theta)$<br>$a = 10\\times(0.6 - 0.25\\times0.8) = 10\\times(0.6 - 0.2)$<br>$a = 4$ m/s²",
       "trick": "Rough incline sliding down: $a=g(\\sin\\theta-\\mu\\cos\\theta)$."
     },
     {
@@ -504,7 +504,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a=F/(m_1+m_2)=20/5=4$ m s$^{-2}$. Contact force accelerates only the 2 kg block: $N=2\\times4=8$ N.",
+      "explanation": "Use Newton's second law, $F = ma$, twice.<br>Step 1: both blocks move together, so take the total mass: $a = \\dfrac{F}{m_1 + m_2} = \\dfrac{20}{3 + 2} = 4$ m s$^{-2}$<br>Step 2: look at the 2 kg block in front. The only horizontal force on it is the contact force $N$ from the 3 kg block.<br>$N = 2\\times4 = 8$ N<br>It is not 20 N, because 12 N of the push is used to accelerate the 3 kg block.",
       "trick": "Contact force = mass being pushed $\\times$ common acceleration $a=F/(m_1+m_2)$."
     },
     {
@@ -518,7 +518,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Speed just before impact $=\\sqrt{2\\times10\\times5}=10$ m/s; speed just after $=\\sqrt{2\\times10\\times1.25}=5$ m/s (opposite direction). $\\Delta p = 0.5(10+5)=7.5$ kg m/s. Average net force $=7.5/0.1=75$ N (the ground's force is this plus $mg$, i.e. 80 N).",
+      "explanation": "Average net force = change in momentum ÷ time: $F = \\dfrac{\\Delta p}{\\Delta t}$<br>For a fall from height $h$, or a rise to height $h$, the speed at the ground is $v = \\sqrt{2gh}$.<br>Before impact: $v_1 = \\sqrt{2\\times10\\times5} = \\sqrt{100} = 10$ m/s, downward<br>After impact: $v_2 = \\sqrt{2\\times10\\times1.25} = \\sqrt{25} = 5$ m/s, upward<br>The directions are opposite, so the speeds add: $\\Delta p = 0.5\\times(10 + 5) = 7.5$ kg m/s<br>$F = \\dfrac{7.5}{0.1} = 75$ N<br>This is the net force. The push from the ground alone is $75 + mg = 75 + 5 = 80$ N.",
       "trick": "Use $\\Delta p=m(v_{in}+v_{out})$ (opposite directions add) then $F=\\Delta p/\\Delta t$."
     },
     {
@@ -532,7 +532,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$T - mg = ma \\Rightarrow T = m(g+a) = 5\\times12 = 60$ N.",
+      "explanation": "Two forces act on the block: the tension $T$ upward and the weight $mg$ downward.<br>The block accelerates upward, so by Newton's second law (net force $= ma$): $T - mg = ma$<br>$T = m(g + a)$<br>$T = 5\\times(10 + 2) = 5\\times12$<br>$T = 60$ N<br>50 N is only the weight. The rope must pull with more than this to speed the block up.",
       "trick": "Rope pulling up: $T=m(g+a)$."
     },
     {
@@ -560,7 +560,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Impulse $J = \\int F\\,dt = \\Delta p$, the change in the body's linear momentum.",
+      "explanation": "Impulse is force $\\times$ the time for which it acts: $J = F\\,\\Delta t$<br>Newton's second law says that force is the rate of change of momentum: $F = \\dfrac{\\Delta p}{\\Delta t}$, where $p = mv$ is the momentum.<br>Multiply both sides by $\\Delta t$: $F\\,\\Delta t = \\Delta p$<br>So impulse = change in momentum of the body.<br>Work is a different quantity. It is force $\\times$ displacement, not force $\\times$ time.",
       "trick": "Impulse-momentum theorem: impulse = change in momentum, always."
     }
   ]

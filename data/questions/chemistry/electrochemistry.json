@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By convention the cathode is written on the right; reduction (Cu$^{2+}$ + 2e$^-$ $\\to$ Cu) occurs there, while oxidation of Zn occurs at the anode on the left.",
+      "explanation": "In a cell notation, the anode is written on the left and the cathode on the right. The || in the middle is the salt bridge.<br>Oxidation (loss of electrons) always occurs at the anode. Reduction (gain of electrons) always occurs at the cathode.<br>Left side, anode: Zn $\\to$ Zn$^{2+}$ + 2e$^-$ (oxidation).<br>Right side, cathode: Cu$^{2+}$ + 2e$^-$ $\\to$ Cu (reduction).<br>So the cathode is Cu, where reduction occurs.",
       "trick": "Cathode = right side of cell notation = reduction always."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode} = 0.34 - (-0.76) = 1.10$ V (Cu is cathode, Zn is anode).",
+      "explanation": "Formula for standard EMF: $E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$, using standard reduction potentials.<br>The electrode with the higher reduction potential is the cathode, because reduction occurs there more easily.<br>So Cu ($0.34$ V) is the cathode and Zn ($-0.76$ V) is the anode.<br>$E^\\circ_{cell} = 0.34 - (-0.76)$<br>$= 0.34 + 0.76 = 1.10$ V.",
       "trick": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$ (right minus left)."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\Delta G^\\circ = -nFE^\\circ_{cell} = -2\\times96500\\times1.10 = -212300$ J mol$^{-1}$.",
+      "explanation": "Formula for standard Gibbs energy change: $\\Delta G^\\circ = -nFE^\\circ_{cell}$.<br>Here $n$ = moles of electrons transferred, $F$ = Faraday constant (charge on 1 mole of electrons), $E^\\circ_{cell}$ = standard EMF.<br>Zn loses 2 electrons and Cu$^{2+}$ gains 2, so $n = 2$.<br>$\\Delta G^\\circ = -2\\times96500\\times1.10$<br>$= -193000\\times1.10 = -212300$ J (since C $\\times$ V = J).<br>The negative sign means the reaction is spontaneous.",
       "trick": "$\\Delta G^\\circ=-nFE^\\circ_{cell}$. Plug n, F, E directly."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Charge $= it = 2\\times965 = 1930$ C $= 0.02$ F. Na$^+$ + e$^-$ $\\to$ Na needs 1 F per mole, so mass $= 0.02\\times23 = 0.46$ g.",
+      "explanation": "Charge passed: $Q = it$, where $i$ = current in ampere and $t$ = time in seconds.<br>$Q = 2\\times965 = 1930$ C.<br>1 mole of electrons carries 96500 C (1 faraday), so moles of electrons $= \\dfrac{1930}{96500} = 0.02$ mol.<br>At the cathode: Na$^+$ + e$^-$ $\\to$ Na. 1 mole of electrons gives 1 mole of Na.<br>So moles of Na $= 0.02$ mol.<br>Mass $=$ moles $\\times$ molar mass $= 0.02\\times23 = 0.46$ g.",
       "trick": "$w=\\dfrac{it}{F}\\times M$ (n=1 for Na$^+$), Faraday's first law."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Moles of electrons $= 5.4/108 = 0.05$ mol e$^-$. Cu$^{2+}$ needs 2 e$^-$ per atom, so moles Cu $= 0.05/2 = 0.025$; mass $= 0.025\\times63.5 = 1.588$ g.",
+      "explanation": "Faraday's second law: the same charge deposits different substances in the ratio of their equivalent masses. This means the moles of electrons are the same in both cells.<br>Ag$^+$ + e$^-$ $\\to$ Ag, so 1 mole of Ag needs 1 mole of electrons.<br>Moles of Ag $= \\dfrac{5.4}{108} = 0.05$ mol, so moles of electrons $= 0.05$ mol.<br>Cu$^{2+}$ + 2e$^-$ $\\to$ Cu, so 1 mole of Cu needs 2 moles of electrons.<br>Moles of Cu $= \\dfrac{0.05}{2} = 0.025$ mol.<br>Mass of Cu $= 0.025\\times63.5 = 1.588$ g (rounded).",
       "trick": "Same charge → equal moles of e⁻; use $n_e=w/M$ then scale by valency."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Weak electrolytes dissociate more as concentration decreases (dilution), producing more ions per mole and hence sharply higher molar conductivity, approaching $\\Lambda_m^\\circ$ only at infinite dilution.",
+      "explanation": "Molar conductivity ($\\Lambda_m$) is the conducting power of all the ions given by 1 mole of electrolyte.<br>A weak electrolyte, such as CH$_3$COOH, splits only partly into ions: CH$_3$COOH $\\rightleftharpoons$ CH$_3$COO$^-$ + H$^+$.<br>The fraction that splits is the degree of dissociation ($\\alpha$).<br>On dilution, $\\alpha$ increases, so the same 1 mole gives many more ions.<br>More ions carry more current, so $\\Lambda_m$ rises sharply.<br>Ionic mobility does not decrease on dilution, and the temperature does not change.",
       "trick": "Weak electrolyte: dilution boosts dissociation → $\\Lambda_m$ shoots up."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since weak electrolytes cannot be extrapolated directly to infinite dilution, $\\Lambda_m^\\circ$ for e.g. CH$_3$COOH is obtained as $\\Lambda_m^\\circ(CH_3COONa) + \\Lambda_m^\\circ(HCl) - \\Lambda_m^\\circ(NaCl)$, using Kohlrausch's law that each ion contributes independently.",
+      "explanation": "Kohlrausch's law: at infinite dilution, each ion makes its own fixed contribution to the molar conductivity, whatever the other ion is. So $\\Lambda_m^\\circ$ is the sum of the contributions of the ions.<br>For a strong electrolyte, $\\Lambda_m^\\circ$ can be found by extending the graph of $\\Lambda_m$ against $\\sqrt{C}$ to zero concentration. For a weak electrolyte this graph rises too steeply, so the method fails.<br>Instead, we add and subtract values of strong electrolytes. For example:<br>$\\Lambda_m^\\circ(CH_3COOH) = \\Lambda_m^\\circ(CH_3COONa) + \\Lambda_m^\\circ(HCl) - \\Lambda_m^\\circ(NaCl)$<br>Na$^+$ and Cl$^-$ cancel, which leaves CH$_3$COO$^-$ and H$^+$.<br>So the law gives $\\Lambda_m^\\circ$ of a weak electrolyte from values of strong electrolytes.",
       "trick": "Kohlrausch's law builds weak electrolyte $\\Lambda_m^\\circ$ from strong-electrolyte data."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\log K_c = \\dfrac{nE^\\circ_{cell}}{0.0591} = \\dfrac{1\\times0.0591}{0.0591} = 1 \\Rightarrow K_c = 10$.",
+      "explanation": "At equilibrium $E_{cell} = 0$, so the Nernst equation at 298 K becomes $E^\\circ_{cell} = \\dfrac{0.0591}{n}\\log K_c$.<br>Here $n$ = moles of electrons transferred and $K_c$ = equilibrium constant.<br>Rearrange: $\\log K_c = \\dfrac{nE^\\circ_{cell}}{0.0591}$<br>$\\log K_c = \\dfrac{1\\times0.0591}{0.0591} = 1$<br>$K_c = 10^1 = 10$.",
       "trick": "$\\log K_c=\\dfrac{nE^\\circ_{cell}}{0.0591}$, Nernst-derived shortcut."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$Q = [M^{2+}]/[N^{2+}] = 0.1/0.001 = 100$. $E_{cell} = 0.30 - \\dfrac{0.0591}{2}\\log(100) = 0.30 - 0.0591 = 0.2409 \\approx 0.24$ V.",
+      "explanation": "Nernst equation at 298 K: $E_{cell} = E^\\circ_{cell} - \\dfrac{0.0591}{n}\\log Q$.<br>Here $n$ = moles of electrons transferred and $Q$ = reaction quotient (product ion concentration divided by reactant ion concentration). Solids are left out of $Q$.<br>$Q = \\dfrac{[M^{2+}]}{[N^{2+}]} = \\dfrac{0.1}{0.001} = 100$<br>$\\log 100 = 2$, so $\\dfrac{0.0591}{2}\\times2 = 0.0591$ V.<br>$E_{cell} = 0.30 - 0.0591 = 0.2409$ V $\\approx 0.24$ V.",
       "trick": "Nernst: $E_{cell}=E^\\circ-\\dfrac{0.0591}{n}\\log Q$, Q = products/reactants conc."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "During discharge, Pb (anode) is oxidised to PbSO$_4$ and PbO$_2$ (cathode) is reduced to PbSO$_4$, consuming H$_2$SO$_4$ from the electrolyte.",
+      "explanation": "Discharge means the battery is giving current. The electrolyte is H$_2$SO$_4$, which supplies SO$_4^{2-}$ ions.<br>Anode (oxidation): Pb + SO$_4^{2-}$ $\\to$ PbSO$_4$ + 2e$^-$<br>Cathode (reduction): PbO$_2$ + SO$_4^{2-}$ + 4H$^+$ + 2e$^-$ $\\to$ PbSO$_4$ + 2H$_2$O<br>Pb goes from 0 to +2, and Pb in PbO$_2$ goes from +4 to +2. Both become Pb$^{2+}$, which joins with SO$_4^{2-}$.<br>So PbSO$_4$ is formed at both electrodes.",
       "trick": "Lead-acid discharge: both Pb and PbO$_2$ end up as PbSO$_4$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In a H$_2$-O$_2$ fuel cell, hydrogen is oxidised at the anode and oxygen reduced at the cathode (with KOH electrolyte), giving water as the sole product, so no pollutants are released.",
+      "explanation": "A fuel cell changes the energy of a fuel directly into electrical energy.<br>Anode: 2H$_2$ + 4OH$^-$ $\\to$ 4H$_2$O + 4e$^-$<br>Cathode: O$_2$ + 2H$_2$O + 4e$^-$ $\\to$ 4OH$^-$<br>Overall: 2H$_2$ + O$_2$ $\\to$ 2H$_2$O<br>The only product is water. No CO$_2$, smoke or other harmful gas is formed, so the cell is pollution-free.<br>The other options are wrong: the cell does have an electrolyte (KOH solution) and electrodes, and it does give a current.",
       "trick": "H$_2$-O$_2$ fuel cell's only product is water, zero pollution."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Rusting is electrochemical corrosion: Fe is oxidised (Fe $\\to$ Fe$^{2+}$ + 2e$^-$) at anodic spots, and O$_2$ is reduced at cathodic spots (with moisture as the medium), ultimately forming hydrated Fe$_2$O$_3$.",
+      "explanation": "Rusting is corrosion that works like a tiny electrochemical cell on the iron surface. Oxidation occurs at one spot and reduction at another.<br>Anodic spot (oxidation): Fe $\\to$ Fe$^{2+}$ + 2e$^-$<br>The electrons move through the metal to another spot.<br>Cathodic spot (reduction): O$_2$ + 4H$^+$ + 4e$^-$ $\\to$ 2H$_2$O<br>Moisture is needed because it carries the ions. Air then oxidises Fe$^{2+}$ to rust, Fe$_2$O$_3\\cdot x$H$_2$O.<br>Electrons are transferred, so rusting is an electrochemical process.",
       "trick": "Rusting = electrochemical: Fe oxidised at anode spot, O$_2$ reduced at cathode spot."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "A more reactive metal like Zn or Mg is connected to iron; it oxidises preferentially (acts as the anode), protecting the iron (cathode) from corrosion.",
+      "explanation": "Corrosion of iron is its oxidation: Fe $\\to$ Fe$^{2+}$ + 2e$^-$. To protect iron, we must stop it from losing electrons.<br>In sacrificial protection, iron is connected to a more reactive metal, which loses electrons more easily.<br>$E^\\circ$ values: Mg $= -2.37$ V, Zn $= -0.76$ V, Fe $= -0.44$ V. The lower the value, the more easily the metal is oxidised.<br>So Zn or Mg becomes the anode and corrodes, while iron becomes the cathode and is safe.<br>Copper and gold are less reactive than iron. If joined to iron, they would make the iron corrode faster.",
       "trick": "Sacrificial anode must be MORE reactive than iron (Zn/Mg)."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For strong electrolytes, $\\Lambda_m$ decreases slightly with increasing concentration due to inter-ionic attractions, following $\\Lambda_m = \\Lambda_m^\\circ - A\\sqrt{C}$; a plot of $\\Lambda_m$ vs $\\sqrt{C}$ is linear allowing extrapolation to get $\\Lambda_m^\\circ$.",
+      "explanation": "Debye-Hückel-Onsager equation: $\\Lambda_m = \\Lambda_m^\\circ - A\\sqrt{C}$.<br>Here $\\Lambda_m$ = molar conductivity at concentration $C$, $\\Lambda_m^\\circ$ = molar conductivity at infinite dilution (concentration close to zero), and $A$ = a constant for the given type of electrolyte, solvent and temperature.<br>A strong electrolyte is fully split into ions at all concentrations.<br>When $C$ increases, the ions come closer, attract each other more and move more slowly. So $\\Lambda_m$ decreases a little.<br>That is why the sign before $A\\sqrt{C}$ is minus, not plus.",
       "trick": "Strong electrolyte: $\\Lambda_m=\\Lambda_m^\\circ-A\\sqrt{C}$, linear in $\\sqrt{C}$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Charge $= it = 1.5\\times600 = 900$ C. Moles of electrons $= 900/96500 = 0.00933$ mol.",
+      "explanation": "Charge passed: $Q = it$, where $i$ = current in ampere and $t$ = time in seconds.<br>$t = 10$ minutes $= 10\\times60 = 600$ s.<br>$Q = 1.5\\times600 = 900$ C.<br>1 mole of electrons carries 96500 C (this is the Faraday constant $F$).<br>Moles of electrons $= \\dfrac{Q}{F} = \\dfrac{900}{96500} = 0.00933$ mol.",
       "trick": "moles e⁻ $=\\dfrac{it}{F}$: charge over Faraday constant."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In electrolysis, the anode is connected to the positive terminal of the external battery and oxidation still occurs there. Only the polarity convention differs from a galvanic cell (where the anode is negative).",
+      "explanation": "Rule for every cell: oxidation (loss of electrons) occurs at the anode and reduction occurs at the cathode. This never changes.<br>Only the sign of the electrodes changes.<br>In an electrolytic cell, the anode is joined to the positive terminal of the battery, so it is positive. It pulls electrons from the negative ions, which are oxidised.<br>In a galvanic cell, the anode is negative because oxidation releases electrons on it.<br>So in an electrolytic cell the anode is positive and oxidation occurs there.",
       "trick": "Electrolytic cell: anode is still oxidation but wired to +ve terminal."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode} = 0.80 - (-0.76) = 1.56$ V $> 0$, so the reaction Zn + 2Ag$^+$ $\\to$ Zn$^{2+}$ + 2Ag is spontaneous.",
+      "explanation": "In the notation Zn|Zn$^{2+}$||Ag$^+$|Ag, the left side (Zn) is the anode and the right side (Ag) is the cathode.<br>Formula: $E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$<br>$E^\\circ_{cell} = 0.80 - (-0.76) = 1.56$ V.<br>Since $\\Delta G^\\circ = -nFE^\\circ_{cell}$, a positive $E^\\circ_{cell}$ makes $\\Delta G^\\circ$ negative, so the reaction is spontaneous.<br>Reaction: Zn + 2Ag$^+$ $\\to$ Zn$^{2+}$ + 2Ag. Here Ag$^+$ is reduced, so the option saying silver is oxidised is wrong.<br>The value 0.04 V comes from adding the two potentials, which is a mistake.",
       "trick": "Higher $E^\\circ$ = cathode; $E^\\circ_{cell}=E_{cathode}-E_{anode}>0$ means spontaneous."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\Lambda_m = \\dfrac{\\kappa\\times1000}{C} = \\dfrac{1.5\\times10^{-3}\\times1000}{0.01} = 150$ S cm$^2$ mol$^{-1}$.",
+      "explanation": "Formula for molar conductivity: $\\Lambda_m = \\dfrac{\\kappa\\times1000}{C}$.<br>Here $\\kappa$ = conductivity in S cm$^{-1}$ and $C$ = molarity in mol L$^{-1}$. The 1000 is there because 1 L = 1000 cm$^3$.<br>$\\Lambda_m = \\dfrac{1.5\\times10^{-3}\\times1000}{0.01}$<br>$= \\dfrac{1.5}{0.01}$<br>$= 150$ S cm$^2$ mol$^{-1}$.",
       "trick": "$\\Lambda_m=\\dfrac{\\kappa\\times1000}{C}$, molar conductivity from conductivity and molarity."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "By convention, the SHE is assigned $E^\\circ = 0$ V under standard conditions: 1 M H$^+$ ion concentration, H$_2$ gas at 1 bar pressure, 298 K, using an inert Pt electrode.",
+      "explanation": "The standard hydrogen electrode (SHE) is the reference electrode. The potentials of all other electrodes are measured against it.<br>Its reaction is H$^+$ + e$^-$ $\\to \\dfrac{1}{2}$H$_2$, and its $E^\\circ$ is taken as 0.00 V.<br>The word standard means fixed conditions: 1 M H$^+$ solution and H$_2$ gas at 1 bar. The usual temperature is 298 K.<br>Platinum is used because it is inert (it does not react), it conducts electrons and it gives a surface for the reaction.<br>If the H$^+$ concentration or the gas pressure changes, the potential changes. So the options that ignore them are wrong.",
       "trick": "SHE reference: 1 M H$^+$, 1 bar H$_2$, 298 K, Pt, by definition $E^\\circ=0$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Cell constant $G^* = l/A$ is a fixed geometric property of the conductivity cell, used to convert measured conductance into conductivity: $\\kappa = G^*\\times G$ (G = measured conductance).",
+      "explanation": "Resistance of a solution between two electrodes: $R = \\rho\\dfrac{l}{A}$, where $\\rho$ = resistivity, $l$ = distance between the electrodes and $A$ = area of cross-section.<br>The part $\\dfrac{l}{A}$ depends only on the size and shape of the cell. It is fixed for a given cell, so it is called the cell constant: $G^* = \\dfrac{l}{A}$ (unit cm$^{-1}$).<br>It is used to find conductivity: $\\kappa = G^*\\times G$, where $G = \\dfrac{1}{R}$ is the measured conductance.<br>So the cell constant is the ratio of $l$ to $A$.",
       "trick": "Cell constant $G^*=l/A$, pure geometry of the conductivity cell."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\kappa = G^*\\times G = 1.5\\times2\\times10^{-3} = 3\\times10^{-3}$ S cm$^{-1}$.",
+      "explanation": "Formula: $\\kappa = G^*\\times G$.<br>Here $\\kappa$ = conductivity, $G^*$ = cell constant ($l/A$, in cm$^{-1}$) and $G$ = measured conductance (in S).<br>$\\kappa = 1.5\\times(2\\times10^{-3})$<br>$= 3\\times10^{-3}$ S cm$^{-1}$.",
       "trick": "$\\kappa=G^*\\times G$: cell constant times measured conductance."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Equivalent conductivity is molar conductivity divided by the number of charges (equivalents) furnished per formula unit, $\\Lambda_{eq} = \\Lambda_m/z$.",
+      "explanation": "Molar conductivity $\\Lambda_m$ is the conducting power of the ions from 1 mole of electrolyte.<br>Equivalent conductivity $\\Lambda_{eq}$ is the conducting power of the ions from 1 gram equivalent of electrolyte.<br>If one formula unit gives $z$ positive charges, 1 mole contains $z$ equivalents.<br>So the conductivity for 1 equivalent is the value for 1 mole divided by $z$: $\\Lambda_{eq} = \\dfrac{\\Lambda_m}{z}$.<br>Example: for CuSO$_4$, $z = 2$, so $\\Lambda_{eq} = \\dfrac{\\Lambda_m}{2}$. The two are equal only when $z = 1$, as in NaCl.",
       "trick": "$\\Lambda_{eq}=\\Lambda_m/z$. Divide by charge number per formula unit."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For a concentration cell, $E^\\circ_{cell}=0$, and $E_{cell} = \\dfrac{0.0591}{2}\\log\\dfrac{[Cu^{2+}]_{cathode}}{[Cu^{2+}]_{anode}} = \\dfrac{0.0591}{2}\\log\\dfrac{1}{0.01} = \\dfrac{0.0591}{2}\\times2 = 0.0591$ V.",
+      "explanation": "A concentration cell has the same electrode on both sides, with different ion concentrations. Both sides have the same $E^\\circ$, so $E^\\circ_{cell} = 0$.<br>Nernst equation at 298 K: $E_{cell} = E^\\circ_{cell} - \\dfrac{0.0591}{n}\\log\\dfrac{[Cu^{2+}]_{anode}}{[Cu^{2+}]_{cathode}}$, where $n$ = moles of electrons transferred $= 2$.<br>The left side (0.01 M) is the anode and the right side (1 M) is the cathode.<br>$E_{cell} = 0 - \\dfrac{0.0591}{2}\\log\\dfrac{0.01}{1}$<br>$\\log 0.01 = -2$<br>$E_{cell} = -\\dfrac{0.0591}{2}\\times(-2) = 0.0591$ V.",
       "trick": "Concentration cell: $E_{cell}=\\dfrac{0.0591}{n}\\log\\dfrac{C_{cathode}}{C_{anode}}$, $E^\\circ=0$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "As the cell reaction proceeds, charge builds up in each half-cell; the salt bridge allows ions to migrate between the half-cells to maintain electrical neutrality and complete the circuit, while minimising the liquid-junction potential.",
+      "explanation": "A salt bridge is a tube with a solution of an inert salt such as KCl or KNO$_3$. It joins the two half-cells.<br>At the anode, new positive ions (such as Zn$^{2+}$) enter the solution, so it becomes positive.<br>At the cathode, positive ions (such as Cu$^{2+}$) are used up, so that solution becomes negative.<br>This charge would soon stop the current. The salt bridge sends negative ions to the anode side and positive ions to the cathode side, so both solutions stay neutral.<br>This flow of ions also completes the internal circuit. Electrons do not flow through the bridge. They flow through the outer wire.",
       "trick": "Salt bridge = ion flow to keep both half-cells electrically neutral."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A high (very positive) standard reduction potential means the species is easily reduced, i.e. it is a strong oxidising agent; F$_2$ has the highest $E^\\circ$ in the electrochemical series.",
+      "explanation": "Standard reduction potential ($E^\\circ$) tells how easily a species gains electrons. The higher the value, the more easily it is reduced.<br>For fluorine: F$_2$ + 2e$^-$ $\\to$ 2F$^-$, $E^\\circ = +2.87$ V, the highest value in the table.<br>So F$_2$ gains electrons most easily.<br>A species that takes electrons from others oxidises them, so it is called an oxidising agent.<br>Therefore F$_2$ is the strongest oxidising agent.<br>The strongest reducing agent is the opposite. It is the metal with the lowest $E^\\circ$, which is Li ($-3.04$ V).",
       "trick": "Most positive $E^\\circ_{red}$ = easiest to reduce = strongest oxidiser (F$_2$)."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A metal with a lower (more negative/less positive) standard reduction potential is the better reducing agent and will displace a metal ion with higher $E^\\circ$ from solution; since $E^\\circ_{Cu}< E^\\circ_{Ag}$, Cu displaces Ag$^+$ from solution.",
+      "explanation": "Rule: the metal with the lower reduction potential loses electrons more easily, so it is the better reducing agent. It can displace the ion of a metal with a higher $E^\\circ$.<br>Cu has $0.34$ V, which is lower than $0.80$ V for Ag. So Cu is the better reducing agent.<br>Reaction: Cu + 2Ag$^+$ $\\to$ Cu$^{2+}$ + 2Ag<br>Check: $E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode} = 0.80 - 0.34 = +0.46$ V. It is positive, so the reaction occurs.<br>The reverse (Ag displacing Cu$^{2+}$) has $E^\\circ = -0.46$ V, so it does not occur.",
       "trick": "Lower $E^\\circ$ metal is the better reducing agent, displaces the higher one."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Since 3 electrons are needed per Al$^{3+}$ ion, 1 mole of Al requires 3 Faradays of charge $= 3\\times96500 = 289500$ C.",
+      "explanation": "1 faraday (F) is the charge on 1 mole of electrons $= 96500$ C.<br>Charge needed for 1 mole of metal: $Q = nF$, where $n$ = moles of electrons needed for 1 mole of the metal.<br>From Al$^{3+}$ + 3e$^-$ $\\to$ Al, 1 mole of Al needs 3 moles of electrons, so $n = 3$.<br>$Q = 3\\times96500$ C (which is 289500 C).",
       "trick": "Charge needed = n (electrons per ion) $\\times$ 96500 C per mole."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In electroplating (an electrolytic process), the object to be plated is connected as the cathode so that metal cations from the electrolyte are reduced and deposited onto its surface.",
+      "explanation": "Electroplating means coating an object with a thin layer of metal by passing current through a solution. It uses an outside supply of current, so the cell is electrolytic.<br>The solution contains the metal ions, for example Ag$^+$.<br>To form the metal, these ions must gain electrons: Ag$^+$ + e$^-$ $\\to$ Ag. This is reduction, and reduction always occurs at the cathode.<br>So the metal deposits on the cathode, and the object to be plated is made the cathode.<br>At the anode oxidation occurs, so an object placed there would not get a coating.",
       "trick": "Electroplating: object to be plated = cathode (gets reduced metal)."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Raising the temperature decreases the viscosity of the solvent (increasing ionic mobility) and increases the degree of dissociation of weak electrolytes, so electrolytic conductivity rises with temperature, opposite to metals, where conductivity falls.",
+      "explanation": "In an electrolytic solution, the current is carried by ions. In a metal, it is carried by electrons.<br>When the solution is heated, two things happen:<br>1. The solvent becomes less viscous (flows more easily), so the ions move faster. This means greater ionic mobility.<br>2. Weak electrolytes split more, so the degree of dissociation increases and there are more ions.<br>Faster ions and more ions carry more current, so conductivity increases with temperature.<br>In metals the opposite happens. Heating makes the metal ions vibrate more, which obstructs the electrons.",
       "trick": "Electrolytes: heat → more dissociation + mobility → conductivity UP (opposite of metals)."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Water is preferentially reduced at the cathode (giving H$_2$ and OH$^-$) rather than Na$^+$ (which has a much more negative reduction potential), while Cl$^-$ is oxidised at the anode to Cl$_2$; NaOH accumulates in the solution.",
+      "explanation": "The solution contains Na$^+$, Cl$^-$ and water. We must see which one reacts at each electrode.<br>Cathode (reduction): the species with the higher reduction potential is reduced. Water ($-0.83$ V) is reduced more easily than Na$^+$ ($-2.71$ V).<br>2H$_2$O + 2e$^-$ $\\to$ H$_2$ + 2OH$^-$<br>Anode (oxidation): 2Cl$^-$ $\\to$ Cl$_2$ + 2e$^-$. In concentrated NaCl, Cl$^-$ is oxidised instead of water, because giving O$_2$ needs an extra voltage (overpotential).<br>Na$^+$ and OH$^-$ remain in the solution as NaOH.<br>So we get H$_2$ at the cathode, Cl$_2$ at the anode and NaOH in solution. Na metal is formed only when molten NaCl is used.",
       "trick": "Chlor-alkali: water reduced (H$_2$) at cathode beats Na$^+$; Cl$^-$ oxidised at anode."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\log K_c = \\dfrac{nE^\\circ_{cell}}{0.0591} = \\dfrac{2\\times0.295}{0.0591} = \\dfrac{0.59}{0.0591}\\approx10$, so $K_c \\approx 10^{10}$.",
+      "explanation": "At equilibrium $E_{cell} = 0$, so the Nernst equation at 298 K gives $\\log K_c = \\dfrac{nE^\\circ_{cell}}{0.0591}$.<br>Here $n$ = moles of electrons transferred, $E^\\circ_{cell}$ = standard EMF and $K_c$ = equilibrium constant.<br>$\\log K_c = \\dfrac{2\\times0.295}{0.0591}$<br>$= \\dfrac{0.59}{0.0591} \\approx 10$<br>$K_c \\approx 10^{10}$.",
       "trick": "$\\log K_c=\\dfrac{nE^\\circ}{0.0591}$; compute exponent then $K_c=10^{\\text{exponent}}$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Conductivity $\\kappa$ is the reciprocal of resistivity and is expressed in siemens per centimetre (S cm$^{-1}$) or siemens per metre (S m$^{-1}$).",
+      "explanation": "Conductivity: $\\kappa = \\dfrac{1}{R}\\times\\dfrac{l}{A}$, where $R$ = resistance, $l$ = distance between the electrodes and $A$ = area of cross-section.<br>Unit of $\\dfrac{1}{R}$ is ohm$^{-1}$, which is called siemens (S).<br>Unit of $\\dfrac{l}{A}$ is $\\dfrac{cm}{cm^2} =$ cm$^{-1}$.<br>So the unit of $\\kappa$ is S cm$^{-1}$, or S m$^{-1}$ if metres are used.<br>Ohm cm is the unit of resistivity, which is the reciprocal of conductivity.",
       "trick": "Conductivity's SI-friendly unit: S cm$^{-1}$ (or S m$^{-1}$)."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Moles of Cu $= 6.35/63.5 = 0.1$; charge needed $= 0.1\\times2\\times96500 = 19300$ C. Time $= Q/i = 19300/2 = 9650$ s.",
+      "explanation": "Charge needed: $Q$ = moles of metal $\\times nF$, where $n$ = electrons per ion and $F = 96500$ C mol$^{-1}$. Also $Q = it$, where $i$ = current and $t$ = time.<br>Moles of Cu $= \\dfrac{6.35}{63.5} = 0.1$ mol.<br>Cu$^{2+}$ + 2e$^-$ $\\to$ Cu, so $n = 2$.<br>$Q = 0.1\\times2\\times96500 = 19300$ C.<br>$t = \\dfrac{Q}{i} = \\dfrac{19300}{2} = 9650$ s.",
       "trick": "$t=\\dfrac{nFw}{Mi}$. Rearrange Faraday's law for time."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In the Daniell cell, copper is the cathode (site of reduction, Cu$^{2+}$ + 2e$^-$ $\\to$ Cu); zinc is the anode (site of oxidation), so calling copper the anode is incorrect.",
+      "explanation": "In every cell, oxidation occurs at the anode and reduction occurs at the cathode.<br>Anode: Zn $\\to$ Zn$^{2+}$ + 2e$^-$. Zinc dissolves, so the mass of the zinc electrode decreases.<br>Cathode: Cu$^{2+}$ + 2e$^-$ $\\to$ Cu. Cu$^{2+}$ is used up, so its concentration decreases.<br>Electrons are released at zinc and travel through the wire to copper.<br>So those three statements are correct. The incorrect one says copper is the anode. Copper is the cathode, where reduction occurs.",
       "trick": "In Daniell cell Cu is always cathode (reduction), never anode."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By Faraday's first law, $w = Zit$, and since $w = \\dfrac{Mit}{nF}$, comparing the two gives $Z = \\dfrac{M}{nF}$, the mass deposited per coulomb of charge passed.",
+      "explanation": "Faraday's first law: $w = Zit$, where $w$ = mass deposited, $i$ = current, $t$ = time and $Z$ = electrochemical equivalent (mass deposited by 1 coulomb).<br>To deposit 1 mole of a substance (mass $M$), we need $n$ moles of electrons, which is a charge of $nF$ coulomb.<br>So $nF$ coulomb deposits mass $M$.<br>1 coulomb deposits mass $\\dfrac{M}{nF}$.<br>Therefore $Z = \\dfrac{M}{nF}$.",
       "trick": "$Z=M/(nF)$, electrochemical equivalent, mass per coulomb."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Fe$^{3+}$ is reduced (cathode) and I$^-$ is oxidised (anode): $E^\\circ_{cell} = E^\\circ_{cathode}-E^\\circ_{anode} = 0.77-0.54 = 0.23$ V $>0$, so the reaction is spontaneous, consistent with iodide reducing Fe$^{3+}$.",
+      "explanation": "Formula: $E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$. The cathode is where reduction occurs and the anode is where oxidation occurs.<br>Fe$^{3+}$ + e$^-$ $\\to$ Fe$^{2+}$ is reduction, so this is the cathode ($0.77$ V).<br>2I$^-$ $\\to$ I$_2$ + 2e$^-$ is oxidation, so this is the anode ($0.54$ V).<br>$E^\\circ_{cell} = 0.77 - 0.54 = 0.23$ V.<br>Since $\\Delta G^\\circ = -nFE^\\circ_{cell}$, a positive $E^\\circ_{cell}$ gives a negative $\\Delta G^\\circ$, so the reaction is spontaneous.<br>Note: $E^\\circ$ is not multiplied by 2 even though the equation has 2Fe$^{3+}$.",
       "trick": "Higher $E^\\circ$ species gets reduced (cathode); subtract to get $E^\\circ_{cell}$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Moles of O$_2$ $= 5.6/22.4 = 0.25$ mol, requiring $0.25\\times4 = 1$ mol electrons $= 1\\times96500 = 96500$ C.",
+      "explanation": "At STP, 1 mole of any gas occupies 22.4 L. Charge passed $=$ moles of electrons $\\times F$, where $F = 96500$ C mol$^{-1}$.<br>Moles of O$_2$ $= \\dfrac{5.6}{22.4} = 0.25$ mol.<br>From the equation, forming 1 mole of O$_2$ releases 4 moles of electrons.<br>Moles of electrons $= 0.25\\times4 = 1$ mol.<br>Charge $= 1\\times96500 = 96500$ C.",
       "trick": "moles gas at anode $\\times$ electrons per reaction $\\times$ F = charge."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A very negative reduction potential means the reverse (oxidation) reaction is highly favoured, so the metal readily loses electrons and acts as a strong reducing agent. Li is in fact the strongest reducing agent among common metals in aqueous solution.",
+      "explanation": "Standard reduction potential tells how easily a species gains electrons. A very negative value means the ion hardly gains electrons.<br>So Li$^+$ + e$^-$ $\\to$ Li is difficult, and the reverse, Li $\\to$ Li$^+$ + e$^-$, is easy.<br>The metal is therefore easily oxidised to its cation.<br>A substance that gives electrons to others is a reducing agent. So Li is a very strong reducing agent.<br>A strong oxidising agent is the opposite. It has a very positive value, such as F$_2$ ($+2.87$ V).",
       "trick": "Very negative $E^\\circ_{red}$ → metal loses e⁻ easily → strong reducing agent."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "H$_2$ needs 2 F per mole, so H$_2$ = $\\dfrac{0.2}{2} = 0.1$ mol. O$_2$ needs 4 F per mole, so O$_2$ = $\\dfrac{0.2}{4} = 0.05$ mol. Total = 0.15 mol. Volume = $0.15\\times22.4 = 3.36$ L.",
+      "explanation": "0.2 F means 0.2 mole of electrons. The same electrons pass through both electrodes.<br>Cathode: 2H$^+$ + 2e$^-$ $\\to$ H$_2$. 1 mole of H$_2$ needs 2 moles of electrons.<br>Moles of H$_2$ $= \\dfrac{0.2}{2} = 0.1$ mol.<br>Anode: 2H$_2$O $\\to$ O$_2$ + 4H$^+$ + 4e$^-$. 1 mole of O$_2$ needs 4 moles of electrons.<br>Moles of O$_2$ $= \\dfrac{0.2}{4} = 0.05$ mol.<br>Total moles of gas $= 0.1 + 0.05 = 0.15$ mol.<br>Volume at STP $= 0.15\\times22.4 = 3.36$ L.",
       "trick": "In electrolysis of water, 1 mol H$_2$ needs 2 F and 1 mol O$_2$ needs 4 F."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "By Kohlrausch's law, $\\Lambda_m^\\circ(CH_3COOH) = \\Lambda_m^\\circ(CH_3COONa) + \\Lambda_m^\\circ(HCl) - \\Lambda_m^\\circ(NaCl) = 91 + 426 - 126 = 391$ S cm$^2$ mol$^{-1}$.",
+      "explanation": "Kohlrausch's law: at infinite dilution, $\\Lambda_m^\\circ$ of an electrolyte is the sum of the separate contributions of its ions.<br>CH$_3$COOH gives CH$_3$COO$^-$ and H$^+$. CH$_3$COO$^-$ comes from CH$_3$COONa and H$^+$ comes from HCl.<br>Adding these two also brings in Na$^+$ and Cl$^-$, so we subtract NaCl.<br>$\\Lambda_m^\\circ(CH_3COOH) = \\Lambda_m^\\circ(CH_3COONa) + \\Lambda_m^\\circ(HCl) - \\Lambda_m^\\circ(NaCl)$<br>$= 91 + 426 - 126$<br>$= 391$ S cm$^2$ mol$^{-1}$.",
       "trick": "Add the two salts or acids that give the ions you want. Subtract the one made of the extra ions."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\alpha = \\dfrac{39}{390} = 0.1$. $K_a = \\dfrac{C\\alpha^2}{1-\\alpha} = \\dfrac{0.01\\times(0.1)^2}{0.9} = 1.11\\times10^{-4}$.",
+      "explanation": "Step 1, degree of dissociation (fraction of the acid split into ions): $\\alpha = \\dfrac{\\Lambda_m}{\\Lambda_m^\\circ}$, where $\\Lambda_m$ = molar conductivity and $\\Lambda_m^\\circ$ = limiting molar conductivity.<br>$\\alpha = \\dfrac{39}{390} = 0.1$<br>Step 2, for HA $\\rightleftharpoons$ H$^+$ + A$^-$ with starting concentration $C$: $[H^+] = [A^-] = C\\alpha$ and $[HA] = C(1-\\alpha)$.<br>So $K_a = \\dfrac{C\\alpha\\times C\\alpha}{C(1-\\alpha)} = \\dfrac{C\\alpha^2}{1-\\alpha}$<br>$K_a = \\dfrac{0.01\\times(0.1)^2}{1-0.1} = \\dfrac{10^{-4}}{0.9}$<br>$= 1.11\\times10^{-4}$.",
       "trick": "First find $\\alpha = \\Lambda_m/\\Lambda_m^\\circ$, then use $K_a = \\dfrac{C\\alpha^2}{1-\\alpha}$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For H$^+$ + e$^-$ $\\to \\dfrac{1}{2}$H$_2$ at 1 bar, $E = -0.0591\\times pH = -0.0591\\times10 = -0.591$ V.",
+      "explanation": "Electrode reaction: H$^+$ + e$^-$ $\\to \\dfrac{1}{2}$H$_2$, with $E^\\circ = 0$ and $n = 1$ electron.<br>Nernst equation at 298 K: $E = E^\\circ - \\dfrac{0.0591}{n}\\log\\dfrac{(p_{H_2})^{1/2}}{[H^+]}$, where $p_{H_2}$ = pressure of H$_2$ = 1 bar.<br>$E = 0 - 0.0591\\log\\dfrac{1}{[H^+]}$<br>By definition, pH $= -\\log[H^+] = \\log\\dfrac{1}{[H^+]}$.<br>So $E = -0.0591\\times pH$<br>$E = -0.0591\\times10 = -0.591$ V.",
       "trick": "For a hydrogen electrode at 298 K and 1 bar, $E = -0.0591\\times pH$."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\Delta G^\\circ = -nFE^\\circ$ values are added, not $E^\\circ$ values. So $3E^\\circ = 1(0.77) + 2(-0.44) = -0.11$. $E^\\circ = \\dfrac{-0.11}{3} = -0.037$ V.",
+      "explanation": "When two half-reactions are added, their $E^\\circ$ values cannot be added. Their $\\Delta G^\\circ$ values can. Use $\\Delta G^\\circ = -nFE^\\circ$, where $n$ = number of electrons and $F$ = Faraday constant.<br>Fe$^{3+}$ + e$^-$ $\\to$ Fe$^{2+}$: $\\Delta G^\\circ_1 = -1\\times F\\times0.77 = -0.77F$<br>Fe$^{2+}$ + 2e$^-$ $\\to$ Fe: $\\Delta G^\\circ_2 = -2\\times F\\times(-0.44) = +0.88F$<br>Add them: Fe$^{3+}$ + 3e$^-$ $\\to$ Fe: $\\Delta G^\\circ_3 = -0.77F + 0.88F = +0.11F$<br>For this reaction $n = 3$, so $-3FE^\\circ = 0.11F$<br>$E^\\circ = \\dfrac{-0.11}{3} = -0.037$ V.",
       "trick": "When half reactions are added to get a new half reaction, add $nE^\\circ$ and divide by the total $n$."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Mn changes from +7 in MnO$_4^-$ to +2 in Mn$^{2+}$. It gains 5 electrons. So 1 mole needs 5 moles of electrons, which is 5 F.",
+      "explanation": "1 faraday (F) is the charge on 1 mole of electrons. So we need the number of electrons gained by one MnO$_4^-$ ion.<br>Oxidation number of Mn in MnO$_4^-$: let it be $x$. Each O is $-2$ and the total charge is $-1$.<br>$x + 4(-2) = -1$, so $x = +7$.<br>In Mn$^{2+}$ it is $+2$.<br>Electrons gained $= 7 - 2 = 5$.<br>MnO$_4^-$ + 8H$^+$ + 5e$^-$ $\\to$ Mn$^{2+}$ + 4H$_2$O<br>So 1 mole of MnO$_4^-$ needs 5 moles of electrons, which is 5 F.",
       "trick": "Charge in faraday per mole of ion = total change in oxidation number per ion."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At the cathode, Ag$^+$ ($E^\\circ = +0.80$ V) is reduced more easily than water, so Ag is deposited. At the anode, NO$_3^-$ is not oxidised. Water is oxidised and gives O$_2$.",
+      "explanation": "Platinum is inert, so the electrodes do not react. Only the ions and water can react.<br>Cathode (reduction): the species with the higher reduction potential is reduced. Ag$^+$ ($+0.80$ V) is reduced more easily than water ($-0.83$ V).<br>Ag$^+$ + e$^-$ $\\to$ Ag<br>Anode (oxidation): in NO$_3^-$, nitrogen is already in its highest oxidation state (+5), so NO$_3^-$ is not oxidised. Water is oxidised instead.<br>2H$_2$O $\\to$ O$_2$ + 4H$^+$ + 4e$^-$<br>So Ag forms at the cathode and O$_2$ at the anode.",
       "trick": "With inert electrodes in water, nitrate and sulphate ions are not oxidised at the anode. Water gives O$_2$."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$E^\\circ_{cell} = -0.40 - (-0.74) = 0.34$ V. Two Cr atoms lose 6 electrons, so $n = 6$. $\\Delta G^\\circ = -nFE^\\circ = -6\\times96500\\times0.34 = -196860$ J mol$^{-1} \\approx -196.9$ kJ mol$^{-1}$.",
+      "explanation": "Formulas: $E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$ and $\\Delta G^\\circ = -nFE^\\circ_{cell}$, where $n$ = moles of electrons transferred and $F$ = Faraday constant.<br>Cr is oxidised to Cr$^{3+}$, so it is the anode. Cd$^{2+}$ is reduced, so it is the cathode.<br>$E^\\circ_{cell} = -0.40 - (-0.74) = 0.34$ V.<br>Each Cr loses 3 electrons and there are 2 Cr atoms, so $n = 2\\times3 = 6$. (Check: 3Cd$^{2+}$ gain $3\\times2 = 6$.)<br>$\\Delta G^\\circ = -6\\times96500\\times0.34 = -196860$ J mol$^{-1}$<br>$\\approx -196.9$ kJ mol$^{-1}$.",
       "trick": "In $\\Delta G^\\circ = -nFE^\\circ$, $n$ is the total number of electrons transferred in the balanced equation."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Cell reaction: Cu + 2Ag$^+$ $\\to$ Cu$^{2+}$ + 2Ag, $n = 2$. $Q = \\dfrac{[Cu^{2+}]}{[Ag^+]^2} = \\dfrac{0.1}{(0.01)^2} = 10^3$. $E = 0.46 - \\dfrac{0.06}{2}\\times3 = 0.46 - 0.09 = 0.37$ V.",
+      "explanation": "Nernst equation: $E_{cell} = E^\\circ_{cell} - \\dfrac{2.303RT}{nF}\\log Q$, where $n$ = moles of electrons transferred and $Q$ = reaction quotient (products over reactants).<br>Cell reaction: Cu + 2Ag$^+$ $\\to$ Cu$^{2+}$ + 2Ag, so $n = 2$.<br>Solids are left out of $Q$, and the 2 before Ag$^+$ becomes a power: $Q = \\dfrac{[Cu^{2+}]}{[Ag^+]^2}$<br>$Q = \\dfrac{0.1}{(0.01)^2} = \\dfrac{10^{-1}}{10^{-4}} = 10^3$, so $\\log Q = 3$.<br>$E_{cell} = 0.46 - \\dfrac{0.06}{2}\\times3$<br>$= 0.46 - 0.09 = 0.37$ V.",
       "trick": "Balance the cell reaction first. The coefficients become powers in $Q$."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For a given solvent and temperature, A depends on the type of electrolyte, that is, the charges on its ions. NaCl is a 1-1 electrolyte. KNO$_3$ is also 1-1. MgSO$_4$ is 2-2, CaCl$_2$ is 2-1 and Na$_2$SO$_4$ is 1-2.",
+      "explanation": "For a given solvent and temperature, A depends only on the type of electrolyte, which means the charges on its cation and anion. Electrolytes of the same type have the same A.<br>NaCl gives Na$^+$ and Cl$^-$, so it is a 1-1 electrolyte.<br>KNO$_3$ gives K$^+$ and NO$_3^-$, so it is also 1-1.<br>MgSO$_4$ gives Mg$^{2+}$ and SO$_4^{2-}$, so it is 2-2.<br>CaCl$_2$ gives Ca$^{2+}$ and Cl$^-$, so it is 2-1.<br>Na$_2$SO$_4$ gives Na$^+$ and SO$_4^{2-}$, so it is 1-2.<br>Only KNO$_3$ is of the same type as NaCl, so it has the same A.",
       "trick": "Same ion charges means the same A."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "On dilution, the number of ions in unit volume falls, so $\\kappa$ decreases. The volume that holds 1 mole of electrolyte rises more than $\\kappa$ falls, so $\\Lambda_m = \\kappa V$ increases.",
+      "explanation": "Conductivity $\\kappa$ is the conductance of a unit volume (1 cm$^3$) of solution. On dilution, the same ions spread through more water, so 1 cm$^3$ has fewer ions. So $\\kappa$ decreases.<br>Molar conductivity $\\Lambda_m$ is the conductance of the whole volume that contains 1 mole of electrolyte: $\\Lambda_m = \\kappa V$, where $V$ = volume containing 1 mole.<br>On dilution, $V$ increases more than $\\kappa$ decreases, so the product $\\kappa V$ increases.<br>Reason: the ions of that 1 mole are farther apart and move more freely. A weak electrolyte also splits more.<br>So $\\kappa$ decreases and $\\Lambda_m$ increases.",
       "trick": "Dilution: $\\kappa$ goes down, $\\Lambda_m$ goes up."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "At 298 K the values in S cm$^2$ mol$^{-1}$ are about: H$^+$ 350, Ca$^{2+}$ 119, K$^+$ 74, Na$^+$ 50. H$^+$ is highest because the charge passes quickly from one water molecule to the next.",
+      "explanation": "Limiting molar conductivity ($\\lambda^\\circ$) of an ion is its share of the molar conductivity at infinite dilution. An ion that carries charge faster has a higher value.<br>Values at 298 K in S cm$^2$ mol$^{-1}$ are about: H$^+$ 350, Ca$^{2+}$ 119, K$^+$ 74, Na$^+$ 50.<br>Na$^+$, K$^+$ and Ca$^{2+}$ must push through the water along with the water molecules attached to them, so they are slow.<br>H$^+$ is passed from one water molecule to the next (H$_3$O$^+$ gives H$^+$ to a nearby H$_2$O), so its charge moves very fast.<br>Ca$^{2+}$ is tempting because of its 2+ charge, but its value is still much lower than that of H$^+$.",
       "trick": "In water, H$^+$ conducts best among cations and OH$^-$ conducts best among anions."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The overall reaction is Zn(Hg) + HgO(s) $\\to$ ZnO(s) + Hg(l). It has only solids and liquids. No ion concentration appears in the Nernst equation, so the potential stays constant.",
+      "explanation": "By the Nernst equation, the potential of a cell changes only when the concentration of an ion in the overall reaction changes.<br>Anode: Zn(Hg) + 2OH$^-$ $\\to$ ZnO + H$_2$O + 2e$^-$<br>Cathode: HgO + H$_2$O + 2e$^-$ $\\to$ Hg + 2OH$^-$<br>Add them. OH$^-$ and H$_2$O cancel: Zn(Hg) + HgO(s) $\\to$ ZnO(s) + Hg(l).<br>The overall reaction has only solids and liquids, and no ion in solution. So nothing in the Nernst equation changes as the cell is used.<br>The potential therefore stays constant at about 1.35 V.",
       "trick": "No ions in the overall reaction means a steady cell voltage."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$S = \\dfrac{1000\\,\\kappa}{\\Lambda_m^\\circ} = \\dfrac{1000\\times1.4\\times10^{-6}}{140} = 1.0\\times10^{-5}$ mol L$^{-1}$. For AB, $K_{sp} = S^2 = 1.0\\times10^{-10}$.",
+      "explanation": "A sparingly soluble salt gives a very dilute solution, so its molar conductivity is taken as $\\Lambda_m^\\circ$.<br>From $\\Lambda_m = \\dfrac{1000\\,\\kappa}{C}$, the concentration of the saturated solution, which is the solubility $S$, is $S = \\dfrac{1000\\,\\kappa}{\\Lambda_m^\\circ}$, where $\\kappa$ = conductivity.<br>$S = \\dfrac{1000\\times1.4\\times10^{-6}}{140} = \\dfrac{1.4\\times10^{-3}}{140} = 1.0\\times10^{-5}$ mol L$^{-1}$.<br>AB $\\rightleftharpoons$ A$^+$ + B$^-$, so $[A^+] = [B^-] = S$.<br>Solubility product: $K_{sp} = [A^+][B^-] = S^2$<br>$K_{sp} = (1.0\\times10^{-5})^2 = 1.0\\times10^{-10}$.",
       "trick": "For a sparingly soluble salt, $S = \\dfrac{1000\\,\\kappa}{\\Lambda_m^\\circ}$. For type AB, $K_{sp} = S^2$."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Cell constant = $\\kappa R = 0.012\\times100 = 1.2$ cm$^{-1}$. For X, $\\kappa = \\dfrac{1.2}{400} = 0.003$ S cm$^{-1}$. $\\Lambda_m = \\dfrac{1000\\times0.003}{0.02} = 150$ S cm$^2$ mol$^{-1}$.",
+      "explanation": "Formula: $\\kappa = \\dfrac{\\text{cell constant}}{R}$, where $\\kappa$ = conductivity and $R$ = resistance. So cell constant $= \\kappa R$. It is the same for both solutions because the cell is the same.<br>From KCl: cell constant $= 0.012\\times100 = 1.2$ cm$^{-1}$.<br>For X: $\\kappa = \\dfrac{1.2}{400} = 0.003$ S cm$^{-1}$.<br>Molar conductivity: $\\Lambda_m = \\dfrac{1000\\,\\kappa}{C}$, where $C$ = molarity.<br>$\\Lambda_m = \\dfrac{1000\\times0.003}{0.02} = \\dfrac{3}{0.02}$<br>$= 150$ S cm$^2$ mol$^{-1}$.",
       "trick": "The cell constant does not change when the solution changes: $\\kappa_1R_1 = \\kappa_2R_2$."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "When the external voltage is more than 1.1 V, the cell reaction is reversed and the cell works as an electrolytic cell. Copper is oxidised and gives electrons. The electrons reach the zinc electrode, where Zn$^{2+}$ is reduced and deposited.",
+      "explanation": "Normally a Daniell cell sends electrons from zinc to copper, with a push of 1.1 V.<br>An opposing voltage pushes the electrons the other way. At exactly 1.1 V the two pushes balance and no current flows.<br>Above 1.1 V the outside voltage wins, so the cell reaction is reversed. The cell now works as an electrolytic cell.<br>At copper (oxidation): Cu $\\to$ Cu$^{2+}$ + 2e$^-$. Copper dissolves and gives electrons.<br>At zinc (reduction): Zn$^{2+}$ + 2e$^-$ $\\to$ Zn. Zinc is deposited.<br>So electrons flow from copper to zinc and zinc is deposited.",
       "trick": "External voltage less than the EMF: normal reaction. Equal: no current. More: reaction is reversed."
     }
   ]

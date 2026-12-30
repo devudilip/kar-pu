@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$150 \\times \\dfrac{\\pi}{180} = \\dfrac{5\\pi}{6}$.",
+      "explanation": "Formula: radian measure = degree measure $\\times \\dfrac{\\pi}{180}$, because $180^\\circ = \\pi$ radians.<br>Put in $150^\\circ$: $150 \\times \\dfrac{\\pi}{180} = \\dfrac{150\\pi}{180}$.<br>Divide top and bottom by 30: $\\dfrac{5\\pi}{6}$.",
       "trick": "Degrees $\\to$ radians: multiply by $\\pi/180$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\cos\\theta = \\pm\\sqrt{1-\\sin^2\\theta} = \\pm4/5$; in quadrant II cosine is negative, so $\\cos\\theta = -4/5$.",
+      "explanation": "Identity: $\\sin^2\\theta + \\cos^2\\theta = 1$, so $\\cos^2\\theta = 1 - \\sin^2\\theta$.<br>Put in $\\sin\\theta = \\dfrac35$: $\\cos^2\\theta = 1 - \\dfrac{9}{25} = \\dfrac{16}{25}$.<br>Take the square root: $\\cos\\theta = \\pm\\dfrac45$.<br>In the second quadrant the x-coordinate is negative, so cosine is negative.<br>So $\\cos\\theta = -4/5$.",
       "trick": "Use $\\sin^2+\\cos^2=1$, then fix sign from the quadrant."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\sin75^\\circ = \\sin(45^\\circ+30^\\circ) = \\sin45\\cos30+\\cos45\\sin30 = \\dfrac{1}{\\sqrt2}\\cdot\\dfrac{\\sqrt3}{2}+\\dfrac{1}{\\sqrt2}\\cdot\\dfrac12 = \\dfrac{\\sqrt3+1}{2\\sqrt2}$.",
+      "explanation": "Split $75^\\circ$ into two standard angles: $75^\\circ = 45^\\circ + 30^\\circ$.<br>Formula (sine of a sum): $\\sin(A+B) = \\sin A\\cos B + \\cos A\\sin B$.<br>$\\sin75^\\circ = \\sin45^\\circ\\cos30^\\circ + \\cos45^\\circ\\sin30^\\circ$.<br>Put in the values: $\\dfrac{1}{\\sqrt2}\\cdot\\dfrac{\\sqrt3}{2} + \\dfrac{1}{\\sqrt2}\\cdot\\dfrac12$.<br>$= \\dfrac{\\sqrt3}{2\\sqrt2} + \\dfrac{1}{2\\sqrt2} = \\dfrac{\\sqrt3+1}{2\\sqrt2}$.",
       "trick": "Split as $45^\\circ+30^\\circ$ and apply $\\sin(A+B)$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\tan15^\\circ = \\tan(45^\\circ-30^\\circ) = \\dfrac{1-1/\\sqrt3}{1+1/\\sqrt3} = \\dfrac{\\sqrt3-1}{\\sqrt3+1} = 2-\\sqrt3$ after rationalising.",
+      "explanation": "Split $15^\\circ$ into two standard angles: $15^\\circ = 45^\\circ - 30^\\circ$.<br>Formula (tan of a difference): $\\tan(A-B) = \\dfrac{\\tan A - \\tan B}{1 + \\tan A\\tan B}$.<br>Put in $\\tan45^\\circ = 1$ and $\\tan30^\\circ = \\dfrac{1}{\\sqrt3}$: $\\tan15^\\circ = \\dfrac{1 - \\frac{1}{\\sqrt3}}{1 + \\frac{1}{\\sqrt3}}$.<br>Multiply top and bottom by $\\sqrt3$: $\\dfrac{\\sqrt3-1}{\\sqrt3+1}$.<br>Rationalise by multiplying top and bottom by $\\sqrt3-1$: $\\dfrac{(\\sqrt3-1)^2}{3-1} = \\dfrac{4-2\\sqrt3}{2}$.<br>So $\\tan15^\\circ = 2-\\sqrt3$.",
       "trick": "Split as $45^\\circ-30^\\circ$ and apply $\\tan(A-B)$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\cos\\theta=-1/2$ gives reference angle $\\pi/3$; in quadrant III, $\\theta = \\pi + \\pi/3 = 4\\pi/3$.",
+      "explanation": "First find the reference angle, which is the acute angle with the same cosine value without the sign.<br>$\\cos\\dfrac{\\pi}{3} = \\dfrac12$, so the reference angle is $\\dfrac{\\pi}{3}$.<br>An angle in the third quadrant is $\\pi$ + reference angle.<br>$\\theta = \\pi + \\dfrac{\\pi}{3} = \\dfrac{4\\pi}{3}$.<br>$\\dfrac{2\\pi}{3}$ also has cosine $-\\dfrac12$, but it lies in the second quadrant, so it is wrong here.",
       "trick": "Quadrant III: reference angle from $\\cos$, add $\\pi$ to it."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "General solution of $\\sin\\theta = \\sin\\alpha$ is $\\theta = n\\pi+(-1)^n\\alpha$, with $\\alpha = \\pi/6$ here.",
+      "explanation": "Formula: if $\\sin\\theta = \\sin\\alpha$, then $\\theta = n\\pi + (-1)^n\\alpha$, where $n$ is any integer.<br>Here $\\dfrac12 = \\sin\\dfrac{\\pi}{6}$, so $\\alpha = \\dfrac{\\pi}{6}$.<br>So $\\theta = n\\pi + (-1)^n\\dfrac{\\pi}{6}$.<br>Check: $n=0$ gives $\\dfrac{\\pi}{6}$ and $n=1$ gives $\\pi - \\dfrac{\\pi}{6} = \\dfrac{5\\pi}{6}$. Both have sine $\\dfrac12$.<br>The option $2n\\pi + \\dfrac{\\pi}{6}$ is incomplete because it misses $\\dfrac{5\\pi}{6}$.",
       "trick": "$\\sin\\theta=\\sin\\alpha \\Rightarrow \\theta=n\\pi+(-1)^n\\alpha$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$2\\sin^2(\\pi/6) = 2(1/2)^2 = 1/2$. $\\text{cosec}(7\\pi/6) = \\text{cosec}(\\pi+\\pi/6) = -2$, so $\\text{cosec}^2 = 4$; $\\cos^2(\\pi/3) = 1/4$; product $=1$. Total $= 1/2+1 = 3/2$.",
+      "explanation": "Values needed: $\\sin\\dfrac{\\pi}{6} = \\dfrac12$, $\\cos\\dfrac{\\pi}{3} = \\dfrac12$, and $\\text{cosec}\\,\\theta = \\dfrac{1}{\\sin\\theta}$.<br>First term: $2\\sin^2\\dfrac{\\pi}{6} = 2\\times\\dfrac14 = \\dfrac12$.<br>Since $\\sin(\\pi+\\theta) = -\\sin\\theta$, we get $\\sin\\dfrac{7\\pi}{6} = \\sin\\left(\\pi+\\dfrac{\\pi}{6}\\right) = -\\dfrac12$.<br>So $\\text{cosec}\\dfrac{7\\pi}{6} = -2$ and its square is $4$.<br>Second term: $4\\times\\cos^2\\dfrac{\\pi}{3} = 4\\times\\dfrac14 = 1$.<br>Total: $\\dfrac12 + 1 = \\dfrac32$.",
       "trick": "Convert every angle to its acute reference and simplify with quadrant signs."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\tan(A+B) = \\dfrac{1/2+1/3}{1-1/6} = \\dfrac{5/6}{5/6} = 1 \\Rightarrow A+B = \\pi/4$.",
+      "explanation": "Formula (tan of a sum): $\\tan(A+B) = \\dfrac{\\tan A + \\tan B}{1 - \\tan A\\tan B}$.<br>Top: $\\dfrac12 + \\dfrac13 = \\dfrac56$.<br>Bottom: $1 - \\dfrac12\\times\\dfrac13 = 1 - \\dfrac16 = \\dfrac56$.<br>So $\\tan(A+B) = \\dfrac{5/6}{5/6} = 1$.<br>Since $\\tan\\dfrac{\\pi}{4} = 1$ (taking $A$ and $B$ acute), $A+B = \\dfrac{\\pi}{4}$.",
       "trick": "Use $\\tan(A+B)$ formula; if it equals 1, sum is $\\pi/4$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Standard identity: $\\cos\\theta\\cos(60-\\theta)\\cos(60+\\theta) = \\dfrac14\\cos3\\theta$. With $\\theta=20^\\circ$: $\\dfrac14\\cos60^\\circ = \\dfrac14\\times\\dfrac12 = \\dfrac18$.",
+      "explanation": "Formula (sine of a double angle): $\\sin2\\theta = 2\\sin\\theta\\cos\\theta$, so $\\sin\\theta\\cos\\theta = \\dfrac12\\sin2\\theta$.<br>Let $P = \\cos20^\\circ\\cos40^\\circ\\cos80^\\circ$. Multiply both sides by $\\sin20^\\circ$ and use the formula three times.<br>$\\sin20^\\circ\\cos20^\\circ = \\dfrac12\\sin40^\\circ$, so $P\\sin20^\\circ = \\dfrac12\\sin40^\\circ\\cos40^\\circ\\cos80^\\circ$.<br>$= \\dfrac14\\sin80^\\circ\\cos80^\\circ = \\dfrac18\\sin160^\\circ$.<br>$\\sin160^\\circ = \\sin(180^\\circ-20^\\circ) = \\sin20^\\circ$, so $P = \\dfrac18$.<br>Quick way: $\\cos\\theta\\cos(60^\\circ-\\theta)\\cos(60^\\circ+\\theta) = \\dfrac14\\cos3\\theta$. With $\\theta = 20^\\circ$ this is $\\dfrac14\\cos60^\\circ = \\dfrac18$.",
       "trick": "Use $\\cos\\theta\\cos(60-\\theta)\\cos(60+\\theta)=\\tfrac14\\cos3\\theta$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$x = \\pi/4$ (since $\\sin x = 1/\\sqrt2$ in QI), so $\\sin2x = \\sin(\\pi/2) = 1$.",
+      "explanation": "Formula (sine of a double angle): $\\sin2x = 2\\sin x\\cos x$.<br>Find $\\cos x$ from $\\cos^2x = 1-\\sin^2x = 1-\\dfrac12 = \\dfrac12$. In the first quadrant cosine is positive, so $\\cos x = \\dfrac{1}{\\sqrt2}$.<br>$\\sin2x = 2\\times\\dfrac{1}{\\sqrt2}\\times\\dfrac{1}{\\sqrt2} = 1$.<br>Quick way: $\\sin x = \\dfrac{1}{\\sqrt2}$ in the first quadrant means $x = 45^\\circ$, so $\\sin2x = \\sin90^\\circ = 1$.",
       "trick": "Identify the standard angle first, then apply $\\sin2x=2\\sin x\\cos x$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Dividing $\\cos2\\theta = \\cos^2\\theta-\\sin^2\\theta$ by $\\cos^2\\theta+\\sin^2\\theta=1$ and dividing num/denom by $\\cos^2\\theta$ gives $\\cos2\\theta = \\dfrac{1-\\tan^2\\theta}{1+\\tan^2\\theta}$.",
+      "explanation": "Start with the double angle formula: $\\cos2\\theta = \\cos^2\\theta - \\sin^2\\theta$.<br>Since $\\cos^2\\theta + \\sin^2\\theta = 1$, dividing by it changes nothing: $\\cos2\\theta = \\dfrac{\\cos^2\\theta - \\sin^2\\theta}{\\cos^2\\theta + \\sin^2\\theta}$.<br>Divide every term on top and bottom by $\\cos^2\\theta$, and use $\\dfrac{\\sin\\theta}{\\cos\\theta} = \\tan\\theta$.<br>$\\cos2\\theta = \\dfrac{1-\\tan^2\\theta}{1+\\tan^2\\theta}$.<br>The option $\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}$ is the formula for $\\sin2\\theta$.",
       "trick": "Divide $\\cos2\\theta=\\cos^2-\\sin^2$ by $1$ written as $\\cos^2+\\sin^2$, in terms of $\\tan$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\tan(A+B)=1 \\Rightarrow \\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=1 \\Rightarrow \\tan A+\\tan B = 1-\\tan A\\tan B$. Expanding $(1+\\tan A)(1+\\tan B) = 1+\\tan A+\\tan B+\\tan A\\tan B = 1+(1-\\tan A\\tan B)+\\tan A\\tan B = 2$.",
+      "explanation": "Formula (tan of a sum): $\\tan(A+B) = \\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.<br>Here $\\tan(A+B) = \\tan45^\\circ = 1$, so $\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B} = 1$.<br>Cross multiply: $\\tan A+\\tan B = 1-\\tan A\\tan B$.<br>Bring the product to the left: $\\tan A+\\tan B+\\tan A\\tan B = 1$.<br>Now expand: $(1+\\tan A)(1+\\tan B) = 1+(\\tan A+\\tan B+\\tan A\\tan B)$.<br>$= 1+1 = 2$.",
       "trick": "$A+B=45^\\circ \\Rightarrow (1+\\tan A)(1+\\tan B)=2$ (standard shortcut)."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$-1200^\\circ + 4\\times360^\\circ = 240^\\circ$, and $\\sin(-1200^\\circ) = \\sin240^\\circ = -\\sin60^\\circ = -\\dfrac{\\sqrt3}{2}$.",
+      "explanation": "Fact: sine repeats every $360^\\circ$, so we can add any multiple of $360^\\circ$ to the angle.<br>Add $4\\times360^\\circ = 1440^\\circ$: $-1200^\\circ + 1440^\\circ = 240^\\circ$.<br>So $\\sin(-1200^\\circ) = \\sin240^\\circ$.<br>$240^\\circ = 180^\\circ + 60^\\circ$ is in the third quadrant, and $\\sin(180^\\circ+\\theta) = -\\sin\\theta$.<br>So $\\sin240^\\circ = -\\sin60^\\circ = -\\dfrac{\\sqrt3}{2}$.",
       "trick": "Reduce the angle mod $360^\\circ$ first, then read off the standard value."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$1+\\cot^2\\theta = \\text{cosec}^2\\theta = 1+\\dfrac{16}{9} = \\dfrac{25}{9} \\Rightarrow \\text{cosec}\\,\\theta = \\dfrac{5}{3}$ (positive in QI).",
+      "explanation": "Identity: $\\text{cosec}^2\\theta = 1+\\cot^2\\theta$.<br>Put in $\\cot\\theta = \\dfrac43$: $\\text{cosec}^2\\theta = 1+\\dfrac{16}{9} = \\dfrac{25}{9}$.<br>Take the square root: $\\text{cosec}\\,\\theta = \\pm\\dfrac53$.<br>In the first quadrant all ratios are positive, so $\\text{cosec}\\,\\theta = \\dfrac53$.",
       "trick": "Use $1+\\cot^2\\theta=\\text{cosec}^2\\theta$ and take the quadrant-correct sign."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\cos\\theta = 0$ at $\\theta = \\pi/2$ and $3\\pi/2$ within $[0,2\\pi]$, exactly 2 solutions.",
+      "explanation": "On the unit circle, $\\cos\\theta$ is the x-coordinate of the point at angle $\\theta$.<br>It is zero only where the circle meets the y-axis, at the top and the bottom.<br>In one full turn from $0$ to $2\\pi$, these points are at $\\theta = \\dfrac{\\pi}{2}$ and $\\theta = \\dfrac{3\\pi}{2}$.<br>So there are 2 solutions.",
       "trick": "$\\cos\\theta=0$ at $\\pi/2$ and $3\\pi/2$ only within one full circle."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\cos A = 4/5$, $\\sin B = 12/13$. $\\sin(A+B) = \\sin A\\cos B+\\cos A\\sin B = \\dfrac{3}{5}\\cdot\\dfrac{5}{13}+\\dfrac{4}{5}\\cdot\\dfrac{12}{13} = \\dfrac{15+48}{65} = \\dfrac{63}{65}$.",
+      "explanation": "Formula (sine of a sum): $\\sin(A+B) = \\sin A\\cos B+\\cos A\\sin B$. We still need $\\cos A$ and $\\sin B$.<br>Use $\\sin^2\\theta+\\cos^2\\theta = 1$. Both angles are acute, so take positive roots.<br>$\\cos A = \\sqrt{1-\\dfrac{9}{25}} = \\sqrt{\\dfrac{16}{25}} = \\dfrac45$.<br>$\\sin B = \\sqrt{1-\\dfrac{25}{169}} = \\sqrt{\\dfrac{144}{169}} = \\dfrac{12}{13}$.<br>$\\sin(A+B) = \\dfrac35\\cdot\\dfrac{5}{13}+\\dfrac45\\cdot\\dfrac{12}{13} = \\dfrac{15}{65}+\\dfrac{48}{65} = \\dfrac{63}{65}$.",
       "trick": "Find missing ratios via Pythagoras, then apply $\\sin(A+B)$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Using $\\tan2\\theta$ formula with $\\theta=\\pi/8$: $\\tan(\\pi/4)=1=\\dfrac{2t}{1-t^2}$ where $t=\\tan(\\pi/8)$. Solving $t^2+2t-1=0 \\Rightarrow t = -1+\\sqrt2$ (taking positive root since $\\pi/8$ is in QI).",
+      "explanation": "Formula (tan of a double angle): $\\tan2\\theta = \\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}$.<br>Take $\\theta = \\dfrac{\\pi}{8}$, so $2\\theta = \\dfrac{\\pi}{4}$ and $\\tan2\\theta = 1$. Let $t = \\tan\\dfrac{\\pi}{8}$.<br>$1 = \\dfrac{2t}{1-t^2}$, so $1-t^2 = 2t$, which gives $t^2+2t-1 = 0$.<br>Quadratic formula: $t = \\dfrac{-2\\pm\\sqrt{4+4}}{2} = -1\\pm\\sqrt2$.<br>$\\dfrac{\\pi}{8}$ is in the first quadrant, so $t$ is positive.<br>So $\\tan\\dfrac{\\pi}{8} = \\sqrt2-1$.",
       "trick": "Solve $\\tan2\\theta$ formula backward as a quadratic in $\\tan\\theta$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\sin50^\\circ - \\sin70^\\circ = -2\\cos60^\\circ\\sin10^\\circ = -2(1/2)\\sin10^\\circ = -\\sin10^\\circ$. Adding $\\sin10^\\circ$ gives $0$.",
+      "explanation": "Formula (difference of sines): $\\sin C-\\sin D = 2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$.<br>Take $C = 50^\\circ$, $D = 70^\\circ$: $\\dfrac{C+D}{2} = 60^\\circ$ and $\\dfrac{C-D}{2} = -10^\\circ$.<br>$\\sin50^\\circ-\\sin70^\\circ = 2\\cos60^\\circ\\sin(-10^\\circ)$.<br>Since $\\cos60^\\circ = \\dfrac12$ and $\\sin(-10^\\circ) = -\\sin10^\\circ$, this is $-\\sin10^\\circ$.<br>Add the last term: $-\\sin10^\\circ+\\sin10^\\circ = 0$.",
       "trick": "Combine the two sines via sum-to-product first; the rest cancels."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Period of $\\sin(kx)$ is $2\\pi/k$; here $k=1/2$, so period $= 2\\pi/(1/2) = 4\\pi$.",
+      "explanation": "The period is the smallest change in $x$ after which the function repeats.<br>$\\sin x$ has period $2\\pi$, so $\\sin(kx)$ has period $\\dfrac{2\\pi}{|k|}$, where $k$ is the number multiplying $x$.<br>Here $k = \\dfrac12$.<br>Period $= 2\\pi\\div\\dfrac12 = 2\\pi\\times2 = 4\\pi$.",
       "trick": "Period of $\\sin(kx)$ is $2\\pi/k$."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$2(1-\\sin^2\\theta)+3\\sin\\theta=0 \\Rightarrow -2\\sin^2\\theta+3\\sin\\theta+2=0 \\Rightarrow 2\\sin^2\\theta-3\\sin\\theta-2=0 \\Rightarrow (2\\sin\\theta+1)(\\sin\\theta-2)=0$. Since $\\sin\\theta\\ne2$, $\\sin\\theta=-1/2$, satisfied by $\\theta=7\\pi/6$ (check: $\\sin(7\\pi/6)=-1/2$).",
+      "explanation": "Use the identity $\\cos^2\\theta = 1-\\sin^2\\theta$ so that only $\\sin\\theta$ is left.<br>$2(1-\\sin^2\\theta)+3\\sin\\theta = 0$.<br>Expand and multiply by $-1$: $2\\sin^2\\theta-3\\sin\\theta-2 = 0$.<br>Factorise: $(2\\sin\\theta+1)(\\sin\\theta-2) = 0$, so $\\sin\\theta = -\\dfrac12$ or $\\sin\\theta = 2$.<br>Sine can never be more than 1, so only $\\sin\\theta = -\\dfrac12$ is possible.<br>$\\sin\\dfrac{7\\pi}{6} = \\sin\\left(\\pi+\\dfrac{\\pi}{6}\\right) = -\\sin\\dfrac{\\pi}{6} = -\\dfrac12$, so $\\theta = 7\\pi/6$ is a solution.<br>The other three options have positive sine, so they do not fit.",
       "trick": "Convert $\\cos^2$ to $1-\\sin^2$ and solve the resulting quadratic in $\\sin\\theta$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{7\\pi}{6} \\times \\dfrac{180^\\circ}{\\pi} = 7 \\times 30^\\circ = 210^\\circ$.",
+      "explanation": "Formula: degree measure = radian measure $\\times\\dfrac{180^\\circ}{\\pi}$, because $\\pi$ radians $= 180^\\circ$.<br>$\\dfrac{7\\pi}{6}\\times\\dfrac{180^\\circ}{\\pi}$: the $\\pi$ cancels and $180^\\circ\\div6 = 30^\\circ$.<br>So the angle is $7\\times30^\\circ = 210^\\circ$.",
       "trick": "Radians $\\to$ degrees: multiply by $180/\\pi$."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In the third quadrant, only $\\tan\\theta$ and $\\cot\\theta$ are positive; sine, cosine and their reciprocals are negative.",
+      "explanation": "On the unit circle, $\\cos\\theta$ is the x-coordinate and $\\sin\\theta$ is the y-coordinate.<br>In the third quadrant both x and y are negative, so $\\sin\\theta$ and $\\cos\\theta$ are negative.<br>$\\text{cosec}\\,\\theta = \\dfrac{1}{\\sin\\theta}$, so it is negative too.<br>$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$ is negative divided by negative, which is positive.<br>So the answer is $\\tan\\theta$.",
       "trick": "Quadrant III: only tan and cot are positive."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\cos15^\\circ = \\cos(45^\\circ-30^\\circ) = \\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ = \\dfrac{\\sqrt6+\\sqrt2}{4}$.",
+      "explanation": "Split $15^\\circ$ into two standard angles: $15^\\circ = 45^\\circ-30^\\circ$.<br>Formula (cosine of a difference): $\\cos(A-B) = \\cos A\\cos B+\\sin A\\sin B$.<br>$\\cos15^\\circ = \\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ$.<br>Put in the values, with $\\dfrac{1}{\\sqrt2} = \\dfrac{\\sqrt2}{2}$: $\\dfrac{\\sqrt2}{2}\\cdot\\dfrac{\\sqrt3}{2}+\\dfrac{\\sqrt2}{2}\\cdot\\dfrac12$.<br>$= \\dfrac{\\sqrt6}{4}+\\dfrac{\\sqrt2}{4} = \\dfrac{\\sqrt6+\\sqrt2}{4}$.",
       "trick": "Split as $45^\\circ-30^\\circ$ and apply $\\cos(A-B)$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "This is the standard angle-difference formula for sine.",
+      "explanation": "Start from the sine of a sum: $\\sin(A+B) = \\sin A\\cos B+\\cos A\\sin B$.<br>Replace $B$ by $-B$: $\\sin(A-B) = \\sin A\\cos(-B)+\\cos A\\sin(-B)$.<br>Use $\\cos(-B) = \\cos B$ and $\\sin(-B) = -\\sin B$.<br>So $\\sin(A-B) = \\sin A\\cos B-\\cos A\\sin B$.<br>The other options are $\\cos(A-B)$, $\\sin(A+B)$ and $\\cos(A+B)$.<br>Check: with $A = B$ the answer must be $\\sin0 = 0$, and this formula gives $0$.",
       "trick": "$\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B$. Memorise the sign pattern."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since $\\tan$ has period $\\pi$ and $\\tan\\frac{\\pi}{4}=1$, the general solution is $\\theta = n\\pi + \\dfrac{\\pi}{4}$, $n\\in\\mathbb Z$.",
+      "explanation": "Formula: if $\\tan\\theta = \\tan\\alpha$, then $\\theta = n\\pi+\\alpha$, where $n$ is any integer. This is because tan repeats every $\\pi$.<br>Here $1 = \\tan\\dfrac{\\pi}{4}$, so $\\alpha = \\dfrac{\\pi}{4}$.<br>So $\\theta = n\\pi+\\dfrac{\\pi}{4}$.<br>The option $2n\\pi+\\dfrac{\\pi}{4}$ misses $\\dfrac{5\\pi}{4}$, where tan is also 1. The option with $\\pm$ is wrong because $\\tan\\left(-\\dfrac{\\pi}{4}\\right) = -1$.",
       "trick": "$\\tan\\theta=\\tan\\alpha \\Rightarrow \\theta=n\\pi+\\alpha$ (period $\\pi$, no $(-1)^n$)."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The standard general solution of $\\cos\\theta=\\cos\\alpha$ is $\\theta = 2n\\pi \\pm \\alpha$, $n\\in\\mathbb Z$.",
+      "explanation": "Two facts about cosine give the answer.<br>Fact 1: $\\cos(-\\alpha) = \\cos\\alpha$, so both $\\alpha$ and $-\\alpha$ are solutions.<br>Fact 2: cosine repeats every $2\\pi$, so we can add $2n\\pi$ to each solution, where $n$ is any integer.<br>Together: $\\theta = 2n\\pi\\pm\\alpha$.<br>$2n\\pi+\\alpha$ only is incomplete because it misses the $-\\alpha$ solutions. $n\\pi+(-1)^n\\alpha$ is the formula for sine, not cosine.",
       "trick": "$\\cos\\theta=\\cos\\alpha \\Rightarrow \\theta=2n\\pi\\pm\\alpha$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\tan x = \\dfrac{\\sin x}{\\cos x}$ is undefined where $\\cos x = 0$, i.e. at $x = (2n+1)\\dfrac{\\pi}{2}$.",
+      "explanation": "The domain is the set of $x$ values for which the function is defined.<br>$\\tan x = \\dfrac{\\sin x}{\\cos x}$, and division by zero is not allowed. So we must leave out every $x$ where $\\cos x = 0$.<br>$\\cos x = 0$ at $x = \\pm\\dfrac{\\pi}{2}, \\pm\\dfrac{3\\pi}{2}, \\pm\\dfrac{5\\pi}{2}, \\ldots$<br>These are the odd multiples of $\\dfrac{\\pi}{2}$, written $x = (2n+1)\\dfrac{\\pi}{2}$, where $n$ is any integer.<br>At $x = n\\pi$, $\\tan x$ is $0$, so it is defined there.",
       "trick": "$\\tan x$ undefined where $\\cos x=0$: $x=(2n+1)\\pi/2$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Cosine takes all values from $-1$ to $1$, inclusive.",
+      "explanation": "The range is the set of all values the function can take.<br>On the unit circle (radius 1), $\\cos x$ is the x-coordinate of a point, so it can never be less than $-1$ or more than $1$.<br>The end values are reached: $\\cos0 = 1$ and $\\cos\\pi = -1$.<br>So both ends are included, and we use square brackets: $[-1,1]$.<br>$(-1,1)$ is wrong because round brackets leave out $-1$ and $1$.",
       "trick": "$\\cos x$ range is always the closed interval $[-1,1]$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{3\\pi}{4} = 135^\\circ$ lies in the second quadrant, where $\\cot$ is negative; $\\cot135^\\circ = -\\cot45^\\circ = -1$.",
+      "explanation": "Change to degrees: $\\dfrac{3\\pi}{4} = \\dfrac{3\\times180^\\circ}{4} = 135^\\circ$.<br>Write it as $135^\\circ = 180^\\circ-45^\\circ$. This is in the second quadrant.<br>There cosine is negative and sine is positive, so $\\cot = \\dfrac{\\cos}{\\sin}$ is negative: $\\cot(180^\\circ-\\theta) = -\\cot\\theta$.<br>So $\\cot135^\\circ = -\\cot45^\\circ = -1$.",
       "trick": "Identify the quadrant of the angle first, then apply the reference-angle sign."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "The maximum value of $a\\sin\\theta+b\\cos\\theta$ is $\\sqrt{a^2+b^2} = \\sqrt{9+16} = 5$.",
+      "explanation": "Formula: the maximum value of $a\\sin\\theta+b\\cos\\theta$ is $\\sqrt{a^2+b^2}$, where $a$ and $b$ are the numbers multiplying sine and cosine.<br>Reason: the expression can be written as $\\sqrt{a^2+b^2}\\,\\sin(\\theta+\\phi)$ for a fixed angle $\\phi$, and the largest value of sine is 1.<br>Here $a = 3$ and $b = 4$.<br>Maximum $= \\sqrt{3^2+4^2} = \\sqrt{9+16} = \\sqrt{25} = 5$.<br>The answer is not $3+4 = 7$, because $\\sin\\theta$ and $\\cos\\theta$ cannot both be 1 at the same angle.",
       "trick": "Max of $a\\sin\\theta+b\\cos\\theta$ is $\\sqrt{a^2+b^2}$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Sine is positive in the second quadrant, so $\\sin(\\pi-\\theta) = \\sin\\theta$.",
+      "explanation": "Formula (sine of a difference): $\\sin(A-B) = \\sin A\\cos B-\\cos A\\sin B$.<br>Take $A = \\pi$ and $B = \\theta$: $\\sin(\\pi-\\theta) = \\sin\\pi\\cos\\theta-\\cos\\pi\\sin\\theta$.<br>Put in $\\sin\\pi = 0$ and $\\cos\\pi = -1$: $0-(-1)\\sin\\theta = \\sin\\theta$.<br>Quick way: for acute $\\theta$, $\\pi-\\theta$ is in the second quadrant, where sine is positive. So the answer is $\\sin\\theta$.",
       "trick": "$\\pi-\\theta$ is in QII: sine keeps its sign, cosine flips."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Cosine is negative in the third quadrant, so $\\cos(\\pi+\\theta) = -\\cos\\theta$.",
+      "explanation": "Formula (cosine of a sum): $\\cos(A+B) = \\cos A\\cos B-\\sin A\\sin B$.<br>Take $A = \\pi$ and $B = \\theta$: $\\cos(\\pi+\\theta) = \\cos\\pi\\cos\\theta-\\sin\\pi\\sin\\theta$.<br>Put in $\\cos\\pi = -1$ and $\\sin\\pi = 0$: $(-1)\\cos\\theta-0 = -\\cos\\theta$.<br>Quick way: for acute $\\theta$, $\\pi+\\theta$ is in the third quadrant, where cosine is negative. So the answer is $-\\cos\\theta$.",
       "trick": "$\\pi+\\theta$ is in QIII: cosine flips sign, sine flips sign."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Cosine is an even function, so $\\cos(-60^\\circ) = \\cos60^\\circ = \\dfrac12$.",
+      "explanation": "Fact: cosine is an even function. This means $\\cos(-\\theta) = \\cos\\theta$, so the minus sign inside makes no difference.<br>So $\\cos(-60^\\circ) = \\cos60^\\circ$.<br>$\\cos60^\\circ = \\dfrac12$.<br>$-\\dfrac12$ is a common mistake. The minus sign comes outside for sine, $\\sin(-\\theta) = -\\sin\\theta$, but not for cosine.",
       "trick": "Cosine is even: $\\cos(-\\theta)=\\cos\\theta$."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For $y = a\\sin(bx)$, the amplitude is $|a|$, which here is 3.",
+      "explanation": "The amplitude is the greatest height of the wave above its middle line.<br>For $y = a\\sin(bx)$ the amplitude is $|a|$, because $\\sin(bx)$ stays between $-1$ and $1$.<br>Here $a = 3$, so $y$ goes from $-3$ to $3$ and the amplitude is 3.<br>The 2 inside the bracket changes only the period, not the amplitude.",
       "trick": "Amplitude of $a\\sin(bx)$ is just $|a|$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\sin\\theta=\\cos\\theta \\Rightarrow \\tan\\theta=1$, giving $\\theta = \\dfrac{\\pi}{4}$ and $\\dfrac{5\\pi}{4}$ in $[0,2\\pi]$: 2 solutions.",
+      "explanation": "If $\\cos\\theta$ were 0, $\\sin\\theta$ would be $\\pm1$ and the two could not be equal. So we can divide both sides by $\\cos\\theta$.<br>This gives $\\dfrac{\\sin\\theta}{\\cos\\theta} = 1$, that is $\\tan\\theta = 1$.<br>The first solution is $\\theta = \\dfrac{\\pi}{4}$.<br>Tan repeats every $\\pi$, so the next is $\\dfrac{\\pi}{4}+\\pi = \\dfrac{5\\pi}{4}$.<br>Adding $\\pi$ again gives $\\dfrac{9\\pi}{4}$, which is more than $2\\pi$.<br>So there are 2 solutions.",
       "trick": "$\\sin\\theta=\\cos\\theta \\Rightarrow \\tan\\theta=1$; count solutions in the given range."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "For angles of a triangle, $\\tan A+\\tan B+\\tan C = \\tan A\\tan B\\tan C$, a standard identity.",
+      "explanation": "Since $A+B+C = \\pi$, we have $A+B = \\pi-C$.<br>Take tan of both sides, with $\\tan(\\pi-C) = -\\tan C$: $\\tan(A+B) = -\\tan C$.<br>Use the formula $\\tan(A+B) = \\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$: $\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B} = -\\tan C$.<br>Cross multiply: $\\tan A+\\tan B = -\\tan C+\\tan A\\tan B\\tan C$.<br>Move $\\tan C$ to the left: $\\tan A+\\tan B+\\tan C = \\tan A\\tan B\\tan C$.<br>Quick check: $A = B = C = 60^\\circ$ gives sum $3\\sqrt3$ and product $(\\sqrt3)^3 = 3\\sqrt3$.",
       "trick": "Triangle angles: $\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Since $A+B = \\pi - C$, $\\sin(A+B) = \\sin(\\pi-C) = \\sin C$.",
+      "explanation": "From $A+B+C = \\pi$ we get $A+B = \\pi-C$.<br>So $\\sin(A+B) = \\sin(\\pi-C)$.<br>Fact: $\\sin(\\pi-\\theta) = \\sin\\theta$, because an angle and its supplement have the same sine. For example, $\\sin150^\\circ = \\sin30^\\circ$.<br>So $\\sin(A+B) = \\sin C$.",
       "trick": "$A+B=\\pi-C$, so $\\sin(A+B)=\\sin(\\pi-C)=\\sin C$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\tan x$ repeats every $\\pi$ radians, unlike $\\sin x$ and $\\cos x$ which have period $2\\pi$.",
+      "explanation": "The period is the smallest positive number we can add to $x$ so that the function repeats.<br>$\\tan(x+\\pi) = \\dfrac{\\sin(x+\\pi)}{\\cos(x+\\pi)} = \\dfrac{-\\sin x}{-\\cos x} = \\tan x$.<br>Both signs change and cancel, so tan repeats after $\\pi$.<br>It cannot repeat sooner, because $\\tan x = 0$ only at multiples of $\\pi$.<br>So the period is $\\pi$. The value $2\\pi$ is the period of $\\sin x$ and $\\cos x$.",
       "trick": "$\\tan x$ has period $\\pi$, half that of sine/cosine."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\sin18^\\circ = \\dfrac{\\sqrt5-1}{4}$ is a standard special value derived from the geometry of a regular pentagon.",
+      "explanation": "Let $\\theta = 18^\\circ$. Then $5\\theta = 90^\\circ$, so $2\\theta = 90^\\circ-3\\theta$ and $\\sin2\\theta = \\cos3\\theta$.<br>Use $\\sin2\\theta = 2\\sin\\theta\\cos\\theta$ and $\\cos3\\theta = 4\\cos^3\\theta-3\\cos\\theta$.<br>Divide both sides by $\\cos\\theta$: $2\\sin\\theta = 4\\cos^2\\theta-3$.<br>Put $\\cos^2\\theta = 1-\\sin^2\\theta$: $4\\sin^2\\theta+2\\sin\\theta-1 = 0$.<br>Quadratic formula: $\\sin\\theta = \\dfrac{-2\\pm\\sqrt{4+16}}{8} = \\dfrac{-1\\pm\\sqrt5}{4}$.<br>$\\sin18^\\circ$ is positive, so $\\sin18^\\circ = \\dfrac{\\sqrt5-1}{4}$. This value is worth remembering.",
       "trick": "$\\sin18^\\circ=(\\sqrt5-1)/4$. Memorise this pentagon-derived special value."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "In 60 minutes the hand turns through $2\\pi$. In 20 minutes it turns through $\\theta = \\dfrac{2\\pi}{3}$. So $s = r\\theta = 10.5\\times\\dfrac{2}{3}\\times\\dfrac{22}{7} = 22$ cm.",
+      "explanation": "Formula (arc length): $s = r\\theta$, where $s$ is the distance moved by the tip, $r$ is the length of the hand and $\\theta$ is the angle turned in radians.<br>In 60 minutes the minute hand turns through $2\\pi$ radians.<br>In 20 minutes it turns through $\\theta = \\dfrac{20}{60}\\times2\\pi = \\dfrac{2\\pi}{3}$.<br>$s = 10.5\\times\\dfrac23\\times\\dfrac{22}{7}$ cm.<br>$10.5\\times\\dfrac23 = 7$, so $s = 7\\times\\dfrac{22}{7} = 22$ cm.",
       "trick": "Use $s = r\\theta$ with $\\theta$ in radians. The minute hand turns $6^\\circ$ every minute."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Measure from 12. At 3:30 the hour hand is at $3.5\\times30^\\circ = 105^\\circ$. The minute hand is at $180^\\circ$. The angle is $75^\\circ = 75\\times\\dfrac{\\pi}{180} = \\dfrac{5\\pi}{12}$.",
+      "explanation": "Measure both angles from the 12 mark.<br>The hour hand turns $360^\\circ$ in 12 hours, which is $30^\\circ$ per hour. At 3:30 it has moved for 3.5 hours: $3.5\\times30^\\circ = 105^\\circ$.<br>The minute hand turns $360^\\circ$ in 60 minutes, which is $6^\\circ$ per minute. At 30 minutes it is at $30\\times6^\\circ = 180^\\circ$.<br>Angle between them: $180^\\circ-105^\\circ = 75^\\circ$.<br>In radians: $75\\times\\dfrac{\\pi}{180} = \\dfrac{5\\pi}{12}$.<br>$\\dfrac{\\pi}{2}$ is the common mistake. It forgets that the hour hand has moved past 3.",
       "trick": "The hour hand also moves. It turns $30^\\circ$ in one hour, which is $0.5^\\circ$ every minute."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Since $\\sin 80^\\circ = \\cos 10^\\circ$, we have $\\sin^2 10^\\circ + \\sin^2 80^\\circ = 1$. The pairs $(10,80)$, $(20,70)$, $(30,60)$, $(40,50)$ give $4$. Adding $\\sin^2 90^\\circ = 1$ gives $5$.",
+      "explanation": "Facts used: $\\sin(90^\\circ-\\theta) = \\cos\\theta$ and $\\sin^2\\theta+\\cos^2\\theta = 1$.<br>Pair the angles that add up to $90^\\circ$. For example, $\\sin80^\\circ = \\cos10^\\circ$, so $\\sin^210^\\circ+\\sin^280^\\circ = \\sin^210^\\circ+\\cos^210^\\circ = 1$.<br>There are 4 such pairs: $(10^\\circ,80^\\circ)$, $(20^\\circ,70^\\circ)$, $(30^\\circ,60^\\circ)$, $(40^\\circ,50^\\circ)$. They add up to $4$.<br>The term left over is $\\sin^290^\\circ = 1$.<br>Total: $4+1 = 5$.",
       "trick": "$\\sin^2 A + \\sin^2 B = 1$ when $A + B = 90^\\circ$. Make pairs, then add the terms left over."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$(1-\\cos\\theta)(1+\\cos\\theta) = 1-\\cos^2\\theta = \\sin^2\\theta$. Also $1+\\cot^2\\theta = \\text{cosec}^2\\theta$. The product is $\\text{cosec}^2\\theta\\cdot\\sin^2\\theta = 1$.",
+      "explanation": "Identities used: $1+\\cot^2\\theta = \\text{cosec}^2\\theta$ and $1-\\cos^2\\theta = \\sin^2\\theta$.<br>Multiply the last two brackets using $(a-b)(a+b) = a^2-b^2$: $(1-\\cos\\theta)(1+\\cos\\theta) = 1-\\cos^2\\theta = \\sin^2\\theta$.<br>The first bracket is $\\text{cosec}^2\\theta = \\dfrac{1}{\\sin^2\\theta}$.<br>Product: $\\dfrac{1}{\\sin^2\\theta}\\times\\sin^2\\theta = 1$.",
       "trick": "$(1-\\cos\\theta)(1+\\cos\\theta) = \\sin^2\\theta$ and $1+\\cot^2\\theta = \\text{cosec}^2\\theta$. These two cancel each other."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\sin\\theta + \\cos\\theta = \\sqrt2\\sin(\\theta+45^\\circ)$. With $\\theta = 105^\\circ$ this is $\\sqrt2\\sin 150^\\circ = \\sqrt2\\times\\dfrac12 = \\dfrac{1}{\\sqrt2}$.",
+      "explanation": "Formula: $\\sin\\theta+\\cos\\theta = \\sqrt2\\sin(\\theta+45^\\circ)$.<br>Reason: $\\sqrt2\\sin(\\theta+45^\\circ) = \\sqrt2\\left(\\sin\\theta\\cdot\\dfrac{1}{\\sqrt2}+\\cos\\theta\\cdot\\dfrac{1}{\\sqrt2}\\right) = \\sin\\theta+\\cos\\theta$.<br>Put $\\theta = 105^\\circ$: $\\sin105^\\circ+\\cos105^\\circ = \\sqrt2\\sin150^\\circ$.<br>$\\sin150^\\circ = \\sin(180^\\circ-30^\\circ) = \\sin30^\\circ = \\dfrac12$.<br>So the value is $\\sqrt2\\times\\dfrac12 = \\dfrac{1}{\\sqrt2}$.",
       "trick": "$\\sin\\theta + \\cos\\theta = \\sqrt2\\sin(\\theta + 45^\\circ)$."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right) = \\dfrac{1+\\tan\\theta}{1-\\tan\\theta}$ and $\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right) = \\dfrac{1-\\tan\\theta}{1+\\tan\\theta}$. Their product is $1$.",
+      "explanation": "Formula: $\\tan(A\\pm B) = \\dfrac{\\tan A\\pm\\tan B}{1\\mp\\tan A\\tan B}$. Here $A = \\dfrac{\\pi}{4}$ and $\\tan\\dfrac{\\pi}{4} = 1$.<br>First factor: $\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right) = \\dfrac{1+\\tan\\theta}{1-\\tan\\theta}$.<br>Second factor: $\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right) = \\dfrac{1-\\tan\\theta}{1+\\tan\\theta}$.<br>The second is the first turned upside down, so everything cancels and the product is $1$.",
       "trick": "If two angles add to $90^\\circ$, the product of their tangents is 1 (when both are defined)."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\sin^2\\dfrac{x}{2} = \\dfrac{1-\\cos x}{2} = \\dfrac{1+\\frac13}{2} = \\dfrac23$. Here $\\dfrac{\\pi}{2} < \\dfrac{x}{2} < \\dfrac{3\\pi}{4}$, so $\\dfrac{x}{2}$ is in the second quadrant and the sine is positive. So $\\sin\\dfrac{x}{2} = \\sqrt{\\dfrac23} = \\dfrac{\\sqrt6}{3}$.",
+      "explanation": "Formula (half angle): $\\sin^2\\dfrac{x}{2} = \\dfrac{1-\\cos x}{2}$. It comes from $\\cos x = 1-2\\sin^2\\dfrac{x}{2}$.<br>Put in $\\cos x = -\\dfrac13$: $\\sin^2\\dfrac{x}{2} = \\dfrac{1+\\frac13}{2} = \\dfrac{4/3}{2} = \\dfrac23$.<br>Now find the sign. Divide $\\pi \\lt x \\lt \\dfrac{3\\pi}{2}$ by 2: $\\dfrac{\\pi}{2} \\lt \\dfrac{x}{2} \\lt \\dfrac{3\\pi}{4}$.<br>So $\\dfrac{x}{2}$ is in the second quadrant, where sine is positive.<br>$\\sin\\dfrac{x}{2} = \\sqrt{\\dfrac23} = \\dfrac{\\sqrt2}{\\sqrt3}\\times\\dfrac{\\sqrt3}{\\sqrt3} = \\dfrac{\\sqrt6}{3}$.",
       "trick": "Halve the interval first. The quadrant of $\\dfrac{x}{2}$ decides the sign, not the quadrant of $x$."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The numerator is $2\\sin 4x\\cos x$. The denominator is $2\\cos 4x\\cos x$. Dividing gives $\\dfrac{\\sin 4x}{\\cos 4x} = \\tan 4x$.",
+      "explanation": "Formulas (sum to product):<br>$\\sin C+\\sin D = 2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$<br>$\\cos C+\\cos D = 2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$<br>Here $C = 5x$ and $D = 3x$, so $\\dfrac{C+D}{2} = 4x$ and $\\dfrac{C-D}{2} = x$.<br>Numerator: $2\\sin4x\\cos x$. Denominator: $2\\cos4x\\cos x$.<br>Cancel $2\\cos x$: $\\dfrac{\\sin4x}{\\cos4x} = \\tan4x$.",
       "trick": "$\\dfrac{\\sin A+\\sin B}{\\cos A+\\cos B} = \\tan\\dfrac{A+B}{2}$. Just take the average angle."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Factorise: $(2\\sin x - 1)(\\sin x - 1) = 0$. $\\sin x = \\dfrac12$ gives $x = \\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}$. $\\sin x = 1$ gives $x = \\dfrac{\\pi}{2}$. There are $3$ solutions.",
+      "explanation": "Treat it as a quadratic. Put $s = \\sin x$: $2s^2-3s+1 = 0$.<br>Split the middle term: $2s^2-2s-s+1 = 0$, so $(2s-1)(s-1) = 0$.<br>So $\\sin x = \\dfrac12$ or $\\sin x = 1$.<br>$\\sin x = \\dfrac12$: sine is positive in the first and second quadrants, so $x = \\dfrac{\\pi}{6}$ or $x = \\pi-\\dfrac{\\pi}{6} = \\dfrac{5\\pi}{6}$.<br>$\\sin x = 1$: only $x = \\dfrac{\\pi}{2}$ in $[0,2\\pi]$.<br>Total: $2+1 = 3$ solutions.",
       "trick": "In $[0, 2\\pi]$, $\\sin x = k$ has two solutions when $0 < k < 1$, but only one when $k = 1$."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Divide by 2: $\\dfrac12\\sin x + \\dfrac{\\sqrt3}{2}\\cos x = 1$. This is $\\cos\\left(x - \\dfrac{\\pi}{6}\\right) = 1$. So $x - \\dfrac{\\pi}{6} = 2n\\pi$ and $x = 2n\\pi + \\dfrac{\\pi}{6}$.",
+      "explanation": "Method: for $a\\sin x+b\\cos x$, divide by $\\sqrt{a^2+b^2}$. Here it is $\\sqrt{1+3} = 2$.<br>This gives $\\dfrac12\\sin x+\\dfrac{\\sqrt3}{2}\\cos x = 1$.<br>Since $\\cos\\dfrac{\\pi}{6} = \\dfrac{\\sqrt3}{2}$ and $\\sin\\dfrac{\\pi}{6} = \\dfrac12$, the left side is $\\cos x\\cos\\dfrac{\\pi}{6}+\\sin x\\sin\\dfrac{\\pi}{6}$.<br>By the formula $\\cos(A-B) = \\cos A\\cos B+\\sin A\\sin B$, this is $\\cos\\left(x-\\dfrac{\\pi}{6}\\right) = 1$.<br>Cosine is 1 only at $0, \\pm2\\pi, \\pm4\\pi, \\ldots$, so $x-\\dfrac{\\pi}{6} = 2n\\pi$.<br>So $x = 2n\\pi+\\dfrac{\\pi}{6}$.",
       "trick": "For $a\\sin x + b\\cos x = c$, divide both sides by $\\sqrt{a^2+b^2}$. Then write the left side as a single cosine."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The angles are $30^\\circ, 60^\\circ, 90^\\circ$. If the hypotenuse is $c$, the other sides are $c\\sin 30^\\circ$ and $c\\sin 60^\\circ$. The ratio is $\\dfrac12 : \\dfrac{\\sqrt3}{2} : 1 = 1:\\sqrt3:2$.",
+      "explanation": "The angles of a triangle add up to $180^\\circ$. Let them be $k$, $2k$ and $3k$.<br>$k+2k+3k = 180^\\circ$, so $k = 30^\\circ$. The angles are $30^\\circ$, $60^\\circ$ and $90^\\circ$.<br>This is a right-angled triangle. Let the hypotenuse, opposite $90^\\circ$, be $c$.<br>Since $\\sin\\theta = \\dfrac{\\text{opposite side}}{\\text{hypotenuse}}$, the other sides are $c\\sin30^\\circ = \\dfrac{c}{2}$ and $c\\sin60^\\circ = \\dfrac{\\sqrt3\\,c}{2}$.<br>Ratio: $\\dfrac12:\\dfrac{\\sqrt3}{2}:1$. Multiply by 2 to get $1:\\sqrt3:2$.<br>The sides are not in the ratio $1:2:3$, because sides follow the sines of the angles, not the angles.",
       "trick": "Sides of a triangle are in the ratio of the sines of the opposite angles, not in the ratio of the angles."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$-1 \\le \\sin x \\le 1$, so $-3 \\le -3\\sin x \\le 3$. Adding 5 gives $2 \\le f(x) \\le 8$.",
+      "explanation": "The range is the set of all values $f(x)$ can take. Start from the fact $-1 \\le \\sin x \\le 1$.<br>Multiply by $-3$. The inequality signs turn around, and we get $-3 \\le -3\\sin x \\le 3$.<br>Add 5 to every part: $2 \\le 5-3\\sin x \\le 8$.<br>The least value 2 comes when $\\sin x = 1$, and the greatest value 8 comes when $\\sin x = -1$.<br>So the range is $[2, 8]$.",
       "trick": "The range of $a + b\\sin x$ is $[\\,a-|b|,\\ a+|b|\\,]$."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\tan 50^\\circ = \\tan(70^\\circ-20^\\circ) = \\dfrac{\\tan 70^\\circ - \\tan 20^\\circ}{1+\\tan 70^\\circ\\tan 20^\\circ}$. Since $\\tan 70^\\circ\\tan 20^\\circ = 1$, the denominator is $2$. So $\\tan 70^\\circ - \\tan 20^\\circ = 2\\tan 50^\\circ$.",
+      "explanation": "Formula (tan of a difference): $\\tan(A-B) = \\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$.<br>Take $A = 70^\\circ$ and $B = 20^\\circ$: $\\tan50^\\circ = \\dfrac{\\tan70^\\circ-\\tan20^\\circ}{1+\\tan70^\\circ\\tan20^\\circ}$.<br>Since $70^\\circ = 90^\\circ-20^\\circ$, $\\tan70^\\circ = \\cot20^\\circ = \\dfrac{1}{\\tan20^\\circ}$. So $\\tan70^\\circ\\tan20^\\circ = 1$.<br>The denominator is $1+1 = 2$, so $\\tan50^\\circ = \\dfrac{\\tan70^\\circ-\\tan20^\\circ}{2}$.<br>So $\\tan70^\\circ-\\tan20^\\circ = 2\\tan50^\\circ$.",
       "trick": "If $A + B = 90^\\circ$, then $\\tan A - \\tan B = 2\\tan(A-B)$."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Use $a^3+b^3 = (a+b)^3 - 3ab(a+b)$ with $a = \\sin^2 x$, $b = \\cos^2 x$. This gives $1 - 3\\sin^2 x\\cos^2 x = 1 - \\dfrac34\\sin^2 2x$. The largest value of $\\sin^2 2x$ is $1$, so the minimum is $1 - \\dfrac34 = \\dfrac14$.",
+      "explanation": "Formula: $a^3+b^3 = (a+b)^3-3ab(a+b)$. Take $a = \\sin^2x$ and $b = \\cos^2x$, so $a+b = 1$.<br>$\\sin^6x+\\cos^6x = 1-3\\sin^2x\\cos^2x$.<br>Since $\\sin2x = 2\\sin x\\cos x$, squaring gives $\\sin^2x\\cos^2x = \\dfrac14\\sin^22x$.<br>So the expression is $1-\\dfrac34\\sin^22x$.<br>It is smallest when we subtract the most, that is when $\\sin^22x = 1$ (for example at $x = 45^\\circ$).<br>Minimum $= 1-\\dfrac34 = \\dfrac14$.",
       "trick": "$\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x\\cos^2 x$ and $\\sin^4 x + \\cos^4 x = 1 - 2\\sin^2 x\\cos^2 x$."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$2A = (A+B)+(A-B)$. So $\\tan 2A = \\dfrac{3+2}{1-3\\times2} = \\dfrac{5}{-5} = -1$.",
+      "explanation": "Write $2A$ using the two given angles: $(A+B)+(A-B) = 2A$.<br>Formula (tan of a sum): $\\tan(P+Q) = \\dfrac{\\tan P+\\tan Q}{1-\\tan P\\tan Q}$, with $P = A+B$ and $Q = A-B$.<br>Put in $\\tan P = 3$ and $\\tan Q = 2$: $\\tan2A = \\dfrac{3+2}{1-3\\times2}$.<br>$= \\dfrac{5}{-5} = -1$.",
       "trick": "Write $2A = (A+B)+(A-B)$ and $2B = (A+B)-(A-B)$."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\cos\\dfrac{7\\pi}{8} = -\\cos\\dfrac{\\pi}{8}$ and $\\cos\\dfrac{5\\pi}{8} = -\\cos\\dfrac{3\\pi}{8}$. The product is $\\sin^2\\dfrac{\\pi}{8}\\sin^2\\dfrac{3\\pi}{8}$. Since $\\sin\\dfrac{3\\pi}{8} = \\cos\\dfrac{\\pi}{8}$, it equals $\\left(\\dfrac12\\sin\\dfrac{\\pi}{4}\\right)^2 = \\dfrac18$.",
+      "explanation": "Fact: $\\cos(\\pi-\\theta) = -\\cos\\theta$. So $\\cos\\dfrac{7\\pi}{8} = -\\cos\\dfrac{\\pi}{8}$ and $\\cos\\dfrac{5\\pi}{8} = -\\cos\\dfrac{3\\pi}{8}$.<br>Pair the 1st and 4th brackets: $\\left(1+\\cos\\dfrac{\\pi}{8}\\right)\\left(1-\\cos\\dfrac{\\pi}{8}\\right) = 1-\\cos^2\\dfrac{\\pi}{8} = \\sin^2\\dfrac{\\pi}{8}$.<br>In the same way, the 2nd and 3rd brackets give $\\sin^2\\dfrac{3\\pi}{8}$.<br>Since $\\dfrac{3\\pi}{8} = \\dfrac{\\pi}{2}-\\dfrac{\\pi}{8}$, $\\sin\\dfrac{3\\pi}{8} = \\cos\\dfrac{\\pi}{8}$. The product is $\\left(\\sin\\dfrac{\\pi}{8}\\cos\\dfrac{\\pi}{8}\\right)^2$.<br>Use $\\sin\\theta\\cos\\theta = \\dfrac12\\sin2\\theta$: this is $\\left(\\dfrac12\\sin\\dfrac{\\pi}{4}\\right)^2 = \\left(\\dfrac{1}{2\\sqrt2}\\right)^2$.<br>$= \\dfrac18$.",
       "trick": "If $A + B = \\pi$, then $\\cos B = -\\cos A$, so $(1+\\cos A)(1+\\cos B) = \\sin^2 A$."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Square and add: $(\\sin^2x+\\cos^2x)+(\\sin^2y+\\cos^2y)+2(\\cos x\\cos y+\\sin x\\sin y) = 2+1$. So $2 + 2\\cos(x-y) = 3$ and $\\cos(x-y) = \\dfrac12$.",
+      "explanation": "Formula needed: $\\cos(x-y) = \\cos x\\cos y+\\sin x\\sin y$. Squaring and adding the two equations makes this appear.<br>Square the first: $\\sin^2x+\\sin^2y+2\\sin x\\sin y = 2$.<br>Square the second: $\\cos^2x+\\cos^2y+2\\cos x\\cos y = 1$.<br>Add them, using $\\sin^2x+\\cos^2x = 1$ and $\\sin^2y+\\cos^2y = 1$: $1+1+2(\\cos x\\cos y+\\sin x\\sin y) = 3$.<br>So $2+2\\cos(x-y) = 3$, which gives $2\\cos(x-y) = 1$.<br>$\\cos(x-y) = \\dfrac12$.",
       "trick": "When you know $\\sin x+\\sin y$ and $\\cos x+\\cos y$, square both and add. You get $2+2\\cos(x-y)$."
     }
   ]

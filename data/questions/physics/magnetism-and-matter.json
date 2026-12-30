@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$B_{axial} = 2\\times(\\mu_0/4\\pi)(m/r^3)$ and $B_{eq} = (\\mu_0/4\\pi)(m/r^3)$, so $B_{eq} = B_{axial}/2$.",
+      "explanation": "Field of a short bar magnet at distance $r$ from its centre:<br>On the axial line (along the magnet): $B_{axial} = \\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3}$<br>On the equatorial line (perpendicular to the magnet, through its centre): $B_{eq} = \\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}$<br>Here $m$ is the magnetic moment and $\\mu_0$ is the permeability of free space.<br>Both have the same $m$ and $r$. The only difference is the factor 2 in the axial formula.<br>So $\\dfrac{B_{eq}}{B_{axial}} = \\dfrac{1}{2}$.<br>Since $B_{axial} = B_1$, we get $B_{eq} = B_1/2$.",
       "trick": "Bar magnet: equatorial field is always half the axial field, same as electric dipole."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$m = q_m\\times2l = 5\\times0.1 = 0.5$ A m$^2$.",
+      "explanation": "Magnetic moment of a bar magnet: $m = q_m \\times 2l$<br>Here $q_m$ is the pole strength and $2l$ is the full length of the magnet.<br>Pole strength: $q_m = 5$ A m<br>Length in metres: $2l = 10$ cm $= 0.1$ m<br>$m = 5 \\times 0.1 = 0.5$ A m$^2$<br>Note: $2l$ is already the full length, so do not multiply 10 cm by 2 again.",
       "trick": "$m=q_m\\times2l$. Plug pole strength and full length directly."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\tan\\delta = B_V/B_H \\Rightarrow B_V = B_H\\tan45^\\circ = 0.3\\times1 = 0.3$ G.",
+      "explanation": "The angle of dip $\\delta$ is the angle that Earth's magnetic field makes with the horizontal.<br>Formula: $\\tan\\delta = \\dfrac{B_V}{B_H}$, where $B_V$ is the vertical component and $B_H$ is the horizontal component.<br>Rearrange: $B_V = B_H\\tan\\delta$<br>Put in the values: $B_V = 0.3 \\times \\tan45^\\circ$<br>Since $\\tan45^\\circ = 1$, $B_V = 0.3 \\times 1 = 0.3$ G.",
       "trick": "$\\tan45^\\circ=1$, so $B_V=B_H$, a freebie whenever dip is $45^\\circ$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "At the poles the field is vertical, so dip $\\delta=90^\\circ$ and $B_H = B\\cos90^\\circ = 0$.",
+      "explanation": "The angle of dip $\\delta$ is the angle that Earth's magnetic field makes with the horizontal.<br>At a magnetic pole, the field lines go straight into or out of the ground, so the field is vertical.<br>A vertical line makes $90^\\circ$ with the horizontal, so $\\delta = 90^\\circ$.<br>Horizontal component: $B_H = B\\cos\\delta$, where $B$ is the total field.<br>$B_H = B\\cos90^\\circ = B \\times 0 = 0$<br>So the dip is $90^\\circ$ and the horizontal component is zero.<br>At the magnetic equator it is the opposite: the dip is $0^\\circ$ and $B_H$ equals the full field.",
       "trick": "At poles: field is fully vertical, so dip $=90^\\circ$ and $B_H=0$ always."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Diamagnetic substances acquire a weak magnetisation opposite to the applied field (negative susceptibility) and are repelled from stronger field regions.",
+      "explanation": "In a diamagnetic material, the electrons are paired, so each atom has no magnetic moment of its own.<br>When a field is applied, it changes the motion of the electrons and creates a small magnetic moment.<br>By Lenz's law, this small moment opposes the applied field.<br>So the material is weakly magnetised opposite to the field, and a magnet weakly repels it.<br>Why the others are wrong: strong magnetisation along the field, and keeping magnetism after the field is removed, are both properties of ferromagnetic materials.",
       "trick": "Diamagnetic = weakly magnetised OPPOSITE to field, never retains it."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Curie's law: $\\chi = C/T$, so paramagnetic susceptibility decreases as temperature increases.",
+      "explanation": "Susceptibility $\\chi$ tells us how easily a material gets magnetised.<br>Curie's law for a paramagnetic substance: $\\chi = \\dfrac{C}{T}$<br>Here $C$ is the Curie constant and $T$ is the absolute temperature in kelvin.<br>Since $C$ is constant, $\\chi \\propto 1/T$.<br>Reason: the field tries to line up the atomic magnets, but heat makes them move randomly. At a higher temperature fewer of them line up, so $\\chi$ falls.<br>The option \"independent of $T$\" is true for diamagnetic materials, not paramagnetic ones.",
       "trick": "Curie's law: $\\chi\\propto1/T$. Paramagnetism weakens as temperature rises."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Thermal agitation destroys the domain alignment above the Curie point, and the material behaves as an ordinary paramagnet.",
+      "explanation": "A ferromagnetic material has domains. A domain is a small region in which all the atomic magnets point the same way.<br>The Curie temperature is the temperature above which these domains break up.<br>Above it, the heat motion of the atoms is strong enough to destroy the alignment inside the domains.<br>Each atom still has its own magnetic moment, but the moments now point in random directions.<br>Atoms with their own moments pointing randomly are what we find in a paramagnetic material.<br>It does not become diamagnetic, because in a diamagnetic material the atoms have no moment of their own.",
       "trick": "Above Curie point, ferromagnetic $\\to$ paramagnetic, always. Domains break down."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Diamagnetic materials like copper have small negative susceptibility, so $\\mu_r = 1+\\chi$ is slightly less than 1.",
+      "explanation": "Formula: $\\mu_r = 1 + \\chi$<br>Here $\\mu_r$ is the relative permeability and $\\chi$ is the susceptibility.<br>For $\\mu_r$ to be slightly less than 1, $\\chi$ must be small and negative.<br>A small negative $\\chi$ is the property of a diamagnetic material, and copper is diamagnetic.<br>Aluminium is paramagnetic: $\\chi$ is small and positive, so $\\mu_r$ is slightly more than 1.<br>Iron and nickel are ferromagnetic: $\\chi$ is large and positive, so $\\mu_r$ is much more than 1.",
       "trick": "$\\mu_r$ slightly under 1 = diamagnetic signature. Copper is the classic example."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "A good permanent magnet (e.g. steel) must retain strong magnetism (high retentivity) and resist demagnetisation (high coercivity).",
+      "explanation": "Retentivity is the magnetism left in a material after the magnetising field is removed.<br>Coercivity is the reverse field needed to bring this leftover magnetism down to zero.<br>A permanent magnet must stay strong without any outside field, so it needs high retentivity.<br>It must also not lose its magnetism easily due to stray fields, so it needs high coercivity.<br>So both must be high. Steel is an example.<br>High retentivity with low coercivity is not enough, because a small reverse field would remove the magnetism.",
       "trick": "Permanent magnet needs HIGH retentivity AND HIGH coercivity, both high."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Soft iron has high permeability (magnetises easily and strongly) but low retentivity/coercivity, so it loses magnetism as soon as current is switched off, ideal for electromagnets.",
+      "explanation": "An electromagnet must become strong when the current is on, and lose its magnetism when the current is off.<br>High permeability means the material gets strongly magnetised even by a small current.<br>Low retentivity means very little magnetism is left when the current stops.<br>Low coercivity means this leftover magnetism is easily removed.<br>Soft iron has all these properties, so it is used for the core.<br>High retentivity with high coercivity is wrong here, because that is what a permanent magnet needs.",
       "trick": "Electromagnet core needs high permeability but LOW retentivity/coercivity: soft iron."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By definition, $B = \\mu_0(H+M)$ in a magnetised medium.",
+      "explanation": "The field $B$ inside a material comes from two sources.<br>1. The current in the wire around it gives $\\mu_0H$, where $H$ is the magnetic intensity.<br>2. The magnetised material itself gives $\\mu_0M$, where $M$ is the magnetisation (magnetic moment per unit volume).<br>Add the two: $B = \\mu_0H + \\mu_0M$<br>So $B = \\mu_0(H+M)$.<br>Unit check: $H$ and $M$ are both in A/m, so they can be added first and then multiplied by $\\mu_0$. In $H + \\mu_0M$ the units of the two terms do not match, so that option is wrong.",
       "trick": "$B=\\mu_0(H+M)$. Memorise this exact defining relation, no other form."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A compass needle constrained to a horizontal plane experiences only $B_H$, so it aligns along the magnetic meridian defined by the horizontal component.",
+      "explanation": "Earth's magnetic field has two parts: a horizontal component $B_H$ and a vertical component $B_V$.<br>A magnetic needle turns until it points along the field that is able to turn it.<br>This needle can turn only in the horizontal plane. $B_V$ can only tilt it up or down, and the pivot does not allow that.<br>So only $B_H$ turns the needle, and the needle settles along $B_H$.<br>To point along the total field, the needle would have to be free to tilt in the vertical plane too.<br>It does not point to true geographic north, because the magnetic and geographic directions differ by an angle called declination.",
       "trick": "Free horizontal needle aligns with $B_H$ only. Vertical component has no effect."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Declination is the angle between true (geographic) north and magnetic north at a place.",
+      "explanation": "The geographic meridian is the vertical plane along the true north-south direction.<br>The magnetic meridian is the vertical plane along the direction a compass needle points.<br>The angle between these two planes is called declination.<br>Dip and inclination are two names for one different angle: the angle between Earth's magnetic field and the horizontal.<br>Retentivity is not an angle. It is the magnetism left in a material after the field is removed.",
       "trick": "Declination = angle between geographic and magnetic meridian; dip is the vertical tilt."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Zero net flux through any closed surface means magnetic field lines never start or end at a point (no monopole); they form closed loops.",
+      "explanation": "$\\oint\\vec{B}\\cdot d\\vec{A}$ is the net magnetic flux, which means the field lines going out of a closed surface minus the lines coming in.<br>Gauss's law for magnetism says this is always zero, so every line that enters the surface also leaves it.<br>If a single isolated pole existed, a surface around it would have lines only going out or only coming in. The flux would then not be zero.<br>So isolated poles (monopoles) do not exist.<br>Field lines therefore have no starting or ending point, and they form closed loops.<br>The law says nothing about the field being uniform.",
       "trick": "Zero net magnetic flux through any closed surface = no monopoles, only closed loops."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$W = U(90^\\circ)-U(0^\\circ) = -mB\\cos90^\\circ-(-mB\\cos0^\\circ) = 0+mB = 1\\times0.2 = 0.2$ J.",
+      "explanation": "Potential energy of a magnet in a field: $U = -mB\\cos\\theta$<br>Here $m$ is the magnetic moment, $B$ is the field and $\\theta$ is the angle between them.<br>Work done to rotate it = final energy $-$ initial energy.<br>Initial, $\\theta = 0^\\circ$: $U_1 = -mB\\cos0^\\circ = -1 \\times 0.2 \\times 1 = -0.2$ J<br>Final, $\\theta = 90^\\circ$: $U_2 = -mB\\cos90^\\circ = 0$<br>$W = U_2 - U_1 = 0 - (-0.2) = 0.2$ J<br>The length 5 cm is not needed, because the magnetic moment is already given.",
       "trick": "Rotating from $0^\\circ$ (aligned) to $90^\\circ$: work done is simply $mB$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$B_{eq} = (\\mu_0/4\\pi)(m/r^3) = 10^{-7}\\times2/(0.1)^3 = 10^{-7}\\times2/10^{-3} = 2\\times10^{-4}$ T.",
+      "explanation": "Field of a short bar magnet on its equatorial line: $B_{eq} = \\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}$<br>Here $m$ is the magnetic moment, $r$ is the distance from the centre and $\\dfrac{\\mu_0}{4\\pi} = 10^{-7}$ T m/A.<br>Find $r^3$: $(0.1)^3 = 0.001 = 10^{-3}$ m$^3$<br>Put in the values: $B_{eq} = \\dfrac{10^{-7}\\times2}{10^{-3}}$<br>$B_{eq} = 2\\times10^{-4}$ T<br>The option $4\\times10^{-4}$ T is the axial field, which is twice as large.",
       "trick": "$B_{eq}=(\\mu_0/4\\pi)(m/r^3)$. Use $10^{-7}$ for $\\mu_0/4\\pi$ directly."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Ferromagnetism arises from domains, regions where atomic magnetic moments are already aligned; an external field aligns the domains themselves, giving a large net magnetisation.",
+      "explanation": "Each iron atom acts like a tiny magnet, so it has a magnetic moment.<br>Below the Curie temperature, neighbouring atoms line up with each other in small regions called domains.<br>Without an outside field, different domains point in different directions, so a piece of iron may show no magnetism overall.<br>When a field is applied, domains along the field grow and other domains turn towards it. This gives a very strong magnetisation, which is ferromagnetism.<br>Random alignment of single atoms is the tempting option, but that describes iron above the Curie temperature, when it is paramagnetic.",
       "trick": "Ferromagnetism = pre-existing domains that external field ALIGNS, not creates."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$B_V = B_H\\tan\\delta = 0.24\\times1.5 = 0.36$ G.",
+      "explanation": "The angle of dip $\\delta$ is the angle that Earth's magnetic field makes with the horizontal.<br>Formula: $\\tan\\delta = \\dfrac{B_V}{B_H}$, where $B_V$ is the vertical component and $B_H$ is the horizontal component.<br>Rearrange: $B_V = B_H\\tan\\delta$<br>Put in the values: $B_V = 0.24 \\times 1.5$<br>$B_V = 0.36$ G<br>The option 0.16 G comes from dividing by 1.5 instead of multiplying.",
       "trick": "$B_V=B_H\\tan\\delta$: direct multiplication, no need for $B$ itself."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Paramagnetic materials have small positive $\\chi$ (weakly attracted); diamagnetic materials have small negative $\\chi$ (weakly repelled).",
+      "explanation": "Susceptibility: $\\chi = \\dfrac{M}{H}$<br>Here $M$ is the magnetisation of the material and $H$ is the applied magnetic intensity.<br>The sign of $\\chi$ tells us whether $M$ is along $H$ or opposite to it.<br>Paramagnetic: the atomic magnets turn along the field, so $M$ is along $H$ and $\\chi$ is positive (small). The material is weakly attracted.<br>Diamagnetic: the induced moment opposes the field, so $M$ is opposite to $H$ and $\\chi$ is negative (small). The material is weakly repelled.",
       "trick": "Sign rule: paramagnetic $\\chi>0$ (attracted), diamagnetic $\\chi<0$ (repelled)."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "At the magnetic equator, dip $\\delta=0^\\circ$, so the Earth's field is entirely horizontal and the needle aligns horizontally along the magnetic meridian.",
+      "explanation": "The angle of dip $\\delta$ is the angle that Earth's magnetic field makes with the horizontal.<br>At the magnetic equator, $\\delta = 0^\\circ$.<br>Vertical component: $B_V = B\\sin0^\\circ = 0$<br>Horizontal component: $B_H = B\\cos0^\\circ = B$<br>So the whole field is horizontal. It lies along the magnetic meridian, which is the magnetic north-south direction.<br>A magnetic needle lines up with the field, so it stays horizontal along the magnetic meridian.<br>It would point vertically only at the magnetic poles, where the dip is $90^\\circ$.",
       "trick": "At magnetic equator, dip $=0^\\circ$: field is purely horizontal, needle lies flat."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The equivalent solenoid model gives magnetic moment $m = NIA$, exactly like a current loop's dipole moment.",
+      "explanation": "Magnetic moment of one current loop = current $\\times$ area $= IA$.<br>A solenoid is made of $N$ such loops, all carrying the same current in the same direction.<br>Their moments all point the same way along the axis, so they add up.<br>Total moment: $m = N \\times IA = NIA$<br>Unit check: $N$ has no unit, so $NIA$ has the unit A m$^2$, which is the correct unit of magnetic moment. The other options do not give this unit.",
       "trick": "Equivalent solenoid model: $m=NIA$, same formula as a current loop's moment."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$m = NI\\pi r^2 = 100\\times0.5\\times\\pi\\times(0.1)^2 = 50\\times0.0314 = 1.57$ A m$^2$.",
+      "explanation": "Magnetic moment of a coil: $m = NIA$<br>Here $N$ is the number of turns, $I$ is the current and $A$ is the area of one turn.<br>Radius in metres: $r = 10$ cm $= 0.1$ m<br>Area of the circle: $A = \\pi r^2 = 3.14\\times(0.1)^2 = 0.0314$ m$^2$<br>Put in the values: $m = 100\\times0.5\\times0.0314$<br>$m = 50\\times0.0314 = 1.57$ A m$^2$",
       "trick": "$m=NI\\pi r^2$. Treat coil as current loop, use $\\pi r^2$ for area."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "With plane parallel to $B$, the normal is perpendicular to $B$ so $\\sin\\theta=1$: $\\tau = NIAB = 50\\times2\\times0.02\\times0.1 = 0.2$ N m.",
+      "explanation": "Torque on a coil in a magnetic field: $\\tau = NIAB\\sin\\theta$<br>Here $N$ is the number of turns, $I$ the current, $A$ the area and $B$ the field.<br>$\\theta$ is the angle between $B$ and the normal, which is the line perpendicular to the plane of the coil.<br>The plane is parallel to $B$, so the normal is perpendicular to $B$. This gives $\\theta = 90^\\circ$ and $\\sin\\theta = 1$.<br>$\\tau = 50\\times2\\times0.02\\times0.1\\times1$<br>$50\\times2 = 100$, then $100\\times0.02 = 2$, then $2\\times0.1 = 0.2$<br>$\\tau = 0.2$ N m<br>Be careful: do not take $\\theta = 0^\\circ$ because the plane is parallel. The angle is measured from the normal.",
       "trick": "Plane parallel to $B$ → $\\sin\\theta=1$: torque is simply $\\tau=NIAB$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$T=2\\pi\\sqrt{I/(mB)} \\Rightarrow B = \\dfrac{4\\pi^2I}{mT^2} = \\dfrac{4\\pi^2\\times3\\times10^{-6}}{0.3\\times4} \\approx 1\\times10^{-4}$ T.",
+      "explanation": "Time period of a magnet oscillating in a field: $T = 2\\pi\\sqrt{\\dfrac{I}{mB}}$<br>Here $I$ is the moment of inertia, $m$ is the magnetic moment and $B$ is the field.<br>Square both sides: $T^2 = \\dfrac{4\\pi^2I}{mB}$<br>Rearrange for $B$: $B = \\dfrac{4\\pi^2I}{mT^2}$<br>Put in the values: $B = \\dfrac{4\\pi^2\\times3\\times10^{-6}}{0.3\\times(2)^2}$<br>Top: $4\\pi^2 \\approx 39.5$, so $39.5\\times3\\times10^{-6} \\approx 1.18\\times10^{-4}$<br>Bottom: $0.3\\times4 = 1.2$<br>$B = \\dfrac{1.18\\times10^{-4}}{1.2} \\approx 1\\times10^{-4}$ T",
       "trick": "$T=2\\pi\\sqrt{I/mB}$. Rearrange for $B=4\\pi^2I/(mT^2)$, standard SHM analogy."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The orbital current is opposite to the electron's velocity (negative charge), so the associated magnetic moment vector points opposite to the orbital angular momentum vector.",
+      "explanation": "Angular momentum of the electron: $\\vec{L} = \\vec{r}\\times m_e\\vec{v}$. Its direction is given by the right-hand rule: curl the fingers along the electron's motion and the thumb shows $\\vec{L}$.<br>The magnetic moment also follows the right-hand rule, but with the fingers curled along the conventional current.<br>The electron has negative charge, so the conventional current flows opposite to its motion.<br>The fingers now curl the other way, so the thumb points the opposite way.<br>So the magnetic moment is opposite to the orbital angular momentum: $\\vec{\\mu} = -\\dfrac{e}{2m_e}\\vec{L}$, where $e$ is the size of the electron's charge and $m_e$ is its mass.<br>For a positive charge, the two would point the same way.",
       "trick": "Electron's orbital moment is ANTIPARALLEL to angular momentum (negative charge flips it)."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Diamagnetism arises from induced currents opposing the field and is a small, negative, essentially temperature-independent effect, unlike paramagnetism which follows Curie's law.",
+      "explanation": "Susceptibility $\\chi$ tells us how strongly, and in which direction, a material gets magnetised by a field.<br>In a diamagnetic material, the atoms have no magnetic moment of their own. The field induces a weak moment that opposes it.<br>Weak means $\\chi$ is small. Opposing the field means $\\chi$ is negative.<br>Heat can only disturb the lining up of moments that already exist. Here there are none, so temperature has almost no effect.<br>Curie's law, $\\chi\\propto1/T$, is for paramagnetic materials.<br>The Curie temperature belongs to ferromagnetic materials.",
       "trick": "Diamagnetic $\\chi$: small, negative, and temperature-independent, unlike Curie's law for paramagnets."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "A superconductor is a perfect diamagnet: $B=0$ inside means $\\mu_r=0$, so $\\chi=\\mu_r-1=-1$.",
+      "explanation": "Field inside a material: $B = \\mu_0\\mu_rH$<br>Here $\\mu_r$ is the relative permeability and $H$ is the applied magnetic intensity.<br>The superconductor expels the field completely, so $B = 0$ inside.<br>$H$ is not zero, so $\\mu_r$ must be 0.<br>Relation with susceptibility $\\chi$: $\\mu_r = 1 + \\chi$<br>$0 = 1 + \\chi$, so $\\chi = -1$<br>So $\\mu_r = 0$ and $\\chi = -1$. This is called a perfect diamagnet.",
       "trick": "Superconductor (Meissner effect): perfect diamagnet, $\\mu_r=0$, so $\\chi=-1$ exactly."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "With the N pole pointing north, the magnet's equatorial field (which points opposite to its own axis, i.e. southward) can cancel the northward $B_H$ of the Earth, giving neutral points on the equatorial line.",
+      "explanation": "A neutral point is a point where the magnet's field and Earth's horizontal field $B_H$ are equal and opposite, so the total is zero.<br>Earth's horizontal field $B_H$ points towards the north.<br>Outside a magnet, field lines go from the N pole to the S pole. Here the N pole faces north.<br>On the axial line, the magnet's field points north, the same way as $B_H$. The two add up, so there is no neutral point there.<br>On the equatorial line, the magnet's field points from the N side to the S side, which is south. This is opposite to $B_H$.<br>At the distance where the two are equal in size, they cancel. So the neutral points are on the equatorial line.",
       "trick": "Neutral points with N pole facing north always form on the EQUATORIAL line."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The needle settles along the resultant of the coil's field $B$ (perpendicular to $B_H$) and $B_H$ itself, so $\\tan\\theta = B/B_H$, giving $B=B_H\\tan\\theta$ (tangent law).",
+      "explanation": "In a tangent galvanometer, two fields act on the needle at right angles to each other:<br>1. Earth's horizontal field $B_H$, along the magnetic north-south direction.<br>2. The coil's field $B$, perpendicular to $B_H$.<br>The needle settles along the resultant of the two, turned by an angle $\\theta$ from $B_H$.<br>In the right-angled triangle, $B$ is the side opposite to $\\theta$ and $B_H$ is the side next to $\\theta$.<br>So $\\tan\\theta = \\dfrac{B}{B_H}$<br>This gives $B = B_H\\tan\\theta$, which is called the tangent law.",
       "trick": "Tangent law: $B=B_H\\tan\\theta$. Coil field is perpendicular to $B_H$ by design."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For perpendicular vectors, resultant $=\\sqrt{3^2+4^2}=\\sqrt{25}=5$ A m$^2$.",
+      "explanation": "Magnetic moment is a vector, so its direction matters when we add two moments.<br>For two vectors at right angles, the resultant is $m = \\sqrt{m_1^2 + m_2^2}$ (Pythagoras theorem).<br>Here $m_1 = 3$ A m$^2$ and $m_2 = 4$ A m$^2$.<br>$m = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25}$<br>$m = 5$ A m$^2$<br>The answer 7 would be right only if both pointed the same way, and 1 only if they pointed in opposite directions.",
       "trick": "Perpendicular moments combine via Pythagoras: $\\sqrt{3^2+4^2}=5$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\mu_0 = 4\\pi\\times10^{-7}$ T m/A (or H/m) by definition in SI units.",
+      "explanation": "The permeability of free space $\\mu_0$ is the constant used in magnetic field formulas, such as $B = \\dfrac{\\mu_0I}{2\\pi r}$ for a long straight wire.<br>Its value is $\\mu_0 = 4\\pi\\times10^{-7}$ T m/A. This has to be remembered.<br>The unit helps you check: from the formula, $\\mu_0 = \\dfrac{2\\pi rB}{I}$, so its unit is T m/A.<br>The other options are different constants:<br>$1.6\\times10^{-19}$ C is the charge of an electron (size only).<br>$8.85\\times10^{-12}$ C$^2$/N m$^2$ is $\\varepsilon_0$, the permittivity of free space.<br>$9\\times10^9$ N m$^2$/C$^2$ is $\\dfrac{1}{4\\pi\\varepsilon_0}$, the constant in Coulomb's law.",
       "trick": "$\\mu_0=4\\pi\\times10^{-7}$ T m/A. Pair with $k=9\\times10^9$ as the two constants to memorise."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Work is done against the internal friction of domain realignment during each magnetisation cycle; this lost energy per unit volume equals the loop's enclosed area.",
+      "explanation": "A hysteresis loop is the B-H graph we get when a material is magnetised, demagnetised and magnetised the other way, in one full cycle.<br>In each cycle, the domains (regions of aligned atomic magnets) are forced to turn back and forth. This takes energy.<br>Not all of this energy comes back when the field is reduced. The lost part turns into heat.<br>The area of the B-H loop equals this energy lost per unit volume in one cycle.<br>Unit check: $B\\times H$ has the unit T $\\times$ A/m $=$ J/m$^3$, which is energy per unit volume.<br>Retentivity and coercivity are not areas. They are the points where the loop cuts the $B$ axis and the $H$ axis.",
       "trick": "Hysteresis loop area = energy lost as heat per unit volume per cycle, always."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Steel has high retentivity and coercivity (good for permanent magnets) but this means a fatter loop and greater hysteresis loss compared to soft iron, which has a thin loop suited to electromagnets.",
+      "explanation": "Retentivity is the magnetism left when the field $H$ is made zero. It is where the loop cuts the $B$ axis.<br>Coercivity is the reverse field needed to remove this magnetism. It is where the loop cuts the $H$ axis.<br>Steel needs a much larger reverse field than soft iron, so its loop is wider along the $H$ axis. This makes the loop fatter.<br>The area of the loop is the energy lost as heat per unit volume in each cycle (hysteresis loss).<br>A fatter loop has a larger area, so steel has a larger loss.<br>This is why steel is used for permanent magnets, and soft iron, with its thin loop, for electromagnets.",
       "trick": "Fatter hysteresis loop = more retentivity/coercivity = more loss. That's steel vs soft iron."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Equivalent current $I=\\dfrac{ev}{2\\pi r}$, so $m=I\\pi r^2=\\dfrac{evr}{2}=\\dfrac{1.6\\times10^{-19}\\times2\\times10^6\\times5\\times10^{-11}}{2}=8\\times10^{-24}$ A m$^2$.",
+      "explanation": "An electron going round a circle acts like a current loop, with magnetic moment $m = IA$ (current $\\times$ area).<br>Time for one round: $T = \\dfrac{2\\pi r}{v}$, where $r$ is the radius and $v$ is the speed.<br>Current: $I = \\dfrac{e}{T} = \\dfrac{ev}{2\\pi r}$, where $e = 1.6\\times10^{-19}$ C is the size of the electron's charge.<br>Area: $A = \\pi r^2$<br>So $m = \\dfrac{ev}{2\\pi r}\\times\\pi r^2 = \\dfrac{evr}{2}$<br>$m = \\dfrac{1.6\\times10^{-19}\\times2\\times10^{6}\\times5\\times10^{-11}}{2}$<br>Top: $1.6\\times2\\times5 = 16$ and the powers give $10^{-19+6-11} = 10^{-24}$<br>$m = \\dfrac{16\\times10^{-24}}{2} = 8\\times10^{-24}$ A m$^2$",
       "trick": "Orbiting charge as current loop: $m=evr/2$. Derive from $I=ev/2\\pi r$ and $A=\\pi r^2$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Ferromagnetic materials have large, field-dependent (non-linear) positive susceptibility due to domain alignment, and show hysteresis, unlike the small, nearly constant susceptibility of paramagnets.",
+      "explanation": "Susceptibility: $\\chi = \\dfrac{M}{H}$, where $M$ is the magnetisation and $H$ is the applied magnetic intensity.<br>Ferromagnetic: whole domains (regions of aligned atomic magnets) line up with the field, so $M$ is very large and $\\chi$ is large and positive.<br>Once most domains are lined up, $M$ stops growing even if $H$ increases. So $\\chi$ is not constant, and the graph of $M$ against $H$ is not a straight line.<br>Paramagnetic: there are no domains and only a few atomic magnets line up. So $\\chi$ is small, positive and nearly constant at a fixed temperature.<br>Why the others are wrong: negative susceptibility belongs to diamagnetic materials, and hysteresis is shown by ferromagnetic materials, not paramagnetic ones.",
       "trick": "Ferromagnetic $\\chi$ is large, non-linear with $H$, and shows hysteresis. Paramagnetic doesn't."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Each piece has the same pole strength $q_m$ but half the length ($l$ instead of $2l$), so its moment is $q_m l = m/2$.",
+      "explanation": "Magnetic moment of a bar magnet: $m = q_m\\times2l$<br>Here $q_m$ is the pole strength and $2l$ is the length.<br>Pole strength depends on the area of the end face. A cut perpendicular to the length does not change this area, so $q_m$ stays the same.<br>The length of each piece becomes half: $\\dfrac{2l}{2} = l$<br>Moment of each piece: $m' = q_m\\times l$<br>Compare with the original: $m' = \\dfrac{q_m\\times2l}{2} = \\dfrac{m}{2}$<br>So each piece has magnetic moment $m/2$.",
       "trick": "Cut perpendicular to length: pole strength unchanged, length halves, so $m\\to m/2$."
     },
     {

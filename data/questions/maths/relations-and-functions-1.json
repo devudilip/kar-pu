@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$n(A\\times B) = n(A)\\cdot n(B) = 3\\times4 = 12$.",
+      "explanation": "$A\\times B$ (the Cartesian product) is the set of all ordered pairs $(a,b)$ with $a$ from $A$ and $b$ from $B$.<br>Formula: $n(A\\times B) = n(A)\\times n(B)$, where $n(A)$ means the number of elements in $A$.<br>This works because each of the 3 elements of $A$ can be paired with each of the 4 elements of $B$.<br>$n(A\\times B) = 3\\times 4 = 12$.",
       "trick": "$n(A\\times B) = n(A)\\cdot n(B)$ directly."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Equate components: $x+1=3 \\Rightarrow x=2$; $y-2=1 \\Rightarrow y=3$.",
+      "explanation": "Rule: two ordered pairs are equal only when their first parts are equal and their second parts are equal.<br>First parts: $x+1 = 3$, so $x = 3-1 = 2$.<br>Second parts: $y-2 = 1$, so $y = 1+2 = 3$.<br>So $(x,y) = (2,3)$.",
       "trick": "Ordered pairs equal $\\Rightarrow$ match components separately."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Number of relations $= 2^{n(A)n(B)} = 2^{2\\times3} = 2^6 = 64$.",
+      "explanation": "A relation from $A$ to $B$ is any subset of $A\\times B$ (the set of all pairs $(a,b)$).<br>Number of pairs: $n(A\\times B) = n(A)\\times n(B) = 2\\times 3 = 6$.<br>A set with $m$ elements has $2^m$ subsets, because each element is either taken or left out.<br>So the number of relations $= 2^{n(A)\\,n(B)} = 2^6 = 64$.",
       "trick": "Relations from $A$ to $B$ $= 2^{n(A)n(B)}$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$A\\times B$ pairs every element of $A$ (first) with every element of $B$ (second).",
+      "explanation": "$A\\times B$ is the set of all ordered pairs $(a,b)$ where $a$ is from $A$ and $b$ is from $B$.<br>Take $1$ from $A$: the pairs are $(1,3)$ and $(1,4)$.<br>Take $2$ from $A$: the pairs are $(2,3)$ and $(2,4)$.<br>So $A\\times B = \\{(1,3),(1,4),(2,3),(2,4)\\}$.<br>The option with $(3,1),(4,1),(3,2),(4,2)$ is wrong because there the element of $B$ comes first. That set is $B\\times A$.",
       "trick": "$A\\times B$: pair every element of $A$ (first) with every $B$ (second)."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Need $x - 5 > 0$ (strictly, since it is in the denominator under a root, it cannot be zero), so $x > 5$.",
+      "explanation": "The domain is the set of all $x$ for which $f(x)$ is a real number.<br>Rule 1: the number inside a square root cannot be negative, so $x-5 \\ge 0$.<br>Rule 2: a denominator cannot be zero, so $\\sqrt{x-5} \\ne 0$, which means $x-5 \\ne 0$.<br>Both rules together give $x-5 > 0$, so $x > 5$.<br>Domain $= (5,\\infty)$. The round bracket shows that 5 is not included.",
       "trick": "Root's inside $>0$ when it's also in a denominator: strict, not $\\ge$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Need $9 - x^2 \\ge 0 \\Rightarrow x^2 \\le 9 \\Rightarrow -3 \\le x \\le 3$.",
+      "explanation": "The domain is the set of all $x$ for which $f(x)$ is a real number.<br>Rule: the number inside a square root must be zero or positive.<br>So $9-x^2 \\ge 0$, which gives $x^2 \\le 9$.<br>If $x^2 \\le a^2$ (with $a$ positive), then $x$ lies from $-a$ to $a$. Here $a = 3$.<br>So $-3 \\le x \\le 3$.<br>At $x = \\pm 3$ the root is $\\sqrt{0} = 0$, which is allowed, so both ends are included.<br>Domain $= [-3,3]$.",
       "trick": "Even root needs the inside $\\ge 0$; solve the resulting inequality."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Let $y = x^2/(1+x^2) \\Rightarrow x^2 = y/(1-y) \\ge 0$, which holds for $0 \\le y < 1$ (since $x^2 \\ge 0$ and $y=1$ needs $x^2 \\to \\infty$, never attained).",
+      "explanation": "The range is the set of all values that $f(x)$ can take.<br>Rewrite the function: $\\dfrac{x^2}{1+x^2} = \\dfrac{(1+x^2)-1}{1+x^2} = 1-\\dfrac{1}{1+x^2}$.<br>Smallest value: at $x=0$, $f(0) = \\dfrac{0}{1} = 0$. It cannot be negative because $x^2 \\ge 0$.<br>Upper end: $\\dfrac{1}{1+x^2}$ is always positive, so $f(x)$ is always less than 1.<br>As $x$ becomes very large, $\\dfrac{1}{1+x^2}$ gets close to 0, so $f(x)$ gets as close to 1 as we like but never equals 1.<br>So 0 is included and 1 is not: range $= [0,1)$.",
       "trick": "Let $y=$ the expression, solve for $x^2\\ge0$ to bound $y$'s range."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "In option C, $\\{(1,4),(1,5),(2,4),(3,5)\\}$, the element $1 \\in A$ has two images ($4$ and $5$), violating the function definition (unique image for each input).",
+      "explanation": "A relation from $A$ to $B$ is a function when every element of $A$ has exactly one image in $B$. In a pair $(a,b)$, $b$ is the image of $a$.<br>In $\\{(1,4),(1,5),(2,4),(3,5)\\}$, the element $1$ has two images, $4$ and $5$. So it is not a function.<br>In each of the other options, $1$, $2$ and $3$ appear exactly once as the first entry, so they are functions.<br>Two different elements may share the same image. For example, $(1,4)$ and $(3,4)$ together are allowed.",
       "trick": "Function fails if one input maps to two outputs. Scan for a repeated first entry."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Signum function takes value $1$ for $x>0$, $-1$ for $x<0$, and $0$ at $x=0$.",
+      "explanation": "$|x|$ is the size of $x$ without its sign: $|x| = x$ when $x > 0$, and $|x| = -x$ when $x$ is negative.<br>For $x > 0$: $f(x) = \\dfrac{x}{x} = 1$.<br>For negative $x$: $f(x) = \\dfrac{-x}{x} = -1$.<br>For $x = 0$: $f(0) = 0$ (given).<br>The range is the set of all output values, so range $= \\{-1,0,1\\}$.<br>$[-1,1]$ is wrong because it also contains values like $0.5$, which the function never gives.",
       "trick": "Signum only ever outputs $-1$, $0$, or $1$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Each of the 3 elements of $A$ independently maps to one of 2 elements of $B$: total functions $= 2^3 = 8$.",
+      "explanation": "In a function from $A$ to $B$, every element of $A$ gets exactly one image in $B$.<br>Each element of $A$ has 2 choices of image, because $n(B) = 2$.<br>There are 3 elements in $A$, so multiply the choices: $2\\times 2\\times 2$.<br>Formula: number of functions from $A$ to $B$ $= n(B)^{n(A)}$, where $n$ means the number of elements.<br>$n(B)^{n(A)} = 2^3 = 8$.<br>64 is wrong here: it is the number of all relations, $2^{3\\times 2} = 2^6$.",
       "trick": "Functions $A\\to B$ (no restriction) $= n(B)^{n(A)}$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Argument of log must be strictly positive: $x - 3 > 0 \\Rightarrow x > 3$.",
+      "explanation": "The domain is the set of all $x$ for which $f(x)$ is defined.<br>Rule: $\\log_{10} N$ is defined only when $N > 0$. This is because $\\log_{10}N = y$ means $10^y = N$, and a power of 10 is always positive.<br>Here $N = x-3$, so $x-3 > 0$.<br>This gives $x > 3$.<br>Domain $= (3,\\infty)$. The value 3 is not included, because $\\log_{10} 0$ is not defined.",
       "trick": "Log domain: argument strictly $>0$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$(f/g)(x)$ is undefined where $g(x)=0$, i.e. $x+1=0 \\Rightarrow x=-1$.",
+      "explanation": "The quotient function is $\\left(\\dfrac{f}{g}\\right)(x) = \\dfrac{f(x)}{g(x)} = \\dfrac{2x-3}{x+1}$.<br>Division by zero is not defined, so we leave out every $x$ that makes $g(x) = 0$.<br>$x+1 = 0$ gives $x = -1$.<br>So the domain excludes $x = -1$.<br>$x = 3/2$ makes the top zero, not the bottom. The value there is 0, which is allowed.",
       "trick": "$(f/g)(x)$ excludes wherever $g(x)=0$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The vertical line $x=1$ meets the graph at two points ($y=2$ and $y=3$), so $x=1$ has two images, violating the function property.",
+      "explanation": "A relation is a function only when every element of the domain has exactly one image. In a point $(x,y)$, $y$ is the image of $x$.<br>The points $(1,2)$ and $(1,3)$ have the same first entry, $1$.<br>So $x=1$ has two images, $2$ and $3$, and the relation is not a function.<br>On the graph, the vertical line $x=1$ passes through two points. This is called the vertical line test.<br>The horizontal line test is a different test. It checks whether a function is one-one.",
       "trick": "Vertical line test: two points on one vertical line $\\Rightarrow$ not a function."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Integer solutions of $x^2+y^2=25$: $(\\pm5,0), (0,\\pm5), (\\pm3,\\pm4), (\\pm4,\\pm3)$. So $x$ takes values $\\{-5,-4,-3,0,3,4,5\\}$.",
+      "explanation": "The domain of $R$ is the set of all first entries $x$ in the pairs $(x,y)$ of $R$.<br>$x$ and $y$ must be integers, and $y^2 = 25-x^2$. So $25-x^2$ must be a perfect square.<br>$x=0$: $y^2 = 25$, $y = \\pm5$ (works).<br>$x=\\pm1$: $y^2 = 24$, and $x=\\pm2$: $y^2 = 21$ (not perfect squares, so no).<br>$x=\\pm3$: $y^2 = 16$, $y = \\pm4$ (works).<br>$x=\\pm4$: $y^2 = 9$, $y = \\pm3$ (works).<br>$x=\\pm5$: $y^2 = 0$, $y = 0$ (works).<br>Domain $= \\{-5,-4,-3,0,3,4,5\\}$.",
       "trick": "List integer $(x,y)$ pairs on the circle, then collect the $x$-values."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$f(x+1) = (x+1)^2-1 = x^2+2x$; $f(x) = x^2-1$; difference $= 2x+1$.",
+      "explanation": "To find $f(x+1)$, put $(x+1)$ in place of $x$ in $f(x) = x^2-1$.<br>$f(x+1) = (x+1)^2-1$.<br>Use $(a+b)^2 = a^2+2ab+b^2$: $(x+1)^2 = x^2+2x+1$.<br>So $f(x+1) = x^2+2x+1-1 = x^2+2x$.<br>Now subtract: $f(x+1)-f(x) = (x^2+2x)-(x^2-1)$.<br>$= x^2+2x-x^2+1 = 2x+1$.",
       "trick": "Expand $f(x+1)$ and subtract $f(x)$ term by term."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$n(A\\times A) = n(A)^2 = 3^2 = 9$.",
+      "explanation": "$A\\times A$ is the set of all ordered pairs with both entries taken from $A$.<br>Formula: $n(A\\times B) = n(A)\\times n(B)$, where $n$ means the number of elements.<br>Here both sets are $A$, so $n(A\\times A) = n(A)\\times n(A)$.<br>$= 3\\times 3 = 9$.",
       "trick": "$n(A\\times A) = n(A)^2$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Check with $x=2$: $f(2) = \\dfrac{1}{1-2} = -1$; $f(-1) = \\dfrac{1}{1-(-1)} = \\dfrac{1}{2}$; $f(1/2) = \\dfrac{1}{1-1/2} = 2 = x$. So $f$ has order 3, and $f(f(f(x))) = x$ for all valid $x$.",
+      "explanation": "$f(f(f(x)))$ means apply $f$ three times. Each time, put the last result in place of $x$ in $\\dfrac{1}{1-x}$.<br>First time: $f(x) = \\dfrac{1}{1-x}$.<br>Second time: $f(f(x)) = \\dfrac{1}{1-\\frac{1}{1-x}}$.<br>The denominator is $\\dfrac{(1-x)-1}{1-x} = \\dfrac{-x}{1-x}$, so $f(f(x)) = \\dfrac{1-x}{-x} = \\dfrac{x-1}{x}$.<br>Third time: $f(f(f(x))) = \\dfrac{1}{1-\\frac{x-1}{x}}$.<br>The denominator is $\\dfrac{x-(x-1)}{x} = \\dfrac{1}{x}$, so the result is $x$.<br>Quick check with $x=2$: $f(2) = -1$, $f(-1) = \\dfrac{1}{2}$, $f\\left(\\dfrac{1}{2}\\right) = 2$, which is $x$ again.",
       "trick": "Try one numeric value through $f$ thrice to spot the cycle back to $x$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For $x \\in [0,1)$, $[x]=0$; $[1,2)$, $[x]=1$; $[2,3)$, $[x]=2$. So range $= \\{0,1,2\\}$.",
+      "explanation": "$[x]$ means the greatest integer that is less than or equal to $x$. For example, $[1.8] = 1$.<br>The domain $[0,3)$ includes 0 but does not include 3.<br>From 0 up to (not including) 1: $[x] = 0$.<br>From 1 up to (not including) 2: $[x] = 1$.<br>From 2 up to (not including) 3: $[x] = 2$.<br>The value 3 would need $x = 3$, which is not in the domain.<br>So the range (set of outputs) is $\\{0,1,2\\}$.",
       "trick": "$[x]$ is constant on each unit interval $[k,k+1)$. List those constants."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The set of first components gives $A=\\{1,2\\}$ and the set of second components gives $B=\\{3,4\\}$.",
+      "explanation": "In $A\\times B$, every pair is $(a,b)$: the first entry is from $A$ and the second entry is from $B$.<br>First entries of the pairs: $1,1,2,2$. So $A = \\{1,2\\}$ (write each element once).<br>Second entries of the pairs: $3,4,3,4$. So $B = \\{3,4\\}$.<br>$A=\\{3,4\\}, B=\\{1,2\\}$ is wrong because it reverses the order. It would give $(3,1)$, not $(1,3)$.",
       "trick": "$A =$ set of first coordinates, $B =$ set of second coordinates."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$f$ is undefined when $x^2 = 9$, i.e. $x = \\pm3$, so the domain excludes both values.",
+      "explanation": "The domain is the set of all $x$ for which $f(x)$ is defined. A fraction is not defined when its denominator is zero.<br>Put the denominator equal to zero: $x^2-9 = 0$.<br>Use $a^2-b^2 = (a-b)(a+b)$: $(x-3)(x+3) = 0$.<br>So $x = 3$ or $x = -3$.<br>Remove both values from the real numbers: domain $= \\mathbb R - \\{-3,3\\}$.<br>$\\mathbb R - \\{3\\}$ is wrong because it forgets $x=-3$, where $(-3)^2-9 = 0$ too.",
       "trick": "Domain excludes zeros of the denominator. Factor and solve."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "We need $x^2 \\ge 4$, which holds for $x \\le -2$ or $x \\ge 2$.",
+      "explanation": "Rule: the number inside a square root must be zero or positive.<br>So $x^2-4 \\ge 0$, which gives $x^2 \\ge 4$.<br>If $x^2 \\ge a^2$ (with $a$ positive), then $x \\ge a$ or $x \\le -a$. Here $a = 2$.<br>So $x \\le -2$ or $x \\ge 2$.<br>Check: $x = 3$ gives $9-4 = 5$ (allowed), and $x = 0$ gives $0-4 = -4$ (not allowed).<br>Domain $= (-\\infty,-2]\\cup[2,\\infty)$. The square brackets show that $-2$ and $2$ are included.",
       "trick": "Even root: need inside $\\ge 0$, giving $|x|\\ge$ something."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$f(x)=x$ gives points like $(1,1),(2,2),\\ldots$, which lie on the line $y=x$, at $45^\\circ$ to the axes.",
+      "explanation": "The identity function gives back the same number: $f(x) = x$, so its graph is the line $y = x$.<br>Some points on it are $(0,0)$, $(1,1)$ and $(2,2)$. So it is a straight line through the origin.<br>Compare $y = x$ with $y = mx$, where $m$ is the slope. Here $m = 1$.<br>Slope $m = \\tan\\theta$, where $\\theta$ is the angle with the $x$-axis.<br>$\\tan\\theta = 1$ gives $\\theta = 45^\\circ$.<br>A horizontal line through the origin is $y = 0$, which is a different function.",
       "trick": "$f(x)=x$ plots as the $45^\\circ$ line $y=x$ through the origin."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$f(-5) = 5$ and $f(3) = 3$, so $f(-5)+f(3) = 8$.",
+      "explanation": "The modulus $|x|$ is the size of a number without its sign.<br>$|x| = x$ when $x \\ge 0$, and $|x| = -x$ when $x$ is negative.<br>$f(-5) = |-5| = -(-5) = 5$.<br>$f(3) = |3| = 3$.<br>$f(-5)+f(3) = 5+3 = 8$.<br>The option $-2$ comes from adding $-5+3$ without taking the modulus.",
       "trick": "$|x|$ always strips the sign; add the resulting positives."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$[x]$ gives the greatest integer less than or equal to $x$; the greatest integer $\\le -2.7$ is $-3$.",
+      "explanation": "$[x]$ means the greatest integer that is less than or equal to $x$. On the number line, it is $x$ itself if $x$ is an integer, or else the first integer to the left of $x$.<br>$-2.7$ lies between $-3$ and $-2$.<br>$-2$ is greater than $-2.7$, so it is not allowed.<br>$-3$ is less than $-2.7$, and it is the greatest such integer.<br>So $[-2.7] = -3$.",
       "trick": "$[x]$ = greatest integer $\\le x$, so round down even for negatives."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$[3.6] = 3$, so $f(3.6) = 3.6 - 3 = 0.6$.",
+      "explanation": "$[x]$ means the greatest integer that is less than or equal to $x$.<br>$x-[x]$ is what is left after removing that integer. It is called the fractional part.<br>For $x = 3.6$, the greatest integer not more than $3.6$ is $3$, so $[3.6] = 3$.<br>$f(3.6) = 3.6-3 = 0.6$.",
       "trick": "Fractional part $= x - [x]$; subtract the floor value."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$f(x)=x^2$ satisfies $f(-x)=f(x)$, so it is even; the others are odd or neither.",
+      "explanation": "A function is even if $f(-x) = f(x)$ for every $x$. It is odd if $f(-x) = -f(x)$ for every $x$.<br>Put $-x$ in place of $x$ in each option.<br>$x^2$: $(-x)^2 = x^2$, the same as $f(x)$, so it is even.<br>$x$: gives $-x$, so it is odd.<br>$x^3$: $(-x)^3 = -x^3$, so it is odd.<br>$x+1$: gives $-x+1$, which is neither $x+1$ nor $-(x+1)$, so it is neither even nor odd.<br>So the even function is $x^2$.",
       "trick": "Even function: $f(-x)=f(x)$. A polynomial is even when it has only even powers of $x$ (a constant term is allowed)."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$f(x)=x^3$ satisfies $f(-x) = -f(x)$, so it is odd.",
+      "explanation": "A function is odd if $f(-x) = -f(x)$ for every $x$. It is even if $f(-x) = f(x)$ for every $x$.<br>Put $-x$ in place of $x$ in each option.<br>$x^3$: $(-x)^3 = -x^3 = -f(x)$, so it is odd.<br>$x^2$: $(-x)^2 = x^2$, so it is even.<br>$|x|$: $|-x| = |x|$, so it is even.<br>$x+1$: gives $-x+1$, which is neither $x+1$ nor $-(x+1)$, so it is neither.<br>So the odd function is $x^3$.",
       "trick": "Odd function: $f(-x)=-f(x)$. Pure odd powers of $x$ qualify."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Although the expression simplifies to 1, it is undefined at $x=2$ (form $0/0$), so $x=2$ must be excluded from the domain.",
+      "explanation": "The domain is the set of all $x$ for which the given expression is defined. A fraction is not defined when its denominator is zero.<br>Put the denominator equal to zero: $x-2 = 0$, so $x = 2$.<br>At $x=2$ the expression is $\\dfrac{0}{0}$, which has no meaning. So 2 must be removed.<br>For every other $x$, the value is 1.<br>Domain $= \\mathbb R - \\{2\\}$.<br>$\\mathbb R$ is tempting because the fraction cancels to 1, but we can cancel only when $x-2 \\ne 0$. $\\{1\\}$ is the range, not the domain.",
       "trick": "Simplifying cancels the factor, but the original zero-denominator point stays excluded."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By definition, a function assigns to every element of the domain $A$ a unique (exactly one) element of $B$.",
+      "explanation": "Definition: a function $f : A \\to B$ gives every element of $A$ exactly one image in $B$.<br>So two things must hold: no element of $A$ is left out, and no element of $A$ has two images.<br>\"At least one\" is wrong because it would allow two or more images.<br>\"Some elements of $A$\" is wrong because every element of $A$ must be used.<br>\"Each element of $B$ with exactly one element of $A$\" is wrong because an element of $B$ may be the image of many elements of $A$, or of none.",
       "trick": "Function = exactly one image per domain element, no more, no less."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Each of the 3 elements can map to either of 2 elements, giving $2^3 = 8$ functions.",
+      "explanation": "Call the 3-element set $A$ and the 2-element set $B$. In a function, every element of $A$ gets exactly one image in $B$.<br>Formula: number of functions $= n(B)^{n(A)}$, where $n$ means the number of elements.<br>Reason: each of the 3 elements of $A$ has 2 choices, so the total is $2\\times 2\\times 2$.<br>$n(B)^{n(A)} = 2^3 = 8$.<br>The option 9 comes from $3^2$, which has the base and the power the wrong way round.",
       "trick": "Total functions $A\\to B$ (no restriction) $= n(B)^{n(A)}$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "A one-one function from a 3-element set to itself is a permutation of the 3 elements: $3! = 6$.",
+      "explanation": "A one-one (injective) function gives different elements different images. No image is used twice.<br>The first element can go to any of the 3 elements: 3 choices.<br>The second element cannot use that image again: 2 choices.<br>The third element gets the one that is left: 1 choice.<br>Total $= 3\\times 2\\times 1 = 6$.<br>In general, the number of one-one functions from a set with $n$ elements to itself is $n! = n(n-1)\\cdots 1$. Here $3! = 6$.",
       "trick": "One-one function from a set to itself = a permutation: $n!$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A relation from $A$ to $B$ is a subset of $A\\times B$, which has $2\\times3=6$ elements, giving $2^6 = 64$ relations.",
+      "explanation": "A relation from $A$ to $B$ is any subset of $A\\times B$ (the set of all pairs $(a,b)$).<br>Number of pairs: $n(A\\times B) = n(A)\\times n(B) = 2\\times 3 = 6$.<br>A set with $m$ elements has $2^m$ subsets, because each element is either taken or left out.<br>Here $m = 6$, so the number of relations $= 2^6 = 64$.<br>The option 6 is only the number of pairs in $A\\times B$, not the number of relations.",
       "trick": "Relations from $A$ to $B$ $= 2^{n(A)n(B)}$."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$f(2) = 5$, $g(2) = 3$, so $(fg)(2) = f(2)\\cdot g(2) = 15$.",
+      "explanation": "The product of two functions is $(fg)(x) = f(x)\\times g(x)$. So find each value at $x=2$ and multiply.<br>$f(2) = 2^2+1 = 4+1 = 5$.<br>$g(2) = 2(2)-1 = 4-1 = 3$.<br>$(fg)(2) = f(2)\\times g(2) = 5\\times 3 = 15$.<br>Note: $fg$ means multiply. It is not $f(g(2))$.",
       "trick": "$(fg)(a) = f(a)\\cdot g(a)$; multiply the two evaluated values."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$(f\\circ g)(x) = f(g(x)) = (\\sqrt{x})^2 = x$ for $x \\ge 0$.",
+      "explanation": "$(f\\circ g)(x)$ is the composite function. It means $f(g(x))$: apply $g$ first, then put the result into $f$.<br>Step 1: $g(x) = \\sqrt{x}$.<br>Step 2: $f$ squares whatever is put in it, so $f(\\sqrt{x}) = (\\sqrt{x})^2$.<br>Squaring undoes the square root, so $(\\sqrt{x})^2 = x$ for $x \\ge 0$.<br>So $(f\\circ g)(x) = x$.",
       "trick": "$(f\\circ g)(x) = f(g(x))$. Substitute inner into outer."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "As $x$ ranges over all nonzero reals, $1/x$ takes every nonzero real value, so the range is $\\mathbb R - \\{0\\}$.",
+      "explanation": "The range is the set of all values that $f(x)$ can take.<br>Let $y = \\dfrac{1}{x}$. Then $x = \\dfrac{1}{y}$.<br>This $x$ exists for every real $y$ except $y = 0$. So every nonzero $y$ is a value of $f$.<br>$y = 0$ is not possible, because $\\dfrac{1}{x} = 0$ would mean $1 = 0$.<br>So the range is $\\mathbb R - \\{0\\}$.<br>$(0,\\infty)$ is wrong because negative values also occur. For example, $f(-2) = -\\dfrac{1}{2}$.",
       "trick": "$1/x$ hits every nonzero real as $x$ ranges over nonzero reals."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "In $\\{(1,4),(2,5),(3,4)\\}$ every element of the domain $\\{1,2,3\\}$ appears exactly once; the others either repeat an input with different outputs or miss an input.",
+      "explanation": "A relation is a function when every element of the first set $\\{1,2,3\\}$ has exactly one image. So $1$, $2$ and $3$ must each appear exactly once as a first entry.<br>$\\{(1,4),(2,5),(3,4)\\}$: $1$, $2$ and $3$ each appear once, so it is a function. It is fine that $1$ and $3$ share the image $4$.<br>$\\{(1,4),(2,5)\\}$: $3$ has no image, so it is not a function.<br>$\\{(1,4),(1,5),(2,6),(3,7)\\}$: $1$ has two images, so it is not a function.<br>$\\{(1,4),(2,4),(2,5),(3,6)\\}$: $2$ has two images, so it is not a function.",
       "trick": "Every domain element used exactly once, with no repeats, confirms a function."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "This is the vertical line test: meeting each vertical line exactly once means each $x$ gives a unique $y$, so the curve is the graph of a function.",
+      "explanation": "A function gives exactly one value of $y$ for each $x$.<br>All points on a vertical line have the same $x$. So the points where the line meets the curve show the $y$ values for that $x$.<br>If every vertical line meets the curve at exactly one point, each $x$ has exactly one $y$. So the curve represents a function.<br>This check is called the vertical line test.<br>\"An even function only\" is wrong because an even function also needs a graph that is symmetric about the $y$-axis, and nothing here says that.",
       "trick": "Vertical line test passing everywhere = definition of a function."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$n(A\\times B\\times C) = n(A)\\cdot n(B)\\cdot n(C) = 2\\times3\\times4 = 24$.",
+      "explanation": "$A\\times B\\times C$ is the set of all ordered triplets $(a,b,c)$ with $a$ from $A$, $b$ from $B$ and $c$ from $C$.<br>There are 2 choices for $a$, 3 choices for $b$ and 4 choices for $c$, so we multiply.<br>Formula: $n(A\\times B\\times C) = n(A)\\times n(B)\\times n(C)$, where $n$ means the number of elements.<br>$= 2\\times 3\\times 4 = 24$.<br>The option 9 comes from adding $2+3+4$, which is wrong here.",
       "trick": "$n(A\\times B\\times C) = n(A)\\,n(B)\\,n(C)$."
     }
   ]

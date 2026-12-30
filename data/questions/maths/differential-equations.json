@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The highest order derivative present is $d^3y/dx^3$, so order $=3$; it occurs with power 2, so degree $=2$.",
+      "explanation": "Order = the order of the highest derivative in the equation.<br>Degree = the power of that highest derivative, when the equation is a polynomial in its derivatives.<br>The derivatives here are $\\dfrac{d^3y}{dx^3}$ (third) and $\\dfrac{d^2y}{dx^2}$ (second). The highest is the third, so order $=3$.<br>$\\dfrac{d^3y}{dx^3}$ is raised to the power 2, so degree $=2$.<br>The power 3 is on the second derivative, which is not the highest, so it does not decide the degree.<br>Answer: order 3, degree 2.",
       "trick": "Order = highest derivative's order; degree = its power (must be polynomial)."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Since $\\sin(dy/dx)$ is not a polynomial expression in the derivative, the degree of this (order 1) equation is not defined.",
+      "explanation": "Degree = the power of the highest order derivative. It is defined only when the equation is a polynomial in its derivatives, that is, when the derivatives appear only in whole number powers such as $\\dfrac{dy}{dx}$ or $\\left(\\dfrac{dy}{dx}\\right)^2$.<br>Here $\\dfrac{dy}{dx}$ is inside a sine: $\\sin\\left(\\dfrac{dy}{dx}\\right)$.<br>A sine cannot be written as a polynomial, so the degree is not defined.<br>The option 1 is tempting because the first term has power 1, but the sine term breaks the condition. (The order is 1.)",
       "trick": "Trig or exp of a derivative $\\Rightarrow$ degree not defined. Spot it instantly."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A general solution of an $n$th order differential equation contains exactly $n$ independent arbitrary constants.",
+      "explanation": "Order = the order of the highest derivative in the equation.<br>To solve an equation of order $n$, we integrate $n$ times in effect, and each integration adds one arbitrary constant.<br>So the general solution of an equation of order $n$ has exactly $n$ arbitrary constants.<br>Here $n=4$, so there are 4 arbitrary constants.",
       "trick": "General solution's constant count always equals the order of the DE."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Differentiating twice: $y'' = -4A\\cos2x - 4B\\sin2x = -4y$, so $y'' + 4y = 0$.",
+      "explanation": "There are two arbitrary constants, $A$ and $B$, so differentiate twice to remove them.<br>Rules used: $\\dfrac{d}{dx}(\\cos 2x)=-2\\sin 2x$ and $\\dfrac{d}{dx}(\\sin 2x)=2\\cos 2x$.<br>First derivative: $\\dfrac{dy}{dx}=-2A\\sin 2x+2B\\cos 2x$<br>Second derivative: $\\dfrac{d^2y}{dx^2}=-4A\\cos 2x-4B\\sin 2x$<br>Take out $-4$: $\\dfrac{d^2y}{dx^2}=-4(A\\cos 2x+B\\sin 2x)=-4y$<br>So $\\dfrac{d^2y}{dx^2}+4y=0$.",
       "trick": "Differentiate twice: the squared coefficient inside $\\cos/\\sin$ becomes the DE's constant."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Differentiating $x^2+y^2=r^2$ w.r.t. $x$: $2x + 2y\\dfrac{dy}{dx} = 0 \\Rightarrow x + y\\dfrac{dy}{dx} = 0$.",
+      "explanation": "There is one arbitrary constant, $r$, so differentiate once to remove it.<br>The derivative of $x^2$ is $2x$. By the chain rule, the derivative of $y^2$ is $2y\\dfrac{dy}{dx}$, because $y$ depends on $x$.<br>$r^2$ is a constant, so its derivative is 0.<br>So $2x+2y\\dfrac{dy}{dx}=0$.<br>Divide by 2: $x+y\\dfrac{dy}{dx}=0$.",
       "trick": "One constant to eliminate $\\Rightarrow$ differentiate implicitly just once."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Separating variables, $\\dfrac{dy}{y} = \\dfrac{dx}{x} \\Rightarrow \\ln|y| = \\ln|x| + \\ln C \\Rightarrow y = Cx$.",
+      "explanation": "Use variable separation: take all $y$ terms to one side and all $x$ terms to the other, then integrate.<br>$\\dfrac{dy}{y}=\\dfrac{dx}{x}$<br>Since $\\int\\dfrac{dx}{x}=\\ln|x|$, we get $\\ln|y|=\\ln|x|+\\ln C$. (The constant is written as $\\ln C$ to make the next step easy.)<br>Log rule $\\ln a+\\ln b=\\ln(ab)$ gives $\\ln|y|=\\ln(C|x|)$.<br>Remove the logs: $y=Cx$, where $C$ is any constant.",
       "trick": "$dy/y=dx/x$ separates instantly; the solution is always $y=Cx$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The family is $y=Cx$; at $(1,2)$, $C=2$, so $y=2x$. At $x=5$, $y=10$.",
+      "explanation": "First find the general solution, then use the given point to find the constant.<br>Separate the variables: $\\dfrac{dy}{y}=\\dfrac{dx}{x}$<br>Integrate: $\\ln|y|=\\ln|x|+\\ln C$, so $y=Cx$.<br>The curve passes through $(1,2)$, so put $x=1$, $y=2$: $2=C\\times 1$, so $C=2$.<br>The curve is $y=2x$.<br>At $x=5$: $y=2\\times 5=10$.",
       "trick": "Find $C$ from the given point first, then plug in the target $x$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Rewrite as $e^y dy = e^x dx$ and integrate both sides: $e^y = e^x + C$.",
+      "explanation": "Index rule: $e^{x-y}=\\dfrac{e^x}{e^y}$.<br>So $\\dfrac{dy}{dx}=\\dfrac{e^x}{e^y}$.<br>Separate the variables ($y$ terms on one side, $x$ terms on the other): $e^y\\,dy=e^x\\,dx$<br>Integrate both sides, using $\\int e^x\\,dx=e^x$: $e^y=e^x+C$, where $C$ is an arbitrary constant.",
       "trick": "Rewrite $e^{x-y}=e^x/e^y$, then separate as $e^y dy=e^x dx$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "With $y=vx$, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}=1+v$, so $x\\dfrac{dv}{dx}=1$, i.e. $\\dfrac{dv}{dx}=1/x$.",
+      "explanation": "In a homogeneous equation we put $y=vx$, where $v=\\dfrac{y}{x}$ is a new variable.<br>By the product rule, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$.<br>The right side becomes $\\dfrac{x+vx}{x}=1+v$.<br>So $v+x\\dfrac{dv}{dx}=1+v$.<br>Cancel $v$ from both sides: $x\\dfrac{dv}{dx}=1$.<br>Divide by $x$: $\\dfrac{dv}{dx}=\\dfrac{1}{x}$.",
       "trick": "$y=vx$ turns $dy/dx$ into $v+x(dv/dx)$, the standard first move."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By definition, such an equation, expressible as a function of $y/x$ alone, is a homogeneous differential equation.",
+      "explanation": "An equation $\\dfrac{dy}{dx}=F(x,y)$ is called homogeneous when the right side depends only on the ratio $\\dfrac{y}{x}$.<br>Example: $\\dfrac{dy}{dx}=\\dfrac{x+y}{x}=1+\\dfrac{y}{x}$.<br>The given form $F\\left(\\dfrac{y}{x}\\right)$ is exactly this, so it is homogeneous.<br>It is not directly variable separable, because $x$ and $y$ are mixed in $\\dfrac{y}{x}$. It becomes separable only after we put $y=vx$.<br>A linear equation has a different form: $\\dfrac{dy}{dx}+Py=Q$.",
       "trick": "A function of $y/x$ alone (degree-0 in $x,y$) is homogeneous."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Here $P=1/x$, so $\\text{I.F.} = e^{\\int \\frac{1}{x}dx} = e^{\\ln x} = x$.",
+      "explanation": "Linear equation: $\\dfrac{dy}{dx}+Py=Q$, where $P$ and $Q$ depend only on $x$.<br>Its integrating factor (the function we multiply by to make it easy to integrate) is $\\text{I.F.}=e^{\\int P\\,dx}$.<br>Here $\\dfrac{y}{x}=\\dfrac{1}{x}\\cdot y$, so $P=\\dfrac{1}{x}$.<br>$\\int P\\,dx=\\int\\dfrac{1}{x}\\,dx=\\ln x$<br>$\\text{I.F.}=e^{\\ln x}=x$, because $e$ and $\\ln$ undo each other.",
       "trick": "I.F. $=e^{\\int P\\,dx}$; here $\\int(1/x)dx=\\ln x$ gives I.F.$=x$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$y\\cdot x = \\int x^2\\cdot x\\,dx = \\dfrac{x^4}{4} + C$, so $y = \\dfrac{x^3}{4} + \\dfrac{C}{x}$.",
+      "explanation": "For a linear equation $\\dfrac{dy}{dx}+Py=Q$, the solution is $y\\times\\text{I.F.}=\\int Q\\times\\text{I.F.}\\,dx+C$.<br>Here $Q=x^2$ and $\\text{I.F.}=x$.<br>$y\\cdot x=\\int x^2\\cdot x\\,dx+C=\\int x^3\\,dx+C$<br>$xy=\\dfrac{x^4}{4}+C$<br>Divide every term by $x$, including $C$: $y=\\dfrac{x^3}{4}+\\dfrac{C}{x}$.",
       "trick": "Multiply by the I.F., recognise LHS as $d/dx(y\\cdot\\text{I.F.})$, then integrate."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "I.F. $=e^x$; $(ye^x)' = e^x \\Rightarrow ye^x = e^x + C$. At $x=0,y=0$: $0=1+C \\Rightarrow C=-1$, so $y=1-e^{-x}$.",
+      "explanation": "This is a linear equation $\\dfrac{dy}{dx}+Py=Q$ with $P=1$ and $Q=1$.<br>Integrating factor: $\\text{I.F.}=e^{\\int P\\,dx}=e^{\\int 1\\,dx}=e^x$<br>Solution formula: $y\\times\\text{I.F.}=\\int Q\\times\\text{I.F.}\\,dx+C$<br>$ye^x=\\int e^x\\,dx+C=e^x+C$<br>Use $y(0)=0$, that is $x=0$, $y=0$: $0=1+C$, so $C=-1$.<br>$ye^x=e^x-1$. Divide by $e^x$: $y=1-e^{-x}$.",
       "trick": "Solve the general solution first, then use the initial condition to pin down $C$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Separating, $\\dfrac{dy}{y} = \\dfrac{2x}{1+x^2}dx \\Rightarrow \\ln y = \\ln(1+x^2)+C \\Rightarrow y=A(1+x^2)$. Using $y(0)=1$ gives $A=1$, so $y=1+x^2$; $y(1)=2$.",
+      "explanation": "Separate the variables: $\\dfrac{dy}{y}=\\dfrac{2x}{1+x^2}\\,dx$<br>Rule: $\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|$. On the right, $2x$ is the derivative of $1+x^2$, so its integral is $\\ln(1+x^2)$.<br>$\\ln y=\\ln(1+x^2)+\\ln A$, so $y=A(1+x^2)$, where $A$ is a constant.<br>Use $y(0)=1$: $1=A(1+0)$, so $A=1$ and $y=1+x^2$.<br>At $x=1$: $y=1+1=2$.",
       "trick": "Numerator is the derivative of the denominator $\\Rightarrow$ separates straight to $\\ln$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Differentiating, $2yy' = 4a \\Rightarrow a = yy'/2$. Substituting back: $y^2 = 4x\\left(\\dfrac{yy'}{2}\\right) = 2xyy' \\Rightarrow y = 2xy'$ (dividing by $y$).",
+      "explanation": "There is one arbitrary constant, $a$, so differentiate once and then remove $a$.<br>Differentiate $y^2=4ax$: $2y\\dfrac{dy}{dx}=4a$<br>The given equation $y^2=4ax$ is the same as $y^2=(4a)x$.<br>Put $4a=2y\\dfrac{dy}{dx}$ in it: $y^2=2xy\\dfrac{dy}{dx}$<br>Divide both sides by $y$: $y=2x\\dfrac{dy}{dx}$.<br>So $2x\\dfrac{dy}{dx}=y$.",
       "trick": "Differentiate once, solve for the constant, substitute it back into the original."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "By definition, a differential equation with derivatives taken with respect to a single independent variable is called ordinary (as opposed to partial).",
+      "explanation": "The independent variable is the one we differentiate with respect to, such as $x$ in $\\dfrac{dy}{dx}$.<br>If there is only one independent variable, the equation is an ordinary differential equation. Example: $\\dfrac{dy}{dx}+y=0$.<br>If there are two or more independent variables, the equation has partial derivatives and is a partial differential equation.<br>An algebraic equation has no derivatives at all.<br>\"Linear\" describes the powers of $y$ and its derivatives, not the number of independent variables.",
       "trick": "One independent variable $\\Rightarrow$ ordinary; more than one $\\Rightarrow$ partial."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Separating, $y\\,dy = -x\\,dx \\Rightarrow \\dfrac{y^2}{2} = -\\dfrac{x^2}{2}+C \\Rightarrow x^2+y^2 = 2C$, a family of concentric circles.",
+      "explanation": "Separate the variables ($y$ terms on one side, $x$ terms on the other): $y\\,dy=-x\\,dx$<br>Integrate both sides: $\\dfrac{y^2}{2}=-\\dfrac{x^2}{2}+C$<br>Multiply by 2 and bring $x^2$ to the left: $x^2+y^2=2C$<br>A circle with centre $(0,0)$ and radius $r$ has the equation $x^2+y^2=r^2$. Here $r^2=2C$.<br>Each value of $C$ gives a different radius with the same centre.<br>So the solutions are circles centred at the origin.",
       "trick": "$y\\,dy=-x\\,dx$ integrates to a circle $x^2+y^2=\\text{const}$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Substituting $y=e^{mx}$ gives $m^2 - 5m + 6 = 0 \\Rightarrow (m-2)(m-3)=0 \\Rightarrow m=2,3$.",
+      "explanation": "A solution must satisfy the equation, so find the derivatives of $y=e^{mx}$ and put them in.<br>$\\dfrac{dy}{dx}=me^{mx}$ and $\\dfrac{d^2y}{dx^2}=m^2e^{mx}$<br>Substitute: $m^2e^{mx}-5me^{mx}+6e^{mx}=0$<br>Take out $e^{mx}$: $e^{mx}(m^2-5m+6)=0$<br>$e^{mx}$ is never 0, so $m^2-5m+6=0$.<br>Factorise: $(m-2)(m-3)=0$, so $m=2$ or $m=3$.",
       "trick": "Substitute $y=e^{mx}$: turns the DE into a quadratic in $m$ (auxiliary equation)."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The highest order derivative is $d^2y/dx^2$ (order 2), and it appears to the first power (degree 1).",
+      "explanation": "Order = the order of the highest derivative. Degree = the power of that highest derivative.<br>The derivatives here are $\\dfrac{dy}{dx}$ (first) and $\\dfrac{d^2y}{dx^2}$ (second).<br>The highest is $\\dfrac{d^2y}{dx^2}$, so order $=2$.<br>Its power is 1, so degree $=1$.<br>The power 2 is on $\\dfrac{dy}{dx}$, which is not the highest derivative, so do not take 2 as the degree.",
       "trick": "Highest derivative present sets the order; its power sets the degree."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A particular solution is obtained by assigning specific values to all arbitrary constants using given conditions, leaving none free.",
+      "explanation": "The general solution of an equation of order 3 has 3 arbitrary constants.<br>A particular solution is what we get after using the given conditions to put a fixed number in place of every constant.<br>Example: $y=Cx$ is a general solution, and $y=2x$ is a particular solution.<br>No arbitrary constant is left, so the number is 0, whatever the order is.<br>The option 3 is tempting, but it is the number for the general solution.",
       "trick": "Particular solution: every constant gets evaluated, so zero remain free."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The highest derivative present is $dy/dx$ (order 1), raised to the power 3 (degree 3).",
+      "explanation": "Order = the order of the highest derivative. Degree = the power of that highest derivative.<br>The only derivative here is $\\dfrac{dy}{dx}$, a first derivative, so order $=1$.<br>It is raised to the power 3, so degree $=3$.<br>Do not mix up $\\left(\\dfrac{dy}{dx}\\right)^3$ (first derivative, cubed) with $\\dfrac{d^3y}{dx^3}$ (third derivative).<br>Answer: order 1, degree 3.",
       "trick": "Count the power on the single highest derivative present, for degree."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Since there are two arbitrary constants, differentiate twice: $y'=m$ (constant), so $y''=0$.",
+      "explanation": "The differential equation of a family must not contain the arbitrary constants. There are two constants, $m$ and $c$, so differentiate twice.<br>$y=mx+c$<br>First derivative: $\\dfrac{dy}{dx}=m$ (this removes $c$)<br>Second derivative: $\\dfrac{d^2y}{dx^2}=0$ (since $m$ is a constant, this removes $m$)<br>So the equation is $\\dfrac{d^2y}{dx^2}=0$.<br>$\\dfrac{dy}{dx}=m$ is not the answer because it still contains the constant $m$.",
       "trick": "Two constants $\\Rightarrow$ differentiate twice to eliminate both, giving $y''=0$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A general solution of an $n$th order DE has exactly $n$ arbitrary constants, so here $2$.",
+      "explanation": "Order = the order of the highest derivative in the equation.<br>Rule: the general solution of an equation of order $n$ has exactly $n$ arbitrary constants, one for each integration needed.<br>Here $n=2$, so there are 2 arbitrary constants.<br>Example: $\\dfrac{d^2y}{dx^2}=0$ gives $\\dfrac{dy}{dx}=m$ and then $y=mx+c$, with the two constants $m$ and $c$.",
       "trick": "$n$ arbitrary constants for an $n$th-order general solution (direct rule)."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The highest order derivative is $d^2y/dx^2$ (order 2) and it appears to the first power (degree 1); $\\log x$ is just a function of $x$, not of a derivative.",
+      "explanation": "Order = the order of the highest derivative. Degree = the power of that highest derivative, when the equation is a polynomial in its derivatives.<br>The highest derivative is $\\dfrac{d^2y}{dx^2}$, so order $=2$.<br>Its power is 1, so degree $=1$.<br>$\\log x$ does not cause a problem, because the log is on $x$ and not on a derivative. The degree would be undefined only for something like $\\log\\left(\\dfrac{dy}{dx}\\right)$.",
       "trick": "A pure function of $x$ (like $\\log x$) never affects the degree."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Differentiating, $y'=Ce^x=y$, so $\\dfrac{dy}{dx}=y$.",
+      "explanation": "There is one arbitrary constant, $C$, so differentiate once to remove it.<br>The derivative of $e^x$ is $e^x$, so $\\dfrac{dy}{dx}=Ce^x$.<br>But the given equation says $y=Ce^x$.<br>So replace $Ce^x$ by $y$: $\\dfrac{dy}{dx}=y$.",
       "trick": "Differentiating $y=Ce^x$ reproduces $y$ itself: $dy/dx=y$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "With $Q=0$ it becomes $\\dfrac{dy}{dx}=-Py$, i.e. $\\dfrac{dy}{y}=-P\\,dx$, which is variable separable.",
+      "explanation": "Variable separable means we can take all $y$ terms to one side and all $x$ terms to the other. In the linear equation, $P$ depends only on $x$ (or is a constant).<br>Put $Q=0$: $\\dfrac{dy}{dx}+Py=0$<br>$\\dfrac{dy}{dx}=-Py$<br>Divide by $y$ and multiply by $dx$: $\\dfrac{dy}{y}=-P\\,dx$<br>The left side has only $y$ and the right side has only $x$, so it is variable separable.<br>It is still of first order, and its general solution still has one arbitrary constant, so the other options do not fit.",
       "trick": "$Q=0$ makes a linear DE separable: $dy/y=-P\\,dx$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Squaring both sides gives $\\left(\\dfrac{d^2y}{dx^2}\\right)^2=1+\\left(\\dfrac{dy}{dx}\\right)^2$, a polynomial equation in the derivatives, so the degree is $2$ (not undefined).",
+      "explanation": "Degree = the power of the highest derivative, after the equation is made free of roots and fractional powers of the derivatives.<br>Here there is a square root on the right, so square both sides first:<br>$\\left(\\dfrac{d^2y}{dx^2}\\right)^2=1+\\left(\\dfrac{dy}{dx}\\right)^2$<br>The highest derivative is $\\dfrac{d^2y}{dx^2}$, and its power is now 2.<br>So the degree is 2.<br>The option 1 is tempting, but it comes from reading the power before removing the root.",
       "trick": "Square both sides to clear the root, making it polynomial before reading the degree."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Separating, $\\dfrac{dy}{y}=\\tan x\\,dx \\Rightarrow \\ln|y| = -\\ln|\\cos x|+C \\Rightarrow y = A\\sec x$.",
+      "explanation": "Separate the variables: $\\dfrac{dy}{y}=\\tan x\\,dx$<br>Standard integral: $\\int\\tan x\\,dx=\\ln|\\sec x|$<br>Integrate both sides: $\\ln|y|=\\ln|\\sec x|+\\ln C$, where $\\ln C$ is the constant.<br>Log rule $\\ln a+\\ln b=\\ln(ab)$ gives $\\ln|y|=\\ln(C|\\sec x|)$.<br>Remove the logs: $y=C\\sec x$.",
       "trick": "$dy/y=\\tan x\\,dx$ integrates to $\\ln|\\sec x|$, so $y=C\\sec x$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Separating, $\\ln y=x^2+C$; with $y(0)=1$, $C=0$, so $y=e^{x^2}$, giving $y(1)=e$.",
+      "explanation": "Separate the variables: $\\dfrac{dy}{y}=2x\\,dx$<br>Integrate both sides: $\\ln y=x^2+C$<br>Use $y(0)=1$, that is $x=0$, $y=1$: $\\ln 1=0+C$. Since $\\ln 1=0$, $C=0$.<br>So $\\ln y=x^2$, which means $y=e^{x^2}$.<br>At $x=1$: $y=e^{1}=e$.",
       "trick": "Separate to $\\ln y=x^2+C$, then exponentiate to get $y=Ae^{x^2}$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Here $P=2\\cot x$, so $\\text{I.F.}=e^{\\int2\\cot x\\,dx}=e^{2\\ln\\sin x}=\\sin^2x$.",
+      "explanation": "Linear equation: $\\dfrac{dy}{dx}+Py=Q$. Its integrating factor is $\\text{I.F.}=e^{\\int P\\,dx}$.<br>Here $P$ is the multiplier of $y$, so $P=2\\cot x$.<br>Standard integral: $\\int\\cot x\\,dx=\\ln(\\sin x)$<br>So $\\int P\\,dx=2\\ln(\\sin x)=\\ln(\\sin^2x)$, using the log rule $n\\ln a=\\ln a^n$.<br>$\\text{I.F.}=e^{\\ln(\\sin^2x)}=\\sin^2x$, because $e$ and $\\ln$ undo each other.",
       "trick": "$\\int P\\,dx$ with $P=n\\cot x$ gives I.F.$=\\sin^n x$, a pattern to remember."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "With $y=vx$, $v+x\\dfrac{dv}{dx}=\\dfrac{1+v^2}{v}$, so $x\\dfrac{dv}{dx}=\\dfrac{1}{v}$, i.e. $v\\,dv=\\dfrac{dx}{x}$.",
+      "explanation": "Put $y=vx$. By the product rule, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$.<br>Right side: $\\dfrac{x^2+v^2x^2}{x\\cdot vx}=\\dfrac{x^2(1+v^2)}{x^2v}=\\dfrac{1+v^2}{v}$<br>So $v+x\\dfrac{dv}{dx}=\\dfrac{1+v^2}{v}=\\dfrac{1}{v}+v$.<br>Cancel $v$ from both sides: $x\\dfrac{dv}{dx}=\\dfrac{1}{v}$<br>Separate the variables: $v\\,dv=\\dfrac{dx}{x}$.",
       "trick": "Substituting $y=vx$ often reduces to $v\\,dv=dx/x$. Separate right away."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$P=P_0e^{kt}$; doubling gives $2=e^{5k}\\Rightarrow 5k=\\ln2\\Rightarrow k=\\dfrac{\\ln2}{5}$.",
+      "explanation": "Separate the variables in $\\dfrac{dP}{dt}=kP$: $\\dfrac{dP}{P}=k\\,dt$<br>Integrating gives the growth formula $P=P_0e^{kt}$, where $P_0$ is the population at the start, $k$ is the growth constant and $t$ is the time in years.<br>The population doubles in 5 years, so put $P=2P_0$ and $t=5$: $2P_0=P_0e^{5k}$<br>Cancel $P_0$: $2=e^{5k}$<br>Take $\\ln$ of both sides: $\\ln 2=5k$<br>So $k=\\dfrac{\\ln 2}{5}$ per year.",
       "trick": "Doubling-time formula: $k=\\ln2/(\\text{doubling time})$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Differentiating twice, $y''=4Ae^{2x}+4Be^{-2x}=4y$, so $y''-4y=0$.",
+      "explanation": "There are two arbitrary constants, $A$ and $B$, so differentiate twice to remove them.<br>Rule: $\\dfrac{d}{dx}(e^{ax})=ae^{ax}$<br>First derivative: $\\dfrac{dy}{dx}=2Ae^{2x}-2Be^{-2x}$<br>Second derivative: $\\dfrac{d^2y}{dx^2}=4Ae^{2x}+4Be^{-2x}$ (since $-2\\times-2=4$)<br>Take out 4: $\\dfrac{d^2y}{dx^2}=4(Ae^{2x}+Be^{-2x})=4y$<br>So $\\dfrac{d^2y}{dx^2}-4y=0$.",
       "trick": "Exponent squared (here $2^2{=}4$) becomes the coefficient in $y''-4y=0$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Here $P_1=2/y$, so $\\text{I.F.}=e^{\\int\\frac{2}{y}dy}=y^2$. Then $xy^2=\\int y^3\\,dy=\\dfrac{y^4}{4}+C$, so $x=\\dfrac{y^2}{4}+\\dfrac{C}{y^2}$.",
+      "explanation": "This is linear in $x$: $\\dfrac{dx}{dy}+P_1x=Q_1$, where $P_1$ and $Q_1$ depend only on $y$. Here $P_1=\\dfrac{2}{y}$ and $Q_1=y$.<br>Integrating factor: $\\text{I.F.}=e^{\\int P_1\\,dy}=e^{\\int\\frac{2}{y}dy}=e^{2\\ln y}=e^{\\ln y^2}=y^2$<br>Solution formula: $x\\times\\text{I.F.}=\\int Q_1\\times\\text{I.F.}\\,dy+C$<br>$xy^2=\\int y\\cdot y^2\\,dy+C=\\int y^3\\,dy+C=\\dfrac{y^4}{4}+C$<br>Divide every term by $y^2$: $x=\\dfrac{y^2}{4}+\\dfrac{C}{y^2}$.",
       "trick": "$x$ as dependent variable: use I.F.$=e^{\\int P_1dy}$, not the usual $x$-form."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "I.F. $=e^x$; $(ye^x)'=1 \\Rightarrow ye^x=x+C$. With $y(0)=0$, $C=0$, so $y=xe^{-x}$, giving $y(1)=\\dfrac1e$.",
+      "explanation": "This is a linear equation $\\dfrac{dy}{dx}+Py=Q$ with $P=1$ and $Q=e^{-x}$.<br>Integrating factor: $\\text{I.F.}=e^{\\int P\\,dx}=e^x$<br>Solution formula: $y\\times\\text{I.F.}=\\int Q\\times\\text{I.F.}\\,dx+C$<br>$ye^x=\\int e^{-x}\\cdot e^x\\,dx+C=\\int 1\\,dx+C=x+C$<br>Use $y(0)=0$: $0=0+C$, so $C=0$.<br>So $ye^x=x$, which gives $y=xe^{-x}$.<br>At $x=1$: $y=1\\cdot e^{-1}=\\dfrac{1}{e}$.",
       "trick": "Solve the linear DE fully first, apply $y(0)=0$, then evaluate at the target $x$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{x+y}{x-y}$ is a function of $y/x$ alone (degree 0 in $x,y$), so it is homogeneous; the others mix terms of different degrees or have a constant term.",
+      "explanation": "$\\dfrac{dy}{dx}=F(x,y)$ is homogeneous when $F$ can be written using only the ratio $\\dfrac{y}{x}$.<br>Take $\\dfrac{x+y}{x-y}$ and divide the top and bottom by $x$: $\\dfrac{1+\\frac{y}{x}}{1-\\frac{y}{x}}$<br>Only $\\dfrac{y}{x}$ is left, so this equation is homogeneous.<br>$\\dfrac{y}{x}+x^2$ is tempting, but the extra $x^2$ cannot be written using $\\dfrac{y}{x}$ alone.<br>$x+y+1$ and $y^2+x$ also cannot be written using $\\dfrac{y}{x}$ alone.",
       "trick": "Check: can the RHS be written purely as a function of $y/x$?"
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$y=A\\cos3x+B\\sin3x$; $y(0)=A=2$, $y'(0)=3B=3\\Rightarrow B=1$. At $x=\\pi/6$: $y=2\\cos(\\pi/2)+\\sin(\\pi/2)=0+1=1$.",
+      "explanation": "Fact: the general solution of $\\dfrac{d^2y}{dx^2}+n^2y=0$ is $y=A\\cos nx+B\\sin nx$. (Differentiating it twice gives $-n^2y$.)<br>Here $n^2=9$, so $n=3$ and $y=A\\cos 3x+B\\sin 3x$.<br>Use $y(0)=2$: $A\\cos 0+B\\sin 0=A$, so $A=2$.<br>Derivative: $y'=-3A\\sin 3x+3B\\cos 3x$<br>Use $y'(0)=3$: $3B=3$, so $B=1$.<br>So $y=2\\cos 3x+\\sin 3x$.<br>At $x=\\dfrac{\\pi}{6}$, $3x=\\dfrac{\\pi}{2}$: $y=2\\cos\\dfrac{\\pi}{2}+\\sin\\dfrac{\\pi}{2}=2(0)+1=1$.",
       "trick": "$y=A\\cos3x+B\\sin3x$; use $y(0)$ for $A$, $y'(0)/3$ for $B$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "With $y=vx$: $x\\dfrac{dv}{dx}=1\\Rightarrow v=\\ln x+C$; $y(1)=1\\Rightarrow v=1=C$. So $y=x(\\ln x+1)$, giving $y(e)=e(1+1)=2e$.",
+      "explanation": "The right side is $1+\\dfrac{y}{x}$, which depends only on $\\dfrac{y}{x}$, so the equation is homogeneous. Put $y=vx$.<br>By the product rule, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$, so $v+x\\dfrac{dv}{dx}=1+v$.<br>Cancel $v$: $x\\dfrac{dv}{dx}=1$, so $dv=\\dfrac{dx}{x}$.<br>Integrate: $v=\\ln x+C$. Put back $v=\\dfrac{y}{x}$: $\\dfrac{y}{x}=\\ln x+C$<br>Use $y(1)=1$: $1=\\ln 1+C=0+C$, so $C=1$.<br>So $y=x(\\ln x+1)$.<br>At $x=e$, $\\ln e=1$: $y=e(1+1)=2e$.",
       "trick": "After solving for $v$, back-substitute $y=vx$ and use the initial point for $C$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "I.F. $=e^{\\int\\cot x\\,dx}=\\sin x$. Then $(y\\sin x)'=2\\cos x\\sin x=\\sin2x$, so $y\\sin x=-\\dfrac12\\cos2x+C$.",
+      "explanation": "This is a linear equation $\\dfrac{dy}{dx}+Py=Q$ with $P=\\cot x$ and $Q=2\\cos x$.<br>Integrating factor: $\\text{I.F.}=e^{\\int\\cot x\\,dx}=e^{\\ln(\\sin x)}=\\sin x$<br>Solution formula: $y\\times\\text{I.F.}=\\int Q\\times\\text{I.F.}\\,dx+C$<br>$y\\sin x=\\int 2\\sin x\\cos x\\,dx+C$<br>Identity: $2\\sin x\\cos x=\\sin 2x$, so $y\\sin x=\\int\\sin 2x\\,dx+C$<br>Since $\\int\\sin 2x\\,dx=-\\dfrac{1}{2}\\cos 2x$, we get $y\\sin x=C-\\dfrac{1}{2}\\cos 2x$.",
       "trick": "I.F.$=\\sin x$ turns the LHS into $d/dx(y\\sin x)$. Recognise this pattern."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Differentiating once: $2yy'=4a$. Differentiating again (RHS is constant): $2(y')^2+2yy''=0$, i.e. $yy''+(y')^2=0$.",
+      "explanation": "There are two arbitrary constants, $a$ and $b$, so differentiate twice. Here $y'=\\dfrac{dy}{dx}$ and $y''=\\dfrac{d^2y}{dx^2}$.<br>Write the family as $y^2=4ax-4ab$.<br>Differentiate once: $2yy'=4a$ (this removes $b$)<br>Divide by 2: $yy'=2a$<br>Differentiate again. Use the product rule on $yy'$. The right side is a constant, so its derivative is 0.<br>$y\\cdot y''+y'\\cdot y'=0$<br>So $yy''+(y')^2=0$.",
       "trick": "Two constants: differentiate twice to eliminate both, landing on a 2nd-order DE."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Put $A=c_1+c_2$ and $B=c_4e^{c_5}$. Then $y=A\\cos(x+c_3)-Be^{x}$. Only three independent constants $A$, $c_3$, $B$ remain, so the order is $3$.",
+      "explanation": "Rule: the order of the differential equation of a family = the number of independent arbitrary constants. Constants that can be joined into one count as one.<br>$c_1+c_2$ is the sum of two constants, so it is one constant. Call it $A$.<br>By the index rule, $c_4e^{x+c_5}=c_4e^{c_5}\\cdot e^x$. Here $c_4e^{c_5}$ is also one constant. Call it $B$.<br>So $y=A\\cos(x+c_3)-Be^x$.<br>The independent constants are $A$, $c_3$ and $B$, which is 3. So the order is 3.<br>The option 5 is tempting, but it counts the letters without joining them.",
       "trick": "First join constants that merge into one, then count. Order = number of independent constants."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Divide by $x$: $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=x^4$. So $P=-\\dfrac{3}{x}$ and I.F. $=e^{-3\\log x}=x^{-3}=\\dfrac{1}{x^3}$.",
+      "explanation": "The standard linear form is $\\dfrac{dy}{dx}+Py=Q$, and its integrating factor is $\\text{I.F.}=e^{\\int P\\,dx}$.<br>The multiplier of $\\dfrac{dy}{dx}$ must be 1, so divide every term by $x$: $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=x^4$<br>So $P=-\\dfrac{3}{x}$ (keep the minus sign).<br>$\\int P\\,dx=-3\\log x=\\log x^{-3}$, using $n\\log a=\\log a^n$.<br>$\\text{I.F.}=e^{\\log x^{-3}}=x^{-3}=\\dfrac{1}{x^3}$.",
       "trick": "Make the coefficient of $\\dfrac{dy}{dx}$ equal to 1 first. If $P=\\dfrac{n}{x}$, then I.F. $=x^n$."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Here $P=\\sec x$ and $\\int\\sec x\\,dx=\\log(\\sec x+\\tan x)$. So I.F. $=e^{\\log(\\sec x+\\tan x)}=\\sec x+\\tan x$.",
+      "explanation": "For a linear equation $\\dfrac{dy}{dx}+Py=Q$, the integrating factor is $\\text{I.F.}=e^{\\int P\\,dx}$.<br>Here $P$ is the multiplier of $y$, so $P=\\sec x$.<br>Standard integral: $\\int\\sec x\\,dx=\\log(\\sec x+\\tan x)$<br>So $\\text{I.F.}=e^{\\log(\\sec x+\\tan x)}$.<br>Since $e^{\\log a}=a$, $\\text{I.F.}=\\sec x+\\tan x$.<br>The option with $\\log$ is only $\\int P\\,dx$. It misses the last step of raising $e$ to that power.",
       "trick": "I.F. $=e^{\\int P\\,dx}$, and $e^{\\log f}=f$. Do not leave the log in the answer."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Divide by $x$: $\\dfrac{dy}{dx}+\\left(1+\\dfrac{1}{x}\\right)y=1$. Then $\\int P\\,dx=x+\\log x$, so I.F. $=e^{x}\\cdot e^{\\log x}=xe^{x}$.",
+      "explanation": "The standard linear form is $\\dfrac{dy}{dx}+Py=Q$, and its integrating factor is $\\text{I.F.}=e^{\\int P\\,dx}$.<br>Divide every term by $x$ so that $\\dfrac{dy}{dx}$ stands alone: $\\dfrac{dy}{dx}+\\dfrac{x+1}{x}y=1$<br>So $P=\\dfrac{x+1}{x}=1+\\dfrac{1}{x}$.<br>$\\int P\\,dx=x+\\log x$<br>$\\text{I.F.}=e^{x+\\log x}=e^x\\cdot e^{\\log x}$, using $e^{a+b}=e^a\\cdot e^b$.<br>Since $e^{\\log x}=x$, $\\text{I.F.}=xe^x$.",
       "trick": "$e^{a+b}=e^a\\cdot e^b$. A sum in $\\int P\\,dx$ becomes a product in the integrating factor."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Divide by $y\\,dy$: $\\dfrac{dx}{dy}-\\dfrac{x}{y}=2y$. Here $P=-\\dfrac{1}{y}$, so I.F. $=e^{-\\log y}=\\dfrac{1}{y}$.",
+      "explanation": "Linear in $x$ means the form $\\dfrac{dx}{dy}+Px=Q$, where $P$ and $Q$ depend only on $y$. Its integrating factor is $\\text{I.F.}=e^{\\int P\\,dy}$.<br>Rearrange: $y\\,dx=(x+2y^2)\\,dy$<br>Divide by $y\\,dy$: $\\dfrac{dx}{dy}=\\dfrac{x}{y}+2y$<br>Take the $x$ term to the left: $\\dfrac{dx}{dy}-\\dfrac{1}{y}x=2y$<br>So $P=-\\dfrac{1}{y}$ and $\\int P\\,dy=-\\log y=\\log\\dfrac{1}{y}$.<br>$\\text{I.F.}=e^{\\log\\frac{1}{y}}=\\dfrac{1}{y}$.",
       "trick": "If $y^2$ terms spoil the form in $y$, try $\\dfrac{dx}{dy}+Px=Q$. Its I.F. depends on $y$ only."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Raise both sides to the power $6$: $\\left(1+\\dfrac{dy}{dx}\\right)^{3}=\\left(\\dfrac{d^2y}{dx^2}\\right)^{2}$. The order is $2$ and the degree is $2$. The sum is $4$.",
+      "explanation": "Order = the order of the highest derivative. Degree = the power of that derivative, after fractional powers of the derivatives are removed.<br>The powers here are $\\dfrac{1}{2}$ and $\\dfrac{1}{3}$. The LCM of 2 and 3 is 6, so raise both sides to the power 6.<br>Left side: $\\dfrac{1}{2}\\times 6=3$. Right side: $\\dfrac{1}{3}\\times 6=2$.<br>$\\left(1+\\dfrac{dy}{dx}\\right)^{3}=\\left(\\dfrac{d^2y}{dx^2}\\right)^{2}$<br>The highest derivative is $\\dfrac{d^2y}{dx^2}$, so order $=2$. Its power is 2, so degree $=2$.<br>Sum $=2+2=4$.",
       "trick": "Clear all fractional powers first. Degree is the power of the highest derivative only."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Take the root to one side and square: $\\left(y-x\\dfrac{dy}{dx}\\right)^2=9\\left[1+\\left(\\dfrac{dy}{dx}\\right)^2\\right]$. The highest derivative is $\\dfrac{dy}{dx}$ and its highest power is $2$. So the order is $1$ and the degree is $2$.",
+      "explanation": "Order = the order of the highest derivative. Degree = the power of that derivative, after roots of the derivatives are removed.<br>Keep the root alone on one side: $y-x\\dfrac{dy}{dx}=3\\sqrt{1+\\left(\\dfrac{dy}{dx}\\right)^2}$<br>Square both sides: $\\left(y-x\\dfrac{dy}{dx}\\right)^2=9\\left[1+\\left(\\dfrac{dy}{dx}\\right)^2\\right]$<br>The only derivative is $\\dfrac{dy}{dx}$, so order $=1$.<br>When the left side is expanded, the highest power of $\\dfrac{dy}{dx}$ is 2, so degree $=2$.<br>Answer: order 1, degree 2.",
       "trick": "$\\left(\\dfrac{dy}{dx}\\right)^2$ is a square of the first derivative, not a second derivative."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{dy}{dx}=e^{2x-y}$, so $e^{y}dy=e^{2x}dx$ and $e^{y}=\\dfrac{e^{2x}}{2}+C$. At $(0,0)$: $1=\\dfrac12+C$, so $C=\\dfrac12$. Hence $2e^{y}=e^{2x}+1$.",
+      "explanation": "Log rule: if $\\log a=b$, then $a=e^b$. (Here $\\log$ is to the base $e$.)<br>So $\\dfrac{dy}{dx}=e^{2x-y}=\\dfrac{e^{2x}}{e^y}$.<br>Separate the variables: $e^y\\,dy=e^{2x}\\,dx$<br>Integrate, using $\\int e^{2x}\\,dx=\\dfrac{e^{2x}}{2}$: $e^y=\\dfrac{e^{2x}}{2}+C$<br>Use $y(0)=0$: $1=\\dfrac{1}{2}+C$, so $C=\\dfrac{1}{2}$.<br>So $e^y=\\dfrac{e^{2x}}{2}+\\dfrac{1}{2}$.<br>Multiply by 2: $2e^y=e^{2x}+1$.",
       "trick": "Remove the log first: $\\log\\left(\\dfrac{dy}{dx}\\right)=f$ means $\\dfrac{dy}{dx}=e^{f}$. Then separate."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{2y}{x}$ gives $\\log y=2\\log x+\\log C$, so $y=Cx^2$. From $(1,3)$, $C=3$ and $y=3x^2$. At $x=2$, $y=12$.",
+      "explanation": "Slope of the tangent at $(x,y)$ is $\\dfrac{dy}{dx}$. Slope of the line from the origin to $(x,y)$ is $\\dfrac{y-0}{x-0}=\\dfrac{y}{x}$.<br>The tangent slope is twice the other, so $\\dfrac{dy}{dx}=\\dfrac{2y}{x}$.<br>Separate the variables: $\\dfrac{dy}{y}=\\dfrac{2\\,dx}{x}$<br>Integrate: $\\log y=2\\log x+\\log C=\\log(Cx^2)$, so $y=Cx^2$.<br>Use $(1,3)$: $3=C\\times 1$, so $C=3$ and $y=3x^2$.<br>At $x=2$: $y=3\\times 4=12$, so the curve passes through $(2,12)$.<br>Check $(3,9)$: at $x=3$, $y=27$, not 9.",
       "trick": "$\\dfrac{dy}{dx}=\\dfrac{ny}{x}$ always gives $y=Cx^n$."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Put $v=4x+y+1$. Then $\\dfrac{dv}{dx}=4+\\dfrac{dy}{dx}=4+v^2$. So $\\int\\dfrac{dv}{v^2+4}=\\int dx$ gives $\\dfrac12\\tan^{-1}\\dfrac{v}{2}=x+c$, that is $\\tan^{-1}\\left(\\dfrac{4x+y+1}{2}\\right)=2x+C$.",
+      "explanation": "$x$ and $y$ are mixed in the bracket, so replace the whole bracket: put $v=4x+y+1$.<br>Differentiate: $\\dfrac{dv}{dx}=4+\\dfrac{dy}{dx}$. Since $\\dfrac{dy}{dx}=v^2$, $\\dfrac{dv}{dx}=4+v^2$.<br>Separate the variables: $\\dfrac{dv}{v^2+2^2}=dx$<br>Standard integral: $\\int\\dfrac{dv}{v^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{v}{a}$. Here $a=2$.<br>So $\\dfrac{1}{2}\\tan^{-1}\\dfrac{v}{2}=x+c$.<br>Multiply by 2 and write $2c$ as $C$: $\\tan^{-1}\\dfrac{v}{2}=2x+C$<br>Put back $v$: $\\tan^{-1}\\left(\\dfrac{4x+y+1}{2}\\right)=2x+C$.",
       "trick": "For $\\dfrac{dy}{dx}=f(ax+by+c)$, put $v=ax+by+c$. The variables then separate."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$1+x+y+xy=(1+x)(1+y)$. So $\\dfrac{dy}{1+y}=(1+x)\\,dx$ and $\\log(1+y)=x+\\dfrac{x^2}{2}+C$. $y(0)=0$ gives $C=0$. At $x=1$, $1+y=e^{3/2}$, so $y=e^{3/2}-1$.",
+      "explanation": "Factorise the right side by grouping: $1+x+y+xy=(1+x)+y(1+x)=(1+x)(1+y)$<br>So $\\dfrac{dy}{dx}=(1+x)(1+y)$.<br>Separate the variables: $\\dfrac{dy}{1+y}=(1+x)\\,dx$<br>Integrate both sides: $\\log(1+y)=x+\\dfrac{x^2}{2}+C$<br>Use $y(0)=0$: $\\log 1=0+C$, so $C=0$.<br>At $x=1$: $\\log(1+y)=1+\\dfrac{1}{2}=\\dfrac{3}{2}$<br>So $1+y=e^{3/2}$, which gives $y=e^{3/2}-1$.",
       "trick": "When you see four terms like $1+x+y+xy$, factorise by grouping. Then separate the variables."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The left side is $\\dfrac{d}{dx}(xy)$. So $xy=\\int\\log x\\,dx=x\\log x-x+C$. $y(1)=0$ gives $C=1$. At $x=e$: $ey=e-e+1=1$, so $y=\\dfrac1e$.",
+      "explanation": "Product rule: $\\dfrac{d}{dx}(xy)=x\\dfrac{dy}{dx}+y$. This is exactly the left side.<br>So the equation is $\\dfrac{d}{dx}(xy)=\\log x$.<br>Integrate both sides: $xy=\\int\\log x\\,dx$<br>Integration by parts gives $\\int\\log x\\,dx=x\\log x-x+C$, so $xy=x\\log x-x+C$.<br>Use $y(1)=0$, with $\\log 1=0$: $0=0-1+C$, so $C=1$.<br>At $x=e$, with $\\log e=1$: $e\\,y=e(1)-e+1=1$<br>So $y=\\dfrac{1}{e}$.",
       "trick": "$x\\dfrac{dy}{dx}+y$ is exactly $\\dfrac{d}{dx}(xy)$. Integrate directly without finding the I.F."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "The family is $x^2+y^2=2ay$. Differentiating, $x+y\\dfrac{dy}{dx}=a\\dfrac{dy}{dx}$. Put $a=\\dfrac{x^2+y^2}{2y}$: $2xy+2y^2\\dfrac{dy}{dx}=(x^2+y^2)\\dfrac{dy}{dx}$. So $(x^2-y^2)\\dfrac{dy}{dx}=2xy$.",
+      "explanation": "Let the centre be $(0,a)$ on the y-axis. The circle passes through the origin, so its radius is the distance $a$.<br>Equation: $x^2+(y-a)^2=a^2$. Expanding gives $x^2+y^2=2ay$.<br>There is one constant, $a$, so differentiate once: $2x+2y\\dfrac{dy}{dx}=2a\\dfrac{dy}{dx}$<br>From the circle, $2a=\\dfrac{x^2+y^2}{y}$. Put this in: $2x+2y\\dfrac{dy}{dx}=\\dfrac{x^2+y^2}{y}\\cdot\\dfrac{dy}{dx}$<br>Multiply by $y$: $2xy+2y^2\\dfrac{dy}{dx}=(x^2+y^2)\\dfrac{dy}{dx}$<br>Take the $\\dfrac{dy}{dx}$ terms together: $2xy=(x^2+y^2-2y^2)\\dfrac{dy}{dx}$<br>So $(x^2-y^2)\\dfrac{dy}{dx}=2xy$.",
       "trick": "Circle through the origin with centre $(0,a)$: $x^2+y^2=2ay$. With centre $(a,0)$: $x^2+y^2=2ax$. Then eliminate $a$."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Let $D=T-20$. Then $\\dfrac{dD}{dt}=-kD$, so $D=60e^{-kt}$. In 10 minutes $D$ falls from $60$ to $30$, so it halves. In the next 10 minutes it halves again to $15$. So $T=20+15=35^\\circ$C.",
+      "explanation": "Newton's law of cooling: $\\dfrac{dT}{dt}=-k(T-20)$, where $T$ is the temperature of the body, $20^\\circ$C is the room temperature, $t$ is the time and $k$ is a constant.<br>Separating the variables and integrating gives $T-20=Ce^{-kt}$.<br>At $t=0$, $T=80$: $C=80-20=60$, so $T-20=60e^{-kt}$.<br>At $t=10$, $T=50$: $30=60e^{-10k}$, so $e^{-10k}=\\dfrac{1}{2}$.<br>After 10 more minutes, $t=20$: $e^{-20k}=\\left(e^{-10k}\\right)^2=\\dfrac{1}{4}$<br>$T-20=60\\times\\dfrac{1}{4}=15$, so $T=35^\\circ$C.<br>Quick way: the difference from the room halves every 10 minutes: 60, then 30, then 15. So $T=20+15=35^\\circ$C.",
       "trick": "In exponential decay, equal times give equal ratios. Apply the ratio to the temperature difference, not to the temperature."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Separate the variables: $\\dfrac{dy}{1+y^2}=\\dfrac{dx}{1+x^2}$. Integrating, $\\tan^{-1}y=\\tan^{-1}x+C$.",
+      "explanation": "Separate the variables ($y$ terms on one side, $x$ terms on the other): $\\dfrac{dy}{1+y^2}=\\dfrac{dx}{1+x^2}$<br>Standard integral: $\\int\\dfrac{dx}{1+x^2}=\\tan^{-1}x$<br>Integrate both sides: $\\tan^{-1}y=\\tan^{-1}x+C$<br>Take $\\tan^{-1}x$ to the left: $\\tan^{-1}y-\\tan^{-1}x=C$<br>The $\\log$ option is wrong because $\\int\\dfrac{dy}{1+y^2}$ is not $\\log(1+y^2)$. That would need $2y$ on top.",
       "trick": "$\\int\\dfrac{dx}{1+x^2}=\\tan^{-1}x$. A log comes only when the numerator has the derivative $2x$."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Put $y=vx$: $v+x\\dfrac{dv}{dx}=v+\\tan v$. So $\\cot v\\,dv=\\dfrac{dx}{x}$ and $\\log|\\sin v|=\\log|x|+\\log|C|$. Hence $\\sin\\left(\\dfrac{y}{x}\\right)=Cx$.",
+      "explanation": "The right side depends only on $\\dfrac{y}{x}$, so the equation is homogeneous. Put $y=vx$, where $v=\\dfrac{y}{x}$.<br>By the product rule, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$, so $v+x\\dfrac{dv}{dx}=v+\\tan v$.<br>Cancel $v$: $x\\dfrac{dv}{dx}=\\tan v$<br>Separate the variables, using $\\dfrac{1}{\\tan v}=\\cot v$: $\\cot v\\,dv=\\dfrac{dx}{x}$<br>Standard integral: $\\int\\cot v\\,dv=\\log|\\sin v|$. So $\\log|\\sin v|=\\log|x|+\\log|C|=\\log|Cx|$.<br>Remove the logs: $\\sin v=Cx$<br>Put back $v$: $\\sin\\left(\\dfrac{y}{x}\\right)=Cx$.",
       "trick": "If $\\dfrac{dy}{dx}=\\dfrac{y}{x}+g\\left(\\dfrac{y}{x}\\right)$, then $y=vx$ gives $\\dfrac{dv}{g(v)}=\\dfrac{dx}{x}$ at once."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Differentiating, $f'(x)=1+f(x)$. Putting $x=0$ gives $f(0)=0$. So $\\log(1+f)=x$ and $f(x)=e^{x}-1$. Hence $f(\\log3)=3-1=2$.",
+      "explanation": "Fact (fundamental theorem of calculus): $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$.<br>Differentiate the given equation: $f'(x)=1+f(x)$<br>Put $x=0$ in the given equation. An integral from 0 to 0 is 0, so $f(0)=0+0=0$.<br>Separate the variables, writing $f$ for $f(x)$: $\\dfrac{df}{1+f}=dx$, so $\\log(1+f)=x+C$.<br>Use $f(0)=0$: $\\log 1=0+C$, so $C=0$.<br>So $1+f(x)=e^x$, which gives $f(x)=e^x-1$.<br>Since $e^{\\log 3}=3$, $f(\\log 3)=3-1=2$.",
       "trick": "Differentiate to remove the integral. Then put $x$ equal to the lower limit to get the starting value."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Separate the variables: $\\dfrac{dy}{y-2}=\\dfrac{2\\,dx}{x}$. So $\\log|y-2|=2\\log|x|+\\log|C|$, which gives $y-2=Cx^2$. These are parabolas with vertex $(0,2)$.",
+      "explanation": "Separate the variables: $\\dfrac{dy}{y-2}=\\dfrac{2\\,dx}{x}$<br>Integrate both sides: $\\log|y-2|=2\\log|x|+\\log|C|$<br>Log rules ($n\\log a=\\log a^n$ and $\\log a+\\log b=\\log ab$) give $\\log|y-2|=\\log|Cx^2|$.<br>Remove the logs: $y-2=Cx^2$, that is $y=Cx^2+2$.<br>An equation with $y$ to the first power and $x$ squared is a parabola. Here the vertex is $(0,2)$ and the axis is the y-axis.<br>So the solutions are a family of parabolas.",
       "trick": "$y-k=Cx^n$: $n=1$ gives lines, $n=2$ gives parabolas, $n=-1$ gives hyperbolas."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Write $\\dfrac{dx}{dy}+\\dfrac{x}{1+y^2}=\\dfrac{\\tan^{-1}y}{1+y^2}$. I.F. $=e^{\\tan^{-1}y}$. With $t=\\tan^{-1}y$, $xe^{t}=\\int te^{t}dt=e^{t}(t-1)+C$. So $x=\\tan^{-1}y-1+Ce^{-\\tan^{-1}y}$.",
+      "explanation": "Divide by $(1+y^2)\\,dy$ and take the $x$ term to the left: $\\dfrac{dx}{dy}+\\dfrac{1}{1+y^2}x=\\dfrac{\\tan^{-1}y}{1+y^2}$<br>This is linear in $x$: $\\dfrac{dx}{dy}+Px=Q$, with $P=\\dfrac{1}{1+y^2}$ and $Q=\\dfrac{\\tan^{-1}y}{1+y^2}$.<br>Integrating factor: $\\text{I.F.}=e^{\\int P\\,dy}=e^{\\tan^{-1}y}$<br>Solution formula: $x\\times\\text{I.F.}=\\int Q\\times\\text{I.F.}\\,dy+C$<br>Put $t=\\tan^{-1}y$, so $dt=\\dfrac{dy}{1+y^2}$. Then $xe^t=\\int te^t\\,dt+C$.<br>Integration by parts: $\\int te^t\\,dt=te^t-e^t$, so $xe^t=te^t-e^t+C$.<br>Divide by $e^t$: $x=t-1+Ce^{-t}$<br>Put back $t$: $x=\\tan^{-1}y-1+Ce^{-\\tan^{-1}y}$.",
       "trick": "If $x$ appears only to the first power, treat $x$ as the dependent variable and use $\\dfrac{dx}{dy}+Px=Q$."
     }
   ]

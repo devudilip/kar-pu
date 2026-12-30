@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>9</li><li>3</li><li>81</li><li>27</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 27</p>
-<p class="trick"><b>Trick:</b> $\lim\dfrac{x^n-a^n}{x-a}=na^{n-1}$ directly.</p><div>Using $\lim\dfrac{x^n-a^n}{x-a}=na^{n-1}$: $3(3)^2=27$.</div>
+<p class="trick"><b>Trick:</b> $\lim\dfrac{x^n-a^n}{x-a}=na^{n-1}$ directly.</p><div>Standard limit: $\lim\limits_{x\to a}\dfrac{x^n-a^n}{x-a}=na^{n-1}$, where $n$ is the power and $a$ is the number $x$ approaches.<br>Write $27=3^3$, so the question is $\lim\limits_{x\to3}\dfrac{x^3-3^3}{x-3}$.<br>Here $n=3$ and $a=3$.<br>Limit $=3\times3^{3-1}=3\times9=27$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>2</li><li>0</li><li>1</li><li>$1/2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $1/2$</p>
-<p class="trick"><b>Trick:</b> $1-\cos x\approx x^2/2$ near 0 (standard small-angle expansion).</p><div>$1-\cos x \approx \dfrac{x^2}{2}$ for small $x$, so the limit is $\dfrac12$.</div>
+<p class="trick"><b>Trick:</b> $1-\cos x\approx x^2/2$ near 0 (standard small-angle expansion).</p><div>Identity needed: $1-\cos x=2\sin^2\dfrac x2$.<br>Standard limit needed: $\lim\limits_{\theta\to0}\dfrac{\sin\theta}{\theta}=1$.<br>Put the identity in: $\dfrac{1-\cos x}{x^2}=\dfrac{2\sin^2(x/2)}{x^2}$.<br>Since $x^2=4\left(\dfrac x2\right)^2$, this is $\dfrac24\left(\dfrac{\sin(x/2)}{x/2}\right)^2$.<br>As $x\to0$, the bracket becomes 1, so the limit is $\dfrac24\times1=\dfrac12$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>$-2x^{-3}$</li><li>$x^{-3}$</li><li>$2x^{-3}$</li><li>$-2x^{-1}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $-2x^{-3}$</p>
-<p class="trick"><b>Trick:</b> Power rule works for negative exponents too: bring down, subtract 1.</p><div>By the power rule, $\dfrac{d}{dx}x^n=nx^{n-1}$, so $\dfrac{d}{dx}x^{-2}=-2x^{-3}$.</div>
+<p class="trick"><b>Trick:</b> Power rule works for negative exponents too: bring down, subtract 1.</p><div>Power rule: $\dfrac{d}{dx}x^n=nx^{n-1}$. It works for negative powers too.<br>Here $n=-2$.<br>Bring the power down: $-2$.<br>Reduce the power by 1: $-2-1=-3$.<br>So the derivative is $-2x^{-3}$.<br>The option $-2x^{-1}$ is wrong because it adds 1 to the power instead of subtracting 1.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>0</li><li>$3/5$</li><li>$5/3$</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $3/5$</p>
-<p class="trick"><b>Trick:</b> Equal-degree polynomials at $\infty$: limit = ratio of leading coefficients.</p><div>For equal degree polynomials, the limit is the ratio of leading coefficients: $3/5$.</div>
+<p class="trick"><b>Trick:</b> Equal-degree polynomials at $\infty$: limit = ratio of leading coefficients.</p><div>Fact needed: as $x\to\infty$, $\dfrac1x\to0$ and $\dfrac1{x^2}\to0$.<br>Divide the top and bottom by the highest power, $x^2$:<br>$\dfrac{3x^2+2x+1}{5x^2-x+7}=\dfrac{3+\frac2x+\frac1{x^2}}{5-\frac1x+\frac7{x^2}}$.<br>As $x\to\infty$, this becomes $\dfrac{3+0+0}{5-0+0}=\dfrac35$.<br>Quick way: when the highest power is the same on top and bottom, the limit is the ratio of the numbers in front of it, here $3/5$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$2/3$</li><li>$3/2$</li><li>6</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $3/2$</p>
-<p class="trick"><b>Trick:</b> Replace $\tan(kx)$ and $\sin(mx)$ by $kx$ and $mx$ for small $x$; take the ratio.</p><div>For small $x$, $\tan3x\approx3x$ and $\sin2x\approx2x$, so the limit is $\dfrac{3x}{2x}=\dfrac32$.</div>
+<p class="trick"><b>Trick:</b> Replace $\tan(kx)$ and $\sin(mx)$ by $kx$ and $mx$ for small $x$; take the ratio.</p><div>Standard limits: $\lim\limits_{\theta\to0}\dfrac{\tan\theta}{\theta}=1$ and $\lim\limits_{\theta\to0}\dfrac{\sin\theta}{\theta}=1$.<br>Put the matching angle under each one: $\dfrac{\tan3x}{\sin2x}=\dfrac{\frac{\tan3x}{3x}\times3x}{\frac{\sin2x}{2x}\times2x}$.<br>As $x\to0$, $\dfrac{\tan3x}{3x}\to1$ and $\dfrac{\sin2x}{2x}\to1$.<br>What is left is $\dfrac{3x}{2x}=\dfrac32$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>1</li><li>2</li><li>0</li><li>$1/2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $1/2$</p>
-<p class="trick"><b>Trick:</b> $\tan x-\sin x\approx x^3/2$ for small $x$. Recall this standard expansion.</p><div>$\tan x - \sin x = \sin x\left(\dfrac{1-\cos x}{\cos x}\right)\approx x\cdot\dfrac{x^2/2}{1}=\dfrac{x^3}{2}$, so the limit is $1/2$.</div>
+<p class="trick"><b>Trick:</b> $\tan x-\sin x\approx x^3/2$ for small $x$. Recall this standard expansion.</p><div>Write $\tan x=\dfrac{\sin x}{\cos x}$ and take $\sin x$ common:<br>$\tan x-\sin x=\sin x\left(\dfrac1{\cos x}-1\right)=\dfrac{\sin x(1-\cos x)}{\cos x}$.<br>Divide by $x^3=x\cdot x^2$ and split into three parts: $\dfrac{\sin x}{x}\cdot\dfrac{1-\cos x}{x^2}\cdot\dfrac1{\cos x}$.<br>Standard limits as $x\to0$: $\dfrac{\sin x}{x}\to1$ and $\dfrac{1-\cos x}{x^2}\to\dfrac12$.<br>Also $\dfrac1{\cos x}\to\dfrac1{\cos0}=1$.<br>Limit $=1\times\dfrac12\times1=\dfrac12$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$\ln3$</li><li>$1/3$</li><li>1</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\ln3$</p>
-<p class="trick"><b>Trick:</b> $(a^x-1)/x\to\ln a$ (generalizes the $e^x$ result).</p><div>Just as $\dfrac{e^x-1}{x}\to1$, in general $\dfrac{a^x-1}{x}\to\ln a$; here $a=3$, giving $\ln3$.</div>
+<p class="trick"><b>Trick:</b> $(a^x-1)/x\to\ln a$ (generalizes the $e^x$ result).</p><div>Standard limit: $\lim\limits_{x\to0}\dfrac{a^x-1}{x}=\ln a$, where $a$ is a positive number and $\ln$ is log to base $e$.<br>Why: $a^x=e^{x\ln a}$, so $\dfrac{a^x-1}{x}=\ln a\times\dfrac{e^{x\ln a}-1}{x\ln a}$, and the last fraction goes to 1.<br>Here $a=3$.<br>Limit $=\ln3$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/limits-and-derivatives?tab=practice">Practise all 40 questions free →</a></p>

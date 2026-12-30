@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$6$ sq units</li><li>$7$ sq units</li><li>$12$ sq units</li><li>$3$ sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $6$ sq units</p>
-<p class="trick"><b>Trick:</b> Right-triangle area $=\tfrac12\times$base$\times$height, no determinant needed.</p><div>Right triangle with legs 4 and 3: Area $=\dfrac12\times4\times3=6$.</div>
+<p class="trick"><b>Trick:</b> Right-triangle area $=\tfrac12\times$base$\times$height, no determinant needed.</p><div>The points $(4,0)$ and $(0,3)$ lie on the x-axis and y-axis, and the third point is the origin. So this is a right triangle with the right angle at $(0,0)$.<br>Formula: Area $=\dfrac12\times\text{base}\times\text{height}$.<br>Base along the x-axis $=4$. Height along the y-axis $=3$.<br>Area $=\dfrac12\times4\times3=6$ sq units.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>$\pm2$</li><li>$\pm\sqrt7$</li><li>$\pm3$</li><li>$\pm1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\pm3$</p>
-<p class="trick"><b>Trick:</b> Solve $x^2-1=8$ like a quick quadratic, take the $\pm$ root.</p><div>$x^2-1=8\Rightarrow x^2=9\Rightarrow x=\pm3$.</div>
+<p class="trick"><b>Trick:</b> Solve $x^2-1=8$ like a quick quadratic, take the $\pm$ root.</p><div>Formula for a $2\times2$ determinant: $\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc$.<br>Here the value is $x\times x-1\times1=x^2-1$.<br>The question says this is $8$, so $x^2-1=8$.<br>$x^2=9$.<br>Take the square root, keeping both signs: $x=\pm3$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>$216$</li><li>$36$</li><li>$6$</li><li>$18$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $6$</p>
-<p class="trick"><b>Trick:</b> The diagonal entry of $A(\text{adj}\,A)$ is $|A|$ itself.</p><div>We know $A(\text{adj}\,A)=|A|I$. The given matrix is $6I$. So $|A|=6$.</div>
+<p class="trick"><b>Trick:</b> The diagonal entry of $A(\text{adj}\,A)$ is $|A|$ itself.</p><div>Formula: $A(\text{adj}\,A)=|A|I$, where $\text{adj}\,A$ is the adjoint and $I$ is the identity matrix.<br>So the product has $|A|$ in every diagonal place and $0$ elsewhere.<br>The given matrix is $\begin{pmatrix}6&0&0\\0&6&0\\0&0&6\end{pmatrix}=6I$.<br>Compare $|A|I=6I$: $|A|=6$.<br>The option $216=6^3$ is the determinant of the product matrix, not of $A$.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>no solution</li><li>a unique solution</li><li>only the trivial solution</li><li>infinitely many solutions</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> infinitely many solutions</p>
-<p class="trick"><b>Trick:</b> $\Delta=0$ and one equation is a multiple of the other $\Rightarrow$ infinite solutions.</p><div>The determinant $\begin{vmatrix}2&3\\4&6\end{vmatrix}=12-12=0$, and the second equation is exactly twice the first, so the equations are consistent with infinitely many solutions.</div>
+<p class="trick"><b>Trick:</b> $\Delta=0$ and one equation is a multiple of the other $\Rightarrow$ infinite solutions.</p><div>Rule: two equations have a unique solution only if the determinant $\Delta$ of the coefficients of $x$ and $y$ is not $0$. If $\Delta=0$, there is either no solution or infinitely many.<br>$\Delta=\begin{vmatrix}2&3\\4&6\end{vmatrix}=2\times6-3\times4=0$, so the solution is not unique.<br>Now compare the equations: $2\times(2x+3y=5)$ gives $4x+6y=10$, which is the second equation.<br>Both equations are the same line, so every point on that line is a solution.<br>The system has infinitely many solutions.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$1$</li><li>$\dfrac15$</li><li>$25$</li><li>$5$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $5$</p>
-<p class="trick"><b>Trick:</b> $n=2\Rightarrow|\text{adj}\,A|=|A|^1=|A|$ itself.</p><div>$|\text{adj}\,A|=|A|^{n-1}$ with $n=2$, so $|\text{adj}\,A|=|A|^1=5$.</div>
+<p class="trick"><b>Trick:</b> $n=2\Rightarrow|\text{adj}\,A|=|A|^1=|A|$ itself.</p><div>Formula: $|\text{adj}\,A|=|A|^{n-1}$, where $\text{adj}\,A$ is the adjoint and $n$ is the order of $A$.<br>Here $n=2$ and $|A|=5$.<br>$|\text{adj}\,A|=5^{2-1}=5^1=5$.<br>The option $25$ would be right for a matrix of order 3, where the power is $2$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$\pm7$</li><li>$\pm49$</li><li>$\pm\dfrac17$</li><li>$\pm\sqrt7$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\pm7$</p>
-<p class="trick"><b>Trick:</b> $|\text{adj}\,A|=|A|^{n-1}$. For order 3 it is a square, so $|A|$ can have both signs.</p><div>For order $n$, $|\text{adj}\,A|=|A|^{n-1}$. Here $n=3$, so $|A|^2=49$ and $|A|=\pm7$.</div>
+<p class="trick"><b>Trick:</b> $|\text{adj}\,A|=|A|^{n-1}$. For order 3 it is a square, so $|A|$ can have both signs.</p><div>Formula: $|\text{adj}\,A|=|A|^{n-1}$, where $\text{adj}\,A$ is the adjoint and $n$ is the order of $A$.<br>Here $n=3$, so $|\text{adj}\,A|=|A|^2$.<br>$|A|^2=49$.<br>Both $7^2$ and $(-7)^2$ are $49$, so keep both signs.<br>$|A|=\pm7$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$[1,2]$</li><li>$[2,4]$</li><li>$[0,4]$</li><li>$[-2,2]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $[2,4]$</p>
-<p class="trick"><b>Trick:</b> Expand along a row, then bound the resulting $\cos^2\theta$ term between $0$ and $1$.</p><div>Expanding along the first row gives the value $2+2\cos^2\theta$, which lies between $2$ and $4$ as $\cos^2\theta\in[0,1]$.</div>
+<p class="trick"><b>Trick:</b> Expand along a row, then bound the resulting $\cos^2\theta$ term between $0$ and $1$.</p><div>Expand along row 1: multiply each entry by its $2\times2$ minor, with signs $+,-,+$.<br>First term: $1(1\times1-\cos\theta\times(-\cos\theta))=1+\cos^2\theta$.<br>Second term: $-\cos\theta\,(-\cos\theta\times1-\cos\theta\times(-1))=-\cos\theta\times0=0$.<br>Third term: $1((-\cos\theta)(-\cos\theta)-1\times(-1))=\cos^2\theta+1$.<br>Total $=2+2\cos^2\theta$.<br>$\cos^2\theta$ takes values from $0$ to $1$. So the least value is $2+0=2$ and the greatest is $2+2=4$.<br>The range is $[2,4]$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$10$</li><li>$5$</li><li>$7$</li><li>$15$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $15$</p>
-<p class="trick"><b>Trick:</b> $\begin{vmatrix}1+a&1&1\\1&1+b&1\\1&1&1+c\end{vmatrix}=abc\left(1+\dfrac1a+\dfrac1b+\dfrac1c\right)$ for non-zero $a,b,c$.</p><div>Expanding gives $abc+ab+bc+ca=abc\left(1+\dfrac1a+\dfrac1b+\dfrac1c\right)$. So the value is $5(1+2)=15$.</div>
+<p class="trick"><b>Trick:</b> $\begin{vmatrix}1+a&1&1\\1&1+b&1\\1&1&1+c\end{vmatrix}=abc\left(1+\dfrac1a+\dfrac1b+\dfrac1c\right)$ for non-zero $a,b,c$.</p><div>Expand along row 1:<br>$(1+a)[(1+b)(1+c)-1]-1[(1+c)-1]+1[1-(1+b)]$<br>$=(1+a)(b+c+bc)-c-b$<br>$=b+c+bc+ab+ac+abc-c-b$<br>$=abc+ab+bc+ca$.<br>Take $abc$ outside: $abc\left(1+\dfrac1a+\dfrac1b+\dfrac1c\right)$. For example, $\dfrac{ab}{abc}=\dfrac1c$.<br>Put $abc=5$ and $\dfrac1a+\dfrac1b+\dfrac1c=2$: value $=5(1+2)=15$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/determinants?tab=practice">Practise all 60 questions free →</a></p>

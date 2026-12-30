@@ -48,7 +48,7 @@
 <ol class="opts" type="A"><li>3</li><li>8</li><li>6</li><li>9</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 8</p>
-<p class="trick"><b>Trick:</b> $n$ tosses give $n(S)=2^n$, here $2^3=8$.</p><div>Each toss has 2 outcomes, so $n(S)=2^3=8$.</div>
+<p class="trick"><b>Trick:</b> $n$ tosses give $n(S)=2^n$, here $2^3=8$.</p><div>Multiplication rule of counting: if each step can happen in 2 ways, then $n$ steps can happen in $2^n$ ways.<br>Each toss gives H or T, which is 2 outcomes.<br>For 3 tosses, $n(S)=2\times2\times2=2^3=8$. Here $n(S)$ is the number of sample points.<br>They are HHH, HHT, HTH, THH, HTT, THT, TTH, TTT.<br>The answer is not $2\times3=6$, because we multiply the choices of each toss, we do not add them.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -57,7 +57,7 @@
 <ol class="opts" type="A"><li>$1/12$</li><li>$5/36$</li><li>$1/6$</li><li>$1/9$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $1/6$</p>
-<p class="trick"><b>Trick:</b> Add outcome-counts for each sum below 5 (2,3,4) over 36.</p><div>Sums of 2, 3, 4 occur in $1+2+3=6$ ways out of 36, so $P=6/36=1/6$.</div>
+<p class="trick"><b>Trick:</b> Add outcome-counts for each sum below 5 (2,3,4) over 36.</p><div>$P(E)=\dfrac{\text{number of favourable outcomes}}{\text{total number of outcomes}}$, and two dice give $6\times6=36$ outcomes.<br>Sum less than 5 means the sum is 2, 3 or 4.<br>Sum 2: $(1,1)$, 1 way.<br>Sum 3: $(1,2),(2,1)$, 2 ways.<br>Sum 4: $(1,3),(2,2),(3,1)$, 3 ways.<br>Total $=1+2+3=6$, so $P=\dfrac{6}{36}=\dfrac{1}{6}$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -66,7 +66,7 @@
 <ol class="opts" type="A"><li>$P(A)$ can be negative</li><li>$0 \le P(A) \le 1$</li><li>$P(A) \ge 1$</li><li>$P(A) = 1$ always</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $0 \le P(A) \le 1$</p>
-<p class="trick"><b>Trick:</b> Axiom: every probability lies in $[0,1]$. No calculation needed.</p><div>By the axiomatic definition of probability, every event's probability lies between 0 and 1 inclusive.</div>
+<p class="trick"><b>Trick:</b> Axiom: every probability lies in $[0,1]$. No calculation needed.</p><div>Probability measures how likely an event is. For equally likely outcomes, $P(A)=\dfrac{\text{favourable outcomes}}{\text{total outcomes}}$.<br>Favourable outcomes cannot be fewer than 0, so $P(A)\ge0$. It can never be negative.<br>Favourable outcomes cannot be more than the total, so $P(A)\le1$.<br>So $0\le P(A)\le1$ for every event.<br>The value is 0 for an impossible event and 1 for a sure event. Other events can lie in between, so $P(A)=1$ is not always true.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -75,7 +75,7 @@
 <ol class="opts" type="A"><li>$15/26$</li><li>$3/13$</li><li>$13/26$</li><li>$7/13$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $7/13$</p>
-<p class="trick"><b>Trick:</b> Overlap counting: $P=\dfrac{n(A)+n(B)-n(A\cap B)}{52}$; red+king overlap is 2.</p><div>Red cards $=26$, kings $=4$, red kings $=2$. $P=\dfrac{26+4-2}{52}=\dfrac{28}{52}=\dfrac{7}{13}$.</div>
+<p class="trick"><b>Trick:</b> Overlap counting: $P=\dfrac{n(A)+n(B)-n(A\cap B)}{52}$; red+king overlap is 2.</p><div>Addition theorem: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$, where $A$ is a red card and $B$ is a king.<br>Red cards (hearts and diamonds) $=26$, so $P(A)=\dfrac{26}{52}$.<br>Kings $=4$, so $P(B)=\dfrac{4}{52}$.<br>Red kings $=2$, so $P(A\cap B)=\dfrac{2}{52}$. These 2 cards were counted twice, so we subtract them once.<br>$P(A\cup B)=\dfrac{26+4-2}{52}=\dfrac{28}{52}=\dfrac{7}{13}$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -93,7 +93,7 @@
 <ol class="opts" type="A"><li>0.1</li><li>0.9</li><li>0.2</li><li>0.3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 0.1</p>
-<p class="trick"><b>Trick:</b> Rearrange addition theorem: $P(A\cap B)=P(A)+P(B)-P(A\cup B)$.</p><div>$P(A\cap B)=P(A)+P(B)-P(A\cup B)=0.5+0.4-0.8=0.1$.</div>
+<p class="trick"><b>Trick:</b> Rearrange addition theorem: $P(A\cap B)=P(A)+P(B)-P(A\cup B)$.</p><div>Addition theorem: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.<br>Here $A\cup B$ means $A$ or $B$ (or both) happens, and $A\cap B$ means both happen.<br>Put in the values: $0.8=0.5+0.4-P(A\cap B)$.<br>$0.8=0.9-P(A\cap B)$<br>$P(A\cap B)=0.9-0.8=0.1$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -102,7 +102,7 @@
 <ol class="opts" type="A"><li>$5/3$</li><li>$5/8$</li><li>$3/5$</li><li>$3/8$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $3/8$</p>
-<p class="trick"><b>Trick:</b> Odds $a:b$ in favour $\Rightarrow P=\dfrac{a}{a+b}$.</p><div>Odds $a:b$ give $P=\dfrac{a}{a+b}=\dfrac{3}{3+5}=\dfrac38$.</div>
+<p class="trick"><b>Trick:</b> Odds $a:b$ in favour $\Rightarrow P=\dfrac{a}{a+b}$.</p><div>Odds in favour of an event are $a:b$, where $a$ stands for favourable cases and $b$ for unfavourable cases.<br>Total cases $=a+b$, so $P(\text{event})=\dfrac{a}{a+b}$.<br>Here $a=3$ and $b=5$.<br>$P=\dfrac{3}{3+5}=\dfrac{3}{8}$.<br>$\dfrac{3}{5}$ is wrong because it divides by the unfavourable cases and not by the total.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -111,7 +111,7 @@
 <ol class="opts" type="A"><li>1.1</li><li>0.3</li><li>0.7</li><li>0.4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 0.3</p>
-<p class="trick"><b>Trick:</b> Mutually exclusive: $P(B)=P(A\cup B)-P(A)$.</p><div>For mutually exclusive events, $P(A\cup B)=P(A)+P(B) \Rightarrow 0.7=0.4+P(B) \Rightarrow P(B)=0.3$.</div>
+<p class="trick"><b>Trick:</b> Mutually exclusive: $P(B)=P(A\cup B)-P(A)$.</p><div>Addition theorem: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.<br>Mutually exclusive means $A$ and $B$ cannot happen together, so $P(A\cap B)=0$.<br>The formula becomes $P(A\cup B)=P(A)+P(B)$.<br>Put in the values: $0.7=0.4+P(B)$.<br>$P(B)=0.7-0.4=0.3$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/probability-1?tab=practice">Practise all 40 questions free →</a></p>

@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$d=\\sqrt{3^2+4^2+0^2}=\\sqrt{25}=5$.",
+      "explanation": "Distance formula in 3D: $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$, where $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ are the two points.<br>Differences: $4-1=3$, $6-2=4$, $3-3=0$.<br>$d=\\sqrt{3^2+4^2+0^2}=\\sqrt{9+16+0}$<br>$d=\\sqrt{25}=5$.<br>The option 25 is $d^2$. Remember to take the square root.",
       "trick": "$d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2+(\\Delta z)^2}$. Just extend Pythagoras to 3D."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$d=\\sqrt{4+9+36}=\\sqrt{49}=7$.",
+      "explanation": "Distance of a point $(x,y,z)$ from the origin $(0,0,0)$: $d=\\sqrt{x^2+y^2+z^2}$.<br>Here $x=2$, $y=-3$, $z=6$.<br>$d=\\sqrt{2^2+(-3)^2+6^2}$<br>$d=\\sqrt{4+9+36}=\\sqrt{49}=7$.<br>The square of $-3$ is $+9$, so the minus sign does not matter here.",
       "trick": "Distance from origin $=\\sqrt{x^2+y^2+z^2}$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Midpoint $=\\left(\\dfrac{2+4}{2},\\dfrac{-3+1}{2},\\dfrac{4-2}{2}\\right)=(3,-1,1)$.",
+      "explanation": "Midpoint formula: the midpoint of $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ is $\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2},\\dfrac{z_1+z_2}{2}\\right)$. Each coordinate is the average of the two values.<br>$x=\\dfrac{2+4}{2}=3$<br>$y=\\dfrac{-3+1}{2}=\\dfrac{-2}{2}=-1$<br>$z=\\dfrac{4+(-2)}{2}=\\dfrac{2}{2}=1$<br>The midpoint is $(3,-1,1)$.",
       "trick": "Midpoint = average of each coordinate pair."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$x=\\dfrac{2(3)+3(1)}{5}=\\dfrac95$, $y=\\dfrac{2(4)+3(-2)}{5}=\\dfrac25$, $z=\\dfrac{2(-5)+3(3)}{5}=-\\dfrac15$.",
+      "explanation": "Section formula (internal division): the point dividing the join of $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ in the ratio $m:n$ has $x=\\dfrac{mx_2+nx_1}{m+n}$. The same form gives $y$ and $z$.<br>Here $m=2$, $n=3$, so $m+n=5$. Note that $m$ multiplies the second point.<br>$x=\\dfrac{2(3)+3(1)}{5}=\\dfrac{6+3}{5}=\\dfrac95$<br>$y=\\dfrac{2(4)+3(-2)}{5}=\\dfrac{8-6}{5}=\\dfrac25$<br>$z=\\dfrac{2(-5)+3(3)}{5}=\\dfrac{-10+9}{5}=-\\dfrac15$<br>The point is $(9/5,\\ 2/5,\\ -1/5)$.",
       "trick": "Section formula: $\\dfrac{mx_2+nx_1}{m+n}$ for each coordinate."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$l=m=n$ and $l^2+m^2+n^2=1 \\Rightarrow 3l^2=1 \\Rightarrow l=\\dfrac{1}{\\sqrt3}$.",
+      "explanation": "Direction cosines $l,m,n$ are the cosines of the angles the line makes with the $x$, $y$ and $z$ axes. They always satisfy $l^2+m^2+n^2=1$.<br>Equal angles have equal cosines, so $l=m=n$.<br>Put this in: $l^2+l^2+l^2=1$, so $3l^2=1$.<br>$l^2=\\dfrac13$, so $l=\\dfrac{1}{\\sqrt3}$ (taking the positive value).<br>The direction cosines are $\\left(\\dfrac1{\\sqrt3},\\dfrac1{\\sqrt3},\\dfrac1{\\sqrt3}\\right)$.<br>$(1,1,1)$ gives $1+1+1=3$, not 1, so these are direction ratios and not direction cosines.",
       "trick": "Equal angles $\\Rightarrow l=m=n=\\pm1/\\sqrt3$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Dr's $=(4-1,\\,-2-2,\\,1-(-3))=(3,-4,4)$.",
+      "explanation": "Direction ratios are three numbers that show the direction of a line. For the line joining $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ they are $(x_2-x_1,\\ y_2-y_1,\\ z_2-z_1)$.<br>$x_2-x_1=4-1=3$<br>$y_2-y_1=-2-2=-4$<br>$z_2-z_1=1-(-3)=1+3=4$<br>The direction ratios are $(3,-4,4)$.",
       "trick": "Dr's of $PQ$ = coordinates of $Q$ minus coordinates of $P$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Magnitude $=\\sqrt{4+9+36}=7$; dc's $=\\left(\\dfrac27,\\dfrac37,-\\dfrac67\\right)$.",
+      "explanation": "If $a,b,c$ are the direction ratios of a line, its direction cosines are $l=\\dfrac{a}{r}$, $m=\\dfrac{b}{r}$, $n=\\dfrac{c}{r}$, where $r=\\sqrt{a^2+b^2+c^2}$.<br>Here $a=2$, $b=3$, $c=-6$.<br>$r=\\sqrt{2^2+3^2+(-6)^2}=\\sqrt{4+9+36}=\\sqrt{49}=7$<br>Divide each direction ratio by 7 and keep its sign.<br>Direction cosines $=\\left(\\dfrac27,\\dfrac37,-\\dfrac67\\right)$.",
       "trick": "Divide each direction ratio by $\\sqrt{a^2+b^2+c^2}$ to get dc's."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$a_1a_2+b_1b_2+c_1c_2 = 2(1)+(-1)(2)+2(0) = 0$, so the lines are perpendicular.",
+      "explanation": "Condition for perpendicular lines: two lines with direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$ are perpendicular if $a_1a_2+b_1b_2+c_1c_2=0$. This sum is the top part of the $\\cos\\theta$ formula, and $\\cos90^\\circ=0$.<br>Put in $(2,-1,2)$ and $(1,2,0)$.<br>$2(1)+(-1)(2)+2(0)=2-2+0=0$<br>The sum is 0, so the lines are perpendicular.<br>They are not parallel, because $\\dfrac21$ and $\\dfrac{-1}{2}$ are not equal.",
       "trick": "Perpendicular check: $a_1a_2+b_1b_2+c_1c_2=0$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$(2,4,-6) = 2\\times(1,2,-3)$, so the direction ratios are proportional: the lines are parallel.",
+      "explanation": "Condition for parallel lines: two lines are parallel if their direction ratios are proportional, that is $\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}=\\dfrac{c_1}{c_2}$.<br>$\\dfrac21=2$, $\\dfrac42=2$, $\\dfrac{-6}{-3}=2$<br>All three ratios are equal, so the lines have the same direction and are parallel.<br>To call them coincident (the same line) we would also need a common point. No point is given, so the answer is parallel.",
       "trick": "Parallel check: one triple is a scalar multiple of the other."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "On the $YZ$-plane, $x=0$. For ratio $k:1$, $x=\\dfrac{3k+2}{k+1}=0 \\Rightarrow k=-\\dfrac23$, i.e. ratio $-2:3$ (external division).",
+      "explanation": "Every point on the $YZ$-plane has $x=0$, so we use only the $x$-coordinates, 2 and 3.<br>Section formula: a point dividing the join in the ratio $k:1$ has $x=\\dfrac{k\\,x_2+x_1}{k+1}$.<br>Put $x_1=2$, $x_2=3$ and $x=0$: $\\dfrac{3k+2}{k+1}=0$.<br>So $3k+2=0$, which gives $k=-\\dfrac23$.<br>The ratio is $-2:3$.<br>The minus sign means external division: both points have positive $x$, so the plane meets the line outside the segment.",
       "trick": "Plane $x=0$ divides in ratio $-x_1:x_2$ (external if $x_1,x_2$ have the same sign, internal if their signs differ)."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The $xy$, $yz$ and $zx$ planes are all common to only one point: the origin $(0,0,0)$.",
+      "explanation": "Each coordinate plane has one coordinate equal to zero.<br>On the $xy$-plane, $z=0$. On the $yz$-plane, $x=0$. On the $zx$-plane, $y=0$.<br>A point on all three planes must have $x=0$, $y=0$ and $z=0$ together.<br>The only such point is $(0,0,0)$, the origin.<br>An axis is where only two of the planes meet. For example, the $xy$ and $zx$ planes meet in the $x$-axis.",
       "trick": "All three coordinate planes meet only at the origin."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$k^2+k^2+k^2=1 \\Rightarrow 3k^2=1 \\Rightarrow k=\\pm\\dfrac{1}{\\sqrt3}$ (negative dc's represent the opposite direction).",
+      "explanation": "Direction cosines $l,m,n$ are the cosines of the angles a line makes with the three axes. They always satisfy $l^2+m^2+n^2=1$.<br>Here $l=m=n=k$, so $k^2+k^2+k^2=1$.<br>$3k^2=1$, so $k^2=\\dfrac13$.<br>Taking the square root gives both signs: $k=\\pm\\dfrac{1}{\\sqrt3}$.<br>Both signs are allowed because a line can be taken in two opposite directions.",
       "trick": "$3k^2=1\\Rightarrow k=\\pm1/\\sqrt3$. Don't forget both signs."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Distance from the $x$-axis $=\\sqrt{y^2+z^2}=\\sqrt{16+25}=\\sqrt{41}$.",
+      "explanation": "Distance of a point $(x,y,z)$ from the $x$-axis is $\\sqrt{y^2+z^2}$.<br>Reason: the nearest point on the $x$-axis is $(x,0,0)$. It has the same $x$, so only $y$ and $z$ count in the distance.<br>Here $y=4$ and $z=5$.<br>Distance $=\\sqrt{4^2+5^2}=\\sqrt{16+25}=\\sqrt{41}$.<br>$\\sqrt{50}$ is the distance from the origin, not from the $x$-axis.",
       "trick": "Distance from $x$-axis $=\\sqrt{y^2+z^2}$ (drop the $x$)."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Cross product $(1,-2,-2)\\times(0,2,1) = \\big((-2)(1)-(-2)(2),\\,(-2)(0)-(1)(1),\\,(1)(2)-(-2)(0)\\big) = (2,-1,2)$.",
+      "explanation": "The cross product of two directions gives a direction perpendicular to both. For $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$ it is $(b_1c_2-c_1b_2,\\ c_1a_2-a_1c_2,\\ a_1b_2-b_1a_2)$.<br>Here the two directions are $(1,-2,-2)$ and $(0,2,1)$.<br>First: $(-2)(1)-(-2)(2)=-2+4=2$<br>Second: $(-2)(0)-(1)(1)=0-1=-1$<br>Third: $(1)(2)-(-2)(0)=2-0=2$<br>The direction ratios are $(2,-1,2)$.<br>Check: $2(1)+(-1)(-2)+2(-2)=0$ and $2(0)+(-1)(2)+2(1)=0$, so it is perpendicular to both.",
       "trick": "Perpendicular to both lines $\\Rightarrow$ take their cross product."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The 3D distance formula extends the 2D one by adding the squared difference of $z$-coordinates under the root.",
+      "explanation": "The distance formula comes from Pythagoras' theorem.<br>In 2D, $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.<br>In 3D there is also a height difference $z_2-z_1$, so its square is added under the root.<br>$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$<br>The other options are wrong because one does not square the differences, one has no square root (it gives $d^2$), and one adds the coordinates instead of subtracting them.",
       "trick": "3D distance = 2D formula plus $(\\Delta z)^2$ under the root."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Direction cosines are the direction ratios divided by the magnitude $\\sqrt{a^2+b^2+c^2}$.",
+      "explanation": "Direction ratios $a,b,c$ are proportional to the direction cosines $l,m,n$. So $l=ka$, $m=kb$, $n=kc$ for some number $k$.<br>Direction cosines always satisfy $l^2+m^2+n^2=1$.<br>Put these in: $k^2(a^2+b^2+c^2)=1$.<br>So $k=\\dfrac{1}{\\sqrt{a^2+b^2+c^2}}$ (taking the positive value).<br>Then $l=ka=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$.",
       "trick": "$l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$ (dr divided by magnitude)."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Dr's $=(3,4,12)$; magnitude $=\\sqrt{9+16+144}=13$, giving dc's $\\left(\\dfrac3{13},\\dfrac4{13},\\dfrac{12}{13}\\right)$.",
+      "explanation": "Step 1: find the direction ratios of $PQ$. They are $Q$ minus $P$.<br>$(4-1,\\ 6-2,\\ 15-3)=(3,4,12)$<br>Step 2: find $r=\\sqrt{a^2+b^2+c^2}$, where $a,b,c$ are the direction ratios. This is the length $PQ$.<br>$r=\\sqrt{3^2+4^2+12^2}=\\sqrt{9+16+144}=\\sqrt{169}=13$<br>Step 3: direction cosines are $\\left(\\dfrac{a}{r},\\dfrac{b}{r},\\dfrac{c}{r}\\right)$.<br>This gives $\\left(\\dfrac3{13},\\dfrac4{13},\\dfrac{12}{13}\\right)$.",
       "trick": "Find dr's $=Q-P$, then divide each by their magnitude."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Distance from the $y$-axis $=\\sqrt{x^2+z^2}=\\sqrt{9+25}=\\sqrt{34}$.",
+      "explanation": "Distance of a point $(x,y,z)$ from the $y$-axis is $\\sqrt{x^2+z^2}$.<br>Reason: the nearest point on the $y$-axis is $(0,y,0)$. It has the same $y$, so only $x$ and $z$ count in the distance.<br>Here $x=3$ and $z=5$.<br>Distance $=\\sqrt{3^2+5^2}=\\sqrt{9+25}=\\sqrt{34}$.<br>$\\sqrt{50}$ is the distance from the origin, not from the $y$-axis.",
       "trick": "Distance from $y$-axis $=\\sqrt{x^2+z^2}$ (drop the $y$)."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Centroid $=\\left(\\dfrac{1+3+5}{3},\\dfrac{2+4+6}{3},\\dfrac{3+5+1}{3}\\right)=(3,4,3)$.",
+      "explanation": "The centroid is the point where the three medians of a triangle meet. Its coordinates are the averages of the coordinates of the vertices: $\\left(\\dfrac{x_1+x_2+x_3}{3},\\dfrac{y_1+y_2+y_3}{3},\\dfrac{z_1+z_2+z_3}{3}\\right)$.<br>$x=\\dfrac{1+3+5}{3}=\\dfrac93=3$<br>$y=\\dfrac{2+4+6}{3}=\\dfrac{12}{3}=4$<br>$z=\\dfrac{3+5+1}{3}=\\dfrac93=3$<br>The centroid is $(3,4,3)$.<br>$(9,12,9)$ is only the sum. It still has to be divided by 3.",
       "trick": "Centroid = average of the three vertices' coordinates, componentwise."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "External division formula: $x=\\dfrac{2(5)-1(2)}{2-1}=8$, similarly $y=9, z=10$.",
+      "explanation": "Section formula (external division): the point dividing the join of $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ externally in the ratio $m:n$ has $x=\\dfrac{mx_2-nx_1}{m-n}$. The same form gives $y$ and $z$.<br>Here $m=2$, $n=1$, so $m-n=1$.<br>$x=\\dfrac{2(5)-1(2)}{1}=10-2=8$<br>$y=\\dfrac{2(6)-1(3)}{1}=12-3=9$<br>$z=\\dfrac{2(7)-1(4)}{1}=14-4=10$<br>The point is $(8,9,10)$.<br>$(4,5,6)$ is the answer for internal division, where the signs are plus.",
       "trick": "External division: same formula but with a minus sign, $\\dfrac{mx_2-nx_1}{m-n}$."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "On the $XZ$-plane, $y=0$. For ratio $m:n$ from the first to second point, $\\dfrac{m(-5)+n(2)}{m+n}=0 \\Rightarrow m/n=2/5$, i.e. ratio $2:5$.",
+      "explanation": "Every point on the $XZ$-plane has $y=0$, so we use only the $y$-coordinates, 2 and $-5$.<br>Section formula: a point dividing the join in the ratio $m:n$ has $y=\\dfrac{my_2+ny_1}{m+n}$.<br>Put $y_1=2$, $y_2=-5$ and $y=0$: $\\dfrac{-5m+2n}{m+n}=0$.<br>So $-5m+2n=0$, which gives $5m=2n$.<br>$\\dfrac{m}{n}=\\dfrac25$, so the ratio is $2:5$.<br>It is positive, so the plane cuts the segment internally.",
       "trick": "Plane $y=0$: set the $y$-section-formula expression to zero, solve $m:n$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The $x$-axis points purely in the $x$-direction, so its direction ratios are $(1,0,0)$.",
+      "explanation": "Direction ratios of a line are the differences between the coordinates of any two points on it.<br>Take two points on the $x$-axis: $(0,0,0)$ and $(1,0,0)$.<br>Differences: $(1-0,\\ 0-0,\\ 0-0)=(1,0,0)$.<br>Along the $x$-axis only $x$ changes, while $y$ and $z$ stay 0. So the direction ratios are $(1,0,0)$.<br>$(0,1,0)$ belongs to the $y$-axis and $(0,0,1)$ to the $z$-axis.",
       "trick": "$x$-axis direction ratios are simply $(1,0,0)$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$l=\\cos90^\\circ=0$, $m=\\cos60^\\circ=0.5$, $n=\\cos30^\\circ=\\sqrt3/2$.",
+      "explanation": "If a line makes angles $\\alpha,\\beta,\\gamma$ with the $x$, $y$ and $z$ axes, its direction cosines are $l=\\cos\\alpha$, $m=\\cos\\beta$, $n=\\cos\\gamma$.<br>$l=\\cos90^\\circ=0$<br>$m=\\cos60^\\circ=0.5$<br>$n=\\cos30^\\circ=\\dfrac{\\sqrt3}{2}$<br>In the order $x,y,z$ the direction cosines are $(0,0.5,\\sqrt3/2)$.<br>Check: $0+\\dfrac14+\\dfrac34=1$, as it should be for direction cosines.",
       "trick": "$l=\\cos\\alpha,\\ m=\\cos\\beta,\\ n=\\cos\\gamma$. Plug angles in directly."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$l^2+m^2+n^2=1 \\Rightarrow \\dfrac19+\\dfrac49+n^2=1 \\Rightarrow n^2=\\dfrac49 \\Rightarrow n=\\dfrac23$.",
+      "explanation": "The direction cosines $l,m,n$ of any line satisfy $l^2+m^2+n^2=1$.<br>Put in $l=\\dfrac13$ and $m=\\dfrac23$: $\\dfrac19+\\dfrac49+n^2=1$.<br>$n^2=1-\\dfrac59=\\dfrac49$<br>$n=\\pm\\dfrac23$. The question asks for the positive value, so $n=\\dfrac23$.<br>The option $4/9$ is $n^2$, not $n$.",
       "trick": "Use $l^2+m^2+n^2=1$ to solve for the missing dc."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Direction ratios of both $(1,2,3)$-$(4,5,6)$ and $(4,5,6)$-$(7,8,9)$ are $(3,3,3)$, so the three points lie on the same line.",
+      "explanation": "Collinear means the points lie on one straight line. Points $A,B,C$ are collinear if the direction ratios of $AB$ and $BC$ are proportional, because $B$ is on both lines.<br>Let $A(1,2,3)$, $B(4,5,6)$, $C(7,8,9)$. Direction ratios are the differences of coordinates.<br>$AB$: $(4-1,\\ 5-2,\\ 6-3)=(3,3,3)$<br>$BC$: $(7-4,\\ 8-5,\\ 9-6)=(3,3,3)$<br>Both have the same direction and share the point $B$, so they are the same line.<br>The points are collinear, and no triangle is formed.",
       "trick": "Same direction ratios between consecutive pairs $\\Rightarrow$ collinear."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$d=\\sqrt{1+4+4}=\\sqrt9=3$.",
+      "explanation": "Distance of a point $(x,y,z)$ from the origin $(0,0,0)$: $d=\\sqrt{x^2+y^2+z^2}$.<br>Here $x=1$, $y=2$, $z=2$.<br>$d=\\sqrt{1^2+2^2+2^2}=\\sqrt{1+4+4}$<br>$d=\\sqrt9=3$.<br>The option 9 is $d^2$. Remember to take the square root.",
       "trick": "Distance from origin $=\\sqrt{x^2+y^2+z^2}$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$d=\\sqrt{0^2+(-4)^2+3^2}=\\sqrt{16+9}=5$.",
+      "explanation": "Distance formula in 3D: $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$, where $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ are the two points.<br>$x_2-x_1=0-0=0$<br>$y_2-y_1=-1-3=-4$<br>$z_2-z_1=1-(-2)=3$<br>$d=\\sqrt{0^2+(-4)^2+3^2}=\\sqrt{16+9}=\\sqrt{25}=5$.",
       "trick": "$d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2+(\\Delta z)^2}$; here $\\Delta x=0$ drops out."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Magnitude $=\\sqrt{4+4+1}=3$; dc's $=\\left(\\dfrac23,-\\dfrac23,\\dfrac13\\right)$.",
+      "explanation": "If $a,b,c$ are the direction ratios of a line, its direction cosines are $\\left(\\dfrac{a}{r},\\dfrac{b}{r},\\dfrac{c}{r}\\right)$, where $r=\\sqrt{a^2+b^2+c^2}$.<br>Here $a=2$, $b=-2$, $c=1$.<br>$r=\\sqrt{2^2+(-2)^2+1^2}=\\sqrt{4+4+1}=\\sqrt9=3$<br>Divide each direction ratio by 3 and keep its sign.<br>Direction cosines $=(2/3,-2/3,1/3)$.",
       "trick": "Dc's = dr's divided by $\\sqrt{a^2+b^2+c^2}$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Magnitude $=\\sqrt{4+25+16}=\\sqrt{45}=3\\sqrt5$; $l+m+n=\\dfrac{2+5-4}{3\\sqrt5}=\\dfrac{3}{3\\sqrt5}=\\dfrac{1}{\\sqrt5}$.",
+      "explanation": "If $a,b,c$ are the direction ratios, the direction cosines are $l=\\dfrac{a}{r}$, $m=\\dfrac{b}{r}$, $n=\\dfrac{c}{r}$, where $r=\\sqrt{a^2+b^2+c^2}$.<br>Here $a=2$, $b=5$, $c=-4$.<br>$r=\\sqrt{4+25+16}=\\sqrt{45}=\\sqrt{9\\times5}=3\\sqrt5$<br>All three have the same denominator, so $l+m+n=\\dfrac{a+b+c}{r}$.<br>$l+m+n=\\dfrac{2+5-4}{3\\sqrt5}=\\dfrac{3}{3\\sqrt5}=\\dfrac{1}{\\sqrt5}$.",
       "trick": "Find magnitude first, then sum the dc's over that one magnitude."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Distance from the $z$-axis $=\\sqrt{x^2+y^2}=\\sqrt{36+64}=10$.",
+      "explanation": "Distance of a point $(x,y,z)$ from the $z$-axis is $\\sqrt{x^2+y^2}$.<br>Reason: the nearest point on the $z$-axis is $(0,0,z)$. It has the same $z$, so only $x$ and $y$ count in the distance.<br>Here $x=6$ and $y=8$.<br>Distance $=\\sqrt{6^2+8^2}=\\sqrt{36+64}=\\sqrt{100}=10$.",
       "trick": "Distance from $z$-axis $=\\sqrt{x^2+y^2}$ (drop the $z$)."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For ratio $m:n$ from the first point, $\\dfrac{m(1)+n(3)}{m+n}=2 \\Rightarrow m+3n=2m+2n \\Rightarrow m=n$, i.e. ratio $1:1$ (the midpoint).",
+      "explanation": "Section formula: a point dividing the join of two points in the ratio $m:n$ has $x=\\dfrac{mx_2+nx_1}{m+n}$, where $x_1$ and $x_2$ are the $x$-coordinates of the first and second points.<br>Here $x_1=3$, $x_2=1$ and the point $P$ has $x=2$.<br>$\\dfrac{m(1)+n(3)}{m+n}=2$<br>$m+3n=2m+2n$<br>$n=m$, so the ratio $m:n$ is $1:1$.<br>Quick way: 2 is exactly halfway between 3 and 1, so $P$ is the midpoint.",
       "trick": "Set the section-formula $x$-expression equal to the known $x$-coordinate, solve $m:n$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Direction cosines must satisfy $l^2+m^2+n^2=1$. Only $\\left(-\\dfrac1{\\sqrt3},-\\dfrac1{\\sqrt3},-\\dfrac1{\\sqrt3}\\right)$ gives $3\\times\\dfrac13=1$; the others do not.",
+      "explanation": "Direction cosines $l,m,n$ of a line must satisfy $l^2+m^2+n^2=1$. Test each option.<br>$(0.5,0.5,0.5)$: $0.25+0.25+0.25=0.75$, not 1.<br>$(2,2,2)$: $4+4+4=12$, not 1.<br>$(1,1,1)$: $1+1+1=3$, not 1.<br>$\\left(-\\dfrac1{\\sqrt3},-\\dfrac1{\\sqrt3},-\\dfrac1{\\sqrt3}\\right)$: $\\dfrac13+\\dfrac13+\\dfrac13=1$, so this one is right.<br>Negative values are allowed, because the cosine of an angle greater than $90^\\circ$ is negative.",
       "trick": "Check $l^2+m^2+n^2=1$ for each option. Only one satisfies it."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\cos\\theta=\\dfrac{1(2)+2(2)+(-2)(1)}{\\sqrt{1+4+4}\\sqrt{4+4+1}}=\\dfrac{4}{3\\times3}=\\dfrac49$.",
+      "explanation": "Angle $\\theta$ between two lines with direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$:<br>$\\cos\\theta=\\dfrac{a_1a_2+b_1b_2+c_1c_2}{\\sqrt{a_1^2+b_1^2+c_1^2}\\ \\sqrt{a_2^2+b_2^2+c_2^2}}$<br>Top: $1(2)+2(2)+(-2)(1)=2+4-2=4$<br>First root: $\\sqrt{1^2+2^2+(-2)^2}=\\sqrt9=3$<br>Second root: $\\sqrt{2^2+2^2+1^2}=\\sqrt9=3$<br>$\\cos\\theta=\\dfrac{4}{3\\times3}=\\dfrac49$, which is $4/9$.",
       "trick": "$\\cos\\theta=\\dfrac{a_1a_2+b_1b_2+c_1c_2}{|\\vec{d_1}||\\vec{d_2}|}$ (dot product over magnitudes)."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The distance formula from the origin is the square root of the sum of the squares of the coordinates.",
+      "explanation": "Distance formula between two points: $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$.<br>The origin is $(0,0,0)$ and the other point is $(x,y,z)$.<br>$d=\\sqrt{(x-0)^2+(y-0)^2+(z-0)^2}$<br>$d=\\sqrt{x^2+y^2+z^2}$<br>The option $x^2+y^2+z^2$ has no square root, so it is $d^2$ and not $d$.",
       "trick": "Distance from origin: just $\\sqrt{x^2+y^2+z^2}$, no shortcuts needed."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Dr's $=(2-2,3-3,4-(-1))=(0,0,5)$, proportional to $(0,0,1)$: the line is parallel to the $z$-axis.",
+      "explanation": "Direction ratios of the line joining two points are the differences of their coordinates: $(x_2-x_1,\\ y_2-y_1,\\ z_2-z_1)$.<br>$x_2-x_1=2-2=0$<br>$y_2-y_1=3-3=0$<br>$z_2-z_1=4-(-1)=5$<br>So the direction ratios are $(0,0,5)$.<br>Multiplying or dividing all three by the same number does not change the direction. Dividing by 5 gives $(0,0,1)$.<br>Only $z$ changes, so the line is parallel to the $z$-axis.",
       "trick": "Only $z$ changes between the points $\\Rightarrow$ line is parallel to $z$-axis."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$1(2)+(-2)(3)+1(4) = 2-6+4=0$, so the lines are perpendicular.",
+      "explanation": "Condition for perpendicular lines: two lines with direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$ are perpendicular if $a_1a_2+b_1b_2+c_1c_2=0$. This sum is the top part of the $\\cos\\theta$ formula, and $\\cos90^\\circ=0$.<br>Put in $(1,-2,1)$ and $(2,3,4)$.<br>$1(2)+(-2)(3)+1(4)=2-6+4=0$<br>The sum is 0, so the lines are perpendicular.<br>They are not parallel or coincident, because $\\dfrac12$ and $\\dfrac{-2}{3}$ are not equal.",
       "trick": "Dot product of dr's $=0$ means perpendicular."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Let the point be $(0,0,z)$. Setting the squared distances equal: $5+(z-3)^2=13+(z-1)^2 \\Rightarrow -4z=0 \\Rightarrow z=0$, giving $(0,0,0)$.",
+      "explanation": "Every point on the $z$-axis has $x=0$ and $y=0$, so let the point be $(0,0,z)$.<br>Equidistant means equal distances. Use the distance formula and set the squared distances equal.<br>Squared distance to $(1,2,3)$: $1^2+2^2+(z-3)^2=5+z^2-6z+9=z^2-6z+14$<br>Squared distance to $(3,2,1)$: $3^2+2^2+(z-1)^2=13+z^2-2z+1=z^2-2z+14$<br>Equate: $z^2-6z+14=z^2-2z+14$<br>$-6z=-2z$, so $-4z=0$ and $z=0$.<br>The point is $(0,0,0)$.",
       "trick": "Point on $z$-axis is $(0,0,z)$; equate squared distances to the two points."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The $xy$, $yz$ and $zx$ planes together divide space into 8 octants.",
+      "explanation": "An octant is one of the regions of space made by the three coordinate planes. Each plane separates positive values of one coordinate from negative values.<br>So $x$ can be positive or negative (2 ways), and the same is true for $y$ and $z$.<br>Number of regions $=2\\times2\\times2=8$.<br>The option 4 is the number of quadrants in a 2D plane, where there are only two coordinates.",
       "trick": "Three coordinate planes always split space into 8 octants."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The $z$-axis points purely in the $z$-direction, so its direction cosines are $(0,0,1)$.",
+      "explanation": "Direction cosines are the cosines of the angles a line makes with the $x$, $y$ and $z$ axes.<br>The $z$-axis makes $90^\\circ$ with the $x$-axis, $90^\\circ$ with the $y$-axis and $0^\\circ$ with itself.<br>$l=\\cos90^\\circ=0$<br>$m=\\cos90^\\circ=0$<br>$n=\\cos0^\\circ=1$<br>The direction cosines are $(0,0,1)$.",
       "trick": "$z$-axis direction cosines are simply $(0,0,1)$."
     }
   ]

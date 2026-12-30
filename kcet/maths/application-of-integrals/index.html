@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$2\pi$ sq units</li><li>$4\pi$ sq units</li><li>$16\pi$ sq units</li><li>$8\pi$ sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $4\pi$ sq units</p>
-<p class="trick"><b>Trick:</b> Quadrant of a circle is always $\pi r^2/4$. No integration needed.</p><div>Full circle area $=\pi r^2=16\pi$; first quadrant is a quarter: $16\pi/4=4\pi$.</div>
+<p class="trick"><b>Trick:</b> Quadrant of a circle is always $\pi r^2/4$. No integration needed.</p><div>A circle with centre at the origin is $x^2+y^2=r^2$, where $r$ is the radius. Its area is $\pi r^2$.<br>Here $r^2=16$, so $r=4$.<br>Full circle area $=\pi\times16=16\pi$.<br>The x-axis and y-axis cut the circle into 4 equal parts, one in each quadrant.<br>First quadrant area $=\dfrac{16\pi}{4}=4\pi$ sq units.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>2 sq units</li><li>8 sq units</li><li>6 sq units</li><li>4 sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 4 sq units</p>
-<p class="trick"><b>Trick:</b> Check the sign first: if $f(x)>0$ throughout, integrate directly, no splitting.</p><div>Since $y=x+2>0$ throughout $[-1,1]$, $A=\int_{-1}^1(x+2)\,dx=\left[\dfrac{x^2}{2}+2x\right]_{-1}^1=2.5-(-1.5)=4$.</div>
+<p class="trick"><b>Trick:</b> Check the sign first: if $f(x)>0$ throughout, integrate directly, no splitting.</p><div>Area under a curve: $A=\int_a^b y\,dx$, when $y$ is not negative between $a$ and $b$.<br>At $x=-1$, $y=1$, and at $x=1$, $y=3$. The line stays above the x-axis, so there is no need to split.<br>$A=\int_{-1}^1(x+2)\,dx=\left[\dfrac{x^2}{2}+2x\right]_{-1}^1$.<br>At $x=1$: $\dfrac12+2=\dfrac52$.<br>At $x=-1$: $\dfrac12-2=-\dfrac32$.<br>$A=\dfrac52-\left(-\dfrac32\right)=4$ sq units.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$2\pi$ sq units</li><li>$\pi/2$ sq units</li><li>$4\pi$ sq units</li><li>$\pi$ sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\pi$ sq units</p>
-<p class="trick"><b>Trick:</b> Quarter-circle shortcut: $\pi r^2/4$, here with $r=2$.</p><div>Quarter circle area $=\pi r^2/4=\pi(4)/4=\pi$.</div>
+<p class="trick"><b>Trick:</b> Quarter-circle shortcut: $\pi r^2/4$, here with $r=2$.</p><div>Squaring $y=\sqrt{4-x^2}$ gives $x^2+y^2=4$. This is a circle $x^2+y^2=r^2$ with radius $r=2$.<br>The square root makes $y$ positive or zero, and $x$ goes from 0 to 2, so the region is the first-quadrant quarter of the circle.<br>Area of a full circle $=\pi r^2=\pi\times2^2=4\pi$.<br>Quarter circle area $=\dfrac{4\pi}{4}=\pi$ sq units.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$\dfrac{8}{3}$ sq units</li><li>$\dfrac{4}{3}$ sq units</li><li>$\dfrac{16}{3}$ sq units</li><li>4 sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{8}{3}$ sq units</p>
-<p class="trick"><b>Trick:</b> Two parabolas: equate to find intersections, then $\int(\text{upper}-\text{lower})$.</p><div>They meet where $x^2=4x-x^2\Rightarrow x=0,2$. $A=\int_0^2[(4x-x^2)-x^2]dx=\int_0^2(4x-2x^2)dx=\left[2x^2-\dfrac{2x^3}{3}\right]_0^2=8-\dfrac{16}{3}=\dfrac{8}{3}$.</div>
+<p class="trick"><b>Trick:</b> Two parabolas: equate to find intersections, then $\int(\text{upper}-\text{lower})$.</p><div>Area between two curves: $A=\int_a^b(\text{upper}-\text{lower})\,dx$, where $a$ and $b$ are the x-values at which they meet.<br>Meeting points: $x^2=4x-x^2$ gives $2x^2-4x=0$, so $2x(x-2)=0$ and $x=0$ or $x=2$.<br>Which is upper? At $x=1$, $4x-x^2=3$ and $x^2=1$, so $y=4x-x^2$ is on top.<br>$A=\int_0^2[(4x-x^2)-x^2]\,dx=\int_0^2(4x-2x^2)\,dx$.<br>Integrate: $A=\left[2x^2-\dfrac{2x^3}{3}\right]_0^2$.<br>Put in the limits: $A=8-\dfrac{16}{3}=\dfrac83$ sq units.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>10 sq units</li><li>8 sq units</li><li>4 sq units</li><li>6 sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 8 sq units</p>
-<p class="trick"><b>Trick:</b> Line $+$ axes forms a right triangle. Check $\tfrac12\text{base}\times\text{height}$ before integrating.</p><div>$A=\int_0^4(4-x)\,dx=\left[4x-\dfrac{x^2}{2}\right]_0^4=16-8=8$, matching $\dfrac12(4)(4)=8$.</div>
+<p class="trick"><b>Trick:</b> Line $+$ axes forms a right triangle. Check $\tfrac12\text{base}\times\text{height}$ before integrating.</p><div>Area under a curve: $A=\int_a^b y\,dx$. First find where the line meets the axes.<br>Put $y=0$: $4-x=0$ gives $x=4$. Put $x=0$: $y=4$. So $x$ runs from 0 to 4.<br>$A=\int_0^4(4-x)\,dx=\left[4x-\dfrac{x^2}{2}\right]_0^4$.<br>Put in the limits: $A=16-\dfrac{16}{2}=8$ sq units.<br>Quick way: it is a right triangle with base 4 and height 4, so the area is $\dfrac12\times4\times4=8$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$\dfrac{28}{3}$ sq units</li><li>$\dfrac{56}{3}$ sq units</li><li>$\dfrac{14}{3}$ sq units</li><li>$7$ sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{28}{3}$ sq units</p>
-<p class="trick"><b>Trick:</b> $\sqrt{4x}$ integral: pull out the constant, use the $x^{3/2}$ power rule.</p><div>$A=\int_1^4\sqrt{4x}\,dx=2\int_1^4\sqrt x\,dx=2\left[\dfrac23x^{3/2}\right]_1^4=\dfrac43(8-1)=\dfrac{28}{3}$.</div>
+<p class="trick"><b>Trick:</b> $\sqrt{4x}$ integral: pull out the constant, use the $x^{3/2}$ power rule.</p><div>Area under a curve: $A=\int_a^b y\,dx$.<br>In the first quadrant $y$ is positive, so $y^2=4x$ gives $y=2\sqrt x$.<br>With $a=1$ and $b=4$: $A=2\int_1^4 x^{1/2}\,dx$.<br>Power rule: $\int x^{1/2}\,dx=\dfrac23x^{3/2}$, so $A=2\times\dfrac23\left[x^{3/2}\right]_1^4=\dfrac43\left(4^{3/2}-1^{3/2}\right)$.<br>Here $4^{3/2}=(\sqrt4)^3=8$ and $1^{3/2}=1$.<br>$A=\dfrac43(8-1)=\dfrac{28}{3}$ sq units.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>7 sq units</li><li>6 sq units</li><li>5 sq units</li><li>8 sq units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 7 sq units</p>
-<p class="trick"><b>Trick:</b> Triangle area via vertices: $\tfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$ beats 3 integrals.</p><div>Summing the integrals of the three side-lines (or using $\tfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$) gives $\tfrac12|2(2)+4(3)+6(-5)|=\tfrac12(14)=7$.</div>
+<p class="trick"><b>Trick:</b> Triangle area via vertices: $\tfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$ beats 3 integrals.</p><div>Line through two points: $y-y_1=\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$. Call the vertices $A(2,0)$, $B(4,5)$, $C(6,3)$.<br>$AB$: $y=\dfrac52(x-2)$. $BC$: $y=9-x$. $AC$: $y=\dfrac34(x-2)$.<br>$AB$ and $BC$ are the top sides and $AC$ is the bottom side. So area $=$ (area under $AB$) $+$ (area under $BC$) $-$ (area under $AC$).<br>Under $AB$: $\int_2^4\dfrac52(x-2)\,dx=\dfrac54\left[(x-2)^2\right]_2^4=5$.<br>Under $BC$: $\int_4^6(9-x)\,dx=\left[9x-\dfrac{x^2}{2}\right]_4^6=36-28=8$.<br>Under $AC$: $\int_2^6\dfrac34(x-2)\,dx=\dfrac38\left[(x-2)^2\right]_2^6=6$.<br>Area $=5+8-6=7$ sq units.<br>Quick check: $\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\dfrac12|4+12-30|=7$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/application-of-integrals?tab=practice">Practise all 40 questions free →</a></p>

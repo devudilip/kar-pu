@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>1 kg m$^2$</li><li>0.125 kg m$^2$</li><li>0.25 kg m$^2$</li><li>0.5 kg m$^2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0.25 kg m$^2$</p>
-<p class="trick"><b>Trick:</b> Disc: $I=\frac12MR^2$. Memorise the I-table.</p><div>For a disc, $I = \frac12MR^2 = \frac12\times2\times0.25 = 0.25$ kg m$^2$.</div>
+<p class="trick"><b>Trick:</b> Disc: $I=\frac12MR^2$. Memorise the I-table.</p><div>Moment of inertia of a uniform disc about its central axis: $I = \frac12MR^2$, where $M$ is the mass and $R$ is the radius.<br>Here $M = 2$ kg and $R = 0.5$ m.<br>$R^2 = 0.5\times0.5 = 0.25$ m$^2$<br>$I = \frac12\times2\times0.25 = 0.25$ kg m$^2$.<br>The option 0.5 kg m$^2$ comes from using the ring formula $MR^2$ by mistake.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>the same</li><li>twice as large</li><li>four times as large</li><li>half as large</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> twice as large</p>
-<p class="trick"><b>Trick:</b> Same mass & radius: $I_{ring}=2\times I_{disc}$ (memorise the ratio).</p><div>$I_{ring} = MR^2$ while $I_{disc} = \frac12MR^2$, so the ring's moment of inertia is exactly twice the disc's.</div>
+<p class="trick"><b>Trick:</b> Same mass & radius: $I_{ring}=2\times I_{disc}$ (memorise the ratio).</p><div>About the central axis perpendicular to the plane, with mass $M$ and radius $R$:<br>Ring: $I_{ring} = MR^2$<br>Disc: $I_{disc} = \frac12MR^2$<br>Divide: $\dfrac{I_{ring}}{I_{disc}} = \dfrac{MR^2}{\frac12MR^2} = 2$<br>So the ring's moment of inertia is twice as large.<br>Reason: all the mass of the ring is at the rim, far from the axis. The mass of the disc is spread from the centre to the rim.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>only the total mass of the body</li><li>only the shape of the body</li><li>only the axis chosen, regardless of the mass</li><li>the mass and how it is distributed relative to the axis of rotation</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> the mass and how it is distributed relative to the axis of rotation</p>
-<p class="trick"><b>Trick:</b> Moment of inertia depends on both mass AND its distribution about the axis.</p><div>$I=\sum m_ir_i^2$ depends on both how much mass there is and how far each part lies from the chosen axis.</div>
+<p class="trick"><b>Trick:</b> Moment of inertia depends on both mass AND its distribution about the axis.</p><div>Definition of moment of inertia: $I = \sum m_ir_i^2$, where $m_i$ is the mass of each small part and $r_i$ is its distance from the axis.<br>The formula has both $m$ and $r$. So $I$ depends on how much mass there is and on how far that mass is from the axis.<br>Example: a ring and a disc of the same mass and radius have $I = MR^2$ and $I = \frac12MR^2$. The mass is the same but it is spread differently, so $I$ is different.<br>The other options are wrong because each one says "only" and leaves out something that matters.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>a solid sphere</li><li>any three-dimensional body</li><li>a planar (two-dimensional) lamina</li><li>a solid cylinder</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> a planar (two-dimensional) lamina</p>
-<p class="trick"><b>Trick:</b> Perpendicular axis theorem applies only to flat (2-D) laminas.</p><div>The perpendicular axis theorem is valid only for flat, plane laminas, not for general 3-D bodies like spheres or cylinders.</div>
+<p class="trick"><b>Trick:</b> Perpendicular axis theorem applies only to flat (2-D) laminas.</p><div>Perpendicular axis theorem: $I_z = I_x + I_y$. Here the $x$ and $y$ axes lie in the plane of the body, and the $z$ axis is perpendicular to the plane through the same point.<br>For a flat body in the $xy$ plane, a particle at $(x, y)$ is at distance $r$ from the $z$ axis, where $r^2 = x^2 + y^2$. This is why $I_x$ and $I_y$ add up to $I_z$.<br>In a sphere or a cylinder, particles also have a height $z$ above the plane. This adds extra terms to $I_x$ and $I_y$, so the sum is no longer $I_z$.<br>So the theorem works only for a planar (two-dimensional) lamina, which means a thin flat sheet.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>moves horizontally at constant speed</li><li>moves off in a new direction determined by the explosion</li><li>continues to fall along the same trajectory as if no explosion had occurred</li><li>stops instantaneously at the point of explosion</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> continues to fall along the same trajectory as if no explosion had occurred</p>
-<p class="trick"><b>Trick:</b> Internal explosion forces can't change COM motion: it keeps falling as before.</p><div>Internal forces cannot change the motion of the centre of mass; only gravity (an external force) continues to act, so the COM keeps falling exactly as before.</div>
+<p class="trick"><b>Trick:</b> Internal explosion forces can't change COM motion: it keeps falling as before.</p><div>Rule for the centre of mass (COM): $\vec F_{ext} = M\vec a_{cm}$. Only external forces $\vec F_{ext}$ can change the motion of the COM. $M$ is the total mass and $\vec a_{cm}$ is the acceleration of the COM.<br>The explosion forces are internal. They act between the fragments in equal and opposite pairs, so they add up to zero.<br>The only external force is gravity, and it is the same before and after the explosion.<br>So the fragments fly in different directions, but their COM continues to fall along the same path as if no explosion had occurred.<br>It does not stop at the point of explosion, because gravity still pulls it down.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>zero, since the body is not sliding</li><li>kinetic friction, directed forward</li><li>kinetic friction, directed backward</li><li>static friction, since there is no relative sliding at the contact point</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> static friction, since there is no relative sliding at the contact point</p>
-<p class="trick"><b>Trick:</b> Rolling without slipping → friction at contact is static, not kinetic.</p><div>The contact point is instantaneously at rest relative to the ground during rolling without slipping, so the friction acting there is static friction (though it may still be non-zero, e.g. down an incline).</div>
+<p class="trick"><b>Trick:</b> Rolling without slipping → friction at contact is static, not kinetic.</p><div>Static friction acts when two surfaces in contact do not slide over each other. Kinetic friction acts only when they slide.<br>In rolling without slipping, the point touching the ground has forward velocity $v$ from the motion of the body and backward velocity $R\omega$ from its spin.<br>Since $v = R\omega$, these cancel, so the contact point is at rest for that instant.<br>There is no sliding at the contact, so the friction is static. This rules out both kinetic friction options.<br>"No sliding" does not mean friction must be zero. For example, on an incline, static friction is what makes a ball roll.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$\frac{7}{10}mv^2$</li><li>$\frac12mv^2$</li><li>$\frac15mv^2$</li><li>$mv^2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\frac{7}{10}mv^2$</p>
-<p class="trick"><b>Trick:</b> Solid sphere rolling KE $=\frac{7}{10}mv^2$. Memorise the rolling-KE table.</p><div>$KE = \frac12mv^2 + \frac12I\omega^2 = \frac12mv^2\left(1+\dfrac{k^2}{R^2}\right)$; for a solid sphere $k^2/R^2 = 2/5$, giving $KE = \frac{7}{10}mv^2$.</div>
+<p class="trick"><b>Trick:</b> Solid sphere rolling KE $=\frac{7}{10}mv^2$. Memorise the rolling-KE table.</p><div>A rolling body has two kinetic energies: $KE = \frac12mv^2 + \frac12I\omega^2$ (moving forward + spinning).<br>For a solid sphere, the moment of inertia is $I = \frac25mR^2$.<br>For rolling without slipping, $v = R\omega$, so $\omega = \dfrac vR$.<br>Spinning part: $\frac12\times\frac25mR^2\times\dfrac{v^2}{R^2} = \frac15mv^2$<br>Total: $KE = \frac12mv^2 + \frac15mv^2 = \frac{5}{10}mv^2 + \frac{2}{10}mv^2 = \frac{7}{10}mv^2$.<br>The options $\frac12mv^2$ and $\frac15mv^2$ are only one part each, not the total.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>1 N m</li><li>0.5 N m</li><li>4 N m</li><li>2 N m</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 2 N m</p>
-<p class="trick"><b>Trick:</b> Given combined $I$ already, just apply $\tau=I\alpha$ directly.</p><div>$\tau = I\alpha = 0.5\times4 = 2$ N m.</div>
+<p class="trick"><b>Trick:</b> Given combined $I$ already, just apply $\tau=I\alpha$ directly.</p><div>Newton's second law for rotation: $\tau = I\alpha$, where $\tau$ is the torque, $I$ is the total moment of inertia and $\alpha$ is the angular acceleration.<br>The question already gives the total $I = 0.5$ kg m² for the disc and the point mass together, so the masses and radius are not needed again.<br>Check: disc $\frac12\times2\times(0.5)^2 = 0.25$ and point mass $1\times(0.5)^2 = 0.25$, total 0.5 kg m².<br>$\tau = 0.5\times4 = 2$ N m.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/physics/system-of-particles-rotational-motion?tab=practice">Practise all 40 questions free →</a></p>

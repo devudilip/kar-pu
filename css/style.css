@@ -111,6 +111,7 @@ p { margin: .5rem 0; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
 /* A stacked fraction in running text gets a little room above and below, so wrapped lines of working do not touch */
 .katex .base:has(.mfrac) { margin: 5px 0; }
+.explain { overflow-x: auto; } /* a formula wider than the phone scrolls inside its box, not the whole page */
 
 /* Exam */
 .exam-top { position: sticky; top: 52px; z-index: 10; background: var(--bg); padding: 6px 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; }

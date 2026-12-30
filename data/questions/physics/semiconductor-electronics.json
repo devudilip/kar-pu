@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Silicon has $E_g \\approx 1.1$ eV; germanium has $E_g \\approx 0.7$ eV. Both are semiconductors, unlike insulators with $E_g > 3$ eV.",
+      "explanation": "The energy gap $E_g$ is the energy an electron needs to jump from the valence band (bound electrons) to the conduction band (free electrons).<br>These are measured values to remember:<br>Silicon: $E_g \\approx 1.1$ eV<br>Germanium: $E_g \\approx 0.7$ eV<br>Insulators: $E_g$ is more than 3 eV<br>So the answer for silicon is 1.1 eV. The option 0.7 eV is tempting, but it belongs to germanium.",
       "trick": "Si: 1.1 eV, Ge: 0.7 eV. Memorise both exact energy gap values."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Phosphorus has 5 valence electrons; 4 bond with silicon, leaving one extra loosely bound electron, giving an n-type semiconductor with electrons as majority carriers.",
+      "explanation": "Pentavalent means having 5 valence (outermost) electrons. Silicon has 4.<br>When phosphorus replaces a silicon atom, 4 of its electrons form bonds with the 4 neighbouring silicon atoms.<br>The 5th electron is left over and is held very loosely, so it becomes free at room temperature.<br>Free electrons now far outnumber holes, so electrons are the majority carriers.<br>Electrons are negative, so this is called an n-type semiconductor.<br>A p-type semiconductor needs a trivalent impurity (3 valence electrons), such as boron.",
       "trick": "Pentavalent dopant gives an extra electron: n-type, majority carrier electrons."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Forward bias opposes the built-in potential barrier, pushing majority carriers into the junction and narrowing the depletion region, allowing current to flow easily.",
+      "explanation": "The depletion region is the thin layer at the junction that has no free carriers. Its built-in electric field stops more carriers from crossing.<br>In forward bias, the p-side is joined to the positive terminal and the n-side to the negative terminal.<br>The battery's field is opposite to the built-in field, so the barrier becomes smaller.<br>The battery pushes holes and electrons towards the junction, and they refill part of the empty layer.<br>So the width of the depletion region decreases. In reverse bias the opposite happens and the width increases.",
       "trick": "Forward bias narrows the depletion region: barrier opposed, carriers pushed in."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "A bridge rectifier uses 4 diodes arranged so that current flows through the load in the same direction during both halves of the AC cycle, without needing a centre-tapped transformer.",
+      "explanation": "A rectifier changes ac into dc. A diode helps because it lets current pass in one direction only.<br>A bridge rectifier has 4 diodes joined in a square (bridge).<br>In one half of the ac cycle, two opposite diodes conduct.<br>In the other half, the other two diodes conduct.<br>In both halves the current passes through the load in the same direction, so 4 diodes are used.<br>The option 2 diodes is tempting, but that is the full-wave rectifier with a centre-tapped transformer.",
       "trick": "Bridge rectifier uses 4 diodes, no centre-tap needed. Memorise the count."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A Zener diode is designed to be operated in reverse breakdown, where the voltage across it stays nearly constant ($V_z$) over a range of currents, making it useful as a voltage regulator.",
+      "explanation": "Breakdown means that at a certain reverse voltage $V_Z$ (the Zener voltage), the reverse current suddenly becomes large.<br>A Zener diode is heavily doped so that it can work safely in this region, with a resistor to limit the current.<br>In breakdown, the current can change a lot while the voltage across the diode stays almost fixed at $V_Z$.<br>This fixed voltage is what a voltage regulator needs.<br>So it is operated in reverse bias, in the breakdown region. Before breakdown, the current is tiny and the voltage is not held constant.",
       "trick": "Zener diode works in reverse BREAKDOWN. That's the whole point, not before it."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "By Kirchhoff's current law applied to the transistor, the emitter current splits into base and collector currents: $I_E = I_B + I_C$.",
+      "explanation": "Kirchhoff's current law: the total current entering a device equals the total current leaving it.<br>$I_E$, $I_B$ and $I_C$ are the emitter, base and collector currents.<br>The emitter sends out the charge carriers. A few of them (about 1 to 5%) recombine in the thin base and give the small $I_B$.<br>The rest reach the collector and give $I_C$.<br>So the emitter current is the sum of the two: $I_E = I_C + I_B$.<br>$I_E$ is the largest of the three currents.",
       "trick": "$I_E=I_B+I_C$: emitter current always splits into base plus collector."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\beta = \\dfrac{\\alpha}{1-\\alpha} = \\dfrac{0.98}{0.02} = 49$.",
+      "explanation": "The two current gains are $\\alpha = \\dfrac{I_C}{I_E}$ (common base) and $\\beta = \\dfrac{I_C}{I_B}$ (common emitter). Here $I_C$, $I_E$, $I_B$ are the collector, emitter and base currents.<br>Since $I_B = I_E - I_C$, we get $\\beta = \\dfrac{I_C}{I_E - I_C}$.<br>Divide top and bottom by $I_E$: $\\beta = \\dfrac{\\alpha}{1-\\alpha}$<br>Put $\\alpha = 0.98$: $\\beta = \\dfrac{0.98}{1-0.98} = \\dfrac{0.98}{0.02}$<br>$\\beta = 49$",
       "trick": "$\\beta=\\alpha/(1-\\alpha)$. Plug $\\alpha$ directly, don't derive from scratch."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "NAND: $Y = \\overline{A\\cdot B} = \\overline{1\\cdot0} = \\overline{0} = 1$.",
+      "explanation": "NAND means NOT of AND. Its formula is $Y = \\overline{A\\cdot B}$, where the dot means AND and the bar means NOT (change 0 to 1, or 1 to 0).<br>Step 1, AND: $A\\cdot B = 1\\cdot 0 = 0$, because AND gives 1 only when both inputs are 1.<br>Step 2, NOT: $Y = \\overline{0} = 1$<br>So the output is 1. A NAND gate gives 0 only when both inputs are 1.",
       "trick": "NAND: $Y=\\overline{A\\cdot B}$. AND first, then invert the result."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "NAND (and NOR) gates are universal: any logic function, including AND, OR, and NOT, can be built using only NAND gates.",
+      "explanation": "A universal gate is one that can be used alone, in enough numbers, to build every other gate. NAND and NOR are the two universal gates.<br>NOT from NAND: join both inputs together, so $Y = \\overline{A\\cdot A} = \\overline{A}$.<br>AND from NAND: put this NOT after a NAND gate.<br>OR from NAND: invert $A$ and $B$ first, then use a NAND gate, so $Y = \\overline{\\overline{A}\\cdot\\overline{B}} = A+B$.<br>AND gates or OR gates alone can never make a NOT, so they are not universal. Of the options, only NAND is universal.",
       "trick": "NAND and NOR are the two universal gates. Memorise both, not just one."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In a CE amplifier, an increase in base current increases collector current, increasing voltage drop across $R_C$ and hence decreasing $V_{out}$; so output and input are 180° out of phase.",
+      "explanation": "In a CE amplifier the output voltage is $V_{out} = V_{CC} - I_C R_C$.<br>Here $V_{CC}$ is the fixed supply voltage, $I_C$ is the collector current and $R_C$ is the collector resistor.<br>When the input voltage rises, the base current rises, so $I_C$ rises.<br>Then the drop $I_C R_C$ rises, so $V_{out}$ falls.<br>When the input falls, the output rises in the same way.<br>The output is always opposite to the input, which means it is 180° out of phase.",
       "trick": "CE amplifier: the 180° phase flip is a fixed signature, no calculation needed."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "A photodiode is reverse-biased so that the small reverse saturation current (otherwise negligible) increases measurably and linearly with the intensity of incident light, useful for light detection.",
+      "explanation": "A photodiode detects light. Light with enough energy creates extra electron-hole pairs near its junction.<br>In reverse bias, the current without light is very small (microamperes) because only minority carriers flow.<br>The carriers made by light add to this small current, so the change is large in comparison and easy to measure.<br>The extra current is proportional to the light intensity.<br>In forward bias the current is already large (milliamperes), so the small change due to light would be hard to notice.<br>So a photodiode is used in reverse bias.",
       "trick": "Photodiode is always reverse-biased; current scales with light intensity."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Doping to n-type greatly increases electrons (majority) while the mass-action law $n_en_h = n_i^2$ still holds, so holes (minority) correspondingly decrease.",
+      "explanation": "Law of mass action: at a fixed temperature, $n_e n_h = n_i^2$.<br>$n_e$ is the electron concentration, $n_h$ the hole concentration, and $n_i$ the concentration of each in the pure crystal.<br>This law holds for both pure and doped semiconductors.<br>In an n-type semiconductor, the donor atoms give many extra electrons, so $n_e$ becomes very large.<br>The product must stay equal to $n_i^2$, so $n_h$ becomes very small.<br>So $n_e \\gg n_h$ and $n_e n_h = n_i^2$. The option $n_h \\gg n_e$ is for p-type.",
       "trick": "n-type: $n_e\\gg n_h$, but $n_en_h=n_i^2$ still holds regardless of doping."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "As a switch, the transistor is either fully OFF (cutoff, both junctions reverse biased, negligible current) or fully ON (saturation, both junctions forward biased, maximum current), not in the linear active region used for amplification.",
+      "explanation": "A switch needs two states: fully OFF and fully ON.<br>OFF is the cutoff region: both junctions are reverse biased, so almost no collector current flows.<br>ON is the saturation region: both junctions are forward biased, so the collector current is maximum and the voltage across the transistor is very small.<br>So a transistor switch works in the cutoff and saturation regions.<br>The active region lies between these two. There the output changes smoothly with the input, so it is used for an amplifier, not for a switch.",
       "trick": "Switch operation means cutoff OR saturation only, never the active/linear region."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Silicon diodes have a knee voltage of about 0.7 V, beyond which forward current rises sharply; germanium diodes have a lower knee voltage of about 0.2 V.",
+      "explanation": "The knee voltage (cut-in voltage) is the forward voltage after which the diode current starts to rise sharply.<br>Below it, the junction barrier stops most of the carriers, so the current is almost zero.<br>These are measured values to remember:<br>Silicon: about 0.7 V<br>Germanium: about 0.2 V to 0.3 V<br>So the answer for silicon is 0.7 V. The options 0.2 V and 0.3 V are close to the value for germanium.",
       "trick": "Si knee voltage is 0.7 V, Ge knee voltage is about 0.2 V. Pair them, don't mix up."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A solar cell is a p-n junction that generates an emf (photovoltaic effect) when light falls on it, requiring no external bias, and operates in the fourth quadrant of its I-V characteristic (delivering power).",
+      "explanation": "A solar cell is a p-n junction that uses the photovoltaic effect, which means light produces an emf.<br>Light with enough energy creates electron-hole pairs near the junction.<br>The built-in electric field of the junction sends the electrons to the n-side and the holes to the p-side.<br>The p-side becomes positive and the n-side negative, so the cell acts like a battery.<br>No outside battery is needed. So it generates its own emf from light, without any external bias.",
       "trick": "Solar cell needs NO external bias: it generates its own emf from light."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$A_v = \\beta\\dfrac{R_C}{R_{in}} = 100\\times\\dfrac{4}{1} = 400$.",
+      "explanation": "Voltage gain of a CE amplifier (size only): $A_v = \\beta\\,\\dfrac{R_C}{R_{in}}$<br>$\\beta$ is the current gain $\\dfrac{I_C}{I_B}$, $R_C$ is the collector (output) resistance and $R_{in}$ is the input resistance.<br>Reason: output voltage is $I_C R_C$ and input voltage is $I_B R_{in}$. Their ratio is $\\dfrac{I_C}{I_B}\\times\\dfrac{R_C}{R_{in}}$.<br>Put in the values: $A_v = 100\\times\\dfrac{4\\ \\text{k}\\Omega}{1\\ \\text{k}\\Omega}$<br>$A_v = 100\\times 4 = 400$",
       "trick": "$A_v=\\beta\\times R_C/R_{in}$. Multiply the gain by the resistor ratio directly."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "NOR: $Y = \\overline{A+B}$, which is HIGH (1) only when $A+B = 0$, i.e. both inputs are LOW.",
+      "explanation": "NOR means NOT of OR. Its formula is $Y = \\overline{A+B}$, where $+$ means OR and the bar means NOT. HIGH is 1 and LOW is 0.<br>The OR part, $A+B$, is 0 only when both inputs are 0. If any input is 1, it is 1.<br>NOT reverses this, so $Y = 1$ only when $A+B = 0$.<br>So the output is HIGH only when both inputs are LOW.<br>The option 'at least one input is HIGH' describes an OR gate.",
       "trick": "NOR is HIGH only when BOTH inputs are LOW, the strictest gate."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In forward bias, electrons and holes are injected across the junction and recombine, releasing energy roughly equal to the band gap as photons of light (visible for suitable compound semiconductors).",
+      "explanation": "LED means light emitting diode. It is a heavily doped p-n junction.<br>In forward bias, electrons from the n-side and holes from the p-side are pushed across the junction.<br>There an electron falls into a hole. This is called recombination.<br>The electron loses energy nearly equal to the energy gap $E_g$, and this energy comes out as a photon (a packet of light).<br>So an LED emits light when it is forward biased, due to recombination.<br>In reverse bias very few carriers cross the junction, so there is almost no recombination and no light.",
       "trick": "LED: forward bias plus recombination releases photons, opposite mechanism to a photodiode."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Boron has only 3 valence electrons; it can form only 3 covalent bonds with silicon, leaving a hole in the fourth bond, giving a p-type semiconductor with holes as majority carriers.",
+      "explanation": "Trivalent means having 3 valence (outermost) electrons. Silicon has 4 and needs to form 4 bonds.<br>When boron replaces a silicon atom, its 3 electrons complete only 3 bonds.<br>The 4th bond has one electron missing. This empty place is called a hole, and it behaves like a positive charge that can move.<br>Each boron atom gives one hole, so holes far outnumber electrons and are the majority carriers.<br>Holes act as positive carriers, so this is a p-type semiconductor.<br>An n-type semiconductor needs a pentavalent impurity (5 valence electrons), such as phosphorus.",
       "trick": "Trivalent dopant creates a missing electron (hole): p-type, majority carrier holes."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Under reverse bias, only the small number of thermally generated minority carriers are swept across the junction, giving a current that is almost independent of the applied reverse voltage but rises with temperature (more thermal generation).",
+      "explanation": "Minority carriers are the few electrons in the p-side and the few holes in the n-side. Heat produces them by breaking bonds.<br>In reverse bias, the high barrier stops the majority carriers from crossing.<br>The same field pulls the minority carriers across the junction, and this gives a very small current.<br>Even a small reverse voltage collects nearly all of them. A larger voltage finds no more to collect, so the current stays almost constant (saturated).<br>A higher temperature breaks more bonds and makes more minority carriers, so the current increases with temperature.",
       "trick": "Reverse saturation current: minority carriers, nearly voltage-independent, rises with temperature."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Near the junction, electrons from the n-side and holes from the p-side diffuse across and recombine, leaving behind fixed (immobile) ionised donor and acceptor atoms, which create the depletion region and the built-in potential barrier.",
+      "explanation": "Diffusion means carriers move from where they are many to where they are few.<br>The n-side has many electrons and the p-side has many holes. So electrons diffuse to the p-side and holes diffuse to the n-side.<br>Near the junction they meet and recombine, so no free carriers are left there.<br>The dopant atoms are fixed in the crystal. They stay behind as positive ions on the n-side and negative ions on the p-side.<br>This layer of fixed ions, empty (depleted) of free carriers, is the depletion region.<br>It forms by itself when the junction is made, so no external voltage is needed.",
       "trick": "Depletion region forms from diffusion plus recombination, leaving ionised dopant atoms behind."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Avalanche breakdown relies on accelerated carriers colliding with lattice atoms to multiply charge carriers (occurs in lightly doped, wider depletion diodes); Zener breakdown occurs when a very strong electric field in a heavily doped, narrow junction directly breaks covalent bonds, releasing carriers.",
+      "explanation": "Breakdown is the sudden large rise of current at a high reverse voltage. It can happen in two ways.<br>Avalanche breakdown: the junction is lightly doped, so the depletion region is wide. Carriers speed up over this distance, hit atoms and knock out more electrons. These hit more atoms, so the number of carriers multiplies.<br>Zener breakdown: the junction is heavily doped, so the depletion region is very narrow. The electric field $E = \\dfrac{V}{d}$ is then very strong because the width $d$ is small. This field pulls electrons directly out of the covalent bonds.<br>So avalanche is by collisions and Zener is by the strong field. Both occur in reverse bias, and Zener breakdown needs a very strong field.",
       "trick": "Avalanche means carrier multiplication (lightly doped); Zener means direct bond-breaking (heavily doped)."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\lambda \\approx hc/E_g = 1240/1.9 \\approx 653$ nm, which lies in the red region of the visible spectrum.",
+      "explanation": "When an electron and a hole recombine in an LED, the photon carries energy nearly equal to the energy gap $E_g$.<br>Photon energy: $E_g = \\dfrac{hc}{\\lambda}$, where $h$ is Planck's constant, $c$ the speed of light and $\\lambda$ the wavelength.<br>So $\\lambda = \\dfrac{hc}{E_g}$<br>$\\lambda = \\dfrac{1240\\ \\text{eV nm}}{1.9\\ \\text{eV}} \\approx 653$ nm<br>This is close to 650 nm, which is red light.",
       "trick": "LED wavelength: $\\lambda\\approx hc/E_g=1240/E_g(\\text{eV})$ nm, same formula as photon energy."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The common collector configuration has high current gain but a voltage gain of nearly 1 (the output follows the input voltage, hence 'emitter follower'), making it useful for impedance matching rather than voltage amplification.",
+      "explanation": "Voltage gain $= \\dfrac{\\text{output voltage}}{\\text{input voltage}}$.<br>In the common collector circuit, the input is given to the base and the output is taken from the emitter.<br>The emitter voltage is $V_E = V_B - V_{BE}$, where $V_B$ is the base voltage and $V_{BE}$ is the nearly constant drop of about 0.7 V.<br>Because $V_{BE}$ is almost constant, any change in $V_B$ gives almost the same change in $V_E$.<br>So the voltage gain is approximately 1 (slightly less than 1).<br>The emitter follows the input, which is why it is called an emitter follower. Its current gain is high, but its voltage gain is not.",
       "trick": "Common collector (emitter follower): voltage gain always about 1, used for impedance matching."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "In common base configuration, the input (emitter-base) impedance is low and the output (base-collector) impedance is high, and the current gain $\\alpha = I_C/I_E$ is always slightly less than 1; the output voltage is in phase with the input.",
+      "explanation": "In common base, the input is between emitter and base, and the output is between collector and base.<br>The emitter-base junction is forward biased, so the input impedance (opposition to current) is low.<br>The collector-base junction is reverse biased, so the output impedance is high.<br>Current gain: $\\alpha = \\dfrac{I_C}{I_E}$, where $I_C$ is the collector current and $I_E$ the emitter current.<br>Since $I_E = I_C + I_B$, $I_C$ is a little less than $I_E$, so $\\alpha$ is less than 1.<br>The 180° phase change and the high current gain belong to the common emitter circuit.",
       "trick": "Common base: low input impedance, high output impedance, $\\alpha<1$ always."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The voltage across the resistor is $12-6=6$ V, so the current through it is $I = 6/100 = 0.06$ A $= 60$ mA.",
+      "explanation": "The resistor and the Zener diode are in series across the supply, so their voltages add up to the supply voltage.<br>Voltage across the resistor: $V_R = V_{supply} - V_Z$, where $V_Z$ is the Zener breakdown voltage.<br>$V_R = 12 - 6 = 6$ V<br>Ohm's law: $I = \\dfrac{V_R}{R} = \\dfrac{6\\ \\text{V}}{100\\ \\Omega} = 0.06$ A<br>Since 1 A = 1000 mA, $I = 0.06\\times1000 = 60$ mA.<br>The option 120 mA comes from using the full 12 V, which is wrong because 6 V is across the Zener diode.",
       "trick": "Zener regulator: resistor voltage equals supply minus $V_z$, then $I=V_R/R$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "An OR gate gives HIGH output if either or both inputs are HIGH, represented as $Y = A+B$.",
+      "explanation": "An OR gate gives output 1 if $A$ is 1, or $B$ is 1, or both are 1. It gives 0 only when both are 0.<br>In Boolean algebra, OR is written with a plus sign: $Y = A+B$.<br>Here $+$ means OR, not ordinary addition, so $1+1 = 1$.<br>The other options are different gates:<br>$A\\cdot B$ is AND, $\\overline{A+B}$ is NOR, and $\\overline{A}$ is NOT.",
       "trick": "OR gate: $Y=A+B$. HIGH if EITHER input is HIGH."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "An XOR gate outputs HIGH only when its inputs differ. Since both inputs are 1 (same), the output is 0.",
+      "explanation": "XOR means exclusive OR. Its output is 1 only when the two inputs are different.<br>Formula: $Y = A\\cdot\\overline{B} + \\overline{A}\\cdot B$, where the bar means NOT.<br>Put $A=1$, $B=1$, so $\\overline{A}=0$ and $\\overline{B}=0$.<br>$Y = 1\\cdot0 + 0\\cdot1 = 0 + 0 = 0$<br>So the output is 0. The option 1 would be right for an ordinary OR gate.",
       "trick": "XOR is HIGH only when inputs DIFFER: same inputs always give 0."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "If both inputs of a NAND gate are tied together and driven by the same signal $A$, the output becomes $Y = \\overline{A\\cdot A} = \\overline{A}$, i.e. it behaves as a NOT gate.",
+      "explanation": "A NAND gate gives $Y = \\overline{A\\cdot B}$, where the dot means AND and the bar means NOT. A NOT gate gives $Y = \\overline{A}$.<br>Join both inputs together, so $B = A$. Then $Y = \\overline{A\\cdot A}$.<br>Since $0\\cdot0=0$ and $1\\cdot1=1$, we have $A\\cdot A = A$.<br>So $Y = \\overline{A}$, which is a NOT gate.<br>Grounding one input does not work. It makes $B = 0$, so $Y = \\overline{A\\cdot0} = \\overline{0} = 1$ always, whatever $A$ is.",
       "trick": "Tie both NAND inputs together for an instant NOT gate, a classic conversion trick."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "AND gate: $Y = A\\cdot B = 0\\cdot1 = 0$.",
+      "explanation": "An AND gate gives output 1 only when both inputs are 1. Its formula is $Y = A\\cdot B$, where the dot means AND.<br>Put $A=0$, $B=1$: $Y = 0\\cdot1 = 0$<br>One input is 0, so the output is 0.",
       "trick": "AND gate: $Y=A\\cdot B$. Needs BOTH inputs HIGH, else 0."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A full-wave rectifier produces one output pulse for each half-cycle of the input, so the output repeats twice per input cycle, giving a ripple frequency of $2f$.",
+      "explanation": "The ripple is the up and down variation left in the rectifier output. Its frequency is the number of output pulses per second.<br>One full ac cycle has two halves, one positive and one negative.<br>A full-wave rectifier passes both halves in the same direction, so each input cycle gives 2 output pulses.<br>With $f$ input cycles per second, the number of pulses per second is $2\\times f = 2f$.<br>Example: a 50 Hz input gives a 100 Hz ripple.<br>The option $f$ is for a half-wave rectifier, which gives only 1 pulse per cycle.",
       "trick": "Full-wave rectifier ripple frequency is $2f$, double the input frequency."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A half-wave rectifier produces one output pulse per full input cycle (conducting during only one half-cycle), so the ripple repeats at the same frequency $f$ as the input.",
+      "explanation": "The ripple is the up and down variation left in the rectifier output. Its frequency is the number of output pulses per second.<br>A half-wave rectifier conducts in only one half of each ac cycle and blocks the other half.<br>So each input cycle gives 1 output pulse.<br>With $f$ input cycles per second, the number of pulses per second is $1\\times f = f$.<br>Example: a 50 Hz input gives a 50 Hz ripple.<br>The option $2f$ is for a full-wave rectifier, which gives 2 pulses per cycle.",
       "trick": "Half-wave rectifier ripple frequency is $f$, same as input, only one half used."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A forward-biased diode conducts appreciable current, typically in the milliampere range, while a reverse-biased diode carries only a tiny leakage current, typically in the microampere range.",
+      "explanation": "In forward bias the barrier is lowered, so the majority carriers, which are very many, cross the junction. The current is in milliamperes (1 mA $= 10^{-3}$ A).<br>In reverse bias the barrier is raised, so only the few minority carriers cross. The current is in microamperes (1 µA $= 10^{-6}$ A).<br>So it is mA in forward bias and µA in reverse bias.<br>The forward current is about a thousand times larger or more, which is why a diode acts as a one-way path.",
       "trick": "Forward diode current is in mA; reverse is in µA, three orders of magnitude apart."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "In forward bias, majority carriers (holes from the p-side and electrons from the n-side) move towards the junction and combine, and by convention, current inside the diode flows from the p-side to the n-side.",
+      "explanation": "Conventional current is taken in the direction in which positive charge moves. It is opposite to the direction of electron flow.<br>In forward bias, holes (positive) move from the p-side to the n-side. This gives current from p to n.<br>Electrons (negative) move from the n-side to the p-side. This also counts as current from p to n.<br>Both add up, so the current inside the diode flows from the p-side to the n-side.<br>The option 'n-side to p-side' is the direction of electron flow, not of conventional current.",
       "trick": "Forward-biased diode: conventional current flows p-side to n-side, always."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$I_C = \\beta I_B = 99\\times20 = 1980\\ \\mu\\text{A}$; $I_E = I_B+I_C = 20+1980 = 2000\\ \\mu\\text{A} = 2$ mA.",
+      "explanation": "Current gain: $\\beta = \\dfrac{I_C}{I_B}$, where $I_C$ is the collector current and $I_B$ the base current.<br>So $I_C = \\beta I_B = 99\\times20\\ \\mu\\text{A} = 1980\\ \\mu\\text{A}$<br>The emitter current is the sum of the other two: $I_E = I_C + I_B$<br>$I_E = 1980 + 20 = 2000\\ \\mu\\text{A}$<br>Since 1000 µA = 1 mA, $I_E = 2$ mA.<br>The option 1.98 mA is only the collector current.<br>Quick way: $I_E = (\\beta+1)I_B = 100\\times20 = 2000\\ \\mu\\text{A}$.",
       "trick": "$I_C=\\beta I_B$ first, then add $I_B$ to get $I_E$. Two steps, don't skip $I_B$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The SUM of a half adder equals 1 only when exactly one of $A$, $B$ is 1, which is precisely the truth table of an XOR gate; the CARRY output is given by an AND gate.",
+      "explanation": "A half adder adds two binary digits $A$ and $B$. It gives a SUM digit and a CARRY digit.<br>$0+0$: SUM 0, CARRY 0<br>$0+1$ or $1+0$: SUM 1, CARRY 0<br>$1+1 = 10$ in binary: SUM 0, CARRY 1<br>SUM is 1 only when the inputs are different. This is the rule of an XOR gate.<br>An OR gate is tempting, but it gives 1 for the inputs $(1,1)$, where SUM must be 0. The CARRY comes from an AND gate.",
       "trick": "Half adder: SUM comes from XOR, CARRY comes from AND. Memorise the pair."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Indium is trivalent, so it creates holes and gives a p-type crystal. Every atom added is neutral, so the whole crystal stays neutral.",
+      "explanation": "Indium is trivalent (3 valence electrons), but germanium forms 4 bonds.<br>So each indium atom leaves one bond with a missing electron, which is a hole. Holes become the majority carriers and the crystal is p-type.<br>Now look at the charge. Each germanium atom and each indium atom has equal numbers of protons and electrons, so each is neutral.<br>Adding neutral atoms to a neutral crystal gives a neutral crystal.<br>So holes are the majority carriers and the crystal is electrically neutral.<br>'p-type' tells us the type of carrier. It does not mean that the crystal is positively charged.",
       "trick": "Doping changes the number of free carriers, not the net charge. Both n-type and p-type crystals are neutral."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The capacitor charges when the rectified voltage rises and discharges slowly through the load when it falls. This fills the gaps between the peaks, so the output becomes smoother.",
+      "explanation": "The output of a rectifier flows in one direction, but it rises and falls in pulses. This varying part is called the ripple.<br>A capacitor stores charge. When the rectified voltage rises, the capacitor charges to nearly the peak voltage.<br>When the voltage falls, the capacitor gives its charge slowly to the load, because its large value makes the time constant $RC$ large ($R$ is the load resistance, $C$ the capacitance).<br>So the output voltage does not drop much between two peaks and becomes nearly steady.<br>This means the capacitor reduces the ripple. It does not change the input frequency.",
       "trick": "Order of a dc power supply: rectifier, then filter, then regulator. The filter removes ripple."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "An electron from the valence band needs only a very small energy to reach the acceptor level. So this level lies just above the valence band. The electron leaves a hole behind.",
+      "explanation": "The acceptor level is the energy level of the empty place (missing electron) in the bond of a trivalent atom such as boron.<br>An electron from a nearby bond, which is in the valence band, can fill this place with a very small energy, about 0.01 to 0.05 eV.<br>A small energy step means the acceptor level is only slightly higher than the valence band.<br>So it lies just above the top of the valence band. The electron that moves up leaves a hole in the valence band.<br>The level just below the conduction band is the donor level, which is found in n-type semiconductors.",
       "trick": "Acceptor level: near the valence band. Donor level: near the conduction band."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "A reverse bias adds to the barrier. New barrier $= V_0 + V = 0.7 + 4 = 4.7$ V.",
+      "explanation": "The barrier potential $V_0$ is the voltage across the junction that stops the majority carriers from crossing.<br>In reverse bias, the battery voltage $V$ acts in the same direction as the barrier, so the two add.<br>New barrier $= V_0 + V$<br>$= 0.7 + 4 = 4.7$ V<br>In forward bias the battery opposes the barrier, so it would be $V_0 - V$. Subtracting here gives the wrong option 3.3 V.",
       "trick": "Reverse bias adds to the barrier ($V_0+V$). Forward bias subtracts from it ($V_0-V$)."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The voltage across the resistor is $4.7 - 0.7 = 4$ V. So $R = \\dfrac{4}{8\\times10^{-3}} = 500\\ \\Omega$.",
+      "explanation": "The battery, the diode and the resistor are in series, so battery voltage = diode drop + resistor voltage.<br>Voltage across the resistor: $V_R = 4.7 - 0.7 = 4$ V<br>Current: $I = 8$ mA $= 8\\times10^{-3}$ A<br>Ohm's law: $R = \\dfrac{V_R}{I} = \\dfrac{4}{8\\times10^{-3}}$<br>$R = 0.5\\times10^{3} = 500\\ \\Omega$<br>The option 587.5 $\\Omega$ comes from using the full 4.7 V and forgetting the diode drop.",
       "trick": "In forward bias, first subtract the diode drop from the battery voltage. Then use Ohm's law for the resistor."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$n_h = \\dfrac{n_i^2}{n_e} = \\dfrac{(2\\times10^{16})^2}{5\\times10^{22}} = \\dfrac{4\\times10^{32}}{5\\times10^{22}} = 8\\times10^{9}$ m$^{-3}$.",
+      "explanation": "Law of mass action: at a fixed temperature, $n_e n_h = n_i^2$.<br>$n_e$ is the electron concentration, $n_h$ the hole concentration and $n_i$ the intrinsic (pure crystal) concentration.<br>So $n_h = \\dfrac{n_i^2}{n_e}$<br>$n_i^2 = (2\\times10^{16})^2 = 4\\times10^{32}$<br>$n_h = \\dfrac{4\\times10^{32}}{5\\times10^{22}} = 0.8\\times10^{10}$<br>$n_h = 8\\times10^{9}$ m$^{-3}$",
       "trick": "Use $n_e n_h = n_i^2$ and remember to square $n_i$. If one carrier goes up, the other goes down."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "The longest wavelength it can detect is $\\lambda_{max} = \\dfrac{hc}{E_g} = \\dfrac{1240}{2.48} = 500$ nm. Only 400 nm is shorter than this, so only its photons have enough energy.",
+      "explanation": "A photodiode detects light only if one photon has enough energy to lift an electron across the energy gap $E_g$.<br>Photon energy: $E = \\dfrac{hc}{\\lambda}$, where $h$ is Planck's constant, $c$ the speed of light and $\\lambda$ the wavelength. A longer wavelength means less energy.<br>The longest wavelength that works has $E = E_g$, so $\\lambda_{max} = \\dfrac{hc}{E_g}$.<br>$\\lambda_{max} = \\dfrac{1240\\ \\text{eV nm}}{2.48\\ \\text{eV}} = 500$ nm<br>So the wavelength must be 500 nm or less.<br>Only 400 nm is within this limit. Photons of 550, 620 and 700 nm have too little energy.",
       "trick": "A photodiode detects light only if $\\lambda \\le \\dfrac{hc}{E_g}$. Shorter wavelength means more photon energy."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The photon energy is nearly $E_g = 1.5\\times1.6\\times10^{-19} = 2.4\\times10^{-19}$ J. So $p = \\dfrac{E}{c} = \\dfrac{2.4\\times10^{-19}}{3\\times10^{8}} = 8\\times10^{-28}$ kg m s$^{-1}$.",
+      "explanation": "In an LED, each photon carries energy nearly equal to the energy gap $E_g$.<br>Momentum of a photon: $p = \\dfrac{E}{c}$, where $E$ is its energy in joule and $c$ is the speed of light.<br>Change eV to joule, using 1 eV $= 1.6\\times10^{-19}$ J:<br>$E = 1.5\\times1.6\\times10^{-19} = 2.4\\times10^{-19}$ J<br>$p = \\dfrac{2.4\\times10^{-19}}{3\\times10^{8}} = 0.8\\times10^{-27}$<br>$p = 8\\times10^{-28}$ kg m s$^{-1}$",
       "trick": "For a photon $p = \\dfrac{E}{c}$. Change eV to joule before dividing by $c$."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$r_d = \\dfrac{\\Delta V}{\\Delta I} = \\dfrac{0.70-0.65}{(15-5)\\times10^{-3}} = \\dfrac{0.05}{0.01} = 5\\ \\Omega$.",
+      "explanation": "Dynamic resistance is the small change in voltage divided by the small change in current: $r_d = \\dfrac{\\Delta V}{\\Delta I}$<br>$\\Delta V = 0.70 - 0.65 = 0.05$ V<br>$\\Delta I = 15 - 5 = 10$ mA $= 10\\times10^{-3}$ A $= 0.01$ A<br>$r_d = \\dfrac{0.05}{0.01} = 5\\ \\Omega$<br>Do not use $\\dfrac{V}{I}$ at one point. For example, $\\dfrac{0.70}{0.015} = 46.7\\ \\Omega$ is the static resistance, not the dynamic resistance.",
       "trick": "Dynamic resistance uses changes: $\\dfrac{\\Delta V}{\\Delta I}$, not $\\dfrac{V}{I}$."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The reverse biased ideal diode blocks its branch, so no current flows in the 6 $\\Omega$ resistor. The forward biased ideal diode acts like a plain wire. So $I = \\dfrac{10}{2+3} = 2$ A.",
+      "explanation": "An ideal diode in forward bias acts like a plain wire (zero resistance). In reverse bias it acts like an open switch (no current).<br>The 6 $\\Omega$ branch has a reverse biased diode, so no current flows in it. Leave it out.<br>The 3 $\\Omega$ branch has a forward biased diode, so its resistance is only 3 $\\Omega$.<br>Now 2 $\\Omega$ and 3 $\\Omega$ are in series: $R = 2 + 3 = 5\\ \\Omega$<br>Ohm's law: $I = \\dfrac{V}{R} = \\dfrac{10}{5} = 2$ A<br>The option 2.5 A comes from treating both branches as conducting, which is wrong here.",
       "trick": "Ideal diode: forward bias is a closed switch, reverse bias is an open switch. Redraw the circuit first."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In light, the p-side becomes positive, so $V$ is positive. The photocurrent flows opposite to the usual forward current, so $I$ is negative. This means the cell gives power to the load.",
+      "explanation": "In the fourth quadrant of an I-V graph, the voltage $V$ is positive and the current $I$ is negative.<br>When light falls on the cell, the p-side becomes positive and the n-side negative, so $V$ is positive.<br>The current due to light flows inside the cell from the n-side to the p-side. This is opposite to the normal forward current, so $I$ is negative.<br>Power taken in by a device is $P = VI$. Here it is negative, which means the cell gives out power, like a battery.<br>So the cell supplies current to the load and does not draw current from it. It needs no external battery.",
       "trick": "Solar cell: $V$ positive and $I$ negative, so fourth quadrant. It is a source of power, not a user."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "By De Morgan's theorem, $\\overline{\\overline{A}+B} = \\overline{\\overline{A}}\\cdot\\overline{B} = A\\cdot\\overline{B}$.",
+      "explanation": "De Morgan's theorem: $\\overline{P+Q} = \\overline{P}\\cdot\\overline{Q}$. To remove the bar over an OR, put a bar on each term and change OR ($+$) to AND (dot).<br>Here $P = \\overline{A}$ and $Q = B$.<br>$Y = \\overline{\\overline{A}+B} = \\overline{\\overline{A}}\\cdot\\overline{B}$<br>A double NOT gives back the same value: $\\overline{\\overline{A}} = A$<br>So $Y = A\\cdot\\overline{B}$.<br>Check with $A=1$, $B=0$: $\\overline{0+0} = 1$ and $1\\cdot1 = 1$. They match.",
       "trick": "Break the bar and change the sign: $\\overline{X+Y} = \\overline{X}\\cdot\\overline{Y}$."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\Delta I_C = \\Delta I_E - \\Delta I_B = 4 - 0.05 = 3.95$ mA. So $\\beta = \\dfrac{\\Delta I_C}{\\Delta I_B} = \\dfrac{3.95}{0.05} = 79$.",
+      "explanation": "AC current gain: $\\beta = \\dfrac{\\Delta I_C}{\\Delta I_B}$, where $\\Delta I_C$ and $\\Delta I_B$ are the changes in collector and base current.<br>We are given the emitter change, so first find $\\Delta I_C$.<br>Since $I_E = I_C + I_B$, the changes also follow $\\Delta I_C = \\Delta I_E - \\Delta I_B$.<br>$\\Delta I_C = 4 - 0.05 = 3.95$ mA<br>$\\beta = \\dfrac{3.95}{0.05} = 79$<br>The option 80 comes from $\\dfrac{4}{0.05}$, which wrongly uses the emitter current in place of the collector current.",
       "trick": "$\\dfrac{\\Delta I_E}{\\Delta I_B} = \\beta + 1$. Subtract 1 to get $\\beta$."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Current in the series resistor: $I = \\dfrac{15-10}{250} = 20$ mA. Load current: $I_L = \\dfrac{10}{2000} = 5$ mA. Zener current: $I_Z = I - I_L = 20 - 5 = 15$ mA.",
+      "explanation": "The Zener diode keeps the voltage across itself and across the parallel load fixed at $V_Z = 10$ V.<br>Voltage across the series resistor: $15 - 10 = 5$ V<br>Current in the series resistor (Ohm's law): $I = \\dfrac{5}{250} = 0.02$ A $= 20$ mA<br>Load current: $I_L = \\dfrac{V_Z}{R_L} = \\dfrac{10}{2000} = 0.005$ A $= 5$ mA<br>The current $I$ splits between the Zener diode and the load: $I = I_Z + I_L$<br>$I_Z = I - I_L = 20 - 5 = 15$ mA",
       "trick": "Three steps for a Zener regulator: find the series current, find the load current, then subtract."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "The germanium diode starts conducting first and keeps the voltage across the pair at 0.3 V. The silicon diode needs 0.7 V, so it stays off. The voltage across the resistor is $12 - 0.3 = 11.7$ V.",
+      "explanation": "Two parts in parallel always have the same voltage across them.<br>The germanium diode needs only 0.3 V to conduct, so it turns on first and holds the voltage across the pair at 0.3 V.<br>The silicon diode needs 0.7 V but gets only 0.3 V, so it stays off.<br>The pair is in series with the resistor, so battery voltage = diode voltage + resistor voltage.<br>$V_R = 12 - 0.3 = 11.7$ V<br>The option 11.3 V uses the silicon drop, and 11.0 V subtracts both drops. Both are wrong because only germanium conducts.",
       "trick": "When diodes are in parallel and both are in forward bias, the one with the smaller drop conducts and holds the voltage."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "In a pure semiconductor $n_e = n_h = n_i$. So $\\sigma = e\\,n_i(\\mu_e+\\mu_h) = 1.6\\times10^{-19}\\times2.5\\times10^{19}\\times0.50 = 2$ S m$^{-1}$. Then $\\rho = \\dfrac{1}{\\sigma} = 0.50\\ \\Omega$ m.",
+      "explanation": "Conductivity of a semiconductor: $\\sigma = e(n_e\\mu_e + n_h\\mu_h)$<br>$e$ is the electron charge, $n_e$ and $n_h$ are the electron and hole concentrations, and $\\mu_e$ and $\\mu_h$ are their mobilities.<br>In a pure semiconductor $n_e = n_h = n_i$, so $\\sigma = e\\,n_i(\\mu_e + \\mu_h)$.<br>$\\mu_e + \\mu_h = 0.36 + 0.14 = 0.50$ m$^2$ V$^{-1}$ s$^{-1}$<br>$e\\,n_i = 1.6\\times10^{-19}\\times2.5\\times10^{19} = 4$<br>$\\sigma = 4\\times0.50 = 2$ S m$^{-1}$<br>Resistivity is the inverse of conductivity: $\\rho = \\dfrac{1}{\\sigma} = \\dfrac{1}{2} = 0.50\\ \\Omega$ m<br>The option 2.0 is the value of $\\sigma$, not of $\\rho$.",
       "trick": "Electrons and holes both carry current, so add their mobilities: $\\sigma = e\\,n_i(\\mu_e+\\mu_h)$."
     }
   ]

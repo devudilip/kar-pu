@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "S has 6 bond pairs, no lone pairs: sp$^3$d$^2$, octahedral, bond angle 90°.",
+      "explanation": "VSEPR rule: the electron pairs around the central atom stay as far apart as possible, and this decides the shape.<br>S has 6 valence electrons. It uses all 6 to form 6 S-F bonds.<br>Bond pairs = 6, lone pairs = 0, so total pairs = 6.<br>6 pairs need 6 hybrid orbitals: sp$^3$d$^2$ (1 + 3 + 2 = 6).<br>Six pairs are farthest apart when they point to the corners of an octahedron, with 90° between neighbouring bonds.<br>With no lone pairs, the molecule is octahedral.",
       "trick": "6 bond pairs, 0 lone pairs → sp$^3$d$^2$, octahedral, straight from VSEPR count."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "O$_2$ has bond order 2 (10 bonding, 6 antibonding). Adding one electron to $\\pi^*$ gives $(10-7)/2 = 1.5$.",
+      "explanation": "Bond order $= \\dfrac{N_b - N_a}{2}$, where $N_b$ = number of electrons in bonding orbitals and $N_a$ = number in antibonding orbitals.<br>O$_2$ has 16 electrons: $N_b = 10$, $N_a = 6$.<br>Bond order of O$_2$ $= \\dfrac{10 - 6}{2} = 2$.<br>O$_2^-$ has one more electron. It goes into the antibonding $\\pi^*2p$ orbital, so $N_a = 7$.<br>Bond order of O$_2^-$ $= \\dfrac{10 - 7}{2} = 1.5$.<br>Quick way: each electron added to an antibonding orbital lowers the bond order by 0.5.",
       "trick": "For BO use $(N_b-N_a)/2$; O$_2^-$ adds one antibonding electron to O$_2$'s BO 2."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "O$_2$ has two unpaired electrons in the degenerate $\\pi^*2p$ orbitals. This was a triumph of MO theory.",
+      "explanation": "A paramagnetic substance has one or more unpaired electrons, so a magnet attracts it. If all electrons are paired, it is diamagnetic.<br>In molecular orbital theory, the last two electrons of O$_2$ (16 electrons) go into two $\\pi^*2p$ orbitals of equal energy.<br>By Hund's rule, one electron enters each orbital before any pairing. So O$_2$ has 2 unpaired electrons and is paramagnetic.<br>N$_2$ and CO (14 electrons each) have all electrons paired.<br>F$_2$ (18 electrons) has both $\\pi^*2p$ orbitals full, so its electrons are also all paired.",
       "trick": "Unpaired electrons in $\\pi^*2p$ → paramagnetic; only O$_2$ here qualifies."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Each C forms three σ bonds (two C–H, one C–C) and one π bond: sp$^2$, planar, 120°.",
+      "explanation": "Rule: number of hybrid orbitals = number of σ bonds + number of lone pairs on the atom. π bonds are not counted, because they use unhybridised p orbitals.<br>In ethene (H$_2$C=CH$_2$), each C has 2 C-H σ bonds and 1 C-C σ bond.<br>σ bonds = 3, lone pairs = 0, total = 3.<br>3 hybrid orbitals come from one s and two p orbitals: sp$^2$.<br>The remaining p orbital forms the π bond of the C=C. The molecule is planar with angles near 120°.",
       "trick": "3 $\\sigma$ bonds + 1 $\\pi$ around each C → sp$^2$, planar 120°."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Xe: 8 valence electrons, 4 used in bonds, 2 lone pairs remain. sp$^3$d$^2$ with lone pairs axial (opposite) → square planar.",
+      "explanation": "Lone pairs on the central atom $= \\dfrac{\\text{valence electrons} - \\text{electrons used in bonds}}{2}$.<br>Xe has 8 valence electrons. It uses 4 of them, one for each Xe-F bond.<br>Lone pairs $= \\dfrac{8 - 4}{2} = 2$.<br>Total pairs = 4 bond pairs + 2 lone pairs = 6, so they point to the corners of an octahedron (sp$^3$d$^2$).<br>Lone pairs repel each other most, so the two sit on opposite sides.<br>The 4 F atoms are left in one plane around Xe: square planar.<br>Tetrahedral is wrong because it needs 4 bond pairs and no lone pairs.",
       "trick": "Xe: 8 valence e$^-$, 4 in bonds → 2 lone pairs, axial → square planar."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "CO$_2$ is linear (O=C=O); the two bond dipoles cancel. H$_2$O is bent, NH$_3$ pyramidal, HCl a polar diatomic.",
+      "explanation": "Dipole moment measures how far charge is separated in a molecule. Each polar bond has its own dipole with a direction, and the molecule's dipole moment is their vector sum.<br>CO$_2$ is linear, O=C=O. Its two C=O dipoles are equal and point in opposite directions, so they cancel and the total is zero.<br>H$_2$O is bent, so its two O-H dipoles do not cancel.<br>NH$_3$ is pyramidal, so its N-H dipoles do not cancel.<br>HCl has only one polar bond, so there is nothing to cancel it.",
       "trick": "Symmetric linear O=C=O → bond dipoles cancel → zero net dipole."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "More lone pairs → more repulsion → smaller bond angle: 109.5° > 107° > 104.5°.",
+      "explanation": "VSEPR rule: repulsion between lone pairs is strongest, then lone pair with bond pair, then bond pair with bond pair.<br>C, N and O in these molecules all have 4 electron pairs, so the starting angle is the tetrahedral 109.5°.<br>CH$_4$: 0 lone pairs, angle stays 109.5°.<br>NH$_3$: 1 lone pair pushes the bonds closer, angle about 107°.<br>H$_2$O: 2 lone pairs push the bonds even closer, angle about 104.5°.<br>So CH$_4$ > NH$_3$ > H$_2$O.",
       "trick": "More lone pairs → more repulsion → smaller angle: 109.5°>107°>104.5°."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "HF molecules are strongly hydrogen-bonded. Order: HF > HI > HBr > HCl (the last three by van der Waals forces).",
+      "explanation": "A liquid boils when its molecules get enough energy to separate. Stronger forces between molecules mean a higher boiling point.<br>A hydrogen bond is a strong attraction that forms when H is bonded to F, O or N and is attracted to an F, O or N atom of another molecule.<br>HF has strong hydrogen bonds between its molecules, so it has the highest boiling point.<br>HCl, HBr and HI are held mainly by weaker van der Waals forces. These grow with molecular size, so HI > HBr > HCl.<br>HI is tempting because it is the heaviest, but hydrogen bonding in HF has the larger effect.<br>Full order: HF > HI > HBr > HCl.",
       "trick": "H-bonding dominates: HF is the outlier with by far the highest b.p."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "N$_2$, CO, CN$^-$ and NO$^+$ all have 14 electrons and bond order 3. O$_2$ has 16 electrons.",
+      "explanation": "Isoelectronic species have the same total number of electrons.<br>Add the atomic numbers. Then subtract 1 for each positive charge or add 1 for each negative charge.<br>N$_2$: 7 + 7 = 14<br>CO: 6 + 8 = 14<br>NO$^+$: 7 + 8 − 1 = 14<br>CN$^-$: 6 + 7 + 1 = 14<br>O$_2$: 8 + 8 = 16<br>O$_2$ has 16 electrons, not 14, so it is not isoelectronic with N$_2$.",
       "trick": "Isoelectronic with N$_2$ means 14 electrons; O$_2$ has 16, so it's the odd one out."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Two C–H σ bonds + one C–C σ bond = 3 σ; the triple bond contributes 2 π.",
+      "explanation": "Rule: a single bond is 1 σ. A double bond is 1 σ + 1 π. A triple bond is 1 σ + 2 π.<br>Acetylene is H-C≡C-H.<br>Two C-H single bonds give 2 σ.<br>One C≡C triple bond gives 1 σ + 2 π.<br>Total σ = 2 + 1 = 3 and total π = 2.<br>The answer is 3, 2.",
       "trick": "Count $\\sigma$ bonds by skeleton (each bond has exactly one), extra bonds are all $\\pi$."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Cl has 3 bond pairs + 2 lone pairs (sp$^3$d). Lone pairs occupy equatorial positions → T-shape.",
+      "explanation": "Lone pairs on the central atom $= \\dfrac{\\text{valence electrons} - \\text{electrons used in bonds}}{2}$.<br>Cl has 7 valence electrons and uses 3 in the three Cl-F bonds.<br>Lone pairs $= \\dfrac{7 - 3}{2} = 2$.<br>Total pairs = 3 bond pairs + 2 lone pairs = 5 (sp$^3$d), arranged as a trigonal bipyramid.<br>Lone pairs take the equatorial (middle plane) positions, where there is more room and less repulsion.<br>The 3 F atoms are left at the top, the bottom and one side, which looks like a T.<br>Trigonal planar is tempting because there are 3 bonds, but it needs zero lone pairs.",
       "trick": "3 bond pairs + 2 lone pairs (sp$^3$d), lone pairs equatorial → T-shape."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Lattice enthalpy ∝ (charge product)/(distance). MgO has 2+/2− ions and the smallest size among the doubly charged options.",
+      "explanation": "Lattice enthalpy is the energy needed to separate one mole of an ionic solid into gaseous ions.<br>It depends on $\\dfrac{q_1 q_2}{r}$, where $q_1$ and $q_2$ are the sizes of the ion charges and $r$ is the distance between the ion centres.<br>NaCl and KCl: charge product = 1 × 1 = 1.<br>MgO and CaO: charge product = 2 × 2 = 4, so these two are much higher.<br>Mg$^{2+}$ is smaller than Ca$^{2+}$, so $r$ is smaller in MgO and the attraction is stronger.<br>MgO has the highest lattice enthalpy.",
       "trick": "Lattice enthalpy $\\propto$ (charge product)/(distance); smallest 2+/2− pair wins."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Removing an antibonding electron from O$_2$ (BO 2) increases bond order to 2.5. O$_2^+$ has a shorter, stronger bond than O$_2$.",
+      "explanation": "Bond order $= \\dfrac{N_b - N_a}{2}$, where $N_b$ = electrons in bonding orbitals and $N_a$ = electrons in antibonding orbitals.<br>N$_2$: $\\dfrac{10 - 4}{2} = 3$<br>O$_2$: $\\dfrac{10 - 6}{2} = 2$<br>O$_2^-$: one extra antibonding electron, $\\dfrac{10 - 7}{2} = 1.5$<br>O$_2^+$: one antibonding electron removed, $\\dfrac{10 - 5}{2} = 2.5$<br>So the species with bond order 2.5 is O$_2^+$.",
       "trick": "Removing an antibonding electron raises bond order; O$_2^+$ = 2 + 0.5 = 2.5."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "O$_3$ is a resonance hybrid of two structures; each bond has partial double-bond character (bond length 128 pm, between 121 and 148 pm).",
+      "explanation": "Resonance means one Lewis structure cannot describe a molecule. The real molecule is a mixture (resonance hybrid) of two or more structures.<br>Ozone has two such structures: O=O-O and O-O=O. The double bond is on the left in one and on the right in the other.<br>In the real molecule, both bonds are the same, midway between single and double.<br>Measured length of each bond = 128 pm. This lies between O=O (121 pm) and O-O (148 pm).<br>Hybridisation explains the bent shape, but it does not explain why the two bonds are equal.",
       "trick": "Equal, intermediate bond lengths signal resonance, not a fixed single/double bond."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "BF$_3$ and CH$_4$ are symmetric (zero). In NH$_3$ the lone-pair moment and N–H moments point the same way; in NF$_3$ they oppose, so NH$_3$ (1.47 D) > NF$_3$ (0.23 D).",
+      "explanation": "The dipole moment of a molecule is the vector sum of its bond dipoles and any lone pair dipole. It is measured in debye (D).<br>BF$_3$ (trigonal planar) and CH$_4$ (tetrahedral) are symmetric, so their bond dipoles cancel: 0 D.<br>NH$_3$ and NF$_3$ are both pyramidal with one lone pair on N.<br>NH$_3$: N is more electronegative than H, so the bond dipoles point towards N, the same way as the lone pair dipole. They add: 1.47 D.<br>NF$_3$: F is more electronegative than N, so the bond dipoles point towards F, against the lone pair dipole. They partly cancel: 0.23 D.<br>So NH$_3$ has the largest dipole moment.",
       "trick": "Lone-pair moment adds to bond moments in NH$_3$ but opposes them in NF$_3$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A small, highly charged cation strongly polarises a large, easily polarised anion → covalent character (e.g. LiI more covalent than LiF).",
+      "explanation": "Fajans' rules tell us when an ionic bond gains covalent character. This happens when the cation pulls the anion's electron cloud towards itself (polarisation), so the electrons become partly shared.<br>Small cation: its charge is packed in a small space, so it pulls more strongly.<br>Large anion: its outer electrons are far from the nucleus and loosely held, so they are easily pulled.<br>So a small cation and a large anion give the most covalent character.<br>Example: LiI is more covalent than LiF, because I$^-$ is larger than F$^-$.<br>A small anion holds its electrons tightly, so it is not easily polarised.",
       "trick": "Fajans: small, highly charged cation + large anion → more covalent character."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "P has 5 bond pairs and no lone pairs: sp$^3$d hybridisation gives a trigonal bipyramidal shape.",
+      "explanation": "VSEPR rule: electron pairs around the central atom stay as far apart as possible, and this decides the shape.<br>P has 5 valence electrons and uses all 5 to form 5 P-Cl bonds.<br>Bond pairs = 5, lone pairs = 0, total = 5.<br>5 pairs need 5 hybrid orbitals: sp$^3$d (1 + 3 + 1 = 5).<br>Five pairs form a trigonal bipyramid: 3 Cl in a flat triangle around P (120° apart), 1 Cl above and 1 Cl below.<br>See-saw also comes from 5 pairs, but one of them must be a lone pair. PCl$_5$ has none.",
       "trick": "5 bond pairs, 0 lone pairs → sp$^3$d, trigonal bipyramidal."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "S has 4 bond pairs + 1 lone pair (sp$^3$d, AB$_4$E type). The lone pair occupies an equatorial position, giving a see-saw shape.",
+      "explanation": "Lone pairs on the central atom $= \\dfrac{\\text{valence electrons} - \\text{electrons used in bonds}}{2}$.<br>S has 6 valence electrons and uses 4 in the four S-F bonds.<br>Lone pairs $= \\dfrac{6 - 4}{2} = 1$.<br>Total pairs = 4 bond pairs + 1 lone pair = 5 (sp$^3$d), arranged as a trigonal bipyramid.<br>The lone pair takes an equatorial (middle plane) position, where repulsion is least.<br>The 4 F atoms that remain form a see-saw shape.<br>Trigonal bipyramidal is the arrangement of all 5 pairs. The shape is named from the atoms only.",
       "trick": "AB$_4$E (sp$^3$d), lone pair equatorial → see-saw shape."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Central I has 2 bond pairs + 3 lone pairs (AB$_2$E$_3$, sp$^3$d). The three lone pairs occupy equatorial positions, forcing a linear shape.",
+      "explanation": "First count the electron pairs on the central I atom.<br>I has 7 valence electrons, and the −1 charge adds 1, giving 8.<br>2 electrons are used in the two I-I bonds, so 6 are left.<br>Lone pairs $= \\dfrac{6}{2} = 3$.<br>Total pairs = 2 bond pairs + 3 lone pairs = 5 (sp$^3$d), arranged as a trigonal bipyramid.<br>The 3 lone pairs take the three equatorial (middle plane) positions, where repulsion is least.<br>The two I atoms are left at the top and bottom, 180° apart, so the ion is linear.",
       "trick": "AB$_2$E$_3$ (sp$^3$d): 3 lone pairs equatorial forces the shape linear."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Br has 5 bond pairs + 1 lone pair (AB$_5$E, sp$^3$d$^2$). The lone pair pushes the 5 F atoms into a square pyramidal arrangement.",
+      "explanation": "Lone pairs on the central atom $= \\dfrac{\\text{valence electrons} - \\text{electrons used in bonds}}{2}$.<br>Br has 7 valence electrons and uses 5 in the five Br-F bonds.<br>Lone pairs $= \\dfrac{7 - 5}{2} = 1$.<br>Total pairs = 5 bond pairs + 1 lone pair = 6 (sp$^3$d$^2$), pointing to the corners of an octahedron.<br>The lone pair takes one corner. The 5 F atoms that remain form a square base with one F at the top: square pyramidal.<br>Octahedral is wrong because it needs 6 bond pairs and no lone pair.",
       "trick": "AB$_5$E (sp$^3$d$^2$): one lone pair pushes 5 bonds into square pyramidal."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Xe has 2 bond pairs + 3 lone pairs, requiring 5 electron domains, i.e. sp$^3$d hybridisation (linear AB$_2$E$_3$ shape).",
+      "explanation": "Rule: number of hybrid orbitals = σ bonds + lone pairs on the central atom.<br>Xe has 8 valence electrons and uses 2 in the two Xe-F bonds.<br>Lone pairs $= \\dfrac{8 - 2}{2} = 3$.<br>Hybrid orbitals needed = 2 + 3 = 5.<br>5 hybrid orbitals come from one s, three p and one d orbital: sp$^3$d.<br>The molecule is linear, so sp is tempting. But sp gives only 2 hybrid orbitals and leaves no place for the 3 lone pairs.",
       "trick": "2 bond pairs + 3 lone pairs = 5 domains → sp$^3$d, linear shape."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Formal charge $= 5 - 0 - 8/2 = +1$ for N, which forms 4 bonds (1 double + 2 single) around it in this resonance structure, consistent with the overall $-1$ charge on the ion.",
+      "explanation": "Formal charge $= V - L - \\dfrac{B}{2}$<br>$V$ = valence electrons of the free atom, $L$ = electrons in lone pairs on it, $B$ = electrons shared in its bonds.<br>For N in NO$_3^-$: $V = 5$ and $L = 0$ (no lone pair).<br>N has one double bond (4 electrons) and two single bonds (2 + 2 electrons), so $B = 8$.<br>Formal charge $= 5 - 0 - \\dfrac{8}{2} = +1$.<br>Check: the =O has 0 and each -O has −1, so the total is $+1 + 0 - 1 - 1 = -1$, which is the charge on the ion.",
       "trick": "Formal charge $= V - L - B/2$; compute per atom in the drawn Lewis structure."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "B forms only 3 bonds using 3 valence electrons, so only 6 electrons (an incomplete octet) surround it in BF$_3$.",
+      "explanation": "Octet rule: atoms tend to have 8 electrons in their outer shell after bonding.<br>B has only 3 valence electrons, so it forms 3 single bonds with three F atoms.<br>Each bond has 2 shared electrons.<br>Electrons around B = 3 × 2 = 6.<br>This is less than 8, so B has an incomplete octet and BF$_3$ is an exception to the rule.",
       "trick": "3 bonds using B's 3 valence electrons → only 6 electrons around it."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "P forms 5 bonds using empty 3d orbitals, so 10 electrons surround it, an expanded octet.",
+      "explanation": "Octet rule: atoms tend to have 8 electrons in their outer shell after bonding. An expanded octet means more than 8.<br>P has 5 valence electrons and forms 5 single bonds with five Cl atoms.<br>Each bond has 2 shared electrons.<br>Electrons around P = 5 × 2 = 10.<br>P is in period 3, so it has empty 3d orbitals that can take part in bonding and hold more than 8 electrons.",
       "trick": "5 bonds around P using d orbitals → 10 electrons, expanded octet."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "NO has 11 valence electrons (odd), so one nitrogen electron must remain unpaired, violating the octet rule.",
+      "explanation": "An odd-electron molecule has an odd total number of valence electrons. Electrons pair in twos, so one is always left unpaired and not every atom can have 8.<br>Count the valence electrons:<br>NO: 5 + 6 = 11 (odd)<br>CH$_4$: 4 + 4 = 8 (even)<br>CO$_2$: 4 + 6 + 6 = 16 (even)<br>NH$_3$: 5 + 3 = 8 (even)<br>In NO, the N atom has only 7 electrons around it, so the octet rule is not obeyed.",
       "trick": "Odd total valence electrons (like NO's 11) always leaves one unpaired."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Ionic character increases with electronegativity difference between the bonded atoms; F is the most electronegative halogen, giving HF the largest $\\Delta\\chi$ and highest ionic character.",
+      "explanation": "Electronegativity is the power of an atom to pull shared electrons towards itself.<br>The bigger the electronegativity difference ($\\Delta\\chi$) between two bonded atoms, the more ionic the bond.<br>H is common to all four molecules, so compare the halogens: F (4.0) > Cl (3.2) > Br (3.0) > I (2.7). H is about 2.2.<br>HF: $\\Delta\\chi = 4.0 - 2.2 = 1.8$, the largest.<br>HI: $\\Delta\\chi = 2.7 - 2.2 = 0.5$, the smallest.<br>So HF has the highest percentage ionic character.",
       "trick": "Ionic character rises with electronegativity difference; F is most electronegative → HF highest."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "6 C–C σ bonds (ring) + 6 C–H σ bonds = 12 σ bonds; the 6 delocalised p-electrons form 3 π bonds.",
+      "explanation": "Rule: a single bond is 1 σ. A double bond is 1 σ + 1 π.<br>Benzene is a ring of 6 C atoms with alternate single and double bonds, and one H on each C.<br>C-C σ bonds in the ring = 6 (every C to C link has one σ).<br>C-H σ bonds = 6.<br>Total σ = 6 + 6 = 12.<br>The ring has 3 double bonds, and each gives 1 π, so π = 3.<br>These π electrons are spread over the whole ring (delocalised), but the count is still 3 π bonds.",
       "trick": "Count $\\sigma$ bonds from the skeleton (ring C–C + C–H); delocalised p-electrons give the $\\pi$ count."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Carbon forms 2 σ bonds with no lone pairs (2 double bonds, O=C=O), giving sp hybridisation and a linear shape.",
+      "explanation": "Rule: number of hybrid orbitals = σ bonds + lone pairs on the atom. π bonds are not counted, because they use unhybridised p orbitals.<br>CO$_2$ is O=C=O. Each double bond is 1 σ + 1 π.<br>So C has 2 σ bonds and 2 π bonds.<br>C uses all 4 valence electrons in these bonds, so it has 0 lone pairs.<br>Hybrid orbitals = 2 + 0 = 2, which means sp (one s + one p).<br>The two sp orbitals point 180° apart, so the molecule is linear.",
       "trick": "2 $\\sigma$ bonds, no lone pairs on C → sp, linear O=C=O."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "VSEPR (Valence Shell Electron Pair Repulsion) theory predicts molecular shape by minimising repulsion between electron pairs (bonding and lone) around the central atom.",
+      "explanation": "VSEPR stands for Valence Shell Electron Pair Repulsion.<br>Electron pairs are negatively charged, so they repel each other. They move as far apart as possible to make this repulsion least, and that decides the shape of the molecule.<br>This applies to both bond pairs and lone pairs around the central atom.<br>The option about bond pairs repelling more is wrong because it is reversed: lone pairs repel more strongly than bond pairs.<br>Orbital overlap belongs to valence bond theory, and opposite spins belong to Pauli's principle.",
       "trick": "VSEPR core idea: electron pairs arrange to minimise mutual repulsion."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Bond orders: He$_2$ = 0, B$_2$ = 1, O$_2$ = 2, N$_2$ = 3, giving the increasing order He$_2$ < B$_2$ < O$_2$ < N$_2$.",
+      "explanation": "Bond order $= \\dfrac{N_b - N_a}{2}$, where $N_b$ = electrons in bonding orbitals and $N_a$ = electrons in antibonding orbitals.<br>He$_2$ (4 electrons): $\\dfrac{2 - 2}{2} = 0$<br>B$_2$ (10 electrons): $\\dfrac{6 - 4}{2} = 1$<br>O$_2$ (16 electrons): $\\dfrac{10 - 6}{2} = 2$<br>N$_2$ (14 electrons): $\\dfrac{10 - 4}{2} = 3$<br>From lowest to highest, the order is He$_2$, B$_2$, O$_2$, N$_2$.",
       "trick": "Recall bond orders directly: He$_2$=0, B$_2$=1, O$_2$=2, N$_2$=3."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "C$_2$ has the configuration $\\dots\\pi2p_x^2\\pi2p_y^2$ with all electrons paired, making it diamagnetic; O$_2$, B$_2$ and NO all have unpaired electrons.",
+      "explanation": "A diamagnetic species has all its electrons paired. A paramagnetic species has at least one unpaired electron.<br>Look at the last electrons filled in each molecular orbital configuration:<br>B$_2$ (10 electrons): $\\pi 2p_x^1\\, \\pi 2p_y^1$, 2 unpaired.<br>C$_2$ (12 electrons): $\\pi 2p_x^2\\, \\pi 2p_y^2$, all paired.<br>NO (15 electrons): one electron in $\\pi^*2p$, 1 unpaired. An odd total always leaves one unpaired.<br>O$_2$ (16 electrons): $\\pi^* 2p_x^1\\, \\pi^* 2p_y^1$, 2 unpaired.<br>Only C$_2$ is diamagnetic.",
       "trick": "All-paired electron configuration (like C$_2$'s filled $\\pi2p$) means diamagnetic."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "NO has 15 electrons (bond order 2.5); removing one electron from the antibonding $\\pi^*$ orbital to form NO$^+$ gives 14 electrons, isoelectronic with N$_2$, with bond order 3.",
+      "explanation": "Bond order $= \\dfrac{N_b - N_a}{2}$, where $N_b$ = electrons in bonding orbitals and $N_a$ = electrons in antibonding orbitals.<br>NO has 7 + 8 = 15 electrons: $N_b = 10$, $N_a = 5$.<br>Bond order of NO $= \\dfrac{10 - 5}{2} = 2.5$.<br>To form NO$^+$, one electron leaves the highest orbital, which is the antibonding $\\pi^*2p$. So $N_a = 4$.<br>Bond order of NO$^+$ $= \\dfrac{10 - 4}{2} = 3$.<br>Quick way: NO$^+$ has 14 electrons, the same as N$_2$, so its bond order is also 3.",
       "trick": "Removing an antibonding electron from NO (BO 2.5) raises NO$^+$ to bond order 3."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In o-nitrophenol, the –OH and –NO$_2$ groups form an intramolecular hydrogen bond, so the molecule does not associate with others via intermolecular H-bonding, lowering its boiling point relative to the para isomer.",
+      "explanation": "Boiling point depends on the forces between molecules. Intermolecular hydrogen bonds join different molecules. Intramolecular hydrogen bonds form inside one molecule.<br>o-Nitrophenol: -OH and -NO$_2$ are on neighbouring carbons. The H of -OH bonds with an O of -NO$_2$ in the same molecule, so it is not free to link with other molecules.<br>p-Nitrophenol: the two groups are at opposite ends of the ring, too far apart for this. So its molecules hydrogen bond with each other and are held together strongly.<br>Less energy is needed to separate the ortho molecules, so the ortho isomer boils at a lower temperature.<br>Both isomers have the same molecular mass, so mass cannot be the reason.",
       "trick": "Intramolecular H-bonding traps the group, blocking intermolecular association → lower b.p."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "O has 6 valence electrons; 2 are used in the two O–H bonds, leaving 2 lone pairs.",
+      "explanation": "Lone pairs on an atom $= \\dfrac{\\text{valence electrons} - \\text{electrons used in bonds}}{2}$.<br>O has 6 valence electrons.<br>It uses 2 of them, one in each O-H bond.<br>Electrons left = 6 − 2 = 4.<br>Two electrons make one lone pair, so lone pairs $= \\dfrac{4}{2} = 2$.",
       "trick": "O uses 2 of its 6 valence electrons in bonds → 2 lone pairs remain."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "N has 4 bond pairs (3 N–H + 1 coordinate bond to H$^+$) and no lone pair, giving sp$^3$ hybridisation and a regular tetrahedral shape.",
+      "explanation": "Rule: number of hybrid orbitals = σ bonds + lone pairs on the central atom.<br>In NH$_3$, N has 3 N-H bonds and 1 lone pair.<br>To form NH$_4^+$, N gives this lone pair to H$^+$, making a fourth N-H bond (a coordinate bond).<br>Now N has 4 σ bonds and 0 lone pairs, total = 4.<br>4 hybrid orbitals come from one s and three p orbitals: sp$^3$.<br>Four bond pairs with no lone pair point to the corners of a tetrahedron, so the ion is tetrahedral (109.5°).",
       "trick": "4 bond pairs (incl. coordinate bond), no lone pair → sp$^3$, tetrahedral."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A perfect tetrahedral bond angle of 109.5° with four bond pairs and no lone pairs corresponds to sp$^3$ hybridisation.",
+      "explanation": "With no lone pairs, each hybridisation has its own bond angle:<br>sp: 2 bond pairs, linear, 180°<br>sp$^2$: 3 bond pairs, trigonal planar, 120°<br>sp$^3$: 4 bond pairs, tetrahedral, 109.5°<br>sp$^3$d: 5 bond pairs, trigonal bipyramidal, 120° and 90°<br>The given angle is 109.5° with no lone pairs, so the hybridisation is sp$^3$. Example: CH$_4$.",
       "trick": "109.5° with zero lone pairs is the sp$^3$ tetrahedral signature angle."
     }
   ]

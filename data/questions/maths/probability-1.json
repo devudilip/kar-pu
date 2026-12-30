@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Even numbers $\\{2,4,6\\}$: 3 favourable out of 6, so $P=3/6=1/2$.",
+      "explanation": "When all outcomes are equally likely, $P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$.<br>Total outcomes of one die: $\\{1,2,3,4,5,6\\}$, which is 6.<br>Even numbers: $\\{2,4,6\\}$, which is 3.<br>$P(\\text{even})=\\dfrac{3}{6}=\\dfrac{1}{2}$.",
       "trick": "$P=$ favourable/total; count evens out of 6 directly."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Each toss has 2 outcomes, so $n(S)=2^3=8$.",
+      "explanation": "Multiplication rule of counting: if each step can happen in 2 ways, then $n$ steps can happen in $2^n$ ways.<br>Each toss gives H or T, which is 2 outcomes.<br>For 3 tosses, $n(S)=2\\times2\\times2=2^3=8$. Here $n(S)$ is the number of sample points.<br>They are HHH, HHT, HTH, THH, HTT, THT, TTH, TTT.<br>The answer is not $2\\times3=6$, because we multiply the choices of each toss, we do not add them.",
       "trick": "$n$ tosses give $n(S)=2^n$, here $2^3=8$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "There are 4 kings, so $P=4/52=1/13$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$.<br>A deck has 52 cards in 4 suits: hearts, diamonds, clubs and spades.<br>Each suit has one king, so there are 4 kings.<br>$P(\\text{king})=\\dfrac{4}{52}$.<br>Divide top and bottom by 4: $P(\\text{king})=\\dfrac{1}{13}$.",
       "trick": "Cards: 4 of each rank $\\Rightarrow P=4/52=1/13$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Pairs giving sum 7: $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$ (6 outcomes), so $P=6/36=1/6$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$.<br>Two dice give $6\\times6=36$ ordered pairs in total.<br>Pairs with sum 7: $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$, which is 6 pairs.<br>$(1,6)$ and $(6,1)$ are counted separately because the two dice are different.<br>$P=\\dfrac{6}{36}=\\dfrac{1}{6}$.",
       "trick": "Sum-7 pairs on two dice are always 6 out of 36. Memorize this count."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=0.4+0.5-0.1=0.8$.",
+      "explanation": "Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.<br>Here $A\\cup B$ means $A$ or $B$ (or both) happens, and $A\\cap B$ means both happen.<br>We subtract $P(A\\cap B)$ because it is counted twice, once in $P(A)$ and once in $P(B)$.<br>$P(A\\cup B)=0.4+0.5-0.1$<br>$P(A\\cup B)=0.9-0.1=0.8$.",
       "trick": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (direct substitution)."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For mutually exclusive events, $P(A\\cup B)=P(A)+P(B)=0.3+0.4=0.7$.",
+      "explanation": "Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.<br>Mutually exclusive means $A$ and $B$ cannot happen together, so $P(A\\cap B)=0$.<br>The formula becomes $P(A\\cup B)=P(A)+P(B)$.<br>$P(A\\cup B)=0.3+0.4=0.7$.<br>Do not multiply to get $0.12$. Multiplying gives $P(A\\cap B)$ for independent events, which is a different idea.",
       "trick": "Mutually exclusive: just add $P(A)+P(B)$, no overlap to subtract."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$P(A')=1-P(A)=1-0.35=0.65$.",
+      "explanation": "$A'$ (the complement of $A$) means the event that $A$ does not happen.<br>Either $A$ happens or it does not, so $P(A)+P(A')=1$.<br>This gives $P(A')=1-P(A)$.<br>$P(A')=1-0.35=0.65$.",
       "trick": "$P(A')=1-P(A)$ (instant complement)."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Red cards $=26$, kings $=4$, red kings $=2$. $P=\\dfrac{26+4-2}{52}=\\dfrac{28}{52}=\\dfrac{7}{13}$.",
+      "explanation": "Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$, where $A$ is a red card and $B$ is a king.<br>Red cards (hearts and diamonds) $=26$, so $P(A)=\\dfrac{26}{52}$.<br>Kings $=4$, so $P(B)=\\dfrac{4}{52}$.<br>Red kings $=2$, so $P(A\\cap B)=\\dfrac{2}{52}$. These 2 cards were counted twice, so we subtract them once.<br>$P(A\\cup B)=\\dfrac{26+4-2}{52}=\\dfrac{28}{52}=\\dfrac{7}{13}$.",
       "trick": "Overlap counting: $P=\\dfrac{n(A)+n(B)-n(A\\cap B)}{52}$; red+king overlap is 2."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Sums that are multiples of 3 (3,6,9,12) occur in $2+5+4+1=12$ ways out of 36, so $P=12/36=1/3$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$, and two dice give $6\\times6=36$ outcomes.<br>The sum goes from 2 to 12, so the multiples of 3 are 3, 6, 9 and 12.<br>Sum 3: $(1,2),(2,1)$, 2 ways.<br>Sum 6: $(1,5),(2,4),(3,3),(4,2),(5,1)$, 5 ways.<br>Sum 9: $(3,6),(4,5),(5,4),(6,3)$, 4 ways.<br>Sum 12: $(6,6)$, 1 way.<br>Total $=2+5+4+1=12$, so $P=\\dfrac{12}{36}=\\dfrac{1}{3}$.",
       "trick": "Count sum outcomes for each multiple of 3 (3,6,9,12) then add over 36."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Favourable outcomes: HHT, HTH, THH (3 out of 8 total), so $P=3/8$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$.<br>Each coin has 2 outcomes, so three coins give $2\\times2\\times2=8$ outcomes.<br>Exactly two heads means two H and one T: HHT, HTH, THH, which is 3 outcomes.<br>HHH is not counted because it has three heads.<br>$P=\\dfrac{3}{8}$.",
       "trick": "List/binomial-count exactly-$k$ heads out of total $2^n$ outcomes."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Exhaustive and mutually exclusive gives $P(A)+P(B)=1$. With $P(A)=2P(B)$: $3P(B)=1 \\Rightarrow P(B)=1/3, P(A)=2/3$.",
+      "explanation": "Mutually exclusive means $A$ and $B$ cannot happen together, so $P(A\\cup B)=P(A)+P(B)$.<br>Exhaustive means at least one of them must happen, so $P(A\\cup B)=1$.<br>Together these give $P(A)+P(B)=1$.<br>Put $P(A)=2P(B)$: $2P(B)+P(B)=1$, so $3P(B)=1$.<br>$P(B)=\\dfrac{1}{3}$ and $P(A)=2\\times\\dfrac{1}{3}=\\dfrac{2}{3}$.",
       "trick": "Mutually exclusive + exhaustive $\\Rightarrow P(A)+P(B)=1$; use given ratio to split."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Mutually exclusive events must have $P(A\\cap B)=0$; here it is 0.3, so they are not mutually exclusive.",
+      "explanation": "Mutually exclusive events cannot happen at the same time. So $A\\cap B$ (both happen) is empty and $P(A\\cap B)$ must be 0.<br>Here $P(A\\cap B)=0.3$, which is not 0.<br>So $A$ and $B$ can happen together, and they are not mutually exclusive.<br>The option using $P(A)+P(B)>1$ is wrong. Here $0.6+0.5=1.1$. For mutually exclusive events this sum equals $P(A\\cup B)$, which can never be more than 1. So a sum above 1 also shows they are not mutually exclusive.",
       "trick": "Mutually exclusive requires $P(A\\cap B)=0$. Check the given value."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Odds $a:b$ give $P=\\dfrac{a}{a+b}=\\dfrac{3}{3+5}=\\dfrac38$.",
+      "explanation": "Odds in favour of an event are $a:b$, where $a$ stands for favourable cases and $b$ for unfavourable cases.<br>Total cases $=a+b$, so $P(\\text{event})=\\dfrac{a}{a+b}$.<br>Here $a=3$ and $b=5$.<br>$P=\\dfrac{3}{3+5}=\\dfrac{3}{8}$.<br>$\\dfrac{3}{5}$ is wrong because it divides by the unfavourable cases and not by the total.",
       "trick": "Odds $a:b$ in favour $\\Rightarrow P=\\dfrac{a}{a+b}$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "There are 12 face cards (3 per suit $\\times$ 4 suits), so $P=12/52=3/13$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$.<br>Face cards are J, Q and K, so each suit has 3 face cards.<br>There are 4 suits, so face cards $=3\\times4=12$.<br>$P=\\dfrac{12}{52}$.<br>Divide top and bottom by 4: $P=\\dfrac{3}{13}$.",
       "trick": "Face cards are always 12 (3 per suit $\\times$4) $\\Rightarrow P=12/52$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Sums of 2, 3, 4 occur in $1+2+3=6$ ways out of 36, so $P=6/36=1/6$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$, and two dice give $6\\times6=36$ outcomes.<br>Sum less than 5 means the sum is 2, 3 or 4.<br>Sum 2: $(1,1)$, 1 way.<br>Sum 3: $(1,2),(2,1)$, 2 ways.<br>Sum 4: $(1,3),(2,2),(3,1)$, 3 ways.<br>Total $=1+2+3=6$, so $P=\\dfrac{6}{36}=\\dfrac{1}{6}$.",
       "trick": "Add outcome-counts for each sum below 5 (2,3,4) over 36."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Black cards $=26$, queens $=4$, black queens $=2$. $P=\\dfrac{26+4-2}{52}=\\dfrac{28}{52}=\\dfrac{7}{13}$.",
+      "explanation": "Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$, where $A$ is a black card and $B$ is a queen.<br>Black cards (clubs and spades) $=26$, so $P(A)=\\dfrac{26}{52}$.<br>Queens $=4$, so $P(B)=\\dfrac{4}{52}$.<br>Black queens $=2$, so $P(A\\cap B)=\\dfrac{2}{52}$. These 2 cards were counted twice, so we subtract them once.<br>$P(A\\cup B)=\\dfrac{26+4-2}{52}=\\dfrac{28}{52}=\\dfrac{7}{13}$.",
       "trick": "Overlap counting: $P=\\dfrac{n(A)+n(B)-n(A\\cap B)}{52}$; black+queen overlap is 2."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$P(A')=1-P(A)=1-0.7=0.3$.",
+      "explanation": "$A'$ (the complement of $A$) means the event that $A$ does not happen.<br>Either $A$ happens or it does not, so $P(A)+P(A')=1$.<br>This gives $P(A')=1-P(A)$.<br>$P(A')=1-0.7=0.3$.",
       "trick": "$P(A')=1-P(A)$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Pairs with difference 2: $(1,3),(3,1),(2,4),(4,2),(3,5),(5,3),(4,6),(6,4)$ (8 outcomes), so $P=8/36=2/9$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$, and two dice give $6\\times6=36$ outcomes.<br>Numbers that differ by 2 are: 1 and 3, 2 and 4, 3 and 5, 4 and 6.<br>Each can come in two orders, for example $(1,3)$ and $(3,1)$.<br>Favourable outcomes $=4\\times2=8$.<br>$P=\\dfrac{8}{36}=\\dfrac{2}{9}$.",
       "trick": "List ordered pairs with the given difference, count them over 36."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Aces $=4$, hearts $=13$, ace of hearts $=1$. $P=\\dfrac{4+13-1}{52}=\\dfrac{16}{52}=\\dfrac{4}{13}$.",
+      "explanation": "Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$, where $A$ is an ace and $B$ is a heart.<br>Aces $=4$, so $P(A)=\\dfrac{4}{52}$.<br>Hearts $=13$, so $P(B)=\\dfrac{13}{52}$.<br>The ace of hearts is in both groups, so $P(A\\cap B)=\\dfrac{1}{52}$. It was counted twice, so we subtract it once.<br>$P(A\\cup B)=\\dfrac{4+13-1}{52}=\\dfrac{16}{52}=\\dfrac{4}{13}$.<br>If you forget to subtract, you get the wrong option $\\dfrac{17}{52}$.",
       "trick": "Overlap counting: aces + hearts − ace-of-hearts, over 52."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "An impossible event corresponds to the empty set, and $P(\\emptyset)=0$ by the axioms of probability.",
+      "explanation": "An impossible event is one that can never happen, such as getting 7 on one die.<br>It has no favourable outcomes, so it is the empty set $\\emptyset$.<br>$P(\\emptyset)=\\dfrac{0}{\\text{total outcomes}}=0$.<br>Do not mix it up with a sure event, which always happens and has probability 1.",
       "trick": "Impossible event is the empty set: $P(\\emptyset)=0$ always."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Odds against $a:b$ give $P(\\text{event})=\\dfrac{b}{a+b}=\\dfrac{7}{10}$.",
+      "explanation": "Odds against an event are $a:b$, where $a$ stands for unfavourable cases and $b$ for favourable cases.<br>Total cases $=a+b$, so $P(\\text{event})=\\dfrac{b}{a+b}$.<br>Here $a=3$ and $b=7$.<br>$P=\\dfrac{7}{3+7}=\\dfrac{7}{10}$.<br>$\\dfrac{3}{10}$ is the probability that the event does not occur.",
       "trick": "Odds against $a:b$ $\\Rightarrow P(\\text{event})=\\dfrac{b}{a+b}$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Number of ways to choose 3 heads out of 4 tosses is $\\binom43=4$; total outcomes $=16$, so $P=4/16=1/4$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$.<br>Each toss has 2 outcomes, so 4 tosses give $2^4=16$ outcomes.<br>The number of ways to choose which 3 of the 4 tosses are heads is $\\binom{4}{3}=\\dfrac{4!}{3!\\,1!}=4$.<br>They are HHHT, HHTH, HTHH, THHH.<br>$P=\\dfrac{4}{16}=\\dfrac{1}{4}$.",
       "trick": "Use $\\binom{n}{k}/2^n$ for exactly $k$ heads in $n$ tosses."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Let $P(C)=x$; then $P(A)=3x$ and $P(B)=P(A)/2=1.5x$. Since they are exhaustive, $3x+1.5x+x=1 \\Rightarrow 5.5x=1 \\Rightarrow x=\\dfrac{2}{11}$.",
+      "explanation": "Mutually exclusive means no two of the events happen together. Exhaustive means one of them must happen.<br>So $P(A)+P(B)+P(C)=1$.<br>Let $P(C)=x$. Since $P(A)=3P(C)$, $P(A)=3x$.<br>Since $P(A)=2P(B)$, $P(B)=\\dfrac{P(A)}{2}=\\dfrac{3x}{2}$.<br>Add them: $3x+\\dfrac{3x}{2}+x=1$.<br>Multiply by 2: $6x+3x+2x=2$, so $11x=2$.<br>$P(C)=x=\\dfrac{2}{11}$.",
       "trick": "Set unknowns as multiples of one variable, sum to 1, solve."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "By the axiomatic definition of probability, every event's probability lies between 0 and 1 inclusive.",
+      "explanation": "Probability measures how likely an event is. For equally likely outcomes, $P(A)=\\dfrac{\\text{favourable outcomes}}{\\text{total outcomes}}$.<br>Favourable outcomes cannot be fewer than 0, so $P(A)\\ge0$. It can never be negative.<br>Favourable outcomes cannot be more than the total, so $P(A)\\le1$.<br>So $0\\le P(A)\\le1$ for every event.<br>The value is 0 for an impossible event and 1 for a sure event. Other events can lie in between, so $P(A)=1$ is not always true.",
       "trick": "Axiom: every probability lies in $[0,1]$. No calculation needed."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$P(A\\cap B)=P(A)+P(B)-P(A\\cup B)=0.5+0.4-0.8=0.1$.",
+      "explanation": "Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.<br>Here $A\\cup B$ means $A$ or $B$ (or both) happens, and $A\\cap B$ means both happen.<br>Put in the values: $0.8=0.5+0.4-P(A\\cap B)$.<br>$0.8=0.9-P(A\\cap B)$<br>$P(A\\cap B)=0.9-0.8=0.1$.",
       "trick": "Rearrange addition theorem: $P(A\\cap B)=P(A)+P(B)-P(A\\cup B)$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "For mutually exclusive events, $P(A\\cup B)=P(A)+P(B) \\Rightarrow 0.7=0.4+P(B) \\Rightarrow P(B)=0.3$.",
+      "explanation": "Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.<br>Mutually exclusive means $A$ and $B$ cannot happen together, so $P(A\\cap B)=0$.<br>The formula becomes $P(A\\cup B)=P(A)+P(B)$.<br>Put in the values: $0.7=0.4+P(B)$.<br>$P(B)=0.7-0.4=0.3$.",
       "trick": "Mutually exclusive: $P(B)=P(A\\cup B)-P(A)$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P(\\text{event})=\\dfrac{5}{5+2}=\\dfrac57$, so $P(\\text{not event})=1-\\dfrac57=\\dfrac27$.",
+      "explanation": "Odds in favour are $a:b$, where $a$ stands for favourable cases and $b$ for unfavourable cases.<br>So $P(\\text{event})=\\dfrac{a}{a+b}=\\dfrac{5}{5+2}=\\dfrac{5}{7}$.<br>The event either occurs or does not occur, so $P(\\text{not event})=1-P(\\text{event})$.<br>$P(\\text{not event})=1-\\dfrac{5}{7}=\\dfrac{2}{7}$.<br>Quick way: $\\dfrac{b}{a+b}=\\dfrac{2}{7}$.",
       "trick": "Find $P(\\text{event})=a/(a+b)$ from odds, then complement for 'not'."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$P(\\text{no 6 on either die})=\\left(\\dfrac56\\right)^2=\\dfrac{25}{36}$, so $P(\\text{at least one 6})=1-\\dfrac{25}{36}=\\dfrac{11}{36}$.",
+      "explanation": "The opposite of \"at least one 6\" is \"no 6 on either die\".<br>So $P(\\text{at least one 6})=1-P(\\text{no 6})$.<br>One die can avoid 6 in 5 ways (1, 2, 3, 4, 5).<br>Both dice can avoid 6 in $5\\times5=25$ ways, out of $6\\times6=36$ outcomes.<br>$P(\\text{no 6})=\\dfrac{25}{36}$.<br>$P(\\text{at least one 6})=1-\\dfrac{25}{36}=\\dfrac{11}{36}$.",
       "trick": "'At least one 6' = 1 − P(neither die shows 6) = $1-(5/6)^2$."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$P(\\text{Maths}\\cup\\text{Physics})=0.6+0.5-0.3=0.8$, so $P(\\text{neither})=1-0.8=0.2$.",
+      "explanation": "Let $M$ be \"likes Maths\" and $F$ be \"likes Physics\".<br>Addition theorem: $P(M\\cup F)=P(M)+P(F)-P(M\\cap F)$. Here $M\\cup F$ means the student likes at least one subject, and $M\\cap F$ means the student likes both.<br>$P(M\\cup F)=0.6+0.5-0.3=0.8$.<br>\"Neither\" is the opposite of \"at least one\", so $P(\\text{neither})=1-P(M\\cup F)$.<br>$P(\\text{neither})=1-0.8=0.2$.",
       "trick": "Neither = 1 − P(union); use addition theorem first."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Hearts $=13$, kings $=4$, king of hearts $=1$. $P(\\text{heart or king})=\\dfrac{13+4-1}{52}=\\dfrac{16}{52}=\\dfrac4{13}$, so $P(\\text{neither})=1-\\dfrac4{13}=\\dfrac9{13}$.",
+      "explanation": "\"Neither a heart nor a king\" is the opposite of \"a heart or a king\".<br>So $P(\\text{neither})=1-P(\\text{heart or king})$.<br>Addition theorem: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$, where $A$ is a heart and $B$ is a king.<br>Hearts $=13$, kings $=4$. The king of hearts is in both groups, so we subtract 1.<br>$P(\\text{heart or king})=\\dfrac{13+4-1}{52}=\\dfrac{16}{52}=\\dfrac{4}{13}$.<br>$P(\\text{neither})=1-\\dfrac{4}{13}=\\dfrac{9}{13}$.",
       "trick": "Neither = 1 − P(heart or king); use overlap counting first."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Outcomes with at least 2 heads: HHH, HHT, HTH, THH (4 out of 8), so $P=4/8=1/2$.",
+      "explanation": "$P(E)=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$.<br>Each coin has 2 outcomes, so three coins give $2\\times2\\times2=8$ outcomes.<br>\"At least two heads\" means 2 heads or 3 heads.<br>Exactly 2 heads: HHT, HTH, THH, which is 3 outcomes.<br>Exactly 3 heads: HHH, which is 1 outcome.<br>Total $=3+1=4$, so $P=\\dfrac{4}{8}=\\dfrac{1}{2}$.",
       "trick": "At least 2 heads: count HHH+exactly-2-heads outcomes over $2^n$."
     }
   ]

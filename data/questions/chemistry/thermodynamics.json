@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$q = +200$ J (absorbed); $w = -50$ J (done by system). $\\Delta U = q + w = 200 - 50 = 150$ J.",
+      "explanation": "First law of thermodynamics: $\\Delta U = q + w$, where $\\Delta U$ = change in internal energy, $q$ = heat and $w$ = work.<br>IUPAC signs: energy entering the system is positive, energy leaving it is negative.<br>Heat is absorbed, so $q = +200$ J.<br>The gas does work on the surroundings, so it loses energy: $w = -50$ J.<br>$\\Delta U = 200 + (-50) = +150$ J.",
       "trick": "$\\Delta U=q+w$; heat absorbed is $+$, work done BY system is $-$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Enthalpy $H$ depends only on the initial and final states, unlike heat and work, which depend on the path taken.",
+      "explanation": "A state function depends only on the initial and final states of the system, not on the path between them.<br>Enthalpy is $H = U + pV$. Here $U$, $p$ and $V$ are all fixed by the state of the system, so $H$ is also a state function.<br>Heat and work are path functions. For the same start and end, their values change if the process is carried out in a different way.",
       "trick": "State function depends only on start/end. Heat and work are path functions."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\Delta n_g = 2 - (1+3) = -2$. $\\Delta H = \\Delta U + \\Delta n_g RT = \\Delta U - 2RT$.",
+      "explanation": "Formula: $\\Delta H = \\Delta U + \\Delta n_g RT$, where $\\Delta H$ = enthalpy change, $\\Delta U$ = internal energy change, $R$ = gas constant and $T$ = temperature.<br>$\\Delta n_g$ = (moles of gaseous products) $-$ (moles of gaseous reactants).<br>Gaseous products: 2 mol $NH_3$. Gaseous reactants: 1 mol $N_2$ + 3 mol $H_2$ = 4 mol.<br>$\\Delta n_g = 2 - 4 = -2$.<br>So $\\Delta H = \\Delta U + (-2)RT = \\Delta U - 2RT$.",
       "trick": "$\\Delta H=\\Delta U+\\Delta n_g RT$; compute $\\Delta n_g$ = moles gas products − reactants."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$w = -nRT\\ln(V_2/V_1) = -1\\times8.314\\times300\\times\\ln2 = -8.314\\times300\\times0.693 \\approx -1729$ J.",
+      "explanation": "Work in a reversible isothermal (constant temperature) change of an ideal gas: $w = -nRT\\ln\\dfrac{V_2}{V_1}$.<br>Here $n$ = moles, $R$ = gas constant, $T$ = temperature in kelvin, $V_1$ and $V_2$ = initial and final volumes.<br>$\\dfrac{V_2}{V_1} = \\dfrac{20}{10} = 2$ and $\\ln 2 = 0.6931$.<br>$nRT = 1 \\times 8.314 \\times 300 = 2494.2$ J.<br>$w = -2494.2 \\times 0.6931 \\approx -1729$ J.<br>The sign is negative because the gas expands and does work on the surroundings.",
       "trick": "$w=-nRT\\ln(V_2/V_1)$ for isothermal reversible expansion. Plug in directly."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since $H$ depends only on initial and final states, the total $\\Delta H$ for a reaction is the same regardless of the number of steps taken.",
+      "explanation": "Hess's law: the total enthalpy change $\\Delta H$ of a reaction is the same whether it takes place in one step or in many steps.<br>Reason: enthalpy $H$ is a state function, which means it depends only on the initial and final states.<br>The reactants and products are the same by every route, so $\\Delta H = H_{products} - H_{reactants}$ is also the same.<br>The option about work is wrong because work depends on the path.",
       "trick": "Hess's law works because $H$ is a state function, so paths don't matter."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\Delta H_f(CO) = \\Delta H_1 - \\Delta H_2 = -393.5 - (-283.0) = -110.5$ kJ mol$^{-1}$ (subtracting the second equation from the first).",
+      "explanation": "The enthalpy of formation of CO is $\\Delta H$ for making 1 mol of CO from its elements: $C(s) + \\tfrac12O_2(g) \\to CO(g)$.<br>By Hess's law, we can add or subtract equations if we do the same to their $\\Delta H$ values.<br>Equation 1: $C + O_2 \\to CO_2$, $\\Delta H_1 = -393.5$ kJ.<br>Reverse equation 2 so that CO becomes a product. The sign of $\\Delta H$ also reverses: $CO_2 \\to CO + \\tfrac12O_2$, $\\Delta H = +283.0$ kJ.<br>Add them. $CO_2$ and $\\tfrac12O_2$ cancel, leaving $C + \\tfrac12O_2 \\to CO$.<br>$\\Delta_fH(CO) = -393.5 + 283.0 = -110.5$ kJ mol$^{-1}$.",
       "trick": "Subtract/add given equations so unwanted species cancel to give the target reaction."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "A spontaneous process increases the total entropy of the universe (system + surroundings), even if the system's own entropy decreases.",
+      "explanation": "Second law of thermodynamics: in any spontaneous process, the total entropy (disorder) of the universe increases.<br>$\\Delta S_{universe} = \\Delta S_{system} + \\Delta S_{surroundings} > 0$.<br>Only the total must be positive. One of the two parts can be negative if the other is larger and positive.<br>Example: when water freezes below $0^\\circ$C, the entropy of the water falls, but the heat released raises the entropy of the surroundings by more.<br>So the options that say system or surroundings \"always\" are wrong. $\\Delta S_{universe} = 0$ is true only at equilibrium.",
       "trick": "2nd law needs $\\Delta S_{universe}>0$, not necessarily the system alone."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Moles of gas decrease from 4 to 2, decreasing randomness, so $\\Delta S < 0$. The other processes increase disorder.",
+      "explanation": "Entropy $S$ measures disorder. $\\Delta S$ is negative when the system becomes more ordered.<br>Gas particles are the most disordered, so fewer moles of gas means lower entropy.<br>In $N_2(g) + 3H_2(g) \\to 2NH_3(g)$, the moles of gas fall from $1 + 3 = 4$ to 2, so $\\Delta S < 0$.<br>Melting (solid to liquid), dissolving NaCl (ordered crystal to free ions) and sublimation (solid to gas) all increase disorder, so $\\Delta S > 0$ for them.",
       "trick": "Count moles of gas: a decrease in gas moles gives negative $\\Delta S$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\Delta G = \\Delta H - T\\Delta S$; with $\\Delta H<0$ and $\\Delta S<0$, $\\Delta G$ stays negative only while $T$ is small enough that $T\\Delta S$ doesn't outweigh $\\Delta H$: spontaneous at low $T$.",
+      "explanation": "Gibbs equation: $\\Delta G = \\Delta H - T\\Delta S$. A reaction is spontaneous when the Gibbs energy change $\\Delta G$ is negative.<br>Use the same units: $\\Delta S = -100$ J K$^{-1}$ mol$^{-1}$ $= -0.1$ kJ K$^{-1}$ mol$^{-1}$.<br>$\\Delta G = -50 - T(-0.1) = -50 + 0.1T$.<br>For $\\Delta G < 0$ we need $0.1T < 50$, so $T < 500$ K.<br>Above 500 K, $\\Delta G$ is positive. So the reaction is spontaneous at low temperatures only.",
       "trick": "$-,-$ row of the sign table: spontaneous only at low $T$ (small $T\\Delta S$)."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\Delta G^\\circ = -RT\\ln K = -2.303RT\\log K$; a large $K$ (product-favoured) gives a large negative $\\Delta G^\\circ$.",
+      "explanation": "At any stage of a reaction: $\\Delta G = \\Delta G^\\circ + RT\\ln Q$, where $Q$ = reaction quotient, $R$ = gas constant and $T$ = temperature in kelvin.<br>At equilibrium, $\\Delta G = 0$ and $Q$ becomes the equilibrium constant $K$.<br>So $0 = \\Delta G^\\circ + RT\\ln K$.<br>This gives $\\Delta G^\\circ = -RT\\ln K$ (or $-2.303RT\\log K$).<br>Check the sign: if $K > 1$, products are favoured, $\\ln K$ is positive and $\\Delta G^\\circ$ is negative, as expected.",
       "trick": "$\\Delta G^\\circ = -RT\\ln K$. Note the negative sign, easy to flip by mistake."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "At 0 K a perfect crystal has only one possible microstate (perfect order), so its entropy is taken as zero.",
+      "explanation": "Third law of thermodynamics: the entropy of a perfectly crystalline substance is zero at 0 K (absolute zero).<br>Entropy measures disorder, that is, the number of ways the particles can be arranged.<br>At 0 K the random thermal motion stops, and in a perfect crystal every particle is in its fixed place. Only one arrangement is possible.<br>There is no disorder, so the entropy is zero. Heating the crystal raises its entropy above zero.",
       "trick": "Third law: perfect crystal at 0 K has one microstate → entropy = zero."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "From $H = U + pV = U + RT$ (per mole ideal gas), differentiating w.r.t. $T$ gives $C_p - C_v = R$.",
+      "explanation": "$C_p$ and $C_v$ are the molar heat capacities at constant pressure and constant volume. For an ideal gas, $\\Delta H = C_p\\Delta T$ and $\\Delta U = C_v\\Delta T$.<br>Enthalpy is $H = U + pV$. For 1 mol of ideal gas $pV = RT$, so $H = U + RT$.<br>For a temperature change $\\Delta T$: $\\Delta H = \\Delta U + R\\Delta T$.<br>Put in the heat capacities: $C_p\\Delta T = C_v\\Delta T + R\\Delta T$.<br>Divide by $\\Delta T$: $C_p = C_v + R$, so $C_p - C_v = R$.",
       "trick": "$C_p - C_v = R$ for one mole of ideal gas. Pure recall."
     },
     {
@@ -202,13 +202,13 @@
       "q": "Work done on the system during a free expansion of an ideal gas into vacuum ($p_{ext}=0$) is",
       "options": [
         "maximum positive",
-        "equal to $\\Delta U$",
+        "$-nRT\\ln\\dfrac{V_2}{V_1}$",
         "maximum negative",
         "zero"
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$w = -p_{ext}\\Delta V$; since $p_{ext} = 0$ (vacuum), no work is done, whatever the volume change.",
+      "explanation": "Work done on the system in expansion: $w = -p_{ext}\\Delta V$. Here $p_{ext}$ is the outside pressure the gas pushes against and $\\Delta V$ is the change in volume.<br>In free expansion the gas expands into vacuum, so nothing pushes back: $p_{ext} = 0$.<br>$w = -0\\times\\Delta V = 0$.<br>No work is done, however large the change in volume.<br>$-nRT\\ln\\dfrac{V_2}{V_1}$ is the work in a reversible isothermal expansion, where the gas pushes against a pressure at every step. That is not the case here.",
       "trick": "$w=-p_{ext}\\Delta V$; with $p_{ext}=0$ (vacuum), work is always zero."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\Delta G = \\Delta H - T\\Delta S$ becomes negative only when $T$ is large enough that $T\\Delta S$ exceeds $\\Delta H$: spontaneous at high $T$.",
+      "explanation": "Gibbs equation: $\\Delta G = \\Delta H - T\\Delta S$, where $T$ is the temperature in kelvin. A reaction is spontaneous when $\\Delta G$ is negative.<br>Here $\\Delta H$ is positive, which works against spontaneity.<br>$\\Delta S$ is positive, so the term $-T\\Delta S$ is negative, which helps.<br>At low $T$, $T\\Delta S$ is small, so $\\Delta G$ stays positive.<br>At high $T$, $T\\Delta S$ becomes larger than $\\Delta H$, so $\\Delta G$ becomes negative.<br>So the reaction is spontaneous only at high temperatures. Example: melting of ice.",
       "trick": "$+,+$ row of sign table: spontaneous only at high $T$ ($T\\Delta S$ dominates)."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In an adiabatic process no heat is exchanged with the surroundings ($q=0$), so $\\Delta U = w$.",
+      "explanation": "$q$ is the heat exchanged between the system and the surroundings.<br>In an adiabatic process no heat enters or leaves the system, so $q = 0$. From the first law, $\\Delta U = q + w = w$.<br>The other names mean that something else is fixed: isothermal = constant temperature, isobaric = constant pressure, isochoric = constant volume.<br>Isothermal is the tempting wrong choice. Constant temperature does not mean no heat, because heat must usually flow to keep the temperature constant.",
       "trick": "$q=0$ defines adiabatic; then $\\Delta U=w$ directly."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$w = -p\\Delta V = -1\\times(10-5) = -5$ L atm $= -5\\times101.3 = -506.5$ J (work done on the system is negative since the gas expands against external pressure).",
+      "explanation": "Work at constant pressure: $w = -p\\Delta V$, where $p$ = external pressure and $\\Delta V$ = final volume $-$ initial volume.<br>$\\Delta V = 10 - 5 = 5$ L.<br>$w = -1 \\times 5 = -5$ L atm.<br>Convert to joules (1 L atm = 101.3 J): $w = -5 \\times 101.3 = -506.5$ J.<br>The sign is negative because the gas expands and does work on the surroundings.<br>The number of moles (2 mol) is not needed, because $p$ and $\\Delta V$ are given.",
       "trick": "$w=-p\\Delta V$ at constant pressure; convert L atm to J using 101.3."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$q = mc\\Delta T = 100\\times4.18\\times10 = 4180$ J $= 4.18$ kJ.",
+      "explanation": "Formula: $q = mc\\Delta T$, where $q$ = heat absorbed, $m$ = mass, $c$ = specific heat (heat needed to warm 1 g by 1 °C) and $\\Delta T$ = rise in temperature.<br>$\\Delta T = 35 - 25 = 10$ °C.<br>$q = 100 \\times 4.18 \\times 10 = 4180$ J.<br>Divide by 1000 to get kJ: $q = 4.18$ kJ.",
       "trick": "$q=mc\\Delta T$; plug in mass, specific heat, temperature change directly."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since strong acids and bases are fully ionised, neutralisation is essentially $H^+ + OH^- \\to H_2O$ in every case, releasing about 57.3 kJ per mole of water formed.",
+      "explanation": "Enthalpy of neutralisation is the heat change when an acid and a base react to form 1 mol of water in dilute solution.<br>Strong acids and strong bases are already fully split into ions in water.<br>The other ions, such as $Na^+$ and $Cl^-$, do not take part. The real reaction is always $H^+(aq) + OH^-(aq) \\to H_2O(l)$.<br>The same reaction gives the same heat, about $-57.3$ kJ mol$^{-1}$, for all such pairs.<br>With a weak acid or weak base, some energy is used to ionise it, so less heat is released.",
       "trick": "Strong acid + strong base = net $H^++OH^-\\to H_2O$ → always $\\approx-57.3$ kJ/mol."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\Delta H = \\Sigma BE_{reactants} - \\Sigma BE_{products} = (436+242) - 2(431) = 678 - 862 = -184$ kJ mol$^{-1}$.",
+      "explanation": "Bond enthalpy is the energy needed to break 1 mol of a bond. Breaking bonds takes in energy and forming bonds gives it out.<br>Formula: $\\Delta H$ = (sum of bond enthalpies of reactants) $-$ (sum of bond enthalpies of products).<br>Bonds broken: one H-H and one Cl-Cl $= 436 + 242 = 678$ kJ.<br>Bonds formed: two H-Cl $= 2 \\times 431 = 862$ kJ.<br>$\\Delta H = 678 - 862 = -184$ kJ mol$^{-1}$.<br>The common mistake is to count only one H-Cl bond. The equation forms 2 HCl.",
       "trick": "$\\Delta H = \\Sigma BE_{reactants} - \\Sigma BE_{products}$: bonds broken minus bonds formed."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\Delta S = \\Delta H/T = 6010/273 \\approx 22.0$ J K$^{-1}$mol$^{-1}$ (phase change occurs at constant $T$, so $q_{rev} = \\Delta H$).",
+      "explanation": "Entropy change at constant temperature: $\\Delta S = \\dfrac{q_{rev}}{T}$, where $q_{rev}$ = heat absorbed reversibly and $T$ = temperature in kelvin.<br>Ice melts at a constant 273 K, and the heat absorbed is the enthalpy of fusion. So $\\Delta S = \\dfrac{\\Delta_{fus}H}{T}$.<br>Convert to joules: $6.01$ kJ mol$^{-1}$ $= 6010$ J mol$^{-1}$.<br>$\\Delta S = \\dfrac{6010}{273} \\approx 22.0$ J K$^{-1}$ mol$^{-1}$.<br>It is positive because liquid water is more disordered than ice.",
       "trick": "Phase change at constant $T$: $\\Delta S=\\Delta H/T$ directly."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "At constant volume, $\\Delta V = 0$ so $w = -p\\Delta V = 0$, and from the first law $\\Delta U = q_v + w = q_v$.",
+      "explanation": "First law of thermodynamics: $\\Delta U = q + w$, where $\\Delta U$ = change in internal energy, $q$ = heat and $w$ = work.<br>Expansion work is $w = -p\\Delta V$, where $\\Delta V$ is the change in volume.<br>At constant volume $\\Delta V = 0$, so $w = 0$.<br>So $\\Delta U = q_v + 0$, which gives $q_v = \\Delta U$. All the heat goes into changing the internal energy.<br>Do not mix this up with $\\Delta H$: the heat at constant pressure is $q_p = \\Delta H$.",
       "trick": "At constant volume, $w=0$, so $q_v=\\Delta U$ exactly."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Enthalpy of atomisation is the energy needed to break all bonds and produce gaseous atoms from one mole of an element or compound; it is always positive.",
+      "explanation": "Atomisation means turning a substance fully into separate atoms in the gas state.<br>The enthalpy of atomisation $\\Delta_aH$ is the enthalpy change when 1 mol of a substance is converted into gaseous atoms.<br>Example: $CH_4(g) \\to C(g) + 4H(g)$, $\\Delta_aH = +1665$ kJ mol$^{-1}$.<br>All the bonds must be broken, and this needs energy, so the value is always positive.<br>The other options describe the enthalpies of formation, fusion (melting) and combustion.",
       "trick": "Atomisation enthalpy = energy to make gaseous atoms from one mole, always positive."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "A reversible process proceeds through a continuous series of near-equilibrium states, extracting the maximum possible work; any irreversible path against a smaller effective pressure does less work for the same volume change.",
+      "explanation": "Work done by a gas = external pressure $\\times$ increase in volume. For the same volume change, a higher external pressure means more work.<br>Reversible expansion: the external pressure is kept only very slightly below the gas pressure at every step. The gas pushes against the highest pressure possible all the way, so the work is maximum.<br>Single-step irreversible expansion: the external pressure is dropped at once to the low final value. The gas pushes against this low pressure all the way, so it does less work.<br>So the work done is greater in the reversible process.",
       "trick": "Reversible path extracts maximum work; irreversible always does less for same $\\Delta V$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Resonance energy is defined relative to the most stable single (canonical) Lewis structure; the true molecule is more stable (lower energy) than this by the resonance energy.",
+      "explanation": "Some molecules, such as benzene, cannot be shown correctly by one Lewis structure. We draw several, called canonical structures. The real molecule is a mixture of them, called the resonance hybrid.<br>The hybrid has lower energy (is more stable) than every canonical structure.<br>Resonance energy = (energy of the most stable canonical structure) $-$ (energy of the actual molecule).<br>The most stable structure is used because it is the closest single structure to the real molecule. A less stable or random structure would give a gap that is too large or has no fixed value.",
       "trick": "Resonance energy = actual energy minus the most stable single canonical structure."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At constant $T,P$, the decrease in Gibbs energy ($-\\Delta G$) equals the maximum work obtainable other than pressure–volume work.",
+      "explanation": "Gibbs energy is $G = H - TS$. At constant temperature and pressure, $\\Delta G = \\Delta H - T\\Delta S$.<br>The decrease in Gibbs energy is the part of the energy that is free to do useful work: $-\\Delta G = w_{max}$ (useful).<br>Useful or non-expansion work means work other than the pressure-volume work of pushing back the surroundings. An example is electrical work from a cell.<br>It is not equal to $\\Delta H$, because the $T\\Delta S$ part is exchanged as heat and is not available as work.<br>So the maximum useful work is equal in magnitude to $\\Delta G$.",
       "trick": "Maximum non-expansion work at constant $T,P$ equals $-\\Delta G$ in magnitude."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Thermodynamic spontaneity ($\\Delta G < 0$) only tells us a reaction can occur; the rate depends on kinetics (activation energy), so a spontaneous reaction may proceed extremely slowly.",
+      "explanation": "A spontaneous reaction has $\\Delta G < 0$. This tells us that the reaction can take place by itself. It does not tell us how fast.<br>The speed depends on the activation energy, the energy barrier the reactants must cross.<br>For diamond changing to graphite, $\\Delta G < 0$, but the barrier is very high because strong C-C bonds must break. So the change is far too slow to notice.<br>Why the others are wrong: spontaneous does not mean instant. Endothermic changes such as melting of ice above $0^\\circ$C are also spontaneous. If $\\Delta G > 0$, the reaction does not go forward by itself at all.",
       "trick": "Spontaneity ($\\Delta G<0$) says nothing about rate. Kinetics can still be slow."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\Delta S = \\Delta H/T = 40700/373 \\approx 109.1$ J K$^{-1}$mol$^{-1}$.",
+      "explanation": "Entropy change at constant temperature: $\\Delta S = \\dfrac{q_{rev}}{T}$, where $q_{rev}$ = heat absorbed reversibly and $T$ = temperature in kelvin.<br>Water boils at a constant 373 K, and the heat absorbed is the enthalpy of vaporisation. So $\\Delta S = \\dfrac{\\Delta_{vap}H}{T}$.<br>Convert to joules: $40.7$ kJ mol$^{-1}$ $= 40700$ J mol$^{-1}$.<br>$\\Delta S = \\dfrac{40700}{373} \\approx 109.1$ J K$^{-1}$ mol$^{-1}$.<br>It is large and positive because a gas is much more disordered than a liquid.",
       "trick": "Vaporisation at boiling point: $\\Delta S = \\Delta_{vap}H/T_b$ directly."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\Delta H_f(C_2H_6) = 2\\Delta_cH(C) + 3\\Delta_cH(H_2) - \\Delta H_{combustion} = 2(-393.5)+3(-285.8)-(-1560) = -1644.4+1560 = -84.4$ kJ mol$^{-1}$.",
+      "explanation": "We need $\\Delta H$ for forming ethane from its elements: $2C + 3H_2 \\to C_2H_6$.<br>By Hess's law, using combustion data: $\\Delta_fH$ = (sum of $\\Delta_cH$ of the elements) $-$ ($\\Delta_cH$ of the compound).<br>Burning 2 mol C: $2 \\times (-393.5) = -787.0$ kJ.<br>Burning 3 mol $H_2$: $3 \\times (-285.8) = -857.4$ kJ.<br>Sum for the elements $= -787.0 - 857.4 = -1644.4$ kJ.<br>Subtract the combustion of ethane: $\\Delta_fH = -1644.4 - (-1560) = -84.4$ kJ mol$^{-1}$.<br>We subtract because the combustion equation of ethane is reversed to make $C_2H_6$ a product.",
       "trick": "$\\Delta_fH = \\Sigma n\\Delta_cH(\\text{elements}) - \\Delta H_{combustion}$ of the compound."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$w = -p_{ext}\\Delta V = -2\\times(6-2) = -8$ L atm $= -8\\times101.3 \\approx -810$ J.",
+      "explanation": "Work against a constant external pressure: $w = -p_{ext}\\Delta V$, where $p_{ext}$ = external pressure and $\\Delta V$ = final volume $-$ initial volume.<br>$\\Delta V = 6 - 2 = 4$ L.<br>$w = -2 \\times 4 = -8$ L atm.<br>Convert to joules (1 L atm = 101.3 J): $w = -8 \\times 101.3 = -810.4$ J $\\approx -810$ J.<br>The sign is negative because the gas expands and does work on the surroundings.",
       "trick": "$w=-p_{ext}\\Delta V$; convert L atm to J using the 101.3 factor."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A truly reversible process is an idealised, infinitely slow limit; all real (spontaneous) processes occurring at a finite rate are irreversible.",
+      "explanation": "A reversible process is so slow that the system is almost at equilibrium at every step, and a tiny change can turn it back. This is an ideal case that would take infinite time.<br>A natural spontaneous process goes in one direction at a real speed. It does not go back by itself, so it is irreversible.<br>Examples: heat flowing from a hot body to a cold one, and a gas spreading into a vacuum.<br>Adiabatic (no heat exchange) and isothermal (constant temperature) are special conditions. Natural processes do not have to follow either of them.",
       "trick": "Real, finite-rate spontaneous processes are always irreversible in practice."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\Delta G = \\Delta H - T\\Delta S \\approx -T\\Delta S$, which is negative for any $T > 0$ when $\\Delta S > 0$, so the process is spontaneous at all temperatures.",
+      "explanation": "Gibbs equation: $\\Delta G = \\Delta H - T\\Delta S$, where $T$ is the temperature in kelvin. A process is spontaneous when $\\Delta G$ is negative.<br>Put $\\Delta H \\approx 0$: $\\Delta G \\approx -T\\Delta S$.<br>$\\Delta S$ is positive, and $T$ in kelvin is positive, so $T\\Delta S$ is positive.<br>So $\\Delta G$ is negative at every temperature above 0 K, and the process is spontaneous at all temperatures.<br>This is why gases mix by themselves: the increase in disorder drives it.",
       "trick": "$\\Delta H\\approx0,\\Delta S>0 \\Rightarrow \\Delta G\\approx-T\\Delta S<0$ for any $T>0$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For a monoatomic gas, $C_v = \\tfrac32R$ and $C_p = \\tfrac52R$, so $\\gamma = C_p/C_v = 5/3 \\approx 1.67$.",
+      "explanation": "$\\gamma = \\dfrac{C_p}{C_v}$, where $C_p$ and $C_v$ are the molar heat capacities at constant pressure and constant volume.<br>The atoms of a monoatomic gas can only move along 3 directions. Each direction adds $\\tfrac12R$ to the heat capacity, so $C_v = \\tfrac32R$.<br>For an ideal gas $C_p - C_v = R$, so $C_p = \\tfrac32R + R = \\tfrac52R$.<br>$\\gamma = \\dfrac{\\tfrac52R}{\\tfrac32R} = \\dfrac53 \\approx 1.67$.<br>The value 1.4 is for diatomic gases such as $N_2$ and $O_2$.",
       "trick": "Monoatomic ideal gas: $C_v=\\tfrac32R$, $C_p=\\tfrac52R$, so $\\gamma=5/3\\approx1.67$."
     },
     {

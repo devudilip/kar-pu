@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{x^2-4}{x-2}=x+2 \\to 4$ as $x\\to2$ (or use $na^{n-1}=2(2)=4$).",
+      "explanation": "Putting $x=2$ gives $\\dfrac00$, which has no fixed value, so factorise first.<br>Use $a^2-b^2=(a-b)(a+b)$: $x^2-4=(x-2)(x+2)$.<br>Cancel $(x-2)$: $\\dfrac{(x-2)(x+2)}{x-2}=x+2$.<br>Now put $x=2$: $2+2=4$.<br>Quick way: the standard limit $\\lim\\limits_{x\\to a}\\dfrac{x^n-a^n}{x-a}=na^{n-1}$ with $n=2$, $a=2$ gives $2\\times2^1=4$.",
       "trick": "$\\lim\\dfrac{x^n-a^n}{x-a}=na^{n-1}$. Skip factoring, plug into formula."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{\\sin5x}{x}=5\\cdot\\dfrac{\\sin5x}{5x}\\to5\\times1=5$.",
+      "explanation": "Standard limit: $\\lim\\limits_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1$ (the angle $\\theta$ is in radians).<br>The angle here is $5x$, so we need $5x$ below it too.<br>Multiply and divide by 5: $\\dfrac{\\sin5x}{x}=5\\times\\dfrac{\\sin5x}{5x}$.<br>As $x\\to0$, $5x\\to0$, so $\\dfrac{\\sin5x}{5x}\\to1$.<br>Limit $=5\\times1=5$.",
       "trick": "$\\sin(kx)/x \\to k$. Multiply-divide by $k$ mentally."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$1-\\cos2x=2\\sin^2x$, so the limit $=2\\left(\\dfrac{\\sin x}{x}\\right)^2\\to2$.",
+      "explanation": "Identity needed: $1-\\cos2x=2\\sin^2x$.<br>Standard limit needed: $\\lim\\limits_{x\\to0}\\dfrac{\\sin x}{x}=1$.<br>Put the identity in: $\\dfrac{1-\\cos2x}{x^2}=\\dfrac{2\\sin^2x}{x^2}=2\\left(\\dfrac{\\sin x}{x}\\right)^2$.<br>As $x\\to0$, this becomes $2\\times1^2=2$.",
       "trick": "$1-\\cos(kx)=2\\sin^2(kx/2)$; rewrite to use $\\sin\\theta/\\theta\\to1$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Using $\\lim\\dfrac{x^n-a^n}{x-a}=na^{n-1}$: $3(3)^2=27$.",
+      "explanation": "Standard limit: $\\lim\\limits_{x\\to a}\\dfrac{x^n-a^n}{x-a}=na^{n-1}$, where $n$ is the power and $a$ is the number $x$ approaches.<br>Write $27=3^3$, so the question is $\\lim\\limits_{x\\to3}\\dfrac{x^3-3^3}{x-3}$.<br>Here $n=3$ and $a=3$.<br>Limit $=3\\times3^{3-1}=3\\times9=27$.",
       "trick": "$\\lim\\dfrac{x^n-a^n}{x-a}=na^{n-1}$ directly."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{e^{3x}-1}{x}=3\\cdot\\dfrac{e^{3x}-1}{3x}\\to3\\times1=3$.",
+      "explanation": "Standard limit: $\\lim\\limits_{t\\to0}\\dfrac{e^t-1}{t}=1$.<br>The power of $e$ here is $3x$, so we need $3x$ in the denominator too.<br>Multiply and divide by 3: $\\dfrac{e^{3x}-1}{x}=3\\times\\dfrac{e^{3x}-1}{3x}$.<br>As $x\\to0$, $3x\\to0$, so $\\dfrac{e^{3x}-1}{3x}\\to1$.<br>Limit $=3\\times1=3$.",
       "trick": "$(e^{kx}-1)/x \\to k$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{\\log(1+4x)}{x}=4\\cdot\\dfrac{\\log(1+4x)}{4x}\\to4\\times1=4$.",
+      "explanation": "Standard limit: $\\lim\\limits_{t\\to0}\\dfrac{\\log(1+t)}{t}=1$ (log is to base $e$).<br>Here $t=4x$, so we need $4x$ in the denominator too.<br>Multiply and divide by 4: $\\dfrac{\\log(1+4x)}{x}=4\\times\\dfrac{\\log(1+4x)}{4x}$.<br>As $x\\to0$, $4x\\to0$, so $\\dfrac{\\log(1+4x)}{4x}\\to1$.<br>Limit $=4\\times1=4$.",
       "trick": "$\\log(1+kx)/x \\to k$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For equal degree polynomials, the limit is the ratio of leading coefficients: $3/5$.",
+      "explanation": "Fact needed: as $x\\to\\infty$, $\\dfrac1x\\to0$ and $\\dfrac1{x^2}\\to0$.<br>Divide the top and bottom by the highest power, $x^2$:<br>$\\dfrac{3x^2+2x+1}{5x^2-x+7}=\\dfrac{3+\\frac2x+\\frac1{x^2}}{5-\\frac1x+\\frac7{x^2}}$.<br>As $x\\to\\infty$, this becomes $\\dfrac{3+0+0}{5-0+0}=\\dfrac35$.<br>Quick way: when the highest power is the same on top and bottom, the limit is the ratio of the numbers in front of it, here $3/5$.",
       "trick": "Equal-degree polynomials at $\\infty$: limit = ratio of leading coefficients."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$f'(x)=\\lim\\limits_{h\\to0}\\dfrac{(x+h)^2-x^2}{h}=\\lim\\limits_{h\\to0}(2x+h)=2x$.",
+      "explanation": "First principles means using the definition $f'(x)=\\lim\\limits_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}$, where $h$ is a small change in $x$.<br>Here $f(x)=x^2$, so $f(x+h)=(x+h)^2=x^2+2xh+h^2$.<br>Subtract: $f(x+h)-f(x)=2xh+h^2$.<br>Divide by $h$: $\\dfrac{2xh+h^2}{h}=2x+h$.<br>Let $h\\to0$: $f'(x)=2x$.",
       "trick": "First-principles for $x^2$ always gives $2x$. Memorize the pattern."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "By the product rule, $(uv)'=u'v+uv'$ with $u=x^3, v=\\sin x$: $3x^2\\sin x + x^3\\cos x$.",
+      "explanation": "Product rule: $(uv)'=u'v+uv'$, where $u$ and $v$ are the two functions multiplied and $'$ means derivative.<br>Take $u=x^3$, so $u'=3x^2$ (power rule).<br>Take $v=\\sin x$, so $v'=\\cos x$.<br>Put these in: $(3x^2)(\\sin x)+(x^3)(\\cos x)$.<br>Answer: $3x^2\\sin x+x^3\\cos x$.",
       "trick": "Product rule: $(uv)'=u'v+uv'$, no need to expand first."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Simplify first: $\\dfrac{x^2+1}{x}=x+\\dfrac1x$; derivative $=1-\\dfrac1{x^2}$.",
+      "explanation": "Split the fraction first: $\\dfrac{x^2+1}{x}=\\dfrac{x^2}{x}+\\dfrac1x=x+x^{-1}$.<br>Power rule: $\\dfrac{d}{dx}x^n=nx^{n-1}$.<br>Derivative of $x$ is $1$.<br>Derivative of $x^{-1}$ is $-1\\cdot x^{-2}=-\\dfrac1{x^2}$.<br>Add them: $1-\\dfrac1{x^2}$.",
       "trick": "Split the fraction first, then differentiate term by term. Faster than quotient rule."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Rationalising: $\\dfrac{2x}{x(\\sqrt{1+x}+\\sqrt{1-x})}=\\dfrac{2}{\\sqrt{1+x}+\\sqrt{1-x}}\\to\\dfrac{2}{2}=1$.",
+      "explanation": "Putting $x=0$ gives $\\dfrac00$, so remove the roots on top by rationalising. This means multiplying top and bottom by the same expression with a plus sign, $\\sqrt{1+x}+\\sqrt{1-x}$.<br>Use $(a-b)(a+b)=a^2-b^2$ on the top: $(1+x)-(1-x)=2x$.<br>The expression becomes $\\dfrac{2x}{x(\\sqrt{1+x}+\\sqrt{1-x})}$.<br>Cancel $x$: $\\dfrac{2}{\\sqrt{1+x}+\\sqrt{1-x}}$.<br>Put $x=0$: $\\dfrac{2}{1+1}=1$.",
       "trick": "Rationalize the numerator first to cancel the $x$ in the denominator."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\tan x - \\sin x = \\sin x\\left(\\dfrac{1-\\cos x}{\\cos x}\\right)\\approx x\\cdot\\dfrac{x^2/2}{1}=\\dfrac{x^3}{2}$, so the limit is $1/2$.",
+      "explanation": "Write $\\tan x=\\dfrac{\\sin x}{\\cos x}$ and take $\\sin x$ common:<br>$\\tan x-\\sin x=\\sin x\\left(\\dfrac1{\\cos x}-1\\right)=\\dfrac{\\sin x(1-\\cos x)}{\\cos x}$.<br>Divide by $x^3=x\\cdot x^2$ and split into three parts: $\\dfrac{\\sin x}{x}\\cdot\\dfrac{1-\\cos x}{x^2}\\cdot\\dfrac1{\\cos x}$.<br>Standard limits as $x\\to0$: $\\dfrac{\\sin x}{x}\\to1$ and $\\dfrac{1-\\cos x}{x^2}\\to\\dfrac12$.<br>Also $\\dfrac1{\\cos x}\\to\\dfrac1{\\cos0}=1$.<br>Limit $=1\\times\\dfrac12\\times1=\\dfrac12$.",
       "trick": "$\\tan x-\\sin x\\approx x^3/2$ for small $x$. Recall this standard expansion."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Quotient rule: $\\dfrac{e^x\\cdot x - e^x\\cdot1}{x^2} = \\dfrac{e^x(x-1)}{x^2}$.",
+      "explanation": "Quotient rule: $\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}$, where $u$ is the top and $v$ is the bottom.<br>Take $u=e^x$, so $u'=e^x$ (the derivative of $e^x$ is itself).<br>Take $v=x$, so $v'=1$.<br>Put these in: $\\dfrac{e^x\\cdot x-e^x\\cdot1}{x^2}$.<br>Take $e^x$ common: $\\dfrac{e^x(x-1)}{x^2}$.",
       "trick": "Quotient rule: $\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^2}$, plug in directly."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{x^4-1}{x^2-1}=\\dfrac{(x^2-1)(x^2+1)}{x^2-1}=x^2+1 \\to 1+1=2$.",
+      "explanation": "Putting $x=1$ gives $\\dfrac00$, so factorise first.<br>Use $a^2-b^2=(a-b)(a+b)$ with $a=x^2$, $b=1$: $x^4-1=(x^2-1)(x^2+1)$.<br>Cancel $(x^2-1)$: $\\dfrac{(x^2-1)(x^2+1)}{x^2-1}=x^2+1$.<br>Put $x=1$: $1^2+1=2$.",
       "trick": "Factor as difference of squares twice to cancel $(x-1)$ or $(x^2-1)$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The derivative of any constant is 0, since a constant function does not change.",
+      "explanation": "The derivative tells how fast a function changes when $x$ changes.<br>Here $f(x)=5$ is a constant: it stays 5 for every $x$, so it never changes.<br>By definition, $f'(x)=\\lim\\limits_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}=\\lim\\limits_{h\\to0}\\dfrac{5-5}{h}=0$.<br>So the derivative of any constant is 0.",
       "trick": "Derivative of any constant is always 0."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$1-\\cos x \\approx \\dfrac{x^2}{2}$ for small $x$, so the limit is $\\dfrac12$.",
+      "explanation": "Identity needed: $1-\\cos x=2\\sin^2\\dfrac x2$.<br>Standard limit needed: $\\lim\\limits_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1$.<br>Put the identity in: $\\dfrac{1-\\cos x}{x^2}=\\dfrac{2\\sin^2(x/2)}{x^2}$.<br>Since $x^2=4\\left(\\dfrac x2\\right)^2$, this is $\\dfrac24\\left(\\dfrac{\\sin(x/2)}{x/2}\\right)^2$.<br>As $x\\to0$, the bracket becomes 1, so the limit is $\\dfrac24\\times1=\\dfrac12$.",
       "trick": "$1-\\cos x\\approx x^2/2$ near 0 (standard small-angle expansion)."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For small $x$, $\\tan3x\\approx3x$ and $\\sin2x\\approx2x$, so the limit is $\\dfrac{3x}{2x}=\\dfrac32$.",
+      "explanation": "Standard limits: $\\lim\\limits_{\\theta\\to0}\\dfrac{\\tan\\theta}{\\theta}=1$ and $\\lim\\limits_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1$.<br>Put the matching angle under each one: $\\dfrac{\\tan3x}{\\sin2x}=\\dfrac{\\frac{\\tan3x}{3x}\\times3x}{\\frac{\\sin2x}{2x}\\times2x}$.<br>As $x\\to0$, $\\dfrac{\\tan3x}{3x}\\to1$ and $\\dfrac{\\sin2x}{2x}\\to1$.<br>What is left is $\\dfrac{3x}{2x}=\\dfrac32$.",
       "trick": "Replace $\\tan(kx)$ and $\\sin(mx)$ by $kx$ and $mx$ for small $x$; take the ratio."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The denominator's degree (4) exceeds the numerator's degree (3), so dividing by $x^4$ shows the limit is 0.",
+      "explanation": "Fact needed: as $x\\to\\infty$, $\\dfrac1x$, $\\dfrac1{x^2}$ and higher powers all go to 0.<br>Divide the top and bottom by the highest power below, $x^4$:<br>$\\dfrac{2x^3+3x^2+1}{x^4+5x+2}=\\dfrac{\\frac2x+\\frac3{x^2}+\\frac1{x^4}}{1+\\frac5{x^3}+\\frac2{x^4}}$.<br>As $x\\to\\infty$, this becomes $\\dfrac{0+0+0}{1+0+0}=0$.<br>Quick way: if the highest power is bigger in the denominator, the bottom grows faster and the limit is 0.",
       "trick": "Denominator's degree $>$ numerator's degree at $\\infty$ $\\Rightarrow$ limit is 0."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{d}{dx}\\tan x=\\sec^2x$; at $x=0$, $\\sec^2 0=1$.",
+      "explanation": "Standard derivative: $\\dfrac{d}{dx}\\tan x=\\sec^2x$, where $\\sec x=\\dfrac1{\\cos x}$.<br>At $x=0$: $\\cos0=1$, so $\\sec0=\\dfrac11=1$.<br>So the value is $\\sec^20=1^2=1$.<br>Do not mix this up with $\\tan0=0$, which is the value of the function and not of its derivative.",
       "trick": "$\\dfrac{d}{dx}\\tan x=\\sec^2x$; at $x=0$, $\\sec^20=1$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Using $e^{5x}-1\\approx5x$ and $\\sin2x\\approx2x$, the limit is $\\dfrac{5x}{2x}=\\dfrac52$.",
+      "explanation": "Standard limits: $\\lim\\limits_{t\\to0}\\dfrac{e^t-1}{t}=1$ and $\\lim\\limits_{t\\to0}\\dfrac{\\sin t}{t}=1$.<br>Put $5x$ under the top part and $2x$ under the bottom part: $\\dfrac{e^{5x}-1}{\\sin2x}=\\dfrac{\\frac{e^{5x}-1}{5x}\\times5x}{\\frac{\\sin2x}{2x}\\times2x}$.<br>As $x\\to0$, both small fractions become 1.<br>What is left is $\\dfrac{5x}{2x}=\\dfrac52$.",
       "trick": "Replace $e^{kx}-1$ and $\\sin(mx)$ by $kx$ and $mx$ for small $x$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$f'(x)=\\lim\\limits_{h\\to0}\\dfrac{\\frac{1}{x+h}-\\frac1x}{h}=\\lim\\limits_{h\\to0}\\dfrac{-h}{hx(x+h)}=-\\dfrac{1}{x^2}$.",
+      "explanation": "First principles means using $f'(x)=\\lim\\limits_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}$, where $h$ is a small change in $x$.<br>Here $f(x+h)-f(x)=\\dfrac1{x+h}-\\dfrac1x$.<br>Take a common denominator: $\\dfrac{x-(x+h)}{x(x+h)}=\\dfrac{-h}{x(x+h)}$.<br>Divide by $h$: $\\dfrac{-1}{x(x+h)}$.<br>Let $h\\to0$: $f'(x)=\\dfrac{-1}{x\\cdot x}=-\\dfrac1{x^2}$.",
       "trick": "First-principles for $1/x$ always gives $-1/x^2$. Memorize the pattern."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$f'(x)=\\lim\\limits_{h\\to0}\\dfrac{\\sqrt{x+h}-\\sqrt x}{h}=\\lim\\limits_{h\\to0}\\dfrac{h}{h(\\sqrt{x+h}+\\sqrt x)}=\\dfrac{1}{2\\sqrt x}$.",
+      "explanation": "First principles means using $f'(x)=\\lim\\limits_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}$, where $h$ is a small change in $x$.<br>Here it is $\\dfrac{\\sqrt{x+h}-\\sqrt x}{h}$. Remove the roots on top by multiplying top and bottom by $\\sqrt{x+h}+\\sqrt x$.<br>Using $(a-b)(a+b)=a^2-b^2$, the top becomes $(x+h)-x=h$.<br>So we have $\\dfrac{h}{h(\\sqrt{x+h}+\\sqrt x)}=\\dfrac1{\\sqrt{x+h}+\\sqrt x}$.<br>Let $h\\to0$: $f'(x)=\\dfrac1{\\sqrt x+\\sqrt x}=\\dfrac1{2\\sqrt x}$.",
       "trick": "First-principles for $\\sqrt x$ always gives $1/(2\\sqrt x)$. Memorize the pattern."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\dfrac{x^2-3x+2}{x-2}=\\dfrac{(x-1)(x-2)}{x-2}=x-1 \\to 1$ as $x\\to2$.",
+      "explanation": "Putting $x=2$ gives $\\dfrac00$, so factorise the top first.<br>Find two numbers with product $2$ and sum $-3$: they are $-1$ and $-2$.<br>So $x^2-3x+2=(x-1)(x-2)$.<br>Cancel $(x-2)$: $\\dfrac{(x-1)(x-2)}{x-2}=x-1$.<br>Put $x=2$: $2-1=1$.",
       "trick": "Factor the numerator, cancel $(x-2)$, then substitute."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Derivative $=6x-4$; at $x=1$, $6(1)-4=2$.",
+      "explanation": "Power rule: $\\dfrac{d}{dx}x^n=nx^{n-1}$. The derivative of a constant is 0.<br>Differentiate each term:<br>$3x^2$ gives $3\\times2x=6x$.<br>$-4x$ gives $-4$.<br>$7$ gives $0$.<br>So the derivative is $6x-4$.<br>At $x=1$: $6(1)-4=2$.",
       "trick": "Differentiate term by term, then plug in the given $x$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Using $\\log(1+kx)\\approx kx$ for small $x$, the limit is $\\dfrac{3x}{5x}=\\dfrac35$.",
+      "explanation": "Standard limit: $\\lim\\limits_{t\\to0}\\dfrac{\\log(1+t)}{t}=1$ (log is to base $e$).<br>Put $3x$ under the top log and $5x$ under the bottom log: $\\dfrac{\\log(1+3x)}{\\log(1+5x)}=\\dfrac{\\frac{\\log(1+3x)}{3x}\\times3x}{\\frac{\\log(1+5x)}{5x}\\times5x}$.<br>As $x\\to0$, both small fractions become 1.<br>What is left is $\\dfrac{3x}{5x}=\\dfrac35$.",
       "trick": "$\\log(1+kx)\\approx kx$ for both; the limit is just $k_1/k_2$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$1-\\cos4x=2\\sin^22x$ and $1-\\cos2x=2\\sin^2x$, so the ratio $=\\dfrac{\\sin^22x}{\\sin^2x}=\\dfrac{4\\sin^2x\\cos^2x}{\\sin^2x}=4\\cos^2x \\to 4$ as $x\\to0$.",
+      "explanation": "Identity needed: $1-\\cos2\\theta=2\\sin^2\\theta$.<br>With $\\theta=2x$: $1-\\cos4x=2\\sin^22x$.<br>With $\\theta=x$: $1-\\cos2x=2\\sin^2x$.<br>So the ratio is $\\dfrac{2\\sin^22x}{2\\sin^2x}=\\dfrac{\\sin^22x}{\\sin^2x}$.<br>Now use $\\sin2x=2\\sin x\\cos x$: $\\dfrac{4\\sin^2x\\cos^2x}{\\sin^2x}=4\\cos^2x$.<br>As $x\\to0$, $\\cos x\\to1$, so the limit is $4\\times1=4$.",
       "trick": "Convert both to $2\\sin^2$ form; ratio reduces to $4\\cos^2x\\to4$."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "By the power rule, $\\dfrac{d}{dx}x^n=nx^{n-1}$, so $\\dfrac{d}{dx}x^{-2}=-2x^{-3}$.",
+      "explanation": "Power rule: $\\dfrac{d}{dx}x^n=nx^{n-1}$. It works for negative powers too.<br>Here $n=-2$.<br>Bring the power down: $-2$.<br>Reduce the power by 1: $-2-1=-3$.<br>So the derivative is $-2x^{-3}$.<br>The option $-2x^{-1}$ is wrong because it adds 1 to the power instead of subtracting 1.",
       "trick": "Power rule works for negative exponents too: bring down, subtract 1."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$x\\cot x = \\dfrac{x\\cos x}{\\sin x} = \\cos x \\cdot \\dfrac{x}{\\sin x} \\to 1\\times1=1$.",
+      "explanation": "Definition: $\\cot x=\\dfrac{\\cos x}{\\sin x}$.<br>So $x\\cot x=\\dfrac{x\\cos x}{\\sin x}=\\cos x\\times\\dfrac{x}{\\sin x}$.<br>Standard limit: $\\dfrac{\\sin x}{x}\\to1$ as $x\\to0$, so its reciprocal $\\dfrac{x}{\\sin x}\\to1$ too.<br>Also $\\cos x\\to\\cos0=1$.<br>Limit $=1\\times1=1$.",
       "trick": "$x\\cot x=\\cos x\\cdot\\dfrac{x}{\\sin x}\\to1\\times1=1$."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Just as $\\dfrac{e^x-1}{x}\\to1$, in general $\\dfrac{a^x-1}{x}\\to\\ln a$; here $a=3$, giving $\\ln3$.",
+      "explanation": "Standard limit: $\\lim\\limits_{x\\to0}\\dfrac{a^x-1}{x}=\\ln a$, where $a$ is a positive number and $\\ln$ is log to base $e$.<br>Why: $a^x=e^{x\\ln a}$, so $\\dfrac{a^x-1}{x}=\\ln a\\times\\dfrac{e^{x\\ln a}-1}{x\\ln a}$, and the last fraction goes to 1.<br>Here $a=3$.<br>Limit $=\\ln3$.",
       "trick": "$(a^x-1)/x\\to\\ln a$ (generalizes the $e^x$ result)."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Derivative $=\\cos x-\\sin x$; at $x=0$, $\\cos0-\\sin0=1-0=1$.",
+      "explanation": "Standard derivatives: $\\dfrac{d}{dx}\\sin x=\\cos x$ and $\\dfrac{d}{dx}\\cos x=-\\sin x$.<br>Differentiate term by term: $\\dfrac{d}{dx}(\\sin x+\\cos x)=\\cos x-\\sin x$.<br>At $x=0$: $\\cos0=1$ and $\\sin0=0$.<br>Value $=1-0=1$.",
       "trick": "Differentiate term by term: $\\cos x-\\sin x$, then plug in $x=0$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{x^3-1}{x^2-1}=\\dfrac{(x-1)(x^2+x+1)}{(x-1)(x+1)}=\\dfrac{x^2+x+1}{x+1} \\to \\dfrac{3}{2}$ as $x\\to1$.",
+      "explanation": "Putting $x=1$ gives $\\dfrac00$, so factorise first.<br>Top, using $a^3-b^3=(a-b)(a^2+ab+b^2)$: $x^3-1=(x-1)(x^2+x+1)$.<br>Bottom, using $a^2-b^2=(a-b)(a+b)$: $x^2-1=(x-1)(x+1)$.<br>Cancel $(x-1)$: $\\dfrac{x^2+x+1}{x+1}$.<br>Put $x=1$: $\\dfrac{1+1+1}{1+1}=\\dfrac32$.",
       "trick": "Factor numerator and denominator, cancel $(x-1)$, then substitute."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Quotient rule: $\\dfrac{(1)(x+1)-(x-1)(1)}{(x+1)^2}=\\dfrac{2}{(x+1)^2}$; at $x=0$, this is $2$.",
+      "explanation": "Quotient rule: $\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}$, where $u$ is the top and $v$ is the bottom.<br>Take $u=x-1$, so $u'=1$. Take $v=x+1$, so $v'=1$.<br>Put these in: $\\dfrac{(1)(x+1)-(x-1)(1)}{(x+1)^2}$.<br>The top is $x+1-x+1=2$, so the derivative is $\\dfrac2{(x+1)^2}$.<br>At $x=0$: $\\dfrac2{(0+1)^2}=2$.",
       "trick": "Quotient rule gives a constant-over-square form; plug in the point directly."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Both pieces give value 1 at $x=1$ (continuous), and both derivatives ($2x$ and $2$) equal 2 at $x=1$ (differentiable).",
+      "explanation": "Continuous at a point means the left limit, the right limit and the value of $f$ there are all equal (no break in the graph).<br>Left of 1, using $x^2$: the limit is $1^2=1$.<br>Right of 1, using $2x-1$: the limit is $2(1)-1=1$, and $f(1)=1$. All are equal, so $f$ is continuous.<br>Differentiable means the slope from the left equals the slope from the right (no sharp corner).<br>Left slope: the derivative of $x^2$ is $2x$, which is $2$ at $x=1$.<br>Right slope: the derivative of $2x-1$ is $2$.<br>The slopes are equal, so $f$ is both continuous and differentiable at $x=1$.",
       "trick": "Check left/right values match (continuity) and left/right derivatives match (differentiability)."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Derivative $=21x^2-2$; at $x=0$, this equals $-2$.",
+      "explanation": "Power rule: $\\dfrac{d}{dx}x^n=nx^{n-1}$. The derivative of a constant is 0.<br>Differentiate each term:<br>$7x^3$ gives $7\\times3x^2=21x^2$.<br>$-2x$ gives $-2$.<br>$9$ gives $0$.<br>So the derivative is $21x^2-2$.<br>At $x=0$: $21(0)-2=-2$.",
       "trick": "Differentiate term by term, then substitute the given $x$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Using the series $\\sin x = x-\\dfrac{x^3}{6}+\\cdots$, $\\sin x-x\\approx-\\dfrac{x^3}{6}$, so the limit is $-\\dfrac16$.",
+      "explanation": "Use the series for $\\sin x$ ($x$ in radians): $\\sin x=x-\\dfrac{x^3}{3!}+\\dfrac{x^5}{5!}-\\cdots$, where $3!=3\\times2\\times1=6$ and $5!=120$.<br>Subtract $x$: $\\sin x-x=-\\dfrac{x^3}{6}+\\dfrac{x^5}{120}-\\cdots$.<br>Divide by $x^3$: $\\dfrac{\\sin x-x}{x^3}=-\\dfrac16+\\dfrac{x^2}{120}-\\cdots$.<br>As $x\\to0$, every term with $x$ in it becomes 0.<br>Limit $=-\\dfrac16$.",
       "trick": "$\\sin x - x\\approx -x^3/6$. Recall the Taylor expansion of $\\sin x$."
     }
   ]

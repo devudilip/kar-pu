@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>13</li><li>15</li><li>7</li><li>$\sqrt{61}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 13</p>
-<p class="trick"><b>Trick:</b> Distance $=\sqrt{\Delta x^2+\Delta y^2+\Delta z^2}$. Check for a Pythagorean triple.</p><div>$d=\sqrt{3^2+4^2+12^2} = \sqrt{9+16+144} = \sqrt{169} = 13$.</div>
+<p class="trick"><b>Trick:</b> Distance $=\sqrt{\Delta x^2+\Delta y^2+\Delta z^2}$. Check for a Pythagorean triple.</p><div>Distance formula for the points $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$:<br>$d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$<br>Differences: $4-1=3$, $6-2=4$, $15-3=12$.<br>$d=\sqrt{3^2+4^2+12^2}=\sqrt{9+16+144}$.<br>$d=\sqrt{169}=13$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>$(0,0,1)$</li><li>$(0,1,0)$</li><li>$(1,0,0)$</li><li>$(1,1,0)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(0,1,0)$</p>
-<p class="trick"><b>Trick:</b> Axis direction cosines are always $(1,0,0),(0,1,0),(0,0,1)$ for $x,y,z$.</p><div>The y-axis makes angle $0^\circ$ with itself and $90^\circ$ with the other two axes, giving direction cosines $(0,1,0)$.</div>
+<p class="trick"><b>Trick:</b> Axis direction cosines are always $(1,0,0),(0,1,0),(0,0,1)$ for $x,y,z$.</p><div>Direction cosines are the cosines of the angles a line makes with the $x,y,z$ axes, in that order.<br>The $y$-axis makes $90^\circ$ with the $x$-axis, $0^\circ$ with itself and $90^\circ$ with the $z$-axis.<br>So the direction cosines are $(\cos90^\circ,\cos0^\circ,\cos90^\circ)$.<br>$\cos90^\circ=0$ and $\cos0^\circ=1$, which gives $(0,1,0)$.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>7</li><li>$\sqrt{74}$</li><li>$\sqrt{193}$</li><li>13</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 13</p>
-<p class="trick"><b>Trick:</b> For the distance from an axis, leave out that axis coordinate and use the other two.</p><div>The nearest point on the $y$-axis is $(0,7,0)$. Distance $=\sqrt{5^2+12^2}=\sqrt{169}=13$.</div>
+<p class="trick"><b>Trick:</b> For the distance from an axis, leave out that axis coordinate and use the other two.</p><div>The distance of a point from an axis is the length of the perpendicular from the point to that axis.<br>Points on the $y$-axis look like $(0,y,0)$. The foot of the perpendicular from $(5,7,12)$ has the same $y$, so it is $(0,7,0)$.<br>Use the distance formula $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$.<br>$d=\sqrt{(5-0)^2+(7-7)^2+(12-0)^2}=\sqrt{25+0+144}$.<br>$d=\sqrt{169}=13$.<br>The option 7 is the $y$-coordinate. It is the distance from the $xz$-plane, not from the $y$-axis.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$2x-y+3z=6$</li><li>$2x-y+3z=0$</li><li>$2x-y+3z=4$</li><li>$2x+y+3z=4$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $2x-y+3z=4$</p>
-<p class="trick"><b>Trick:</b> Plane perpendicular to a line: use the line's DRs directly as the plane's normal.</p><div>$2(x-1)-1(y-1)+3(z-1)=0 \Rightarrow 2x-y+3z-4=0 \Rightarrow 2x-y+3z=4$.</div>
+<p class="trick"><b>Trick:</b> Plane perpendicular to a line: use the line's DRs directly as the plane's normal.</p><div>The plane through $(x_1,y_1,z_1)$ with normal direction ratios $(a,b,c)$ is $a(x-x_1)+b(y-y_1)+c(z-z_1)=0$. The normal is the direction perpendicular to the plane.<br>The given line is perpendicular to the plane, so its direction $(2,-1,3)$ is the normal.<br>Put in the point $(1,1,1)$: $2(x-1)-1(y-1)+3(z-1)=0$.<br>Open the brackets: $2x-2-y+1+3z-3=0$.<br>$2x-y+3z-4=0$, so $2x-y+3z=4$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$2x-y+3z=6$</li><li>$2x-y+3z=7$</li><li>$2x-y+3z=2$</li><li>$2x-y+3z=4$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $2x-y+3z=4$</p>
-<p class="trick"><b>Trick:</b> Parallel plane keeps the same normal; just recompute the constant using the given point.</p><div>A parallel plane has the same normal: $2x-y+3z=d$. Substituting $(1,1,1)$: $d=2-1+3=4$.</div>
+<p class="trick"><b>Trick:</b> Parallel plane keeps the same normal; just recompute the constant using the given point.</p><div>The coefficients of $x,y,z$ give the normal, the direction perpendicular to the plane. Parallel planes have the same normal.<br>So a plane parallel to $2x-y+3z=7$ is $2x-y+3z=d$. Only the constant $d$ changes.<br>It passes through $(1,1,1)$, so put $x=y=z=1$.<br>$d=2(1)-1+3(1)=4$.<br>The plane is $2x-y+3z=4$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$(1,2,0)$</li><li>$(0,1,-1)$</li><li>$(4,5,3)$</li><li>$(-2,-3,-1)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(0,1,-1)$</p>
-<p class="trick"><b>Trick:</b> The foot of the perpendicular is the midpoint of the point and its image. So the image uses double the parameter of the foot.</p><div>A point on the normal line is $(2+t,3+t,1+t)$. It is on the plane when $6+3t=3$, so $t=-1$ and the foot is $(1,2,0)$. For the image use $t=-2$, which gives $(0,1,-1)$.</div>
+<p class="trick"><b>Trick:</b> The foot of the perpendicular is the midpoint of the point and its image. So the image uses double the parameter of the foot.</p><div>The image of a point $P$ in a plane is as far behind the plane as $P$ is in front. So the foot of the perpendicular $F$ is the midpoint of $P$ and its image.<br>The perpendicular is along the normal of $x+y+z=3$, which is $(1,1,1)$.<br>From $P(2,3,1)$, a general point on it is $(2+t,\ 3+t,\ 1+t)$.<br>$F$ is on the plane: $(2+t)+(3+t)+(1+t)=3$, so $6+3t=3$ and $t=-1$. So $F=(1,2,0)$.<br>Image $=2F-P=(2-2,\ 4-3,\ 0-1)=(0,1,-1)$.<br>The option $(1,2,0)$ is only the foot, not the image.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>intersecting</li><li>parallel</li><li>coincident</li><li>skew</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> intersecting</p>
-<p class="trick"><b>Trick:</b> Zero triple product $\Rightarrow$ coplanar; compare DRs to rule out parallel, leaving intersecting.</p><div>With $\vec a_2-\vec a_1=(3,-1,-3)$, the scalar triple product with $(2,3,4)$ and $(5,2,1)$ equals $0$, so the lines are coplanar; since their direction ratios are not proportional, they intersect (rather than being parallel).</div>
+<p class="trick"><b>Trick:</b> Zero triple product $\Rightarrow$ coplanar; compare DRs to rule out parallel, leaving intersecting.</p><div>Two lines lie in one plane (are coplanar) when $(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)=0$. Here $\vec a_1,\vec a_2$ are points on the lines and $\vec b_1,\vec b_2$ are their directions.<br>Points: $(1,2,3)$ and $(4,1,0)$, so $\vec a_2-\vec a_1=(3,-1,-3)$.<br>Directions: $(2,3,4)\times(5,2,1)=(3-8,\ 20-2,\ 4-15)=(-5,18,-11)$.<br>Dot product: $(3)(-5)+(-1)(18)+(-3)(-11)=-15-18+33=0$, so the lines are coplanar and not skew.<br>$\dfrac25\neq\dfrac32$, so the directions are not proportional. The lines are not parallel or coincident.<br>Two coplanar lines that are not parallel must meet, so they are intersecting.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$(3,1,4)$</li><li>$(2,-1,6)$</li><li>$(5,5,0)$</li><li>$(-4,-3,-2)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(2,-1,6)$</p>
-<p class="trick"><b>Trick:</b> Find the foot of the perpendicular first. Then image $=2\times$ foot $-$ point.</p><div>A general point is $(1+2t,t,2+2t)$. The join to $(4,3,2)$ is $(2t-3,t-3,2t)$. It is perpendicular to $(2,1,2)$, so $9t-9=0$ and $t=1$. The foot is $(3,1,4)$. Image $=2(3,1,4)-(4,3,2)=(2,-1,6)$.</div>
+<p class="trick"><b>Trick:</b> Find the foot of the perpendicular first. Then image $=2\times$ foot $-$ point.</p><div>The foot of the perpendicular $F$ from a point $P$ to the line is the midpoint of $P$ and its image. So image $=2F-P$.<br>General point on the line: $F=(1+2t,\ t,\ 2+2t)$. With $P=(4,3,2)$, $\overrightarrow{PF}=(2t-3,\ t-3,\ 2t)$.<br>$PF$ is perpendicular to the direction $(2,1,2)$, so the dot product is 0.<br>$2(2t-3)+(t-3)+2(2t)=0$, so $9t-9=0$ and $t=1$.<br>$F=(3,1,4)$.<br>Image $=(6-4,\ 2-3,\ 8-2)=(2,-1,6)$.<br>The option $(3,1,4)$ is only the foot, not the image.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/three-d-geometry?tab=practice">Practise all 60 questions free →</a></p>

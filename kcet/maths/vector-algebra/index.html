@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>equal in magnitude only</li><li>unit vectors</li><li>parallel</li><li>perpendicular</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> parallel</p>
-<p class="trick"><b>Trick:</b> Zero cross product $\Rightarrow$ parallel vectors, since $\sin\theta=0$.</p><div>The cross product vanishes only when $\sin\theta = 0$, i.e. $\theta = 0^\circ$ or $180^\circ$, so the vectors are parallel.</div>
+<p class="trick"><b>Trick:</b> Zero cross product $\Rightarrow$ parallel vectors, since $\sin\theta=0$.</p><div>The size of the cross product is $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$, where $\theta$ is the angle between the vectors.<br>Here $|\vec a||\vec b|\sin\theta=0$.<br>The vectors are nonzero, so $|\vec a|$ and $|\vec b|$ are not 0. That leaves $\sin\theta=0$.<br>So $\theta=0^\circ$ or $180^\circ$. The vectors point in the same or opposite directions, which means they are parallel.<br>Perpendicular is wrong: at $90^\circ$ it is the dot product that becomes 0.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -61,7 +61,7 @@
 <ol class="opts" type="A"><li>17</li><li>1</li><li>7</li><li>13</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 13</p>
-<p class="trick"><b>Trick:</b> 5-12-13 triple: perpendicular vectors add via Pythagoras to give 13.</p><div>$|\vec a+\vec b|^2=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b=25+144+0=169$, so $|\vec a+\vec b|=13$.</div>
+<p class="trick"><b>Trick:</b> 5-12-13 triple: perpendicular vectors add via Pythagoras to give 13.</p><div>Formula: $|\vec a+\vec b|^2=|\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b$.<br>Perpendicular vectors have $\vec a\cdot\vec b=0$, because $\cos90^\circ=0$.<br>$|\vec a+\vec b|^2=5^2+12^2+0=25+144=169$<br>$|\vec a+\vec b|=\sqrt{169}=13$.<br>Adding $5+12=17$ is wrong here. Lengths add directly only when the vectors point the same way.</div>
 </div></details>
 </article>
 <article class="q" id="p3">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>$\pm3$</li><li>$\pm\dfrac19$</li><li>$\pm\dfrac13$</li><li>$\pm\dfrac{1}{\sqrt5}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\pm\dfrac13$</p>
-<p class="trick"><b>Trick:</b> If $x\vec a$ is a unit vector, then $x=\pm\dfrac{1}{|\vec a|}$.</p><div>$|2\hat i-\hat j+2\hat k|=\sqrt{4+1+4}=3$. So $|x|\cdot3=1$, which gives $x=\pm\dfrac13$.</div>
+<p class="trick"><b>Trick:</b> If $x\vec a$ is a unit vector, then $x=\pm\dfrac{1}{|\vec a|}$.</p><div>A unit vector has length 1. Also, multiplying a vector by a number $x$ multiplies its length by $|x|$: $|x\vec a|=|x||\vec a|$.<br>Length of the given vector: $\sqrt{2^2+(-1)^2+2^2}=\sqrt{4+1+4}=\sqrt9=3$.<br>So $|x|\times3=1$, which gives $|x|=\dfrac13$.<br>$x$ can be positive or negative, since both give length 1.<br>$x=\pm\dfrac13$.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>4</li><li>1</li><li>2</li><li>0.5</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 1</p>
-<p class="trick"><b>Trick:</b> Cross first, then halve the magnitude for triangle area (not parallelogram).</p><div>$(\hat i+\hat j)\times(\hat i-\hat j) = -2\hat k$, magnitude $2$; area of triangle $= \dfrac12(2) = 1$.</div>
+<p class="trick"><b>Trick:</b> Cross first, then halve the magnitude for triangle area (not parallelogram).</p><div>Area of a triangle with adjacent sides $\vec a$ and $\vec b$ is $\dfrac12|\vec a\times\vec b|$.<br>Expand the cross product: $(\hat i+\hat j)\times(\hat i-\hat j)=\hat i\times\hat i-\hat i\times\hat j+\hat j\times\hat i-\hat j\times\hat j$.<br>Use $\hat i\times\hat i=\hat j\times\hat j=\vec 0$, $\hat i\times\hat j=\hat k$ and $\hat j\times\hat i=-\hat k$.<br>This gives $-\hat k-\hat k=-2\hat k$, whose magnitude is $2$.<br>Area $=\dfrac12\times2=1$ square unit.<br>The value 2 is the area of the parallelogram, not the triangle.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>-7</li><li>7</li><li>-4</li><li>4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> -4</p>
-<p class="trick"><b>Trick:</b> Set the $3\times3$ scalar triple product determinant to zero, solve for the unknown.</p><div>Setting the scalar triple product $\begin{vmatrix}2&-1&1\\1&2&-3\\3&\lambda&5\end{vmatrix}=0$ gives $28+7\lambda=0\Rightarrow\lambda=-4$.</div>
+<p class="trick"><b>Trick:</b> Set the $3\times3$ scalar triple product determinant to zero, solve for the unknown.</p><div>Coplanar vectors lie in one plane. Condition: their scalar triple product, which is the determinant of their components, is 0.<br>$\begin{vmatrix}2&-1&1\\1&2&-3\\3&\lambda&5\end{vmatrix}=0$<br>Expand along row 1: $2[(2)(5)-(-3)\lambda]-(-1)[(1)(5)-(-3)(3)]+1[\lambda-(2)(3)]=0$<br>$2(10+3\lambda)+(5+9)+(\lambda-6)=0$<br>$20+6\lambda+14+\lambda-6=0$<br>$28+7\lambda=0$, so $\lambda=-4$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$75^\circ$</li><li>$45^\circ$</li><li>$60^\circ$</li><li>$30^\circ$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $60^\circ$</p>
-<p class="trick"><b>Trick:</b> Direction angles always satisfy $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$.</p><div>$\cos^2 45^\circ+\cos^2 60^\circ+\cos^2\gamma=1$. So $\cos^2\gamma=1-\dfrac12-\dfrac14=\dfrac14$. As $\gamma$ is acute, $\cos\gamma=\dfrac12$ and $\gamma=60^\circ$.</div>
+<p class="trick"><b>Trick:</b> Direction angles always satisfy $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$.</p><div>If a vector makes angles $\alpha,\beta,\gamma$ with the X, Y and Z axes, then $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$. (The squares of the direction cosines add to 1.)<br>Here $\alpha=45^\circ$ and $\beta=60^\circ$.<br>$\left(\dfrac{1}{\sqrt2}\right)^2+\left(\dfrac12\right)^2+\cos^2\gamma=1$<br>$\dfrac12+\dfrac14+\cos^2\gamma=1$, so $\cos^2\gamma=\dfrac14$.<br>$\gamma$ is acute, so $\cos\gamma$ is positive: $\cos\gamma=\dfrac12$.<br>$\gamma=60^\circ$.<br>Do not use $180^\circ-45^\circ-60^\circ=75^\circ$. These are not the angles of a triangle.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>-33/2</li><li>83/2</li><li>-83/2</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> -83/2</p>
-<p class="trick"><b>Trick:</b> $|\vec a+\vec b+\vec c|^2=0$ expands to sum of squares $+2(\text{dot terms})$. Solve for the sum.</p><div>$|\vec a+\vec b+\vec c|^2=0=|\vec a|^2+|\vec b|^2+|\vec c|^2+2(\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a) = 83+2S$, so $S=-83/2$.</div>
+<p class="trick"><b>Trick:</b> $|\vec a+\vec b+\vec c|^2=0$ expands to sum of squares $+2(\text{dot terms})$. Solve for the sum.</p><div>Use the square of a sum: $|\vec a+\vec b+\vec c|^2=|\vec a|^2+|\vec b|^2+|\vec c|^2+2(\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a)$.<br>Let $S=\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a$, the value we want.<br>Since $\vec a+\vec b+\vec c=\vec 0$, the left side is 0.<br>$0=3^2+5^2+7^2+2S$<br>$0=9+25+49+2S=83+2S$<br>$2S=-83$, so $S=-\dfrac{83}{2}$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>27</li><li>9</li><li>24</li><li>21</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 27</p>
-<p class="trick"><b>Trick:</b> Write the coefficients of $\vec a,\vec b,\vec c$ as rows of a determinant. Multiply its size by the old volume.</p><div>New volume $=$ old volume $\times\left|\begin{matrix}1&2&0\\0&1&2\\2&0&1\end{matrix}\right|$. The determinant is $1(1-0)-2(0-4)=9$. So the volume is $3\times9=27$.</div>
+<p class="trick"><b>Trick:</b> Write the coefficients of $\vec a,\vec b,\vec c$ as rows of a determinant. Multiply its size by the old volume.</p><div>Volume of a parallelepiped (slanted box) with edges $\vec a,\vec b,\vec c$ is $|[\vec a\ \vec b\ \vec c]|$, the size of the scalar triple product $\vec a\cdot(\vec b\times\vec c)$. Here it is 3.<br>If the new edges are combinations of $\vec a,\vec b,\vec c$, the new volume is the old volume times the size of the determinant of the coefficients.<br>Coefficients of $\vec a,\vec b,\vec c$: $\vec a+2\vec b$ gives $(1,2,0)$, $\vec b+2\vec c$ gives $(0,1,2)$, $\vec c+2\vec a$ gives $(2,0,1)$.<br>$\begin{vmatrix}1&2&0\\0&1&2\\2&0&1\end{vmatrix}=1(1-0)-2(0-4)+0=1+8=9$<br>New volume $=3\times9=27$ cubic units.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/vector-algebra?tab=practice">Practise all 60 questions free →</a></p>

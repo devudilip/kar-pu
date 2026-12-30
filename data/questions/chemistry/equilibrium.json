@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Equilibrium is dynamic: both forward and reverse reactions continue at equal rates, so concentrations stay constant, not zero net reaction.",
+      "explanation": "Chemical equilibrium is the state where the forward reaction and the reverse reaction go on at the same rate.<br>Each substance is used up as fast as it is formed, so its concentration stays constant with time.<br>The reaction has not stopped. Both reactions continue, so we call it a dynamic equilibrium.<br>Do not mix up rate and rate constant. The two rates are equal, but the rate constants $k_f$ and $k_r$ are usually different, because $K_c = \\dfrac{k_f}{k_r}$.",
       "trick": "Dynamic equilibrium: rates equal, concentrations constant. Reaction never actually stops."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Derived from ideal gas law substitution into the equilibrium expression; when $\\Delta n_g = 0$, $K_p = K_c$.",
+      "explanation": "$K_p$ uses partial pressures and $K_c$ uses concentrations. The ideal gas law connects them.<br>Ideal gas law: $pV = nRT$, so $p = \\dfrac{n}{V}RT = cRT$, where $c$ is the concentration.<br>Put $p = cRT$ for every gas in the $K_p$ expression. Each product gives $RT$ on top and each reactant gives $RT$ below, raised to its coefficient.<br>The $RT$ terms combine to $(RT)^{\\Delta n_g}$, where $\\Delta n_g$ = moles of gaseous products $-$ moles of gaseous reactants.<br>So $K_p = K_c(RT)^{\\Delta n_g}$.<br>If $\\Delta n_g = 0$, then $K_p = K_c$.",
       "trick": "$K_p = K_c(RT)^{\\Delta n_g}$; if $\\Delta n_g=0$, they're equal."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since the forward reaction is exothermic, raising temperature (adding heat) shifts equilibrium in the endothermic (reverse) direction, per Le Chatelier's principle.",
+      "explanation": "Le Chatelier's principle: when a condition of an equilibrium is changed, the equilibrium shifts in the direction that reduces the change.<br>$\\Delta H < 0$ means the forward reaction is exothermic (it gives out heat). So the backward reaction is endothermic (it absorbs heat).<br>Raising the temperature adds heat, so the equilibrium shifts in the direction that absorbs heat.<br>That is the backward direction, where NH$_3$ breaks up into N$_2$ and H$_2$.<br>So the yield of NH$_3$ decreases.",
       "trick": "Exothermic forward → heating favours the reverse (endothermic) direction."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "4 mol gas → 2 mol gas; increasing pressure favours the side with fewer moles of gas, i.e. the forward direction.",
+      "explanation": "Le Chatelier's principle: when a condition of an equilibrium is changed, the equilibrium shifts in the direction that reduces the change.<br>When pressure is increased, the equilibrium shifts to the side with fewer moles of gas, because fewer moles give less pressure.<br>Left side: $1 + 3 = 4$ mol of gas.<br>Right side: $2$ mol of gas.<br>The right side has fewer moles, so the equilibrium shifts forward and more NH$_3$ forms.",
       "trick": "More pressure favours the side with fewer gas moles."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "HCl is a strong acid, fully dissociated: $[H^+] = 10^{-3}$ M, so $pH = -\\log(10^{-3}) = 3$.",
+      "explanation": "Formula: $pH = -\\log[H^+]$, where $[H^+]$ is the concentration of hydrogen ions in mol L$^{-1}$.<br>HCl is a strong acid, so all of it breaks up into H$^+$ and Cl$^-$ in water.<br>So $[H^+] = 10^{-3}$ M.<br>$pH = -\\log(10^{-3}) = -(-3) = 3$.",
       "trick": "Strong acid fully dissociates: $pH = -\\log[H^+]$ directly from concentration."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$K_a = C\\alpha^2$ (for small $\\alpha$), so $\\alpha = \\sqrt{K_a/C}$: degree of dissociation increases on dilution (decreasing $C$).",
+      "explanation": "Let $C$ be the concentration of the weak acid HA and $\\alpha$ its degree of dissociation (the fraction that breaks into ions).<br>At equilibrium: $[H^+] = C\\alpha$, $[A^-] = C\\alpha$ and $[HA] = C(1-\\alpha)$.<br>$K_a = \\dfrac{[H^+][A^-]}{[HA]} = \\dfrac{C\\alpha \\times C\\alpha}{C(1-\\alpha)} = \\dfrac{C\\alpha^2}{1-\\alpha}$<br>For a weak acid $\\alpha$ is very small, so $1-\\alpha \\approx 1$ and $K_a = C\\alpha^2$.<br>So $\\alpha^2 = \\dfrac{K_a}{C}$ and $\\alpha = \\sqrt{K_a/C}$.<br>This shows that $\\alpha$ increases when the solution is diluted ($C$ becomes smaller).",
       "trick": "Ostwald: $\\alpha=\\sqrt{K_a/C}$: dissociation rises as concentration falls."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$[H^+] = \\sqrt{K_aC} = \\sqrt{10^{-6}\\times10^{-2}} = \\sqrt{10^{-8}} = 10^{-4}$ M; $pH = 4$.",
+      "explanation": "Formula for a weak acid: $[H^+] = \\sqrt{K_aC}$, where $K_a$ is the acid ionisation constant and $C$ is the concentration.<br>It comes from $K_a = \\dfrac{[H^+][A^-]}{[HA]} \\approx \\dfrac{[H^+]^2}{C}$, since $[H^+] = [A^-]$ and very little acid ionises.<br>Here $K_a = 10^{-6}$ and $C = 0.01 = 10^{-2}$ M.<br>$[H^+] = \\sqrt{10^{-6}\\times10^{-2}} = \\sqrt{10^{-8}} = 10^{-4}$ M<br>$pH = -\\log[H^+] = -\\log(10^{-4}) = 4$",
       "trick": "$[H^+]=\\sqrt{K_aC}$ for a weak acid. Plug in and take $-\\log$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "A weak acid (CH$_3$COOH) with its salt of a strong base (CH$_3$COONa) forms an acidic buffer. NH$_4$OH+NH$_4$Cl is a basic buffer.",
+      "explanation": "A buffer solution keeps its pH nearly constant when a little acid or base is added.<br>An acidic buffer is a mixture of a weak acid and its salt with a strong base.<br>CH$_3$COOH is a weak acid. CH$_3$COONa is its salt with the strong base NaOH. So this pair is an acidic buffer.<br>It works because CH$_3$COO$^-$ removes added H$^+$, and CH$_3$COOH removes added OH$^-$.<br>NH$_4$OH and NH$_4$Cl is a weak base with its salt, so it is a basic buffer.<br>HCl and NaOH are strong, so their mixtures with NaCl are not buffers.",
       "trick": "Weak acid + its salt of a strong base = classic acidic buffer."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Standard Henderson-Hasselbalch relation for a weak acid buffer.",
+      "explanation": "Start with the weak acid equilibrium: $HA \\rightleftharpoons H^+ + A^-$.<br>$K_a = \\dfrac{[H^+][A^-]}{[HA]}$, so $[H^+] = K_a \\times \\dfrac{[HA]}{[A^-]}$.<br>In the buffer, almost all the A$^-$ comes from the salt, so $[A^-] = [\\text{salt}]$ and $[HA] = [\\text{acid}]$.<br>Take $-\\log$ of both sides: $-\\log[H^+] = -\\log K_a - \\log\\dfrac{[\\text{acid}]}{[\\text{salt}]}$.<br>Since $-\\log K_a = pK_a$, and changing the sign of a log turns the fraction upside down:<br>$pH = pK_a + \\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
       "trick": "Henderson-Hasselbalch: $pH = pK_a + \\log([\\text{salt}]/[\\text{acid}])$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Since [salt] = [acid], $\\log(1) = 0$, so $pH = pK_a = 4.74$. Buffer capacity is maximum here.",
+      "explanation": "A weak acid with its salt is an acidic buffer. Use the Henderson-Hasselbalch equation:<br>$pH = pK_a + \\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$, where $pK_a = -\\log K_a$ of the acid.<br>Here [salt] = 0.1 M (CH$_3$COONa) and [acid] = 0.1 M (CH$_3$COOH).<br>$pH = 4.74 + \\log\\dfrac{0.1}{0.1} = 4.74 + \\log 1$<br>$\\log 1 = 0$, so $pH = 4.74$.<br>Quick way: when salt and acid are equal, pH = $pK_a$.",
       "trick": "Equal salt and acid → $\\log(1)=0$ → $pH = pK_a$ exactly."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "NH$_4$Cl is a salt of a weak base (NH$_4$OH) and strong acid (HCl); the NH$_4^+$ ion hydrolyses to give an acidic solution.",
+      "explanation": "Salt hydrolysis means that an ion of the salt reacts with water and changes the pH.<br>NH$_4$Cl is the salt of a weak base (NH$_4$OH) and a strong acid (HCl).<br>The ion from the weak base reacts with water: $NH_4^+ + H_2O \\rightleftharpoons NH_4OH + H^+$.<br>Cl$^-$ comes from a strong acid, so it does not react with water.<br>Extra H$^+$ is formed, so the solution is acidic (pH below 7).<br>Quick way: the stronger parent decides. Strong acid with weak base gives an acidic solution.",
       "trick": "Weak base + strong acid salt (NH$_4$Cl) → cation hydrolyses → acidic."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$K_{sp} = [Ag^+]^2[CrO_4^{2-}]$, powers equal to stoichiometric coefficients.",
+      "explanation": "The solubility product $K_{sp}$ is the product of the ion concentrations in a saturated solution. Each concentration is raised to the power of its coefficient in the balanced equation.<br>The solid is not included, because the concentration of a pure solid is constant.<br>$Ag_2CrO_4 \\rightleftharpoons 2Ag^+ + CrO_4^{2-}$<br>The coefficient of Ag$^+$ is 2, so we write $[Ag^+]^2$. The coefficient of CrO$_4^{2-}$ is 1, so we write $[CrO_4^{2-}]$.<br>So $K_{sp} = [Ag^+]^2[CrO_4^{2-}]$.<br>The coefficient 2 is used as a power. It is not multiplied in front.",
       "trick": "$K_{sp}$ powers match stoichiometric coefficients: $[Ag^+]^2[CrO_4^{2-}]$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "AgCl $\\rightleftharpoons Ag^+ + Cl^-$; $[Ag^+]=[Cl^-]=s$, so $K_{sp} = s\\times s = s^2$.",
+      "explanation": "The solubility product $K_{sp}$ is the product of the ion concentrations in a saturated solution, each raised to the power of its coefficient.<br>AgCl $\\rightleftharpoons Ag^+ + Cl^-$, so $K_{sp} = [Ag^+][Cl^-]$.<br>Solubility $s$ means that $s$ mol of AgCl dissolves in 1 L.<br>Each AgCl gives one Ag$^+$ and one Cl$^-$, so $[Ag^+] = s$ and $[Cl^-] = s$.<br>$K_{sp} = s \\times s = s^2$",
       "trick": "1:1 salt: $K_{sp}=s^2$ when both ions come from one formula unit."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Adding a common ion shifts the dissolution equilibrium backward (Le Chatelier), decreasing solubility, e.g. adding NaCl decreases AgCl solubility.",
+      "explanation": "Common ion effect: when an ion already present in an equilibrium is added from another source, the equilibrium shifts to use up that ion.<br>Example: $AgCl(s) \\rightleftharpoons Ag^+ + Cl^-$. Here $K_{sp} = [Ag^+][Cl^-]$ is constant at a fixed temperature.<br>If NaCl is added, $[Cl^-]$ increases.<br>To keep $K_{sp}$ constant, $[Ag^+]$ must decrease. So the equilibrium shifts backward and some AgCl comes out as solid.<br>Less salt stays dissolved, so the solubility decreases.",
       "trick": "Common ion pushes dissolution equilibrium backward: solubility always drops."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Water self-ionises slightly: $[H^+][OH^-]=10^{-14}$; since they're equal, each is $10^{-7}$ M, giving pH 7 (neutral).",
+      "explanation": "Pure water ionises very slightly: $H_2O \\rightleftharpoons H^+ + OH^-$.<br>The ionic product of water is $K_w = [H^+][OH^-] = 10^{-14}$ at 25°C.<br>Each water molecule that ionises gives one H$^+$ and one OH$^-$, so $[H^+] = [OH^-]$.<br>So $[H^+]^2 = 10^{-14}$ and $[H^+] = 10^{-7}$ M.<br>$pH = -\\log[H^+] = -\\log(10^{-7}) = 7$",
       "trick": "$K_w=[H^+][OH^-]=10^{-14}$; equal split gives $10^{-7}$ each → pH 7."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$pH + pOH = 14 \\Rightarrow pH = 14 - 4 = 10$.",
+      "explanation": "$pH = -\\log[H^+]$ and $pOH = -\\log[OH^-]$.<br>In water at 25°C, $[H^+][OH^-] = 10^{-14}$. Taking $-\\log$ of both sides gives $pH + pOH = 14$.<br>Here $pOH = 4$.<br>$pH = 14 - 4 = 10$",
       "trick": "$pH+pOH=14$ always at 25°C. Just subtract."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$pK_a = -\\log(10^{-5}) = 5$. Since $pK_a + pK_b = 14$ for a conjugate pair, $pK_b = 14 - 5 = 9$.",
+      "explanation": "Formula: $pK_a = -\\log K_a$, where $K_a$ is the ionisation constant of the acid.<br>$pK_a = -\\log(10^{-5}) = 5$<br>For an acid and its conjugate base, $K_a \\times K_b = K_w = 10^{-14}$ at 25°C.<br>Taking $-\\log$ of both sides gives $pK_a + pK_b = 14$.<br>$pK_b = 14 - 5 = 9$<br>So $pK_a = 5$ and $pK_b = 9$.",
       "trick": "$pK_a+pK_b=14$ for a conjugate pair; compute $pK_a$ first, subtract from 14."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "When $Q < K$, there is a relative excess of reactants, so the reaction moves forward (more products form) until $Q$ equals $K$.",
+      "explanation": "The reaction quotient is $Q = \\dfrac{[\\text{products}]}{[\\text{reactants}]}$, each raised to the power of its coefficient. It has the same form as $K_c$, but uses the concentrations at any moment.<br>At equilibrium, $Q = K_c$.<br>If $Q$ is less than $K_c$, there is too little product and too much reactant compared with equilibrium.<br>So the reaction goes forward. Products increase and reactants decrease, and $Q$ rises until it equals $K_c$.",
       "trick": "$Q\\lt K$ means excess reactant → reaction runs forward to catch up."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\Delta n_g = 2-1 = 1$; $K_p = K_c(RT)^1 = 1.8\\times0.0821\\times500 \\approx 73.9$.",
+      "explanation": "Formula: $K_p = K_c(RT)^{\\Delta n_g}$, where $R$ is the gas constant, $T$ is the temperature in kelvin and $\\Delta n_g$ = moles of gaseous products $-$ moles of gaseous reactants.<br>Products: 1 mol PCl$_3$ + 1 mol Cl$_2$ = 2 mol. Reactant: 1 mol PCl$_5$.<br>$\\Delta n_g = 2 - 1 = 1$<br>$RT = 0.0821 \\times 500 = 41.05$<br>$K_p = 1.8 \\times (41.05)^1 = 73.89 \\approx 73.9$",
       "trick": "$K_p=K_c(RT)^{\\Delta n_g}$; here $\\Delta n_g=1$, so multiply by $RT$ once."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At constant pressure, adding inert gas increases the total volume, which lowers the partial pressures of all reacting gases, equivalent to decreasing pressure, so equilibrium shifts toward the side with more gas moles (backward here).",
+      "explanation": "An inert gas does not react with N$_2$, H$_2$ or NH$_3$.<br>When it is added at constant pressure, the total volume must increase to keep the pressure the same.<br>The reacting gases are now spread over a larger volume, so their partial pressures fall. This has the same effect as lowering the pressure.<br>By Le Chatelier's principle, the equilibrium shifts to the side with more moles of gas.<br>Left side: $1 + 3 = 4$ mol. Right side: $2$ mol.<br>So it shifts backward, and the yield of NH$_3$ decreases.<br>The answer \"no effect\" is true only when the inert gas is added at constant volume.",
       "trick": "Inert gas at constant pressure dilutes the gases like lowering pressure. Shifts toward more gas moles."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "BF$_3$ has an incomplete octet on boron and can accept an electron pair, making it a Lewis acid; the others are electron-pair donors (Lewis bases).",
+      "explanation": "A Lewis acid is a species that accepts an electron pair. A Lewis base is a species that donates an electron pair.<br>In BF$_3$, boron has only 6 electrons around it (3 bonds). It needs 2 more to complete its octet of 8.<br>So BF$_3$ can accept an electron pair, and it is a Lewis acid.<br>NH$_3$, OH$^-$ and H$_2$O have lone pairs on N or O that they can donate, so they act as Lewis bases.",
       "trick": "Lewis acid accepts an electron pair; incomplete octet (BF$_3$) is the giveaway."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "HCO$_3^-$ can donate a proton (to form CO$_3^{2-}$) or accept one (to form H$_2$CO$_3$), so it is amphiprotic.",
+      "explanation": "A Bronsted acid donates a proton (H$^+$) and a Bronsted base accepts a proton. An amphiprotic species can do both.<br>As an acid: $HCO_3^- \\rightleftharpoons H^+ + CO_3^{2-}$<br>As a base: $HCO_3^- + H^+ \\rightleftharpoons H_2CO_3$<br>So HCO$_3^-$ is amphiprotic.<br>Na$^+$ and Cl$^-$ have no H to donate. CH$_4$ has H atoms, but in water it neither donates nor accepts a proton.",
       "trick": "Amphiprotic species can both gain and lose a proton. Look for an -HCO$_3^-$-type ion."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$[OH^-] = \\sqrt{K_bC} = \\sqrt{10^{-6}\\times10^{-2}} = 10^{-4}$ M; $pOH = 4$, so $pH = 14-4 = 10$.",
+      "explanation": "Formula for a weak base: $[OH^-] = \\sqrt{K_bC}$, where $K_b$ is the base ionisation constant and $C$ is the concentration.<br>Here $K_b = 10^{-6}$ and $C = 0.01 = 10^{-2}$ M.<br>$[OH^-] = \\sqrt{10^{-6}\\times10^{-2}} = \\sqrt{10^{-8}} = 10^{-4}$ M<br>$pOH = -\\log[OH^-] = -\\log(10^{-4}) = 4$<br>At 25°C, $pH + pOH = 14$, so $pH = 14 - 4 = 10$.<br>The value 4 is the pOH. A base must have a pH above 7.",
       "trick": "$[OH^-]=\\sqrt{K_bC}$ for a weak base; convert $pOH$ to $pH$ via 14 minus."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The acetate ion from CH$_3$COONa is common to the acid's dissociation equilibrium; by Le Chatelier's principle it suppresses further ionisation of CH$_3$COOH.",
+      "explanation": "Common ion effect: a weak electrolyte ionises less when a strong electrolyte with a common ion is added.<br>The weak acid ionises slightly: $CH_3COOH \\rightleftharpoons CH_3COO^- + H^+$.<br>CH$_3$COONa is a salt that ionises fully and gives many CH$_3$COO$^-$ ions. This is the common ion.<br>By Le Chatelier's principle, the equilibrium shifts backward to use up the extra CH$_3$COO$^-$.<br>More CH$_3$COOH stays un-ionised, so its degree of ionisation decreases.",
       "trick": "Adding the salt's common ion suppresses the weak acid's own ionisation."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$K_{sp} = s^2 \\Rightarrow s = \\sqrt{1.8\\times10^{-10}} \\approx 1.34\\times10^{-5}$ M.",
+      "explanation": "$AgCl(s) \\rightleftharpoons Ag^+ + Cl^-$, so the solubility product is $K_{sp} = [Ag^+][Cl^-]$.<br>Let the molar solubility be $s$ (moles of AgCl that dissolve in 1 L). Then $[Ag^+] = s$ and $[Cl^-] = s$.<br>$K_{sp} = s \\times s = s^2$, so $s = \\sqrt{K_{sp}}$.<br>$s = \\sqrt{1.8\\times10^{-10}} = \\sqrt{1.8}\\times\\sqrt{10^{-10}}$<br>$s = 1.34\\times10^{-5}$ M",
       "trick": "1:1 salt: $s=\\sqrt{K_{sp}}$. Simple square root, no factors needed."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "With a common ion, $[Cl^-] \\approx 0.1$ M (from NaCl); $s = K_{sp}/[Cl^-] = 1.8\\times10^{-10}/0.1 = 1.8\\times10^{-9}$ M, much lower solubility than in pure water (common ion effect).",
+      "explanation": "Formula: $K_{sp} = [Ag^+][Cl^-]$ for $AgCl(s) \\rightleftharpoons Ag^+ + Cl^-$.<br>Let $s$ mol of AgCl dissolve in 1 L of the NaCl solution. Then $[Ag^+] = s$.<br>Cl$^-$ comes from both NaCl and AgCl: $[Cl^-] = 0.1 + s$. As $s$ is very small, $[Cl^-] \\approx 0.1$ M.<br>$1.8\\times10^{-10} = s \\times 0.1$<br>$s = \\dfrac{1.8\\times10^{-10}}{0.1} = 1.8\\times10^{-9}$ M<br>In pure water the solubility is $1.34\\times10^{-5}$ M. It is much lower here because of the common ion Cl$^-$.",
       "trick": "Common ion effect: $s \\approx K_{sp}/[\\text{common ion}]$, not $\\sqrt{K_{sp}}$."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "When the ionic product exceeds $K_{sp}$, the solution is supersaturated, and excess solid precipitates out until the ionic product equals $K_{sp}$.",
+      "explanation": "The ionic product has the same form as $K_{sp}$, but it uses the ion concentrations present at that moment. $K_{sp}$ is its value in a saturated solution.<br>Ionic product less than $K_{sp}$: the solution is unsaturated and more salt can dissolve.<br>Ionic product equal to $K_{sp}$: the solution is saturated.<br>Ionic product greater than $K_{sp}$: there are more ions than the solution can hold.<br>The extra ions join and come out as solid until the ionic product falls to $K_{sp}$. So precipitation occurs.",
       "trick": "Ionic product $> K_{sp}$ means supersaturated → excess solid precipitates."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$Q_c = (0.4)^2/(0.1\\times0.1) = 16$, which is less than $K_c = 50$, so the reaction proceeds forward to form more HI until $Q_c = K_c$.",
+      "explanation": "Find the reaction quotient $Q_c$ and compare it with $K_c$. $Q_c$ has the same form as $K_c$, but uses the concentrations at that instant.<br>$Q_c = \\dfrac{[HI]^2}{[H_2][I_2]}$<br>$Q_c = \\dfrac{(0.4)^2}{0.1\\times0.1} = \\dfrac{0.16}{0.01} = 16$<br>$K_c = 50$, so $Q_c$ is less than $K_c$. There is less product than at equilibrium.<br>So the reaction goes forward and forms more HI until $Q_c = 50$.",
       "trick": "Compute $Q_c$ from given concentrations, compare to $K_c$ to find direction."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Raising temperature favours the endothermic (heat-absorbing) direction; since the forward reaction is endothermic here, more products form, increasing $K$.",
+      "explanation": "An endothermic reaction absorbs heat in the forward direction.<br>By Le Chatelier's principle, when the temperature is raised, the equilibrium shifts in the direction that absorbs heat. Here that is the forward direction.<br>So the products increase and the reactants decrease.<br>$K = \\dfrac{[\\text{products}]}{[\\text{reactants}]}$ (each raised to the power of its coefficient). The top becomes larger and the bottom becomes smaller.<br>So $K$ increases.<br>For an exothermic reaction it is the opposite: $K$ decreases when the temperature is raised.",
       "trick": "Endothermic forward reaction: heating increases $K$, favouring products."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "By Ostwald's dilution law, $\\alpha = \\sqrt{K_a/C}$, so $\\alpha \\propto 1/\\sqrt{C}$; diluting 100 times increases $\\alpha$ by a factor of $\\sqrt{100} = 10$.",
+      "explanation": "Ostwald's dilution law for a weak acid: $\\alpha = \\sqrt{\\dfrac{K_a}{C}}$, where $\\alpha$ is the degree of dissociation, $K_a$ is the ionisation constant and $C$ is the concentration.<br>Diluting 100 times makes the new concentration $\\dfrac{C}{100}$. $K_a$ does not change.<br>New $\\alpha = \\sqrt{\\dfrac{K_a}{C/100}} = \\sqrt{\\dfrac{100K_a}{C}}$<br>$= \\sqrt{100}\\times\\sqrt{\\dfrac{K_a}{C}} = 10 \\times$ old $\\alpha$<br>So $\\alpha$ increases about 10 times. It is not 100 times because of the square root.",
       "trick": "$\\alpha \\propto 1/\\sqrt{C}$; diluting 100$\\times$ raises $\\alpha$ by $\\sqrt{100}=10\\times$."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "NaOH is a strong base: $[OH^-] = 10^{-3}$ M, $pOH = 3$, so $pH = 14-3 = 11$.",
+      "explanation": "NaOH is a strong base, so all of it breaks up into Na$^+$ and OH$^-$ in water.<br>So $[OH^-] = 0.001$ M $= 10^{-3}$ M.<br>$pOH = -\\log[OH^-] = -\\log(10^{-3}) = 3$<br>At 25°C, $pH + pOH = 14$.<br>$pH = 14 - 3 = 11$<br>The value 3 is the pOH. A base must have a pH above 7.",
       "trick": "Strong base fully dissociates: get $pOH$ from $[OH^-]$, then $pH=14-pOH$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$pH = pK_a + \\log\\dfrac{[\\text{salt}]}{[\\text{acid}]} = 4.74 + \\log(0.1/0.2) = 4.74 - 0.301 = 4.44$.",
+      "explanation": "A weak acid with its salt is an acidic buffer. Use the Henderson-Hasselbalch equation:<br>$pH = pK_a + \\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$<br>The volume is 1 L, so [salt] = 0.1 M (CH$_3$COONa) and [acid] = 0.2 M (CH$_3$COOH).<br>$pH = 4.74 + \\log\\dfrac{0.1}{0.2} = 4.74 + \\log\\dfrac{1}{2}$<br>$\\log\\dfrac{1}{2} = -\\log 2 = -0.30$<br>$pH = 4.74 - 0.30 = 4.44$<br>Check: there is more acid than salt, so the pH must be below $pK_a$.",
       "trick": "Henderson-Hasselbalch with unequal moles: $pH=pK_a+\\log(\\text{salt/acid ratio})$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "NaCl is a salt of a strong acid (HCl) and a strong base (NaOH); neither ion hydrolyses, so the solution remains neutral.",
+      "explanation": "Hydrolysis means that an ion of the salt reacts with water to give H$^+$ or OH$^-$. Only ions from a weak acid or a weak base do this.<br>NaCl: from HCl (strong acid) and NaOH (strong base). No ion reacts with water, so it is neutral.<br>Na$_2$CO$_3$: from a weak acid (H$_2$CO$_3$) and a strong base (NaOH), so it is basic.<br>CH$_3$COONa: from a weak acid (CH$_3$COOH) and a strong base (NaOH), so it is basic.<br>NH$_4$Cl: from a strong acid (HCl) and a weak base (NH$_4$OH), so it is acidic.",
       "trick": "Strong acid + strong base salt hydrolyses not at all → stays neutral."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For a salt of a weak acid and weak base, the solution's nature depends on the relative strengths of $K_a$ and $K_b$; if they are equal, the hydrolysis exactly balances and the solution is neutral.",
+      "explanation": "CH$_3$COONH$_4$ is the salt of a weak acid (CH$_3$COOH) and a weak base (NH$_4$OH), so both its ions react with water.<br>NH$_4^+$ reacts with water and gives H$^+$. CH$_3$COO$^-$ reacts with water and gives OH$^-$.<br>Formula for such a salt: $pH = 7 + \\dfrac{1}{2}(pK_a - pK_b)$, where $pK_a = -\\log K_a$ and $pK_b = -\\log K_b$.<br>Here $K_a = K_b$, so $pK_a - pK_b = 0$.<br>$pH = 7 + 0 = 7$, so the solution is neutral.",
       "trick": "Weak acid + weak base salt: equal $K_a$ and $K_b$ cancel out to neutral."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\Delta n_g = 2 - 3 = -1$, so $K_p = K_c(RT)^{-1} = K_c/(RT)$.",
+      "explanation": "Formula: $K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g$ = moles of gaseous products $-$ moles of gaseous reactants.<br>Products: 2 mol SO$_3$.<br>Reactants: 2 mol SO$_2$ + 1 mol O$_2$ = 3 mol.<br>$\\Delta n_g = 2 - 3 = -1$<br>$K_p = K_c(RT)^{-1}$<br>A power of $-1$ means divide, so $K_p = K_c/(RT)$.",
       "trick": "Compute $\\Delta n_g$ (products − reactants) first, then apply $K_p=K_c(RT)^{\\Delta n_g}$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "When $Q > K$, there is a relative excess of products, so the reaction shifts in the reverse direction until $Q$ decreases to equal $K$.",
+      "explanation": "The reaction quotient is $Q = \\dfrac{[\\text{products}]}{[\\text{reactants}]}$, each raised to the power of its coefficient. It has the same form as $K_c$, but uses the concentrations at any moment.<br>At equilibrium, $Q = K_c$.<br>If $Q$ is greater than $K_c$, there is too much product compared with equilibrium.<br>So the reaction goes backward. Products change into reactants, and $Q$ falls until it equals $K_c$.",
       "trick": "$Q>K$ means excess product → reaction runs backward to catch up."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The new reaction is the given reaction reversed and then halved. Reversing gives $\\dfrac{1}{64}$. Halving takes the square root: $\\sqrt{\\dfrac{1}{64}} = \\dfrac{1}{8}$.",
+      "explanation": "Two rules are needed.<br>Rule 1: if a reaction is reversed, the new constant is $\\dfrac{1}{K}$.<br>Rule 2: if all coefficients are multiplied by $n$, the new constant is $K^n$. For half, $n = \\dfrac{1}{2}$, which means the square root.<br>Given: $N_2 + 3H_2 \\rightleftharpoons 2NH_3$, $K_c = 64$.<br>Reverse it: $2NH_3 \\rightleftharpoons N_2 + 3H_2$, $K = \\dfrac{1}{64}$.<br>Halve it: $NH_3 \\rightleftharpoons \\dfrac{1}{2}N_2 + \\dfrac{3}{2}H_2$, $K = \\sqrt{\\dfrac{1}{64}} = \\dfrac{1}{8}$.",
       "trick": "Reverse the reaction: take $1/K$. Multiply the reaction by $n$: take $K^n$."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "CaCO$_3$ and CaO are pure solids. Their activity is constant and is taken as 1. Only the gas CO$_2$ appears, so $K_p = p_{CO_2}$.",
+      "explanation": "$K_p$ = partial pressures of the gaseous products divided by partial pressures of the gaseous reactants, each raised to the power of its coefficient.<br>Pure solids are left out, because the concentration of a pure solid does not change. It is taken as 1.<br>CaCO$_3$ and CaO are pure solids, so both are left out.<br>CO$_2$ is the only gas, and its coefficient is 1.<br>So $K_p = p_{CO_2}$.",
       "trick": "Leave pure solids and pure liquids out of the equilibrium constant."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "NaOH = 5.5 mmol and HCl = 4.5 mmol. Excess NaOH = 1 mmol in 100 mL, so $[OH^-] = 0.01$ M. pOH = 2 and pH = $14 - 2 = 12$.",
+      "explanation": "Acid and base neutralise each other: $NaOH + HCl$ gives $NaCl + H_2O$, in the ratio 1 : 1.<br>Millimoles = molarity $\\times$ volume in mL.<br>NaOH $= 0.1 \\times 55 = 5.5$ mmol. HCl $= 0.1 \\times 45 = 4.5$ mmol.<br>NaOH left over $= 5.5 - 4.5 = 1.0$ mmol.<br>Total volume $= 55 + 45 = 100$ mL, so $[OH^-] = \\dfrac{1.0}{100} = 0.01 = 10^{-2}$ M.<br>$pOH = -\\log(10^{-2}) = 2$<br>$pH = 14 - pOH = 14 - 2 = 12$",
       "trick": "Subtract the millimoles first, then divide by the total volume in mL."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "At equilibrium there is 1 mol each of PCl$_5$, PCl$_3$ and Cl$_2$. Each concentration is $\\dfrac{1}{2} = 0.5$ M. So $K_c = \\dfrac{0.5 \\times 0.5}{0.5} = 0.5$.",
+      "explanation": "Formula: $K_c = \\dfrac{[PCl_3][Cl_2]}{[PCl_5]}$, where [ ] means concentration in mol L$^{-1}$.<br>PCl$_5$ at the start = 2 mol. Dissociated = 50% of 2 = 1 mol.<br>PCl$_5$ left $= 2 - 1 = 1$ mol.<br>Each PCl$_5$ that breaks gives one PCl$_3$ and one Cl$_2$, so PCl$_3$ = 1 mol and Cl$_2$ = 1 mol.<br>Concentration = moles $\\div$ volume, so each one is $\\dfrac{1}{2} = 0.5$ mol L$^{-1}$.<br>$K_c = \\dfrac{0.5 \\times 0.5}{0.5} = 0.5$ mol L$^{-1}$",
       "trick": "Divide moles by the volume of the vessel before you put values into $K_c$."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Start with 1 mol. At equilibrium N$_2$O$_4$ = 0.5 mol and NO$_2$ = 1 mol, total 1.5 mol. $p_{N_2O_4} = \\dfrac{0.5}{1.5} \\times 3 = 1$ atm and $p_{NO_2} = \\dfrac{1}{1.5} \\times 3 = 2$ atm. $K_p = \\dfrac{2^2}{1} = 4$ atm.",
+      "explanation": "Formulas: $K_p = \\dfrac{(p_{NO_2})^2}{p_{N_2O_4}}$, and partial pressure = $\\dfrac{\\text{moles of the gas}}{\\text{total moles}} \\times$ total pressure.<br>Start with 1 mol of N$_2$O$_4$. 50% breaks up, so 0.5 mol is left.<br>Each N$_2$O$_4$ gives 2 NO$_2$, so NO$_2$ $= 2 \\times 0.5 = 1$ mol.<br>Total moles $= 0.5 + 1 = 1.5$.<br>$p_{N_2O_4} = \\dfrac{0.5}{1.5} \\times 3 = 1$ atm<br>$p_{NO_2} = \\dfrac{1}{1.5} \\times 3 = 2$ atm<br>$K_p = \\dfrac{2^2}{1} = 4$ atm",
       "trick": "Partial pressure = mole fraction × total pressure. Find the total moles at equilibrium first."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$[OH^-]^2 = \\dfrac{K_{sp}}{[Mg^{2+}]} = \\dfrac{10^{-11}}{0.1} = 10^{-10}$. So $[OH^-] = 10^{-5}$ M, pOH = 5 and pH = 9.",
+      "explanation": "$Mg(OH)_2(s) \\rightleftharpoons Mg^{2+} + 2OH^-$, so $K_{sp} = [Mg^{2+}][OH^-]^2$.<br>Precipitation begins when this product of ion concentrations becomes equal to $K_{sp}$.<br>$10^{-11} = 0.1 \\times [OH^-]^2$<br>$[OH^-]^2 = \\dfrac{10^{-11}}{10^{-1}} = 10^{-10}$<br>$[OH^-] = \\sqrt{10^{-10}} = 10^{-5}$ M<br>$pOH = -\\log(10^{-5}) = 5$<br>$pH = 14 - 5 = 9$",
       "trick": "Precipitation just begins when the ionic product equals $K_{sp}$."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$[Ag^+] = 2s = 2 \\times 10^{-4}$ M and $[CrO_4^{2-}] = s = 10^{-4}$ M. $K_{sp} = (2s)^2(s) = 4s^3 = 4 \\times 10^{-12}$.",
+      "explanation": "$Ag_2CrO_4 \\rightleftharpoons 2Ag^+ + CrO_4^{2-}$, so $K_{sp} = [Ag^+]^2[CrO_4^{2-}]$.<br>Let the molar solubility be $s = 1 \\times 10^{-4}$ mol L$^{-1}$.<br>Each Ag$_2$CrO$_4$ gives 2 Ag$^+$, so $[Ag^+] = 2s = 2 \\times 10^{-4}$ M.<br>It gives 1 CrO$_4^{2-}$, so $[CrO_4^{2-}] = s = 1 \\times 10^{-4}$ M.<br>$K_{sp} = (2 \\times 10^{-4})^2 \\times (1 \\times 10^{-4})$<br>$= 4 \\times 10^{-8} \\times 10^{-4} = 4 \\times 10^{-12}$<br>Quick way: for this type of salt, $K_{sp} = 4s^3$.",
       "trick": "For A$_2$B or AB$_2$ type salts in pure water, $K_{sp} = 4s^3$."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Let $x$ mol of H$_2$ react. Then $\\dfrac{(2x)^2}{(1-x)^2} = 64$. Taking the square root, $\\dfrac{2x}{1-x} = 8$, so $x = 0.8$. HI formed = $2x = 1.6$ mol.",
+      "explanation": "Formula: $K_c = \\dfrac{[HI]^2}{[H_2][I_2]}$. The volume is 1 L, so moles and concentration have the same value.<br>Let $x$ mol of H$_2$ react. Then $x$ mol of I$_2$ also reacts and $2x$ mol of HI forms.<br>At equilibrium: H$_2$ $= 1-x$, I$_2$ $= 1-x$, HI $= 2x$.<br>$\\dfrac{(2x)^2}{(1-x)^2} = 64$<br>Take the square root of both sides: $\\dfrac{2x}{1-x} = 8$.<br>$2x = 8 - 8x$, so $10x = 8$ and $x = 0.8$.<br>HI $= 2x = 2 \\times 0.8 = 1.6$ mol. The value 0.8 is only $x$.",
       "trick": "When both sides are perfect squares, take the square root. You then avoid a quadratic equation."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\Delta G^\\circ = -2.303RT \\log K$. So $\\log K = \\dfrac{11.41}{5.705} = 2$ and $K = 10^2 = 100$.",
+      "explanation": "Formula: $\\Delta G^\\circ = -2.303RT \\log K$, where $\\Delta G^\\circ$ is the standard Gibbs energy change, $R$ is the gas constant, $T$ is the temperature in kelvin and $K$ is the equilibrium constant.<br>$-11.41 = -5.705 \\times \\log K$<br>$\\log K = \\dfrac{11.41}{5.705} = 2$<br>$K = 10^2 = 100$<br>Check: $\\Delta G^\\circ$ is negative, so $K$ must be greater than 1.<br>The value 2 is $\\log K$, not $K$.",
       "trick": "Negative $\\Delta G^\\circ$ means $K > 1$. Positive $\\Delta G^\\circ$ means $K < 1$."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "MX: $s = \\sqrt{10^{-8}} = 10^{-4}$ M. NX: $s = \\sqrt{10^{-10}} = 10^{-5}$ M. QX$_2$: $4s^3 = 3.2 \\times 10^{-14}$, so $s = 2 \\times 10^{-5}$ M. RY$_3$: $27s^4 = 2.7 \\times 10^{-11}$, so $s = 10^{-3}$ M. RY$_3$ is the most soluble.",
+      "explanation": "Let $s$ be the molar solubility. Write $K_{sp}$ in terms of $s$ for each type of salt.<br>Type AB gives $s$ and $s$: $K_{sp} = s^2$.<br>Type AB$_2$ gives $s$ and $2s$: $K_{sp} = s(2s)^2 = 4s^3$.<br>Type AB$_3$ gives $s$ and $3s$: $K_{sp} = s(3s)^3 = 27s^4$.<br>MX: $s = \\sqrt{10^{-8}} = 10^{-4}$ M<br>NX: $s = \\sqrt{10^{-10}} = 10^{-5}$ M<br>QX$_2$: $s^3 = \\dfrac{3.2 \\times 10^{-14}}{4} = 8 \\times 10^{-15}$, so $s = 2 \\times 10^{-5}$ M<br>RY$_3$: $s^4 = \\dfrac{2.7 \\times 10^{-11}}{27} = 10^{-12}$, so $s = 10^{-3}$ M<br>The largest is $10^{-3}$ M, so RY$_3$ is the most soluble. $K_{sp}$ values can be compared directly only for salts of the same type.",
       "trick": "Compare $K_{sp}$ values directly only for salts of the same type. For different types, calculate $s$."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "At pH 2, $[H^+] = 10^{-2}$ M. At pH 5, $[H^+] = 10^{-5}$ M. The ratio is $\\dfrac{10^{-2}}{10^{-5}} = 10^3$, so it decreases 1000 times.",
+      "explanation": "Formula: $pH = -\\log[H^+]$, so $[H^+] = 10^{-pH}$.<br>At pH 2, $[H^+] = 10^{-2}$ M.<br>At pH 5, $[H^+] = 10^{-5}$ M, which is smaller.<br>Ratio $= \\dfrac{10^{-2}}{10^{-5}} = 10^{3} = 1000$<br>So $[H^+]$ decreases 1000 times.<br>Quick way: each rise of 1 in pH makes $[H^+]$ 10 times smaller. A rise of 3 gives $10 \\times 10 \\times 10 = 1000$ times.",
       "trick": "Each rise of 1 unit in pH makes $[H^+]$ ten times smaller."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The volume increases from 10 mL to 1000 mL, which is 100 times. So $[H^+] = \\dfrac{10^{-2}}{100} = 10^{-4}$ M and pH = 4.",
+      "explanation": "Formulas: $[H^+] = 10^{-pH}$, and for dilution $M_1V_1 = M_2V_2$, where $M$ is the concentration and $V$ is the volume.<br>At pH 2, $M_1 = [H^+] = 10^{-2}$ M.<br>$V_1 = 10$ mL and $V_2 = 1$ L $= 1000$ mL.<br>$M_2 = \\dfrac{10^{-2} \\times 10}{1000} = 10^{-4}$ M<br>$pH = -\\log(10^{-4}) = 4$<br>Quick way: a strong acid diluted 100 times has its pH raised by 2.",
       "trick": "Diluting a strong acid 10 times raises the pH by 1, as long as the pH stays well below 7."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "K$_2$CO$_3$ is the salt of a strong base (KOH) and a weak acid (H$_2$CO$_3$). The CO$_3^{2-}$ ion reacts with water to give OH$^-$. KNO$_3$ is neutral. The other two are acidic.",
+      "explanation": "To find the nature of a salt solution, look at the acid and base that made the salt. The stronger one decides.<br>K$_2$CO$_3$: strong base (KOH) and weak acid (H$_2$CO$_3$). The carbonate ion reacts with water: $CO_3^{2-} + H_2O \\rightleftharpoons HCO_3^- + OH^-$. OH$^-$ is formed, so it is basic.<br>KNO$_3$: strong base (KOH) and strong acid (HNO$_3$), so it is neutral.<br>(NH$_4$)$_2$SO$_4$: weak base (NH$_4$OH) and strong acid (H$_2$SO$_4$), so it is acidic.<br>AlCl$_3$: weak base (Al(OH)$_3$) and strong acid (HCl), so it is acidic.",
       "trick": "The stronger parent decides the nature: strong base with weak acid gives a basic salt solution."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Acid taken = 20 mmol and NaOH = 15 mmol. After reaction, salt = 15 mmol and acid left = 5 mmol. This is a buffer. pH = $4.74 + \\log\\dfrac{15}{5} = 4.74 + 0.48 = 5.22$.",
+      "explanation": "NaOH reacts with the acid in the ratio 1 : 1: $CH_3COOH + NaOH$ gives $CH_3COONa + H_2O$.<br>Millimoles = molarity $\\times$ volume in mL.<br>Acid $= 0.2 \\times 100 = 20$ mmol. NaOH $= 0.2 \\times 75 = 15$ mmol.<br>All the NaOH is used up. Salt formed = 15 mmol and acid left $= 20 - 15 = 5$ mmol.<br>A weak acid with its salt is a buffer, so $pH = pK_a + \\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$. Both are in the same volume, so we can use mmol.<br>$pH = 4.74 + \\log\\dfrac{15}{5} = 4.74 + \\log 3$<br>$pH = 4.74 + 0.48 = 5.22$",
       "trick": "A weak acid partly neutralised by a strong base is a buffer. Salt formed = base added."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "pOH = $pK_b + \\log\\dfrac{[\\text{salt}]}{[\\text{base}]} = 4.75 + \\log\\dfrac{0.1}{0.01} = 5.75$. So pH = $14 - 5.75 = 8.25$.",
+      "explanation": "A weak base (NH$_4$OH) with its salt (NH$_4$Cl) is a basic buffer. The Henderson-Hasselbalch equation for it gives pOH:<br>$pOH = pK_b + \\log\\dfrac{[\\text{salt}]}{[\\text{base}]}$, where $pK_b = -\\log K_b$ of the base.<br>$pOH = 4.75 + \\log\\dfrac{0.1}{0.01} = 4.75 + \\log 10$<br>$\\log 10 = 1$, so $pOH = 5.75$.<br>At 25$^\\circ$C, $pH = 14 - pOH = 14 - 5.75 = 8.25$.<br>The value 5.75 is the pOH, not the pH.",
       "trick": "For a basic buffer the formula gives pOH. Subtract it from 14 to get pH at 25$^\\circ$C."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Both gases form in equal amounts, so each has a partial pressure of 0.3 atm. The solid is not included. $K_p = 0.3 \\times 0.3 = 0.09$ atm$^2$.",
+      "explanation": "$K_p$ includes only gases. NH$_4$HS is a solid, so it is left out: $K_p = p_{NH_3} \\times p_{H_2S}$.<br>The vessel was empty at the start, so both gases come only from NH$_4$HS. Each NH$_4$HS gives one NH$_3$ and one H$_2$S, so their partial pressures are equal. Let each be $p$.<br>Total pressure: $p + p = 0.6$ atm, so $p = 0.3$ atm.<br>$K_p = 0.3 \\times 0.3 = 0.09$ atm$^2$",
       "trick": "If a solid gives two gases in a 1 : 1 ratio, $K_p = \\left(\\dfrac{P}{2}\\right)^2$."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\alpha = 1\\% = 0.01$. As $\\alpha$ is small, $K_a \\approx C\\alpha^2 = 0.1 \\times (0.01)^2 = 1 \\times 10^{-5}$.",
+      "explanation": "Ostwald's dilution law for a weak acid: $K_a = \\dfrac{C\\alpha^2}{1-\\alpha}$, where $C$ is the concentration and $\\alpha$ is the degree of ionisation (the fraction ionised).<br>When $\\alpha$ is small, $1-\\alpha \\approx 1$, so $K_a \\approx C\\alpha^2$.<br>$\\alpha = 1\\% = \\dfrac{1}{100} = 10^{-2}$ and $C = 0.1 = 10^{-1}$ M.<br>$K_a = 10^{-1} \\times (10^{-2})^2 = 10^{-1} \\times 10^{-4}$<br>$K_a = 1 \\times 10^{-5}$",
       "trick": "For a weak acid, $K_a \\approx C\\alpha^2$. Change the percentage to a fraction first."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "In pure water $[H^+] = [OH^-] = \\sqrt{10^{-13}} = 10^{-6.5}$ M, so pH = 6.5. The two ion concentrations are equal, so the water is still neutral.",
+      "explanation": "The ionic product of water is $K_w = [H^+][OH^-]$.<br>In pure water, each molecule that ionises gives one H$^+$ and one OH$^-$, so $[H^+] = [OH^-]$.<br>$[H^+]^2 = 10^{-13}$, so $[H^+] = 10^{-6.5}$ M.<br>$pH = -\\log(10^{-6.5}) = 6.5$<br>Neutral means $[H^+] = [OH^-]$. This is still true here, so the water is neutral.<br>Neutral pH is 7 only at 25°C, where $K_w = 10^{-14}$. So a pH of 6.5 does not mean acidic here.",
       "trick": "Neutral means $[H^+] = [OH^-]$. The neutral pH is 7 only at 25$^\\circ$C."
     }
   ]

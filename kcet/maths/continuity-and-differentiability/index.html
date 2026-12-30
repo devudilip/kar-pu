@@ -52,7 +52,7 @@
 <ol class="opts" type="A"><li>$e^{2x}$</li><li>$2e^{2x}$</li><li>$4e^{x}$</li><li>$4e^{2x}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $4e^{2x}$</p>
-<p class="trick"><b>Trick:</b> Differentiate twice; each chain-rule step brings down another factor of $2$.</p><div>$y'=2e^{2x}$, $y''=4e^{2x}$.</div>
+<p class="trick"><b>Trick:</b> Differentiate twice; each chain-rule step brings down another factor of $2$.</p><div>Rule: $\dfrac{d}{dx}e^{ax}=a\,e^{ax}$, where $a$ is a constant. The second derivative $\dfrac{d^2y}{dx^2}$ means differentiate twice.<br>First time ($a=2$): $\dfrac{dy}{dx}=2e^{2x}$.<br>Second time: $\dfrac{d^2y}{dx^2}=2\cdot2e^{2x}=4e^{2x}$.</div>
 </div></details>
 </article>
 <article class="q" id="p2">
@@ -70,7 +70,7 @@
 <ol class="opts" type="A"><li>$2$</li><li>$3$</li><li>$1$</li><li>$0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $3$</p>
-<p class="trick"><b>Trick:</b> A sum of terms $|x-a|$ with different values of $a$ has one corner at each $a$.</p><div>$|x|$, $|x-1|$ and $|x-2|$ have corners at $x=0$, $x=1$ and $x=2$. At each of these points only one term has a corner and the other two are differentiable. So $f$ is not differentiable at $3$ points.</div>
+<p class="trick"><b>Trick:</b> A sum of terms $|x-a|$ with different values of $a$ has one corner at each $a$.</p><div>$|x-a|$ has a sharp corner at $x=a$: its slope is $-1$ on the left and $+1$ on the right. So it is not differentiable at $x=a$.<br>$|x|$ has a corner at $x=0$, $|x-1|$ at $x=1$ and $|x-2|$ at $x=2$.<br>Slope of $f$ in each part (add the three slopes):<br>$x\lt0$: $-1-1-1=-3$<br>$0\lt x\lt1$: $1-1-1=-1$<br>$1\lt x\lt2$: $1+1-1=1$<br>$x\gt2$: $1+1+1=3$<br>The slope changes suddenly at $x=0,1,2$, so $f$ is not differentiable at $3$ points.</div>
 </div></details>
 </article>
 <article class="q" id="p4">
@@ -79,7 +79,7 @@
 <ol class="opts" type="A"><li>$27$</li><li>$12$</li><li>$9$</li><li>$36$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $36$</p>
-<p class="trick"><b>Trick:</b> Chain rule $dy/dx=dy/du\cdot du/dx$, then substitute the $x$-value last.</p><div>$\dfrac{dy}{dx}=3u^2\cdot3=9u^2$. At $x=1$, $u=2$, so $\dfrac{dy}{dx}=9\times4=36$.</div>
+<p class="trick"><b>Trick:</b> Chain rule $dy/dx=dy/du\cdot du/dx$, then substitute the $x$-value last.</p><div>Chain rule: $\dfrac{dy}{dx}=\dfrac{dy}{du}\cdot\dfrac{du}{dx}$.<br>$y=u^3$ gives $\dfrac{dy}{du}=3u^2$.<br>$u=3x-1$ gives $\dfrac{du}{dx}=3$.<br>$\dfrac{dy}{dx}=3u^2\cdot3=9u^2$.<br>At $x=1$: $u=3(1)-1=2$.<br>$\dfrac{dy}{dx}=9(2)^2=9\times4=36$.</div>
 </div></details>
 </article>
 <article class="q" id="p5">
@@ -88,7 +88,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\cos x}{x}$</li><li>$x\cos x$</li><li>$-x\cos x$</li><li>$\cos x$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $x\cos x$</p>
-<p class="trick"><b>Trick:</b> Derivative of $f$ w.r.t. $g$ equals $f'(x)/g'(x)$.</p><div>Let $u=\log x$. Then $\dfrac{d(\sin x)}{du}=\dfrac{d(\sin x)/dx}{du/dx}=\dfrac{\cos x}{1/x}=x\cos x$.</div>
+<p class="trick"><b>Trick:</b> Derivative of $f$ w.r.t. $g$ equals $f'(x)/g'(x)$.</p><div>To differentiate one function $u$ with respect to another function $v$: $\dfrac{du}{dv}=\dfrac{du/dx}{dv/dx}$.<br>Take $u=\sin x$, so $\dfrac{du}{dx}=\cos x$.<br>Take $v=\log x$, so $\dfrac{dv}{dx}=\dfrac1x$.<br>$\dfrac{du}{dv}=\cos x\div\dfrac1x=x\cos x$.</div>
 </div></details>
 </article>
 <article class="q" id="p6">
@@ -97,7 +97,7 @@
 <ol class="opts" type="A"><li>$a=5,\ b=3$</li><li>$a=3,\ b=5$</li><li>$a=0,\ b=2$</li><li>$a=-3,\ b=5$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $a=3,\ b=5$</p>
-<p class="trick"><b>Trick:</b> Differentiable at a joining point means two conditions: equal values and equal slopes.</p><div>Equal derivatives at $x=1$: $2(1)+3=b$, so $b=5$. Continuity at $x=1$: $1+3+a=b+2=7$, so $a=3$.</div>
+<p class="trick"><b>Trick:</b> Differentiable at a joining point means two conditions: equal values and equal slopes.</p><div>If $f$ is differentiable at $x=1$, the slopes of the two pieces match there. $f$ is also continuous there, so the values match too.<br>Slopes: $\dfrac{d}{dx}(x^2+3x+a)=2x+3$ and $\dfrac{d}{dx}(bx+2)=b$.<br>At $x=1$: $2(1)+3=b$, so $b=5$.<br>Values at $x=1$: $1+3+a=b+2$.<br>$4+a=5+2=7$, so $a=3$.<br>So $a=3,\ b=5$.</div>
 </div></details>
 </article>
 <article class="q" id="p7">
@@ -106,7 +106,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{\sqrt{x^2+1}}$</li><li>$\dfrac{1}{x^2+1}$</li><li>$\dfrac{x}{\sqrt{x^2+1}}$</li><li>$\dfrac{2}{\sqrt{x^2+1}}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{1}{\sqrt{x^2+1}}$</p>
-<p class="trick"><b>Trick:</b> This is essentially $\sinh^{-1}x$. Its derivative simplifies to $1/\sqrt{x^2+1}$.</p><div>$\dfrac{dy}{dx}=\dfrac{1+\frac{x}{\sqrt{x^2+1}}}{x+\sqrt{x^2+1}}=\dfrac{\frac{\sqrt{x^2+1}+x}{\sqrt{x^2+1}}}{x+\sqrt{x^2+1}}=\dfrac{1}{\sqrt{x^2+1}}$.</div>
+<p class="trick"><b>Trick:</b> This is essentially $\sinh^{-1}x$. Its derivative simplifies to $1/\sqrt{x^2+1}$.</p><div>Chain rule for a log: $\dfrac{d}{dx}\log u=\dfrac1u\cdot\dfrac{du}{dx}$, with $u=x+\sqrt{x^2+1}$.<br>Derivative of the root: $\dfrac{1}{2\sqrt{x^2+1}}\cdot2x=\dfrac{x}{\sqrt{x^2+1}}$.<br>So $\dfrac{du}{dx}=1+\dfrac{x}{\sqrt{x^2+1}}=\dfrac{\sqrt{x^2+1}+x}{\sqrt{x^2+1}}$.<br>$\dfrac{dy}{dx}=\dfrac{1}{x+\sqrt{x^2+1}}\cdot\dfrac{\sqrt{x^2+1}+x}{\sqrt{x^2+1}}$.<br>The factor $x+\sqrt{x^2+1}$ cancels, leaving $\dfrac{dy}{dx}=\dfrac{1}{\sqrt{x^2+1}}$.</div>
 </div></details>
 </article>
 <article class="q" id="p8">
@@ -115,7 +115,7 @@
 <ol class="opts" type="A"><li>$0$</li><li>$1$</li><li>$2$</li><li>$2y$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $2$</p>
-<p class="trick"><b>Trick:</b> Clear the square root from the denominator before you differentiate the second time.</p><div>$\dfrac{dy}{dx}=\dfrac{2\sin^{-1}x}{\sqrt{1-x^2}}$, so $\sqrt{1-x^2}\,\dfrac{dy}{dx}=2\sin^{-1}x$. Differentiate again: $\sqrt{1-x^2}\,\dfrac{d^2y}{dx^2}-\dfrac{x}{\sqrt{1-x^2}}\dfrac{dy}{dx}=\dfrac{2}{\sqrt{1-x^2}}$. Multiply by $\sqrt{1-x^2}$ to get $2$.</div>
+<p class="trick"><b>Trick:</b> Clear the square root from the denominator before you differentiate the second time.</p><div>Use the chain rule and $\dfrac{d}{dx}\sin^{-1}x=\dfrac{1}{\sqrt{1-x^2}}$. Write $y'$ and $y''$ for the first and second derivatives.<br>$y'=2\sin^{-1}x\cdot\dfrac{1}{\sqrt{1-x^2}}$<br>Multiply by the root to remove the fraction: $\sqrt{1-x^2}\;y'=2\sin^{-1}x$.<br>Differentiate again, with the product rule on the left. The derivative of $\sqrt{1-x^2}$ is $\dfrac{-x}{\sqrt{1-x^2}}$.<br>$\sqrt{1-x^2}\;y''-\dfrac{x}{\sqrt{1-x^2}}\,y'=\dfrac{2}{\sqrt{1-x^2}}$<br>Multiply every term by $\sqrt{1-x^2}$: $(1-x^2)y''-xy'=2$.<br>So the value is $2$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/chapter/maths/continuity-and-differentiability?tab=practice">Practise all 80 questions free →</a></p>

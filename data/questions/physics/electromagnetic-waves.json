@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Maxwell defined $I_d = \\varepsilon_0\\dfrac{d\\Phi_E}{dt}$, which exists wherever the electric flux through a surface changes with time, such as between capacitor plates while charging.",
+      "explanation": "Displacement current: $I_d = \\varepsilon_0\\dfrac{d\\Phi_E}{dt}$<br>Here $\\varepsilon_0$ is the permittivity of free space, $\\Phi_E$ is the electric flux (electric field $\\times$ area) and $\\dfrac{d\\Phi_E}{dt}$ is how fast this flux changes with time.<br>If the electric field is steady, the flux does not change, so $I_d = 0$.<br>If the electric field changes with time, the flux changes and $I_d$ exists. This happens between capacitor plates during charging.<br>So displacement current arises due to a time-varying electric field.<br>A changing magnetic field is the tempting wrong option: it produces an induced electric field (Faraday's law), not displacement current.",
       "trick": "$I_d=\\varepsilon_0\\dfrac{d\\Phi_E}{dt}$: displacement current needs changing E, not steady current itself."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\vec{E}$, $\\vec{B}$ and the direction of propagation $\\vec{k}$ are mutually perpendicular, forming a right-handed set; $\\hat{y}\\times\\hat{z} = \\hat{x}$, so $\\vec{B}$ is along $z$.",
+      "explanation": "Rule: in an electromagnetic wave, $\\vec{E}$, $\\vec{B}$ and the direction of travel are all at right angles to each other, and the wave travels along $\\vec{E}\\times\\vec{B}$.<br>Given: the wave travels along $+x$ and $\\vec{E}$ is along $y$.<br>$\\vec{B}$ must be perpendicular to both $x$ and $y$, so it is along the $z$ axis.<br>Check the sign with unit vectors: $\\hat{y}\\times\\hat{z} = \\hat{x}$, which is the direction of travel.<br>So $\\vec{B}$ is along $z$.",
       "trick": "Right-hand rule: $\\hat E\\times\\hat B$ = propagation direction; solve for the missing axis."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$E_0/B_0 = c$, the speed of light, a direct consequence of Maxwell's equations.",
+      "explanation": "In an electromagnetic wave in vacuum, the two field amplitudes are linked by $E_0 = cB_0$.<br>Here $E_0$ is the peak electric field, $B_0$ is the peak magnetic field and $c$ is the speed of light in vacuum.<br>Divide both sides by $B_0$: $\\dfrac{E_0}{B_0} = c$.<br>The option $1/c$ is the ratio the other way round, $B_0/E_0$.<br>The option $1/(\\mu_0\\varepsilon_0)$ equals $c^2$, not $c$, because $c = \\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$.",
       "trick": "$E_0/B_0=c$ always in vacuum. Memorise this one ratio."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "In series with the charging circuit, the displacement current between the plates always equals the conduction current in the wires, so $I_d = 2$ A.",
+      "explanation": "Conduction current $I_c$ is the flow of charge in the wires. Displacement current $I_d = \\varepsilon_0\\dfrac{d\\Phi_E}{dt}$ is due to the changing electric flux $\\Phi_E$ between the plates.<br>Flux between the plates: $\\Phi_E = \\dfrac{Q}{\\varepsilon_0}$, where $Q$ is the charge on a plate.<br>So $I_d = \\varepsilon_0\\times\\dfrac{1}{\\varepsilon_0}\\dfrac{dQ}{dt} = \\dfrac{dQ}{dt}$.<br>But $\\dfrac{dQ}{dt}$ is the current in the wires, $I_c$.<br>So $I_d = I_c = 2$ A.<br>The plate radius of 5 cm is not needed.",
       "trick": "Series circuit: $I_d$ between plates always equals $I_c$ in the wires."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "In an X-ray tube, high-energy electrons are suddenly stopped by a metal (target) anode; the lost kinetic energy is emitted as X-ray photons (bremsstrahlung).",
+      "explanation": "Fact: when a fast-moving charge is slowed down suddenly, it gives out electromagnetic radiation.<br>In an X-ray tube, electrons are given high speed by a large voltage and made to hit a metal target.<br>The target stops them suddenly. Part of their lost kinetic energy comes out as X-rays. This is called bremsstrahlung, which means braking radiation.<br>Radioactive decay of nuclei is the tempting wrong option: it gives gamma rays, not X-rays.<br>Vibration of atoms in a hot filament gives mainly infrared and visible light.",
       "trick": "X-rays = sudden stopping of fast electrons on a metal target (bremsstrahlung)."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For total reflection, momentum transferred per unit area per unit time is $2I/c$ (energy $U=I$ per unit area per unit time, and $p = 2U/c$ for reflection).",
+      "explanation": "Radiation pressure is the force per unit area that light exerts on a surface, because light carries momentum.<br>Momentum of light with energy $U$: $p = \\dfrac{U}{c}$, where $c$ is the speed of light.<br>Intensity $I$ is the energy falling on unit area in one second, so the momentum arriving on unit area in one second is $\\dfrac{I}{c}$.<br>On full reflection the momentum changes from $+\\dfrac{I}{c}$ to $-\\dfrac{I}{c}$, a change of $\\dfrac{2I}{c}$.<br>Momentum change per second per unit area is the pressure, so pressure $= \\dfrac{2I}{c}$.<br>$\\dfrac{I}{c}$ is the pressure when the light is fully absorbed. $\\dfrac{2IA}{c}$ is the force, not the pressure.",
       "trick": "Reflection gives $p=2I/c$; absorption gives $p=I/c$. Double for mirrors."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$n = \\sqrt{\\mu_r\\varepsilon_r} = \\sqrt{1\\times2.25} = 1.5$.",
+      "explanation": "Refractive index of a medium: $n = \\sqrt{\\mu_r\\varepsilon_r}$<br>Here $\\mu_r$ is the relative permeability (magnetic property) and $\\varepsilon_r$ is the relative permittivity (electric property) of the medium.<br>Given: $\\mu_r = 1$ (non-magnetic) and $\\varepsilon_r = 2.25$.<br>$n = \\sqrt{1\\times2.25}$<br>$n = \\sqrt{2.25} = 1.5$, because $1.5\\times1.5 = 2.25$.<br>The option 2.25 comes from forgetting the square root.",
       "trick": "$n=\\sqrt{\\mu_r\\varepsilon_r}$; for non-magnetic media it's just $n=\\sqrt{\\varepsilon_r}$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "EM waves are transverse, need no medium, are electrically neutral (not deflected by fields), and carry both energy and momentum; $E$ and $B$ oscillate in phase.",
+      "explanation": "Transverse means the fields oscillate at right angles to the direction of travel. In phase means $E$ and $B$ reach their maximum and their zero at the same time. Both are true for electromagnetic waves, so this statement is correct.<br>Why the others are wrong:<br>Electric and magnetic fields deflect only charged particles. An electromagnetic wave has no charge, so it is not deflected.<br>The wave carries momentum as well as energy, which is why light exerts pressure on a surface.<br>It needs no medium. Sunlight reaches us through empty space.",
       "trick": "EM waves: transverse, need no medium, neutral (undeflected), carry both energy and momentum."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Microwaves have short wavelength, allowing them to be formed into narrow directional beams (using small antennas) that reflect off targets, ideal for radar.",
+      "explanation": "Radar sends out a beam, the beam reflects from an object such as an aeroplane, and the echo gives its position.<br>For this, the beam must stay narrow and not spread out.<br>Waves spread (diffract) less when their wavelength is small compared with the size of the antenna.<br>Microwaves have a short wavelength (about 1 mm to 0.1 m), so an antenna of modest size can send them as a narrow beam.<br>The other options are wrong: microwaves travel at the speed of light, metals reflect them instead of absorbing them strongly, and their frequency is high, not low.",
       "trick": "Short $\\lambda$ gives a narrow directional beam. That's why radar uses microwaves."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For an EM wave, average electric energy density $\\dfrac{1}{2}\\varepsilon_0 E_{rms}^2$ equals average magnetic energy density $\\dfrac{1}{2}\\dfrac{B_{rms}^2}{\\mu_0}$, each contributing equally to total energy.",
+      "explanation": "Energy density is the energy stored in unit volume.<br>Electric part: $u_E = \\dfrac{1}{2}\\varepsilon_0E_{rms}^2$. Magnetic part: $u_B = \\dfrac{B_{rms}^2}{2\\mu_0}$.<br>In an electromagnetic wave, $B_{rms} = \\dfrac{E_{rms}}{c}$ and $c^2 = \\dfrac{1}{\\mu_0\\varepsilon_0}$.<br>Put these in $u_B$: $u_B = \\dfrac{E_{rms}^2}{2\\mu_0c^2} = \\dfrac{E_{rms}^2\\times\\mu_0\\varepsilon_0}{2\\mu_0}$<br>$u_B = \\dfrac{1}{2}\\varepsilon_0E_{rms}^2 = u_E$<br>So the average electric energy density is equal to that in the magnetic field.",
       "trick": "Average $u_E = u_B$ always in an EM wave: energy is shared equally."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Infrared photons are readily absorbed by water and other molecules, increasing their kinetic energy (heat), which is why IR lamps are used for warming.",
+      "explanation": "Infrared (IR) is the radiation whose wavelength is longer than that of red light but shorter than that of microwaves.<br>Water molecules absorb infrared strongly, and our skin contains a lot of water.<br>The absorbed energy makes the molecules move faster, and faster motion of molecules means a higher temperature. So we feel heat.<br>Why the others are wrong: all warm bodies emit infrared, not only radioactive ones. Gamma rays have the highest frequency. All electromagnetic waves have the same speed in vacuum.",
       "trick": "IR heats because water molecules absorb it strongly, hence 'heat radiation'."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$E_0 = cB_0 = 3\\times10^8\\times2\\times10^{-7} = 60$ V/m.",
+      "explanation": "Relation between the field amplitudes in vacuum: $E_0 = cB_0$<br>Here $E_0$ is the peak electric field, $B_0$ is the peak magnetic field and $c$ is the speed of light.<br>Given: $c = 3\\times10^8$ m/s and $B_0 = 2\\times10^{-7}$ T.<br>$E_0 = (3\\times10^8)\\times(2\\times10^{-7})$<br>$E_0 = 6\\times10^{8-7} = 6\\times10^{1}$<br>$E_0 = 60$ V/m",
       "trick": "$E_0=cB_0$. Just multiply $c$ by the given $B_0$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$c = \\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$, so $c$ is inversely proportional to $\\sqrt{\\mu_0\\varepsilon_0}$.",
+      "explanation": "Maxwell's result for the speed of light in vacuum: $c = \\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$<br>Here $\\mu_0$ is the permeability of free space (magnetic constant) and $\\varepsilon_0$ is the permittivity of free space (electric constant).<br>The term $\\sqrt{\\mu_0\\varepsilon_0}$ is in the denominator, so if it were larger, $c$ would be smaller.<br>This is what inversely proportional means.<br>So $c$ is inversely proportional to $\\sqrt{\\mu_0\\varepsilon_0}$. It is not equal to $\\sqrt{\\mu_0\\varepsilon_0}$, which is $1/c$.",
       "trick": "$c=1/\\sqrt{\\mu_0\\varepsilon_0}$ → inversely proportional to $\\sqrt{\\mu_0\\varepsilon_0}$, not directly."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Gamma rays originate from nuclear transitions/decays, unlike X-rays which arise from electron transitions or deceleration; this is a common point of confusion in KCET.",
+      "explanation": "Gamma rays come from the nucleus of an atom.<br>After a radioactive decay, the new nucleus is often left with extra energy. It is then called an excited nucleus.<br>De-excitation means the nucleus drops to a lower energy level. The extra energy comes out as a gamma ray. Cobalt-60, used in cancer treatment, works this way.<br>Why the others are wrong: sudden stopping of electrons gives X-rays, oscillating LC circuits give radio waves, and outer electron transitions give mostly visible light and ultraviolet.",
       "trick": "Gamma = nuclear origin; X-rays = electron origin. Don't swap them."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\lambda = c/f = \\dfrac{3\\times10^8}{6\\times10^{14}} = 5\\times10^{-7}\\ \\text{m} = 500$ nm, in the visible (green) range.",
+      "explanation": "Wave relation: $c = f\\lambda$, so $\\lambda = \\dfrac{c}{f}$<br>Here $c = 3\\times10^8$ m/s is the speed of light, $f$ is the frequency and $\\lambda$ is the wavelength.<br>$\\lambda = \\dfrac{3\\times10^8}{6\\times10^{14}}$<br>$\\lambda = 0.5\\times10^{-6}\\ \\text{m} = 5\\times10^{-7}$ m<br>Change to nanometres using $1\\ \\text{nm} = 10^{-9}$ m: $5\\times10^{-7}\\ \\text{m} = 500\\times10^{-9}\\ \\text{m} = 500$ nm.<br>This is visible light.",
       "trick": "$\\lambda=c/f$; quick check: visible range is roughly 400–700 nm."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "EM waves are transverse, not longitudinal; all the other listed properties (superposition, constant vacuum speed, wave phenomena) are correct.",
+      "explanation": "The question asks for the statement that is false.<br>In a longitudinal wave, the vibration is along the direction of travel, as in sound. In a transverse wave, the vibration is at right angles to the direction of travel.<br>In an electromagnetic wave, $\\vec{E}$ and $\\vec{B}$ are both at right angles to the direction of travel, so it is transverse.<br>So \"They are longitudinal waves\" is not a property of electromagnetic waves.<br>The other three are true: all frequencies travel at $c$ in vacuum, the waves show reflection, refraction, interference and diffraction, and they add up by superposition.",
       "trick": "EM waves are transverse, never longitudinal. Instant elimination trick."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The Poynting vector $\\vec S=\\vec E\\times\\vec H$ gives both the direction and magnitude of energy flux carried by an electromagnetic wave, and points along the direction of propagation.",
+      "explanation": "Poynting vector: $\\vec{S} = \\vec{E}\\times\\vec{H}$<br>Here $\\vec{E}$ is the electric field and $\\vec{H} = \\dfrac{\\vec{B}}{\\mu_0}$ is the magnetic field intensity in vacuum.<br>Its size is the energy crossing unit area in one second. Its direction is the direction in which the energy flows.<br>A cross product is at right angles to both vectors, so $\\vec{S}$ is perpendicular to $\\vec{E}$ and $\\vec{B}$. That is the direction in which the wave travels.<br>$\\vec{E}$ alone or $\\vec{B}$ alone cannot give this direction, because each one is at right angles to it.",
       "trick": "Poynting vector $\\vec S=\\vec E\\times\\vec H$ points along wave propagation and energy flow."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$I=\\dfrac12\\times8.85\\times10^{-12}\\times3\\times10^8\\times(100)^2\\approx13.3$ W/m$^2$.",
+      "explanation": "Average intensity of the wave: $I = \\dfrac{1}{2}\\varepsilon_0cE_0^2$<br>Here $\\varepsilon_0$ is the permittivity of free space, $c = 3\\times10^8$ m/s is the speed of light and $E_0 = 100$ V/m is the peak electric field.<br>$E_0^2 = (100)^2 = 10^4$<br>$\\varepsilon_0c = 8.85\\times10^{-12}\\times3\\times10^8 = 26.55\\times10^{-4}$<br>$I = \\dfrac{1}{2}\\times26.55\\times10^{-4}\\times10^4 = \\dfrac{26.55}{2}$<br>$I \\approx 13.3$ W/m$^2$<br>The option 26.5 W/m$^2$ comes from forgetting the $\\dfrac{1}{2}$.",
       "trick": "$I=\\tfrac12\\varepsilon_0cE_0^2$. Plug in $E_0$ and the constants directly."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Electric and magnetic energy densities are equal, each averaging $\\frac12\\varepsilon_0E_{rms}^2$; their sum gives total average energy density $u=\\varepsilon_0E_{rms}^2$.",
+      "explanation": "Energy density is the energy stored in unit volume. The wave stores energy in both its electric and its magnetic field.<br>Average electric part: $u_E = \\dfrac{1}{2}\\varepsilon_0E_{rms}^2$, where $\\varepsilon_0$ is the permittivity of free space.<br>In an electromagnetic wave the magnetic part has the same average value: $u_B = u_E = \\dfrac{1}{2}\\varepsilon_0E_{rms}^2$.<br>Total: $u = u_E + u_B = \\dfrac{1}{2}\\varepsilon_0E_{rms}^2 + \\dfrac{1}{2}\\varepsilon_0E_{rms}^2$<br>$u = \\varepsilon_0E_{rms}^2$<br>The option $\\dfrac{1}{2}\\varepsilon_0E_{rms}^2$ is only the electric half.",
       "trick": "Total average energy density $u=\\varepsilon_0E_{rms}^2$ (double the electric-only half)."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$k=2\\pi/\\lambda=2\\pi/(5\\times10^{-7})\\approx1.26\\times10^{7}$ m$^{-1}$.",
+      "explanation": "Wave number: $k = \\dfrac{2\\pi}{\\lambda}$, where $\\lambda$ is the wavelength in metres.<br>Change to metres: $\\lambda = 500\\ \\text{nm} = 500\\times10^{-9}\\ \\text{m} = 5\\times10^{-7}$ m.<br>$k = \\dfrac{2\\times3.14}{5\\times10^{-7}} = \\dfrac{6.28}{5\\times10^{-7}}$<br>$k = 1.256\\times10^{7}$<br>$k \\approx 1.26\\times10^{7}$ m$^{-1}$",
       "trick": "$k=2\\pi/\\lambda$. Just divide $2\\pi$ by the wavelength in metres."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Propagation direction is along $\\vec E\\times\\vec B$; with $\\vec E$ along $+z$ and propagation along $-y$, $\\vec B$ must be along $-x$, since $\\hat z\\times(-\\hat x)=-\\hat y$.",
+      "explanation": "Rule: an electromagnetic wave travels along $\\vec{E}\\times\\vec{B}$, and $\\vec{B}$ is perpendicular to both $\\vec{E}$ and the direction of travel.<br>Given: $\\vec{E}$ is along $+z$ and the wave travels along $-y$. So $\\vec{B}$ must be along $+x$ or $-x$.<br>Try $+x$: $\\hat{z}\\times\\hat{x} = +\\hat{y}$. This is the wrong direction of travel.<br>Try $-x$: $\\hat{z}\\times(-\\hat{x}) = -\\hat{y}$. This matches.<br>So $\\vec{B}$ is along $-x$.",
       "trick": "Use $\\hat E\\times\\hat B=$ propagation direction; solve via unit-vector cross product."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A valid EM wave in vacuum requires $E_0/B_0=c=3\\times10^8$ m/s; only $300/(1\\times10^{-6})=3\\times10^8$ satisfies this.",
+      "explanation": "In vacuum, the field amplitudes of an electromagnetic wave must satisfy $\\dfrac{E_0}{B_0} = c = 3\\times10^8$ m/s.<br>Here $E_0$ is the peak electric field and $B_0$ is the peak magnetic field.<br>All the options have $E_0 = 300$ V/m, so find the $B_0$ that is needed: $B_0 = \\dfrac{E_0}{c}$<br>$B_0 = \\dfrac{300}{3\\times10^8} = 100\\times10^{-8}$<br>$B_0 = 1\\times10^{-6}$ T<br>So the valid pair is $E_0 = 300$ V/m, $B_0 = 1\\times10^{-6}$ T.",
       "trick": "Check which pair satisfies $E_0/B_0=c=3\\times10^8$ exactly."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$f=c/\\lambda=3\\times10^8/300=1\\times10^6$ Hz $=1$ MHz.",
+      "explanation": "Wave relation: $c = f\\lambda$, so $f = \\dfrac{c}{\\lambda}$<br>Here $c = 3\\times10^8$ m/s is the speed of light (radio waves travel at this speed), $f$ is the frequency and $\\lambda = 300$ m is the wavelength.<br>$f = \\dfrac{3\\times10^8}{300} = \\dfrac{3\\times10^8}{3\\times10^2}$<br>$f = 1\\times10^6$ Hz<br>Since $1\\ \\text{MHz} = 10^6$ Hz, $f = 1$ MHz.",
       "trick": "$f=c/\\lambda$; a 300 m wavelength is classic AM-radio scale → MHz range."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "VHF/UHF television signals are neither reflected by the ionosphere nor diffract appreciably around the earth's curvature, so they travel as space (line-of-sight) waves, requiring tall transmitting/receiving antennas.",
+      "explanation": "Radio signals can travel in three ways: along the ground (ground waves), by reflection from the ionosphere (sky waves), or straight from one antenna to the other (space waves).<br>Television signals have very high frequency (above about 40 MHz).<br>At this frequency the ionosphere does not reflect them, so they cannot travel as sky waves.<br>Ground waves also fail, because the ground absorbs high frequencies quickly.<br>So they travel as space waves in a straight line. This is called line of sight: nothing, including the curve of the earth, should block the path.<br>A taller antenna can \"see\" farther over the curve of the earth, so the signal covers a larger area.",
       "trick": "VHF/UHF TV = space waves, line-of-sight only, hence tall antennas needed."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Diffraction effects are prominent when wavelength is comparable to the spacing of scattering centres; X-ray wavelengths (~0.1 nm) match typical interatomic distances in crystals.",
+      "explanation": "Diffraction is the bending and spreading of waves around small objects or gaps. It is easy to see only when the wavelength is about the same size as the spacing between them.<br>In a crystal, the atoms are about $10^{-10}$ m (0.1 nm) apart.<br>X-rays also have a wavelength of about $10^{-10}$ m, so the regular rows of atoms diffract them and form a pattern. This pattern tells us how the atoms are arranged.<br>Visible light has a wavelength of about 500 nm. This is thousands of times larger than the spacing, so it cannot show the atoms.<br>The option \"cannot penetrate matter\" is wrong, because X-rays do pass through many materials.",
       "trick": "Diffraction needs $\\lambda\\sim$ spacing; X-ray $\\lambda$ matches atomic spacing → used for crystals."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Maxwell added the displacement current term $\\varepsilon_0d\\Phi_E/dt$ to Ampere's law, giving $\\oint\\vec B\\cdot d\\vec l=\\mu_0(I_c+I_d)$, making it consistent with charge conservation.",
+      "explanation": "Ampere's circuital law: $\\oint\\vec{B}\\cdot d\\vec{l} = \\mu_0I_c$. It says that a conduction current $I_c$ (moving charges) produces a magnetic field $\\vec{B}$ around it.<br>Problem: between the plates of a charging capacitor no charge flows, so $I_c = 0$ there, yet a magnetic field is found.<br>Maxwell solved this by adding the displacement current $I_d = \\varepsilon_0\\dfrac{d\\Phi_E}{dt}$, which is due to changing electric flux $\\Phi_E$.<br>New form (Ampere-Maxwell law): $\\oint\\vec{B}\\cdot d\\vec{l} = \\mu_0(I_c + I_d)$<br>So the law that was modified is Ampere's circuital law.<br>Faraday's law is a tempting option, but it is about changing magnetic flux producing an electric field.",
       "trick": "Displacement current was Maxwell's fix to Ampere's law, not Faraday's or Gauss's."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "No charge crosses the gap (no conduction current), but the changing electric flux between the plates produces a displacement current numerically equal to the conduction current in the wires, keeping the circuit current continuous.",
+      "explanation": "Conduction current is the flow of real charges, such as electrons in a wire. Displacement current is $I_d = \\varepsilon_0\\dfrac{d\\Phi_E}{dt}$, due to a changing electric flux $\\Phi_E$.<br>The gap between the plates is an insulator, so no electrons cross it. The conduction current there is zero.<br>During charging, the charge $Q$ on the plates grows, so the flux $\\Phi_E = \\dfrac{Q}{\\varepsilon_0}$ in the gap also grows.<br>So $I_d = \\varepsilon_0\\times\\dfrac{1}{\\varepsilon_0}\\dfrac{dQ}{dt} = \\dfrac{dQ}{dt}$, which is the conduction current in the wires.<br>So the gap has no conduction current, but it has a displacement current equal to the conduction current in the connecting wires.",
       "trick": "Gap: zero conduction current, but $I_d$ equals the wire's $I_c$. Circuit stays continuous."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Microwaves at a frequency matched to water's rotational absorption cause water molecules in the food to oscillate rapidly, generating heat throughout the food (dielectric heating).",
+      "explanation": "A water molecule has a positive end and a negative end, so an electric field can turn it.<br>The electric field of a microwave reverses direction billions of times each second. Water molecules in the food keep turning to follow it.<br>This fast motion is passed on to nearby molecules as heat, and the food becomes hot. This is called dielectric heating.<br>Infrared burning the surface is the tempting wrong option: that is how a grill or toaster works. A microwave oven heats the water inside the food.",
       "trick": "Microwaves make water molecules rotate rapidly: dielectric heating, not burning."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$f=c/\\lambda=3\\times10^8/(600\\times10^{-9})=5\\times10^{14}$ Hz.",
+      "explanation": "Wave relation: $c = f\\lambda$, so $f = \\dfrac{c}{\\lambda}$<br>Here $c = 3\\times10^8$ m/s is the speed of light, $f$ is the frequency and $\\lambda$ is the wavelength.<br>Change to metres: $\\lambda = 600\\ \\text{nm} = 600\\times10^{-9}\\ \\text{m} = 6\\times10^{-7}$ m.<br>$f = \\dfrac{3\\times10^8}{6\\times10^{-7}}$<br>$f = 0.5\\times10^{15}$ Hz<br>$f = 5\\times10^{14}$ Hz",
       "trick": "$f=c/\\lambda$: 600 nm gives $5\\times10^{14}$ Hz. Memorise visible-light order of magnitude."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Wave speed $v=\\omega/k=(6\\times10^{15})/(2\\times10^7)=3\\times10^8$ m/s, as expected for an EM wave in vacuum.",
+      "explanation": "Speed of a wave: $v = \\dfrac{\\omega}{k}$<br>In $E = E_0\\sin(kx-\\omega t)$, $k$ (the number with $x$) is the wave number and $\\omega$ (the number with $t$) is the angular frequency.<br>Reason: $\\omega = 2\\pi f$ and $k = \\dfrac{2\\pi}{\\lambda}$, so $\\dfrac{\\omega}{k} = f\\lambda = v$.<br>$v = \\dfrac{6\\times10^{15}}{2\\times10^{7}}$<br>$v = 3\\times10^{8}$ m/s<br>This is the speed of light in vacuum, as expected.",
       "trick": "Wave speed $v=\\omega/k$. Divide angular frequency by wave number directly."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since $v=c/n$, $v_1:v_2 = n_2:n_1 = 2.0:1.5 = 4:3$.",
+      "explanation": "Refractive index: $n = \\dfrac{c}{v}$, so $v = \\dfrac{c}{n}$<br>Here $c$ is the speed of light in vacuum and $v$ is its speed in the medium.<br>First medium: $v_1 = \\dfrac{c}{1.5}$. Second medium: $v_2 = \\dfrac{c}{2.0}$.<br>$\\dfrac{v_1}{v_2} = \\dfrac{c}{1.5}\\times\\dfrac{2.0}{c} = \\dfrac{2.0}{1.5} = \\dfrac{4}{3}$<br>So $v_1:v_2 = 4:3$.<br>The option 3:4 is the ratio of the refractive indices. Speed is the opposite way round: the larger the index, the slower the light.",
       "trick": "$v\\propto1/n$, so $v_1:v_2=n_2:n_1$. Invert the ratio of refractive indices."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Radiation pressure for total absorption $p=I/c=1000/(3\\times10^8)\\approx3.3\\times10^{-6}$ Pa; force $=p\\times A\\approx3.3\\times10^{-6}\\times2\\approx6.7\\times10^{-6}$ N.",
+      "explanation": "Radiation pressure on a perfectly absorbing surface: $p = \\dfrac{I}{c}$<br>Here $I$ is the intensity (energy falling on unit area in one second) and $c$ is the speed of light.<br>Force = pressure $\\times$ area, so $F = \\dfrac{IA}{c}$.<br>Given: $I = 1000$ W/m$^2$, $A = 2$ m$^2$, $c = 3\\times10^8$ m/s.<br>$F = \\dfrac{1000\\times2}{3\\times10^8} = \\dfrac{2000}{3\\times10^8}$<br>$F \\approx 6.7\\times10^{-6}$ N<br>The option $3.3\\times10^{-6}$ N misses the area. The option $1.3\\times10^{-5}$ N is for a perfect reflector, where the force is double.",
       "trick": "Absorption: $F=(I/c)\\times A$. Find pressure first, then multiply by area."
     }
   ]

@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$^6P_2 = \\dfrac{6!}{4!} = 6\\times5 = 30$.",
+      "explanation": "Permutation formula: $^nP_r = \\dfrac{n!}{(n-r)!}$. It counts the ways to arrange $r$ things taken from $n$ different things.<br>Here $n=6$ and $r=2$.<br>$^6P_2 = \\dfrac{6!}{(6-2)!} = \\dfrac{6!}{4!}$<br>Write $6! = 6\\times5\\times4!$ and cancel $4!$.<br>$^6P_2 = 6\\times5 = 30$.",
       "trick": "$^nP_r = n(n-1)\\cdots$ down to $r$ factors."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$^7C_3 = \\dfrac{7!}{3!4!} = \\dfrac{7\\times6\\times5}{6} = 35$.",
+      "explanation": "Combination formula: $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$. It counts the ways to choose $r$ things from $n$ different things when order does not matter.<br>Here $n=7$ and $r=3$.<br>$^7C_3 = \\dfrac{7!}{3!\\,4!}$<br>Write $7! = 7\\times6\\times5\\times4!$ and cancel $4!$.<br>$^7C_3 = \\dfrac{7\\times6\\times5}{3\\times2\\times1} = \\dfrac{210}{6} = 35$.",
       "trick": "$^nC_r = \\dfrac{^nP_r}{r!}$. Compute the permutation then divide."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "MISSISSIPPI has 11 letters: M(1), I(4), S(4), P(2). Arrangements $= \\dfrac{11!}{4!4!2!}$.",
+      "explanation": "Arrangements with repeated letters: number of ways $= \\dfrac{n!}{p!\\,q!\\,r!}$, where $n$ is the total number of letters and $p, q, r$ are how many times each repeated letter occurs.<br>We divide because swapping two identical letters does not make a new word.<br>Count the letters of MISSISSIPPI: M = 1, I = 4, S = 4, P = 2. Total $n = 11$.<br>Number of arrangements $= \\dfrac{11!}{4!\\,4!\\,2!}$.<br>The option $\\dfrac{11!}{4!\\,4!}$ is wrong because it forgets the two P's.",
       "trick": "Divide $n!$ by the factorial of each repeated letter's count."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$^5P_3 = 5\\times4\\times3 = 60$.",
+      "explanation": "In a number, the order of digits matters (123 and 321 are different), so we use permutations.<br>Fill the three places one by one from the 5 digits.<br>First place: 5 choices.<br>Second place: 4 choices, because one digit is already used.<br>Third place: 3 choices.<br>Multiply: $5\\times4\\times3 = 60$.<br>This is the same as $^5P_3 = \\dfrac{5!}{(5-3)!} = 60$.",
       "trick": "No repetition, order matters $\\Rightarrow$ use $^nP_r$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Each of 3 places has 5 choices independently: $5^3 = 125$.",
+      "explanation": "Multiplication principle: if steps are done one after another, multiply the number of choices for each step.<br>Repetition is allowed, so a used digit can be used again. Each place always has all 5 choices.<br>First place: 5 choices. Second place: 5 choices. Third place: 5 choices.<br>Total $= 5\\times5\\times5 = 5^3 = 125$.<br>The option 60 is the answer only when repetition is not allowed.",
       "trick": "Repetition allowed, order matters $\\Rightarrow$ use $n^r$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Circular permutations of $n$ distinct objects $= (n-1)! = 4! = 24$.",
+      "explanation": "Circular permutation formula: $n$ different people can sit around a round table in $(n-1)!$ ways.<br>Reason: a round table has no first seat. If everyone shifts by one seat, the arrangement is still the same. So we fix one person and arrange only the other $n-1$ people.<br>Here $n = 5$.<br>Number of ways $= (5-1)! = 4! = 4\\times3\\times2\\times1 = 24$.<br>The option 120 is $5!$, which is for 5 people in a straight row.",
       "trick": "Circular arrangement of $n$ distinct people $= (n-1)!$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Total people $=9$; choose 3: $^9C_3 = \\dfrac{9\\times8\\times7}{6} = 84$.",
+      "explanation": "In a committee the order of members does not matter, so we use combinations: $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ people from $n$.<br>There is no restriction, so put men and women together: $n = 5+4 = 9$.<br>We choose $r = 3$.<br>$^9C_3 = \\dfrac{9!}{3!\\,6!} = \\dfrac{9\\times8\\times7}{3\\times2\\times1}$<br>$= \\dfrac{504}{6} = 84$.",
       "trick": "No restriction $\\Rightarrow$ pool everyone together and use $^nC_r$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Choose men and women independently and multiply: $^5C_3 \\times {}^4C_2 = 10\\times6 = 60$.",
+      "explanation": "Order does not matter in a committee, so use $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ people from $n$.<br>Choose 3 men from 5: $^5C_3 = \\dfrac{5\\times4\\times3}{3\\times2\\times1} = 10$.<br>Choose 2 women from 4: $^4C_2 = \\dfrac{4\\times3}{2\\times1} = 6$.<br>We need both the men and the women, so multiply (multiplication principle).<br>Total $= 10\\times6 = 60$.",
       "trick": "Split by group, choose each independently, then multiply."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$^nC_r = {}^nC_{n-r}$ with $r\\ne n-r$ implies $8+6=n \\Rightarrow n=14$.",
+      "explanation": "Property used: $^nC_r = {}^nC_{n-r}$. Choosing $r$ things to take is the same as choosing $n-r$ things to leave.<br>So if $^nC_a = {}^nC_b$, then either $a = b$ or $a + b = n$.<br>Here $a = 8$ and $b = 6$. They are not equal, so $a + b = n$.<br>$n = 8 + 6 = 14$.",
       "trick": "$^nC_r={}^nC_{n-r} \\Rightarrow$ the two lower indices add to $n$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Diagonals $= {}^6C_2 - 6 = 15-6 = 9$.",
+      "explanation": "A diagonal joins two corners (vertices) that are not next to each other.<br>Number of diagonals $= {}^nC_2 - n$, where $n$ is the number of sides. $^nC_2$ counts all lines joining two corners, and we remove the $n$ lines that are sides.<br>Here $n = 6$.<br>$^6C_2 = \\dfrac{6\\times5}{2\\times1} = 15$ lines in all.<br>Remove the 6 sides: $15 - 6 = 9$ diagonals.",
       "trick": "Diagonals $= {}^nC_2 - n$ (all segments minus the sides)."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "All 8 letters are distinct; arranging all of them gives $8!$ words.",
+      "explanation": "Rule: $n$ different things can be arranged in a row in $n!$ ways, where $n! = n(n-1)(n-2)\\cdots1$.<br>EQUATION has 8 letters and no letter is repeated, so $n = 8$.<br>The first place has 8 choices, the next has 7, then 6, and so on down to 1.<br>Number of words $= 8\\times7\\times6\\times5\\times4\\times3\\times2\\times1 = 8!$.<br>The option $8^8$ would be right only if a letter could be used again.",
       "trick": "All letters distinct, arrange all $\\Rightarrow$ just $n!$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Treat EI as one block: 4 units (D,L,H,[EI]) arrange in $4!$ ways; internal arrangement of E,I in $2!$ ways: $4!\\times2! = 24\\times2=48$.",
+      "explanation": "When some letters must stay together, tie them into one block and count the block as one letter.<br>The vowels are E and I, so make the block [EI].<br>Now there are 4 units: D, L, H, [EI]. They can be arranged in $4! = 4\\times3\\times2\\times1 = 24$ ways.<br>Inside the block, the vowels can be EI or IE: $2! = 2$ ways.<br>Multiply both: $24\\times2 = 48$.",
       "trick": "Glue the 'together' letters into one block, then arrange blocks $\\times$ internal order."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "By Pascal's rule, $^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$; here $^{10}C_5+{}^{10}C_4 = {}^{11}C_5$.",
+      "explanation": "Pascal's rule: $^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$.<br>In words: when $n$ is the same and the lower numbers differ by 1, add 1 to $n$ and keep the bigger lower number.<br>Here $n = 10$, $r = 5$ and $r-1 = 4$.<br>$^{10}C_5 + {}^{10}C_4 = {}^{10+1}C_5 = {}^{11}C_5$.<br>Check: $252 + 210 = 462$, and $^{11}C_5 = 462$.<br>The option $^{11}C_4$ is wrong because it keeps the smaller lower number.",
       "trick": "Pascal's rule: $^nC_{r-1}+{}^nC_r = {}^{n+1}C_r$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$^{52}C_2 = \\dfrac{52\\times51}{2} = 1326$.",
+      "explanation": "When we only select cards, the order does not matter, so use combinations: $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ things from $n$.<br>Here $n = 52$ and $r = 2$.<br>$^{52}C_2 = \\dfrac{52!}{2!\\,50!} = \\dfrac{52\\times51}{2\\times1}$<br>$= \\dfrac{2652}{2} = 1326$.<br>The option 2652 counts each pair twice, once in each order.",
       "trick": "Selecting cards (order irrelevant) $\\Rightarrow$ use $^nC_r$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$^{26}P_4 = 26\\times25\\times24\\times23 = 358800$.",
+      "explanation": "In a code the order of letters matters (ABCD and DCBA are different), so use permutations: $^nP_r = \\dfrac{n!}{(n-r)!}$, the ways to arrange $r$ things from $n$.<br>Here $n = 26$ letters and $r = 4$ places.<br>No letter can be used again, so the choices go down by 1 each time: 26, 25, 24, 23.<br>$^{26}P_4 = 26\\times25\\times24\\times23$<br>$= 650\\times552 = 358800$.<br>The option 456976 is $26^4$, which is for repetition allowed.",
       "trick": "No repetition, order matters $\\Rightarrow ^nP_r$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Two alternating patterns (BGBGBG or GBGBGB), each allows $3!$ ways for boys and $3!$ for girls: $2\\times3!\\times3! = 2\\times6\\times6=72$.",
+      "explanation": "Alternate means a boy and a girl come one after the other all along the row.<br>There are 2 possible patterns: BGBGBG (boy first) or GBGBGB (girl first).<br>In each pattern, the 3 boys can be arranged in their 3 places in $3! = 6$ ways.<br>The 3 girls can be arranged in their 3 places in $3! = 6$ ways.<br>Multiply: $2\\times6\\times6 = 72$.<br>The option 36 forgets that there are 2 patterns.",
       "trick": "Alternating pattern: 2 pattern choices $\\times$ arrangements within each group."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$^nP_2 = n(n-1) = 30 \\Rightarrow n^2-n-30=0 \\Rightarrow (n-6)(n+5)=0 \\Rightarrow n=6$ (rejecting negative).",
+      "explanation": "Permutation formula: $^nP_r = \\dfrac{n!}{(n-r)!}$, the ways to arrange $r$ things from $n$.<br>For $r = 2$: $^nP_2 = \\dfrac{n!}{(n-2)!} = n(n-1)$.<br>So $n(n-1) = 30$, which gives $n^2 - n - 30 = 0$.<br>Factorise: $(n-6)(n+5) = 0$, so $n = 6$ or $n = -5$.<br>$n$ is a number of things, so it cannot be negative. Hence $n = 6$.<br>Quick way: find two consecutive numbers whose product is 30. They are $6\\times5$, so $n = 6$.",
       "trick": "$^nP_2=n(n-1)$; solve the resulting quadratic, reject the negative root."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "This is arranging 5 distinct books among 5 students: $5! = 120$.",
+      "explanation": "Give the books to the students one at a time and count the choices (multiplication principle).<br>1st student: 5 books to pick from.<br>2nd student: 4 books left. 3rd student: 3 left. 4th student: 2 left. 5th student: 1 left.<br>Multiply the choices: $5\\times4\\times3\\times2\\times1 = 5! = 120$.<br>The option 3125 is $5^5$. It is wrong because it lets the same book go to more than one student. Once a book is given, it cannot be given again.",
       "trick": "Distributing $n$ distinct items to $n$ people, one each, is just $n!$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$^6C_4 \\times {}^3C_1 = 15\\times3 = 45$.",
+      "explanation": "We are only choosing books, so order does not matter. Use $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ things from $n$.<br>Choose 4 novels from 6: $^6C_4 = {}^6C_2 = \\dfrac{6\\times5}{2\\times1} = 15$.<br>Choose 1 biography from 3: $^3C_1 = 3$.<br>We need both the novels and the biography, so multiply.<br>Total $= 15\\times3 = 45$.",
       "trick": "Choose each category independently with $^nC_r$, then multiply."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Total arrangements $= \\dfrac{5!}{2!} = \\dfrac{120}{2} = 60$ (dividing by $2!$ for the repeated P).",
+      "explanation": "Arrangements with a repeated letter: number of ways $= \\dfrac{n!}{p!}$, where $n$ is the total number of letters and $p$ is how many times the repeated letter occurs.<br>APPLE has $n = 5$ letters, and P occurs $p = 2$ times.<br>If all 5 letters were different, there would be $5! = 120$ words.<br>Swapping the two P's gives the same word, so each word is counted $2! = 2$ times.<br>Number of words $= \\dfrac{5!}{2!} = \\dfrac{120}{2} = 60$.",
       "trick": "Divide $n!$ by the factorial of the repeated letter's count."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "By convention $0! = 1$ and $1! = 1$, so their sum is $2$.",
+      "explanation": "Factorial: $n! = n(n-1)(n-2)\\cdots1$, the number of ways to arrange $n$ different things.<br>$1! = 1$.<br>$0!$ is defined as 1, not 0. There is exactly one way to arrange nothing: leave it empty.<br>It also fits the rule $n! = n\\times(n-1)!$. Put $n = 1$: $1! = 1\\times0!$, so $0! = 1$.<br>Sum: $0! + 1! = 1 + 1 = 2$.<br>The option 1 comes from the common mistake of taking $0! = 0$.",
       "trick": "$0!=1$ by convention; add the other factorial directly."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$^{12}C_9 = {}^{12}C_{3} = \\dfrac{12\\times11\\times10}{3\\times2\\times1} = 220$.",
+      "explanation": "Property: $^nC_r = {}^nC_{n-r}$. Choosing $r$ things to take is the same as choosing $n-r$ things to leave.<br>Here $n = 12$ and $r = 9$, so $n - r = 3$.<br>$^{12}C_9 = {}^{12}C_3$, which is easier to calculate.<br>$^{12}C_3 = \\dfrac{12\\times11\\times10}{3\\times2\\times1} = \\dfrac{1320}{6} = 220$.",
       "trick": "Use $^nC_r={}^nC_{n-r}$ to switch to the smaller, easier index."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Order matters (different roles), so this is $^{11}P_2 = 11\\times10 = 110$.",
+      "explanation": "The two posts are different. A as captain and B as vice-captain is not the same as B as captain and A as vice-captain. So order matters and we use permutations.<br>Captain: any of the 11 players, so 11 choices.<br>Vice-captain: any of the remaining 10 players, so 10 choices.<br>Multiply: $^{11}P_2 = 11\\times10 = 110$.<br>The option 55 is $^{11}C_2$, which is for choosing 2 players without giving them different posts.",
       "trick": "Distinct roles $\\Rightarrow$ order matters $\\Rightarrow$ use $^nP_r$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Total line segments between $n$ vertices are $^nC_2 = \\dfrac{n(n-1)}{2}$; removing the $n$ sides gives $\\dfrac{n(n-3)}{2}$ diagonals.",
+      "explanation": "A diagonal joins two corners (vertices) that are not next to each other.<br>A polygon with $n$ sides has $n$ corners. Any 2 corners give a line, so the number of lines is $^nC_2 = \\dfrac{n(n-1)}{2}$.<br>Out of these, $n$ lines are the sides, so remove them.<br>Diagonals $= \\dfrac{n(n-1)}{2} - n = \\dfrac{n(n-1) - 2n}{2}$<br>$= \\dfrac{n^2 - 3n}{2} = \\dfrac{n(n-3)}{2}$.<br>Check with a square, $n = 4$: $\\dfrac{4\\times1}{2} = 2$ diagonals, which is right.",
       "trick": "Diagonals of an $n$-gon $= n(n-3)/2$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "'MATHS' has 5 distinct letters, so it can be arranged in $5! = 120$ ways.",
+      "explanation": "Rule: $n$ different things can be arranged in a row in $n!$ ways, where $n! = n(n-1)(n-2)\\cdots1$.<br>MATHS has 5 letters and none is repeated, so $n = 5$.<br>The first place has 5 choices, then 4, 3, 2 and 1.<br>Number of arrangements $= 5! = 5\\times4\\times3\\times2\\times1 = 120$.",
       "trick": "All letters distinct $\\Rightarrow$ arrangements $=n!$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Each fruit can be chosen or not, giving $2^3=8$ subsets; excluding the case of choosing none gives $2^3-1=7$.",
+      "explanation": "For each fruit there are 2 choices: take it or leave it.<br>For 3 fruits, the total number of choices is $2\\times2\\times2 = 2^3 = 8$.<br>One of these 8 is leaving all three fruits. This is not allowed, because at least one means one or more.<br>So the number of ways $= 8 - 1 = 7$.<br>Check: one fruit $^3C_1 = 3$, two fruits $^3C_2 = 3$, three fruits $^3C_3 = 1$. Total $= 3+3+1 = 7$.",
       "trick": "'At least one' from $n$ items $=2^n-1$ (exclude choosing none)."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A triangle needs 3 non-collinear points: $^6C_3 = 20$.",
+      "explanation": "A triangle is made by joining 3 points that are not on one straight line (not collinear). Here no three points are collinear, so any 3 points give a triangle.<br>Triangle ABC is the same as triangle BCA, so order does not matter. Use $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ points from $n$.<br>Here $n = 6$ and $r = 3$.<br>$^6C_3 = \\dfrac{6\\times5\\times4}{3\\times2\\times1} = \\dfrac{120}{6} = 20$.",
       "trick": "A triangle needs 3 points, order irrelevant $\\Rightarrow ^nC_3$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A line needs 2 points: $^6C_2 = 15$.",
+      "explanation": "A straight line is fixed by 2 points. No three points are on the same line, so every pair of points gives a different line.<br>Line AB is the same as line BA, so order does not matter. Use $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ points from $n$.<br>Here $n = 6$ and $r = 2$.<br>$^6C_2 = \\dfrac{6\\times5}{2\\times1} = \\dfrac{30}{2} = 15$.",
       "trick": "A line needs 2 points, order irrelevant $\\Rightarrow ^nC_2$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$^8P_3 = 8\\times7\\times6 = 336$.",
+      "explanation": "Permutation formula: $^nP_r = \\dfrac{n!}{(n-r)!}$. It counts the ways to arrange $r$ things taken from $n$ different things.<br>Here $n = 8$ and $r = 3$.<br>$^8P_3 = \\dfrac{8!}{(8-3)!} = \\dfrac{8!}{5!}$<br>Write $8! = 8\\times7\\times6\\times5!$ and cancel $5!$.<br>$^8P_3 = 8\\times7\\times6 = 336$.<br>The option 56 is $^8C_3$, where order does not matter.",
       "trick": "$^nP_r = n(n-1)\\cdots$ for $r$ terms; multiply straight down."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Treat the 4 people as one block: this gives 5 units to arrange in $5!$ ways, and the block internally in $4!$ ways: $5!\\times4! = 120\\times24 = 2880$.",
+      "explanation": "When some people must sit together, tie them into one block and count the block as one person.<br>The 4 particular people make 1 block. The other $8 - 4 = 4$ people are separate.<br>So there are $4 + 1 = 5$ units, arranged in a row in $5! = 120$ ways.<br>Inside the block, the 4 people can change places in $4! = 24$ ways.<br>Multiply: $5!\\times4! = 120\\times24 = 2880$.",
       "trick": "Glue the 'together' group into one block: arrange blocks $\\times$ internal order."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Treat the pair as one unit, giving 5 units in a circle: $(5-1)! = 24$ arrangements, times $2!$ for the internal order of the pair: $24\\times2=48$.",
+      "explanation": "Circular permutation formula: $n$ different units can sit around a round table in $(n-1)!$ ways. We fix one unit because turning the whole table does not give a new arrangement.<br>The two particular persons must sit together, so tie them into one block.<br>Units: 1 block + 4 other people = 5 units.<br>Ways around the table $= (5-1)! = 4! = 24$.<br>Inside the block, the two persons can swap places in $2! = 2$ ways.<br>Total $= 24\\times2 = 48$.",
       "trick": "Circular table + pair together: treat pair as one unit, use $(n-1)!\\times2!$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "'STATISTICS' has 10 letters with S repeated 3 times, T repeated 3 times and I repeated 2 times: $\\dfrac{10!}{3!\\,3!\\,2!} = \\dfrac{3628800}{72} = 50400$.",
+      "explanation": "Arrangements with repeated letters: number of ways $= \\dfrac{n!}{p!\\,q!\\,r!}$, where $n$ is the total number of letters and $p, q, r$ are how many times each repeated letter occurs.<br>Count the letters of STATISTICS: S = 3, T = 3, I = 2, A = 1, C = 1. Total $n = 10$.<br>Number of ways $= \\dfrac{10!}{3!\\,3!\\,2!}$<br>$10! = 3628800$ and $3!\\,3!\\,2! = 6\\times6\\times2 = 72$.<br>$\\dfrac{3628800}{72} = 50400$.",
       "trick": "Divide $n!$ by the factorial of each letter's repeat count."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "This is the fundamental principle of addition (sum rule): the two sets of ways are mutually exclusive, so they add.",
+      "explanation": "Addition principle: if a job can be done by one method OR by another, and both cannot be used together, add the number of ways.<br>Example: you can go to college by any one of 3 buses or any one of 2 trains. You take only one of them, so you have $3 + 2 = 5$ ways.<br>Here method 1 has $m$ ways and method 2 has $n$ ways, so the total is $m + n$.<br>The option $m\\times n$ is wrong. We multiply only when both steps must be done, one AND then the other.",
       "trick": "Mutually exclusive methods: add the ways ('or' rule)."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "This is the fundamental principle of multiplication (product rule): $m\\times n$.",
+      "explanation": "Multiplication principle: if a job needs step 1 AND step 2, multiply the number of ways of the steps.<br>Reason: for each of the $m$ ways of doing step 1, there are $n$ ways of doing step 2.<br>Example: with 3 shirts and 2 pants you can make $3\\times2 = 6$ different sets of clothes.<br>So the total number of ways is $m\\times n$.<br>The option $m + n$ is wrong. We add only when we use one method OR the other, not both.",
       "trick": "Independent steps: multiply the ways ('and' rule)."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$^4C_2 \\times {}^5C_3 = 6\\times10 = 60$.",
+      "explanation": "Order does not matter in a team, so use $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ people from $n$.<br>Choose 2 boys from 4: $^4C_2 = \\dfrac{4\\times3}{2\\times1} = 6$.<br>Choose 3 girls from 5: $^5C_3 = \\dfrac{5\\times4\\times3}{3\\times2\\times1} = 10$.<br>We need both the boys and the girls, so multiply.<br>Total $= 6\\times10 = 60$.",
       "trick": "Choose each group independently with $^nC_r$, then multiply."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Since the two posts are distinct, order matters: $^{10}P_2 = 10\\times9 = 90$.",
+      "explanation": "The two posts are different. A as chairperson and B as secretary is not the same as B as chairperson and A as secretary. So order matters and we use permutations.<br>Chairperson: 10 choices.<br>Secretary: 9 choices, because one person already has a post.<br>Multiply: $^{10}P_2 = 10\\times9 = 90$.<br>The option 45 is $^{10}C_2$, which is for choosing 2 members without giving them different posts.",
       "trick": "Distinct posts $\\Rightarrow$ order matters $\\Rightarrow$ use $^nP_r$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The first letter has 5 vowel choices; each of the remaining 2 letters has 26 choices: $5\\times26\\times26 = 3380$.",
+      "explanation": "Multiplication principle: multiply the number of choices for each place. Fill the place with a condition first.<br>First letter must be a vowel (A, E, I, O, U): 5 choices.<br>Second letter can be any letter: 26 choices.<br>Third letter can be any letter: 26 choices, because repetition is allowed.<br>Total $= 5\\times26\\times26 = 5\\times676 = 3380$.",
       "trick": "Fix the restricted position's choices first, then multiply by the free positions."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Total arrangements $=4!=24$. Arrangements with the 2 particular books together (block): $3!\\times2!=12$. Never together $= 24-12 = 12$.",
+      "explanation": "Rule: ways never together = total ways $-$ ways always together.<br>Total ways to arrange 4 different books $= 4! = 24$.<br>Always together: tie the 2 particular books into one block. Now there are 3 units (the block and 2 other books), arranged in $3! = 6$ ways.<br>The 2 books inside the block can swap places in $2! = 2$ ways. So always together $= 6\\times2 = 12$.<br>Never together $= 24 - 12 = 12$.",
       "trick": "Never together $=$ total arrangements $-$ (together as one block)."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "With that man fixed in the committee, 3 more must be chosen from the remaining 5: $^5C_3 = 10$.",
+      "explanation": "Order does not matter in a committee, so use $^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, the ways to choose $r$ people from $n$.<br>One particular man is always in, so his place is already filled.<br>Members still needed: $4 - 1 = 3$.<br>Men left to choose from: $6 - 1 = 5$.<br>$^5C_3 = \\dfrac{5\\times4\\times3}{3\\times2\\times1} = \\dfrac{60}{6} = 10$.<br>The option 15 is $^6C_4$, which ignores the condition.",
       "trick": "Fix the required member, then choose the rest from what's left with $^nC_r$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Choosing 3 of the 6 for one group can be done in $^6C_3=20$ ways, but since the two groups are unlabelled, each division is counted twice: $20/2 = 10$.",
+      "explanation": "First choose 3 objects out of 6 for one group. The other 3 form the second group.<br>Using $^nC_r$ (ways to choose $r$ things from $n$): $^6C_3 = \\dfrac{6\\times5\\times4}{3\\times2\\times1} = 20$.<br>Unlabelled means the groups have no names, so we cannot call them group 1 and group 2.<br>Choosing ABC (leaving DEF) and choosing DEF (leaving ABC) give the same division. So every division is counted twice.<br>Number of ways $= \\dfrac{20}{2} = 10$.<br>The option 20 would be right only if the groups had different names.",
       "trick": "Split into two labelled groups with $^nC_r$, then divide by $2!$ since groups are identical."
     }
   ]

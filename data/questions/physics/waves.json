@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Wave speed $v=f\\lambda=\\dfrac{\\omega}{2\\pi}\\times\\dfrac{2\\pi}{k}=\\omega/k$.",
+      "explanation": "Wave speed: $v=f\\lambda$, where $f$ is the frequency and $\\lambda$ is the wavelength.<br>In $y=A\\sin(\\omega t-kx)$, $\\omega$ is the angular frequency and $k$ is the angular wave number.<br>$\\omega=2\\pi f$, so $f=\\dfrac{\\omega}{2\\pi}$.<br>$k=\\dfrac{2\\pi}{\\lambda}$, so $\\lambda=\\dfrac{2\\pi}{k}$.<br>$v=f\\lambda=\\dfrac{\\omega}{2\\pi}\\times\\dfrac{2\\pi}{k}=\\dfrac{\\omega}{k}$.",
       "trick": "Wave speed $v=\\omega/k$: coefficient of $t$ over coefficient of $x$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "In sound waves, air particles oscillate parallel to the direction of wave propagation, making them longitudinal waves.",
+      "explanation": "In a longitudinal wave, the particles of the medium vibrate along the same line in which the wave travels. In a transverse wave, they vibrate at right angles to it.<br>Sound travels in air as compressions (air pressed together) and rarefactions (air spread out).<br>The air particles move to and fro along the direction of the sound, so sound in air is a longitudinal wave.<br>It is not electromagnetic, because it needs a medium. It cannot be polarised, because only transverse waves can be polarised.",
       "trick": "Sound: particles vibrate along propagation direction $\\Rightarrow$ longitudinal wave."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$v=\\sqrt{T/\\mu}$ is the standard formula for wave speed on a stretched string.",
+      "explanation": "Speed of a transverse wave on a stretched string: $v=\\sqrt{\\dfrac{T}{\\mu}}$, where $T$ is the tension and $\\mu$ is the mass per unit length.<br>Why it makes sense: a larger tension pulls the string back faster, so $v$ increases with $T$. A heavier string moves more slowly, so $v$ decreases with $\\mu$.<br>Check the units: $\\dfrac{T}{\\mu}$ has units $\\dfrac{\\text{kg m s}^{-2}}{\\text{kg m}^{-1}}=\\text{m}^2\\text{ s}^{-2}$.<br>Its square root is in m s$^{-1}$, which is a speed. So $v=\\sqrt{T/\\mu}$.",
       "trick": "Memorise string wave speed formula: $v=\\sqrt{T/\\mu}$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$v\\propto\\sqrt T$; quadrupling $T$ doubles $v$.",
+      "explanation": "Speed of a transverse wave on a string: $v=\\sqrt{\\dfrac{T}{\\mu}}$, where $T$ is the tension and $\\mu$ is the mass per unit length.<br>The new tension is $4T$ and $\\mu$ is unchanged.<br>New speed $v'=\\sqrt{\\dfrac{4T}{\\mu}}=\\sqrt4\\times\\sqrt{\\dfrac{T}{\\mu}}=2v$.<br>So the speed becomes 2 times.<br>Quick way: $v\\propto\\sqrt T$, and $\\sqrt4=2$.",
       "trick": "$v\\propto\\sqrt T$: quadrupling tension only doubles the speed."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$v=\\sqrt{\\gamma RT/M}$, so $v \\propto \\sqrt T$; speed of sound in a gas increases with absolute temperature and is independent of pressure at constant temperature.",
+      "explanation": "Speed of sound in a gas (Laplace's formula): $v=\\sqrt{\\dfrac{\\gamma P}{\\rho}}$, where $\\gamma$ is the ratio of specific heats, $P$ is the pressure and $\\rho$ is the density.<br>For an ideal gas $\\dfrac{P}{\\rho}=\\dfrac{RT}{M}$, so $v=\\sqrt{\\dfrac{\\gamma RT}{M}}$, where $R$ is the gas constant, $T$ is the absolute temperature and $M$ is the molar mass.<br>So $v\\propto\\sqrt T$: the speed increases with an increase in temperature.<br>Pressure at constant temperature has no effect, because $\\rho$ rises in the same ratio as $P$ and $\\dfrac{P}{\\rho}$ stays the same.<br>A higher density at the same temperature and pressure makes $v$ smaller, since $\\rho$ is in the denominator.",
       "trick": "$v\\propto\\sqrt T_{abs}$ for sound in gas: higher temperature, faster sound."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "In a stationary wave, adjacent nodes (and adjacent antinodes) are separated by $\\lambda/2$; a node and the next antinode are separated by $\\lambda/4$.",
+      "explanation": "A node is a point of a stationary wave that never moves.<br>For the stationary wave $y=2A\\sin kx\\cos\\omega t$, the amplitude at position $x$ is $2A\\sin kx$, where $k=\\dfrac{2\\pi}{\\lambda}$.<br>At a node the amplitude is zero, so $\\sin kx=0$ and $kx=0,\\pi,2\\pi,\\ldots$<br>Put $k=\\dfrac{2\\pi}{\\lambda}$: $x=0,\\ \\dfrac{\\lambda}{2},\\ \\lambda,\\ldots$<br>So two adjacent nodes are $\\dfrac{\\lambda}{2}$ apart.<br>Do not mix this up with $\\dfrac{\\lambda}{4}$, which is the distance from a node to the next antinode (point of maximum vibration).",
       "trick": "Adjacent nodes are $\\lambda/2$ apart; node-to-antinode is $\\lambda/4$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Closed pipe: $f=v/4L$. Open pipe of same length: $f_{open}=v/2L=2f$.",
+      "explanation": "Frequency $=\\dfrac{v}{\\lambda}$, where $v$ is the speed of sound and $\\lambda$ is the wavelength. A closed end is a node (no vibration) and an open end is an antinode (maximum vibration).<br>Closed pipe, fundamental: node to antinode, so $L=\\dfrac{\\lambda}{4}$, $\\lambda=4L$ and $f=\\dfrac{v}{4L}$.<br>Open pipe, fundamental: antinode to antinode, so $L=\\dfrac{\\lambda}{2}$, $\\lambda=2L$ and $f_{open}=\\dfrac{v}{2L}$.<br>$\\dfrac{v}{2L}=2\\times\\dfrac{v}{4L}$, so $f_{open}=2f$.",
       "trick": "Closed pipe $f=v/4L$; open pipe same $L$ gives $f_{open}=v/2L=2f$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "A closed pipe (one end closed) supports only odd harmonics of its fundamental: $f_1:f_3:f_5=1:3:5...$",
+      "explanation": "In a closed pipe, the closed end is a node (no vibration) and the open end is an antinode (maximum vibration).<br>The distance from a node to an antinode is an odd number of quarter wavelengths: $L=\\dfrac{\\lambda}{4},\\dfrac{3\\lambda}{4},\\dfrac{5\\lambda}{4},\\ldots$<br>Using $f=\\dfrac{v}{\\lambda}$, where $v$ is the speed of sound: $f=\\dfrac{v}{4L},\\dfrac{3v}{4L},\\dfrac{5v}{4L},\\ldots$<br>So the frequencies are in the ratio 1:3:5:7...<br>The ratio 1:2:3:4... is for an open pipe, which has all the harmonics.",
       "trick": "Closed pipe: only odd harmonics, ratio $1:3:5:7\\ldots$. Memorise."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Fundamental: $f_1=v/2L \\Rightarrow v=2Lf_1=2\\times1\\times100=200$ m s$^{-1}$.",
+      "explanation": "Fundamental frequency of a string fixed at both ends: $f_1=\\dfrac{v}{2L}$, where $v$ is the wave speed and $L$ is the length.<br>This is because the string holds half a wave between its two fixed ends: $L=\\dfrac{\\lambda}{2}$.<br>Rearrange: $v=2Lf_1$.<br>$v=2\\times1\\text{ m}\\times100\\text{ Hz}$<br>$v=200$ m s$^{-1}$.",
       "trick": "Fixed-fixed string fundamental: $v=2Lf_1$. Rearrange and plug directly."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Beat frequency $=|f_1-f_2|=|260-256|=4$ Hz.",
+      "explanation": "Beats are the regular rise and fall in loudness heard when two notes of nearly equal frequency sound together.<br>Number of beats per second $=|f_1-f_2|$, where $f_1$ and $f_2$ are the two frequencies.<br>$|f_1-f_2|=260-256=4$.<br>So 4 beats are heard per second.",
       "trick": "Beat frequency $=|f_1-f_2|$: simple subtraction, no formula needed."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Loading with wax decreases the unknown fork's frequency. Since the beat frequency decreased, the unknown frequency must have been above 256 Hz, moving closer to it: $f=256+4=260$ Hz.",
+      "explanation": "Beats per second = difference between the two frequencies.<br>The difference is 4, so the unknown fork is either $256+4=260$ Hz or $256-4=252$ Hz.<br>Wax makes the fork heavier, so it vibrates more slowly and its frequency falls.<br>If it was 252 Hz, a fall would take it further from 256 Hz and the beats would increase. This does not match.<br>If it was 260 Hz, a small fall brings it closer to 256 Hz and the beats decrease. This matches.<br>So the unknown frequency is 260 Hz.",
       "trick": "Wax lowers frequency; beats decreasing means unknown was above standard: add 4."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$f'=f\\dfrac{v}{v-v_s}=500\\times\\dfrac{340}{340-34}=500\\times\\dfrac{340}{306}\\approx556$ Hz.",
+      "explanation": "Doppler effect, source moving towards a stationary observer: $f'=f\\,\\dfrac{v}{v-v_s}$, where $f'$ is the frequency heard, $f$ is the source frequency, $v$ is the speed of sound and $v_s$ is the speed of the source.<br>The sign is minus because the source moves closer, the waves get crowded together, and the frequency heard must be higher.<br>$f'=500\\times\\dfrac{340}{340-34}$<br>$f'=500\\times\\dfrac{340}{306}=500\\times1.111$<br>$f'\\approx556$ Hz.<br>Quick check: the source is approaching, so the answer must be more than 500 Hz. Only 556 Hz fits.",
       "trick": "Source approaching: $f'=f\\cdot v/(v-v_s)$. Denominator shrinks, frequency rises."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "When the observer approaches a stationary source, apparent frequency $f'=f\\dfrac{v+v_o}{v}$, which is greater than $f$.",
+      "explanation": "Doppler effect means the frequency heard changes when the source and observer move relative to each other.<br>Let $v$ be the speed of sound and $f$ the source frequency. The wavelength is $\\lambda=\\dfrac{v}{f}$, and it does not change because the source is at rest.<br>The observer moves towards the waves, so the waves reach him with relative speed $v+v_o$.<br>Frequency heard $=\\dfrac{\\text{relative speed}}{\\lambda}=\\dfrac{v+v_o}{v/f}$<br>$f'=f\\left(\\dfrac{v+v_o}{v}\\right)$, which is greater than $f$.",
       "trick": "Observer approaching stationary source: $f'=f(v+v_o)/v$. Numerator grows."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The Doppler effect is the apparent change in the frequency (and wavelength) of a wave observed due to relative motion between the source and the observer.",
+      "explanation": "Doppler effect: the frequency heard by an observer differs from the frequency sent out by the source when the two move relative to each other.<br>Example: the horn of a train sounds higher in pitch as it comes near and lower as it goes away.<br>The speed of sound does not change, because it depends only on the medium. The effect is also not about amplitude.<br>The option about wavelength only is wrong, because the frequency heard does change.<br>So it is the change in the frequency heard by the observer due to relative motion between source and observer.",
       "trick": "Doppler effect = apparent frequency shift from relative source-observer motion."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "An open pipe supports all harmonics $nf_1$; the first overtone is the second harmonic, $2f_1$.",
+      "explanation": "An open pipe has an antinode (point of maximum vibration) at each end.<br>So its length holds a whole number of half wavelengths: $L=\\dfrac{n\\lambda}{2}$, with $n=1,2,3,\\ldots$<br>With $v$ as the speed of sound, $f_n=\\dfrac{v}{\\lambda}=\\dfrac{nv}{2L}$.<br>Fundamental ($n=1$): $f_1=\\dfrac{v}{2L}$.<br>The first overtone is the next frequency above the fundamental ($n=2$): $f_2=\\dfrac{2v}{2L}=2f_1$.",
       "trick": "Open pipe harmonics are all integers $nf_1$; first overtone $=2f_1$."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A closed pipe supports only odd harmonics $f_1,3f_1,5f_1,...$; its first overtone is the third harmonic, $3f_1$.",
+      "explanation": "A closed pipe has a node (no vibration) at the closed end and an antinode (maximum vibration) at the open end.<br>So its length must be an odd number of quarter wavelengths: $L=\\dfrac{\\lambda}{4},\\dfrac{3\\lambda}{4},\\ldots$<br>With $v$ as the speed of sound and $f=\\dfrac{v}{\\lambda}$, the fundamental is $f_1=\\dfrac{v}{4L}$.<br>The next possible frequency is $\\dfrac{3v}{4L}=3f_1$.<br>So the first overtone is $3f_1$.<br>$2f_1$ is tempting, but it is the first overtone of an open pipe. A closed pipe has no even harmonics.",
       "trick": "Closed pipe: only odd harmonics $\\Rightarrow$ first overtone is $3f_1$, not $2f_1$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For phase difference $\\pi$, the waves destructively interfere completely (for equal amplitudes): resultant amplitude $=\\sqrt{a^2+a^2+2a^2\\cos\\pi}=0$.",
+      "explanation": "Resultant amplitude of two waves: $R=\\sqrt{a_1^2+a_2^2+2a_1a_2\\cos\\phi}$, where $a_1$ and $a_2$ are the amplitudes and $\\phi$ is the phase difference.<br>Here $a_1=a_2=a$ and $\\phi=\\pi$, with $\\cos\\pi=-1$.<br>$R=\\sqrt{a^2+a^2+2a^2(-1)}$<br>$R=\\sqrt{2a^2-2a^2}=0$.<br>In plain words: the crest of one wave always meets an equal trough of the other, so they cancel.",
       "trick": "Phase $\\pi$, equal amplitude $\\Rightarrow$ perfect cancellation, resultant amplitude zero."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$v=f\\lambda=170\\times2=340$ m/s.",
+      "explanation": "Wave speed: $v=f\\lambda$, where $f$ is the frequency (waves per second) and $\\lambda$ is the wavelength (length of one wave).<br>$v=170\\text{ Hz}\\times2\\text{ m}$<br>$v=340$ m/s.",
       "trick": "$v=f\\lambda$: direct multiplication, no other formula needed."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "For $y=A\\sin(\\omega t+kx)$, a point of constant phase requires $x$ to decrease as $t$ increases, so the wave travels in the negative x-direction (opposite to $y=A\\sin(\\omega t-kx)$, which travels in $+x$).",
+      "explanation": "To find the direction, follow one fixed point of the wave, such as a crest. Its phase $(\\omega t+kx)$ must stay constant.<br>As time passes, $\\omega t$ increases.<br>To keep $\\omega t+kx$ constant, $kx$ must decrease, so $x$ decreases.<br>The crest moves towards smaller $x$, which is the negative x-direction.<br>Quick way: a plus sign between $\\omega t$ and $kx$ means the wave travels along $-x$. A minus sign means it travels along $+x$.",
       "trick": "$\\sin(\\omega t+kx)$ form travels in $-x$; $(\\omega t-kx)$ travels in $+x$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Reflection at a rigid boundary inverts the pulse, a phase reversal of $\\pi$; reflection at a free end occurs with no phase change.",
+      "explanation": "A rigid end cannot move, so the total displacement there must always be zero.<br>Total displacement = incident displacement + reflected displacement (superposition).<br>For the sum to be zero, the reflected pulse must be equal and opposite to the incident pulse. An upward pulse comes back as a downward pulse.<br>Turning a wave upside down is the same as a phase change of $\\pi$, since $\\sin(\\theta+\\pi)=-\\sin\\theta$.<br>So the phase change is $\\pi$. A phase change of zero is for reflection at a free end.",
       "trick": "Fixed-end reflection inverts the pulse $\\Rightarrow$ phase change of $\\pi$."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "By the principle of superposition, the net displacement at a point is the vector (here, algebraic) sum of the individual displacements due to each wave.",
+      "explanation": "Principle of superposition: when waves overlap, each wave produces its own displacement as if the others were not there, and these displacements add up.<br>$y=y_1+y_2+\\ldots$, where $y_1$, $y_2$ are the displacements due to each wave.<br>Algebraic sum means the signs are included. For example, $+3$ mm and $-2$ mm give $+1$ mm.<br>The result is zero only when the displacements are equal and opposite, so \"always zero\" is wrong.",
       "trick": "Superposition: net displacement is just the algebraic sum of individual waves."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Expanding: $\\sin(\\omega t-kx)+\\sin(\\omega t+kx)=2\\sin\\omega t\\cos kx$, so $y=2A\\sin\\omega t\\cos kx$: an amplitude $2A\\cos kx$ fixed in space, oscillating in time as $\\sin\\omega t$, a stationary wave.",
+      "explanation": "By superposition, $y=y_1+y_2=A[\\sin(\\omega t-kx)+\\sin(\\omega t+kx)]$.<br>Use the identity $\\sin(a-b)+\\sin(a+b)=2\\sin a\\cos b$, with $a=\\omega t$ and $b=kx$.<br>$y=A\\times2\\sin\\omega t\\cos kx$<br>$y=2A\\sin\\omega t\\cos kx$.<br>This is a stationary wave because $x$ and $t$ are in separate factors. Each point vibrates in time as $\\sin\\omega t$ with its own fixed amplitude $2A\\cos kx$.<br>In $\\sin(\\omega t-kx)$, $x$ and $t$ are together, so that is a travelling wave.",
       "trick": "Opposite-direction waves combine to $2A\\sin\\omega t\\cos kx$, standing wave form."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "The $n$th harmonic of a string fixed at both ends has $(n+1)$ nodes and $n$ antinodes; for $n=3$, nodes $=4$.",
+      "explanation": "A node is a point that does not move. Both fixed ends are nodes.<br>In the $n$th harmonic, the string vibrates in $n$ equal loops, and there is a node at each end of every loop.<br>For the third harmonic, $n=3$, so there are 3 loops.<br>Nodes: 2 at the fixed ends and 2 between the loops.<br>Total $=2+2=4$.<br>Quick way: number of nodes $=n+1=3+1=4$.",
       "trick": "$n$th harmonic of fixed-fixed string has $(n+1)$ nodes: third harmonic gives 4."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\lambda/2 = l_2-l_1 = 50-16=34$ cm $\\Rightarrow \\lambda=68$ cm $=0.68$ m; $v=f\\lambda=500\\times0.68=340$ m/s.",
+      "explanation": "A resonance tube is a pipe closed at one end by water. With end correction $e$ (the antinode is slightly above the open end) and wavelength $\\lambda$:<br>First resonance: $l_1+e=\\dfrac{\\lambda}{4}$. Second resonance: $l_2+e=\\dfrac{3\\lambda}{4}$.<br>Subtract, and $e$ cancels: $l_2-l_1=\\dfrac{\\lambda}{2}$.<br>$\\dfrac{\\lambda}{2}=50-16=34$ cm, so $\\lambda=68$ cm $=0.68$ m.<br>Wave speed $v=f\\lambda$, where $f$ is the frequency of the fork.<br>$v=500\\times0.68=340$ m/s.",
       "trick": "Resonance tube: $\\lambda/2=l_2-l_1$, then $v=f\\lambda$, classic two-step."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Intensity $I\\propto A^2$ (for fixed frequency and medium), so doubling amplitude quadruples the intensity.",
+      "explanation": "Intensity is the energy a wave carries per second through unit area.<br>For a fixed frequency and medium, intensity $I\\propto A^2$, where $A$ is the amplitude.<br>The new amplitude is $2A$.<br>$\\dfrac{I'}{I}=\\left(\\dfrac{2A}{A}\\right)^2=2^2=4$.<br>So the intensity becomes 4 times.",
       "trick": "Intensity $I\\propto A^2$: doubling amplitude quadruples intensity, not doubles."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "When both approach each other, the observer term takes $+v_o$ and the source term takes $-v_s$, both increasing the apparent frequency: $f'=f\\dfrac{v+v_o}{v-v_s}$.",
+      "explanation": "Doppler effect: the frequency heard changes when the source and observer move relative to each other. When they approach, it becomes higher than $f$.<br>Observer moving towards the source: he meets the waves faster, at relative speed $v+v_o$. So $v+v_o$ goes on top.<br>Source moving towards the observer: the waves ahead of it are crowded together, and the wavelength becomes $\\dfrac{v-v_s}{f}$.<br>$f'=\\dfrac{\\text{relative speed}}{\\text{wavelength}}=\\dfrac{v+v_o}{(v-v_s)/f}$<br>$f'=f\\left(\\dfrac{v+v_o}{v-v_s}\\right)$.<br>Quick check: a bigger top and a smaller bottom both raise the frequency, as expected.",
       "trick": "Both approach: observer term $+v_o$ (numerator), source term $-v_s$ (denominator)."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Phase difference $\\Delta\\phi = \\dfrac{2\\pi}{\\lambda}\\Delta x = \\dfrac{2\\pi}{\\lambda}\\times\\dfrac{\\lambda}{4}=\\dfrac{\\pi}{2}$.",
+      "explanation": "A path difference of one full wavelength $\\lambda$ equals a phase difference of $2\\pi$.<br>So phase difference $\\Delta\\phi=\\dfrac{2\\pi}{\\lambda}\\times\\Delta x$, where $\\Delta x$ is the path difference.<br>Put $\\Delta x=\\dfrac{\\lambda}{4}$: $\\Delta\\phi=\\dfrac{2\\pi}{\\lambda}\\times\\dfrac{\\lambda}{4}$<br>$\\Delta\\phi=\\dfrac{2\\pi}{4}=\\dfrac{\\pi}{2}$.<br>Quick way: a quarter of a wave is a quarter of $2\\pi$, which is $\\dfrac{\\pi}{2}$.",
       "trick": "Phase diff $=(2\\pi/\\lambda)\\times$path diff. Plug $\\lambda/4$ directly for $\\pi/2$."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Constructive interference occurs when the path difference is an integral (whole number) multiple of the wavelength, $n\\lambda$.",
+      "explanation": "Coherent waves have the same frequency and a constant phase difference.<br>Constructive interference means the waves arrive in step, crest on crest, and give the largest amplitude.<br>A wave repeats itself after every wavelength $\\lambda$. So if one wave travels an extra $\\lambda, 2\\lambda, 3\\lambda,\\ldots$, it is still in step with the other.<br>Condition: path difference $=n\\lambda$, where $n=0,1,2,\\ldots$, which is an integral multiple of $\\lambda$.<br>An odd multiple of $\\dfrac{\\lambda}{2}$ puts crest on trough, which is destructive interference.",
       "trick": "Constructive interference: path difference $=$ integral multiple of $\\lambda$ ($n\\lambda$)."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Destructive interference (for equal amplitudes, complete cancellation) occurs when the path difference is an odd multiple of half the wavelength, $(2n-1)\\lambda/2$.",
+      "explanation": "Destructive interference means the waves arrive exactly out of step, with the crest of one on the trough of the other. With equal amplitudes they cancel completely.<br>A crest and the next trough are half a wavelength apart. So one wave must travel an extra $\\dfrac{\\lambda}{2},\\dfrac{3\\lambda}{2},\\dfrac{5\\lambda}{2},\\ldots$<br>Condition: path difference $=(2n-1)\\dfrac{\\lambda}{2}$, where $n=1,2,3,\\ldots$, which is an odd multiple of $\\dfrac{\\lambda}{2}$.<br>A path difference of zero or a whole number of $\\lambda$ puts crest on crest, which is constructive interference.",
       "trick": "Destructive (equal amplitude) interference: path difference $=$ odd multiple of $\\lambda/2$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$f=\\dfrac{1}{2L}\\sqrt{T/\\mu}\\propto\\sqrt T$; quadrupling $T$ doubles $f$.",
+      "explanation": "Fundamental frequency of a stretched wire: $f=\\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}$, where $L$ is the vibrating length, $T$ is the tension and $\\mu$ is the mass per unit length.<br>$L$ and $\\mu$ are constant, and the new tension is $4T$.<br>New frequency $f'=\\dfrac{1}{2L}\\sqrt{\\dfrac{4T}{\\mu}}=\\sqrt4\\times\\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}=2f$.<br>So the frequency becomes 2 times.<br>Quick way: $f\\propto\\sqrt T$, and $\\sqrt4=2$.",
       "trick": "Sonometer: $f\\propto\\sqrt T$. Quadrupling tension only doubles frequency."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\mu=\\rho\\pi r^2$, so for the same $L,T,\\rho$: $f\\propto1/\\sqrt\\mu\\propto1/r$; with $r_1:r_2=1:2$, $f_1:f_2=2:1$.",
+      "explanation": "Fundamental frequency of a stretched wire: $f=\\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}$, where $L$ is the length, $T$ is the tension and $\\mu$ is the mass per unit length.<br>For a wire of radius $r$ and density $\\rho$: $\\mu=\\text{area}\\times\\text{density}=\\pi r^2\\rho$.<br>So $f=\\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\pi r^2\\rho}}=\\dfrac{1}{2Lr}\\sqrt{\\dfrac{T}{\\pi\\rho}}$.<br>$L$, $T$ and $\\rho$ are the same for both wires, so $f\\propto\\dfrac{1}{r}$.<br>$\\dfrac{f_1}{f_2}=\\dfrac{r_2}{r_1}=\\dfrac{2}{1}$.<br>The ratio is 2:1. The thinner wire has the higher frequency.",
       "trick": "$\\mu\\propto r^2\\Rightarrow f\\propto1/r$ (same $L,T$): thinner wire, higher frequency."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$f_{open}=v/2L_{open}$ and $f_{closed}=v/4L_{closed}$. Equating: $L_{closed}=L_{open}/2$, so the closed pipe is half as long as the open pipe of equal fundamental frequency.",
+      "explanation": "Fundamental frequencies, with $v$ as the speed of sound:<br>Open pipe: $f=\\dfrac{v}{2L_{open}}$, because the pipe holds half a wavelength.<br>Closed pipe: $f=\\dfrac{v}{4L_{closed}}$, because the pipe holds a quarter of a wavelength.<br>The frequencies are equal: $\\dfrac{v}{2L_{open}}=\\dfrac{v}{4L_{closed}}$.<br>Cancel $v$ and cross multiply: $4L_{closed}=2L_{open}$.<br>$L_{closed}=\\dfrac{L_{open}}{2}$, so the closed pipe is half as long.",
       "trick": "Equal fundamentals: $v/2L_{open}=v/4L_{closed}\\Rightarrow L_{closed}=L_{open}/2$."
     }
   ]

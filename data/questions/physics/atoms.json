@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$r_n \\propto n^2$, so $r_2 = 0.529\\times2^2 = 2.116$ Å.",
+      "explanation": "Bohr radius formula for hydrogen: $r_n = r_1 n^2$, where $r_n$ is the radius of orbit number $n$ and $r_1 = 0.529$ Å is the radius of the first orbit.<br>For the second orbit, $n = 2$.<br>$r_2 = 0.529 \\times 2^2 = 0.529 \\times 4$<br>$r_2 = 2.116$ Å.<br>Common mistake: multiplying by 2 instead of $2^2$ gives 1.058 Å, which is wrong.",
       "trick": "$r_n\\propto n^2$. Square the orbit number, multiply by $r_1$."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$E_n = -13.6/n^2$ eV; $E_2 = -13.6/4 = -3.4$ eV.",
+      "explanation": "Bohr energy formula for hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $E_n$ is the energy of the electron in orbit number $n$.<br>The ground state is $n = 1$. The first excited state is the next level, $n = 2$.<br>$E_2 = -\\dfrac{13.6}{2^2} = -\\dfrac{13.6}{4}$<br>$E_2 = -3.4$ eV.",
       "trick": "$E_n=-13.6/n^2$ eV. Just square $n$ and divide."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Ionisation energy = energy needed to take the electron from $n=1$ ($E_1=-13.6$ eV) to $n=\\infty$ ($E_\\infty = 0$), i.e. 13.6 eV.",
+      "explanation": "Ionisation energy is the energy needed to remove the electron completely from the atom, that is, to take it from its level to $n = \\infty$.<br>Energy of a level in hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV.<br>Ground state ($n = 1$): $E_1 = -13.6$ eV.<br>Free electron ($n = \\infty$): $E_\\infty = 0$.<br>Ionisation energy $= E_\\infty - E_1 = 0 - (-13.6) = 13.6$ eV.",
       "trick": "Ionisation energy from the ground state is always $13.6$ eV. Memorise it."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Bohr's quantisation postulate: $mvr = \\dfrac{nh}{2\\pi}$, $n = 1,2,3,\\dots$.",
+      "explanation": "Angular momentum of an electron moving in a circle is $L = mvr$, where $m$ is its mass, $v$ its speed and $r$ the radius of the orbit.<br>Bohr's second postulate (quantisation rule): only those orbits are allowed in which $L$ is a whole number times $\\dfrac{h}{2\\pi}$, where $h$ is Planck's constant.<br>So $L = mvr = \\dfrac{nh}{2\\pi}$, with $n = 1, 2, 3, \\dots$<br>Quantised means that only these fixed values are possible, and no value in between.",
       "trick": "Bohr quantisation: $L=nh/2\\pi$, the one formula behind everything else."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Transitions ending at $n_1 = 1$ constitute the Lyman series, which lies in the ultraviolet region.",
+      "explanation": "A spectral series of hydrogen is named by the level where the electron ends, not where it starts.<br>Ends at $n = 1$: Lyman series (ultraviolet).<br>Ends at $n = 2$: Balmer series (visible).<br>Ends at $n = 3$: Paschen series (infrared).<br>Ends at $n = 4$: Brackett series (infrared).<br>Here the electron goes from $n = 3$ to $n = 1$. It ends at $n = 1$, so the line belongs to the Lyman series.",
       "trick": "Ends at $n=1$ is Lyman; $n=2$ is Balmer; $n=3$ is Paschen. Memorise the ladder."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Number of lines $= \\dfrac{n(n-1)}{2} = \\dfrac{4\\times3}{2} = 6$.",
+      "explanation": "Each jump from a higher level to a lower level gives one spectral line. So the number of lines is the number of pairs of levels.<br>Formula: number of lines $= \\dfrac{n(n-1)}{2}$, where $n$ is the highest level and the atoms return to $n = 1$.<br>For $n = 4$: $\\dfrac{4 \\times 3}{2} = 6$.<br>Check by counting: $4\\to3$, $4\\to2$, $4\\to1$, $3\\to2$, $3\\to1$, $2\\to1$. That is 6 lines.",
       "trick": "Max spectral lines from level $n$: $n(n-1)/2$, a combinatorics shortcut."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "From Bohr's theory, $v_n = \\dfrac{Ze^2}{2\\varepsilon_0 nh} \\propto Z/n$; for hydrogen ($Z=1$), $v_n \\propto 1/n$.",
+      "explanation": "Start from Bohr's quantisation rule: $mvr = \\dfrac{nh}{2\\pi}$, where $m$, $v$ and $r$ are the mass, speed and orbit radius of the electron, and $h$ is Planck's constant.<br>So $v = \\dfrac{nh}{2\\pi m r}$, which means $v_n \\propto \\dfrac{n}{r_n}$.<br>The radius of a Bohr orbit varies as $r_n \\propto n^2$.<br>So $v_n \\propto \\dfrac{n}{n^2} = \\dfrac{1}{n}$.<br>The electron moves slower in the outer orbits.",
       "trick": "$v_n\\propto Z/n$; for hydrogen it's just $v_n\\propto1/n$."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{4}-\\dfrac{1}{9}\\right) = R\\times\\dfrac{5}{36} = 1.097\\times10^7\\times0.1389 \\approx 1.524\\times10^6\\ \\text{m}^{-1}$, so $\\lambda \\approx 656$ nm (H-alpha line).",
+      "explanation": "Rydberg formula for hydrogen: $\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$, where $\\lambda$ is the wavelength, $R$ the Rydberg constant, $n_1$ the lower level and $n_2$ the upper level.<br>Here $n_1 = 2$ and $n_2 = 3$.<br>$\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{4} - \\dfrac{1}{9}\\right) = R \\times \\dfrac{9-4}{36} = \\dfrac{5R}{36}$<br>$\\lambda = \\dfrac{36}{5R} = \\dfrac{36}{5 \\times 1.097\\times10^7}$ m<br>$\\lambda \\approx 6.56\\times10^{-7}$ m $= 656$ nm.<br>This red line is called the H-alpha line.",
       "trick": "Balmer 656 nm (H-alpha) is the classic $3\\to2$ transition, worth memorising directly."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "For an inverse-square (Coulomb) force, the virial theorem gives $PE = -2KE$, and total energy $E = KE + PE = -KE$, consistent with $E_n$ being negative.",
+      "explanation": "Let the nucleus have charge $Ze$, the orbit radius be $r$, and $k = \\dfrac{1}{4\\pi\\varepsilon_0}$.<br>The Coulomb attraction provides the centripetal force: $\\dfrac{mv^2}{r} = \\dfrac{kZe^2}{r^2}$, so $mv^2 = \\dfrac{kZe^2}{r}$.<br>Kinetic energy: $KE = \\dfrac{1}{2}mv^2 = \\dfrac{kZe^2}{2r}$.<br>Potential energy of the two opposite charges: $PE = -\\dfrac{kZe^2}{r}$.<br>Comparing the two, $PE$ is twice $KE$ in size and has a negative sign.<br>So $PE = -2KE$. The total energy is then $E = KE + PE = -KE$.",
       "trick": "Virial theorem for the Coulomb force: $PE=-2KE$, so $E=KE+PE=-KE$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Shortest wavelength (highest energy, series limit) corresponds to the largest possible energy gap, i.e. from $n=\\infty$ down to $n=1$.",
+      "explanation": "Energy of the emitted photon: $\\Delta E = \\dfrac{hc}{\\lambda}$, where $h$ is Planck's constant, $c$ the speed of light and $\\lambda$ the wavelength.<br>So the shortest wavelength comes from the largest energy gap.<br>Every Lyman line ends at $n = 1$. The highest starting level is $n = \\infty$, so $n = \\infty$ to $n = 1$ has the largest gap.<br>This shortest wavelength is called the series limit.<br>Why not $n = 2$ to $n = 1$? It is the smallest gap in the Lyman series, so it gives the longest wavelength.",
       "trick": "Series limit (shortest $\\lambda$) always means the biggest possible jump: from $n=\\infty$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{n(n-1)}{2} = \\dfrac{3\\times2}{2} = 3$ possible transitions/wavelengths: $3\\to2$, $2\\to1$, $3\\to1$.",
+      "explanation": "Each jump from a higher level to a lower level gives one wavelength.<br>Formula: number of possible wavelengths $= \\dfrac{n(n-1)}{2}$, where $n$ is the level from which the atoms return to the ground state.<br>For $n = 3$: $\\dfrac{3 \\times 2}{2} = 3$.<br>Check by counting: $3\\to2$, $2\\to1$ and $3\\to1$. The three energy gaps are different, so there are 3 wavelengths.",
       "trick": "3 possible transitions from $n=3$ to ground: $3(3-1)/2=3$. Just compute directly."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Classically, an orbiting (accelerating) electron should continuously radiate energy and spiral into the nucleus, making atoms unstable, and the model gave no explanation for the discrete spectral lines observed.",
+      "explanation": "In Rutherford's model, electrons move in circles around the nucleus. An electron moving in a circle is accelerating.<br>Classical electromagnetic theory says that an accelerating charge gives out energy all the time.<br>Problem 1 (stability): the electron would lose energy and spiral into the nucleus, so atoms would collapse. Real atoms are stable.<br>Problem 2 (line spectra): as it spirals in, it would give out light of all frequencies. Real atoms give only certain sharp lines.<br>The deflection of alpha particles and the small size of the nucleus are what this model did explain, so those options are wrong.",
       "trick": "Rutherford's fatal gaps: no atomic stability, no line spectra explanation."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$E_1 = -13.6Z^2$ eV $= -13.6\\times4 = -54.4$ eV.",
+      "explanation": "Energy formula for a hydrogen-like ion (an ion with only one electron): $E_n = -\\dfrac{13.6\\,Z^2}{n^2}$ eV, where $Z$ is the atomic number and $n$ is the orbit number.<br>For the ground state of He$^+$, $Z = 2$ and $n = 1$.<br>$E_1 = -\\dfrac{13.6 \\times 2^2}{1^2} = -13.6 \\times 4$<br>$E_1 = -54.4$ eV.",
       "trick": "$E_1=-13.6Z^2$. Square $Z$ first, then multiply."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$r_0 = \\dfrac{2kZe^2}{E_k}$, so the distance of closest approach is inversely proportional to the kinetic energy of the alpha particle.",
+      "explanation": "The distance of closest approach $r_0$ is the distance from the nucleus at which the alpha particle stops for a moment before turning back.<br>At that point, all its kinetic energy $E_k$ has changed into electrostatic potential energy.<br>Charge of the alpha particle $= 2e$, charge of the nucleus $= Ze$, and $k = \\dfrac{1}{4\\pi\\varepsilon_0}$.<br>Energy conservation: $E_k = \\dfrac{k(2e)(Ze)}{r_0}$<br>So $r_0 = \\dfrac{2kZe^2}{E_k}$.<br>For a gold nucleus $Z$ is fixed, so $r_0 \\propto \\dfrac{1}{E_k}$. A faster alpha particle gets closer.",
       "trick": "Closest approach $r_0\\propto1/E_k$. Higher KE means the alpha gets closer."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Bohr's quantisation $mvr = nh/2\\pi$ combined with de Broglie's $\\lambda = h/mv$ gives $2\\pi r_n = n\\lambda$: an integer number of de Broglie wavelengths fit the orbit, providing a physical basis for quantisation.",
+      "explanation": "Bohr's quantisation rule: $mvr_n = \\dfrac{nh}{2\\pi}$, where $m$ and $v$ are the mass and speed of the electron, $r_n$ is the orbit radius and $h$ is Planck's constant.<br>Rearrange: $2\\pi r_n = n \\times \\dfrac{h}{mv}$.<br>De Broglie's formula for the wavelength of a moving particle: $\\lambda = \\dfrac{h}{mv}$.<br>Put this in: $2\\pi r_n = n\\lambda$.<br>Meaning: the circumference of the $n$th orbit holds exactly $n$ whole wavelengths.",
       "trick": "Bohr plus de Broglie: $2\\pi r_n=n\\lambda$. Integer wavelengths fit the orbit exactly."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$E_2 - E_1 = (-3.4) - (-13.6) = 10.2$ eV, emitted as a photon (Lyman-alpha line).",
+      "explanation": "Energy of a level in hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $n$ is the orbit number.<br>$E_2 = -\\dfrac{13.6}{4} = -3.4$ eV<br>$E_1 = -\\dfrac{13.6}{1} = -13.6$ eV<br>Energy released = upper level energy minus lower level energy.<br>$\\Delta E = E_2 - E_1 = -3.4 - (-13.6) = 10.2$ eV.<br>This energy comes out as one photon.",
       "trick": "The $n=2\\to1$ energy gap is the famous $10.2$ eV Lyman-alpha line."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$r_n \\propto n^2/Z$; for He$^+$, $r_1 = 0.529/2 = 0.2645$ Å.",
+      "explanation": "Bohr radius formula for a one-electron atom or ion: $r_n = 0.529 \\times \\dfrac{n^2}{Z}$ Å, where $n$ is the orbit number and $Z$ is the atomic number.<br>For He$^+$, $Z = 2$ and $n = 1$.<br>$r_1 = 0.529 \\times \\dfrac{1^2}{2}$<br>$r_1 = 0.2645$ Å.<br>The orbit is smaller than in hydrogen because the nucleus with charge $2e$ pulls the electron more strongly.",
       "trick": "$r_n\\propto n^2/Z$. Divide the hydrogen radius by $Z$ for ions."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Since $v_n \\propto 1/n$ and $r_n \\propto n^2$, the revolution frequency $f = v_n/(2\\pi r_n) \\propto 1/n^3$.",
+      "explanation": "Frequency of revolution is the number of rounds per second: $f = \\dfrac{\\text{speed}}{\\text{circumference}} = \\dfrac{v_n}{2\\pi r_n}$, where $v_n$ is the speed and $r_n$ the radius of the $n$th orbit.<br>From Bohr's theory, $v_n \\propto \\dfrac{1}{n}$ and $r_n \\propto n^2$.<br>Put these in: $f \\propto \\dfrac{1/n}{n^2}$<br>$f \\propto \\dfrac{1}{n^3}$.",
       "trick": "Revolution frequency $f=v/(2\\pi r)\\propto1/n^3$. Combine the $v_n$ and $r_n$ laws."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Ionisation energy $= 13.6Z^2 = 13.6\\times9 = 122.4$ eV.",
+      "explanation": "Li$^{2+}$ has only one electron, so the hydrogen-like energy formula applies: $E_n = -\\dfrac{13.6\\,Z^2}{n^2}$ eV, where $Z$ is the atomic number and $n$ is the orbit number.<br>For the ground state, $Z = 3$ and $n = 1$.<br>$E_1 = -13.6 \\times 3^2 = -13.6 \\times 9 = -122.4$ eV.<br>Ionisation energy is the energy needed to raise the electron from $E_1$ to zero (free electron).<br>Ionisation energy $= 0 - (-122.4) = 122.4$ eV.",
       "trick": "Ionisation energy scales as $13.6Z^2$ eV. Just square the atomic number."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Transitions ending at $n_1=3$ constitute the Paschen series, which lies entirely in the infrared region.",
+      "explanation": "A spectral series of hydrogen is named by the level where the electron ends.<br>Lyman ends at $n = 1$ (ultraviolet). Balmer ends at $n = 2$ (visible). Paschen ends at $n = 3$ (infrared).<br>So the series ending at $n = 3$ is the Paschen series.<br>Why infrared: the largest possible gap down to $n = 3$ is $\\dfrac{13.6}{3^2} = 1.51$ eV. This is less than the energy of visible light (about 1.6 to 3 eV), so all its lines are infrared.",
       "trick": "Ends at $n=3$ means the Paschen series, always infrared. Pair the number with the name."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "The Balmer line at 486 nm (H-beta) arises from the transition $n=4 \\to n=2$.",
+      "explanation": "Rydberg formula: $\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$, where $\\lambda$ is the wavelength, $R = 1.097\\times10^7\\ \\text{m}^{-1}$, $n_1$ is the lower level and $n_2$ the upper level.<br>For Balmer lines, $n_1 = 2$. Try $n_2 = 4$:<br>$\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{4} - \\dfrac{1}{16}\\right) = \\dfrac{3R}{16}$<br>$\\lambda = \\dfrac{16}{3 \\times 1.097\\times10^7} \\approx 4.86\\times10^{-7}$ m $= 486$ nm.<br>This matches, so the transition is $n = 4$ to $n = 2$ (the H-beta line).<br>The others do not match: $3\\to2$ gives 656 nm, $5\\to2$ gives 434 nm and $6\\to2$ gives 410 nm.",
       "trick": "486 nm (H-beta) is the specific $4\\to2$ Balmer transition, a memorisable pair."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$E_3 = -13.6/9 = -1.51$ eV; excitation energy $= E_3 - E_1 = -1.51-(-13.6) \\approx 12.1$ eV.",
+      "explanation": "Energy of a level in hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $n$ is the orbit number.<br>Ground state: $E_1 = -13.6$ eV.<br>Level $n = 3$: $E_3 = -\\dfrac{13.6}{3^2} = -\\dfrac{13.6}{9} = -1.51$ eV.<br>Excitation energy is the energy needed to go from the lower level to the higher level.<br>$E_3 - E_1 = -1.51 - (-13.6) = 12.09$ eV $\\approx 12.1$ eV.",
       "trick": "Excitation energy is $E_{final}-E_{initial}$; both negative, so subtract carefully."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "By Bohr's quantisation rule, $L = nh/2\\pi$; for $n=3$, $L = 3h/2\\pi$.",
+      "explanation": "Bohr's quantisation rule: $L = \\dfrac{nh}{2\\pi}$, where $L$ is the angular momentum of the electron, $n$ is the orbit number and $h$ is Planck's constant.<br>For the third orbit, $n = 3$.<br>$L = \\dfrac{3h}{2\\pi}$, which is the option $3h/2\\pi$.",
       "trick": "Angular momentum for $n=3$: just plug into $L=nh/2\\pi$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$r_0 = \\dfrac{2kZe^2}{E_k} \\propto 1/E_k$, so doubling the kinetic energy halves the distance of closest approach.",
+      "explanation": "Distance of closest approach: $r_0 = \\dfrac{2kZe^2}{E_k}$, where $k = \\dfrac{1}{4\\pi\\varepsilon_0}$, $Ze$ is the charge of the nucleus and $E_k$ is the kinetic energy of the alpha particle.<br>For the same nucleus, $2kZe^2$ is constant, so $r_0 \\propto \\dfrac{1}{E_k}$.<br>Now replace $E_k$ by $2E_k$:<br>$r_0' = \\dfrac{2kZe^2}{2E_k} = \\dfrac{r_0}{2}$<br>So the distance becomes half.",
       "trick": "Doubling KE halves the closest-approach distance ($r_0\\propto1/E_k$)."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Series limit corresponds to $n_2\\to\\infty$: $\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{4}-0\\right) = R/4 \\approx 2.74\\times10^6\\ \\text{m}^{-1}$, so $\\lambda \\approx 365$ nm.",
+      "explanation": "Rydberg formula: $\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$, where $\\lambda$ is the wavelength, $R$ the Rydberg constant, $n_1$ the lower level and $n_2$ the upper level.<br>Balmer lines end at $n_1 = 2$. The shortest wavelength needs the largest energy gap, so $n_2 = \\infty$ and $\\dfrac{1}{n_2^2} = 0$.<br>$\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{4} - 0\\right) = \\dfrac{R}{4}$<br>$\\lambda = \\dfrac{4}{R} = \\dfrac{4}{1.097\\times10^7}$ m<br>$\\lambda \\approx 3.65\\times10^{-7}$ m $= 365$ nm.",
       "trick": "Balmer series limit: $1/\\lambda=R/4$. Set $n_2\\to\\infty$, $n_1=2$."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Classically, an electron moving in a circular orbit is accelerating and should radiate energy continuously, spiralling into the nucleus; Bohr's postulate of non-radiating stationary orbits was an ad hoc departure from classical theory needed to explain atomic stability.",
+      "explanation": "An electron moving in a circle keeps changing direction, so it is accelerating.<br>Classical electromagnetic theory says that an accelerating charge must radiate (give out) energy all the time. The electron would then lose energy and spiral into the nucleus.<br>Bohr's postulate says the opposite: in certain fixed orbits, called stationary orbits, the electron does not radiate at all. So it contradicts classical electromagnetic theory.<br>Newton's laws are not the ones contradicted, because Bohr still used them for the centripetal force on the electron.",
       "trick": "Bohr's 'no radiation' postulate directly defies classical EM theory. That's the point."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Maximum number of spectral lines $= \\dfrac{n(n-1)}{2} = \\dfrac{5\\times4}{2} = 10$.",
+      "explanation": "Each jump from a higher level to a lower level gives one spectral line. So the maximum number of lines is the number of pairs of levels.<br>Formula: number of lines $= \\dfrac{n(n-1)}{2}$, where $n$ is the starting level and the electrons return to $n = 1$.<br>For $n = 5$: $\\dfrac{5 \\times 4}{2} = 10$.<br>Check by counting: 4 jumps start from $n = 5$, 3 from $n = 4$, 2 from $n = 3$ and 1 from $n = 2$. Total $= 4 + 3 + 2 + 1 = 10$.",
       "trick": "$n(n-1)/2$ again: for $n=5$, that's $5\\times4/2=10$ lines."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\Delta E = 13.6-0.85 = 12.75$ eV $= 12.75\\times1.6\\times10^{-19}$ J $\\approx 2.04\\times10^{-18}$ J. $\\nu = \\Delta E/h \\approx 2.04\\times10^{-18}/6.63\\times10^{-34} \\approx 3.1\\times10^{15}$ Hz.",
+      "explanation": "Bohr's frequency condition: $h\\nu = E_i - E_f$, where $h = 6.63\\times10^{-34}$ J s is Planck's constant, $\\nu$ is the frequency of the photon, and $E_i$ and $E_f$ are the starting and final energies.<br>$\\Delta E = -0.85 - (-13.6) = 12.75$ eV<br>Change to joule using $1$ eV $= 1.6\\times10^{-19}$ J:<br>$\\Delta E = 12.75 \\times 1.6\\times10^{-19} = 2.04\\times10^{-18}$ J<br>$\\nu = \\dfrac{\\Delta E}{h} = \\dfrac{2.04\\times10^{-18}}{6.63\\times10^{-34}}$<br>$\\nu \\approx 3.1\\times10^{15}$ Hz.",
       "trick": "Photon frequency: find $\\Delta E$ in joules, then $\\nu=\\Delta E/h$."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Bohr's model, based on a single electron orbiting a nucleus, accurately predicts the spectra of hydrogen and hydrogen-like ions (He$^+$, Li$^{2+}$, etc.) but fails for multi-electron atoms due to electron-electron interactions.",
+      "explanation": "Bohr's model considers only one force on the electron: the attraction of the nucleus. This is true only when the atom has a single electron.<br>So it works for hydrogen and for hydrogen-like ions, which are ions left with one electron, such as He$^+$ and Li$^{2+}$.<br>In an atom with two or more electrons, the electrons also repel each other. Bohr's model does not include this repulsion, so it gives wrong spectra for such atoms.<br>Molecules and solids also have many electrons, so it fails there too.",
       "trick": "Bohr's model only works for single-electron systems. Fails for multi-electron atoms."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "By the virial theorem for a Coulomb (inverse-square) force, $PE = -2KE$ and $E_n = KE+PE = -KE$, so $KE = -E_n$.",
+      "explanation": "For an electron in a circular orbit of radius $r$ around a nucleus of charge $Ze$, with $k = \\dfrac{1}{4\\pi\\varepsilon_0}$:<br>Kinetic energy: $KE = \\dfrac{kZe^2}{2r}$ (from Coulomb force = centripetal force).<br>Potential energy: $PE = -\\dfrac{kZe^2}{r}$, so $PE = -2KE$.<br>Total energy: $E_n = KE + PE = KE - 2KE = -KE$.<br>So $KE = -E_n$.<br>Example: in the ground state of hydrogen, $E_1 = -13.6$ eV, so $KE = +13.6$ eV.",
       "trick": "$KE=-E_n$ always: kinetic energy is just minus the (negative) total energy."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$E_n = -13.6Z^2/n^2$; $E_1 = -54.4$ eV, $E_2 = -13.6$ eV. $\\Delta E = 54.4-13.6 = 40.8$ eV.",
+      "explanation": "Energy formula for a one-electron ion: $E_n = -\\dfrac{13.6\\,Z^2}{n^2}$ eV, where $Z$ is the atomic number and $n$ is the orbit number.<br>For He$^+$, $Z = 2$ and $Z^2 = 4$.<br>$E_1 = -\\dfrac{13.6 \\times 4}{1^2} = -54.4$ eV<br>$E_2 = -\\dfrac{13.6 \\times 4}{2^2} = -13.6$ eV<br>Photon energy $= E_2 - E_1 = -13.6 - (-54.4) = 40.8$ eV.<br>Quick way: the same jump in hydrogen gives 10.2 eV, and $10.2 \\times Z^2 = 10.2 \\times 4 = 40.8$ eV.",
       "trick": "For ions, compute $E_n=-13.6Z^2/n^2$ first, then subtract for $\\Delta E$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Since $E_n \\propto -1/n^2$, the spacing between consecutive levels, $E_{n+1}-E_n$, decreases as $n$ increases, so the levels crowd closer together near $E=0$.",
+      "explanation": "Energy of a level in hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $n$ is the principal quantum number (orbit number).<br>Find the first few levels: $E_1 = -13.6$ eV, $E_2 = -3.4$ eV, $E_3 = -1.51$ eV, $E_4 = -0.85$ eV.<br>Gap from 1 to 2: $13.6 - 3.4 = 10.2$ eV<br>Gap from 2 to 3: $3.4 - 1.51 = 1.89$ eV<br>Gap from 3 to 4: $1.51 - 0.85 = 0.66$ eV<br>The gaps keep getting smaller, so the levels come closer together as $n$ increases.",
       "trick": "Levels crowd closer as $n$ grows: spacing shrinks like differences of $1/n^2$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Only discrete, quantised energy levels can produce sharp spectral lines at specific frequencies corresponding to specific energy differences, as opposed to a continuous spread of frequencies.",
+      "explanation": "An atom gives out light when an electron falls from a higher energy level to a lower one. The photon energy equals the gap: $h\\nu = E_2 - E_1$, where $h$ is Planck's constant, $\\nu$ is the frequency, and $E_2$ and $E_1$ are the upper and lower energies.<br>A line spectrum has only certain frequencies, so only certain energy gaps exist.<br>This is possible only if the electron can have certain fixed energies. That is what quantisation of energy levels means.<br>If the energies were continuous, every gap would be possible and we would see a continuous spectrum. So that option is wrong.",
       "trick": "Discrete spectral lines are direct proof energy levels are quantised, not continuous."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$E_n = -13.6/n^2 = -0.85 \\Rightarrow n^2 = 13.6/0.85 = 16 \\Rightarrow n = 4$.",
+      "explanation": "Energy of a level in hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $n$ is the principal quantum number.<br>Put $E_n = -0.85$ eV: $-0.85 = -\\dfrac{13.6}{n^2}$<br>Rearrange: $n^2 = \\dfrac{13.6}{0.85} = 16$<br>Take the square root: $n = 4$.",
       "trick": "Given $E_n$, solve $n^2=13.6/|E_n|$ to find the quantum number."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{1}{\\lambda} \\propto Z^2$ for fixed $n_1, n_2$, so $\\lambda \\propto 1/Z^2$.",
+      "explanation": "Rydberg formula for a hydrogen-like atom: $\\dfrac{1}{\\lambda} = RZ^2\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$, where $\\lambda$ is the wavelength, $R$ the Rydberg constant, $Z$ the atomic number, and $n_1$ and $n_2$ the lower and upper levels.<br>The two levels are fixed, so the bracket is constant. $R$ is also constant.<br>So $\\dfrac{1}{\\lambda} \\propto Z^2$.<br>Turn both sides over: $\\lambda \\propto \\dfrac{1}{Z^2}$.<br>Example: for He$^+$ ($Z = 2$), the wavelength is one-fourth of the hydrogen value for the same jump.",
       "trick": "Fixed transition, varying $Z$: wavelength scales as $1/Z^2$."
     },
     {

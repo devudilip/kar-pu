@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$v = u + at = 0 + 2\\times5 = 10\\,\\text{m s}^{-1}$.",
+      "explanation": "Use the first equation of motion (constant acceleration): $v = u + at$.<br>Here $v$ = final velocity, $u$ = initial velocity, $a$ = acceleration, $t$ = time.<br>The car starts from rest, so $u = 0$. Also $a = 2$ m s$^{-2}$ and $t = 5$ s.<br>$v = 0 + 2\\times5$<br>$v = 10$ m s$^{-1}$.",
       "trick": "$v=u+at$: from rest, just multiply $a\\times t$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$s = ut + \\frac12at^2 = 0 + \\frac12\\times2\\times25 = 25$ m.",
+      "explanation": "Use the second equation of motion (constant acceleration): $s = ut + \\frac12at^2$.<br>Here $s$ = distance covered, $u$ = initial velocity, $a$ = acceleration, $t$ = time.<br>The car starts from rest, so $u = 0$ and the term $ut$ is zero.<br>$s = \\frac12\\times2\\times5^2$<br>$s = \\frac12\\times2\\times25 = 25$ m.",
       "trick": "From rest, $s=\\frac12at^2$. Plug in directly."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$h = \\frac12gt^2 = \\frac12\\times10\\times16 = 80$ m.",
+      "explanation": "Use the second equation of motion for a falling body: $h = ut + \\frac12gt^2$.<br>Here $h$ = height fallen, $u$ = initial velocity, $g$ = acceleration due to gravity (take 10 m s$^{-2}$), $t$ = time.<br>\"Dropped\" means it starts from rest, so $u = 0$ and $h = \\frac12gt^2$.<br>$h = \\frac12\\times10\\times4^2$<br>$h = 5\\times16 = 80$ m.",
       "trick": "Free fall: $h=\\frac12gt^2$, use $g=10$."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$s_n = u + \\frac{a}{2}(2n-1) = 0 + 2(2\\times3-1) = 2\\times5 = 10$ m.",
+      "explanation": "Distance covered in the $n$th second: $s_n = u + \\frac{a}{2}(2n-1)$.<br>Here $u$ = initial velocity, $a$ = acceleration, $n$ = which second.<br>From rest $u = 0$. Also $a = 4$ m s$^{-2}$ and $n = 3$.<br>$s_3 = 0 + \\frac{4}{2}(2\\times3-1)$<br>$s_3 = 2\\times5 = 10$ m.<br>Check with $s = \\frac12at^2$: distance in 3 s is 18 m and in 2 s is 8 m. The 3rd second alone is $18 - 8 = 10$ m.",
       "trick": "$n$th-second distance: $s_n=u+\\frac{a}{2}(2n-1)$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$T = \\dfrac{2u}{g} = \\dfrac{2\\times30}{10} = 6$ s.",
+      "explanation": "Use $v = u - gt$ for upward motion.<br>Here $u$ = initial speed, $v$ = velocity after time $t$, $g$ = acceleration due to gravity (take 10 m s$^{-2}$). The minus sign is there because gravity slows the ball.<br>At the highest point $v = 0$, so $0 = 30 - 10t$ and $t = 3$ s.<br>Coming down to the same point takes the same time, 3 s.<br>Total time $= 3 + 3 = 6$ s.<br>Quick way: $T = \\dfrac{2u}{g} = \\dfrac{2\\times30}{10} = 6$ s.<br>The option 3 s is only the time to go up.",
       "trick": "Time of flight up-down: $T=2u/g$."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$H = \\dfrac{u^2}{2g} = \\dfrac{400}{20} = 20$ m.",
+      "explanation": "Use the third equation of motion for upward motion: $v^2 = u^2 - 2gH$.<br>Here $u$ = initial speed, $v$ = speed at height $H$, $g$ = acceleration due to gravity (take 10 m s$^{-2}$).<br>At the maximum height the ball stops for a moment, so $v = 0$.<br>$0 = u^2 - 2gH$, which gives $H = \\dfrac{u^2}{2g}$.<br>$H = \\dfrac{20^2}{2\\times10} = \\dfrac{400}{20} = 20$ m.",
       "trick": "Max height: $H=u^2/2g$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Same direction, so relative velocity $= 72 - 54 = 18$ km h$^{-1}$.",
+      "explanation": "Velocity of A relative to B means how fast A seems to move when seen from B.<br>Formula: $v_{AB} = v_A - v_B$, where $v_A$ and $v_B$ are the velocities of A and B.<br>Both cars move in the same direction, so both velocities are positive.<br>$v_{AB} = 72 - 54 = 18$ km h$^{-1}$.<br>Adding them to get 126 km h$^{-1}$ would be right only for opposite directions.",
       "trick": "Same direction → relative velocity = subtract magnitudes."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Opposite directions, so relative velocity magnitudes add: $60 + 40 = 100$ km h$^{-1}$.",
+      "explanation": "Relative velocity formula: $v_{AB} = v_A - v_B$, where $v_A$ and $v_B$ are the velocities of the two trains.<br>Take the direction of the first train as positive. The second train moves the opposite way, so its velocity is negative.<br>$v_A = +60$ km h$^{-1}$ and $v_B = -40$ km h$^{-1}$.<br>$v_{AB} = 60 - (-40) = 60 + 40 = 100$ km h$^{-1}$.<br>So for opposite directions, the speeds add.",
       "trick": "Opposite directions → relative velocity = add magnitudes."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Net displacement $= 4 - 3 = 1$ km (east); average velocity $= 1/1 = 1$ km h$^{-1}$ (average speed would be 7 km h$^{-1}$).",
+      "explanation": "Average velocity $= \\dfrac{\\text{displacement}}{\\text{total time}}$.<br>Displacement is the change in position from start to end, with direction.<br>He goes 4 km east and comes back 3 km west, so displacement $= 4 - 3 = 1$ km east.<br>Total time $= 1$ h.<br>Average velocity $= \\dfrac{1\\text{ km}}{1\\text{ h}} = 1$ km h$^{-1}$ (east).<br>The option 7 km h$^{-1}$ is the average speed, which uses the total distance $4 + 3 = 7$ km.",
       "trick": "Average velocity uses net displacement, not total path length."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "A constant slope on an x&ndash;t graph means the velocity ($dx/dt$) does not change, i.e. uniform velocity.",
+      "explanation": "Velocity is the rate of change of position: $v = \\dfrac{dx}{dt}$. On an x&ndash;t graph this is the slope (steepness) of the line.<br>A straight line has the same slope everywhere, so the velocity is the same at every instant.<br>The line is inclined, so the slope is not zero and the particle is moving.<br>Constant, non-zero velocity is called uniform velocity.<br>Zero velocity would be a line parallel to the time axis. Uniform acceleration would be a curve (parabola).",
       "trick": "Straight sloped line on x-t graph = constant slope = uniform velocity."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Area under v&ndash;t graph: triangle $\\frac12\\times4\\times20 = 40$ m plus rectangle $4\\times20 = 80$ m, total $120$ m.",
+      "explanation": "Displacement = area under the velocity&ndash;time (v&ndash;t) graph.<br>First 4 s: velocity rises uniformly from 0 to 20 m s$^{-1}$, so the area is a triangle.<br>Area $= \\frac12\\times\\text{base}\\times\\text{height} = \\frac12\\times4\\times20 = 40$ m.<br>Next 4 s: velocity stays at 20 m s$^{-1}$, so the area is a rectangle.<br>Area $= 4\\times20 = 80$ m.<br>Total displacement $= 40 + 80 = 120$ m.",
       "trick": "Displacement = area under v-t graph; split into triangle + rectangle."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$v = \\dfrac{dx}{dt} = 4t + 3$; at $t=2$ s, $v = 8+3 = 11$ m s$^{-1}$.",
+      "explanation": "Velocity is the rate of change of position: $v = \\dfrac{dx}{dt}$, where $x$ = position and $t$ = time.<br>Rule for differentiating: $\\dfrac{d}{dt}(t^n) = nt^{n-1}$, and the derivative of a constant is 0.<br>$2t^2$ gives $4t$, $3t$ gives $3$, and $1$ gives $0$.<br>So $v = 4t + 3$.<br>At $t = 2$ s: $v = 4\\times2 + 3 = 11$ m s$^{-1}$.",
       "trick": "Differentiate $x(t)$ once for $v(t)$, then substitute $t$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a = \\dfrac{dv}{dt} = 6t - 6$; at $t=2$ s, $a = 12-6 = 6$ m s$^{-2}$.",
+      "explanation": "Acceleration is the rate of change of velocity: $a = \\dfrac{dv}{dt}$, where $v$ = velocity and $t$ = time.<br>Rule for differentiating: $\\dfrac{d}{dt}(t^n) = nt^{n-1}$.<br>$3t^2$ gives $6t$, and $6t$ gives $6$.<br>So $a = 6t - 6$.<br>At $t = 2$ s: $a = 6\\times2 - 6 = 6$ m s$^{-2}$.<br>The option 0 is the velocity at $t = 2$ s, not the acceleration.",
       "trick": "Differentiate $v(t)$ once for $a(t)$, then substitute $t$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Equal distances: average speed $= \\dfrac{2v_1v_2}{v_1+v_2} = \\dfrac{2\\times20\\times30}{50} = 24$ km h$^{-1}$.",
+      "explanation": "Average speed $= \\dfrac{\\text{total distance}}{\\text{total time}}$, and time $= \\dfrac{\\text{distance}}{\\text{speed}}$.<br>Let each half of the distance be $d$, so the total distance is $2d$.<br>Total time $= \\dfrac{d}{20} + \\dfrac{d}{30} = \\dfrac{3d + 2d}{60} = \\dfrac{d}{12}$.<br>Average speed $= 2d \\div \\dfrac{d}{12} = 24$ km h$^{-1}$.<br>Quick way for equal distances: $\\dfrac{2v_1v_2}{v_1+v_2} = \\dfrac{2\\times20\\times30}{20+30} = 24$ km h$^{-1}$.<br>It is not 25 because the car spends more time at the slower speed.",
       "trick": "Equal distances → average speed is harmonic mean $2v_1v_2/(v_1+v_2)$."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Equal time intervals: average speed is the arithmetic mean $= \\dfrac{20+30}{2} = 25$ km h$^{-1}$.",
+      "explanation": "Average speed $= \\dfrac{\\text{total distance}}{\\text{total time}}$, and distance = speed $\\times$ time.<br>Let each half of the time be $t$, so the total time is $2t$.<br>Total distance $= 20t + 30t = 50t$.<br>Average speed $= \\dfrac{50t}{2t} = 25$ km h$^{-1}$.<br>Quick way for equal times: take the ordinary average, $\\dfrac{20+30}{2} = 25$ km h$^{-1}$.<br>The option 24 is for equal distances, not equal times.",
       "tip": "Equal distances -> harmonic mean; equal times -> arithmetic mean.",
       "trick": "Equal times → average speed is arithmetic mean $(v_1+v_2)/2$."
     },
@@ -223,7 +223,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Using $v^2 = u^2 - 2as$ with $v=0$: $s = \\dfrac{u^2}{2a} = \\dfrac{400}{10} = 40$ m.",
+      "explanation": "Use the third equation of motion: $v^2 = u^2 - 2as$.<br>Here $u$ = initial speed, $v$ = final speed, $a$ = size of the deceleration, $s$ = distance. The minus sign is there because the car is slowing down.<br>The car stops, so $v = 0$. This gives $2as = u^2$, or $s = \\dfrac{u^2}{2a}$.<br>$s = \\dfrac{20^2}{2\\times5}$<br>$s = \\dfrac{400}{10} = 40$ m.",
       "trick": "Stopping distance: $s=u^2/2a$ (set $v=0$ in $v^2=u^2-2as$)."
     },
     {
@@ -237,7 +237,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$100 = 5t + \\frac12(10)t^2 \\Rightarrow 5t^2+5t-100=0 \\Rightarrow t^2+t-20=0 \\Rightarrow t = 4$ s (taking the positive root).",
+      "explanation": "Use the second equation of motion, taking down as positive: $h = ut + \\frac12gt^2$.<br>Here $h$ = height of tower, $u$ = initial downward speed, $g$ = acceleration due to gravity (take 10 m s$^{-2}$), $t$ = time.<br>$100 = 5t + \\frac12\\times10\\times t^2$, so $100 = 5t + 5t^2$.<br>Divide by 5 and rearrange: $t^2 + t - 20 = 0$.<br>Factorise: $(t+5)(t-4) = 0$, so $t = -5$ or $t = 4$.<br>Time cannot be negative, so $t = 4$ s.",
       "trick": "Downward throw: $h=ut+\\frac12gt^2$, solve the quadratic for $t$."
     },
     {
@@ -251,7 +251,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The straight-line displacement can never be longer than the actual path length; they are equal only for one-directional straight-line motion.",
+      "explanation": "Distance is the total length of the path travelled. Displacement is the straight-line change in position from start to end.<br>A straight line is the shortest path between two points, so the size of the displacement can never be more than the distance.<br>The two are equal only when the particle moves along a straight line without turning back.<br>Example: walk 4 m east, then 3 m west. Distance is 7 m but displacement is only 1 m.<br>So magnitude of displacement $\\leq$ distance travelled is always true. Distance is a path length, so it can never be negative.",
       "trick": "$|$displacement$|\\le$ distance always, never the reverse."
     },
     {
@@ -265,7 +265,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Area above the axis (0 to 2.5 s) $= \\frac12\\times2.5\\times10 = 12.5$ m; area below the axis (2.5 to 5 s) $= -12.5$ m. Net displacement $= 12.5 - 12.5 = 0$ m (though total distance travelled is 25 m).",
+      "explanation": "Displacement = area under the v&ndash;t graph. Area above the time axis is positive and area below it is negative.<br>Each part here is a triangle: area $= \\frac12\\times\\text{base}\\times\\text{height}$.<br>From 0 to 2.5 s: $\\frac12\\times2.5\\times10 = +12.5$ m (moving forward).<br>From 2.5 s to 5 s: $\\frac12\\times2.5\\times(-10) = -12.5$ m (moving back).<br>Net displacement $= 12.5 - 12.5 = 0$ m.<br>The option 25 m is the total distance, where both parts are added as positive.",
       "trick": "Equal and opposite v-t triangle areas cancel: net displacement is zero."
     },
     {
@@ -293,7 +293,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "First stone falls for 5 s: $\\frac12(10)(5^2)=125$ m. Second stone falls for $5-2=3$ s: $\\frac12(10)(3^2)=45$ m. Separation $=125-45=80$ m.",
+      "explanation": "Distance fallen from rest: $s = \\frac12gt^2$, where $g$ = acceleration due to gravity (take 10 m s$^{-2}$) and $t$ = time of fall.<br>First stone falls for 5 s: $s_1 = \\frac12\\times10\\times5^2 = 125$ m.<br>Second stone starts 2 s later, so it falls for $5 - 2 = 3$ s.<br>$s_2 = \\frac12\\times10\\times3^2 = 45$ m.<br>Separation $= 125 - 45 = 80$ m.",
       "trick": "Constant separation trick fails here: compute each fall time separately and subtract."
     },
     {
@@ -307,7 +307,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Taking up as positive: $-15 = 10t - 5t^2 \\Rightarrow t^2-2t-3=0 \\Rightarrow (t-3)(t+1)=0 \\Rightarrow t=3$ s.",
+      "explanation": "Use the second equation of motion, taking up as positive: $s = ut - \\frac12gt^2$.<br>Here $s$ = displacement, $u$ = initial velocity, $g$ = acceleration due to gravity (take 10 m s$^{-2}$), $t$ = time.<br>The ground is 15 m below the starting point, so $s = -15$ m. Also $u = +10$ m s$^{-1}$.<br>$-15 = 10t - 5t^2$<br>Divide by 5 and rearrange: $t^2 - 2t - 3 = 0$.<br>Factorise: $(t-3)(t+1) = 0$, so $t = 3$ or $t = -1$.<br>Time cannot be negative, so $t = 3$ s.",
       "trick": "Take up as positive, solve $-h=ut-\\frac12gt^2$, keep the positive root."
     },
     {
@@ -321,7 +321,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Relative speed $=54-36=18$ km h$^{-1}=5$ m s$^{-1}$. Total length to be covered $=150+100=250$ m. Time $=250/5=50$ s.",
+      "explanation": "Time to cross $= \\dfrac{\\text{total length of both trains}}{\\text{relative speed}}$.<br>The lengths are added because the front of the faster train must first reach the back of the other, and then its own back must clear the other's front.<br>Total length $= 150 + 100 = 250$ m.<br>Same direction, so relative speed $= 54 - 36 = 18$ km h$^{-1}$.<br>To change km h$^{-1}$ to m s$^{-1}$, multiply by $\\frac{5}{18}$: $18\\times\\frac{5}{18} = 5$ m s$^{-1}$.<br>Time $= \\dfrac{250}{5} = 50$ s.",
       "trick": "Overtaking time = (sum of lengths)/(relative speed)."
     },
     {
@@ -335,7 +335,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Since $a = dv/dt$, the area under the a-t graph, $\\int a\\,dt$, equals the change in velocity over that interval.",
+      "explanation": "Acceleration is the rate of change of velocity: $a = \\dfrac{dv}{dt}$.<br>So a small change in velocity is $dv = a\\,dt$, which is acceleration $\\times$ a small time.<br>On an a&ndash;t graph, $a\\,dt$ is the area of a thin strip.<br>Adding all the strips gives the total area: $\\int a\\,dt = v - u$, where $u$ and $v$ are the first and last velocities.<br>So the area is the change in velocity.<br>Displacement is the area under a velocity&ndash;time graph, not an acceleration&ndash;time graph.",
       "trick": "Area under a-t graph = change in velocity, not displacement."
     },
     {
@@ -349,7 +349,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$x=\\int v\\,dt = \\frac{t^4}{2}$. Displacement $= \\frac{2^4}{2}-\\frac{1^4}{2} = 8-0.5 = 7.5$ m.",
+      "explanation": "Velocity is $v = \\dfrac{dx}{dt}$, so displacement is found by integrating velocity: $s = \\int_{t_1}^{t_2} v\\,dt$.<br>Rule for integrating: $\\int t^n\\,dt = \\dfrac{t^{n+1}}{n+1}$.<br>$\\int 2t^3\\,dt = \\dfrac{2t^4}{4} = \\dfrac{t^4}{2}$.<br>At $t = 2$ s: $\\dfrac{2^4}{2} = 8$. At $t = 1$ s: $\\dfrac{1^4}{2} = 0.5$.<br>Displacement $= 8 - 0.5 = 7.5$ m.",
       "trick": "Integrate $v(t)$ between limits to get displacement: $\\int v\\,dt$."
     },
     {
@@ -363,7 +363,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since $s=\\frac12at^2$, plotting $s$ against $t^2$ gives a straight line through the origin with slope $s/t^2=a/2$.",
+      "explanation": "Second equation of motion: $s = ut + \\frac12at^2$, where $u$ = initial velocity, $a$ = acceleration, $t$ = time.<br>From rest $u = 0$, so $s = \\left(\\dfrac{a}{2}\\right)t^2$.<br>A straight line through the origin has the form $y = mx$, where $m$ is the slope.<br>Here $s$ is plotted as $y$ and $t^2$ is plotted as $x$.<br>Comparing the two, the slope is $m = \\dfrac{a}{2}$.<br>The option $a$ is wrong because it forgets the $\\frac12$ in the equation.",
       "trick": "$s=\\frac12at^2\\Rightarrow s$ vs $t^2$ slope is $a/2$, not $a$."
     },
     {
@@ -377,7 +377,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Reaction distance $=20\\times0.5=10$ m. Braking distance $=u^2/2a=400/10=40$ m. Total $=10+40=50$ m.",
+      "explanation": "Total distance = reaction distance + braking distance.<br>During the reaction time the brakes are not yet on, so the speed stays 20 m s$^{-1}$.<br>Reaction distance = speed $\\times$ time $= 20\\times0.5 = 10$ m.<br>For braking use $v^2 = u^2 - 2as$, where $u$ = initial speed, $v$ = final speed, $a$ = deceleration, $s$ = distance.<br>The car stops, so $v = 0$ and $s = \\dfrac{u^2}{2a} = \\dfrac{20^2}{2\\times5} = \\dfrac{400}{10} = 40$ m.<br>Total $= 10 + 40 = 50$ m.",
       "trick": "Total stopping distance = reaction distance ($u\\times t_r$) + braking distance ($u^2/2a$)."
     },
     {
@@ -391,7 +391,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The velocity changes sign at the crossing point, meaning the particle momentarily comes to rest and then moves in the opposite direction.",
+      "explanation": "On a v&ndash;t graph, the sign of the velocity shows the direction of motion. Above the time axis $v$ is positive, and below it $v$ is negative.<br>When the graph crosses the axis, $v$ becomes zero for an instant and then changes sign.<br>A change of sign means the particle now moves the opposite way, so it reverses its direction.<br>The acceleration is the slope of the graph. A line that crosses the axis at a slant has a non-zero slope, so the acceleration need not be zero there.<br>The particle does not stop permanently, because the velocity is zero only for that instant.",
       "trick": "v-t graph crossing the axis means velocity changes sign → direction reverses."
     },
     {
@@ -405,7 +405,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Only when velocity itself does not change (constant velocity) is the instantaneous velocity the same at every instant and hence equal to the average.",
+      "explanation": "Average velocity $= \\dfrac{\\text{displacement}}{\\text{time taken}}$. It is one single value for the whole interval.<br>Instantaneous velocity is the velocity at one particular instant.<br>For the two to be equal at every instant, the instantaneous velocity must have the same value all the time.<br>That is the meaning of constant velocity.<br>With any acceleration, constant or not, the velocity keeps changing, so it cannot equal the average at every instant.",
       "trick": "Average velocity = instantaneous velocity everywhere only for constant velocity motion."
     },
     {
@@ -419,7 +419,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$s_n \\propto (2n-1)$, so distances in successive seconds are in the ratio $1:3:5$, independent of $g$.",
+      "explanation": "Distance covered in the $n$th second: $s_n = u + \\frac{g}{2}(2n-1)$.<br>Here $u$ = initial velocity, $g$ = acceleration due to gravity, $n$ = which second.<br>From rest $u = 0$, so $s_n = \\frac{g}{2}(2n-1)$.<br>1st second ($n=1$): $\\frac{g}{2}\\times1$<br>2nd second ($n=2$): $\\frac{g}{2}\\times3$<br>3rd second ($n=3$): $\\frac{g}{2}\\times5$<br>$\\frac{g}{2}$ cancels, so the ratio is $1:3:5$.<br>The option $1:4:9$ is for total distances after 1 s, 2 s and 3 s.",
       "trick": "Free-fall distances per second always ratio $1:3:5:...$"
     },
     {
@@ -433,7 +433,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Closing speed $=10+15=25$ m s$^{-1}$. Time to meet $=100/25=4$ s.",
+      "explanation": "Time to meet $= \\dfrac{\\text{distance between them}}{\\text{relative speed}}$.<br>The cars move towards each other, so the gap shrinks by both speeds together.<br>Relative speed $= 10 + 15 = 25$ m s$^{-1}$. This means the gap becomes 25 m smaller every second.<br>Time $= \\dfrac{100}{25} = 4$ s.",
       "trick": "Meeting time = (initial gap)/(sum of speeds) when moving towards each other."
     },
     {
@@ -461,7 +461,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$h = ut - \\frac12gt^2$ is a quadratic in $t$ with roots $t_1, t_2$; the sum of roots is $-b/a = 2u/g$, which is exactly the total time of flight, and is independent of $h$.",
+      "explanation": "Height at time $t$: $h = ut - \\frac12gt^2$, where $u$ = initial speed and $g$ = acceleration due to gravity.<br>Rearrange: $\\frac12gt^2 - ut + h = 0$. This is a quadratic in $t$, and its two roots are $t_1$ and $t_2$.<br>For $At^2 + Bt + C = 0$, the sum of the roots is $-\\dfrac{B}{A}$.<br>Here $A = \\frac{g}{2}$ and $B = -u$.<br>$t_1 + t_2 = \\dfrac{u}{g/2} = \\dfrac{2u}{g}$, for any height $h$.<br>The product of the roots is $\\dfrac{C}{A} = \\dfrac{2h}{g}$, so the option $t_1t_2 = 2u/g$ is wrong.",
       "trick": "Sum of roots of $h=ut-\\frac12gt^2$ is always $2u/g$, independent of $h$."
     },
     {
@@ -475,7 +475,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The magnitude of displacement is always less than or equal to distance travelled, never the other way round; the other three statements are true (e.g. a ball at its highest point, or motion at constant velocity).",
+      "explanation": "Distance is the total path length. Displacement is the straight-line change in position.<br>A straight line is the shortest path, so displacement can be less than or equal to distance, but never greater. The statement says the opposite, so it is the incorrect one.<br>The other three statements are true:<br>Zero velocity with non-zero acceleration: a ball at its highest point has $v = 0$, but gravity still acts on it.<br>Speed is never negative: it is only the size of the velocity, with no direction.<br>Zero acceleration with non-zero velocity: a car moving at constant velocity.",
       "trick": "Displacement can never exceed distance. Spot this false statement first."
     },
     {
@@ -489,7 +489,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Slope of the v-t graph $= dv/dt$, which is the instantaneous acceleration.",
+      "explanation": "Slope of a graph $= \\dfrac{\\text{change in } y}{\\text{change in } x}$.<br>On a v&ndash;t graph, $y$ is velocity and $x$ is time.<br>So the slope at an instant is $\\dfrac{dv}{dt}$, the rate of change of velocity.<br>Rate of change of velocity is the definition of acceleration, so the slope gives the instantaneous acceleration.<br>Velocity is the slope of a position&ndash;time graph. Displacement is the area under a v&ndash;t graph.",
       "trick": "Slope of v-t graph = acceleration."
     },
     {
@@ -503,7 +503,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$v = u+at = 5+(-2)(4) = 5-8 = -3$ m s$^{-1}$; the negative sign shows the particle has reversed direction.",
+      "explanation": "Use the first equation of motion: $v = u + at$.<br>Here $v$ = final velocity, $u$ = initial velocity, $a$ = acceleration, $t$ = time.<br>$u = 5$ m s$^{-1}$, $a = -2$ m s$^{-2}$, $t = 4$ s.<br>$v = 5 + (-2)\\times4$<br>$v = 5 - 8 = -3$ m s$^{-1}$.<br>The negative sign means the particle is now moving opposite to its starting direction.",
       "trick": "$v=u+at$ with negative $a$ can flip the sign of $v$. Check for reversal."
     },
     {
@@ -517,7 +517,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Ball A returns to the point of projection with the same speed $u$ directed downward as ball B started with; from there on, both fall identically, so they reach the ground with equal speeds.",
+      "explanation": "Use the third equation of motion, taking down as positive: $v^2 = u^2 + 2gh$.<br>Here $u$ = initial speed, $v$ = speed at the ground, $g$ = acceleration due to gravity, $h$ = height of the tower.<br>For B, the initial velocity is $+u$, so $v^2 = u^2 + 2gh$.<br>For A, the initial velocity is $-u$. Since $(-u)^2 = u^2$, again $v^2 = u^2 + 2gh$.<br>So both reach the ground with the same speed, for any height.<br>Another way to see it: A goes up and comes back to the top of the tower with speed $u$ downward. From there it falls exactly like B. A only takes more time.",
       "trick": "Ball A returns to start with speed $u$ down. From there, identical to ball B."
     },
     {
@@ -531,7 +531,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$v^2 = u^2 - 2gh \\Rightarrow 100 = 400 - 20h \\Rightarrow h = 15$ m.",
+      "explanation": "Use the third equation of motion for upward motion: $v^2 = u^2 - 2gh$.<br>Here $u$ = initial speed, $v$ = speed at height $h$, $g$ = acceleration due to gravity (take 10 m s$^{-2}$).<br>$10^2 = 20^2 - 2\\times10\\times h$<br>$100 = 400 - 20h$<br>$20h = 400 - 100 = 300$<br>$h = \\dfrac{300}{20} = 15$ m.",
       "trick": "$v^2=u^2-2gh$. Solve directly for $h$."
     },
     {
@@ -545,7 +545,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$s_n = u+\\frac{a}{2}(2n-1) = 5+1\\times(2\\times4-1) = 5+7 = 12$ m.",
+      "explanation": "Distance covered in the $n$th second: $s_n = u + \\frac{a}{2}(2n-1)$.<br>Here $u$ = initial velocity, $a$ = acceleration, $n$ = which second.<br>$u = 5$ m s$^{-1}$, $a = 2$ m s$^{-2}$, $n = 4$.<br>$s_4 = 5 + \\frac{2}{2}(2\\times4-1)$<br>$s_4 = 5 + 1\\times7 = 12$ m.",
       "trick": "$n$th-second formula again: $s_n=u+\\frac{a}{2}(2n-1)$."
     },
     {

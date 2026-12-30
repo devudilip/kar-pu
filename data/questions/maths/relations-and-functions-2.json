@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$a\\le a$ (reflexive); $a\\le b, b\\le c \\Rightarrow a\\le c$ (transitive); but $a\\le b$ does not imply $b\\le a$, so not symmetric.",
+      "explanation": "Check the three properties one by one. Here $(a,b)\\in R$ means $a\\le b$.<br>Reflexive (every $a$ is related to itself): $a\\le a$ is true for every real $a$. Yes.<br>Symmetric (if $(a,b)\\in R$ then $(b,a)\\in R$): $1\\le 2$ is true, but $2\\le 1$ is false. No.<br>Transitive (if $(a,b)$ and $(b,c)\\in R$ then $(a,c)\\in R$): if $a\\le b$ and $b\\le c$, then $a\\le c$. Yes.<br>So $R$ is reflexive and transitive but not symmetric.<br>An equivalence relation needs all three properties, so $R$ is not one.",
       "trick": "$\\le$ is reflexive+transitive but $a\\le b$ never forces $b\\le a$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "All $(a,a)$ present (reflexive); $(1,2),(2,1)$ both present (symmetric); $(1,2),(2,1)\\Rightarrow(1,1)$ present, no other chain needed (transitive). Hence equivalence relation.",
+      "explanation": "An equivalence relation is a relation that is reflexive, symmetric and transitive.<br>Reflexive (every element is related to itself): $(1,1),(2,2),(3,3)$ are all in $R$. Yes.<br>Symmetric (if $(a,b)$ is in $R$, so is $(b,a)$): $(1,2)$ and $(2,1)$ are both in $R$. Yes.<br>Transitive (if $(a,b)$ and $(b,c)$ are in $R$, so is $(a,c)$): $(1,2),(2,1)$ need $(1,1)$, and $(2,1),(1,2)$ need $(2,2)$. Both are in $R$. Yes.<br>All three hold, so $R$ is an equivalence relation.",
       "trick": "List all pairs and check R, S, T directly on the finite set."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Since $1$ and $2$ must be in the same class, the partitions are $\\{1,2,3\\}$ (all together) or $\\{1,2\\},\\{3\\}$: exactly 2 equivalence relations.",
+      "explanation": "An equivalence relation splits a set into separate groups called equivalence classes. Elements in the same group are related to each other.<br>So each way of splitting the set gives one equivalence relation.<br>$(1,2)$ is in the relation, so $1$ and $2$ must be in the same group.<br>Now only the place of $3$ is left to decide.<br>Case 1: $3$ is alone. The groups are $\\{1,2\\}$ and $\\{3\\}$.<br>Case 2: $3$ joins them. The group is $\\{1,2,3\\}$.<br>So there are 2 such equivalence relations.",
       "trick": "Fixing $1\\sim2$ leaves only two possible partitions of the set."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$f$ is linear with nonzero slope so it is injective; for any $y\\in\\mathbb{R}$, $x=(y+5)/3$ gives $f(x)=y$, so it is surjective too.",
+      "explanation": "One-one means different inputs give different outputs. Onto means every element of the codomain is the output of some input.<br>One-one: let $f(x_1)=f(x_2)$. Then $3x_1-5=3x_2-5$, so $3x_1=3x_2$ and $x_1=x_2$. Yes.<br>Onto: take any real $y$ and solve $y=3x-5$. This gives $x=\\dfrac{y+5}{3}$.<br>This $x$ is a real number for every real $y$, so every $y$ is reached. Yes.<br>So $f$ is both one-one and onto.",
       "trick": "Linear $f$ with nonzero slope is automatically bijective on $\\mathbb{R}$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$f(-2)=f(2)=4$ so not one-one; negative numbers have no pre-image (since $x^2\\ge 0$), so not onto.",
+      "explanation": "One-one means different inputs give different outputs. Onto means every element of the codomain (here $\\mathbb{R}$) is the output of some input.<br>One-one: $f(2)=2^2=4$ and $f(-2)=(-2)^2=4$. Two different inputs give the same output, so $f$ is not one-one.<br>Onto: a square is never negative, so $x^2\\ge 0$. For example, no real $x$ gives $x^2=-1$. So $f$ is not onto.<br>So $f$ is neither one-one nor onto.",
       "trick": "$x^2$: $f(-a)=f(a)$ kills one-one; negatives unreached kills onto."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "On $\\mathbb{N}$, $x_1^2=x_2^2\\Rightarrow x_1=x_2$ (both positive), so one-one. But $2\\in\\mathbb{N}$ has no pre-image since $\\sqrt2\\notin\\mathbb{N}$, so not onto.",
+      "explanation": "One-one means different inputs give different outputs. Onto means every element of the codomain (here $\\mathbb{N}$) is the output of some input.<br>One-one: let $x_1^2=x_2^2$. Then $x_1=x_2$ or $x_1=-x_2$. Natural numbers are positive, so only $x_1=x_2$ is possible. Yes.<br>Onto: is there a natural number with $x^2=2$? This needs $x=\\sqrt2$, which is not a natural number. So $2$ is never reached. No.<br>So $f$ is one-one but not onto.<br>Note: on $\\mathbb{R}$, $x^2$ is not one-one because $2$ and $-2$ give the same output. Here there are no negative inputs.",
       "trick": "On $\\mathbb{N}$, $x^2$ is one-one (no negatives) but skips non-squares."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "A one-one function requires $n(A)\\le n(B)$. Since $4>3$, no one-one function exists.",
+      "explanation": "One-one means different elements of $A$ must go to different elements of $B$.<br>$A$ has 4 elements, so a one-one function needs at least 4 different elements in $B$.<br>But $B$ has only 3 elements.<br>So at least two elements of $A$ must share the same image, and the function cannot be one-one.<br>The number of one-one functions is $0$.<br>Note: $81=3^4$ is the number of all functions from $A$ to $B$, not the one-one functions.",
       "trick": "One-one needs $n(A)\\le n(B)$; here $4>3$ so the count is $0$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Total functions $=2^3=8$; subtract the 2 constant (not onto) functions: $8-2=6$.",
+      "explanation": "Onto means every element of $B$ is the image of at least one element of $A$.<br>Total number of functions from $A$ to $B$ is $n(B)^{n(A)}$, because each element of $A$ has $n(B)$ choices.<br>Total $=2^3=8$.<br>A function is not onto here only if $4$ or $5$ is never used.<br>That happens in 2 ways: all elements go to $4$, or all elements go to $5$.<br>Onto functions $=8-2=6$.",
       "trick": "When $B$ has exactly 2 elements and $A$ has $m$, onto count $=2^m-2$ (all functions minus the 2 constant ones)."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$f(1)=2(1)+3=5$; $g(5)=5^2=25$.",
+      "explanation": "$(gof)(x)$ means $g(f(x))$. Apply $f$ first, then apply $g$ to the result.<br>Step 1: $f(1)=2(1)+3=5$.<br>Step 2: $g(5)=5^2=25$.<br>So $(gof)(1)=25$.<br>Note: if you apply $g$ first, you get $f(g(1))=f(1)=5$. That is $(fog)(1)$, not $(gof)(1)$.",
       "trick": "Composition: evaluate the inner function first, then the outer."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$(fog)(x)=g(x)+2=2x-1$; $(gof)(x)=2f(x)-3=2(x+2)-3=2x+1$. Difference $=(2x-1)-(2x+1)=-2$, a constant.",
+      "explanation": "$(fog)(x)$ means $f(g(x))$: apply $g$ first, then $f$. $(gof)(x)$ means $g(f(x))$: apply $f$ first, then $g$.<br>$(fog)(x)=f(2x-3)=(2x-3)+2=2x-1$.<br>$(gof)(x)=g(x+2)=2(x+2)-3=2x+4-3=2x+1$.<br>Difference $=(2x-1)-(2x+1)$<br>$=2x-1-2x-1=-2$.",
       "trick": "Compute $fog$ and $gof$ separately, then subtract term by term."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Let $y=(2x-1)/3\\Rightarrow 3y=2x-1\\Rightarrow x=(3y+1)/2$. So $f^{-1}(x)=(3x+1)/2$.",
+      "explanation": "The inverse function $f^{-1}$ takes the output $y$ back to the input $x$. To find it, put $y=f(x)$ and solve for $x$.<br>$y=\\dfrac{2x-1}{3}$<br>Multiply by 3: $3y=2x-1$.<br>Add 1: $3y+1=2x$.<br>Divide by 2: $x=\\dfrac{3y+1}{2}$.<br>Write $x$ in place of $y$: $f^{-1}(x)=\\dfrac{3x+1}{2}$.<br>Check: $f(2)=1$ and $f^{-1}(1)=\\dfrac{4}{2}=2$.",
       "trick": "Swap $x,y$ in $y=f(x)$ and solve for $y$ to get $f^{-1}$."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Standard result: the inverse of a composition reverses the order, $(gof)^{-1}=f^{-1}og^{-1}$.",
+      "explanation": "A bijection is a function that is one-one and onto, so it has an inverse.<br>$gof$ means $f$ acts first and takes $a$ to $b$. Then $g$ takes $b$ to $c$.<br>So $f(a)=b$ and $g(b)=c$.<br>To go back from $c$ to $a$, undo the last step first.<br>First $g^{-1}(c)=b$, then $f^{-1}(b)=a$.<br>So $(gof)^{-1}(c)=f^{-1}(g^{-1}(c))$, which means $(gof)^{-1}=f^{-1}og^{-1}$.<br>The option $g^{-1}of^{-1}$ is wrong because $f^{-1}$ acts on $B$, but we start from an element of $C$.",
       "trick": "Inverse of a composite reverses order: $(gof)^{-1}=f^{-1}og^{-1}$."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Need $a*e=a\\Rightarrow a+e-ae=a\\Rightarrow e(1-a)=0$ for all $a$, so $e=0$. Check: $a*0=a+0-0=a$. Identity is 0.",
+      "explanation": "The identity element $e$ is the element that changes nothing: $a*e=a$ and $e*a=a$ for every $a$.<br>Put $b=e$ in the rule $a*b=a+b-ab$:<br>$a+e-ae=a$<br>$e-ae=0$<br>$e(1-a)=0$<br>This must hold for every integer $a$, also when $1-a$ is not zero. So $e=0$.<br>Check: $a*0=a+0-0=a$ and $0*a=0+a-0=a$.<br>The identity element is $0$.",
       "trick": "Set $a*e=a$ for all $a$ and solve for $e$ to find the identity."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$a*b=ab/2=ba/2=b*a$ (commutative). $(a*b)*c=(ab/2)*c=abc/4$ and $a*(b*c)=a*(bc/2)=abc/4$, equal (associative).",
+      "explanation": "Commutative means the order does not matter: $a*b=b*a$. Associative means the grouping does not matter: $(a*b)*c=a*(b*c)$.<br>Commutative: $a*b=\\dfrac{ab}{2}$ and $b*a=\\dfrac{ba}{2}$. These are equal because $ab=ba$. Yes.<br>Associative, left side: $(a*b)*c=\\dfrac{ab}{2}*c=\\dfrac{1}{2}\\cdot\\dfrac{ab}{2}\\cdot c=\\dfrac{abc}{4}$.<br>Right side: $a*(b*c)=a*\\dfrac{bc}{2}=\\dfrac{1}{2}\\cdot a\\cdot\\dfrac{bc}{2}=\\dfrac{abc}{4}$.<br>Both sides are equal. Yes.<br>So $*$ is commutative and associative.",
       "trick": "Check $a*b=b*a$ for commutative, expand both groupings for associative."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$a-a=0$ divisible by 5 (reflexive); $a-b$ divisible $\\Rightarrow b-a=-(a-b)$ divisible (symmetric); $a-b,b-c$ divisible $\\Rightarrow a-c=(a-b)+(b-c)$ divisible (transitive). Equivalence relation.",
+      "explanation": "An equivalence relation is reflexive, symmetric and transitive. \"Divisible by 5\" means the number is $5k$ for some integer $k$.<br>Reflexive: $a-a=0=5\\times 0$, so $aRa$. Yes.<br>Symmetric: if $a-b=5k$, then $b-a=-5k=5(-k)$, so $bRa$. Yes.<br>Transitive: if $a-b=5k$ and $b-c=5m$, add them. $(a-b)+(b-c)=a-c=5(k+m)$, so $aRc$. Yes.<br>All three hold, so $R$ is an equivalence relation.",
       "trick": "Divisibility-by-$k$ relations are always reflexive, symmetric, transitive."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "A relation is any subset of $A\\times A$, which has $n^2$ elements, giving $2^{n^2}$ subsets.",
+      "explanation": "A relation on $A$ is any subset of $A\\times A$, the set of all ordered pairs $(a,b)$ with $a,b\\in A$.<br>$A$ has $n$ elements, so $A\\times A$ has $n\\times n=n^2$ pairs.<br>A set with $m$ elements has $2^m$ subsets, because each element is either taken or left out.<br>Here $m=n^2$.<br>So the number of relations is $2^{n^2}$.<br>Note: $n^2$ is the number of pairs, not the number of relations.",
       "trick": "Relations = subsets of $A\\times A$ ($n^2$ pairs), so count is $2^{n^2}$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$|a-a|=0\\le2$ (reflexive); $|a-b|=|b-a|$ (symmetric); but take $a=1,b=3,c=5$: $|1-3|=2$, $|3-5|=2$, yet $|1-5|=4>2$, so not transitive.",
+      "explanation": "$|a-b|$ is the distance between $a$ and $b$. Two integers are related if they are at most 2 apart.<br>Reflexive: $|a-a|=0\\le 2$, so every $a$ is related to itself. Yes.<br>Symmetric: $|a-b|=|b-a|$, so if $a$ is related to $b$, then $b$ is related to $a$. Yes.<br>Transitive (if $a$ is related to $b$ and $b$ to $c$, then $a$ must be related to $c$): try $a=1,b=3,c=5$.<br>$|1-3|=2$ and $|3-5|=2$ are allowed, but $|1-5|=4$ is more than 2. So this fails.<br>$R$ is reflexive and symmetric but not transitive.",
       "trick": "Find one counterexample chain (small numbers) to kill transitivity fast."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$f(-1)=f(1)=1$ so not one-one; negative reals are never attained, so not onto.",
+      "explanation": "$|x|$ is the size of $x$ without its sign, so $|x|\\ge 0$ always.<br>One-one means different inputs give different outputs. But $f(1)=1$ and $f(-1)=1$, so $f$ is not one-one.<br>Onto means every number in the codomain $\\mathbb{R}$ is an output. But $|x|$ is never negative, so a number like $-1$ is never an output. So $f$ is not onto.<br>So $f$ is neither one-one nor onto.",
       "trick": "$|x|$ is even ($f(-x)=f(x)$) so never one-one; negatives never hit."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\text{HCF}(a,b)=\\text{HCF}(b,a)$ (commutative) and $\\text{HCF}(\\text{HCF}(a,b),c)=\\text{HCF}(a,\\text{HCF}(b,c))$ (associative).",
+      "explanation": "HCF is the highest common factor, the largest number that divides all the given numbers.<br>Commutative means $a*b=b*a$. The common factors of $a$ and $b$ do not depend on the order, so $\\text{HCF}(a,b)=\\text{HCF}(b,a)$. Yes.<br>Associative means $(a*b)*c=a*(b*c)$. Both sides give the largest number that divides all three of $a$, $b$ and $c$, so they are equal. Yes.<br>Example with $12,18,8$: $(12*18)*8=\\text{HCF}(6,8)=2$ and $12*(18*8)=\\text{HCF}(12,2)=2$.<br>So $*$ is commutative and associative.",
       "trick": "HCF/GCD/LCM operations are always commutative and associative."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$f$ is a bijection (a 3-cycle), so it is invertible. Since $f(1)=2$, $f^{-1}(2)=1$; since $f(2)=3$, $f^{-1}(3)=2$; since $f(3)=1$, $f^{-1}(1)=3$.",
+      "explanation": "The inverse $f^{-1}$ reverses the function: if $f(a)=b$, then $f^{-1}(b)=a$. It exists only when $f$ is one-one and onto.<br>The outputs of $f$ are $2,3,1$. They are all different, so $f$ is one-one. They cover all of $\\{1,2,3\\}$, so $f$ is onto. So $f^{-1}$ exists.<br>$f(3)=1$ gives $f^{-1}(1)=3$.<br>$f(1)=2$ gives $f^{-1}(2)=1$.<br>$f(2)=3$ gives $f^{-1}(3)=2$.<br>So $f^{-1}(1)=3,\\ f^{-1}(2)=1,\\ f^{-1}(3)=2$.",
       "trick": "Read the mapping backward: $f(a)=b\\Rightarrow f^{-1}(b)=a$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Every element relates to itself (reflexive); $(1,2),(2,1)$ pair symmetrically; and $(1,2),(2,1)\\Rightarrow(1,1)$ holds, so it is transitive too. Hence an equivalence relation.",
+      "explanation": "An equivalence relation is reflexive, symmetric and transitive. Check each one.<br>Reflexive (every element is related to itself): $(1,1),(2,2),(3,3),(4,4)$ are all in $R$. Yes.<br>Symmetric (if $(a,b)$ is in $R$, so is $(b,a)$): $(1,2)$ and $(2,1)$ are both in $R$. Yes.<br>Transitive (if $(a,b)$ and $(b,c)$ are in $R$, so is $(a,c)$): $(1,2),(2,1)$ need $(1,1)$, and $(2,1),(1,2)$ need $(2,2)$. Both are in $R$. Yes.<br>So $R$ is an equivalence relation.",
       "trick": "Verify reflexive, symmetric, transitive directly from the listed pairs."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Every $a$ divides itself (reflexive); if $a|b$ and $b|c$ then $a|c$ (transitive); but $2|4$ does not mean $4|2$, so not symmetric.",
+      "explanation": "$a$ divides $b$ (written $a|b$) means $b=ka$ for some natural number $k$.<br>Reflexive: $a=1\\times a$, so every $a$ divides itself. Yes.<br>Symmetric (if $a|b$ then $b|a$): $2$ divides $4$, but $4$ does not divide $2$. No.<br>Transitive: if $b=ka$ and $c=mb$, then $c=mka$, so $a$ divides $c$. Yes.<br>For example, $2|4$ and $4|12$, and also $2|12$.<br>So $R$ is reflexive and transitive but not symmetric.",
       "trick": "'Divides' is reflexive and transitive, but $2|4$ does not give $4|2$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$x^3$ is strictly increasing so it is one-one, and as $x$ ranges over $\\mathbb{R}$, $x^3$ takes every real value, so it is onto.",
+      "explanation": "One-one means different inputs give different outputs. Onto means every real number is the output of some input.<br>One-one: $x^3$ always increases as $x$ increases, so two different inputs never give the same output. For example, $2^3=8$ but $(-2)^3=-8$. Yes.<br>Onto: take any real $y$ and solve $x^3=y$. This gives $x=\\sqrt[3]{y}$.<br>Every real number, even a negative one, has a real cube root. For example, $\\sqrt[3]{-8}=-2$. So every $y$ is reached. Yes.<br>So $f$ is both one-one and onto.",
       "trick": "Odd-power monomials $x^{2k+1}$ are always bijections on $\\mathbb{R}$."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$f$ is a bijection on $\\mathbb{R}$ (strictly decreasing, covers all reals). Setting $y=5-x$ gives $x=5-y$, so $f^{-1}(x)=5-x$, i.e. $f$ is its own inverse.",
+      "explanation": "A function is invertible (has an inverse) only if it is one-one and onto.<br>One-one: if $5-x_1=5-x_2$, then $x_1=x_2$. Yes.<br>Onto: for any real $y$, $y=5-x$ gives $x=5-y$, which is a real number. Yes.<br>So $f$ is invertible.<br>The inverse takes $y$ back to $x$, and we found $x=5-y$.<br>Write $x$ in place of $y$: $f^{-1}(x)=5-x$.<br>Check: $f(2)=3$ and $f^{-1}(3)=5-3=2$. The option $x-5$ would give $-2$, which is wrong.",
       "trick": "Self-inverse check: solve $y=f(x)$ for $x$; same form means $f=f^{-1}$."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Number of one-one functions $=\\ ^4P_3=4\\times3\\times2=24$.",
+      "explanation": "One-one means different elements of $A$ go to different elements of $B$, so no image can be used twice.<br>Choose the images one at a time. $B$ has 4 elements.<br>Element $1$ has 4 choices.<br>Element $2$ has 3 choices left.<br>Element $3$ has 2 choices left.<br>Number of one-one functions $=4\\times3\\times2=24$.<br>This is the formula ${}^nP_r$ with $n=n(B)=4$ and $r=n(A)=3$, so ${}^4P_3=24$.<br>Note: $4^3=64$ counts all functions, not only the one-one functions.",
       "trick": "Count one-one functions with permutations: $^{n(B)}P_{n(A)}$."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$g(3)=3-1=2$, then $f(2)=2^2+1=5$.",
+      "explanation": "$(fog)(x)$ means $f(g(x))$. Apply $g$ first, then apply $f$ to the result.<br>Step 1: $g(3)=3-1=2$.<br>Step 2: $f(2)=2^2+1=5$.<br>So $(fog)(3)=5$.<br>Note: if you apply $f$ first, you get $g(f(3))=g(10)=9$. That is $(gof)(3)$, not $(fog)(3)$.",
       "trick": "Innermost first: find $g(3)$, then apply $f$ to that result."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$fog(x)=2\\cdot\\dfrac{x-1}{2}+1=x-1+1=x$ and $gof(x)=\\dfrac{(2x+1)-1}{2}=x$, so $g=f^{-1}$.",
+      "explanation": "$g$ is the inverse of $f$ if each one undoes the other. That means $f(g(x))=x$ and $g(f(x))=x$.<br>$fog(x)=f(g(x))=2\\left(\\dfrac{x-1}{2}\\right)+1=(x-1)+1=x$.<br>$gof(x)=g(f(x))=\\dfrac{(2x+1)-1}{2}=\\dfrac{2x}{2}=x$.<br>Both give $x$, so $g$ is the inverse of $f$.<br>The options $gof(x)=x+1$ and $fog(x)=2x+2$ are wrong because both are equal to $x$. Both functions are defined for all real $x$, so there is no domain restriction.",
       "trick": "Confirm $f(g(x))=x$ and $g(f(x))=x$ to identify an inverse pair."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Identity element $e=0$ since $a*0=a$. Solve $a*b=0$: $a+b+ab=0\\Rightarrow b(1+a)=-a\\Rightarrow b=\\dfrac{-a}{1+a}$.",
+      "explanation": "The identity $e$ is the element with $a*e=a$. The inverse of $a$ is the element $b$ with $a*b=e$.<br>Step 1, find $e$: $a+e+ae=a$ gives $e(1+a)=0$. This must hold for every $a$, so $e=0$.<br>Step 2, find $b$: put $a*b=0$.<br>$a+b+ab=0$<br>$b+ab=-a$<br>$b(1+a)=-a$<br>$b=\\dfrac{-a}{1+a}$<br>We can divide by $1+a$ because $a\\ne -1$.<br>Note: $-a$ is the inverse for ordinary addition, not for this operation.",
       "trick": "Find the identity first, then solve $a*b=e$ for $b$ to get the inverse."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "On a finite set, an onto function to itself is automatically one-one and hence bijective, so it IS invertible, making option C (which claims it need not be invertible) the false statement.",
+      "explanation": "Fact: for a function from a finite set to itself, one-one and onto always go together. If one is true, the other is also true.<br>Reason: if the set has $n$ elements and all $n$ are used as images (onto), then no two inputs can share an image, so it is one-one.<br>A function that is one-one and onto is a bijection, and every bijection is invertible (has an inverse).<br>So an onto function from a finite set to itself must be invertible.<br>The statement that says it \"need not be invertible\" is the incorrect one.<br>The other three are true: the same fact makes a one-one function onto here, the composition of two one-one functions is one-one, and the composition of two onto functions is onto.",
       "trick": "On a finite set: one-one $\\iff$ onto $\\iff$ bijective $\\iff$ invertible."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Similarity of triangles is reflexive, symmetric, and transitive, so it is an equivalence relation.",
+      "explanation": "Two triangles are similar if their corresponding angles are equal. They have the same shape, but the size can differ.<br>Reflexive: every triangle has the same angles as itself, so $T_1$ is similar to $T_1$. Yes.<br>Symmetric: if $T_1$ is similar to $T_2$, their angles are equal, so $T_2$ is similar to $T_1$. Yes.<br>Transitive: if $T_1$ has the same angles as $T_2$, and $T_2$ has the same angles as $T_3$, then $T_1$ has the same angles as $T_3$. Yes.<br>A relation with all three properties is an equivalence relation, so $R$ is one.",
       "trick": "Similarity/congruence of shapes is always an equivalence relation."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$A\\times A$ has 9 pairs; the 3 diagonal pairs must be included (fixed), and each of the remaining $9-3=6$ pairs is free, giving $2^6$ reflexive relations.",
+      "explanation": "A relation on $A$ is a subset of $A\\times A$. It is reflexive if it contains $(a,a)$ for every $a$ in $A$.<br>$A\\times A$ has $3\\times3=9$ pairs.<br>The 3 pairs $(1,1),(2,2),(3,3)$ must be present. There is no choice for them.<br>The other $9-3=6$ pairs are free. Each one can be in or out, so each has 2 choices.<br>Number of reflexive relations $=2\\times2\\times2\\times2\\times2\\times2=2^6$.<br>Note: $2^9$ counts all relations on $A$, not only the reflexive ones.",
       "trick": "Reflexive relations: diagonal fixed, remaining $n^2-n$ pairs free $\\Rightarrow2^{n^2-n}$."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For any integers $a,b$, $a-b$ is always an integer, so every pair is related. This makes $R=\\mathbb{Z}\\times\\mathbb{Z}$, which is trivially reflexive, symmetric and transitive.",
+      "explanation": "When you subtract one integer from another, the answer is always an integer. So the condition is true for every pair $(a,b)$, and every integer is related to every integer.<br>Reflexive: $a-a=0$ is an integer. Yes.<br>Symmetric: if $a-b$ is an integer, then $b-a$ is also an integer. Yes.<br>Transitive: $a-c$ is an integer for any integers $a$ and $c$, so $(a,c)$ is always in $R$. Yes.<br>All three hold, so $R$ is an equivalence relation.<br>The options with \"only\" are wrong because $R$ has all three properties.",
       "trick": "If every pair satisfies the condition, $R=A\\times A$, trivially an equivalence."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$f(2)=\\dfrac{2}{5}$ and $f(1/2)=\\dfrac{1/2}{5/4}=\\dfrac{2}{5}$, so $f$ is not one-one. Also the range of $f$ is $[-1/2,1/2]$, not all of $\\mathbb{R}$, so not onto.",
+      "explanation": "One-one means different inputs give different outputs. Onto means every real number is an output.<br>One-one: $f(2)=\\dfrac{2}{4+1}=\\dfrac{2}{5}$.<br>$f\\left(\\dfrac12\\right)=\\dfrac{1/2}{1/4+1}=\\dfrac{1/2}{5/4}=\\dfrac{1}{2}\\times\\dfrac{4}{5}=\\dfrac{2}{5}$.<br>Two different inputs give the same output, so $f$ is not one-one.<br>Onto: try to get the output $1$. $\\dfrac{x}{x^2+1}=1$ gives $x^2-x+1=0$.<br>Its discriminant is $b^2-4ac=1-4=-3$, which is negative, so there is no real $x$. So $1$ is never an output and $f$ is not onto.<br>So $f$ is neither one-one nor onto.",
       "trick": "Test $f(a)=f(1/a)$ to catch non-one-one; find the range to test onto."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$2*3=8$ but $3*2=9$, so it is not commutative; also $(2*2)*3=4^3=64$ but $2*(2*3)=2^8=256$, so not associative either. It is closed since $a^b\\in\\mathbb{N}$.",
+      "explanation": "To show that a property fails, one example is enough.<br>Commutative means $a*b=b*a$. But $2*3=2^3=8$ and $3*2=3^2=9$. These are different, so it fails.<br>Associative means $(a*b)*c=a*(b*c)$. Take $a=2,b=2,c=3$.<br>$(2*2)*3=(2^2)^3=4^3=64$.<br>$2*(2*3)=2^{(2^3)}=2^8=256$.<br>These are different, so it fails.<br>Closure means the answer stays in $\\mathbb{N}$. A natural number raised to a natural power is a natural number, so closure holds.<br>So both commutativity and associativity fail.",
       "trick": "Try small numbers like $2,3$ to disprove commutativity and associativity fast."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$f(3)=4$, so $f^{-1}(4)=3$.",
+      "explanation": "The inverse $f^{-1}$ reverses the function: if $f(a)=b$, then $f^{-1}(b)=a$.<br>So $f^{-1}(4)$ is the input whose output is $4$.<br>From the list, $f(3)=4$.<br>So $f^{-1}(4)=3$.<br>Note: $2$ is wrong because $f(4)=2$ gives $f^{-1}(2)=4$, not $f^{-1}(4)$.",
       "trick": "Read the mapping in reverse: $f(3)=4\\Rightarrow f^{-1}(4)=3$."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The identity relation $\\{(a,a):a\\in A\\}$ trivially satisfies all three properties, so both A and R are true and R correctly explains A.",
+      "explanation": "The identity relation on $A$ relates each element only to itself: $\\{(a,a):a\\in A\\}$. For $A=\\{1,2\\}$ it is $\\{(1,1),(2,2)\\}$.<br>Reflexive: every $(a,a)$ is present. Yes.<br>Symmetric: reversing $(a,a)$ gives $(a,a)$ again. Yes.<br>Transitive: the only chain is $(a,a),(a,a)$, and it needs $(a,a)$, which is present. Yes.<br>So R is true.<br>An equivalence relation is a relation that has these three properties, so A is also true.<br>R is exactly the reason why A is true, so R is the correct explanation of A.",
       "trick": "Identity relation $\\{(a,a)\\}$ trivially satisfies R, S, T: always equivalence."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "A binary operation is a function from $A\\times A$ (9 elements) to $A$ (3 choices each), giving $3^9$ possible binary operations.",
+      "explanation": "A binary operation on $A$ takes each ordered pair $(a,b)$ of elements of $A$ and gives one element of $A$. So it is a function from $A\\times A$ to $A$.<br>Number of pairs in $A\\times A=3\\times3=9$.<br>The result for each pair can be any of the 3 elements of $A$, so each pair has 3 choices.<br>Multiply the choices for all 9 pairs: $3\\times3\\times\\dots\\times3$ (9 times) $=3^9$.<br>In general, a set with $n$ elements has $n^{n^2}$ binary operations.<br>Note: $2^9$ is the number of relations on $A$, not operations.",
       "trick": "Binary operations on a set of size $n$: total $n^{n^2}$ (functions $A\\times A\\to A$)."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "On $\\left[-\\pi/2,\\pi/2\\right]$, $\\sin x$ is strictly increasing (one-one) and its range is exactly $[-1,1]$ (onto), so it is a bijection. This is the basis for defining $\\sin^{-1}x$.",
+      "explanation": "A bijection is a function that is both one-one (different inputs give different outputs) and onto (every element of the codomain is an output).<br>One-one: as $x$ goes from $-\\dfrac{\\pi}{2}$ to $\\dfrac{\\pi}{2}$, $\\sin x$ keeps increasing, so no value repeats. Yes.<br>Onto: $\\sin\\left(-\\dfrac{\\pi}{2}\\right)=-1$ and $\\sin\\dfrac{\\pi}{2}=1$. The graph has no breaks, so $\\sin x$ takes every value from $-1$ to $1$. This is the whole codomain $[-1,1]$. Yes.<br>So $f$ is a bijection.<br>This is why $\\sin^{-1}x$ is defined using this interval.",
       "trick": "$\\sin x$ on $[-\\pi/2,\\pi/2]$ is strictly increasing with range $[-1,1]$, a bijection."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Every $x\\le 0$ maps to $0$, so $f(-1)=f(-2)=0$ shows $f$ is not one-one. For $x>0$, $f(x)=2x>0$, and for $x\\le0$, $f(x)=0$; so the range is $[0,\\infty)$ and every negative real is never attained, so $f$ is not onto either.",
+      "explanation": "One-one means different inputs give different outputs. Onto means every number in the codomain $\\mathbb{R}$ is an output.<br>One-one: for $x\\le 0$ the output is always $0$. So $f(-1)=0$ and $f(-2)=0$. Two inputs give the same output, so $f$ is not one-one.<br>Onto: for $x>0$, $f(x)=2x$ is positive. For $x\\le 0$, $f(x)=0$.<br>So the output is never negative. For example, $-1$ is never reached, so $f$ is not onto.<br>So $f$ is neither one-one nor onto.",
       "trick": "A whole region collapsing to one value kills one-one; an unreached codomain part kills onto."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Function composition always satisfies $(f\\circ g)\\circ h=f\\circ(g\\circ h)$ (associative), but in general $f\\circ g\\ne g\\circ f$ (not commutative), e.g. $f(x)=x+1,g(x)=x^2$.",
+      "explanation": "Composition means applying one function after another: $(f\\circ g)(x)=f(g(x))$.<br>Associative means the grouping does not matter. Both $((f\\circ g)\\circ h)(x)$ and $(f\\circ(g\\circ h))(x)$ mean $f(g(h(x)))$: first $h$, then $g$, then $f$. So composition is associative.<br>Commutative means the order does not matter. Test with $f(x)=x+1$ and $g(x)=x^2$.<br>$(f\\circ g)(x)=f(x^2)=x^2+1$.<br>$(g\\circ f)(x)=g(x+1)=(x+1)^2=x^2+2x+1$.<br>These are different, so composition is not commutative in general.<br>So $*$ is associative but not commutative in general.",
       "trick": "Function composition is always associative, but rarely commutative."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The number of relations from $A$ to $B$ is $2^{n(A)\\,n(B)}$. Here $4096=2^{12}$, so $3\\,n(B)=12$ and $n(B)=4$.",
+      "explanation": "A relation from $A$ to $B$ is any subset of $A\\times B$, the set of all pairs $(a,b)$.<br>$A\\times B$ has $n(A)\\times n(B)$ pairs, and each pair can be in or out. So the number of relations is $2^{n(A)\\times n(B)}$.<br>Here $n(A)=3$, so $2^{3\\times n(B)}=4096$.<br>Write $4096$ as a power of 2: $2^{10}=1024$ and $1024\\times4=4096$, so $4096=2^{12}$.<br>Compare the powers: $3\\times n(B)=12$.<br>So $n(B)=4$.",
       "trick": "Write the number of relations as a power of 2. The power is $n(A)\\times n(B)$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$f(x)=(x-3)^2+2$. Since $x=3$ lies in $[1,\\infty)$, the least value is $2$. The values increase without limit, so the range is $[2,\\infty)$.",
+      "explanation": "The range is the set of all output values. For a quadratic, complete the square to find its least value.<br>Half of $6$ is $3$, and $(x-3)^2=x^2-6x+9$.<br>So $x^2-6x+11=(x^2-6x+9)+2=(x-3)^2+2$.<br>A square is never negative, so $f(x)\\ge 2$. The value $2$ comes when $x=3$, and $3$ is in the domain $[1,\\infty)$.<br>As $x$ grows, $f(x)$ increases without limit.<br>So the range is $[2,\\infty)$.<br>Note: $f(1)=1-6+11=6$ is the value at the starting point, but it is not the least value. So $[6,\\infty)$ is wrong.",
       "trick": "Complete the square, then check that the turning point lies inside the domain."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Let $y=\\dfrac{2x+1}{x-4}$. Then $x(y-2)=4y+1$, so $x=\\dfrac{4y+1}{y-2}$. This exists for every real $y$ except $y=2$. So the range is $\\mathbb{R}-\\{2\\}$, and an onto function has $B$ equal to its range.",
+      "explanation": "Onto means every element of $B$ is an output, so $B$ must be equal to the range of $f$. To find the range, put $y=f(x)$ and solve for $x$.<br>$y=\\dfrac{2x+1}{x-4}$<br>$y(x-4)=2x+1$<br>$xy-4y=2x+1$<br>$xy-2x=4y+1$<br>$x(y-2)=4y+1$<br>$x=\\dfrac{4y+1}{y-2}$<br>The denominator cannot be zero, so $y\\ne 2$. Every other real $y$ has an $x$.<br>So $B=\\mathbb{R}-\\{2\\}$.<br>Note: $4$ is the value removed from the domain, not from the range.",
       "trick": "For $\\dfrac{ax+b}{cx+d}$ with $c\\ne 0$ and $ad\\ne bc$, the value never taken is $\\dfrac{a}{c}$."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Let $y=\\dfrac{4x+3}{6x-4}$. Then $6xy-4y=4x+3$, so $x(6y-4)=4y+3$ and $x=\\dfrac{4y+3}{6y-4}$. So $f^{-1}(x)=\\dfrac{4x+3}{6x-4}$, which is $f$ itself.",
+      "explanation": "The inverse $f^{-1}$ takes the output $y$ back to the input $x$. Put $y=f(x)$ and solve for $x$.<br>$y=\\dfrac{4x+3}{6x-4}$<br>Cross multiply: $y(6x-4)=4x+3$.<br>Expand: $6xy-4y=4x+3$.<br>Take the $x$ terms to one side: $6xy-4x=4y+3$.<br>Take $x$ common: $x(6y-4)=4y+3$.<br>So $x=\\dfrac{4y+3}{6y-4}$.<br>Write $x$ in place of $y$: $f^{-1}(x)=\\dfrac{4x+3}{6x-4}$. This is the same as $f(x)$, so $f$ is its own inverse.",
       "trick": "For $f(x)=\\dfrac{ax+b}{cx+d}$ with $a+d=0$ and $ad\\ne bc$, $f$ is its own inverse."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Total functions $=5^3=125$. One-one functions $={}^5P_3=5\\times4\\times3=60$. Functions that are not one-one $=125-60=65$.",
+      "explanation": "Count all the functions, then subtract the one-one functions.<br>All functions: each of the 3 elements of $A$ can go to any of the 5 elements of $B$. Total $=5\\times5\\times5=5^3=125$.<br>One-one functions: different elements of $A$ must go to different elements of $B$. The first has 5 choices, the second has 4 left, and the third has 3 left.<br>One-one count $={}^5P_3=5\\times4\\times3=60$.<br>Not one-one $=125-60=65$.",
       "trick": "Total functions from $A$ to $B$ is $n(B)^{n(A)}$. For \"not one-one\", subtract the one-one count from the total."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Reflexive means all 4 pairs $(a,a)$ must be present. The other 12 pairs form 6 groups of the type $\\{(a,b),(b,a)\\}$. For symmetry, each group is fully in or fully out. So the number is $2^6$.",
+      "explanation": "A relation on $A$ is a set of pairs chosen from $A\\times A$, which has $4\\times4=16$ pairs.<br>Reflexive means all 4 pairs of the type $(a,a)$ must be present. There is no choice for them.<br>That leaves $16-4=12$ pairs with $a\\ne b$.<br>Symmetric means if $(a,b)$ is present, then $(b,a)$ is also present. So these 12 pairs go together in twos, like $(1,2)$ with $(2,1)$. This gives $12\\div2=6$ groups.<br>Each group is either in or out, so it has 2 choices.<br>Number of relations $=2^6$.",
       "trick": "Reflexive and symmetric relations on $n$ elements: $2^{n(n-1)/2}$. All symmetric relations: $2^{n(n+1)/2}$."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$(2x+3)^2=4x^2+12x+9$, so $4x^2+12x+7=(2x+3)^2-2$. Since $g(2x+3)=(2x+3)^2-2$, we get $g(x)=x^2-2$.",
+      "explanation": "$(gof)(x)$ means $g(f(x))$, so here $g(2x+3)=4x^2+12x+7$.<br>To find $g$, write the right side using $2x+3$.<br>Use $(a+b)^2=a^2+2ab+b^2$: $(2x+3)^2=4x^2+12x+9$.<br>We need $7$ in place of $9$, so subtract 2: $4x^2+12x+7=(2x+3)^2-2$.<br>So $g(2x+3)=(2x+3)^2-2$. This says $g$ squares its input and then subtracts 2.<br>So $g(x)=x^2-2$.<br>Check with $x=0$: $f(0)=3$ and $g(3)=9-2=7$. The given expression at $x=0$ is also $7$.",
       "trick": "To find $g$ from $gof$, write the given expression in terms of $f(x)$. Then replace $f(x)$ by $x$."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$y=9x^2+6x-5=(3x+1)^2-6$. So $(3x+1)^2=y+6$. Since $x\\ge 0$, $3x+1$ is positive, so $3x+1=\\sqrt{y+6}$ and $x=\\dfrac{\\sqrt{y+6}-1}{3}$.",
+      "explanation": "The inverse takes $y$ back to $x$. Put $y=f(x)$ and solve for $x$ by completing the square.<br>$(3x+1)^2=9x^2+6x+1$, so $9x^2+6x=(3x+1)^2-1$.<br>$y=9x^2+6x-5=(3x+1)^2-1-5=(3x+1)^2-6$<br>$(3x+1)^2=y+6$<br>Take the square root. The domain has $x\\ge 0$, so $3x+1$ is positive and we use only the positive root: $3x+1=\\sqrt{y+6}$.<br>$3x=\\sqrt{y+6}-1$<br>$x=\\dfrac{\\sqrt{y+6}-1}{3}$<br>So $f^{-1}(y)=\\dfrac{\\sqrt{y+6}-1}{3}$. The option with $-\\sqrt{y+6}$ gives a negative $x$, which is not in the domain.",
       "trick": "Complete the square to find the inverse of a quadratic. Use the domain to choose the sign of the root."
     },
     {

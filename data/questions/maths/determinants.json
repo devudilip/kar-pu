@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$ad-bc = 2\\times5-3\\times4=10-12=-2$.",
+      "explanation": "Formula for a $2\\times2$ determinant: $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$ (main diagonal product minus the other diagonal product).<br>Here $a=2,\\ b=3,\\ c=4,\\ d=5$.<br>Value $=2\\times5-3\\times4$<br>$=10-12=-2$.",
       "trick": "2×2 determinant: $ad-bc$. Mind the sign."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$x^2-6=0\\Rightarrow x=\\pm\\sqrt6$.",
+      "explanation": "Formula for a $2\\times2$ determinant: $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$.<br>Here the value is $x\\times x-2\\times3=x^2-6$.<br>The question says this is $0$, so $x^2-6=0$.<br>$x^2=6$.<br>Take the square root, keeping both signs: $x=\\pm\\sqrt6$.",
       "trick": "Expand into a quadratic in $x$ and take $\\pm$ roots."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$|kA|=k^n|A|$ for $n\\times n$; here $n=3$, so $|3A|=3^3\\times5=27\\times5=135$.",
+      "explanation": "Rule: $|kA|=k^n|A|$, where $k$ is a number and $n$ is the order of the square matrix $A$.<br>Reason: $kA$ has every row multiplied by $k$, and each of the $n$ rows gives out one factor $k$.<br>Here $k=3,\\ n=3,\\ |A|=5$.<br>$|3A|=3^3\\times5$<br>$=27\\times5=135$.<br>The option $15$ comes from taking out $3$ only once, which is wrong.",
       "trick": "$|kA|=k^n|A|$. Cube the scalar for a $3\\times3$ matrix."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$|AB|=|A||B|=2\\times3=6$.",
+      "explanation": "Product rule: for square matrices of the same order, $|AB|=|A|\\,|B|$. The determinant of a product is the product of the determinants.<br>Here $|A|=2$ and $|B|=3$.<br>$|AB|=2\\times3=6$.",
       "trick": "$|AB|=|A|\\cdot|B|$. Just multiply the two determinants."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Right triangle with legs 4 and 3: Area $=\\dfrac12\\times4\\times3=6$.",
+      "explanation": "The points $(4,0)$ and $(0,3)$ lie on the x-axis and y-axis, and the third point is the origin. So this is a right triangle with the right angle at $(0,0)$.<br>Formula: Area $=\\dfrac12\\times\\text{base}\\times\\text{height}$.<br>Base along the x-axis $=4$. Height along the y-axis $=3$.<br>Area $=\\dfrac12\\times4\\times3=6$ sq units.",
       "trick": "Right-triangle area $=\\tfrac12\\times$base$\\times$height, no determinant needed."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\begin{vmatrix}1&2&1\\\\2&4&1\\\\3&6&1\\end{vmatrix}=1(4-6)-2(2-3)+1(12-12)=-2+2+0=0$, so the area is zero and the points are collinear.",
+      "explanation": "Collinear means the points lie on one straight line. Then the triangle they form has area $0$.<br>Area of a triangle $=\\dfrac12\\left|\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\right|$, so we check whether this determinant is $0$.<br>$\\begin{vmatrix}1&2&1\\\\2&4&1\\\\3&6&1\\end{vmatrix}=1(4\\times1-1\\times6)-2(2\\times1-1\\times3)+1(2\\times6-4\\times3)$<br>$=1(-2)-2(-1)+1(0)$<br>$=-2+2+0=0$.<br>The area is $0$, so the points are collinear.<br>Quick check: each point satisfies $y=2x$.",
       "trick": "Area-determinant $=0$ $\\Rightarrow$ the three points are collinear."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For a diagonal matrix, the inverse is the diagonal matrix of reciprocals: $\\text{diag}(1/2,1/3)$.",
+      "explanation": "Formula: $A^{-1}=\\dfrac{1}{|A|}\\,\\text{adj}\\,A$, and for $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ the adjoint is $\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.<br>$|A|=2\\times3-0\\times0=6$.<br>$\\text{adj}\\,A=\\begin{pmatrix}3&0\\\\0&2\\end{pmatrix}$.<br>$A^{-1}=\\dfrac16\\begin{pmatrix}3&0\\\\0&2\\end{pmatrix}=\\begin{pmatrix}1/2&0\\\\0&1/3\\end{pmatrix}$.<br>Quick way: for a diagonal matrix, replace each diagonal entry by its reciprocal, so $2$ becomes $1/2$ and $3$ becomes $1/3$.",
       "trick": "Diagonal matrix inverse: reciprocal of each diagonal entry."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$|\\text{adj}\\,A|=|A|^{n-1}=4^{3-1}=4^2=16$.",
+      "explanation": "Formula: $|\\text{adj}\\,A|=|A|^{n-1}$, where $\\text{adj}\\,A$ is the adjoint of $A$ and $n$ is the order of $A$.<br>Reason: $A(\\text{adj}\\,A)=|A|I$. Taking determinants, $|A|\\,|\\text{adj}\\,A|=|A|^n$. Then divide by $|A|$.<br>Here $n=3$ and $|A|=4$.<br>$|\\text{adj}\\,A|=4^{3-1}=4^2=16$.",
       "trick": "$|\\text{adj}\\,A|=|A|^{n-1}$. Plug $n$ and $|A|$ in directly."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$6$ is at row 2, column 3. $M_{23}=\\begin{vmatrix}1&2\\\\7&8\\end{vmatrix}=8-14=-6$. $C_{23}=(-1)^{2+3}M_{23}=(-1)(-6)=6$.",
+      "explanation": "Formula: cofactor $C_{ij}=(-1)^{i+j}M_{ij}$. Here $i$ is the row, $j$ is the column, and $M_{ij}$ is the minor (the determinant left after deleting row $i$ and column $j$).<br>The element $6$ is in row 2, column 3.<br>Delete row 2 and column 3: $M_{23}=\\begin{vmatrix}1&2\\\\7&8\\end{vmatrix}=1\\times8-2\\times7=-6$.<br>$C_{23}=(-1)^{2+3}M_{23}=(-1)(-6)=6$.<br>The option $-6$ is the minor, before the sign is applied.",
       "trick": "Cofactor $=(-1)^{i+j}\\times$minor. Watch the sign flip."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, adjoint is $\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}=\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}$.",
+      "explanation": "The adjoint is the transpose of the matrix of cofactors.<br>For a $2\\times2$ matrix this gives a rule: the adjoint of $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ is $\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$. Swap the main diagonal entries and change the signs of the other two.<br>Here $a=1,\\ b=2,\\ c=3,\\ d=4$.<br>Swap $1$ and $4$. Change $2$ to $-2$ and $3$ to $-3$.<br>$\\text{adj}(A)=\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}$.",
       "trick": "$\\text{adj}\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$. Swap and negate."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The determinant $\\begin{vmatrix}2&3\\\\4&6\\end{vmatrix}=12-12=0$, and the second equation is exactly twice the first, so the equations are consistent with infinitely many solutions.",
+      "explanation": "Rule: two equations have a unique solution only if the determinant $\\Delta$ of the coefficients of $x$ and $y$ is not $0$. If $\\Delta=0$, there is either no solution or infinitely many.<br>$\\Delta=\\begin{vmatrix}2&3\\\\4&6\\end{vmatrix}=2\\times6-3\\times4=0$, so the solution is not unique.<br>Now compare the equations: $2\\times(2x+3y=5)$ gives $4x+6y=10$, which is the second equation.<br>Both equations are the same line, so every point on that line is a solution.<br>The system has infinitely many solutions.",
       "trick": "$\\Delta=0$ and one equation is a multiple of the other $\\Rightarrow$ infinite solutions."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Taking determinants: $|A|^2=|A|$. Since $|A|\\ne0$, dividing by $|A|$ gives $|A|=1$.",
+      "explanation": "Product rule: $|AB|=|A|\\,|B|$. So $|A^2|=|A|\\,|A|=|A|^2$.<br>Take determinants on both sides of $A^2=A$: $|A|^2=|A|$.<br>Bring to one side: $|A|\\,(|A|-1)=0$.<br>So $|A|=0$ or $|A|=1$.<br>The question says $|A|\\ne0$, so $|A|=1$.",
       "trick": "Take determinants of both sides: $|A|^2=|A|\\Rightarrow|A|=1$ when $|A|\\ne0$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "This is the Vandermonde determinant $=(a-b)(b-c)(c-a)$, which is nonzero whenever $a,b,c$ are all distinct. So the determinant being 0 is impossible under that condition.",
+      "explanation": "Known result: $\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^2&b^2&c^2\\end{vmatrix}=(a-b)(b-c)(c-a)$.<br>A product is $0$ only when at least one factor is $0$.<br>So the determinant is $0$ only if $a=b$, or $b=c$, or $c=a$.<br>But $a,b,c$ are distinct, which means no two are equal. So no factor is $0$ and the determinant cannot be $0$.<br>Hence this can never happen for distinct $a,b,c$.<br>The option $a=b=c$ is tempting, but it goes against the word distinct.",
       "trick": "Vandermonde determinant $(a-b)(b-c)(c-a)$ is never $0$ for distinct values."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Collinear $\\Rightarrow \\begin{vmatrix}k&2&1\\\\2&4&1\\\\1&6&1\\end{vmatrix}=0$. Expanding: $k(4-6)-2(2-1)+1(12-4)=-2k-2+8=6-2k=0\\Rightarrow k=3$.",
+      "explanation": "Collinear points lie on one line, so the triangle they form has area $0$.<br>Condition: $\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0$.<br>Put in the points: $\\begin{vmatrix}k&2&1\\\\2&4&1\\\\1&6&1\\end{vmatrix}=0$.<br>Expand along row 1: $k(4-6)-2(2-1)+1(12-4)=0$.<br>$-2k-2+8=0$, so $6-2k=0$.<br>$k=3$.",
       "trick": "Set the area (collinearity) determinant to $0$ and solve the linear equation."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$|A^{-1}|=1/|A|=1/3$.",
+      "explanation": "Rule: $|A^{-1}|=\\dfrac{1}{|A|}$, where $A^{-1}$ is the inverse of $A$.<br>Reason: $AA^{-1}=I$. Taking determinants, $|A|\\,|A^{-1}|=|I|=1$.<br>Here $|A|=3$, so $3\\times|A^{-1}|=1$.<br>$|A^{-1}|=1/3$.",
       "trick": "$|A^{-1}|$ is simply the reciprocal of $|A|$."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Expanding along the first row gives the value $2+2\\cos^2\\theta$, which lies between $2$ and $4$ as $\\cos^2\\theta\\in[0,1]$.",
+      "explanation": "Expand along row 1: multiply each entry by its $2\\times2$ minor, with signs $+,-,+$.<br>First term: $1(1\\times1-\\cos\\theta\\times(-\\cos\\theta))=1+\\cos^2\\theta$.<br>Second term: $-\\cos\\theta\\,(-\\cos\\theta\\times1-\\cos\\theta\\times(-1))=-\\cos\\theta\\times0=0$.<br>Third term: $1((-\\cos\\theta)(-\\cos\\theta)-1\\times(-1))=\\cos^2\\theta+1$.<br>Total $=2+2\\cos^2\\theta$.<br>$\\cos^2\\theta$ takes values from $0$ to $1$. So the least value is $2+0=2$ and the greatest is $2+2=4$.<br>The range is $[2,4]$.",
       "trick": "Expand along a row, then bound the resulting $\\cos^2\\theta$ term between $0$ and $1$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For a skew-symmetric matrix of odd order $n$, $|A|=|A^T|=|-A|=(-1)^n|A|=-|A|$, forcing $|A|=0$.",
+      "explanation": "Skew-symmetric means $A^T=-A$, where $A^T$ is the transpose. Let the order be $n$, which is odd.<br>Two rules are needed: $|A^T|=|A|$, and $|kA|=k^n|A|$.<br>Take determinants of $A^T=-A$: $|A^T|=|-A|$.<br>So $|A|=(-1)^n|A|$.<br>As $n$ is odd, $(-1)^n=-1$, so $|A|=-|A|$.<br>$2|A|=0$, so $|A|=0$.",
       "trick": "Skew-symmetric determinant of ODD order always equals $0$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\Delta=\\begin{vmatrix}1&1\\\\2&-1\\end{vmatrix}=-1-2=-3$. $\\Delta_x=\\begin{vmatrix}5&1\\\\1&-1\\end{vmatrix}=-5-1=-6$. $x=\\Delta_x/\\Delta=-6/-3=2$.",
+      "explanation": "Cramer's rule: $x=\\dfrac{\\Delta_x}{\\Delta}$. Here $\\Delta$ is the determinant of the coefficients, and $\\Delta_x$ is the same determinant with the $x$ column replaced by the constants on the right side.<br>Coefficients: $\\Delta=\\begin{vmatrix}1&1\\\\2&-1\\end{vmatrix}=1(-1)-1(2)=-3$.<br>Put the constants $5,1$ in the first column: $\\Delta_x=\\begin{vmatrix}5&1\\\\1&-1\\end{vmatrix}=5(-1)-1(1)=-6$.<br>$x=\\dfrac{-6}{-3}=2$.<br>Check: $y=5-2=3$, and $2x-y=4-3=1$, which is correct.",
       "trick": "Cramer's rule: $x=\\Delta_x/\\Delta$. Replace the first column with the RHS for $\\Delta_x$."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "For an upper triangular matrix, the determinant equals the product of diagonal entries: $1\\times1\\times1=1$.",
+      "explanation": "All entries below the main diagonal are $0$, so this is an upper triangular matrix.<br>Rule: the determinant of a triangular matrix is the product of its diagonal entries.<br>Reason: expand along column 1. Only the first entry $1$ is non-zero, so the value is $1\\times\\begin{vmatrix}1&4\\\\0&1\\end{vmatrix}$.<br>$=1\\times(1\\times1-4\\times0)=1$.<br>This is the same as the diagonal product $1\\times1\\times1=1$.",
       "trick": "Triangular/diagonal matrix: determinant $=$ product of diagonal entries."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$|A^3|=|A|^3=(-2)^3=-8$.",
+      "explanation": "Product rule: $|AB|=|A|\\,|B|$.<br>Since $A^3=A\\cdot A\\cdot A$, we get $|A^3|=|A|\\,|A|\\,|A|=|A|^3$.<br>Here $|A|=-2$.<br>$|A^3|=(-2)\\times(-2)\\times(-2)=-8$.<br>The order 3 is not needed here. It matters only for $|kA|$.",
       "trick": "$|A^n|=|A|^n$. Cube the given determinant directly."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Deleting row 2 and column 3 leaves $\\begin{vmatrix}1&2\\\\7&8\\end{vmatrix}=8-14=-6$.",
+      "explanation": "The minor $M_{ij}$ of an element is the determinant left after deleting its row $i$ and its column $j$.<br>Here $i=2$ and $j=3$, so delete row 2 $(4,5,6)$ and column 3 $(3,6,9)$.<br>What is left: $M_{23}=\\begin{vmatrix}1&2\\\\7&8\\end{vmatrix}$.<br>$=1\\times8-2\\times7=8-14=-6$.<br>The option $6$ is the cofactor, which has the extra sign $(-1)^{2+3}=-1$. The question asks for the minor.",
       "trick": "Minor: delete that row and column, take the determinant of what's left."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Adding a multiple of one row to another does not change the value of a determinant.",
+      "explanation": "Property: adding a multiple of one row to another row does not change the value of a determinant.<br>Check it here. Before: $\\begin{vmatrix}1&2\\\\3&4\\end{vmatrix}=1\\times4-2\\times3=-2$.<br>$R_1\\to R_1+R_2$ makes the first row $(1+3,\\ 2+4)=(4,6)$.<br>After: $\\begin{vmatrix}4&6\\\\3&4\\end{vmatrix}=4\\times4-6\\times3=16-18=-2$.<br>Both values are $-2$, so the determinant remains unchanged.",
       "trick": "Adding a multiple of one row to another never changes the determinant."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "For an $n\\times n$ matrix, $|kA|=k^n|A|$; here $n=3$, so $|kA|=k^3|A|$.",
+      "explanation": "In $kA$, every entry of $A$ is multiplied by $k$. So every row has a common factor $k$.<br>Property: a common factor of one row can be taken outside the determinant.<br>A $3\\times3$ matrix has 3 rows, so $k$ comes out 3 times.<br>$|kA|=k\\times k\\times k\\times|A|=k^3|A|$.<br>In general, $|kA|=k^n|A|$ for a matrix of order $n$.",
       "trick": "$|kA|=k^n|A|$. Same rule, $n=3$ here too."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Area $=\\dfrac12\\left|2(1-8)+1(8-7)+10(7-1)\\right|=\\dfrac12|{-14}+1+60|=\\dfrac12(47)=23.5$ sq units.",
+      "explanation": "Formula: Area $=\\dfrac12\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|$, where $(x_1,y_1)$, $(x_2,y_2)$, $(x_3,y_3)$ are the vertices.<br>Here they are $(2,7)$, $(1,1)$, $(10,8)$.<br>First term: $2(1-8)=-14$.<br>Second term: $1(8-7)=1$.<br>Third term: $10(7-1)=60$.<br>Sum $=-14+1+60=47$.<br>Area $=\\dfrac12\\times47=23.5$ sq units.",
       "trick": "Shoelace formula: Area $=\\tfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$x^2-1=8\\Rightarrow x^2=9\\Rightarrow x=\\pm3$.",
+      "explanation": "Formula for a $2\\times2$ determinant: $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$.<br>Here the value is $x\\times x-1\\times1=x^2-1$.<br>The question says this is $8$, so $x^2-1=8$.<br>$x^2=9$.<br>Take the square root, keeping both signs: $x=\\pm3$.",
       "trick": "Solve $x^2-1=8$ like a quick quadratic, take the $\\pm$ root."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The standard identity is $A\\cdot\\text{adj}(A)=\\text{adj}(A)\\cdot A=|A|I$.",
+      "explanation": "Formula for the inverse: $A^{-1}=\\dfrac{1}{|A|}\\,\\text{adj}(A)$, where $\\text{adj}(A)$ is the adjoint of $A$.<br>Multiply both sides on the left by $A$: $AA^{-1}=\\dfrac{1}{|A|}\\,A\\cdot\\text{adj}(A)$.<br>But $AA^{-1}=I$, the identity matrix.<br>So $I=\\dfrac{1}{|A|}\\,A\\cdot\\text{adj}(A)$.<br>Multiply by $|A|$: $A\\cdot\\text{adj}(A)=|A|I$.<br>The option $I$ is wrong because it is the value of $AA^{-1}$, not of $A\\cdot\\text{adj}(A)$.",
       "trick": "$A\\cdot\\text{adj}(A)$ always equals $|A|\\cdot I$, a standard identity."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "The coefficient determinant $\\begin{vmatrix}1&1&1\\\\1&2&3\\\\1&4&7\\end{vmatrix}=1(14-12)-1(7-3)+1(4-2)=2-4+2=0$. Checking, the third equation minus the second and the second minus the first both give $y+2z=8$, so the equations are dependent. The system is consistent with infinitely many solutions (e.g. $x=1,y=2,z=3$ is one).",
+      "explanation": "Rule: if the determinant $\\Delta$ of the coefficients is not $0$, the solution is unique. If $\\Delta=0$, there is either no solution or infinitely many.<br>$\\Delta=\\begin{vmatrix}1&1&1\\\\1&2&3\\\\1&4&7\\end{vmatrix}=1(14-12)-1(7-3)+1(4-2)=2-4+2=0$.<br>So we compare the equations.<br>Second minus first: $y+2z=8$.<br>Third minus second: $2y+4z=16$, which is again $y+2z=8$.<br>The third equation gives nothing new and there is no contradiction. For any value of $z$ we get $y=8-2z$ and $x=6-y-z$.<br>So the system is consistent with infinitely many solutions.",
       "trick": "$\\Delta=0$ but rows aren't proportional $\\Rightarrow$ check dependency directly for consistency."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Interchanging any two rows of a determinant changes its sign, so the new determinant is $-10$.",
+      "explanation": "Property: if two rows of a determinant are interchanged, its value changes sign.<br>In the new determinant, row 1 $(a,b,c)$ and row 2 $(p,q,r)$ have changed places. Row 3 is the same.<br>There is one interchange, so new value $=-\\Delta$.<br>$=-10$.",
       "trick": "Swapping any two rows just flips the sign of the determinant."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The second equation is a multiple of the first: $6x+4y=2(3x+2y)$. For infinitely many solutions the RHS must scale the same way: $k=2\\times5=10$.",
+      "explanation": "Rule: $a_1x+b_1y=c_1$ and $a_2x+b_2y=c_2$ have infinitely many solutions when $\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}=\\dfrac{c_1}{c_2}$. Then both equations are the same line.<br>Here $\\dfrac36=\\dfrac24=\\dfrac5k$.<br>The first two ratios are both $\\dfrac12$.<br>So $\\dfrac5k=\\dfrac12$, which gives $k=10$.<br>For any other $k$ the lines are parallel and there is no solution.",
       "trick": "Proportional coefficients $\\Rightarrow$ RHS must scale by the same factor as the rows."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "This is a skew-symmetric determinant of odd order (3); such determinants always equal $0$.",
+      "explanation": "Expand along row 1, with signs $+,-,+$.<br>First term: $0\\times(0\\times0-c\\times(-c))=0$.<br>Second term: $-a\\,(-a\\times0-c\\times b)=-a(-bc)=abc$.<br>Third term: $-b\\,((-a)(-c)-0\\times b)=-b(ac)=-abc$.<br>Total $=0+abc-abc=0$.<br>Quick way: the diagonal is all $0$ and the entries across it have opposite signs, so the matrix is skew-symmetric ($A^T=-A$). A skew-symmetric matrix of odd order always has determinant $0$, and the order here is 3.",
       "trick": "Skew-symmetric odd-order determinant is always $0$. No computation needed."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$|\\text{adj}\\,A|=|A|^{n-1}$ with $n=2$, so $|\\text{adj}\\,A|=|A|^1=5$.",
+      "explanation": "Formula: $|\\text{adj}\\,A|=|A|^{n-1}$, where $\\text{adj}\\,A$ is the adjoint and $n$ is the order of $A$.<br>Here $n=2$ and $|A|=5$.<br>$|\\text{adj}\\,A|=5^{2-1}=5^1=5$.<br>The option $25$ would be right for a matrix of order 3, where the power is $2$.",
       "trick": "$n=2\\Rightarrow|\\text{adj}\\,A|=|A|^1=|A|$ itself."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$D=\\begin{vmatrix}2&1\\\\1&-1\\end{vmatrix}=-2-1=-3$; $D_x=\\begin{vmatrix}3&1\\\\0&-1\\end{vmatrix}=-3-0=-3$; $x=D_x/D=(-3)/(-3)=1$.",
+      "explanation": "Cramer's rule: $x=\\dfrac{D_x}{D}$. Here $D$ is the determinant of the coefficients, and $D_x$ is $D$ with the $x$ column replaced by the constants on the right side.<br>$D=\\begin{vmatrix}2&1\\\\1&-1\\end{vmatrix}=2(-1)-1(1)=-3$.<br>Put the constants $3,0$ in the first column: $D_x=\\begin{vmatrix}3&1\\\\0&-1\\end{vmatrix}=3(-1)-1(0)=-3$.<br>$x=\\dfrac{-3}{-3}=1$.<br>Check: $x-y=0$ gives $y=1$, and $2x+y=2+1=3$, which is correct.",
       "trick": "Cramer's rule: compute $D$ and $D_x$, then just divide."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "A determinant with two identical rows (or columns) is always equal to $0$.",
+      "explanation": "Property: interchanging two rows changes the sign of a determinant.<br>Let the value be $\\Delta$. Interchange the two identical rows. The value becomes $-\\Delta$.<br>But the rows are identical, so the determinant looks the same as before and its value is still $\\Delta$.<br>So $\\Delta=-\\Delta$, which gives $2\\Delta=0$.<br>Hence $\\Delta=0$.",
       "trick": "Two identical rows or columns $\\Rightarrow$ determinant is $0$ instantly."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A homogeneous system $AX=0$ has a non-trivial solution exactly when $A$ is singular, i.e. $|A|=0$; otherwise $A^{-1}$ exists and the only solution is the trivial one $X=0$.",
+      "explanation": "A homogeneous system has $0$ on the right side of every equation: $AX=0$, where $A$ is the coefficient matrix and $X$ is the column of unknowns. $X=0$ is always a solution, called the trivial solution.<br>If $|A|\\ne0$, then $A^{-1}$ exists. Multiplying by it gives $X=A^{-1}\\times0=0$. So only the trivial solution exists.<br>If $|A|=0$, there is no $A^{-1}$. The equations are not all independent, so there are other solutions too.<br>So a non-zero solution exists exactly when the determinant is zero.<br>The option non-zero is tempting, but it gives only $X=0$.",
       "trick": "Non-trivial solution to $AX=0$ exists iff $|A|=0$."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Since the inverse formula divides by $|A|$, a zero determinant makes the inverse undefined, confirming both statements and their link.",
+      "explanation": "Formula: $A^{-1}=\\dfrac{1}{|A|}\\,\\text{adj}(A)$, where $|A|$ is the determinant and $\\text{adj}(A)$ is the adjoint of $A$.<br>Reason (R): if $|A|=0$, the formula has $\\dfrac10$, and division by zero is not defined. So R is true.<br>Assertion (A): a matrix with $|A|=0$ is called singular, and a singular matrix has no inverse. So A is true.<br>The inverse does not exist because we cannot divide by $|A|=0$. That is what R says.<br>So both are true and R correctly explains A.",
       "trick": "No inverse exists when $|A|=0$, since $\\text{adj}(A)/|A|$ is undefined."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$|A|=\\cos\\alpha\\cos\\alpha-(-\\sin\\alpha)\\sin\\alpha=\\cos^2\\alpha+\\sin^2\\alpha=1$.",
+      "explanation": "Formula for a $2\\times2$ determinant: $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$.<br>$|A|=\\cos\\alpha\\times\\cos\\alpha-(-\\sin\\alpha)\\times\\sin\\alpha$<br>The two minus signs give plus: $|A|=\\cos^2\\alpha+\\sin^2\\alpha$.<br>By the identity $\\sin^2\\alpha+\\cos^2\\alpha=1$, we get $|A|=1$.<br>The option $\\cos2\\alpha$ equals $\\cos^2\\alpha-\\sin^2\\alpha$, which comes from missing one minus sign.",
       "trick": "Rotation-matrix determinant is always $\\cos^2\\theta+\\sin^2\\theta=1$."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Multiplying a single row by a scalar $k$ multiplies the determinant by $k$ (not $k^n$), so $|B|=5|A|$.",
+      "explanation": "Property: if one row of a determinant is multiplied by a number $k$, the value is multiplied by $k$ once.<br>Here only one row is multiplied by $5$.<br>So $|B|=5|A|$.<br>The option $125|A|$ is tempting. It is the value of $|5A|=5^3|A|$, where all three rows are multiplied by $5$.",
       "trick": "Scaling ONE row by $k$ multiplies the determinant by $k$ (not $k^n$)."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Row 1 entries $102,18,36$ are $17\\times6,3\\times6,6\\times6$, and $17,3,6$ have no common factor, so the greatest common factor is $6$. Taking it out makes row 1 the same as row 3, so the determinant is $0$.",
+      "explanation": "Property: a common factor of all entries in one row can be taken outside the determinant.<br>Row 1 is $102,\\ 18,\\ 36$. We need the greatest number that divides all three.<br>$102=6\\times17$, $18=6\\times3$, $36=6\\times6$.<br>The numbers left, $17,3,6$, have no common factor other than $1$. So the greatest common factor is $6$.<br>The option $18$ fails because $18$ does not divide $102$. The options $2$ and $3$ are common factors but not the greatest.<br>After taking out $6$, row 1 becomes $17,3,6$, the same as row 3. Two equal rows make the determinant $0$.",
       "trick": "Spot the GCD of a row's entries and factor it out before expanding."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "A singular matrix has $|A|=0$. So $(5-k)(4-k)-6=0$. This gives $k^2-9k+14=0$, so $(k-2)(k-7)=0$ and $k=2$ or $k=7$.",
+      "explanation": "A singular matrix is one whose determinant is $0$.<br>For a $2\\times2$ matrix, $|A|=ad-bc$. So $(5-k)(4-k)-2\\times3=0$.<br>Multiply out: $20-5k-4k+k^2-6=0$.<br>$k^2-9k+14=0$.<br>Factorise, using $2\\times7=14$ and $2+7=9$: $(k-2)(k-7)=0$.<br>So $k=2$ or $k=7$.",
       "trick": "Singular means determinant $=0$. Write $ad-bc=0$ and solve."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$|2A^{-1}|=2^3\\,|A^{-1}|=8\\times\\dfrac{1}{|A|}=\\dfrac84=2$.",
+      "explanation": "Two rules are needed.<br>Rule 1: $|kB|=k^n|B|$, where $n$ is the order. Here $k=2$ and $n=3$.<br>Rule 2: $|A^{-1}|=\\dfrac{1}{|A|}$.<br>By rule 1, $|2A^{-1}|=2^3\\times|A^{-1}|=8\\times|A^{-1}|$.<br>By rule 2, $|A^{-1}|=\\dfrac14$.<br>So $|2A^{-1}|=8\\times\\dfrac14=2$.",
       "trick": "For order $n$, $|kA^{-1}|=\\dfrac{k^n}{|A|}$. But $|(kA)^{-1}|=\\dfrac{1}{k^n|A|}$."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For order 3, $|P|=|\\text{adj}\\,A|=|A|^2=4$. Expanding along row 1, $|P|=2(6-1)-1(2\\alpha-0)=10-2\\alpha$. So $10-2\\alpha=4$ and $\\alpha=3$.",
+      "explanation": "Formula: $|\\text{adj}\\,A|=|A|^{n-1}$, where $n$ is the order of $A$.<br>Here $n=3$, $|A|=2$ and $P=\\text{adj}\\,A$. So $|P|=2^2=4$.<br>Now find $|P|$ by expanding along row 1:<br>$|P|=2(3\\times2-1\\times1)-1(\\alpha\\times2-1\\times0)+0$<br>$=2\\times5-2\\alpha=10-2\\alpha$.<br>So $10-2\\alpha=4$, which gives $2\\alpha=6$.<br>$\\alpha=3$.",
       "trick": "If $P=\\text{adj}\\,A$ and the order is 3, use $|P|=|A|^2$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$|A^3|=|A|^3=343=7^3$, so $|A|=7$. Now $|A|=\\alpha^2-9=7$ gives $\\alpha^2=16$. So $\\alpha=\\pm4$.",
+      "explanation": "Rule: $|A^3|=|A|^3$, because the determinant of a product is the product of the determinants.<br>So $|A|^3=343$. Since $7\\times7\\times7=343$, $|A|=7$.<br>For a $2\\times2$ matrix, $|A|=ad-bc=\\alpha\\times\\alpha-3\\times3=\\alpha^2-9$.<br>So $\\alpha^2-9=7$, which gives $\\alpha^2=16$.<br>$\\alpha=\\pm4$.",
       "trick": "$|A^n|=|A|^n$. Take the root first, then expand the determinant."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The base on the x-axis is $|k-5|$ and the height is $4$. So $\\dfrac12\\times|k-5|\\times4=6$, which gives $|k-5|=3$. Hence $k=8$ or $k=2$.",
+      "explanation": "Formula: Area $=\\dfrac12\\times\\text{base}\\times\\text{height}$.<br>$(k,0)$ and $(5,0)$ are both on the x-axis, so the base is the distance between them, $|k-5|$.<br>The third point $(0,4)$ is $4$ units above the x-axis, so the height is $4$.<br>$\\dfrac12\\times|k-5|\\times4=6$<br>$2|k-5|=6$, so $|k-5|=3$.<br>A distance of $3$ can be on either side: $k-5=3$ gives $k=8$, and $k-5=-3$ gives $k=2$.<br>So the values are $2$ and $8$.",
       "trick": "Area is positive but the determinant can be $+$ or $-$. Always take both signs to find an unknown vertex."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Apply $R_1\\to R_1+R_3-2R_2$. The first two entries become $0$ and the third becomes $a+c-2b$. Since $a,b,c$ are in A.P., $a+c=2b$. So row 1 is all zeros and the determinant is $0$.",
+      "explanation": "If $a,b,c$ are in A.P. (equal gaps), then $b-a=c-b$, so $a+c=2b$.<br>Property: adding multiples of other rows to a row does not change the determinant. So apply $R_1\\to R_1+R_3-2R_2$.<br>First entry: $(2y+4)+(4y+6)-2(3y+5)=0$.<br>Second entry: $(5y+7)+(7y+9)-2(6y+8)=0$.<br>Third entry: $(8y+a)+(10y+c)-2(9y+b)=a+c-2b=0$.<br>Row 1 is now all zeros, so the determinant is $0$.",
       "trick": "If every column of a $3\\times3$ determinant is in A.P., the determinant is $0$."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Apply $C_1\\to C_1+C_2+C_3$ and take out $(x+2)$. Then $R_2\\to R_2-R_1$ and $R_3\\to R_3-R_1$ leave a triangular determinant with diagonal $1,\\ x-1,\\ x-1$. So the value is $(x+2)(x-1)^2$.",
+      "explanation": "Row and column operations of this kind do not change the value of a determinant.<br>Apply $C_1\\to C_1+C_2+C_3$. Every entry of column 1 becomes $x+2$.<br>Take out this common factor: $(x+2)\\begin{vmatrix}1&1&1\\\\1&x&1\\\\1&1&x\\end{vmatrix}$.<br>Apply $R_2\\to R_2-R_1$ and $R_3\\to R_3-R_1$: $(x+2)\\begin{vmatrix}1&1&1\\\\0&x-1&0\\\\0&0&x-1\\end{vmatrix}$.<br>All entries below the diagonal are $0$, so this determinant is the product of the diagonal entries: $1\\times(x-1)\\times(x-1)$.<br>Value $=(x-1)^2(x+2)$.",
       "trick": "If the diagonal entries are all $a$ and the other entries are all $b$ (order 3), the determinant is $(a+2b)(a-b)^2$."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The value is $\\sin40^\\circ\\cos50^\\circ+\\cos40^\\circ\\sin50^\\circ=\\sin(40^\\circ+50^\\circ)=\\sin90^\\circ=1$.",
+      "explanation": "Formula for a $2\\times2$ determinant: $ad-bc$.<br>Value $=\\sin40^\\circ\\cos50^\\circ-(-\\cos40^\\circ)\\sin50^\\circ$<br>$=\\sin40^\\circ\\cos50^\\circ+\\cos40^\\circ\\sin50^\\circ$.<br>Use the identity $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$ with $A=40^\\circ,\\ B=50^\\circ$.<br>Value $=\\sin(40^\\circ+50^\\circ)=\\sin90^\\circ=1$.",
       "trick": "Expand the $2\\times2$ determinant, then match it with the $\\sin(A\\pm B)$ or $\\cos(A\\pm B)$ formula."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Expanding gives $abc+ab+bc+ca=abc\\left(1+\\dfrac1a+\\dfrac1b+\\dfrac1c\\right)$. So the value is $5(1+2)=15$.",
+      "explanation": "Expand along row 1:<br>$(1+a)[(1+b)(1+c)-1]-1[(1+c)-1]+1[1-(1+b)]$<br>$=(1+a)(b+c+bc)-c-b$<br>$=b+c+bc+ab+ac+abc-c-b$<br>$=abc+ab+bc+ca$.<br>Take $abc$ outside: $abc\\left(1+\\dfrac1a+\\dfrac1b+\\dfrac1c\\right)$. For example, $\\dfrac{ab}{abc}=\\dfrac1c$.<br>Put $abc=5$ and $\\dfrac1a+\\dfrac1b+\\dfrac1c=2$: value $=5(1+2)=15$.",
       "trick": "$\\begin{vmatrix}1+a&1&1\\\\1&1+b&1\\\\1&1&1+c\\end{vmatrix}=abc\\left(1+\\dfrac1a+\\dfrac1b+\\dfrac1c\\right)$ for non-zero $a,b,c$."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For order $n$, $|\\text{adj}\\,A|=|A|^{n-1}$. Here $n=3$, so $|A|^2=49$ and $|A|=\\pm7$.",
+      "explanation": "Formula: $|\\text{adj}\\,A|=|A|^{n-1}$, where $\\text{adj}\\,A$ is the adjoint and $n$ is the order of $A$.<br>Here $n=3$, so $|\\text{adj}\\,A|=|A|^2$.<br>$|A|^2=49$.<br>Both $7^2$ and $(-7)^2$ are $49$, so keep both signs.<br>$|A|=\\pm7$.",
       "trick": "$|\\text{adj}\\,A|=|A|^{n-1}$. For order 3 it is a square, so $|A|$ can have both signs."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "We know $A(\\text{adj}\\,A)=|A|I$. The given matrix is $6I$. So $|A|=6$.",
+      "explanation": "Formula: $A(\\text{adj}\\,A)=|A|I$, where $\\text{adj}\\,A$ is the adjoint and $I$ is the identity matrix.<br>So the product has $|A|$ in every diagonal place and $0$ elsewhere.<br>The given matrix is $\\begin{pmatrix}6&0&0\\\\0&6&0\\\\0&0&6\\end{pmatrix}=6I$.<br>Compare $|A|I=6I$: $|A|=6$.<br>The option $216=6^3$ is the determinant of the product matrix, not of $A$.",
       "trick": "The diagonal entry of $A(\\text{adj}\\,A)$ is $|A|$ itself."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The elements of row 1 are multiplied by the cofactors of row 2. This is the expansion of a determinant whose rows 1 and 2 are the same. So the sum is $0$.",
+      "explanation": "Rule: the elements of a row times their own cofactors add up to $|A|$. The elements of a row times the cofactors of a different row add up to $0$.<br>Here $a_{11},a_{12},a_{13}$ are from row 1, but $C_{21},C_{22},C_{23}$ are the cofactors of row 2.<br>Reason: the cofactors of row 2 do not use row 2 itself. So this sum is the expansion, along row 2, of a determinant whose row 2 has been replaced by row 1.<br>That determinant has rows 1 and 2 the same, so its value is $0$.<br>The option $|A|$ would need the row 1 cofactors: $a_{11}C_{11}+a_{12}C_{12}+a_{13}C_{13}$.",
       "trick": "Same row elements and cofactors give $|A|$. Different rows give $0$."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A unique solution needs $\\Delta\\ne0$. Here $\\Delta=1(k+2)-1(2k+3)+1(4-3)=-k$. So we need $k\\ne0$.",
+      "explanation": "Rule: a system of 3 equations in 3 unknowns has a unique solution if and only if $\\Delta\\ne0$, where $\\Delta$ is the determinant of the coefficients.<br>$\\Delta=\\begin{vmatrix}1&1&1\\\\2&1&-1\\\\3&2&k\\end{vmatrix}$. Expand along row 1:<br>$\\Delta=1(1\\times k-(-1)\\times2)-1(2\\times k-(-1)\\times3)+1(2\\times2-1\\times3)$<br>$=(k+2)-(2k+3)+1$<br>$=-k$.<br>So $-k\\ne0$, which means $k\\ne0$.",
       "trick": "Unique solution means $\\Delta\\ne0$. The constants on the right side do not matter for this."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A non-zero solution needs $\\Delta=0$. Here $\\Delta=1(2k-9)-1(k-6)+1(3-4)=k-4$. So $k=4$.",
+      "explanation": "All right sides are $0$, so this is a homogeneous system. $x=y=z=0$ is always a solution.<br>Rule: it has a non-zero solution only when $\\Delta=0$, where $\\Delta$ is the determinant of the coefficients.<br>$\\Delta=\\begin{vmatrix}1&1&1\\\\1&2&3\\\\2&3&k\\end{vmatrix}$. Expand along row 1:<br>$\\Delta=1(2k-9)-1(k-6)+1(3-4)$<br>$=2k-9-k+6-1=k-4$.<br>Put $\\Delta=0$: $k-4=0$, so $k=4$.",
       "trick": "When all right sides are $0$, a non-zero solution exists only if $\\Delta=0$."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$|A|=6-5=1$. So $A^{-1}=\\dfrac{1}{1}\\,\\text{adj}\\,A=\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}$.",
+      "explanation": "Formula: $A^{-1}=\\dfrac{1}{|A|}\\,\\text{adj}\\,A$. For $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$, $|A|=ad-bc$ and $\\text{adj}\\,A=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.<br>Here $a=3,\\ b=5,\\ c=1,\\ d=2$.<br>$|A|=3\\times2-5\\times1=1$.<br>Swap $3$ and $2$, and change the signs of $5$ and $1$: $\\text{adj}\\,A=\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}$.<br>$A^{-1}=\\dfrac11\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}=\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}$.",
       "trick": "For a $2\\times2$ inverse, swap the diagonal entries, change the signs of the other two, and divide by $|A|$."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "From the equation, $I=4A-A^2=A(4I-A)$. So $A^{-1}=4I-A$.",
+      "explanation": "Fact: if $AB=I$ for square matrices, where $I$ is the identity matrix, then $B=A^{-1}$. So we write the equation in the form $A(\\ldots)=I$.<br>Given $A^2-4A+I=O$.<br>Keep $I$ on one side: $I=4A-A^2$.<br>Take out $A$, using $4A=A(4I)$: $I=A(4I-A)$.<br>So the bracket is the inverse: $A^{-1}=4I-A$.",
       "trick": "Keep $I$ alone on one side and take $A$ common. The other factor is $A^{-1}$."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Take a point $(x,y)$ on the line. Then $\\begin{vmatrix}x&y&1\\\\1&2&1\\\\3&8&1\\end{vmatrix}=0$. This gives $x(2-8)-y(1-3)+1(8-6)=0$, so $-6x+2y+2=0$, which is $3x-y-1=0$.",
+      "explanation": "If $(x,y)$ is any point on the line, then it is collinear with $(1,2)$ and $(3,8)$. Three collinear points form a triangle of area $0$.<br>So $\\begin{vmatrix}x&y&1\\\\1&2&1\\\\3&8&1\\end{vmatrix}=0$.<br>Expand along row 1: $x(2-8)-y(1-3)+1(8-6)=0$.<br>$-6x+2y+2=0$.<br>Divide by $-2$: $3x-y-1=0$.<br>Check with $(1,2)$: $3-2-1=0$, which is correct.",
       "trick": "Put both given points in each option. The correct line is satisfied by both points."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Apply $R_2\\to R_2-R_1$ and $R_3\\to R_3-R_1$. The rows become $(0,\\ b-a,\\ -c(b-a))$ and $(0,\\ c-a,\\ -b(c-a))$. Taking out the factors, the value is $(b-a)(c-a)(-b+c)=(a-b)(b-c)(c-a)$.",
+      "explanation": "Subtracting one row from another does not change a determinant. Apply $R_2\\to R_2-R_1$ and $R_3\\to R_3-R_1$ to get zeros in column 1.<br>Row 2: $(0,\\ b-a,\\ ca-bc)$, and $ca-bc=-c(b-a)$.<br>Row 3: $(0,\\ c-a,\\ ab-bc)$, and $ab-bc=-b(c-a)$.<br>Take $(b-a)$ out of row 2 and $(c-a)$ out of row 3, then expand along column 1:<br>$(b-a)(c-a)\\begin{vmatrix}1&-c\\\\1&-b\\end{vmatrix}=(b-a)(c-a)(c-b)$.<br>Change the sign of two factors: $b-a=-(a-b)$ and $c-b=-(b-c)$. The two minus signs cancel.<br>Value $=(a-b)(b-c)(c-a)$.",
       "trick": "Test with easy numbers such as $a=0,b=1,c=2$. This quickly fixes both the factors and the sign."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$|A_n|=n^2-(n-1)^2=2n-1$. So the sum is $1+3+5+\\cdots+99$. This is the sum of the first $50$ odd numbers, which is $50^2=2500$.",
+      "explanation": "Formula for a $2\\times2$ determinant: $ad-bc$.<br>$|A_n|=n\\times n-(n-1)(n-1)=n^2-(n-1)^2$.<br>Since $(n-1)^2=n^2-2n+1$, we get $|A_n|=2n-1$.<br>Put $n=1,2,3,\\ldots,50$: the values are $1,3,5,\\ldots,99$. These are the first $50$ odd numbers.<br>Formula: the sum of the first $n$ odd numbers is $n^2$.<br>Sum $=50^2=2500$.",
       "trick": "The sum of the first $n$ odd numbers is $n^2$."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Put $x=0$. The determinant becomes $\\begin{vmatrix}2&1&0\\\\-1&3&2\\\\0&1&2\\end{vmatrix}=2(6-2)-1(-2-0)+0=8+2=10$.",
+      "explanation": "The determinant expands to a polynomial in $x$. The constant term is the part without $x$, and it is what remains when $x=0$.<br>Put $x=0$ in every entry: $\\begin{vmatrix}2&1&0\\\\-1&3&2\\\\0&1&2\\end{vmatrix}$.<br>Expand along row 1: $2(3\\times2-2\\times1)-1((-1)\\times2-2\\times0)+0$<br>$=2(4)-1(-2)$<br>$=8+2=10$.",
       "trick": "The constant term of any polynomial in $x$ is its value at $x=0$."
     }
   ]

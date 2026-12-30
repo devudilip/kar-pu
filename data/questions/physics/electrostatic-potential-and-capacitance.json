@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$V = kq/r = 9\\times10^9\\times4\\times10^{-6}/0.2 = 1.8\\times10^5$ V.",
+      "explanation": "Potential of a point charge: $V = \\dfrac{kq}{r}$, where $k = 9\\times10^9$ N m$^2$/C$^2$, $q$ is the charge and $r$ is the distance from it.<br>Change to SI units: $q = 4\\ \\mu$C $= 4\\times10^{-6}$ C and $r = 20$ cm $= 0.2$ m.<br>$V = \\dfrac{9\\times10^9\\times4\\times10^{-6}}{0.2}$<br>$V = \\dfrac{36\\times10^3}{0.2} = 1.8\\times10^5$ V.",
       "trick": "$V=kq/r$. Potential is scalar, just divide, no direction needed."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Potential is scalar: $V = kq_1/r + kq_2/r$; equal and opposite charges equidistant give $V = 0$ (unlike the field, which is non-zero there).",
+      "explanation": "Potential of a point charge: $V = \\dfrac{kq}{r}$, where $k$ is a constant, $q$ is the charge with its sign and $r$ is the distance.<br>Potential is a scalar (it has no direction), so we add the two values with their signs.<br>The midpoint is $r = 5$ cm from both charges.<br>$V = \\dfrac{k(+2\\ \\mu\\text{C})}{r} + \\dfrac{k(-2\\ \\mu\\text{C})}{r} = 0$.<br>So the potential is zero.<br>The electric field is not zero there. Field is a vector, and both charges give a field in the same direction, from $+$ to $-$.",
       "trick": "Equal-opposite charges equidistant: potentials cancel (scalar) even though field doesn't."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$W = q(V_A-V_B) = 5\\times10^{-6}\\times(200-50) = 7.5\\times10^{-4}$ J.",
+      "explanation": "Work done by the electric force: $W = q(V_A - V_B)$, where $q$ is the charge, $V_A$ is the starting potential and $V_B$ is the final potential.<br>Here $q = 5\\times10^{-6}$ C, $V_A = 200$ V and $V_B = 50$ V.<br>$V_A - V_B = 200 - 50 = 150$ V.<br>$W = 5\\times10^{-6}\\times150 = 7.5\\times10^{-4}$ J.<br>The sign is positive because a positive charge is pushed by the field from high to low potential.",
       "trick": "$W=q(V_A-V_B)$; dropping potential (200$\\to$50) gives positive work by the field."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "All points on an equipotential surface are at the same potential, so $W=q(V_A-V_B)=0$.",
+      "explanation": "An equipotential surface is a surface on which every point has the same potential.<br>Work done by the electric force in moving a charge $q$ from A to B is $W = q(V_A - V_B)$, where $V_A$ and $V_B$ are the potentials at A and B.<br>On this surface $V_A = V_B$, so $V_A - V_B = 0$.<br>$W = q\\times0 = 0$.<br>So the work done is zero.",
       "trick": "Equipotential surface → same $V$ everywhere → work done is always zero."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$C = \\varepsilon_0A/d = 8.85\\times10^{-12}\\times0.02/(2\\times10^{-3}) = 8.85\\times10^{-11} = 88.5$ pF.",
+      "explanation": "Capacitance of a parallel plate capacitor in air: $C = \\dfrac{\\varepsilon_0A}{d}$, where $\\varepsilon_0$ is the permittivity of free space, $A$ is the plate area and $d$ is the separation.<br>Here $A = 0.02$ m$^2$ and $d = 2$ mm $= 2\\times10^{-3}$ m.<br>$C = \\dfrac{8.85\\times10^{-12}\\times0.02}{2\\times10^{-3}}$<br>$\\dfrac{0.02}{2\\times10^{-3}} = 10$, so $C = 8.85\\times10^{-11}$ F.<br>Since 1 pF $= 10^{-12}$ F, $C = 88.5$ pF.",
       "trick": "$C=\\varepsilon_0A/d$. Plug straight in, answer lands in pF range for cm-scale plates."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Connected to battery, $V$ stays 100 V; $C' = KC = 50\\,\\mu$F; $Q' = C'V = 50\\times100 = 5000\\,\\mu$C.",
+      "explanation": "A slab of dielectric constant $K$ filling the gap makes the capacitance $K$ times: $C' = KC$.<br>$C' = 5\\times10 = 50\\ \\mu$F.<br>The battery is still connected, so it keeps the potential difference at $V = 100$ V.<br>Charge on a capacitor: $Q = CV$, where $C$ is the capacitance and $V$ is the potential difference.<br>$Q' = C'V = 50\\ \\mu\\text{F}\\times100\\ \\text{V} = 5000\\ \\mu$C.",
       "trick": "Battery stays connected → $V$ fixed, so $C,Q$ both scale by $K$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "With charge $Q$ fixed, $C$ becomes $4C$, so $U = Q^2/2C$ decreases to $U/4$.",
+      "explanation": "The battery is disconnected, so charge cannot enter or leave the plates. The charge $Q$ stays the same.<br>Energy stored in terms of charge: $U = \\dfrac{Q^2}{2C}$, where $C$ is the capacitance.<br>The slab makes the capacitance $K$ times: $C' = KC = 4C$.<br>New energy: $U' = \\dfrac{Q^2}{2(4C)} = \\dfrac14\\times\\dfrac{Q^2}{2C} = \\dfrac U4$.<br>So the energy decreases to 1/4.",
       "trick": "Isolated capacitor → $Q$ fixed, $C\\to KC$, so $U=Q^2/2C$ falls by factor $K$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$\\dfrac1C = \\dfrac12+\\dfrac13+\\dfrac16 = \\dfrac{3+2+1}{6}=1 \\Rightarrow C = 1\\,\\mu$F.",
+      "explanation": "For capacitors in series, the reciprocals add: $\\dfrac1C = \\dfrac1{C_1} + \\dfrac1{C_2} + \\dfrac1{C_3}$, where $C$ is the equivalent capacitance.<br>$\\dfrac1C = \\dfrac12 + \\dfrac13 + \\dfrac16$<br>Take 6 as the common denominator: $\\dfrac1C = \\dfrac{3+2+1}{6} = \\dfrac66 = 1$.<br>So $C = 1\\ \\mu$F.<br>Check: in series the answer must be smaller than the smallest capacitor, 2 $\\mu$F. The value 11 $\\mu$F is for parallel.",
       "trick": "Series: reciprocal sum, and it's always LESS than the smallest capacitor."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$C_{eq} = 10\\,\\mu$F; $U = \\dfrac12CV^2 = \\dfrac12\\times10\\times10^{-6}\\times100 = 500\\,\\mu$J.",
+      "explanation": "In parallel, capacitances add: $C = C_1 + C_2 = 4 + 6 = 10\\ \\mu$F.<br>Energy stored: $U = \\dfrac12CV^2$, where $C$ is the total capacitance and $V$ is the battery voltage.<br>$U = \\dfrac12\\times10\\times10^{-6}\\times(10)^2$<br>$U = \\dfrac12\\times10\\times10^{-6}\\times100 = 500\\times10^{-6}$ J.<br>So $U = 500\\ \\mu$J.",
       "trick": "Parallel: capacitances add first, then use $U=\\frac12C_{eq}V^2$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In electrostatic equilibrium, free charges rearrange until the net field inside the conductor's material is zero.",
+      "explanation": "Electrostatic equilibrium means the charges in the conductor are at rest.<br>A conductor has free electrons. If there were a field $E$ inside, each electron would feel a force $F = eE$ and would move.<br>The charges move only until their own field cancels the field inside. Then they are at rest.<br>So the electric field inside the conductor is zero.<br>The value $\\sigma/\\varepsilon_0$ (where $\\sigma$ is the surface charge density) is the field at a point outside, very close to the surface, not inside.",
       "trick": "Conductor in equilibrium: interior field is always exactly zero."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A conductor is an equipotential body; since the field inside is zero, the potential inside equals the surface potential, 200 V.",
+      "explanation": "The field inside a charged hollow metal sphere is zero: $E = 0$.<br>Field and potential are related by $E = -\\dfrac{dV}{dr}$, where $dV$ is the change in potential over a small distance $dr$.<br>If $E = 0$, then $dV = 0$. So the potential does not change from the surface to the centre.<br>Potential at the centre $=$ potential at the surface $= 200$ V.<br>Zero is a tempting choice, but it is the field that is zero inside, not the potential.",
       "trick": "Conductor is equipotential: centre potential = surface potential, always."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$C = Q/V$, so unit is coulomb per volt (C/V), defined as the farad.",
+      "explanation": "Capacitance is the charge stored per unit potential difference: $C = \\dfrac QV$, where $Q$ is the charge and $V$ is the potential difference.<br>The unit of charge is the coulomb (C) and the unit of potential difference is the volt (V).<br>So the unit of capacitance is $\\dfrac{\\text{coulomb}}{\\text{volt}}$, that is C/V. This is called the farad.<br>J/C is a tempting choice, but joule per coulomb is the volt.",
       "trick": "Farad $=C/V$ by definition of $C=Q/V$, no other combination."
     },
     {
@@ -180,7 +180,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$C \\propto K/d$. Halving $d$ doubles $C$; inserting $K=4$ multiplies by 4: net factor $= 2\\times4 = 8$, so $C' = 8C$.",
+      "explanation": "Capacitance with air: $C = \\dfrac{\\varepsilon_0A}{d}$, where $\\varepsilon_0$ is the permittivity of free space, $A$ is the plate area and $d$ is the separation.<br>With a dielectric of constant $K$ filling the gap: $C' = \\dfrac{K\\varepsilon_0A}{d'}$, where $d'$ is the new separation.<br>Here $K = 4$ and $d' = \\dfrac d2$.<br>$C' = \\dfrac{4\\varepsilon_0A}{d/2} = 8\\times\\dfrac{\\varepsilon_0A}{d}$<br>So $C' = 8C$.<br>Quick way: half the gap gives 2 times, $K = 4$ gives 4 times, and $2\\times4 = 8$.",
       "trick": "$C\\propto K/d$: multiply the separate factors (halved $d$ $\\times2$, $K=4$ $\\times4$) $=8C$."
     },
     {
@@ -194,7 +194,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Series: $C_s=C/2$, $U_s=\\dfrac12\\cdot\\dfrac{C}{2}V^2=\\dfrac{CV^2}{4}$. Parallel: $C_p=2C$, $U_p=\\dfrac12\\cdot2C\\cdot V^2=CV^2$. Ratio $U_p:U_s = 4:1$.",
+      "explanation": "Energy stored: $U = \\dfrac12C_{eq}V^2$, where $C_{eq}$ is the equivalent capacitance and $V$ is the battery voltage.<br>Series: $\\dfrac1{C_s} = \\dfrac1C + \\dfrac1C = \\dfrac2C$, so $C_s = \\dfrac C2$.<br>$U_s = \\dfrac12\\times\\dfrac C2\\times V^2 = \\dfrac{CV^2}{4}$.<br>Parallel: $C_p = C + C = 2C$.<br>$U_p = \\dfrac12\\times2C\\times V^2 = CV^2$.<br>Ratio: $\\dfrac{U_p}{U_s} = \\dfrac{CV^2}{CV^2/4} = 4$, that is 4:1.",
       "trick": "Same battery: $U_{parallel}/U_{series}=4$ for two identical capacitors, a memorisable ratio."
     },
     {
@@ -208,7 +208,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$U = \\dfrac{kq_1q_2}{r} = \\dfrac{k(q)(-q)}{r} = -\\dfrac{kq^2}{r}$ (negative, since opposite charges attract).",
+      "explanation": "Potential energy of two point charges: $U = \\dfrac{kq_1q_2}{r}$, where $k$ is a constant, $q_1$ and $q_2$ are the charges with their signs, and $r$ is the distance between them.<br>Here $q_1 = +q$ and $q_2 = -q$.<br>$U = \\dfrac{k(+q)(-q)}{r} = -\\dfrac{kq^2}{r}$.<br>The energy is negative because unlike charges attract. Work must be done to pull them apart.",
       "trick": "Opposite charges → $U$ is negative: $U=kq_1q_2/r$, sign follows charge product."
     },
     {
@@ -222,7 +222,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Charge given to a hollow conductor always moves to its outer surface, allowing the sphere's potential to keep rising as more charge is added.",
+      "explanation": "Fact needed: in a conductor at equilibrium, extra charge stays only on the outer surface.<br>Like charges repel, so the charge given to the inside of the hollow sphere moves as far apart as it can. It flows at once to the outer surface.<br>It cannot stay on the inner surface or in the metal, because the field inside a conductor must be zero.<br>This is why the machine works. The inside is always ready to take more charge, so the charge and the potential of the sphere keep rising.",
       "trick": "Hollow conductor: sprayed charge always migrates entirely to the outer surface."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Energy stored per unit volume in an electric field is $u = \\dfrac12\\varepsilon_0E^2$.",
+      "explanation": "Energy density $u$ is the energy stored per unit volume of the field.<br>Take a parallel plate capacitor with plate area $A$ and gap $d$. Its energy is $U = \\dfrac12CV^2$, with $C = \\dfrac{\\varepsilon_0A}{d}$ and $V = Ed$.<br>$U = \\dfrac12\\times\\dfrac{\\varepsilon_0A}{d}\\times E^2d^2 = \\dfrac12\\varepsilon_0E^2\\times Ad$.<br>The volume between the plates is $Ad$, so $u = \\dfrac{U}{Ad}$.<br>$u = \\dfrac12\\varepsilon_0E^2$.",
       "trick": "Energy density formula: $\\frac12\\varepsilon_0E^2$, same $\\frac12$ pattern as $\\frac12CV^2$."
     },
     {
@@ -250,7 +250,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Since $V = kq/r$ depends only on distance $r$ from the point charge, surfaces of constant $V$ are concentric spheres.",
+      "explanation": "An equipotential surface joins all points that have the same potential.<br>Potential of a point charge: $V = \\dfrac{kq}{r}$, where $q$ is the charge and $r$ is the distance from it.<br>For a fixed charge, $V$ depends only on $r$. So points with the same $V$ are at the same distance $r$ from the charge.<br>All points at the same distance from one point form a sphere.<br>Different values of $r$ give concentric spheres centred on the charge.<br>Radial straight lines are the electric field lines, not the equipotential surfaces.",
       "trick": "Point charge equipotentials: concentric spheres, since $V$ depends only on $r$."
     },
     {
@@ -264,7 +264,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Charge is conserved: $Q = 4\\times50 = 200\\,\\mu$C shared over total capacitance $8\\,\\mu$F; $V = 200/8 = 25$ V.",
+      "explanation": "Charge on a capacitor: $Q = CV$, where $C$ is the capacitance and $V$ is the potential difference.<br>Charge on the first capacitor: $Q = 4\\ \\mu\\text{F}\\times50\\ \\text{V} = 200\\ \\mu$C.<br>The battery is removed, so this total charge stays the same (conservation of charge).<br>In parallel, capacitances add: $C = 4 + 4 = 8\\ \\mu$F.<br>Common potential: $V = \\dfrac{\\text{total charge}}{\\text{total capacitance}} = \\dfrac{200}{8} = 25$ V.<br>Quick way: the charge is shared equally by two equal capacitors, so the potential becomes half.",
       "trick": "Charge conserves on parallel connection: total $Q$ over total $C$ gives common $V$."
     },
     {
@@ -278,7 +278,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$U = kq_1q_2/r$ is negative only when $q_1q_2<0$, i.e. unlike charges, which attract; external work would be needed to pull them apart to infinity.",
+      "explanation": "Potential energy of two charges: $U = \\dfrac{kq_1q_2}{r}$, where $q_1$ and $q_2$ are the charges with their signs and $r$ is the distance between them.<br>$k$ and $r$ are always positive. So $U$ is negative only when the product $q_1q_2$ is negative.<br>The product is negative when one charge is $+$ and the other is $-$. These are unlike charges, and they attract each other.<br>Like charges have a positive product, so their $U$ is positive. At infinite separation $U$ is zero.",
       "trick": "Negative $U$ always means unlike (attracting) charges. Sign of $q_1q_2$ tells all."
     },
     {
@@ -292,7 +292,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The electric field is the negative gradient of potential: $E=-dV/dr$, pointing from high to low potential.",
+      "explanation": "When a unit positive charge moves a small distance $dr$ along the field $E$, the field does work $E\\,dr$.<br>This work equals the drop in potential, so $E\\,dr = -dV$, where $dV$ is the change in potential.<br>Divide by $dr$: $E = -\\dfrac{dV}{dr}$.<br>The minus sign means the field points in the direction in which the potential falls, from high to low potential.",
       "trick": "$E=-dV/dr$: the minus sign means field points toward decreasing potential."
     },
     {
@@ -306,7 +306,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "At equilibrium the spheres reach the same potential: $kq_1/R = kq_2/(2R) \\Rightarrow q_1/q_2 = R/2R = 1/2$; charge divides in proportion to radius.",
+      "explanation": "Potential of a charged conducting sphere: $V = \\dfrac{kq}{R}$, where $q$ is its charge and $R$ is its radius.<br>When joined by a wire, charge flows until both spheres have the same potential.<br>Let the final charges be $q_1$ on the sphere of radius $R$ and $q_2$ on the sphere of radius $2R$.<br>$\\dfrac{kq_1}{R} = \\dfrac{kq_2}{2R}$<br>Cancel $k$ and $R$: $q_1 = \\dfrac{q_2}{2}$.<br>So $q_1 : q_2 = 1 : 2$. The bigger sphere holds more charge.",
       "trick": "Connected conductors reach common $V$: charge divides in proportion to radius $R$."
     },
     {
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Potential is scalar: $V=4\\times\\dfrac{kq}{r}=4\\times\\dfrac{9\\times10^9\\times10^{-6}}{0.1}=4\\times9\\times10^4=3.6\\times10^5$ V.",
+      "explanation": "Potential of a point charge: $V = \\dfrac{kq}{r}$, where $k = 9\\times10^9$ N m$^2$/C$^2$, $q$ is the charge and $r$ is the distance.<br>For one charge, $q = 10^{-6}$ C and $r = 10$ cm $= 0.1$ m.<br>$V_1 = \\dfrac{9\\times10^9\\times10^{-6}}{0.1} = 9\\times10^4$ V.<br>Potential is a scalar (no direction), so the four equal potentials add.<br>$V = 4\\times9\\times10^4 = 36\\times10^4 = 3.6\\times10^5$ V.",
       "trick": "Potential is scalar: just multiply single-charge $V$ by the number of identical charges."
     },
     {
@@ -334,7 +334,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The axial potential of a short dipole is $V=kp/r^2$. It falls off faster than a point charge's $kq/r$; on the equatorial line the potential is zero.",
+      "explanation": "Potential of a short dipole: $V = \\dfrac{kp\\cos\\theta}{r^2}$, where $p$ is the dipole moment, $r$ is the distance from its centre and $\\theta$ is the angle between $p$ and the line to the point.<br>The axial line is along the dipole, so $\\theta = 0^\\circ$ and $\\cos0^\\circ = 1$.<br>$V = \\dfrac{kp}{r^2}$.<br>Do not mix this with $\\dfrac{2kp}{r^3}$, which is the electric field on the axial line. Potential has $r^2$ and field has $r^3$.",
       "trick": "Dipole axial potential is $kp/r^2$, one power of $r$ less than the field."
     },
     {
@@ -348,7 +348,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Every point on the equatorial line is equidistant from $+q$ and $-q$, so their potentials cancel exactly, giving $V=0$.",
+      "explanation": "A dipole is a pair of charges $+q$ and $-q$ a small distance apart.<br>Potential of a point charge: $V = \\dfrac{kq}{r}$, where $q$ is the charge with its sign and $r$ is the distance.<br>Every point on the equatorial line is at the same distance $r$ from $+q$ and from $-q$.<br>$V = \\dfrac{k(+q)}{r} + \\dfrac{k(-q)}{r} = 0$.<br>So the potential is zero at every point on this line.",
       "trick": "Equatorial line is equidistant from $+q,-q$ → potential always exactly zero there."
     },
     {
@@ -362,7 +362,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Regardless of the resistance value, exactly half the energy supplied by the battery ($QV$) ends up stored in the capacitor ($\\tfrac12QV$), and the other half is dissipated as heat in the resistor.",
+      "explanation": "Let the final charge on the capacitor be $Q$ and the battery emf be $V$.<br>The battery moves charge $Q$ at a constant voltage $V$, so it delivers $W = QV$.<br>Energy stored in a capacitor: $U = \\dfrac12QV$. It has the factor $\\dfrac12$ because the capacitor voltage rises slowly from 0 to $V$.<br>So $U = \\dfrac12QV = \\dfrac W2$.<br>By conservation of energy, the rest becomes heat in the resistor: $W - \\dfrac W2 = \\dfrac W2$.<br>The answer is $W/2$ and $W/2$. It does not depend on the value of the resistance.",
       "trick": "Charging via a resistor: exactly half the battery's energy is always dissipated as heat."
     },
     {
@@ -376,7 +376,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Common potential $=V/2$; final energy $=\\dfrac12(2C)(V/2)^2=\\dfrac14CV^2$; initial energy was $\\dfrac12CV^2$, so the loss $=\\dfrac12CV^2-\\dfrac14CV^2=\\dfrac14CV^2$ (dissipated during charge redistribution).",
+      "explanation": "Energy stored in a capacitor: $U = \\dfrac12CV^2$, where $C$ is the capacitance and $V$ is the potential.<br>Energy at the start: $U_i = \\dfrac12CV^2$.<br>The charge $Q = CV$ is conserved and is now shared by a total capacitance $C + C = 2C$.<br>Common potential: $V' = \\dfrac{CV}{2C} = \\dfrac V2$.<br>Energy at the end: $U_f = \\dfrac12(2C)\\left(\\dfrac V2\\right)^2 = \\dfrac14CV^2$.<br>Loss $= \\dfrac12CV^2 - \\dfrac14CV^2 = \\dfrac14CV^2$.<br>This energy is lost mainly as heat while the charge flows.",
       "trick": "Sharing charge between capacitors always loses energy: use $\\Delta U=\\frac{C_1C_2}{2(C_1+C_2)}(V_1-V_2)^2$."
     },
     {
@@ -390,7 +390,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$C\\propto A/d$; doubling both $A$ and $d$ leaves the ratio, and hence $C$, unchanged.",
+      "explanation": "Capacitance of a parallel plate capacitor: $C = \\dfrac{\\varepsilon_0A}{d}$, where $\\varepsilon_0$ is a constant, $A$ is the plate area and $d$ is the separation.<br>New area $= 2A$ and new separation $= 2d$.<br>$C' = \\dfrac{\\varepsilon_0(2A)}{2d}$<br>The 2 on top cancels the 2 below: $C' = \\dfrac{\\varepsilon_0A}{d} = C$.<br>So the capacitance remains unchanged.",
       "trick": "$C\\propto A/d$: doubling both leaves the ratio, hence $C$, unchanged."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In series, $1/C_{eq}=n/C \\Rightarrow C_{eq}=C/n$.",
+      "explanation": "For capacitors in series, the reciprocals add: $\\dfrac1{C_{eq}} = \\dfrac1{C_1} + \\dfrac1{C_2} + \\dots$, where $C_{eq}$ is the equivalent capacitance.<br>Here there are $n$ equal terms, each $\\dfrac1C$.<br>$\\dfrac1{C_{eq}} = \\dfrac nC$<br>Turn both sides upside down: $C_{eq} = \\dfrac Cn$.<br>$nC$ is the result for parallel, not series.",
       "trick": "$n$ identical in series: $C_{eq}=C/n$. Divide by count."
     },
     {
@@ -418,7 +418,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "In parallel, capacitances simply add: $C_{eq}=nC$.",
+      "explanation": "In parallel, every capacitor has the same voltage $V$ and the charges add up.<br>Each capacitor holds charge $Q = CV$, so the total charge is $nCV$.<br>Equivalent capacitance $= \\dfrac{\\text{total charge}}{\\text{voltage}} = \\dfrac{nCV}{V} = nC$.<br>In short, capacitances in parallel add: $C_{eq} = C + C + \\dots$ ($n$ times) $= nC$.<br>$C/n$ is the result for series, not parallel.",
       "trick": "$n$ identical in parallel: $C_{eq}=nC$. Multiply by count."
     },
     {
@@ -432,7 +432,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Series combination of the two 2 $\\mu$F capacitors gives $1\\,\\mu$F; this in parallel with 3 $\\mu$F gives $1+3=4\\,\\mu$F.",
+      "explanation": "Two capacitors in series: $C_s = \\dfrac{C_1C_2}{C_1 + C_2}$, where $C_1$ and $C_2$ are the two capacitances.<br>$C_s = \\dfrac{2\\times2}{2+2} = \\dfrac44 = 1\\ \\mu$F.<br>Capacitors in parallel add: $C_{eq} = C_s + C_3$.<br>$C_{eq} = 1 + 3 = 4\\ \\mu$F.",
       "trick": "Reduce series pairs first to a single value, then add parallel branches."
     },
     {
@@ -446,7 +446,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The work done in charging equals the energy stored, $U=\\dfrac{Q^2}{2C}$ (not $QV$, since the charging voltage rises gradually from 0 to $V$).",
+      "explanation": "The work done in charging is stored as energy in the capacitor.<br>When the charge on it is $q$, its voltage is $\\dfrac qC$, where $C$ is the capacitance.<br>The voltage starts at 0 and rises evenly to $V = \\dfrac QC$. So the average voltage is $\\dfrac V2 = \\dfrac{Q}{2C}$.<br>Work $=$ charge $\\times$ average voltage $= Q\\times\\dfrac{Q}{2C} = \\dfrac{Q^2}{2C}$.<br>$QV$ is wrong because it takes the full voltage $V$ from the very start.",
       "trick": "Charging work $=Q^2/2C$, never $QV$. The extra factor of 2 is the trap."
     },
     {
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$E=-\\dfrac{dV}{dx}=-(-50)=50$ N/C, directed along the +x direction (potential decreases as $x$ increases, so field points along increasing $x$).",
+      "explanation": "Field from potential: $E = -\\dfrac{dV}{dx}$, where $\\dfrac{dV}{dx}$ is the rate at which the potential $V$ changes with distance $x$.<br>$V = 200 - 50x$. The derivative of the constant 200 is 0, and the derivative of $-50x$ is $-50$.<br>So $\\dfrac{dV}{dx} = -50$ V/m.<br>$E = -(-50) = +50$ N/C.<br>The plus sign means the field is along $+x$. This fits the rule that the field points towards lower potential, since $V$ falls as $x$ increases.",
       "trick": "$E=-dV/dx$. Read off the slope's negative directly from the linear $V(x)$ expression."
     },
     {
@@ -474,7 +474,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "With charge $Q$ fixed, separating the plates decreases $C$ (since $C\\propto1/d$), so $U=Q^2/2C$ increases; the extra energy comes from the work done in pulling the plates apart against their mutual attraction.",
+      "explanation": "The battery is disconnected, so the charge $Q$ on the plates stays the same.<br>Capacitance: $C = \\dfrac{\\varepsilon_0A}{d}$, where $A$ is the plate area and $d$ is the separation. When $d$ increases, $C$ decreases.<br>Energy stored at fixed charge: $U = \\dfrac{Q^2}{2C}$. When $C$ decreases, $U$ increases.<br>So the energy stored increases.<br>The extra energy comes from the work done in pulling the plates apart, because the $+$ and $-$ plates attract each other.",
       "trick": "Isolated (Q fixed), plates pulled apart: $C$ falls so $U=Q^2/2C$ rises."
     },
     {
@@ -488,7 +488,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$C' = KC = 6\\times5 = 30$ pF.",
+      "explanation": "When a dielectric fills the whole gap, the capacitance becomes $K$ times: $C' = KC$, where $K$ is the dielectric constant and $C$ is the capacitance with air.<br>Here $K = 6$ and $C = 5$ pF.<br>$C' = 6\\times5 = 30$ pF.<br>We multiply by $K$. We do not add it (11 pF) or divide by it (0.83 pF).",
       "trick": "$C'=KC$: dielectric constant is a direct multiplier on capacitance."
     },
     {
@@ -502,7 +502,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$V=kq'/r$ with $q'=-q$ gives $V=-kq/r$, negative for a negative source charge.",
+      "explanation": "Potential of a point charge: $V = \\dfrac{kQ}{r}$, where $k$ is a constant, $Q$ is the charge with its sign and $r$ is the distance.<br>Here $Q = -q$.<br>$V = \\dfrac{k(-q)}{r} = -\\dfrac{kq}{r}$.<br>Potential is a scalar, so the sign of the charge must be kept. A negative charge gives a negative potential.<br>$kq/r^2$ is the size of the electric field, not the potential.",
       "trick": "Negative source charge gives negative potential: $V=-kq/r$, sign follows the charge."
     },
     {
@@ -516,7 +516,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "The electrostatic field is conservative, so the net work done around any closed path is always zero.",
+      "explanation": "The electrostatic field is conservative. This means the work done depends only on the starting and ending points, not on the path.<br>Work done by the field: $W = q(V_A - V_B)$, where $q$ is the charge and $V_A$ and $V_B$ are the potentials at the start and the end.<br>In a closed path the charge returns to its starting point, so $V_A = V_B$.<br>$W = q\\times0 = 0$.<br>So the work done is always zero.",
       "trick": "Conservative field → net work round any closed loop is always zero."
     },
     {
@@ -530,7 +530,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Dielectric constant $K=C_{medium}/C_{vacuum}$ for the same capacitor geometry; it is always $\\ge1$.",
+      "explanation": "The dielectric constant $K$ tells how many times the capacitance grows when a dielectric (insulator) fills the gap between the plates.<br>With vacuum: $C_0 = \\dfrac{\\varepsilon_0A}{d}$, where $A$ is the plate area and $d$ is the separation.<br>With the dielectric: $C = \\dfrac{K\\varepsilon_0A}{d} = KC_0$.<br>So $K = \\dfrac{C}{C_0} = \\dfrac{\\text{capacitance with dielectric}}{\\text{capacitance in vacuum}}$.<br>The opposite ratio is wrong. It would be less than 1, but a dielectric increases the capacitance, so $K$ is more than 1.",
       "trick": "$K=C_{medium}/C_{vacuum}$, always $\\ge1$: dielectric increases capacitance."
     },
     {
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Two in parallel give $2C$; in series with the third $C$: $C_{eq}=\\dfrac{2C\\times C}{2C+C}=\\dfrac{2C}{3}$.",
+      "explanation": "Capacitors in parallel add: $C_p = C + C = 2C$.<br>This $2C$ is in series with the third capacitor $C$.<br>Two capacitors in series: $C_{eq} = \\dfrac{C_1C_2}{C_1 + C_2}$, with $C_1 = 2C$ and $C_2 = C$.<br>$C_{eq} = \\dfrac{2C\\times C}{2C + C} = \\dfrac{2C^2}{3C}$<br>$C_{eq} = \\dfrac{2C}{3}$.",
       "trick": "Combine parallel branch first ($2C$), then series formula with the third $C$."
     },
     {
@@ -558,7 +558,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The total potential energy is the sum of the pairwise potential energies over all pairs of charges.",
+      "explanation": "Potential energy of one pair of charges: $U = \\dfrac{kq_1q_2}{r_{12}}$, where $k$ is a constant and $r_{12}$ is the distance between $q_1$ and $q_2$.<br>Three charges make three pairs: (1, 2), (1, 3) and (2, 3).<br>Energy is a scalar, so we add the energies of all the pairs.<br>$U = \\dfrac{kq_1q_2}{r_{12}} + \\dfrac{kq_1q_3}{r_{13}} + \\dfrac{kq_2q_3}{r_{23}}$<br>Take $k$ outside: $U = k\\left(\\dfrac{q_1q_2}{r_{12}} + \\dfrac{q_1q_3}{r_{13}} + \\dfrac{q_2q_3}{r_{23}}\\right)$.",
       "trick": "Total PE of a charge system = sum over ALL distinct pairs, not just one."
     },
     {
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$W = q(V_B - V_A)$, so $V_B - V_A = \\dfrac{60}{3} = 20$ V. Then $V_B = 20 + (-5) = 15$ V.",
+      "explanation": "Work done by an external agent in moving a charge slowly from A to B: $W = q(V_B - V_A)$, where $q$ is the charge and $V_A$, $V_B$ are the potentials at A and B.<br>$V_B - V_A = \\dfrac Wq = \\dfrac{60\\text{ J}}{3\\text{ C}} = 20$ V.<br>Put $V_A = -5$ V: $V_B - (-5) = 20$.<br>$V_B + 5 = 20$, so $V_B = 15$ V.<br>20 V is a tempting choice, but that is the potential difference, not the potential at B.",
       "trick": "External work per unit charge gives $V_B - V_A$. Then add $V_A$ with its sign."
     },
     {
@@ -586,7 +586,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$U = -pE\\cos\\theta = -(2\\times10^{-8})(5\\times10^4)\\cos60^\\circ = -10^{-3}\\times0.5 = -5\\times10^{-4}$ J.",
+      "explanation": "Potential energy of a dipole in a uniform field: $U = -pE\\cos\\theta$, where $p$ is the dipole moment, $E$ is the field and $\\theta$ is the angle between them.<br>This formula takes $U = 0$ at $\\theta = 90^\\circ$, as the question asks.<br>$pE = 2\\times10^{-8}\\times5\\times10^4 = 10\\times10^{-4} = 10^{-3}$ J.<br>$\\cos60^\\circ = 0.5$.<br>$U = -10^{-3}\\times0.5 = -5\\times10^{-4}$ J.",
       "trick": "$U = -pE\\cos\\theta$ has cos and a minus sign. Torque $pE\\sin\\theta$ has sin."
     },
     {
@@ -600,7 +600,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$qV = \\dfrac12mv^2$ gives $v = \\sqrt{\\dfrac{2qV}{m}}$. The alpha particle has charge $2e$ and mass about $4m_p$, so its $q/m$ is half that of the proton. The ratio of speeds is $\\sqrt2 : 1$.",
+      "explanation": "A charge $q$ accelerated from rest through a potential difference $V$ gains kinetic energy $qV$: $\\dfrac12mv^2 = qV$, where $m$ is the mass and $v$ is the speed.<br>So $v = \\sqrt{\\dfrac{2qV}{m}}$. Since $V$ is the same for both, $v$ depends on $\\sqrt{\\dfrac qm}$.<br>Proton: charge $e$, mass $m_p$, so $\\dfrac qm = \\dfrac{e}{m_p}$.<br>Alpha particle: charge $2e$, mass about $4m_p$, so $\\dfrac qm = \\dfrac{2e}{4m_p} = \\dfrac12\\times\\dfrac{e}{m_p}$.<br>$\\dfrac{v_p}{v_\\alpha} = \\sqrt{\\dfrac{1}{1/2}} = \\sqrt2$.<br>The ratio is $\\sqrt2 : 1$.",
       "trick": "For the same $V$ from rest, $v \\propto \\sqrt{q/m}$."
     },
     {
@@ -614,7 +614,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "CO$_2$ is a linear molecule. The dipole moments of its two C=O bonds are equal and opposite, so they cancel. H$_2$O, HCl and NH$_3$ have a permanent dipole moment.",
+      "explanation": "In a non-polar molecule, the centres of positive and negative charge are at the same point. So its net dipole moment is zero.<br>CO$_2$ is a straight molecule, O=C=O. Each C=O bond has a dipole moment, but the two are equal and point in opposite directions. They cancel, so CO$_2$ is non-polar.<br>H$_2$O is bent and NH$_3$ is a pyramid, so their bond dipoles do not cancel.<br>HCl has only one bond, so there is nothing to cancel its dipole moment.<br>These three are polar.",
       "trick": "In a non-polar molecule the centres of positive and negative charge coincide."
     },
     {
@@ -628,7 +628,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The battery keeps the potential difference $V$ constant and the separation $d$ does not change. So $E = V/d$ remains the same. The charge on the plates increases $K$ times.",
+      "explanation": "Field between the plates: $E = \\dfrac Vd$, where $V$ is the potential difference and $d$ is the separation.<br>The battery is still connected, so $V$ stays the same.<br>The plates are not moved, so $d$ stays the same.<br>So $E = \\dfrac Vd$ remains the same.<br>What changes is the charge. The capacitance becomes $KC$, so $Q = KCV$ is $K$ times larger.<br>$1/K$ times is a tempting choice, but that is true only when the battery is disconnected and the charge is fixed.",
       "trick": "Battery connected: $V$ is fixed. Battery removed: $Q$ is fixed."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The parallel part is $1 + 2 = 3\\ \\mu$F. In series with 6 $\\mu$F, $C = \\dfrac{6\\times3}{9} = 2\\ \\mu$F. Total charge $= 2\\times18 = 36\\ \\mu$C. The parallel part has $V = \\dfrac{36}{3} = 12$ V. Charge on 2 $\\mu$F $= 2\\times12 = 24\\ \\mu$C.",
+      "explanation": "Rules needed: capacitors in parallel add and have the same voltage. Capacitors in series have the same charge. Charge is $Q = CV$.<br>Parallel part: $1 + 2 = 3\\ \\mu$F.<br>This is in series with 6 $\\mu$F: $C = \\dfrac{6\\times3}{6+3} = \\dfrac{18}{9} = 2\\ \\mu$F.<br>Total charge: $Q = CV = 2\\times18 = 36\\ \\mu$C. This same charge is on the 6 $\\mu$F capacitor and on the parallel part.<br>Voltage across the parallel part: $V = \\dfrac QC = \\dfrac{36}{3} = 12$ V.<br>Charge on 2 $\\mu$F: $Q = 2\\times12 = 24\\ \\mu$C.",
       "trick": "In parallel, charge divides in the ratio of the capacitances."
     },
     {
@@ -656,7 +656,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{3}{6} = \\dfrac{6}{12}$, so the bridge is balanced and the 5 $\\mu$F capacitor has no charge. Upper arm: $\\dfrac{3\\times6}{9} = 2\\ \\mu$F. Lower arm: $\\dfrac{6\\times12}{18} = 4\\ \\mu$F. Total $= 2 + 4 = 6\\ \\mu$F.",
+      "explanation": "This is a Wheatstone bridge of capacitors, with 5 $\\mu$F as the middle branch between C and D.<br>The bridge is balanced if $\\dfrac{C_{AC}}{C_{CB}} = \\dfrac{C_{AD}}{C_{DB}}$.<br>$\\dfrac36 = \\dfrac12$ and $\\dfrac6{12} = \\dfrac12$, so it is balanced. Then C and D are at the same potential, and the 5 $\\mu$F capacitor has no charge. We can remove it.<br>Path A to C to B (series): $\\dfrac{3\\times6}{3+6} = \\dfrac{18}{9} = 2\\ \\mu$F.<br>Path A to D to B (series): $\\dfrac{6\\times12}{6+12} = \\dfrac{72}{18} = 4\\ \\mu$F.<br>The two paths are in parallel, so they add: $2 + 4 = 6\\ \\mu$F.",
       "trick": "If the arm ratios of a bridge are equal, remove the middle capacitor."
     },
     {
@@ -670,7 +670,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Charge becomes $27q$. Volume is conserved, so the radius becomes $R = 27^{1/3}r = 3r$. Then $V' = \\dfrac{k(27q)}{3r} = 9V = 90$ V.",
+      "explanation": "Potential of a charged drop (sphere): $V = \\dfrac{kq}{r}$, where $q$ is its charge and $r$ is its radius. For each small drop this is 10 V.<br>Charge adds up: the big drop has charge $27q$.<br>Volume also adds up: $\\dfrac43\\pi R^3 = 27\\times\\dfrac43\\pi r^3$, where $R$ is the radius of the big drop.<br>So $R^3 = 27r^3$, which gives $R = 3r$.<br>$V' = \\dfrac{k(27q)}{3r} = 9\\times\\dfrac{kq}{r}$<br>$V' = 9\\times10 = 90$ V.<br>Quick way: for $n$ drops, $V' = n^{2/3}V$, and $27^{2/3} = 9$.",
       "trick": "For $n$ equal drops joined: capacitance $n^{1/3}$ times, potential $n^{2/3}$ times."
     },
     {
@@ -684,7 +684,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The field inside the metal is zero, so the effective gap is $d - \\dfrac d3 = \\dfrac{2d}{3}$. Then $C' = \\dfrac{\\varepsilon_0A}{2d/3} = \\dfrac32C = 9\\ \\mu$F.",
+      "explanation": "Capacitance with air: $C = \\dfrac{\\varepsilon_0A}{d} = 6\\ \\mu$F, where $A$ is the plate area and $d$ is the gap.<br>The electric field inside a metal is zero, so there is no potential drop across the slab. Only the air part of the gap counts.<br>Air gap left $= d - \\dfrac d3 = \\dfrac{2d}{3}$.<br>$C' = \\dfrac{\\varepsilon_0A}{2d/3} = \\dfrac32\\times\\dfrac{\\varepsilon_0A}{d}$<br>$C' = \\dfrac32\\times6 = 9\\ \\mu$F.",
       "trick": "A metal slab of thickness $t$ reduces the gap from $d$ to $d - t$."
     },
     {
@@ -698,7 +698,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$C' = \\dfrac{\\varepsilon_0A}{d - t + t/K}$. Here $d - \\dfrac d2 + \\dfrac d6 = \\dfrac{2d}{3}$. So $C' = \\dfrac32\\cdot\\dfrac{\\varepsilon_0A}{d} = 1.5C$.",
+      "explanation": "Capacitance with a slab that fills part of the gap: $C' = \\dfrac{\\varepsilon_0A}{d - t + \\dfrac tK}$, where $A$ is the plate area, $d$ is the gap, $t$ is the slab thickness and $K$ is its dielectric constant.<br>Here $d - t$ is the air part. The slab of thickness $t$ acts like an air gap of only $\\dfrac tK$.<br>$t = \\dfrac d2$ and $K = 3$, so $\\dfrac tK = \\dfrac d6$.<br>$d - \\dfrac d2 + \\dfrac d6 = \\dfrac{6d - 3d + d}{6} = \\dfrac{4d}{6} = \\dfrac{2d}{3}$.<br>$C' = \\dfrac{\\varepsilon_0A}{2d/3} = \\dfrac32\\times\\dfrac{\\varepsilon_0A}{d}$<br>Since $C = \\dfrac{\\varepsilon_0A}{d}$, $C' = 1.5C$.",
       "trick": "A slab of thickness $t$ acts like an air gap of only $t/K$."
     },
     {
@@ -712,7 +712,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Each row needs $\\dfrac{800}{200} = 4$ capacitors in series. One row has capacitance $\\dfrac24 = 0.5\\ \\mu$F. Number of rows in parallel $= \\dfrac{4}{0.5} = 8$. Total $= 4\\times8 = 32$.",
+      "explanation": "Idea: in series, the voltage is shared, so each capacitor gets less. In parallel, capacitances add.<br>Each capacitor can take only 200 V. To share 800 V, one row needs $\\dfrac{800}{200} = 4$ capacitors in series.<br>Capacitance of one row of $n$ equal capacitors in series is $\\dfrac Cn = \\dfrac24 = 0.5\\ \\mu$F.<br>We need 4 $\\mu$F, so we join rows in parallel. Number of rows $= \\dfrac{4}{0.5} = 8$.<br>Total capacitors $= 4$ per row $\\times\\ 8$ rows $= 32$.",
       "trick": "First use series to meet the voltage. Then use parallel rows to meet the capacitance."
     },
     {
@@ -726,7 +726,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "The charges are $2\\times100 = 200\\ \\mu$C and $3\\times50 = 150\\ \\mu$C. Opposite plates are joined, so the net charge is $200 - 150 = 50\\ \\mu$C. The capacitors are in parallel, so $V = \\dfrac{50}{2+3} = 10$ V.",
+      "explanation": "Charge on a capacitor: $Q = CV$, where $C$ is the capacitance and $V$ is the potential difference.<br>$Q_1 = 2\\times100 = 200\\ \\mu$C and $Q_2 = 3\\times50 = 150\\ \\mu$C.<br>The positive plate of one is joined to the negative plate of the other, so the charges partly cancel.<br>Net charge $= 200 - 150 = 50\\ \\mu$C.<br>Both now have the same potential difference, so they are in parallel: $C = 2 + 3 = 5\\ \\mu$F.<br>$V = \\dfrac{\\text{net charge}}{\\text{total capacitance}} = \\dfrac{50}{5} = 10$ V.<br>70 V is what you get if plates of the same sign are joined, because then the charges add.",
       "trick": "Like plates joined: add the charges. Unlike plates joined: subtract the charges."
     },
     {
@@ -740,7 +740,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$U = \\dfrac12CV^2$, so $\\dfrac{U'}{U} = (1.2)^2 = 1.44$. The energy increases by 44%.",
+      "explanation": "Energy stored: $U = \\dfrac12CV^2$, where $C$ is the capacitance and $V$ is the potential difference.<br>$C$ does not change, so $U$ depends on $V^2$.<br>An increase of 20% means $V' = V + 0.2V = 1.2V$.<br>$U' = \\dfrac12C(1.2V)^2 = 1.44\\times\\dfrac12CV^2 = 1.44U$.<br>Increase $= 1.44U - U = 0.44U$, which is 44%.<br>40% is a tempting choice, but it leaves out the extra $0.2\\times0.2 = 0.04$ that comes from squaring.",
       "trick": "For a fixed capacitor, $U \\propto V^2 \\propto Q^2$. Square the factor, then subtract 1."
     },
     {
@@ -754,7 +754,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Let the side be $a$. $U = \\dfrac ka(q^2 + qQ + qQ) = 0$. So $q + 2Q = 0$, which gives $Q = -\\dfrac q2$.",
+      "explanation": "Potential energy of a pair of charges: $U = \\dfrac{kq_1q_2}{r}$, where $r$ is the distance between them. For three charges, add the energies of all three pairs.<br>Let the side of the triangle be $a$. Every pair is a distance $a$ apart.<br>The pairs are $(q, q)$, $(q, Q)$ and $(q, Q)$.<br>$U = \\dfrac{kq^2}{a} + \\dfrac{kqQ}{a} + \\dfrac{kqQ}{a} = \\dfrac ka(q^2 + 2qQ)$.<br>Total energy is zero, so $q^2 + 2qQ = 0$.<br>Divide by $q$: $q + 2Q = 0$, so $Q = -\\dfrac q2$.",
       "trick": "Three charges make three pairs. Add the energy of each pair with its sign."
     },
     {
@@ -768,7 +768,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$E_x = -\\dfrac{\\partial V}{\\partial x} = -4x = -4$ V/m and $E_y = -\\dfrac{\\partial V}{\\partial y} = 3$ V/m. So $E = \\sqrt{4^2 + 3^2} = 5$ V/m.",
+      "explanation": "Field components from potential: $E_x = -\\dfrac{\\partial V}{\\partial x}$ and $E_y = -\\dfrac{\\partial V}{\\partial y}$. For $\\dfrac{\\partial V}{\\partial x}$ treat $y$ as a constant, and for $\\dfrac{\\partial V}{\\partial y}$ treat $x$ as a constant.<br>$V = 2x^2 - 3y$, so $\\dfrac{\\partial V}{\\partial x} = 4x$ and $\\dfrac{\\partial V}{\\partial y} = -3$.<br>At $x = 1$ m: $E_x = -4\\times1 = -4$ V/m.<br>$E_y = -(-3) = 3$ V/m. It does not depend on $y$.<br>The two components are at right angles, so $E = \\sqrt{E_x^2 + E_y^2}$.<br>$E = \\sqrt{16 + 9} = \\sqrt{25} = 5$ V/m.",
       "trick": "Differentiate $V$ to get each field component. Then add the components as vectors."
     },
     {
@@ -782,7 +782,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Outside the sphere $V = \\dfrac{kQ}{r}$, so $V \\propto \\dfrac1r$. $V = 120\\times\\dfrac{5}{15} = 40$ V.",
+      "explanation": "Outside a charged sphere, the potential is the same as if all the charge were at its centre: $V = \\dfrac{kQ}{r}$, where $Q$ is the charge and $r$ is the distance from the centre.<br>At the surface, $r = 5$ cm: $\\dfrac{kQ}{5} = 120$, so $kQ = 600$ V cm.<br>At $r = 15$ cm: $V = \\dfrac{600}{15} = 40$ V.<br>Quick way: the distance is 3 times, so the potential is $\\dfrac{120}{3} = 40$ V.<br>13.3 V is wrong because it divides by $3^2$. That rule is for the field, not the potential.",
       "trick": "Outside a charged sphere $V \\propto 1/r$, with $r$ measured from the centre."
     },
     {
@@ -796,7 +796,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The electric field inside an empty cavity of a conductor is zero, even when there is a field outside. This protection from outside fields is called electrostatic shielding.",
+      "explanation": "The electric field inside an empty cavity of a conductor is zero, even when there is a field outside.<br>This happens because the free charges of the metal box move on its outer surface until their field cancels the outside field inside the box.<br>So the instrument inside feels no outside field. This protection is called electrostatic shielding.<br>Charging by induction is a tempting choice, but that means giving charge to a body without touching it. Here the aim is to keep the field out.",
       "trick": "Outside electrostatic fields cannot enter an empty cavity in a conductor."
     },
     {
@@ -810,7 +810,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$E = \\dfrac Vd = \\dfrac{200}{2\\times10^{-3}} = 10^5$ V/m. $u = \\dfrac12\\varepsilon_0E^2 = \\dfrac12(8.85\\times10^{-12})(10^{10}) \\approx 0.044$ J/m$^3$.",
+      "explanation": "Energy stored per unit volume (energy density): $u = \\dfrac12\\varepsilon_0E^2$, where $\\varepsilon_0$ is the permittivity of free space and $E$ is the electric field.<br>First find the field: $E = \\dfrac Vd$, where $V$ is the potential difference and $d$ is the plate separation.<br>$E = \\dfrac{200}{2\\times10^{-3}} = 10^5$ V/m.<br>$E^2 = (10^5)^2 = 10^{10}$.<br>$u = \\dfrac12\\times8.85\\times10^{-12}\\times10^{10} = 4.425\\times10^{-2}$ J/m$^3$.<br>So $u \\approx 0.044$ J/m$^3$.",
       "trick": "Find $E = V/d$ first, then use $u = \\dfrac12\\varepsilon_0E^2$."
     },
     {
@@ -824,7 +824,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$E = \\dfrac{\\Delta V}{\\Delta r}$ in magnitude. For the same $\\Delta V$, a smaller spacing $\\Delta r$ means a larger $E$. The field is always perpendicular to the surfaces.",
+      "explanation": "Size of the field: $E = \\dfrac{\\Delta V}{\\Delta r}$, where $\\Delta V$ is the potential difference between two neighbouring surfaces and $\\Delta r$ is the distance between them.<br>Here $\\Delta V$ is the same for every pair of surfaces.<br>When the surfaces are closer, $\\Delta r$ is smaller. Dividing by a smaller number gives a larger $E$.<br>So the field is stronger there.<br>The field is never parallel to these surfaces. It is always perpendicular to them.",
       "trick": "Close equipotential surfaces mean a strong field. Wide spacing means a weak field."
     },
     {
@@ -838,7 +838,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$V = \\dfrac{kp\\cos\\theta}{r^2} = \\dfrac{(9\\times10^9)(2\\times10^{-9})(0.5)}{(0.3)^2} = \\dfrac{9}{0.09} = 100$ V.",
+      "explanation": "Potential of a short dipole: $V = \\dfrac{kp\\cos\\theta}{r^2}$, where $k = 9\\times10^9$ N m$^2$/C$^2$, $p$ is the dipole moment, $r$ is the distance from its centre and $\\theta$ is the angle between $p$ and the line to the point.<br>Here $r = 30$ cm $= 0.3$ m, so $r^2 = 0.09$ m$^2$. Also $\\cos60^\\circ = 0.5$.<br>$kp\\cos\\theta = 9\\times10^9\\times2\\times10^{-9}\\times0.5 = 9$.<br>$V = \\dfrac{9}{0.09} = 100$ V.<br>200 V is what you get if you forget $\\cos60^\\circ$.",
       "trick": "For a short dipole $V = \\dfrac{kp\\cos\\theta}{r^2}$. It is zero at $90^\\circ$."
     }
   ]

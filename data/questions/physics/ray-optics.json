@@ -12,7 +12,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac1v = \\dfrac1f - \\dfrac1u = -\\dfrac1{10} + \\dfrac1{15} = -\\dfrac1{30}$ → $v = -30$ cm: real, inverted, magnified ($m = -2$).",
+      "explanation": "Mirror formula: $\\dfrac1v + \\dfrac1u = \\dfrac1f$, where $u$ = object distance, $v$ = image distance, $f$ = focal length.<br>Sign rule: distances in front of the mirror are negative. So $u = -15$ cm and $f = -10$ cm (concave).<br>$\\dfrac1v = \\dfrac1f - \\dfrac1u = -\\dfrac1{10} + \\dfrac1{15}$<br>$\\dfrac1v = \\dfrac{-3 + 2}{30} = -\\dfrac1{30}$, so $v = -30$ cm.<br>The minus sign means the image is in front of the mirror, so it is real.<br>Magnification $m = -\\dfrac vu = -\\dfrac{-30}{-15} = -2$: inverted and twice the size.<br>Answer: 30 cm in front, real.",
       "trick": "Mirror: $1/v=1/f-1/u$; use sign convention (concave $f$ negative, real $u$ negative)."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\sin C = 1/n = 1/\\sqrt2 \\Rightarrow C = 45^\\circ$.",
+      "explanation": "The critical angle $C$ is the angle of incidence in the denser medium for which the refracted ray in air is at $90^\\circ$.<br>Snell's law at this angle: $n\\sin C = 1\\times\\sin 90^\\circ = 1$, where $n$ = refractive index of the medium.<br>So $\\sin C = \\dfrac1n = \\dfrac1{\\sqrt2}$.<br>We know $\\sin 45^\\circ = \\dfrac1{\\sqrt2}$, so $C = 45^\\circ$.",
       "trick": "$\\sin C=1/n$. Plug in $n$, solve the inverse sine directly."
     },
     {
@@ -40,7 +40,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$P = 1/f(\\text{m}) = 1/(-0.25) = -4$ D. Negative → concave (diverging) lens.",
+      "explanation": "Power of a lens: $P = \\dfrac1f$, where $f$ is the focal length in metres and $P$ is in dioptre (D).<br>Change to metres: $f = -25$ cm $= -0.25$ m.<br>$P = \\dfrac1{-0.25} = -4$ D.<br>The minus sign shows it is a concave (diverging) lens.<br>Quick way: $P = \\dfrac{100}{f\\text{ in cm}} = \\dfrac{100}{-25} = -4$ D.",
       "trick": "$P=1/f(\\text{m})$; the sign of $f$ gives the sign of power directly."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$P = 5 - 2 = 3$ D → $f = 1/3$ m $= 33.3$ cm, converging.",
+      "explanation": "For thin lenses in contact, the powers add: $P = P_1 + P_2$.<br>$P = 5 + (-2) = +3$ D.<br>Power and focal length are related by $P = \\dfrac1f$, with $f$ in metres.<br>$f = \\dfrac1P = \\dfrac13$ m $= 0.333$ m $= 33.3$ cm.<br>$f$ is positive, so the combination is converging. This rules out $-33.3$ cm.",
       "trick": "Lenses in contact: powers simply add, $P=P_1+P_2$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$n = \\dfrac{\\sin\\frac{A+\\delta_m}{2}}{\\sin\\frac A2} = \\dfrac{\\sin45^\\circ}{\\sin30^\\circ} = \\dfrac{1/\\sqrt2}{1/2} = \\sqrt2$.",
+      "explanation": "Prism formula: $n = \\dfrac{\\sin\\frac{A+\\delta_m}{2}}{\\sin\\frac A2}$, where $A$ = angle of the prism and $\\delta_m$ = angle of minimum deviation.<br>$\\dfrac{A+\\delta_m}{2} = \\dfrac{60^\\circ+30^\\circ}{2} = 45^\\circ$<br>$\\dfrac A2 = \\dfrac{60^\\circ}{2} = 30^\\circ$<br>$n = \\dfrac{\\sin45^\\circ}{\\sin30^\\circ} = \\dfrac{1/\\sqrt2}{1/2} = \\dfrac{2}{\\sqrt2} = \\sqrt2$.",
       "trick": "Prism: $n=\\sin\\frac{A+\\delta_m}{2}/\\sin\\frac{A}{2}$, the half-angle formula, memorise it."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$m = 1 + D/f = 1 + 25/5 = 6$.",
+      "explanation": "A simple microscope is a single convex lens used as a magnifying glass.<br>With the image at the near point, its magnifying power is $m = 1 + \\dfrac Df$, where $D$ = near point distance (25 cm) and $f$ = focal length.<br>$m = 1 + \\dfrac{25}{5} = 1 + 5 = 6$.<br>Do not choose 5: that is $\\dfrac Df$, which is for the image at infinity.",
       "trick": "Near-point viewing: $m=1+D/f$; at infinity drop the '+1'."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$m = f_o/f_e = 20$; $L = f_o + f_e = 105$ cm.",
+      "explanation": "Normal adjustment means the final image is at infinity. Let $f_o$ = focal length of the objective and $f_e$ = focal length of the eyepiece.<br>Magnifying power: $m = \\dfrac{f_o}{f_e} = \\dfrac{100}{5} = 20$.<br>In this setting the focus of the objective and the focus of the eyepiece are at the same point between the lenses.<br>So the length is $L = f_o + f_e = 100 + 5 = 105$ cm.<br>Answer: 20, 105 cm.",
       "trick": "Telescope: $m=f_o/f_e$, tube length $=f_o+f_e$. Two formulas, learn both."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{f_w}{f_a} = \\dfrac{n_g - 1}{n_g/n_w - 1} = \\dfrac{0.5}{1.125 - 1} = 4 \\Rightarrow f_w = 80$ cm.",
+      "explanation": "Lens maker's formula: $\\dfrac1f = \\left(\\dfrac{n_g}{n_m} - 1\\right)\\left(\\dfrac1{R_1} - \\dfrac1{R_2}\\right)$, where $n_g$ = index of glass, $n_m$ = index of the medium around it, and $R_1, R_2$ = radii of the faces.<br>The radii do not change in water, so only the first bracket changes.<br>In air: $1.5 - 1 = 0.5$.<br>In water: $\\dfrac{1.5}{4/3} - 1 = 1.125 - 1 = 0.125$.<br>$\\dfrac{f_w}{f_a} = \\dfrac{0.5}{0.125} = 4$, because $f$ is inversely proportional to the bracket.<br>$f_w = 4\\times20 = 80$ cm.",
       "tip": "Focal length of a glass lens becomes about 4 times in water.",
       "trick": "Lens in water: use $n_{rel}=n_g/n_m$ in the lens-maker equation; $f$ roughly quadruples."
     },
@@ -125,7 +125,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Object at $2f$ → image at $2f$ on the other side, real, inverted, same size ($m = -1$).",
+      "explanation": "Magnification of a lens: $m = \\dfrac vu$, where $u$ = object distance and $v$ = image distance.<br>A real image is inverted, so same size means $m = -1$ and $v = -u$.<br>Let the object be at distance $x$: $u = -x$ and $v = +x$.<br>Lens formula: $\\dfrac1v - \\dfrac1u = \\dfrac1f$<br>$\\dfrac1x + \\dfrac1x = \\dfrac1f$, so $\\dfrac2x = \\dfrac1f$ and $x = 2f$.<br>The object is at $2f$, and the image is at $2f$ on the other side.",
       "trick": "Object at $2f$ gives image at $2f$, same size, inverted, an instant recall pair."
     },
     {
@@ -139,7 +139,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Real depth $= n\\times$ apparent depth $= \\dfrac43\\times3 = 4$ m.",
+      "explanation": "Light bends away from the normal when it leaves water, so the bottom looks closer than it is.<br>For viewing from directly above: $n = \\dfrac{\\text{real depth}}{\\text{apparent depth}}$, where $n$ = refractive index of water.<br>Real depth $= n\\times$ apparent depth<br>$= \\dfrac43\\times3$ m $= 4$ m.<br>Check: the real depth must be more than 3 m, and it is.",
       "trick": "Real depth $=n\\times$ apparent depth: denser medium looks shallower."
     },
     {
@@ -153,7 +153,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Violet has the shortest wavelength and highest refractive index in glass, so it deviates most. $\\delta = (n-1)A$.",
+      "explanation": "For a thin prism, deviation $\\delta = (n-1)A$, where $n$ = refractive index and $A$ = angle of the prism.<br>So for the same prism, a larger $n$ gives a larger deviation.<br>In glass, $n$ is larger for shorter wavelengths.<br>Violet has the shortest wavelength of the visible colours, so it has the largest $n$ and bends the most.<br>Red has the longest wavelength and bends the least.",
       "trick": "Violet bends most: shortest $\\lambda$ gives highest $n$ gives highest deviation."
     },
     {
@@ -167,7 +167,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Both conditions are needed: denser → rarer and $i > C$.",
+      "explanation": "Total internal reflection means all the light is reflected back into the first medium and none passes through.<br>Going from denser to rarer medium, the ray bends away from the normal. So the angle of refraction is bigger than the angle of incidence $i$.<br>At the critical angle $C$, the angle of refraction becomes $90^\\circ$.<br>If $i$ is greater than $C$, no refracted ray is possible, so all the light is reflected.<br>From rarer to denser medium the ray bends towards the normal, so the angle never reaches $90^\\circ$ and this cannot happen.",
       "trick": "TIR needs BOTH conditions: denser to rarer AND angle greater than critical angle."
     },
     {
@@ -181,7 +181,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Convex mirrors have a wide field of view and always form virtual, erect, diminished images, hence used as rear-view mirrors.",
+      "explanation": "A convex mirror spreads out the light rays that fall on it.<br>The reflected rays never meet in front of the mirror. They only appear to come from a point behind it, so the image is virtual.<br>A virtual image of a real object in a mirror is erect.<br>The image forms between the pole and the focus, closer to the mirror than the object is. So it is always diminished.<br>This gives a wide field of view, so convex mirrors are used as rear-view mirrors in vehicles.",
       "trick": "Convex mirror: always virtual, erect, diminished, no exceptions, ever."
     },
     {
@@ -195,7 +195,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The two refractions at parallel faces cancel the deviation; only a lateral shift $t\\sin(i-r)/\\cos r$ remains.",
+      "explanation": "A slab has two parallel faces.<br>At the first face (air to glass) the ray bends towards the normal: $\\sin i = n\\sin r$, where $i$ = angle of incidence and $r$ = angle of refraction.<br>At the second face (glass to air) it meets the surface at the same angle $r$ and bends away from the normal: $n\\sin r = \\sin e$.<br>So the angle of emergence $e = i$, and the emergent ray is parallel to the incident ray.<br>The ray has moved sideways inside the glass, so it is laterally shifted.",
       "trick": "Slab: net deviation is zero, only a lateral shift remains, no direction change."
     },
     {
@@ -209,7 +209,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "With object at $2f$, image at $2f$: separation $4f$. For any other position the separation is larger.",
+      "explanation": "Let the object be at distance $x$ from the lens and the real image at distance $y$ on the other side. Total distance $D = x + y$.<br>Lens formula in sizes: $\\dfrac1x + \\dfrac1y = \\dfrac1f$. With $y = D - x$ this becomes $x(D - x) = fD$, or $x^2 - Dx + fD = 0$.<br>For $x$ to be a real number, $b^2 - 4ac$ must not be negative: $D^2 - 4fD \\ge 0$.<br>So $D \\ge 4f$, and the minimum distance is $4f$.<br>This happens with the object at $2f$ and the image at $2f$ on the other side: $2f + 2f = 4f$.",
       "trick": "Minimum real-object-to-real-image separation via a convex lens is always $4f$."
     },
     {
@@ -223,7 +223,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\delta = (n - 1)A = 0.5\\times5^\\circ = 2.5^\\circ$.",
+      "explanation": "Deviation by a thin prism: $\\delta = (n-1)A$, where $n$ = refractive index and $A$ = angle of the prism.<br>$\\delta = (1.5 - 1)\\times5^\\circ$<br>$\\delta = 0.5\\times5^\\circ = 2.5^\\circ$.",
       "trick": "Thin prism: $\\delta=(n-1)A$, no need for the full sine formula."
     },
     {
@@ -237,7 +237,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\dfrac1v=\\dfrac1f-\\dfrac1u=\\dfrac1{15}-\\dfrac1{-20}=\\dfrac1{15}+\\dfrac1{20}=\\dfrac{7}{60}$, so $v\\approx8.6$ cm (positive, behind the mirror); convex mirrors always give virtual, diminished images.",
+      "explanation": "Mirror formula: $\\dfrac1v + \\dfrac1u = \\dfrac1f$, where $u$ = object distance, $v$ = image distance, $f$ = focal length.<br>Signs: the object is in front, so $u = -20$ cm. The focus of a convex mirror is behind it, so $f = +15$ cm.<br>$\\dfrac1v = \\dfrac1f - \\dfrac1u = \\dfrac1{15} + \\dfrac1{20}$<br>$\\dfrac1v = \\dfrac{4 + 3}{60} = \\dfrac7{60}$, so $v = \\dfrac{60}7 \\approx 8.6$ cm.<br>$v$ is positive, so the image is behind the mirror and virtual.<br>$m = -\\dfrac vu = \\dfrac{8.6}{20} = 0.43$, which is less than 1, so it is diminished.",
       "trick": "Convex mirror: $f$ and $v$ both positive → image always behind, virtual."
     },
     {
@@ -251,7 +251,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "In myopia the image of a distant object forms in front of the retina; a diverging (concave) lens shifts it back onto the retina.",
+      "explanation": "In myopia the eye bends light too much, or the eyeball is too long.<br>So rays from a distant object meet in front of the retina and the person sees a blur.<br>The rays must be spread out a little before they enter the eye. A concave (diverging) lens does this, and the image then falls on the retina.<br>A convex lens would converge the rays even more and make it worse. It is used for hypermetropia (long-sightedness).",
       "trick": "Myopia (far objects blurry) needs a concave lens; hypermetropia needs a convex lens."
     },
     {
@@ -265,7 +265,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac1v-\\dfrac1u=\\dfrac1f$: with $u=-25$ cm, $v=-50$ cm, $\\dfrac1f=-\\dfrac1{50}+\\dfrac1{25}=\\dfrac1{50}$, so $f=50$ cm $=0.5$ m and $P=+2$ D.",
+      "explanation": "The lens must take an object at 25 cm and form its virtual image at 50 cm, where this eye can see clearly.<br>Lens formula: $\\dfrac1f = \\dfrac1v - \\dfrac1u$, where $u$ = object distance and $v$ = image distance.<br>Both are on the side the light comes from, so $u = -25$ cm and $v = -50$ cm.<br>$\\dfrac1f = -\\dfrac1{50} + \\dfrac1{25} = \\dfrac{-1 + 2}{50} = \\dfrac1{50}$<br>$f = 50$ cm $= 0.5$ m.<br>Power $P = \\dfrac1{f\\text{ in m}} = \\dfrac1{0.5} = +2$ D (a convex lens).",
       "trick": "Hypermetropia fix: apply $1/f=1/v-1/u$ with the given near points, then $P=1/f$."
     },
     {
@@ -293,7 +293,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{1.5}{v}-\\dfrac{1}{-100}=\\dfrac{0.5}{20}=0.025 \\Rightarrow \\dfrac{1.5}{v}=0.025-0.01=0.015 \\Rightarrow v=100$ cm.",
+      "explanation": "In the given formula, $n_1$ = index of the medium the light comes from (air, 1), $n_2$ = index of the medium it enters (glass, 1.5), $u$ = object distance, $v$ = image distance, $R$ = radius.<br>Signs: $u = -100$ cm. The surface is convex towards the object, so $R = +20$ cm.<br>$\\dfrac{1.5}{v} - \\dfrac1{-100} = \\dfrac{1.5 - 1}{20}$<br>$\\dfrac{1.5}{v} + 0.01 = 0.025$<br>$\\dfrac{1.5}{v} = 0.015$<br>$v = \\dfrac{1.5}{0.015} = +100$ cm.<br>The plus sign means the image is inside the glass and real.",
       "trick": "Curved surface: $n_2/v-n_1/u=(n_2-n_1)/R$. Plug in signs carefully."
     },
     {
@@ -307,7 +307,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\dfrac1F=\\dfrac1{f_1}+\\dfrac1{f_2}-\\dfrac{d}{f_1f_2}=0.1+0.1-\\dfrac{5}{100}=0.15$, so $F\\approx6.67$ cm.",
+      "explanation": "For two thin lenses separated by a distance $d$: $\\dfrac1F = \\dfrac1{f_1} + \\dfrac1{f_2} - \\dfrac{d}{f_1f_2}$, where $F$ = equivalent focal length and $f_1, f_2$ = focal lengths of the lenses.<br>Here $f_1 = f_2 = 10$ cm and $d = 5$ cm.<br>$\\dfrac1F = \\dfrac1{10} + \\dfrac1{10} - \\dfrac5{10\\times10}$<br>$\\dfrac1F = 0.1 + 0.1 - 0.05 = 0.15$ per cm<br>$F = \\dfrac1{0.15} \\approx 6.67$ cm.<br>Do not choose 5 cm: that is the value when the lenses touch ($d = 0$).",
       "trick": "Separated lenses: $1/F=1/f_1+1/f_2-d/(f_1f_2)$. Subtract the extra term."
     },
     {
@@ -321,7 +321,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "For a lens silvered on one face, equivalent power $P_{eq}=2P_{lens}+P_{mirror}$. With the plane face silvered ($P_{mirror}=0$), $P_{eq}=2/20=0.1$, giving $f_{eq}=10$ cm, behaving as a converging (concave-type) mirror.",
+      "explanation": "Light passes through the lens, reflects from the silvered face, and passes through the lens again. So the lens acts twice and the mirror acts once.<br>Total power: $P_{eq} = 2P_{lens} + P_{mirror}$, where power $= \\dfrac1{\\text{focal length}}$.<br>$P_{lens} = \\dfrac1{20}$ per cm.<br>The silvered face is plane. A plane mirror has infinite focal length, so $P_{mirror} = 0$.<br>$P_{eq} = 2\\times\\dfrac1{20} + 0 = \\dfrac1{10}$ per cm, so the focal length is 10 cm.<br>The system converges light, so it behaves like a concave mirror.",
       "trick": "Silvered lens acts as a mirror: $P_{eq}=2P_{lens}+P_{mirror}$."
     },
     {
@@ -335,7 +335,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Resolving power $\\propto \\dfrac{2n\\sin\\theta}{\\lambda}$ (numerical aperture over wavelength); using shorter-wavelength light and a larger aperture angle improves resolution.",
+      "explanation": "Resolving power is the ability to show two very close points as separate.<br>For a microscope: resolving power $= \\dfrac{2n\\sin\\theta}{1.22\\lambda}$, where $\\lambda$ = wavelength of light, $n$ = index of the medium between object and objective, $\\theta$ = half angle of the cone of light entering the objective.<br>The quantity $n\\sin\\theta$ is called the numerical aperture.<br>$\\lambda$ is in the denominator, so a shorter wavelength gives a higher resolving power.<br>$n\\sin\\theta$ is in the numerator, so a larger numerical aperture also gives a higher resolving power.<br>The other three options all lower it.",
       "trick": "Resolving power is proportional to numerical aperture over $\\lambda$: shorter $\\lambda$, bigger aperture wins."
     },
     {
@@ -349,7 +349,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "An achromatic combination of a convergent and a divergent lens of different dispersive powers can bring two colours to the same focus, greatly reducing chromatic aberration.",
+      "explanation": "The refractive index of glass is different for each colour. So a single lens focuses violet closer to the lens and red farther away. This defect is chromatic aberration.<br>A convex lens and a concave lens separate the colours in opposite directions.<br>If the two are made of suitable different materials, the colour separation of one cancels that of the other, but some converging power is left.<br>Such a pair is called an achromatic doublet.<br>A single lens, even a thicker one, still separates the colours.",
       "trick": "Chromatic aberration fix = achromatic doublet (converging plus diverging, different $n$)."
     },
     {
@@ -377,7 +377,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Achromatism requires $\\dfrac{\\omega_1}{f_1}+\\dfrac{\\omega_2}{f_2}=0 \\Rightarrow f_2=-\\dfrac{\\omega_2f_1}{\\omega_1}=-\\dfrac{0.03\\times10}{0.02}=-15$ cm (a diverging lens).",
+      "explanation": "An achromatic combination brings different colours to the same focus. For two thin lenses in contact the condition is $\\dfrac{\\omega_1}{f_1} + \\dfrac{\\omega_2}{f_2} = 0$, where $\\omega$ = dispersive power and $f$ = focal length.<br>So $\\dfrac{\\omega_2}{f_2} = -\\dfrac{\\omega_1}{f_1}$, which gives $f_2 = -\\dfrac{\\omega_2f_1}{\\omega_1}$.<br>$f_2 = -\\dfrac{0.03\\times10}{0.02} = -\\dfrac{0.3}{0.02} = -15$ cm.<br>The minus sign means the second lens is concave (diverging).",
       "trick": "Achromatism condition: $\\omega_1/f_1+\\omega_2/f_2=0$. Solve for the unknown $f$."
     },
     {
@@ -391,7 +391,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Rayleigh scattering by air molecules is much stronger for shorter wavelengths, so blue light is scattered across the sky far more than red, giving the sky its blue colour.",
+      "explanation": "Scattering means light is thrown in all directions by small particles such as air molecules.<br>Rayleigh's law: intensity of scattered light $\\propto \\dfrac1{\\lambda^4}$, where $\\lambda$ = wavelength.<br>So a shorter wavelength is scattered much more. Blue has a shorter wavelength than red.<br>Blue light is scattered all over the sky and reaches our eyes from every direction, so the sky looks blue.<br>Violet is scattered even more, but sunlight has less violet and our eyes are less sensitive to it.",
       "trick": "Rayleigh scattering goes as $1/\\lambda^4$: blue scatters most, hence blue sky."
     },
     {
@@ -419,7 +419,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Light entering the fibre core (higher $n$) strikes the core-cladding boundary at an angle greater than the critical angle and undergoes repeated total internal reflection, travelling with minimal loss.",
+      "explanation": "Total internal reflection means light is fully reflected back into a denser medium. It needs two things: light going from higher to lower refractive index, and an angle of incidence greater than the critical angle.<br>In a fibre the inner core has a higher refractive index than the outer cladding, so the first condition is met.<br>Light sent along the fibre strikes the core-cladding boundary at a large angle, so the second condition is met.<br>The light reflects again and again along the core. Almost no light is lost at each reflection, unlike a silvered surface, which absorbs a little each time.",
       "trick": "Optical fibre works via TIR: core $n$ greater than cladding $n$, always."
     },
     {
@@ -433,7 +433,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Hot air close to the road is less dense (lower $n$) than the cooler air above; light from the sky refracts continuously through these layers and eventually curves upward as if reflected, creating the illusion of a water pool.",
+      "explanation": "Hot air is less dense, so it has a lower refractive index than cool air.<br>On a hot day the air touching the road is the hottest. So light coming down from the sky goes from higher to lower refractive index.<br>It bends away from the normal a little more at each layer.<br>Near the road the angle becomes greater than the critical angle, so the light is totally internally reflected and turns upward to the eye.<br>The eye sees an image of the sky on the road, which looks like water.<br>The first option is wrong because air near a hot road is rarer, not denser.",
       "trick": "Mirage: hot ground air has lower $n$ → light curves up, mimics reflection."
     },
     {
@@ -447,7 +447,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\sin C=1/n=3/4=0.75 \\Rightarrow C\\approx48.6^\\circ$.",
+      "explanation": "The critical angle $C$ is the angle in the denser medium for which the refracted ray in air is at $90^\\circ$.<br>For a medium of refractive index $n$ to air: $\\sin C = \\dfrac1n$.<br>$\\sin C = \\dfrac1{4/3} = \\dfrac34 = 0.75$<br>$C = \\sin^{-1}(0.75) \\approx 48.6^\\circ$.<br>Check without a table: $\\sin 45^\\circ = 0.707$ and $\\sin 60^\\circ = 0.866$, so $C$ is a little above $45^\\circ$.<br>Do not choose $41.8^\\circ$: that is the value for glass ($n = 1.5$).",
       "trick": "$\\sin C=1/n$; for water $n=4/3$ gives $C\\approx48.6°$, a common one to memorise."
     },
     {
@@ -461,7 +461,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "For near-normal viewing, apparent depth of stacked layers $=\\sum(t_i/n_i)=\\dfrac{6}{4/3}+\\dfrac{4}{1.5}=4.5+2.67\\approx7.17$ cm.",
+      "explanation": "Viewed from directly above, apparent depth of a layer $= \\dfrac tn$, where $t$ = real thickness and $n$ = refractive index.<br>For layers on top of each other, add the apparent depths.<br>Water: $\\dfrac{6}{4/3} = 6\\times\\dfrac34 = 4.5$ cm.<br>Glass: $\\dfrac{4}{1.5} = 2.67$ cm.<br>Total $= 4.5 + 2.67 = 7.17$ cm.",
       "trick": "Stacked layers: apparent depth $=\\sum t_i/n_i$. Add each layer's own apparent depth."
     },
     {
@@ -489,7 +489,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$m\\approx\\dfrac{L}{f_o}\\left(1+\\dfrac{D}{f_e}\\right)=\\dfrac{20}{1}\\times\\left(1+\\dfrac{25}{5}\\right)=20\\times6=120$.",
+      "explanation": "A compound microscope magnifies twice, so $m = m_o\\times m_e$ ($m_o$ for the objective, $m_e$ for the eyepiece).<br>Objective: $m_o \\approx \\dfrac L{f_o}$, where $L$ = tube length and $f_o$ = focal length of the objective.<br>$m_o = \\dfrac{20}{1} = 20$.<br>Eyepiece, with the image at the near point $D = 25$ cm: $m_e = 1 + \\dfrac D{f_e} = 1 + \\dfrac{25}{5} = 6$, where $f_e$ = focal length of the eyepiece.<br>$m = 20\\times6 = 120$.",
       "trick": "Compound scope: $m=(L/f_o)(1+D/f_e)$. Multiply the two magnification factors."
     },
     {
@@ -503,7 +503,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$m=f_o/f_e$, so a smaller $f_e$ gives higher magnification, but this comes at the cost of a narrower field of view.",
+      "explanation": "Magnifying power of a telescope: $m = \\dfrac{f_o}{f_e}$, where $f_o$ = focal length of the objective and $f_e$ = focal length of the eyepiece.<br>$f_e$ is in the denominator, so a smaller $f_e$ gives a larger $m$.<br>Example: with $f_o = 100$ cm, $f_e = 5$ cm gives $m = 20$, but $f_e = 2$ cm gives $m = 50$.<br>The field of view is how much of the sky you can see at once. When everything is magnified more, only a smaller part of the sky fits in the view.<br>So the magnifying power increases and the field of view reduces.",
       "trick": "Smaller eyepiece $f_e$ gives more zoom but a narrower field of view: trade-off."
     },
     {
@@ -517,7 +517,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A concave mirror with the object (teeth) placed between the pole and focus produces a virtual, erect, magnified image, ideal for close dental examination.",
+      "explanation": "Check which mirror gives an image that is erect, virtual and magnified.<br>Plane mirror: virtual and erect, but the same size.<br>Convex mirror: virtual and erect, but always smaller.<br>Concave mirror: when the object is between the pole and the focus (within the focal length), the image is virtual, erect and magnified.<br>If the teeth were beyond the centre of curvature, the image would be real, inverted and smaller.<br>So it is a concave mirror with the teeth within its focal length.",
       "trick": "Concave mirror with object inside focus gives magnified virtual image (dentist's trick)."
     },
     {
@@ -531,7 +531,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Held within its focal length, a concave mirror forms a magnified, erect, virtual image, which is why it is used for shaving and makeup.",
+      "explanation": "The image must be both erect and enlarged.<br>A concave mirror gives this when the object is closer to the mirror than its focus. The image is then virtual, erect and magnified.<br>The face is held close to the mirror, so it is within the focal length.<br>A plane mirror gives an image of the same size, and a convex mirror always gives a smaller image. So neither one works.",
       "trick": "Shaving/makeup mirror is concave, held within focal length for a magnified erect image."
     },
     {
@@ -545,7 +545,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\dfrac1f=(n-1)\\left(\\dfrac1{R_1}-\\dfrac1{R_2}\\right)=0.5\\left(\\dfrac1{10}-\\dfrac1{-10}\\right)=0.5\\times0.2=0.1 \\Rightarrow f=10$ cm.",
+      "explanation": "Lens maker's formula: $\\dfrac1f = (n-1)\\left(\\dfrac1{R_1} - \\dfrac1{R_2}\\right)$, where $n$ = refractive index of the glass and $R_1, R_2$ = radii of the first and second faces.<br>For a biconvex lens the two faces curve in opposite ways, so $R_1 = +10$ cm and $R_2 = -10$ cm.<br>$\\dfrac1f = (1.5 - 1)\\left(\\dfrac1{10} + \\dfrac1{10}\\right)$<br>$\\dfrac1f = 0.5\\times\\dfrac2{10} = \\dfrac1{10}$<br>$f = 10$ cm.<br>Quick way: for equal faces and $n = 1.5$, $f = R$.",
       "trick": "Biconvex, equal radii: $1/f=(n-1)(2/R)$. $R_1$ positive, $R_2$ negative, don't cancel."
     },
     {
@@ -559,7 +559,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "For an object between $f$ and $2f$, the convex lens forms a real, inverted image that is magnified and located beyond $2f$ on the other side.",
+      "explanation": "Lens formula: $\\dfrac1v = \\dfrac1f + \\dfrac1u$, where $u$ = object distance, $v$ = image distance, $f$ = focal length.<br>Test it with an easy case: $f = 10$ cm and object at 15 cm, which is between $f$ and $2f$. So $u = -15$ cm.<br>$\\dfrac1v = \\dfrac1{10} - \\dfrac1{15} = \\dfrac1{30}$, so $v = +30$ cm. This is beyond $2f = 20$ cm.<br>$v$ is positive, so the image is real.<br>$m = \\dfrac vu = \\dfrac{30}{-15} = -2$. The minus sign means inverted, and 2 means magnified.<br>So the image is real, inverted, magnified and beyond $2f$.",
       "trick": "Between $f$ and $2f$ gives an image beyond $2f$: real, inverted, magnified (projector case)."
     },
     {
@@ -601,7 +601,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Cutting along a plane containing the principal axis only reduces the aperture (making the image dimmer); the radii of curvature of each half are unchanged, so each half still has focal length 15 cm.",
+      "explanation": "The focal length depends on the glass and the curved faces: $\\dfrac1f = (n-1)\\left(\\dfrac1{R_1} - \\dfrac1{R_2}\\right)$, where $n$ = refractive index and $R_1, R_2$ = radii of the two faces.<br>This cut contains the principal axis, so each half still has both curved faces.<br>$n$, $R_1$ and $R_2$ are all unchanged, so $f$ stays 15 cm.<br>Each half has only half the area, so the image is dimmer.<br>30 cm is the tempting wrong option. That is for a cut perpendicular to the axis, which leaves each half with only one curved face.",
       "trick": "Cutting along the axis only reduces aperture. Focal length of each half stays $f$."
     },
     {
@@ -615,7 +615,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "In normal adjustment, the objective's real image falls at the eyepiece's focus, and the eyepiece then forms the final image at infinity; it remains virtual and inverted with respect to the object.",
+      "explanation": "Follow the light in two steps.<br>Step 1: the objective forms a real, inverted image of the distant object at its focus.<br>Step 2: in normal adjustment this image is also at the focus of the eyepiece. Light from the focus of a convex lens comes out as parallel rays, so the final image is at infinity.<br>Parallel rays do not meet on a screen, so the final image is virtual.<br>The eyepiece works as a magnifying glass and does not turn the image over again, so the image stays inverted compared with the object.",
       "trick": "Astronomical telescope, normal adjustment: final image is virtual, inverted, at infinity."
     },
     {
@@ -629,7 +629,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "The object is placed just beyond the objective's focal length, so the objective forms a real, inverted, magnified image, which the eyepiece then further magnifies as a simple microscope.",
+      "explanation": "In a compound microscope the object is placed a little beyond the focus $f_o$ of the objective, between $f_o$ and $2f_o$.<br>A convex lens with the object between $f$ and $2f$ forms an image beyond $2f$ on the other side. This image is real, inverted and magnified.<br>This image falls within the focal length of the eyepiece.<br>The eyepiece then works as a magnifying glass and enlarges it again.",
       "trick": "Objective of compound microscope always forms a real, inverted, magnified image first."
     },
     {
@@ -643,7 +643,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "The single total internal reflection at the hypotenuse bends the ray by 90°, which is why such prisms are used in binoculars and periscopes instead of mirrors.",
+      "explanation": "The ray enters perpendicular to the first face, so it goes in without bending.<br>It meets the hypotenuse at $i = 45^\\circ$. This is more than the critical angle $41.8^\\circ$, so it is totally reflected.<br>By the law of reflection, the angle of reflection is also $45^\\circ$.<br>The angle between the incoming and reflected rays is $45^\\circ + 45^\\circ = 90^\\circ$, so the ray turns by $180^\\circ - 90^\\circ = 90^\\circ$.<br>It leaves perpendicular to the other short face, so it does not bend there either.<br>Total turning $= 90^\\circ$. Such prisms are used in periscopes.",
       "trick": "45-45-90 TIR prism: light undergoes total internal reflection and turns exactly 90°."
     },
     {
@@ -657,7 +657,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{f_w}{f_a}=\\dfrac{n_g-1}{n_g/n_w-1}=\\dfrac{0.5}{1.125-1}=4$, so the focal length becomes 4 times its original value, an increase of $(4-1)\\times100\\% = 300\\%$.",
+      "explanation": "Lens maker's formula: $\\dfrac1f = \\left(\\dfrac{n_g}{n_m} - 1\\right)\\left(\\dfrac1{R_1} - \\dfrac1{R_2}\\right)$, where $n_g$ = index of glass, $n_m$ = index of the medium around it, and $R_1, R_2$ = radii of the faces.<br>The radii stay the same, so $f$ is inversely proportional to the first bracket.<br>In air: $1.5 - 1 = 0.5$. In water: $\\dfrac{1.5}{4/3} - 1 = 1.125 - 1 = 0.125$.<br>$\\dfrac{f_w}{f_a} = \\dfrac{0.5}{0.125} = 4$, so $f_w = 4f_a$.<br>Percentage increase $= \\dfrac{f_w - f_a}{f_a}\\times100 = \\dfrac{4f_a - f_a}{f_a}\\times100 = 300\\%$.<br>Do not choose 400%: the new value is 400% of the old one, but the increase is 300%.",
       "trick": "Lens in water: focal length becomes 4$\\times$ for $n=1.5$ glass, a 300% rise."
     },
     {
@@ -671,7 +671,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$i=e=\\dfrac34\\times60^\\circ=45^\\circ$. Deviation $\\delta=i+e-A=45+45-60=30^\\circ$.",
+      "explanation": "For any prism: $\\delta = i + e - A$, where $\\delta$ = angle of deviation, $i$ = angle of incidence, $e$ = angle of emergence, $A$ = angle of the prism.<br>$i = e = \\dfrac34\\times60^\\circ = 45^\\circ$<br>$\\delta = 45^\\circ + 45^\\circ - 60^\\circ$<br>$\\delta = 90^\\circ - 60^\\circ = 30^\\circ$.",
       "trick": "Prism deviation: $\\delta=i+e-A$. Plug in the given $i$ and $e$ directly."
     },
     {
@@ -685,7 +685,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "By the displacement (Bessel's) method, $f=\\dfrac{D^2-d^2}{4D}=\\dfrac{90^2-30^2}{4\\times90}=\\dfrac{7200}{360}=20$ cm.",
+      "explanation": "Displacement method formula: $f = \\dfrac{D^2 - d^2}{4D}$, where $D$ = distance between object and screen, and $d$ = distance between the two lens positions.<br>$D = 90$ cm and $d = 30$ cm.<br>$f = \\dfrac{90^2 - 30^2}{4\\times90} = \\dfrac{8100 - 900}{360}$<br>$f = \\dfrac{7200}{360} = 20$ cm.<br>Check: the object and image distances add to 90 and differ by 30, so they are 60 cm and 30 cm. Then $f = \\dfrac{60\\times30}{60 + 30} = 20$ cm.",
       "trick": "Displacement method: $f=(D^2-d^2)/(4D)$ using object-screen distance $D$ and shift $d$."
     },
     {
@@ -699,7 +699,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$|f|=1/|P|=1/5$ m $=20$ cm. For an equi-concave lens, $\\left|\\dfrac1f\\right|=(n-1)\\dfrac2R \\Rightarrow \\dfrac1{20}=0.5\\times\\dfrac2R \\Rightarrow R=20$ cm.",
+      "explanation": "Step 1: find the focal length from $P = \\dfrac1f$ ($f$ in metres).<br>$f = \\dfrac1{-5} = -0.2$ m $= -20$ cm.<br>Step 2: use the lens maker's formula $\\dfrac1f = (n-1)\\left(\\dfrac1{R_1} - \\dfrac1{R_2}\\right)$, where $n$ = refractive index and $R_1, R_2$ = radii of the faces.<br>For an equi-concave lens $R_1 = -R$ and $R_2 = +R$, so $\\dfrac1f = -(n-1)\\dfrac2R$.<br>$-\\dfrac1{20} = -0.5\\times\\dfrac2R = -\\dfrac1R$<br>$R = 20$ cm.",
       "trick": "Equi-concave: $|1/f|=(n-1)(2/R)$. Solve for $R$ from the given power."
     },
     {
@@ -713,7 +713,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Achromatism requires $\\dfrac{\\omega_1}{f_1}+\\dfrac{\\omega_2}{f_2}=0$. If $\\omega_1=\\omega_2$ (same material), this forces $f_1=-f_2$, so the net power $1/f_1+1/f_2=0$. The combination has no focusing ability, making it useless despite being achromatic.",
+      "explanation": "Condition for an achromatic pair in contact: $\\dfrac{\\omega_1}{f_1} + \\dfrac{\\omega_2}{f_2} = 0$, where $\\omega$ = dispersive power (how strongly the material separates colours) and $f$ = focal length.<br>Same material means $\\omega_1 = \\omega_2$, so it cancels out: $\\dfrac1{f_1} + \\dfrac1{f_2} = 0$.<br>This gives $f_1 = -f_2$: equal in size and opposite in sign.<br>Net power $P = \\dfrac1{f_1} + \\dfrac1{f_2} = 0$.<br>With zero power the pair cannot focus light. This is why real achromatic lenses use two different materials.",
       "trick": "Achromatic pair needs different materials; same material forces $f_1=-f_2$, net power zero."
     },
     {
@@ -727,7 +727,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Apparent shift $=t\\left(1-\\dfrac1n\\right)$. So $2=6\\left(1-\\dfrac1n\\right) \\Rightarrow 1-\\dfrac1n=\\dfrac13 \\Rightarrow \\dfrac1n=\\dfrac23 \\Rightarrow n=1.5$.",
+      "explanation": "When seen through a slab from directly above, an object appears raised by: shift $= t\\left(1 - \\dfrac1n\\right)$, where $t$ = thickness of the slab and $n$ = refractive index.<br>$2 = 6\\left(1 - \\dfrac1n\\right)$<br>$1 - \\dfrac1n = \\dfrac26 = \\dfrac13$<br>$\\dfrac1n = 1 - \\dfrac13 = \\dfrac23$<br>$n = \\dfrac32 = 1.5$.<br>Quick way: real depth is 6 cm and apparent depth is $6 - 2 = 4$ cm, so $n = \\dfrac64 = 1.5$.",
       "trick": "Apparent rise through slab: shift $=t(1-1/n)$. Solve for $n$ directly."
     },
     {
@@ -741,7 +741,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Violet light emerges from raindrops at a smaller angle from the direction of sunlight than red, so violet appears on the inner edge and red on the outer edge of a primary rainbow.",
+      "explanation": "In a primary rainbow, sunlight enters a raindrop, is reflected once inside it, and comes out with its colours separated.<br>Red light reaches the eye at about $42^\\circ$ from the line opposite to the sun. Violet light reaches it at about $40^\\circ$.<br>A larger angle means a bigger arc. So red forms the outer edge and violet forms the inner edge.<br>The order is reversed (red inside, violet outside) in the secondary rainbow, where light is reflected twice inside the drop.",
       "trick": "Primary rainbow: violet deviates most, so it appears on the inner arc."
     },
     {
@@ -755,7 +755,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Limit of resolution $\\Delta\\theta = \\dfrac{1.22\\lambda}{D} = \\dfrac{1.22\\times550\\times10^{-9}}{0.10} \\approx 6.7\\times10^{-6}$ rad.",
+      "explanation": "The limit of resolution is the smallest angle between two distant points that the telescope can show as separate.<br>Formula: $\\Delta\\theta = \\dfrac{1.22\\lambda}{D}$, where $\\lambda$ = wavelength and $D$ = diameter of the objective.<br>Change to metres: $\\lambda = 550\\times10^{-9}$ m and $D = 10$ cm $= 0.10$ m.<br>$\\Delta\\theta = \\dfrac{1.22\\times550\\times10^{-9}}{0.10} = \\dfrac{671\\times10^{-9}}{0.10}$<br>$\\Delta\\theta = 6.71\\times10^{-6} \\approx 6.7\\times10^{-6}$ rad.",
       "trick": "Telescope resolving power: $\\Delta\\theta=1.22\\lambda/D$. Smaller angle means finer resolution."
     },
     {
@@ -769,7 +769,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For denser (glass) to rarer (water), $\\sin C = \\dfrac{n_{water}}{n_{glass}} = \\dfrac{4/3}{1.5} = \\dfrac89 \\approx 0.889 \\Rightarrow C \\approx 62.7^\\circ$.",
+      "explanation": "At the critical angle $C$, the refracted ray is at $90^\\circ$. Snell's law gives $n_g\\sin C = n_w\\sin 90^\\circ$, where $n_g$ = index of glass (denser) and $n_w$ = index of water (rarer).<br>So $\\sin C = \\dfrac{n_w}{n_g}$.<br>$\\sin C = \\dfrac{4/3}{3/2} = \\dfrac43\\times\\dfrac23 = \\dfrac89 \\approx 0.889$<br>$C \\approx 62.7^\\circ$.<br>Check: $\\sin 60^\\circ = 0.866$, so $C$ must be a little more than $60^\\circ$.<br>Do not use $\\sin C = \\dfrac1n$ here. That works only when the second medium is air ($41.8^\\circ$ is glass to air).",
       "trick": "Denser-to-rarer critical angle: $\\sin C = n(\\text{rarer})/n(\\text{denser})$, glass to water here."
     },
     {
@@ -783,7 +783,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$n=\\dfrac{\\sin\\frac{A+\\delta_m}{2}}{\\sin\\frac A2}=\\dfrac{\\sin60^\\circ}{\\sin30^\\circ}=\\dfrac{0.866}{0.5}=\\sqrt3$. So $v=c/n=3\\times10^8/\\sqrt3\\approx1.73\\times10^8$ m/s.",
+      "explanation": "Prism formula: $n = \\dfrac{\\sin\\frac{A+\\delta_m}{2}}{\\sin\\frac A2}$, where $A$ = angle of the prism and $\\delta_m$ = angle of minimum deviation.<br>$\\dfrac{A+\\delta_m}{2} = \\dfrac{60^\\circ+60^\\circ}{2} = 60^\\circ$ and $\\dfrac A2 = 30^\\circ$.<br>$n = \\dfrac{\\sin60^\\circ}{\\sin30^\\circ} = \\dfrac{\\sqrt3/2}{1/2} = \\sqrt3 \\approx 1.73$<br>Speed of light in a medium: $v = \\dfrac cn$, where $c = 3\\times10^8$ m/s.<br>$v = \\dfrac{3\\times10^8}{\\sqrt3} = \\sqrt3\\times10^8 \\approx 1.73\\times10^8$ m/s.",
       "trick": "Special case $\\delta_m=A$: $n=2\\cos(A/2)$. Then find $v=c/n$ directly."
     },
     {
@@ -797,7 +797,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Cutting perpendicular to the axis gives each half only one curved surface instead of two, halving its power; since power is halved, the focal length doubles: $2\\times15=30$ cm.",
+      "explanation": "Lens maker's formula: $\\dfrac1f = (n-1)\\left(\\dfrac1{R_1} - \\dfrac1{R_2}\\right)$, where $n$ = refractive index and $R_1, R_2$ = radii of the faces.<br>Full lens, with both faces of radius $R$: $\\dfrac1f = (n-1)\\dfrac2R$.<br>After this cut each half has one curved face and one flat face. A flat face has infinite radius, so its term is 0.<br>Each half: $\\dfrac1{f'} = (n-1)\\dfrac1R$.<br>This is half of $\\dfrac1f$, so $f' = 2f = 2\\times15 = 30$ cm.<br>Check: the two halves put back together give $\\dfrac1{30} + \\dfrac1{30} = \\dfrac1{15}$.",
       "trick": "Perpendicular cut splits a symmetric biconvex lens into two lenses of focal length $2f$ each."
     },
     {
@@ -811,7 +811,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "At $u=-15$ cm, $\\dfrac1v=\\dfrac1{10}-\\dfrac1{15}=\\dfrac1{30}\\Rightarrow v=30$ cm, so $m=v/u=-2$. Since $\\left|\\dfrac{dv}{dt}\\right|=m^2\\left|\\dfrac{du}{dt}\\right|=4\\times2=8$ m/s.",
+      "explanation": "Step 1: find the image. Lens formula: $\\dfrac1v - \\dfrac1u = \\dfrac1f$, where $u$ = object distance, $v$ = image distance, $f$ = focal length.<br>With $u = -15$ cm and $f = 10$ cm: $\\dfrac1v = \\dfrac1{10} - \\dfrac1{15} = \\dfrac1{30}$, so $v = 30$ cm.<br>Step 2: differentiate the lens formula with time. $f$ is constant, so $-\\dfrac1{v^2}\\dfrac{dv}{dt} + \\dfrac1{u^2}\\dfrac{du}{dt} = 0$.<br>This gives $\\dfrac{dv}{dt} = \\dfrac{v^2}{u^2}\\dfrac{du}{dt}$. Here $\\dfrac{du}{dt}$ = speed of the object and $\\dfrac{dv}{dt}$ = speed of the image.<br>Image speed $= \\left(\\dfrac{30}{15}\\right)^2\\times2 = 4\\times2 = 8$ m/s.<br>Do not choose 4 m/s: the speed is multiplied by $m^2$, not by $m$.",
       "trick": "Image speed $= m^2 \\times$ object speed, using $m=v/u$ at that instant."
     },
     {
@@ -825,7 +825,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "For a plano-convex lens, $\\dfrac1{f_{lens}}=\\dfrac{n-1}{R}$, so with $f_{lens}=20$ cm, $R=(n-1)\\times20=10$ cm. Silvering the curved surface gives a mirror of power $P_{mirror}=\\dfrac2R=0.2\\,\\text{cm}^{-1}$, while $P_{lens}=\\dfrac1{20}=0.05\\,\\text{cm}^{-1}$. Equivalent power $P_{eq}=2P_{lens}+P_{mirror}=0.1+0.2=0.3\\,\\text{cm}^{-1}$, giving $F_{eq}=1/0.3\\approx3.33$ cm.",
+      "explanation": "Light passes through the lens, reflects from the silvered face, and passes through the lens again. So $P_{eq} = 2P_{lens} + P_{mirror}$, where power $= \\dfrac1{\\text{focal length}}$.<br>Step 1: find the radius $R$ of the curved face. For a plano-convex lens $\\dfrac1f = \\dfrac{n-1}R$, so $R = (1.5 - 1)\\times20 = 10$ cm.<br>Step 2: $P_{lens} = \\dfrac1{20} = 0.05$ per cm.<br>Step 3: the silvered curved face is a mirror of focal length $\\dfrac R2 = 5$ cm, so $P_{mirror} = \\dfrac15 = 0.2$ per cm.<br>Step 4: $P_{eq} = 2\\times0.05 + 0.2 = 0.3$ per cm.<br>Equivalent focal length $= \\dfrac1{0.3} \\approx 3.33$ cm.",
       "trick": "Curved surface silvered: $P_{eq}=2P_{lens}+2/R$, not the plane-silvered formula. Don't mix them up."
     },
     {
@@ -839,7 +839,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Angular dispersion $=(n_v-n_r)A=(1.532-1.514)\\times6^\\circ=0.018\\times6^\\circ=0.108^\\circ$.",
+      "explanation": "Angular dispersion is the angle between the violet and red rays that come out of the prism.<br>For a thin prism each colour deviates by $\\delta = (n-1)A$, where $n$ = refractive index for that colour and $A$ = angle of the prism.<br>Angular dispersion $= \\delta_v - \\delta_r = (n_v - 1)A - (n_r - 1)A = (n_v - n_r)A$.<br>$= (1.532 - 1.514)\\times6^\\circ$<br>$= 0.018\\times6^\\circ = 0.108^\\circ$.",
       "trick": "Angular dispersion of a thin prism $=(n_v-n_r)\\times A$, a direct product."
     },
     {
@@ -853,7 +853,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Deviation $\\delta = 180^\\circ - 2i = 180^\\circ - 70^\\circ = 110^\\circ$.",
+      "explanation": "The angle of deviation is the angle between the original direction of the ray and its new direction.<br>By the law of reflection, angle of reflection = angle of incidence = $i$. So the angle between the incident and reflected rays is $2i$.<br>Without the mirror the ray would go straight on, which is $180^\\circ$. So the deviation is $\\delta = 180^\\circ - 2i$.<br>$\\delta = 180^\\circ - 2\\times35^\\circ = 180^\\circ - 70^\\circ = 110^\\circ$.<br>Do not choose $70^\\circ$: that is the angle between the two rays, not the deviation.",
       "trick": "For a plane mirror, deviation $= 180^\\circ - 2i$."
     },
     {
@@ -867,7 +867,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Inside a prism $r_1 + r_2 = A$. So $r_2 = 60^\\circ - 25^\\circ = 35^\\circ$.",
+      "explanation": "For any prism: $r_1 + r_2 = A$, where $r_1$ = angle of refraction at the first face, $r_2$ = angle of incidence inside the prism at the second face, and $A$ = refracting angle of the prism.<br>$25^\\circ + r_2 = 60^\\circ$<br>$r_2 = 60^\\circ - 25^\\circ = 35^\\circ$.",
       "trick": "Inside a prism the two angles always add up to the prism angle: $r_1 + r_2 = A$."
     },
     {
@@ -881,7 +881,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Speed in glass is $c/n$. Time $t = \\dfrac{nd}{c} = \\dfrac{1.5\\times0.1}{3\\times10^8} = 5\\times10^{-10}$ s.",
+      "explanation": "Speed of light in a medium: $v = \\dfrac cn$, where $c$ = speed in vacuum and $n$ = refractive index.<br>$v = \\dfrac{3\\times10^8}{1.5} = 2\\times10^8$ m/s.<br>Thickness $d = 10$ cm $= 0.1$ m.<br>Time $= \\dfrac{\\text{distance}}{\\text{speed}} = \\dfrac{0.1}{2\\times10^8}$<br>$t = 0.05\\times10^{-8} = 5\\times10^{-10}$ s.",
       "trick": "Time to cross a slab: $t = \\dfrac{nd}{c}$. A larger $n$ means more time."
     },
     {
@@ -895,7 +895,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Frequency does not change in refraction. Wavelength becomes $\\dfrac{\\lambda}{n} = \\dfrac{600}{1.5} = 400$ nm.",
+      "explanation": "Frequency is set by the source of light. It does not change when light enters another medium. So it stays $5\\times10^{14}$ Hz.<br>The speed does change: $v = \\dfrac cn$, where $c$ = speed in air and $n$ = refractive index.<br>Since speed = frequency $\\times$ wavelength and the frequency is fixed, the wavelength is also divided by $n$: $\\lambda' = \\dfrac\\lambda n$.<br>$\\lambda' = \\dfrac{600}{1.5} = 400$ nm.<br>Answer: $5\\times10^{14}$ Hz and 400 nm.",
       "trick": "In refraction, frequency stays the same. Speed and wavelength are both divided by $n$ when light enters from air."
     },
     {
@@ -923,7 +923,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "In Rayleigh scattering $I \\propto \\dfrac{1}{\\lambda^4}$. So the ratio is $\\left(\\dfrac{600}{300}\\right)^4 = 16$, that is $16:1$.",
+      "explanation": "Rayleigh's law: for particles much smaller than the wavelength, scattered intensity $I \\propto \\dfrac1{\\lambda^4}$, where $\\lambda$ = wavelength.<br>So $\\dfrac{I_{300}}{I_{600}} = \\left(\\dfrac{600}{300}\\right)^4$. The ratio turns over because $\\lambda$ is in the denominator.<br>$= 2^4 = 16$.<br>The ratio is $16 : 1$. The shorter wavelength is scattered more.",
       "trick": "Rayleigh scattering goes as $1/\\lambda^4$. Half the wavelength means 16 times the scattering."
     },
     {
@@ -937,7 +937,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$n = \\dfrac{1}{\\sin C} = \\dfrac{1}{\\sin 30^\\circ} = 2$. Speed $v = \\dfrac{c}{n} = c\\sin C = 1.5\\times10^8$ m/s.",
+      "explanation": "Step 1: find the refractive index $n$. For a medium to air, $\\sin C = \\dfrac1n$, where $C$ = critical angle.<br>$n = \\dfrac1{\\sin30^\\circ} = \\dfrac1{0.5} = 2$.<br>Step 2: speed of light in the medium is $v = \\dfrac cn$, where $c$ = speed of light in vacuum.<br>$v = \\dfrac{3\\times10^8}{2} = 1.5\\times10^8$ m/s.",
       "trick": "When the outer medium is air, $v = c\\sin C$."
     },
     {
@@ -951,7 +951,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Let the angle of refraction be $r$, so $i = 2r$. Then $\\sin 2r = \\sqrt3\\sin r$, so $2\\cos r = \\sqrt3$ and $r = 30^\\circ$. Hence $i = 60^\\circ$.",
+      "explanation": "Snell's law from air into a medium: $\\sin i = n\\sin r$, where $i$ = angle of incidence, $r$ = angle of refraction, $n$ = refractive index.<br>Given $i = 2r$ and $n = \\sqrt3$: $\\sin2r = \\sqrt3\\sin r$.<br>Use the identity $\\sin2r = 2\\sin r\\cos r$:<br>$2\\sin r\\cos r = \\sqrt3\\sin r$<br>Divide both sides by $\\sin r$: $\\cos r = \\dfrac{\\sqrt3}2$, so $r = 30^\\circ$.<br>$i = 2r = 60^\\circ$.<br>Do not choose $30^\\circ$: that is the angle of refraction.",
       "trick": "If $i = 2r$ for light entering from air, then $\\cos r = \\dfrac{n}{2}$."
     },
     {
@@ -965,7 +965,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "To retrace its path the ray must hit the silvered face normally, so $r_2 = 0$ and $r_1 = A = 30^\\circ$. Then $\\sin i = \\sqrt3\\sin 30^\\circ = \\dfrac{\\sqrt3}{2}$, so $i = 60^\\circ$.",
+      "explanation": "A ray returns along its own path only if it hits the silvered face along the normal. So the angle of incidence at the silvered face is $r_2 = 0$.<br>For a prism, $r_1 + r_2 = A$, where $r_1$ = angle of refraction at the first face and $A$ = refracting angle.<br>$r_1 = 30^\\circ - 0 = 30^\\circ$.<br>Snell's law at the first face: $\\sin i = n\\sin r_1$, where $i$ = angle of incidence and $n$ = refractive index.<br>$\\sin i = \\sqrt3\\times\\sin30^\\circ = \\sqrt3\\times\\dfrac12 = \\dfrac{\\sqrt3}2$<br>$i = 60^\\circ$.",
       "trick": "For a ray to retrace its path from a silvered prism face, $r_1 = A$ and $\\sin i = n\\sin A$."
     },
     {
@@ -979,7 +979,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\sin C = \\dfrac1n = \\dfrac35$, so $\\tan C = \\dfrac34$. Radius $= h\\tan C = 4\\times\\dfrac34 = 3$ m.",
+      "explanation": "Light comes out only where it meets the surface at less than the critical angle $C$. Beyond that it is totally reflected back. So the bright patch is a circle, and its edge is where the angle equals $C$.<br>$\\sin C = \\dfrac1n = \\dfrac1{5/3} = \\dfrac35$, where $n$ = refractive index.<br>In a right triangle with opposite side 3 and hypotenuse 5, the adjacent side is 4. So $\\tan C = \\dfrac34$.<br>The depth $h$ and the radius $r$ of the patch form a right triangle with $\\tan C = \\dfrac rh$.<br>$r = h\\tan C = 4\\times\\dfrac34 = 3$ m.",
       "trick": "Radius of the bright patch: $r = h\\tan C = \\dfrac{h}{\\sqrt{n^2-1}}$."
     },
     {
@@ -993,7 +993,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Image distance is 4 times the object distance and the two add to 100 cm. So the object distance is 20 cm and the image distance is 80 cm. $f = \\dfrac{20\\times80}{100} = 16$ cm.",
+      "explanation": "Size of magnification: $m = \\dfrac{\\text{image distance}}{\\text{object distance}} = 4$.<br>Let the object distance be $x$. Then the image distance is $4x$.<br>They add up to the object to screen distance: $x + 4x = 100$, so $x = 20$ cm and $4x = 80$ cm.<br>Lens formula: $\\dfrac1f = \\dfrac1v - \\dfrac1u$, with $u = -20$ cm and $v = +80$ cm.<br>$\\dfrac1f = \\dfrac1{80} + \\dfrac1{20} = \\dfrac{1 + 4}{80} = \\dfrac5{80}$<br>$f = 16$ cm.",
       "trick": "For object to screen distance $x$ and magnification size $m$: $f = \\dfrac{mx}{(m+1)^2}$."
     },
     {
@@ -1007,7 +1007,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "A virtual image has $m = +2$. With $m = \\dfrac{f}{f-u}$ and $f = -20$ cm: $2 = \\dfrac{-20}{-20-u}$, so $u = -10$ cm. The object is 10 cm in front of the mirror, inside the focus.",
+      "explanation": "Magnification of a mirror: $m = -\\dfrac vu$, where $u$ = object distance and $v$ = image distance.<br>A virtual image is erect, so $m = +2$. This gives $v = -2u$.<br>Mirror formula: $\\dfrac1v + \\dfrac1u = \\dfrac1f$, with $f = -20$ cm for a concave mirror.<br>$-\\dfrac1{2u} + \\dfrac1u = -\\dfrac1{20}$<br>$\\dfrac1{2u} = -\\dfrac1{20}$, so $u = -10$ cm.<br>The object is 10 cm in front of the mirror. This is inside the focus, as it must be for a virtual image.<br>Do not choose 30 cm: that gives a real image of twice the size.",
       "trick": "Use $m = \\dfrac{f}{f-u}$ for mirrors. $m$ is positive for a virtual image and negative for a real image."
     },
     {
@@ -1021,7 +1021,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "P acts as a virtual object, so $u = +10$ cm, and $f = -30$ cm. $\\dfrac1v = \\dfrac1f + \\dfrac1u = -\\dfrac1{30} + \\dfrac1{10} = \\dfrac1{15}$. So $v = 15$ cm.",
+      "explanation": "Without the lens the rays would meet at P, 10 cm beyond the lens. So P acts as a virtual object on the far side, and $u = +10$ cm.<br>A concave lens has negative focal length: $f = -30$ cm.<br>Lens formula: $\\dfrac1v - \\dfrac1u = \\dfrac1f$, where $v$ = image distance.<br>$\\dfrac1v = \\dfrac1f + \\dfrac1u = -\\dfrac1{30} + \\dfrac1{10}$<br>$\\dfrac1v = \\dfrac{-1 + 3}{30} = \\dfrac1{15}$, so $v = 15$ cm.<br>This makes sense: a concave lens spreads the beam, so it meets farther away than 10 cm.",
       "trick": "When a converging beam meets a lens, the object is virtual and $u$ is positive."
     },
     {
@@ -1035,7 +1035,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$m = \\dfrac{f_o}{f_e}\\left(1 + \\dfrac{f_e}{D}\\right) = \\dfrac{100}{5}\\left(1 + \\dfrac{5}{25}\\right) = 20\\times1.2 = 24$.",
+      "explanation": "With the final image at the least distance of distinct vision, the magnifying power of a telescope is $m = \\dfrac{f_o}{f_e}\\left(1 + \\dfrac{f_e}D\\right)$.<br>Here $f_o$ = focal length of the objective, $f_e$ = focal length of the eyepiece, $D = 25$ cm.<br>$m = \\dfrac{100}5\\left(1 + \\dfrac5{25}\\right)$<br>$m = 20\\times(1 + 0.2) = 20\\times1.2 = 24$.<br>Do not choose 20: that is $\\dfrac{f_o}{f_e}$, for the final image at infinity.",
       "trick": "A telescope magnifies more with the image at the near point than at infinity. The extra factor is $\\left(1+\\dfrac{f_e}{D}\\right)$."
     },
     {
@@ -1049,7 +1049,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The convex lens sends the beam towards its focus, 30 cm away. The beam leaves the concave lens parallel only if this point is also the focus of the concave lens, 10 cm behind it. So $d = 30 - 10 = 20$ cm.",
+      "explanation": "Step 1: a convex lens brings a parallel beam to its focus. So the beam heads for a point 30 cm behind the convex lens.<br>Step 2: a concave lens makes a converging beam parallel only if the beam is heading for the focus on its far side. That focus is 10 cm behind the concave lens.<br>Both must be the same point. So the concave lens is 10 cm before the point, and the convex lens is 30 cm before it.<br>Distance between the lenses $d = 30 - 10 = 20$ cm.",
       "trick": "Parallel beam in and parallel beam out: $d = f_1 + f_2$, with signs."
     },
     {
@@ -1063,7 +1063,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For parallel layers $n\\sin\\theta$ is the same in every layer. So $2.0\\sin\\theta = 1.0\\times\\sin 90^\\circ$. Hence $\\sin\\theta = \\dfrac12$ and $\\theta = 30^\\circ$.",
+      "explanation": "Snell's law: $n\\sin(\\text{angle with the normal})$ has the same value on both sides of a surface, where $n$ = refractive index.<br>The faces are parallel, so this value stays the same through all the layers.<br>The ray grazes the surface between B and C, so its angle on the C side is $90^\\circ$.<br>So $n_A\\sin\\theta = n_C\\sin90^\\circ$. The index of B is not needed.<br>$2.0\\times\\sin\\theta = 1.0\\times1$<br>$\\sin\\theta = \\dfrac12$, so $\\theta = 30^\\circ$.",
       "trick": "For parallel layers, $n\\sin\\theta$ stays constant, so the middle layers do not matter."
     },
     {
@@ -1077,7 +1077,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\sin\\dfrac{A+\\delta_m}{2} = n\\sin\\dfrac A2 = 2\\sin\\dfrac A2\\cos\\dfrac A2 = \\sin A$. So $\\dfrac{A+\\delta_m}{2} = A$ and $\\delta_m = A$.",
+      "explanation": "Prism formula: $n = \\dfrac{\\sin\\frac{A+\\delta_m}2}{\\sin\\frac A2}$, where $n$ = refractive index and $\\delta_m$ = angle of minimum deviation.<br>So $\\sin\\dfrac{A+\\delta_m}2 = n\\sin\\dfrac A2$.<br>Put $n = 2\\cos\\dfrac A2$: right side $= 2\\sin\\dfrac A2\\cos\\dfrac A2$.<br>Use the identity $2\\sin x\\cos x = \\sin2x$ with $x = \\dfrac A2$: right side $= \\sin A$.<br>So $\\sin\\dfrac{A+\\delta_m}2 = \\sin A$, which gives $\\dfrac{A+\\delta_m}2 = A$.<br>$A + \\delta_m = 2A$, so $\\delta_m = A$.",
       "trick": "If $\\delta_m = A$, then $n = 2\\cos\\dfrac A2$."
     },
     {
@@ -1091,7 +1091,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "$\\dfrac{f_l}{f_a} = \\dfrac{n_g - 1}{\\frac{n_g}{n_l} - 1} = \\dfrac{0.5}{\\frac{1.5}{1.75} - 1} = \\dfrac{0.5}{-\\frac17} = -3.5$. So $f_l = -35$ cm, which is a diverging lens.",
+      "explanation": "Lens maker's formula: $\\dfrac1f = \\left(\\dfrac{n_g}{n_m} - 1\\right)\\left(\\dfrac1{R_1} - \\dfrac1{R_2}\\right)$, where $n_g$ = index of the lens, $n_m$ = index of the medium around it, and $R_1, R_2$ = radii of the faces.<br>The radii do not change, so $f$ is inversely proportional to the first bracket.<br>In air: $1.5 - 1 = \\dfrac12$.<br>In the liquid: $\\dfrac{1.5}{1.75} - 1 = \\dfrac67 - 1 = -\\dfrac17$.<br>$\\dfrac{f_l}{f_a} = \\dfrac{1/2}{-1/7} = -3.5$<br>$f_l = -3.5\\times10 = -35$ cm.<br>The minus sign means it is now diverging. This happens because the liquid has a higher index than the lens.",
       "trick": "A lens reverses its nature when the liquid around it has a higher refractive index than the lens."
     },
     {
@@ -1105,7 +1105,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "In contact $P_1 + P_2 = 10$. When separated $P_1 + P_2 - dP_1P_2 = 4$, so $0.25P_1P_2 = 6$ and $P_1P_2 = 24$. The numbers with sum 10 and product 24 are 4 and 6.",
+      "explanation": "Let the powers be $P_1$ and $P_2$.<br>In contact: $P = P_1 + P_2$, so $P_1 + P_2 = 10$.<br>Separated by $d$ (in metres): $P = P_1 + P_2 - dP_1P_2$, with $d = 25$ cm $= 0.25$ m.<br>$4 = 10 - 0.25P_1P_2$<br>$0.25P_1P_2 = 6$, so $P_1P_2 = \\dfrac6{0.25} = 24$.<br>Two numbers with sum 10 and product 24 are 4 and 6.<br>The powers are 4 D and 6 D.",
       "trick": "Separated lenses: $P = P_1 + P_2 - dP_1P_2$, with $d$ in metres."
     },
     {
@@ -1119,7 +1119,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Light goes from glass to air: $n_1 = 1.5$, $n_2 = 1$, $u = -5$ cm, $R = -10$ cm. $\\dfrac1v - \\dfrac{1.5}{-5} = \\dfrac{1-1.5}{-10}$, so $\\dfrac1v = 0.05 - 0.3 = -0.25$. Hence $v = -4$ cm, a virtual image 4 cm inside.",
+      "explanation": "Refraction at a spherical surface: $\\dfrac{n_2}v - \\dfrac{n_1}u = \\dfrac{n_2 - n_1}R$, where $u$ = object distance, $v$ = image distance, $R$ = radius.<br>Light goes from glass to air, so $n_1 = 1.5$ and $n_2 = 1$.<br>Distances are measured from the surface, positive along the light (outward). The bubble and the centre are both inside, so $u = -5$ cm and $R = -10$ cm.<br>$\\dfrac1v - \\dfrac{1.5}{-5} = \\dfrac{1 - 1.5}{-10}$<br>$\\dfrac1v + 0.3 = 0.05$<br>$\\dfrac1v = -0.25$, so $v = -4$ cm.<br>The minus sign means the image is inside the glass, so the bubble appears 4 cm deep.<br>Do not use $\\dfrac5{1.5} = 3.33$ cm: that works only for a flat surface.",
       "trick": "Real depth $\\div\\, n$ works only for flat surfaces. For a curved surface use $\\dfrac{n_2}{v} - \\dfrac{n_1}{u} = \\dfrac{n_2-n_1}{R}$."
     }
   ]

@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Rate (mol L$^{-1}$ s$^{-1}$) $= k[A]^2$ → $k$ = L mol$^{-1}$ s$^{-1}$. General: (mol L$^{-1}$)$^{1-n}$ s$^{-1}$.",
+      "explanation": "Rate law for a second-order reaction: rate $= k[A]^2$, where $k$ is the rate constant and $[A]$ is the concentration of the reactant.<br>So $k = \\dfrac{\\text{rate}}{[A]^2}$.<br>Unit of rate is mol L$^{-1}$ s$^{-1}$. Unit of $[A]^2$ is (mol L$^{-1}$)$^2$ = mol$^2$ L$^{-2}$.<br>Unit of $k = \\dfrac{\\text{mol L}^{-1}\\text{ s}^{-1}}{\\text{mol}^2\\text{ L}^{-2}} = $ L mol$^{-1}$ s$^{-1}$.<br>Quick way for any order $n$: unit of $k$ = (mol L$^{-1}$)$^{1-n}$ s$^{-1}$. Put $n = 2$ to get the same answer.",
       "trick": "k units = $(\\text{mol L}^{-1})^{1-n}s^{-1}$; for n=2 → L mol$^{-1}$s$^{-1}$."
     },
     {
@@ -26,7 +26,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$t_{1/2} = 0.693/k = 0.693/0.0693 = 10$ min.",
+      "explanation": "Half-life $t_{1/2}$ is the time in which half of the reactant is used up.<br>Formula for a first-order reaction: $t_{1/2} = \\dfrac{0.693}{k}$, where $k$ is the rate constant.<br>Here $k = 0.0693$ min$^{-1}$.<br>$t_{1/2} = \\dfrac{0.693}{0.0693\\text{ min}^{-1}} = 10$ min.",
       "trick": "$t_{1/2}=0.693/k$ for first order. Direct plug-in."
     },
     {
@@ -54,7 +54,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$2^2\\times2 = 8$ times.",
+      "explanation": "Rate law: rate $= k[A]^2[B]$, where $k$ is the rate constant. It does not change when concentrations change.<br>Old rate: $r_1 = k[A]^2[B]$.<br>Now put $2[A]$ in place of $[A]$ and $2[B]$ in place of $[B]$.<br>New rate: $r_2 = k(2[A])^2(2[B]) = k\\times4[A]^2\\times2[B] = 8\\,k[A]^2[B]$.<br>So $r_2 = 8r_1$. The rate becomes 8 times.<br>Quick way: A has power 2 and gives $2^2 = 4$, B has power 1 and gives 2, and $4\\times2 = 8$.",
       "trick": "Multiply exponents: doubling both A(²) and B(¹) → $2^2\\times2^1=8$."
     },
     {
@@ -68,7 +68,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "$t_{1/2} = [A]_0/2k$ for zero order.",
+      "explanation": "Zero-order equation: $[A] = [A]_0 - kt$, where $[A]_0$ is the concentration at the start, $[A]$ is the concentration after time $t$ and $k$ is the rate constant.<br>At the half-life, $t = t_{1/2}$ and $[A] = \\dfrac{[A]_0}{2}$.<br>So $\\dfrac{[A]_0}{2} = [A]_0 - kt_{1/2}$, which gives $kt_{1/2} = \\dfrac{[A]_0}{2}$.<br>$t_{1/2} = \\dfrac{[A]_0}{2k}$.<br>$[A]_0$ is on top with power 1, so the half-life is directly proportional to the initial concentration.<br>The half-life that is independent of initial concentration belongs to a first-order reaction: $t_{1/2} = \\dfrac{0.693}{k}$.",
       "trick": "Zero order: $t_{1/2}=[A]_0/2k$, proportional to initial conc."
     },
     {
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$\\ln k = \\ln A - \\dfrac{E_a}{R}\\cdot\\dfrac1T$. (For $\\log k$ vs $1/T$ the slope is $-E_a/2.303R$.)",
+      "explanation": "Arrhenius equation: $k = Ae^{-E_a/RT}$, where $k$ is the rate constant, $A$ is the frequency factor, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>Take the natural log of both sides: $\\ln k = \\ln A - \\dfrac{E_a}{R}\\times\\dfrac{1}{T}$.<br>Compare with a straight line $y = c + mx$. Here $y = \\ln k$ and $x = \\dfrac{1}{T}$.<br>So the intercept is $c = \\ln A$ and the slope is $m = -\\dfrac{E_a}{R}$.<br>Do not mix this with the plot of $\\log k$ against $1/T$. Its slope is $-\\dfrac{E_a}{2.303R}$, because $\\ln k = 2.303\\log k$.",
       "trick": "Arrhenius plot ($\\ln k$ vs 1/T): slope $=-E_a/R$."
     },
     {
@@ -96,7 +96,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "It provides an alternative path with lower $E_a$; $\\Delta H$ and $K$ remain unchanged.",
+      "explanation": "Activation energy $E_a$ is the extra energy that reactant molecules need before they can change into products.<br>A catalyst gives the reaction a different path with a lower $E_a$.<br>More molecules now have enough energy to react, so the rate increases.<br>The energies of the reactants and products stay the same, so the enthalpy of reaction $\\Delta H$ does not change.<br>The catalyst speeds up the forward and backward reactions equally, so the equilibrium does not shift.",
       "trick": "Catalyst lowers $E_a$ only, doesn't touch $\\Delta H$ or $K$."
     },
     {
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Molecularity counts reacting species in an elementary step: 1, 2 or 3. Order is the experimental quantity that can be zero or fractional.",
+      "explanation": "Molecularity is the number of reacting species (atoms, ions or molecules) that must collide at the same time in an elementary step. An elementary step is a reaction that happens in one single step.<br>We are counting particles, so the number must be a whole number: 1, 2 or, rarely, 3.<br>It cannot be zero, because at least one particle must react. It cannot be a fraction, because half a molecule cannot collide.<br>So molecularity is always a positive integer.<br>The other options describe order. Order is found by experiment and can be zero or a fraction.",
       "trick": "Molecularity is always a whole positive number (1,2,3); order can be 0 or fractional."
     },
     {
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Rate $= -\\dfrac12\\dfrac{d[\\text{N}_2\\text{O}_5]}{dt} = \\dfrac14\\dfrac{d[\\text{NO}_2]}{dt} = \\dfrac{d[\\text{O}_2]}{dt}$.",
+      "explanation": "Rule: for $aA \\to bB$, rate of reaction $= -\\dfrac{1}{a}\\dfrac{d[A]}{dt} = \\dfrac{1}{b}\\dfrac{d[B]}{dt}$, where $a$ and $b$ are the coefficients in the balanced equation.<br>A reactant gets a minus sign because its concentration falls. We divide by the coefficient so that every substance gives the same value of rate.<br>Here the coefficients are 2 for N$_2$O$_5$, 4 for NO$_2$ and 1 for O$_2$.<br>Rate $= -\\dfrac12\\dfrac{d[\\text{N}_2\\text{O}_5]}{dt} = \\dfrac14\\dfrac{d[\\text{NO}_2]}{dt} = \\dfrac{d[\\text{O}_2]}{dt}$.<br>So in terms of NO$_2$, the rate is $\\dfrac14\\dfrac{d[\\text{NO}_2]}{dt}$.",
       "trick": "Divide by stoichiometric coefficient: rate $=\\dfrac1{\\text{coeff}}\\dfrac{d[\\text{product}]}{dt}$."
     },
     {
@@ -138,7 +138,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Water is in large excess, so its concentration is effectively constant and the reaction behaves as first order.",
+      "explanation": "A pseudo-first-order reaction has two reactants but behaves as first order, because one reactant is in large excess.<br>Here the ester reacts with water in the presence of an acid: rate $= k[\\text{ester}][\\text{H}_2\\text{O}]$.<br>Water is in large excess, so very little of it is used up and $[\\text{H}_2\\text{O}]$ stays almost constant.<br>We join the two constants: $k' = k[\\text{H}_2\\text{O}]$. Then rate $= k'[\\text{ester}]$.<br>The rate now depends on one concentration with power 1, so the reaction is pseudo-first-order.<br>Second order is tempting because there are two reactants, but the change in water is too small to affect the rate.",
       "trick": "Water in large excess (constant conc.) → pseudo-first-order."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\log 2 = \\dfrac{E_a}{2.303\\times8.314}\\left(\\dfrac{1}{300} - \\dfrac{1}{310}\\right) = \\dfrac{E_a}{19.15}\\times\\dfrac{10}{93000}$ → $E_a \\approx 53.6$ kJ mol$^{-1}$.",
+      "explanation": "Arrhenius equation for two temperatures: $\\log\\dfrac{k_2}{k_1} = \\dfrac{E_a}{2.303R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$, where $k_1$ and $k_2$ are the rate constants at $T_1$ and $T_2$, $E_a$ is the activation energy and $R$ is the gas constant.<br>Here $\\dfrac{k_2}{k_1} = 2$, $T_1 = 300$ K and $T_2 = 310$ K.<br>$\\dfrac{1}{300} - \\dfrac{1}{310} = \\dfrac{310 - 300}{300\\times310} = \\dfrac{10}{93000} = 1.075\\times10^{-4}$ K$^{-1}$.<br>$2.303R = 2.303\\times8.314 = 19.15$ J K$^{-1}$ mol$^{-1}$ and $\\log 2 = 0.301$.<br>So $0.301 = \\dfrac{E_a}{19.15}\\times1.075\\times10^{-4}$.<br>$E_a = \\dfrac{0.301\\times19.15}{1.075\\times10^{-4}} \\approx 53600$ J mol$^{-1} = 53.6$ kJ mol$^{-1}$.",
       "tip": "A very frequently asked numerical. Remember the answer ≈ 53.6 kJ/mol.",
       "trick": "$\\log\\dfrac{k_2}{k_1}=\\dfrac{E_a}{2.303R}\\left(\\dfrac1{T_1}-\\dfrac1{T_2}\\right)$. Plug and solve for $E_a$."
     },
@@ -181,7 +181,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Only for first order do the concentration units cancel, leaving s$^{-1}$.",
+      "explanation": "Formula: for a reaction of order $n$, the unit of the rate constant $k$ is (mol L$^{-1}$)$^{1-n}$ s$^{-1}$.<br>The given unit is s$^{-1}$, with no mol or L in it.<br>So the power of (mol L$^{-1}$) must be zero: $1 - n = 0$, which gives $n = 1$.<br>Check: for first order, $k = \\dfrac{\\text{rate}}{[A]} = \\dfrac{\\text{mol L}^{-1}\\text{ s}^{-1}}{\\text{mol L}^{-1}} = $ s$^{-1}$.<br>The order is 1.",
       "trick": "k units of s$^{-1}$ alone (no conc. term) → first order."
     },
     {
@@ -195,7 +195,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$t = \\dfrac{2.303}{k}\\log\\dfrac{100}{0.1} = \\dfrac{2.303\\times3}{k} = \\dfrac{6.909}{k} = 10\\times\\dfrac{0.693}{k}$.",
+      "explanation": "Formula for a first-order reaction: $t = \\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant.<br>The half-life is $t_{1/2} = \\dfrac{0.693}{k}$.<br>99.9% completion means 0.1% is left, so $\\dfrac{[A]_0}{[A]} = \\dfrac{100}{0.1} = 1000$.<br>$\\log 1000 = 3$, so $t = \\dfrac{2.303\\times3}{k} = \\dfrac{6.909}{k}$.<br>Divide by the half-life: $\\dfrac{t}{t_{1/2}} = \\dfrac{6.909}{0.693} \\approx 10$.<br>So $t = 10t_{1/2}$.<br>Quick check: after 10 half-lives the fraction left is $\\dfrac{1}{2^{10}} = \\dfrac{1}{1024}$, which is about 0.1%.",
       "trick": "%completion → remaining fraction → count as multiple of $t_{1/2}$ ($\\log$ of powers of 2)."
     },
     {
@@ -209,7 +209,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "It is the Boltzmann fraction of molecules having kinetic energy equal to or greater than the activation energy. $A$ is the frequency (pre-exponential) factor.",
+      "explanation": "In $k = Ae^{-E_a/RT}$, $k$ is the rate constant, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>Activation energy is the extra energy molecules need in order to react. Only some of the molecules have this much energy.<br>The factor $e^{-E_a/RT}$ is a number between 0 and 1. It gives the fraction of molecules with energy equal to or greater than $E_a$.<br>The frequency of collisions is a tempting option, but that is linked to the other factor, $A$, called the frequency factor or pre-exponential factor.",
       "trick": "$e^{-E_a/RT}$ = Boltzmann fraction with energy ≥ $E_a$; A is frequency factor."
     },
     {
@@ -223,7 +223,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Order $= \\tfrac12 + \\tfrac32 = 2$. Fractional individual orders are allowed.",
+      "explanation": "Overall order is the sum of the powers of the concentration terms in the rate law.<br>Here rate $= k[A]^{1/2}[B]^{3/2}$.<br>The order in A is $\\dfrac12$ and the order in B is $\\dfrac32$.<br>Overall order $= \\dfrac12 + \\dfrac32 = \\dfrac42 = 2$.<br>The order in a single reactant can be a fraction, because order is found by experiment.",
       "trick": "Overall order = sum of individual exponents in rate law."
     },
     {
@@ -237,7 +237,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$[A] = [A]_0 - kt$ is linear in $t$, with intercept $[A]_0$ and a negative slope of magnitude $k$.",
+      "explanation": "Zero-order equation: $[A] = [A]_0 - kt$, where $[A]_0$ is the concentration at the start, $[A]$ is the concentration after time $t$ and $k$ is the rate constant.<br>Compare it with the straight line $y = mx + c$. Here $y = [A]$ and $x = t$.<br>So the slope is $m = -k$ and the intercept is $c = [A]_0$.<br>The slope is negative because the reactant is being used up.<br>The line does not pass through the origin, because at $t = 0$ the concentration is $[A]_0$ and not zero. An exponential curve is seen for a first-order reaction.",
       "trick": "Zero order: $[A]=[A]_0-kt$, straight line, slope $-k$."
     },
     {
@@ -251,7 +251,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Unlike molecularity, the order of a reaction is an experimental quantity found from rate data; it cannot be predicted merely from the balanced equation since most reactions proceed through multiple elementary steps.",
+      "explanation": "Order is the sum of the powers of the concentration terms in the rate law, such as $x + y$ in rate $= k[A]^x[B]^y$.<br>To find $x$ and $y$, we change one concentration at a time and measure how the rate changes. This can be done only by experiment.<br>The balanced equation shows only the total change. Most reactions take place in several steps, so the coefficients need not be equal to the powers in the rate law.<br>Example: $2\\text{N}_2\\text{O}_5 \\to 4\\text{NO}_2 + \\text{O}_2$ has coefficient 2, but experiment shows it is first order.<br>Molecularity is counted from a single step, so it does not give the order of the whole reaction either.",
       "trick": "Order is ALWAYS found by experiment, never assumed from stoichiometry."
     },
     {
@@ -265,7 +265,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Water is present in large excess and its concentration remains effectively constant, so although two species are involved, the reaction follows first-order kinetics with respect to sucrose, a pseudo-first-order reaction.",
+      "explanation": "A pseudo-first-order reaction has two reactants but behaves as first order, because one reactant is in large excess.<br>Here cane sugar reacts with water: rate $= k[\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}][\\text{H}_2\\text{O}]$.<br>Water is in large excess, so $[\\text{H}_2\\text{O}]$ stays almost constant.<br>Put $k' = k[\\text{H}_2\\text{O}]$. Then rate $= k'[\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}]$.<br>The rate depends only on the sugar, with power 1, so it is pseudo-first-order.<br>Second order is tempting because the equation has two reactants, but the change in water is too small to affect the rate.",
       "trick": "Large excess of one reactant (water) → treat as pseudo-first-order."
     },
     {
@@ -279,7 +279,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Rate $\\propto [A]^1$ since doubling A doubles rate; rate is independent of B ($[B]^0$), so overall order $= 1+0 = 1$.",
+      "explanation": "Write the rate law as rate $= k[A]^x[B]^y$, where $x$ is the order in A, $y$ is the order in B and the overall order is $x + y$.<br>Doubling $[A]$ doubles the rate: $2^x = 2$, so $x = 1$.<br>Doubling $[B]$ does not change the rate: $2^y = 1$, so $y = 0$.<br>Overall order $= 1 + 0 = 1$.<br>So the order in A is 1 and the overall order is 1.",
       "trick": "Rate unaffected by a reactant → its order is 0; sum orders for overall."
     },
     {
@@ -293,7 +293,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Rate $\\propto [P]^1[Q]^2$ (doubling P doubles rate → order 1 in P; doubling Q gives $2^2=4\\times$ rate → order 2 in Q). Overall order $= 1+2 = 3$.",
+      "explanation": "Write the rate law as rate $= k[P]^x[Q]^y$, where $x$ is the order in P, $y$ is the order in Q and the overall order is $x + y$.<br>Doubling $[P]$ doubles the rate: $2^x = 2$, so $x = 1$.<br>Doubling $[Q]$ makes the rate 4 times: $2^y = 4 = 2^2$, so $y = 2$.<br>The rate law is rate $= k[P][Q]^2$.<br>Overall order $= 1 + 2 = 3$.",
       "trick": "Match rate-multiplier to power of 2: 2× rate→order 1, 4×→order 2."
     },
     {
@@ -307,7 +307,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$\\log A = \\log k + \\dfrac{E_a}{2.303RT} = -6 + \\dfrac{22970}{5742} = -6+4.0 = -2.0$, so $A \\approx 10^{-2}$ s$^{-1}$.",
+      "explanation": "Arrhenius equation in log form: $\\log k = \\log A - \\dfrac{E_a}{2.303RT}$, where $k$ is the rate constant, $A$ is the pre-exponential factor, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>Rearrange: $\\log A = \\log k + \\dfrac{E_a}{2.303RT}$.<br>$\\log k = \\log(1\\times10^{-6}) = -6$.<br>Change $E_a$ to joules: $22.97$ kJ mol$^{-1} = 22970$ J mol$^{-1}$.<br>$\\dfrac{E_a}{2.303RT} = \\dfrac{22970}{5742} = 4.0$.<br>$\\log A = -6 + 4 = -2$, so $A = 10^{-2}$ s$^{-1}$.",
       "trick": "$\\log A=\\log k+\\dfrac{E_a}{2.303RT}$, rearranged Arrhenius equation."
     },
     {
@@ -321,7 +321,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Even when colliding molecules have energy $\\ge E_a$, they must also collide with the correct relative orientation for bonds to form/break; $P$ (usually $<1$) corrects the simple collision frequency for this requirement.",
+      "explanation": "Collision theory: rate $= P\\,Z_{AB}\\,e^{-E_a/RT}$, where $Z_{AB}$ is the collision frequency, $e^{-E_a/RT}$ is the fraction of molecules with energy equal to or above the activation energy $E_a$, and $P$ is the steric factor.<br>For a collision to give products, two things are needed: enough energy and the correct orientation.<br>Orientation means the way the molecules face each other when they hit. If the wrong ends meet, no new bond forms even when the energy is enough.<br>The energy condition is already covered by $e^{-E_a/RT}$. The factor $P$ covers the orientation condition.<br>So $P$ is there because not all collisions with enough energy lead to a reaction.",
       "trick": "Steric factor P corrects for molecular orientation, not just energy."
     },
     {
@@ -335,7 +335,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\ln[A] = \\ln[A]_0 - kt$ is linear in $t$ with slope $-k$; this graphical test distinguishes a first-order reaction from zero or second order.",
+      "explanation": "First-order equation: $\\ln[A] = \\ln[A]_0 - kt$, where $[A]_0$ is the concentration at the start, $[A]$ is the concentration after time $t$ and $k$ is the rate constant.<br>Compare it with the straight line $y = c + mx$. Here $y = \\ln[A]$ and $x = t$.<br>So $\\ln[A]$ against $t$ is a straight line with slope $-k$ and intercept $\\ln[A]_0$.<br>With $\\log[A]$ it is also a straight line, with slope $-\\dfrac{k}{2.303}$.<br>The other plots belong to other orders: $[A]$ against $t$ is straight for zero order, and $\\dfrac{1}{[A]}$ against $t$ is straight for second order.",
       "trick": "First order gives straight line only for $\\ln[A]$ (or $\\log[A]$) vs t."
     },
     {
@@ -349,7 +349,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$t_{1/2} = \\dfrac{[A]_0}{2k} = \\dfrac{0.5}{2\\times0.05} = 5$ s.",
+      "explanation": "Half-life formula for a zero-order reaction: $t_{1/2} = \\dfrac{[A]_0}{2k}$, where $[A]_0$ is the concentration at the start and $k$ is the rate constant.<br>It comes from $[A] = [A]_0 - kt$ by putting $[A] = \\dfrac{[A]_0}{2}$.<br>Here $[A]_0 = 0.5$ mol L$^{-1}$ and $k = 0.05$ mol L$^{-1}$ s$^{-1}$.<br>$t_{1/2} = \\dfrac{0.5}{2\\times0.05} = \\dfrac{0.5}{0.1} = 5$ s.<br>Do not use $\\dfrac{0.693}{k}$ here. That is only for first order.",
       "trick": "$t_{1/2}=[A]_0/2k$ for zero order. Direct substitution."
     },
     {
@@ -363,7 +363,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Units of $k$ are $(\\text{mol L}^{-1})^{1-n}$ s$^{-1}$. Here $(\\text{mol L}^{-1})^{1-n} = \\text{mol}^{-2}\\text{L}^2 = (\\text{mol L}^{-1})^{-2}$, so $1-n=-2 \\Rightarrow n=3$.",
+      "explanation": "Formula: for a reaction of order $n$, the unit of the rate constant $k$ is (mol L$^{-1}$)$^{1-n}$ s$^{-1}$.<br>The given unit is mol$^{-2}$ L$^2$ s$^{-1}$.<br>Write mol$^{-2}$ L$^2$ as a power of (mol L$^{-1}$): (mol L$^{-1}$)$^{-2}$ = mol$^{-2}$ L$^2$.<br>Compare the powers: $1 - n = -2$.<br>So $n = 1 + 2 = 3$.<br>Quick way: the power of mol in the unit is $1 - n$. Here it is $-2$, so the order is 3.",
       "trick": "Match k's units to $(\\text{mol L}^{-1})^{1-n}$ and solve for n."
     },
     {
@@ -377,7 +377,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "A catalyst lowers $E_a$ for both forward and reverse reactions equally, speeding up how quickly equilibrium is reached, but it does not change $\\Delta G^\\circ$, so the equilibrium constant $K$ remains unchanged.",
+      "explanation": "A catalyst gives a new path with a lower activation energy $E_a$, which is the extra energy needed to react.<br>It lowers $E_a$ by the same amount for the forward and the backward reactions. So both rate constants, $k_f$ and $k_b$, increase by the same factor.<br>The equilibrium constant is $K = \\dfrac{k_f}{k_b}$. When both are multiplied by the same factor, the ratio does not change.<br>So $K$ is not affected.<br>The other three do change: $E_a$ becomes lower, the forward rate constant becomes larger, and equilibrium is reached in less time.",
       "trick": "Catalyst speeds both directions equally → K unchanged, only rate changes."
     },
     {
@@ -433,7 +433,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Unlike acid hydrolysis (where water is in large excess), saponification with OH$^-$ depends on the concentrations of both the ester and hydroxide ion, making it a genuine second-order, bimolecular reaction.",
+      "explanation": "Order is the sum of the powers of the concentration terms in the rate law. Molecularity is the number of species that collide in the reaction step.<br>For this reaction the rate law found by experiment is rate $= k[\\text{CH}_3\\text{COOC}_2\\text{H}_5][\\text{OH}^-]$.<br>Order $= 1 + 1 = 2$. Two species, the ester and OH$^-$, take part, so it is also bimolecular.<br>Pseudo-first-order is a tempting option, but that is for acid hydrolysis. There the ester reacts with water, which is in large excess, so its concentration stays almost constant.<br>Here OH$^-$ is used up along with the ester, so both concentrations affect the rate.",
       "trick": "Saponification (OH$^-$ + ester) depends on both → true second order."
     },
     {
@@ -447,7 +447,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "For a genuine single-step elementary reaction, the experimentally observed order equals the molecularity; here both are 2, consistent with the rate law rate $= k[H_2][I_2]$.",
+      "explanation": "Molecularity is the number of species that collide in an elementary step. An elementary step is a reaction that happens in one single step.<br>Here one H$_2$ and one I$_2$ molecule collide, so molecularity $= 2$.<br>For an elementary step, the powers in the rate law are the same as the coefficients in the equation: rate $= k[\\text{H}_2][\\text{I}_2]$.<br>Order $= 1 + 1 = 2$.<br>So the order and the molecularity are both 2.<br>This matching is sure only for a single-step reaction. In a reaction with many steps, the order can be different.",
       "trick": "True single-step elementary reaction: order = molecularity exactly."
     },
     {
@@ -461,7 +461,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Order is determined only by experiment and reflects the rate-determining step of the actual (often multi-step) mechanism, so it need not equal the coefficients of the overall balanced equation.",
+      "explanation": "Order is the sum of the powers of the concentration terms in the rate law. It is found only by experiment.<br>For this reaction, experiment gives rate $= k[\\text{N}_2\\text{O}_5]$, so the order is 1, although the coefficient of N$_2$O$_5$ is 2.<br>The reason is that the reaction takes place in several steps. The slowest step decides the rate. It is called the rate-determining step.<br>The balanced equation shows only the total of all the steps, so its coefficients need not be equal to the powers in the rate law.<br>So order need not match the coefficients.",
       "trick": "Order need NOT match stoichiometric coefficients. It's experimental (multi-step mechanism)."
     },
     {
@@ -475,7 +475,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "According to the Boltzmann distribution, the fraction of molecules with energy $\\ge E_a$ (given by $e^{-E_a/RT}$) increases sharply with temperature, increasing the rate constant $k$, even though $E_a$ itself is unchanged.",
+      "explanation": "Arrhenius equation: $k = Ae^{-E_a/RT}$, where $k$ is the rate constant, $A$ is the frequency factor, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>The factor $e^{-E_a/RT}$ is the fraction of molecules with energy equal to or greater than $E_a$. Only these molecules can react.<br>When $T$ increases, $\\dfrac{E_a}{RT}$ becomes smaller, so $e^{-E_a/RT}$ becomes larger.<br>So more molecules have enough energy to react, and $k$ increases.<br>The activation energy itself does not increase. It stays almost the same when the temperature changes.",
       "trick": "Rate rises with T because $e^{-E_a/RT}$ (fraction with E≥$E_a$) grows, not $E_a$ itself."
     },
     {
@@ -489,7 +489,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$\\log\\dfrac{k_2}{k_1} = \\dfrac{E_a}{2.303R}\\left(\\dfrac1{T_1}-\\dfrac1{T_2}\\right)$: $0.477 = \\dfrac{E_a}{19.15}\\times\\left(\\dfrac1{300}-\\dfrac1{320}\\right) = \\dfrac{E_a}{19.15}\\times2.08\\times10^{-4}$, giving $E_a \\approx 43.8\\times10^3$ J mol$^{-1}$ = 43.8 kJ mol$^{-1}$.",
+      "explanation": "Arrhenius equation for two temperatures: $\\log\\dfrac{k_2}{k_1} = \\dfrac{E_a}{2.303R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$, where $k_1$ and $k_2$ are the rate constants at $T_1$ and $T_2$, $E_a$ is the activation energy and $R$ is the gas constant.<br>Here $\\dfrac{k_2}{k_1} = 3$, $T_1 = 300$ K and $T_2 = 320$ K.<br>$\\dfrac{1}{300} - \\dfrac{1}{320} = \\dfrac{320 - 300}{300\\times320} = \\dfrac{20}{96000} = 2.083\\times10^{-4}$ K$^{-1}$.<br>$2.303R = 2.303\\times8.314 = 19.15$ J K$^{-1}$ mol$^{-1}$.<br>So $0.477 = \\dfrac{E_a}{19.15}\\times2.083\\times10^{-4}$.<br>$E_a = \\dfrac{0.477\\times19.15}{2.083\\times10^{-4}} \\approx 43800$ J mol$^{-1} = 43.8$ kJ mol$^{-1}$.",
       "trick": "Use two-point Arrhenius equation with given $\\log(k_2/k_1)$ to solve $E_a$."
     },
     {
@@ -503,7 +503,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$[A]$ vs $t$ is linear only for a zero-order reaction; for a first-order reaction it is $\\log[A]$ (or $\\ln[A]$) vs $t$ that gives a straight line, with slope $-k/2.303$.",
+      "explanation": "Write the equation for each order and compare it with a straight line $y = c + mx$, with $x = t$. Here $[A]_0$ is the concentration at the start, $[A]$ is the concentration after time $t$ and $k$ is the rate constant.<br>First order: $\\log[A] = \\log[A]_0 - \\dfrac{k}{2.303}t$. So $\\log[A]$ against $t$ is a straight line with slope $-\\dfrac{k}{2.303}$.<br>Zero order: $[A] = [A]_0 - kt$. So $[A]$ against $t$ is a straight line, and $[A]_0 - [A] = kt$ is also a straight line.<br>In a zero-order reaction the rate is constant, so rate against $t$ is a flat line.<br>So three of the options belong to zero order. Only $\\log[A]$ against $t$ belongs to first order.",
       "trick": "Zero order: [A] vs t linear; first order: log[A] vs t linear."
     },
     {
@@ -517,7 +517,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "For a zero-order reaction, rate $= k[A]^0 = k$, so $k$ has units of mol L$^{-1}$ s$^{-1}$, identical to the rate itself.",
+      "explanation": "Rate law for a reaction of order $n$: rate $= k[A]^n$, where $k$ is the rate constant and $[A]$ is the concentration of the reactant.<br>For $k$ to have the same unit as rate, the term $[A]^n$ must have no unit.<br>This happens only when $n = 0$, because $[A]^0 = 1$.<br>Then rate $= k\\times1 = k$, so the unit of $k$ is mol L$^{-1}$ s$^{-1}$, the same as the unit of rate.<br>For other orders the unit is different, for example s$^{-1}$ for first order and L mol$^{-1}$ s$^{-1}$ for second order.",
       "trick": "k = rate units only when order = 0 (rate = k directly)."
     },
     {
@@ -559,7 +559,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "A 30 K rise corresponds to three 10 K steps, so the rate increases by a factor of $2^3 = 8$.",
+      "explanation": "Rule: if the rate doubles for every 10 °C rise, then rate increases by a factor of $2^n$, where $n$ is the number of 10 degree steps.<br>A rise of 10 °C is the same as a rise of 10 K.<br>Rise in temperature $= 330 - 300 = 30$ K.<br>$n = \\dfrac{30}{10} = 3$.<br>Factor $= 2^3 = 2\\times2\\times2 = 8$.<br>Do not add the steps as $2 + 2 + 2 = 6$. Each step doubles the rate reached in the step before it.",
       "trick": "'Doubles per 10°C' → factor $=2^{(\\Delta T/10)}$."
     },
     {
@@ -573,7 +573,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\Delta H = E_{a(f)} - E_{a(b)}$. So $E_{a(b)} = 120 - 45 = 75$ kJ mol$^{-1}$.",
+      "explanation": "Formula: $\\Delta H = E_{a(f)} - E_{a(b)}$, where $\\Delta H$ is the enthalpy change, $E_{a(f)}$ is the activation energy of the forward reaction and $E_{a(b)}$ is that of the reverse reaction.<br>The reason is that both reactions cross the same energy peak, one from the reactant side and the other from the product side.<br>Rearrange: $E_{a(b)} = E_{a(f)} - \\Delta H$.<br>$E_{a(b)} = 120 - (+45) = 75$ kJ mol$^{-1}$.<br>Check: heat is absorbed, so Y is at a higher energy than X. Y is closer to the peak, so the reverse reaction needs less energy than 120 kJ mol$^{-1}$.<br>165 kJ mol$^{-1}$ comes from adding 45 by mistake.",
       "trick": "$E_a$ (reverse) $= E_a$ (forward) $- \\Delta H$. Keep the sign of $\\Delta H$."
     },
     {
@@ -587,7 +587,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$\\dfrac13\\left(-\\dfrac{d[\\text{H}_2]}{dt}\\right) = \\dfrac12\\dfrac{d[\\text{NH}_3]}{dt}$. So $\\dfrac{d[\\text{NH}_3]}{dt} = \\dfrac23 \\times 0.06 = 0.04$ mol L$^{-1}$ s$^{-1}$.",
+      "explanation": "Rule: divide the rate of change of each substance by its coefficient in the balanced equation. All the values are then equal.<br>For $\\text{N}_2 + 3\\text{H}_2 \\to 2\\text{NH}_3$: $\\dfrac13\\left(-\\dfrac{d[\\text{H}_2]}{dt}\\right) = \\dfrac12\\dfrac{d[\\text{NH}_3]}{dt}$.<br>The minus sign is there because $[\\text{H}_2]$ falls. The rate at which H$_2$ is used up is $-\\dfrac{d[\\text{H}_2]}{dt} = 0.06$ mol L$^{-1}$ s$^{-1}$.<br>Put in the value: $\\dfrac13\\times0.06 = 0.02 = \\dfrac12\\dfrac{d[\\text{NH}_3]}{dt}$.<br>So $\\dfrac{d[\\text{NH}_3]}{dt} = 2\\times0.02 = 0.04$ mol L$^{-1}$ s$^{-1}$.<br>Quick way: 3 mol of H$_2$ give 2 mol of NH$_3$, so the rate is $\\dfrac23\\times0.06 = 0.04$.",
       "trick": "Divide each rate by its own coefficient, then make them equal."
     },
     {
@@ -601,7 +601,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Change in concentration $= 0.3$ mol L$^{-1}$. Time $= 10 \\times 60 = 600$ s. Rate $= \\dfrac{0.3}{600} = 5 \\times 10^{-4}$ mol L$^{-1}$ s$^{-1}$.",
+      "explanation": "Formula: average rate of disappearance $= -\\dfrac{\\Delta[R]}{\\Delta t} = \\dfrac{[R]_1 - [R]_2}{\\Delta t}$, where $[R]_1$ is the first concentration, $[R]_2$ is the later concentration and $\\Delta t$ is the time taken.<br>Fall in concentration $= 0.5 - 0.2 = 0.3$ mol L$^{-1}$.<br>The options are in seconds, so change the time: $10$ min $= 10\\times60 = 600$ s.<br>Rate $= \\dfrac{0.3}{600} = 0.0005 = 5\\times10^{-4}$ mol L$^{-1}$ s$^{-1}$.<br>If you forget to change minutes to seconds, you get $3\\times10^{-2}$, which is the rate per minute.",
       "trick": "Check the time unit in the options first. Change minutes to seconds if needed."
     },
     {
@@ -629,7 +629,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "Put $E_a = 0$ in $k = Ae^{-E_a/RT}$. Then $k = Ae^0 = A$. So, by the Arrhenius equation, $k$ is the same at every temperature.",
+      "explanation": "Arrhenius equation: $k = Ae^{-E_a/RT}$, where $k$ is the rate constant, $A$ is the frequency factor, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>Put $E_a = 0$: $k = Ae^{-0/RT} = Ae^0$.<br>Any number to the power 0 is 1, so $e^0 = 1$ and $k = A$.<br>There is no $T$ left in the equation, so $k$ does not change with temperature.<br>In words: when no extra energy is needed, heating does not increase the fraction of molecules that can react.",
       "trick": "When $E_a = 0$, $k = A$."
     },
     {
@@ -657,7 +657,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$t_{1/2} \\propto [A]_0^{1-n}$. The concentration becomes 4 times and the half-life becomes $\\dfrac14$. So $4^{1-n} = 4^{-1}$, which gives $n = 2$.",
+      "explanation": "Formula: for a reaction of order $n$, $t_{1/2} \\propto [A]_0^{1-n}$, where $t_{1/2}$ is the half-life and $[A]_0$ is the concentration at the start.<br>So $\\dfrac{(t_{1/2})_2}{(t_{1/2})_1} = \\left(\\dfrac{[A]_{0,2}}{[A]_{0,1}}\\right)^{1-n}$.<br>Put in the values: $\\dfrac{50}{200} = \\left(\\dfrac{0.4}{0.1}\\right)^{1-n}$.<br>This gives $\\dfrac14 = 4^{1-n}$, and $\\dfrac14 = 4^{-1}$.<br>Compare the powers: $1 - n = -1$, so $n = 2$.<br>Quick check: $t_{1/2}\\times[A]_0$ is $200\\times0.1 = 20$ and $50\\times0.4 = 20$. This product is constant only for second order.",
       "trick": "If $t_{1/2} \\propto 1/[A]_0$, the order is 2."
     },
     {
@@ -671,7 +671,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$4^x = 8$. So $2^{2x} = 2^3$ and $x = \\dfrac32 = 1.5$.",
+      "explanation": "Rate law: rate $= k[A]^x$, where $k$ is the rate constant and $x$ is the order with respect to A.<br>When $[A]$ is made 4 times, the rate becomes $4^x$ times the old rate.<br>The rate becomes 8 times, so $4^x = 8$.<br>Write both sides as powers of 2: $4 = 2^2$ and $8 = 2^3$, so $2^{2x} = 2^3$.<br>Compare the powers: $2x = 3$, so $x = \\dfrac32 = 1.5$.<br>Order can be a fraction, because it is found by experiment.",
       "trick": "Write both numbers as powers of 2 and compare the powers."
     },
     {
@@ -685,7 +685,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$\\log\\dfrac{k_{cat}}{k} = \\dfrac{\\text{fall in } E_a}{2.303RT} = \\dfrac{11.48}{5.74} = 2$. So $\\dfrac{k_{cat}}{k} = 10^2 = 100$.",
+      "explanation": "Arrhenius equation in log form: $\\log k = \\log A - \\dfrac{E_a}{2.303RT}$, where $k$ is the rate constant, $A$ is the frequency factor, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>Write it with the catalyst ($k_c$, $E_c$) and without it ($k$, $E_a$), then subtract. $\\log A$ cancels because $A$ is the same.<br>$\\log\\dfrac{k_c}{k} = \\dfrac{E_a - E_c}{2.303RT}$.<br>$E_a - E_c$ is the fall in activation energy, which is 11.48 kJ mol$^{-1}$.<br>$\\log\\dfrac{k_c}{k} = \\dfrac{11.48}{5.74} = 2$.<br>So $\\dfrac{k_c}{k} = 10^2 = 100$. The rate constant becomes 100 times.",
       "trick": "Each fall of $2.303RT$ in $E_a$ makes the rate constant 10 times."
     },
     {
@@ -699,7 +699,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Slope $= -\\dfrac{E_a}{2.303R}$. So $E_a = 5000 \\times 2.303 \\times 8.314 = 95735$ J mol$^{-1} \\approx 95.7$ kJ mol$^{-1}$.",
+      "explanation": "Arrhenius equation in log form: $\\log k = \\log A - \\dfrac{E_a}{2.303R}\\times\\dfrac{1}{T}$, where $k$ is the rate constant, $A$ is the frequency factor, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>Compare with a straight line $y = c + mx$, where $y = \\log k$ and $x = \\dfrac{1}{T}$. The slope is $-\\dfrac{E_a}{2.303R}$.<br>So $-\\dfrac{E_a}{2.303R} = -5000$ K, and $E_a = 5000\\times2.303R$.<br>$E_a = 5000\\times2.303\\times8.314 \\approx 95700$ J mol$^{-1} = 95.7$ kJ mol$^{-1}$.<br>41.6 kJ mol$^{-1}$ comes from leaving out 2.303. That is right only for a plot of $\\ln k$.",
       "trick": "For a $\\log k$ graph use $2.303R$. For a $\\ln k$ graph use only $R$."
     },
     {
@@ -713,7 +713,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "The slow step gives rate $= k_2[\\text{NOBr}_2][\\text{NO}]$. From the fast equilibrium, $[\\text{NOBr}_2] = K[\\text{NO}][\\text{Br}_2]$. So rate $= k[\\text{NO}]^2[\\text{Br}_2]$.",
+      "explanation": "Rule: in a reaction with many steps, the slowest step decides the rate. It is called the rate-determining step.<br>Step 2 is slow, so rate $= k_2[\\text{NOBr}_2][\\text{NO}]$.<br>NOBr$_2$ is an intermediate. It is made in one step and used in the next, so it should not appear in the final rate law.<br>Step 1 is a fast equilibrium with equilibrium constant $K = \\dfrac{[\\text{NOBr}_2]}{[\\text{NO}][\\text{Br}_2]}$, so $[\\text{NOBr}_2] = K[\\text{NO}][\\text{Br}_2]$.<br>Put this in the rate: rate $= k_2K[\\text{NO}][\\text{Br}_2][\\text{NO}]$.<br>Write $k = k_2K$. Then rate $= k[\\text{NO}]^2[\\text{Br}_2]$.",
       "trick": "Write the rate from the slow step. Then replace the intermediate using the fast equilibrium."
     },
     {
@@ -727,7 +727,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For zero order, $t = \\dfrac{\\text{amount reacted}}{k}$. So $t_{75\\%} = \\dfrac{0.75[A]_0}{k}$ and $t_{1/2} = \\dfrac{0.5[A]_0}{k}$. The ratio is $\\dfrac{0.75}{0.5} = 1.5$.",
+      "explanation": "Zero-order equation: $[A]_0 - [A] = kt$, so $t = \\dfrac{[A]_0 - [A]}{k}$. Here $[A]_0$ is the concentration at the start, $[A]$ is the concentration left after time $t$ and $k$ is the rate constant.<br>$[A]_0 - [A]$ is the amount that has reacted.<br>For 75% completion, $0.75[A]_0$ has reacted: $t_{75\\%} = \\dfrac{0.75[A]_0}{k}$.<br>For the half-life, $0.5[A]_0$ has reacted: $t_{1/2} = \\dfrac{0.5[A]_0}{k}$.<br>Divide: $\\dfrac{t_{75\\%}}{t_{1/2}} = \\dfrac{0.75}{0.5} = 1.5$.<br>So $t_{75\\%} = 1.5\\,t_{1/2}$.<br>$2\\,t_{1/2}$ is the answer for a first-order reaction, not for zero order.",
       "trick": "In zero order, time is proportional to the percentage reacted."
     },
     {
@@ -755,7 +755,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "After each 10 min, 80% of the reactant is left. After 30 min, the fraction left $= 0.8 \\times 0.8 \\times 0.8 = 0.512$, which is 51.2%.",
+      "explanation": "Formula for a first-order reaction: $k = \\dfrac{2.303}{t}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant.<br>For a fixed time $t$, the ratio $\\dfrac{[A]}{[A]_0}$ is always the same, because $k$ is constant. So the same fraction is left after every 10 minutes.<br>20% reacts in 10 minutes, so 80% is left. The fraction left is 0.8.<br>30 minutes is 3 periods of 10 minutes.<br>Start with 100%. After 10 min: $100\\times0.8 = 80\\%$.<br>After 20 min: $80\\times0.8 = 64\\%$.<br>After 30 min: $64\\times0.8 = 51.2\\%$.<br>40% is wrong because it takes away 20% of the starting amount each time. In first order, 20% of what is left reacts each time.",
       "trick": "In first order, the same fraction is left after equal times. Multiply the fractions, do not subtract."
     },
     {
@@ -769,7 +769,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$[B]$ stays almost constant, so rate $= k'[A]$ with $k' = k[B] = 2 \\times 10^{-3} \\times 5 = 1 \\times 10^{-2}$ s$^{-1}$.",
+      "explanation": "Rate law: rate $= k[A][B]$, where $k$ is the rate constant.<br>B is in large excess, so very little of it is used up and $[B]$ stays almost constant at 5 mol L$^{-1}$.<br>Join the two constants: $k' = k[B]$. Then rate $= k'[A]$, which looks like a first-order rate law. $k'$ is called the pseudo first order rate constant.<br>$k' = (2\\times10^{-3}\\text{ L mol}^{-1}\\text{ s}^{-1})\\times(5\\text{ mol L}^{-1})$.<br>$k' = 10\\times10^{-3} = 1\\times10^{-2}$ s$^{-1}$.",
       "trick": "$k' = k \\times$ [reactant in excess], raised to its order."
     },
     {
@@ -797,7 +797,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Rate constants multiply, so activation energies add. A power becomes a multiplier. $E_a = E_1 + \\dfrac12(E_2 - E_3) = 60 + \\dfrac12(50 - 30) = 70$ kJ mol$^{-1}$.",
+      "explanation": "Arrhenius equation: $k = Ae^{-E_a/RT}$, where $A$ is the frequency factor, $E_a$ is the activation energy, $R$ is the gas constant and $T$ is the temperature in kelvin.<br>Take the natural log: $\\ln k = \\ln A - \\dfrac{E_a}{RT}$. So each $\\ln k$ carries its own $E_a$.<br>Take the log of the given relation: $\\ln k = \\ln k_1 + \\dfrac12\\ln k_2 - \\dfrac12\\ln k_3$.<br>The activation energies combine in the same way: $E_a = E_1 + \\dfrac12E_2 - \\dfrac12E_3$.<br>$E_a = 60 + \\dfrac12(50) - \\dfrac12(30) = 60 + 25 - 15 = 70$ kJ mol$^{-1}$.<br>Quick way: multiplying rate constants adds the $E_a$ values, dividing subtracts them, and a power of $\\dfrac12$ halves them.",
       "trick": "For $E_a$: multiply means add, divide means subtract, and a power comes to the front."
     },
     {
@@ -825,7 +825,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "First order: $t_{1/2} = \\dfrac{0.693}{k_1}$. Zero order: $t_{1/2} = \\dfrac{[A]_0}{2k_0} = \\dfrac{2}{2k_0} = \\dfrac{1}{k_0}$. These are equal, so $\\dfrac{k_1}{k_0} = 0.693$.",
+      "explanation": "Half-life formulas: for first order $t_{1/2} = \\dfrac{0.693}{k_1}$, and for zero order $t_{1/2} = \\dfrac{[A]_0}{2k_0}$, where $[A]_0$ is the concentration at the start.<br>Here $[A]_0 = 2$ mol L$^{-1}$, so for zero order $t_{1/2} = \\dfrac{2}{2k_0} = \\dfrac{1}{k_0}$.<br>The two half-lives are equal: $\\dfrac{0.693}{k_1} = \\dfrac{1}{k_0}$.<br>Cross multiply: $k_1 = 0.693\\,k_0$.<br>So $\\dfrac{k_1}{k_0} = 0.693$.",
       "trick": "Half-life is $\\dfrac{0.693}{k}$ for first order and $\\dfrac{[A]_0}{2k}$ for zero order."
     },
     {
@@ -839,7 +839,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "$\\ln\\dfrac{k_2}{k_1} = \\dfrac{E_a}{R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$. For the same temperatures this is proportional to $E_a$. $E_a$ of Q is 2 times that of P, so the factor is $3^2 = 9$.",
+      "explanation": "Arrhenius equation for two temperatures: $\\ln\\dfrac{k_2}{k_1} = \\dfrac{E_a}{R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$, where $k_1$ and $k_2$ are the rate constants at $T_1$ and $T_2$, $E_a$ is the activation energy and $R$ is the gas constant.<br>$T_1$, $T_2$ and $R$ are the same for both reactions, so $\\ln\\dfrac{k_2}{k_1}$ is proportional to $E_a$.<br>For P, $E_a = 40$ kJ mol$^{-1}$ and $\\ln\\dfrac{k_2}{k_1} = \\ln 3$.<br>For Q, $E_a = 80$ kJ mol$^{-1}$, which is 2 times that of P. So $\\ln\\dfrac{k_2}{k_1} = 2\\ln 3$.<br>$2\\ln 3 = \\ln 3^2 = \\ln 9$, so $\\dfrac{k_2}{k_1} = 9$.<br>The rate constant of Q becomes 9 times. 6 times is wrong because it is the log that doubles, not the factor.",
       "trick": "The reaction with higher $E_a$ is affected more by temperature. If $E_a$ doubles, the factor is squared."
     }
   ]

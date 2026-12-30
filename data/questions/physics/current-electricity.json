@@ -12,7 +12,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Volume is constant, so area halves when length doubles. $R' = \\rho\\dfrac{2l}{A/2} = 4R$.",
+      "explanation": "Resistance of a wire: $R = \\dfrac{\\rho l}{A}$, where $\\rho$ is resistivity, $l$ is length and $A$ is the area of cross-section.<br>Stretching does not change the volume $A \\times l$. So when the length becomes $2l$, the area becomes $\\dfrac{A}{2}$.<br>New resistance: $R' = \\dfrac{\\rho (2l)}{A/2}$<br>$R' = 4 \\times \\dfrac{\\rho l}{A} = 4R$.<br>Doubling only the length would give $2R$, but the wire also becomes thinner, which doubles it again.",
       "tip": "Stretched $n$ times → $n^2$ times resistance.",
       "trick": "Stretched $n\\times$ in length (volume fixed) → resistance goes up $n^2\\times$."
     },
@@ -27,7 +27,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$I = E/(R+r) = 2/5 = 0.4$ A; $V = IR = 0.4\\times4 = 1.6$ V (or $E - Ir$).",
+      "explanation": "Current from a cell: $I = \\dfrac{E}{R + r}$, where $E$ is the emf, $R$ is the external resistance and $r$ is the internal resistance.<br>$I = \\dfrac{2}{4 + 1} = 0.4$ A.<br>Terminal voltage is the voltage across the external resistance: $V = IR$.<br>$V = 0.4 \\times 4 = 1.6$ V.<br>Check: $V = E - Ir = 2 - 0.4 \\times 1 = 1.6$ V. The missing 0.4 V is lost inside the cell.",
       "trick": "Terminal V $=IR$, computed from $I=E/(R+r)$, quicker than $E-Ir$ here."
     },
     {
@@ -41,7 +41,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$P/Q = R/S \\Rightarrow S = QR/P = 4\\times3/2 = 6\\,\\Omega$.",
+      "explanation": "A Wheatstone bridge is balanced when no current flows through the galvanometer.<br>The balance condition for its four arms is $\\dfrac{P}{Q} = \\dfrac{R}{S}$.<br>Put in the values: $\\dfrac{2}{4} = \\dfrac{3}{S}$.<br>Cross-multiply: $2S = 4 \\times 3 = 12$.<br>$S = 6\\,\\Omega$.",
       "trick": "Wheatstone balance: cross-multiply $P/Q=R/S$, solve for the unknown arm."
     },
     {
@@ -55,7 +55,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$\\dfrac{R}{X} = \\dfrac{l}{100-l} \\Rightarrow X = 4\\times\\dfrac{60}{40} = 6\\,\\Omega$.",
+      "explanation": "A metre bridge is a Wheatstone bridge with a uniform wire 100 cm long. The resistance of each part of the wire is proportional to its length.<br>Balance condition: $\\dfrac{R}{X} = \\dfrac{l}{100 - l}$, where $R$ is in the left gap, $X$ is in the right gap and $l$ is the balancing length from the left end.<br>Put in the values: $\\dfrac{4}{X} = \\dfrac{40}{60}$.<br>Cross-multiply: $40X = 4 \\times 60 = 240$.<br>$X = 6\\,\\Omega$.",
       "trick": "Metre bridge: $R/X=l/(100-l)$. Balance length from LEFT end goes with $R$."
     },
     {
@@ -69,7 +69,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "At the null point no current flows through the cell, so the reading equals the true emf. A voltmeter always draws some current and reads slightly less than emf.",
+      "explanation": "Terminal voltage of a cell: $V = E - Ir$, where $E$ is the emf, $I$ is the current drawn and $r$ is the internal resistance.<br>A voltmeter always draws a small current, so it reads $V$, which is slightly less than $E$.<br>In a potentiometer, at the balance point (null point) the galvanometer shows zero. No current is drawn from the cell, so $I = 0$.<br>Then $V = E$, and the true emf is measured.<br>The long wire improves sensitivity, but it is not the reason the emf reading is exact.",
       "trick": "Potentiometer draws zero current at balance. That's the whole reason it beats a voltmeter."
     },
     {
@@ -83,7 +83,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$R = V^2/P = 220^2/100 = 484\\,\\Omega$.",
+      "explanation": "Electric power: $P = \\dfrac{V^2}{R}$, where $V$ is the voltage and $R$ is the resistance.<br>Rearrange: $R = \\dfrac{V^2}{P}$.<br>Put in the rated values, $V = 220$ V and $P = 100$ W: $R = \\dfrac{220 \\times 220}{100}$<br>$R = \\dfrac{48400}{100} = 484\\,\\Omega$.",
       "trick": "Bulb resistance: $R=V_{rated}^2/P_{rated}$. Always use rated values, not actual."
     },
     {
@@ -97,7 +97,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Red = 2, violet = 7, orange = $10^3$ → $27\\times10^3 = 27$ k$\\Omega$; gold = ±5%.",
+      "explanation": "In the colour code, the first two bands are digits, the third band is the power of 10 to multiply by, and the fourth band is the tolerance (possible error).<br>Digits run: black 0, brown 1, red 2, orange 3, yellow 4, green 5, blue 6, violet 7, grey 8, white 9.<br>Red = 2 and violet = 7, so the number is 27.<br>Orange = 3, so multiply by $10^3$: $27 \\times 10^3\\,\\Omega = 27$ k$\\Omega$.<br>Gold means a tolerance of $\\pm 5\\%$ (silver would be $\\pm 10\\%$).<br>Resistance = 27 k$\\Omega$ $\\pm 5\\%$.",
       "trick": "Colour code: 1st-2nd digits, 3rd=multiplier power of 10, 4th=tolerance."
     },
     {
@@ -111,7 +111,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "$R_s = 3R$, $R_p = R/3$, ratio $= 9$. In general $n^2$.",
+      "explanation": "In series, resistances add: $R_s = R + R + R = 3R$.<br>In parallel, reciprocals add: $\\dfrac{1}{R_p} = \\dfrac1R + \\dfrac1R + \\dfrac1R = \\dfrac3R$, so $R_p = \\dfrac{R}{3}$.<br>Ratio: $\\dfrac{R_s}{R_p} = \\dfrac{3R}{R/3} = 3 \\times 3 = 9$.<br>Quick way: for $n$ equal resistors, $R_s = nR$ and $R_p = R/n$, so the ratio is $n^2$. Here $3^2 = 9$.",
       "trick": "Equal resistors: series/parallel ratio is always $n^2$ for $n$ resistors."
     },
     {
@@ -125,7 +125,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "$v_d = I/(nAe)$. Area becomes 4 times, current 2 times → $v_d' = 2v/4 = v/2$.",
+      "explanation": "Drift velocity is the average speed of free electrons along the wire: $v_d = \\dfrac{I}{nAe}$, where $I$ is current, $n$ is the number of free electrons per unit volume, $A$ is the area and $e$ is the electron charge.<br>The material is the same, so $n$ and $e$ do not change. Hence $v_d \\propto \\dfrac{I}{A}$.<br>Area $A = \\pi r^2$. When $r$ is doubled, $A$ becomes $2^2 = 4$ times.<br>The current becomes 2 times.<br>New drift velocity $= \\dfrac{2}{4} \\times v = \\dfrac{v}{2}$.",
       "trick": "$v_d\\propto I/A$: area scales as $r^2$, so doubling both gives $v_d\\to v_d/2$."
     },
     {
@@ -139,7 +139,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Total emf $nE$, total internal resistance $nr$: $I = \\dfrac{nE}{R+nr}$.",
+      "explanation": "Current in a circuit: $I = \\dfrac{\\text{total emf}}{\\text{total resistance}}$.<br>In series the emfs add: total emf $= E + E + \\dots = nE$.<br>The internal resistances are also in series, so they add to $nr$.<br>The external resistance $R$ is in series with them, so total resistance $= R + nr$.<br>$I = \\dfrac{nE}{R + nr}$.<br>The form with $r/n$ is for cells in parallel.",
       "trick": "$n$ cells in series: emf and internal resistance both scale by $n$: $nE/(R+nr)$."
     },
     {
@@ -167,7 +167,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "$\\mu = v_d/E$ → (m s$^{-1}$)/(V m$^{-1}$) = m$^2$ V$^{-1}$ s$^{-1}$.",
+      "explanation": "Mobility is the drift velocity gained per unit electric field: $\\mu = \\dfrac{v_d}{E}$, where $v_d$ is drift velocity and $E$ is electric field.<br>Unit of $v_d$ is m s$^{-1}$. Unit of $E$ is V m$^{-1}$.<br>Unit of $\\mu = \\dfrac{\\text{m s}^{-1}}{\\text{V m}^{-1}}$.<br>The m$^{-1}$ below becomes m above, and V below becomes V$^{-1}$.<br>So the unit is m$^2$ V$^{-1}$ s$^{-1}$.",
       "trick": "Mobility unit: $v_d/E$ = (m/s)/(V/m) = m$^2$V$^{-1}$s$^{-1}$, build it from definition."
     },
     {
@@ -181,7 +181,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "$r = R\\left(\\dfrac{l_1}{l_2} - 1\\right) = 2\\left(\\dfrac{240}{120} - 1\\right) = 2\\,\\Omega$.",
+      "explanation": "In a potentiometer, the balancing length is proportional to the voltage being measured.<br>Open circuit: no current is drawn, so the emf $E \\propto l_1 = 240$ cm.<br>With $R = 2\\,\\Omega$ connected: the terminal voltage $V \\propto l_2 = 120$ cm.<br>Since $E = I(R + r)$ and $V = IR$, we get $\\dfrac{E}{V} = \\dfrac{R + r}{R} = \\dfrac{l_1}{l_2}$.<br>Rearranged, the internal resistance is $r = R\\left(\\dfrac{l_1}{l_2} - 1\\right)$.<br>$r = 2\\left(\\dfrac{240}{120} - 1\\right) = 2(2 - 1) = 2\\,\\Omega$.",
       "trick": "$r=R(l_1/l_2-1)$. Plug open-circuit and loaded balancing lengths directly."
     },
     {
@@ -195,7 +195,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "In series the same current flows; power $= I^2R$. The 60 W bulb has higher resistance ($V^2/P$), so it dissipates more power and glows brighter.",
+      "explanation": "First find which bulb has more resistance: $R = \\dfrac{V^2}{P}$, using the rated voltage $V$ and rated power $P$.<br>60 W bulb: $R = \\dfrac{220^2}{60} \\approx 807\\,\\Omega$.<br>100 W bulb: $R = \\dfrac{220^2}{100} = 484\\,\\Omega$.<br>In series the same current $I$ flows in both. The power used by each is $I^2R$, so the larger resistance uses more power.<br>So the 60 W bulb glows brighter.<br>The 100 W bulb would be brighter only if each bulb got the full 220 V, as in parallel.",
       "tip": "Series → higher resistance (lower wattage) bulb brighter. Parallel → higher wattage brighter.",
       "trick": "Series circuit: LOWER wattage bulb has higher R, so it glows brighter."
     },
@@ -210,7 +210,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$R = R_0(1+\\alpha t)$: $5 = R_0(1+50\\alpha)$, $6 = R_0(1+100\\alpha)$. Dividing: $6(1+50\\alpha) = 5(1+100\\alpha) \\Rightarrow 1 = 200\\alpha \\Rightarrow \\alpha = 1/200$. Then $R_0 = 5/(1+0.25) = 4\\,\\Omega$.",
+      "explanation": "Resistance and temperature: $R = R_0(1 + \\alpha t)$, where $R_0$ is the resistance at 0°C, $\\alpha$ is the temperature coefficient and $t$ is the temperature in °C.<br>At 50°C: $5 = R_0 + 50R_0\\alpha$.<br>At 100°C: $6 = R_0 + 100R_0\\alpha$.<br>Subtract the first from the second: $1 = 50R_0\\alpha$.<br>Put this in the first equation: $5 = R_0 + 1$, so $R_0 = 4\\,\\Omega$.<br>Quick way: resistance rises 1 $\\Omega$ for every 50°C, so going back from 50°C to 0°C gives $5 - 1 = 4\\,\\Omega$.",
       "trick": "Two $R$-$t$ equations, $R=R_0(1+\\alpha t)$: solve simultaneously for $\\alpha$ then $R_0$."
     },
     {
@@ -224,7 +224,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "$P = \\dfrac{E^2R}{(R+r)^2}$ is maximum when $R = r$ (maximum power transfer theorem); then $P_{max} = E^2/4r$.",
+      "explanation": "Current in the circuit: $I = \\dfrac{E}{R + r}$, where $E$ is the emf of the cell.<br>Power given to $R$: $P = I^2R = \\dfrac{E^2R}{(R + r)^2}$.<br>Write $(R + r)^2 = (R - r)^2 + 4Rr$. Then $P = \\dfrac{E^2R}{(R - r)^2 + 4Rr}$.<br>Dividing above and below by $R$: $P = \\dfrac{E^2}{\\frac{(R - r)^2}{R} + 4r}$.<br>$P$ is largest when the bottom is smallest, that is when $(R - r)^2 = 0$, so $R = r$.<br>This is the maximum power transfer theorem. The maximum power is $\\dfrac{E^2}{4r}$.",
       "trick": "Max power transfer: always $R=r$, giving $P_{max}=E^2/4r$."
     },
     {
@@ -238,7 +238,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Resistivity is an intrinsic property of the material, depending on its nature and temperature, unlike resistance which also depends on length and area.",
+      "explanation": "Resistance is $R = \\dfrac{\\rho l}{A}$, where $l$ is length, $A$ is area and $\\rho$ is the resistivity.<br>The effect of length and area is already in $l$ and $A$. $\\rho$ stands only for the material.<br>In terms of electrons, $\\rho = \\dfrac{m}{ne^2\\tau}$, where $m$ and $e$ are the mass and charge of an electron, $n$ is the number of free electrons per unit volume and $\\tau$ is the average time between collisions.<br>$n$ depends on the material, and $\\tau$ depends on the material and temperature. The size and shape do not appear.<br>So $\\rho$ depends on the material and its temperature. Length and area change $R$, not $\\rho$.",
       "trick": "Resistivity depends only on material and temperature, never on length or area."
     },
     {
@@ -252,7 +252,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Current density is a vector, $J=I/A$, representing current flowing per unit cross-sectional area in the direction of current flow.",
+      "explanation": "Current density tells how much current passes through each unit of area: $J = \\dfrac{I}{A}$, where $I$ is current and $A$ is the area at right angles to the current.<br>Its unit is A/m$^2$, which shows it is current per unit area.<br>It is a vector, and its direction is the direction of the (conventional) current.<br>Charge per unit time is a different quantity. That is the current $I$ itself.",
       "trick": "Current density $J=I/A$ is a vector along current flow, not per length or volume."
     },
     {
@@ -266,7 +266,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "$v_d=\\dfrac{I}{nAe}=\\dfrac{1.6}{8\\times10^{28}\\times10^{-6}\\times1.6\\times10^{-19}}=\\dfrac{1.6}{1.28\\times10^{4}}\\approx1.25\\times10^{-4}$ m/s.",
+      "explanation": "Current and drift velocity: $I = nAev_d$, so $v_d = \\dfrac{I}{nAe}$, where $n$ is the free electron density, $A$ is the area and $e$ is the electron charge.<br>First find the bottom: $nAe = 8 \\times 10^{28} \\times 1 \\times 10^{-6} \\times 1.6 \\times 10^{-19}$.<br>Numbers: $8 \\times 1.6 = 12.8$. Powers: $28 - 6 - 19 = 3$. So $nAe = 12.8 \\times 10^{3} = 1.28 \\times 10^{4}$.<br>$v_d = \\dfrac{1.6}{1.28 \\times 10^{4}}$<br>$v_d = 1.25 \\times 10^{-4}$ m/s.",
       "trick": "$v_d=I/(nAe)$. Plug all four given values directly, watch powers of 10."
     },
     {
@@ -280,7 +280,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "While charging, the terminal voltage exceeds the emf by the drop across internal resistance: $V=E+Ir$ (as opposed to $V=E-Ir$ while discharging).",
+      "explanation": "The internal resistance $r$ always causes a voltage drop $Ir$ when current $I$ flows through the battery.<br>When the battery gives current (discharging), this drop is lost from the emf: $V = E - Ir$.<br>When the battery is charged, current is pushed into it against its emf. The charger must supply the emf $E$ and also the drop $Ir$.<br>So the terminal voltage is $V = E + Ir$, which is more than the emf.<br>$E - Ir$ is the tempting wrong option. It is for discharging.",
       "trick": "Charging: terminal voltage is $E+Ir$ (exceeds emf); discharging: $E-Ir$."
     },
     {
@@ -294,7 +294,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For $m$ identical cells in parallel, $I=\\dfrac{E}{R+r/m}=\\dfrac{1.5}{2+0.5}=0.6$ A.",
+      "explanation": "For identical cells in parallel, the total emf is the same as one cell, $E = 1.5$ V.<br>The internal resistances are in parallel, so for $m$ cells the total is $\\dfrac{r}{m} = \\dfrac{1}{2} = 0.5\\,\\Omega$.<br>Current through the external resistance $R$: $I = \\dfrac{E}{R + r/m}$.<br>$I = \\dfrac{1.5}{2 + 0.5} = \\dfrac{1.5}{2.5}$<br>$I = 0.6$ A.",
       "trick": "Identical cells in parallel: use $I=E/(R+r/m)$ with $m$ = number of cells."
     },
     {
@@ -308,7 +308,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Parallel: $\\dfrac{6\\times3}{6+3}=2\\,\\Omega$; in series with 4 $\\Omega$: total $=4+2=6\\,\\Omega$.",
+      "explanation": "For two resistors in parallel: $R_p = \\dfrac{R_1R_2}{R_1 + R_2}$ (product divided by sum).<br>For 6 $\\Omega$ and 3 $\\Omega$: $R_p = \\dfrac{6 \\times 3}{6 + 3} = \\dfrac{18}{9} = 2\\,\\Omega$.<br>This 2 $\\Omega$ is in series with 4 $\\Omega$, and resistances in series add.<br>Total $= 4 + 2 = 6\\,\\Omega$.<br>Adding all three (13 $\\Omega$) is wrong because the 6 $\\Omega$ and 3 $\\Omega$ are not in series.",
       "trick": "Solve the parallel branch first, then simply add the series resistor."
     },
     {
@@ -322,7 +322,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "The loop rule ($\\sum IR = \\sum E$) follows from conservation of energy: the net change in potential around any closed loop is zero.",
+      "explanation": "Kirchhoff's loop rule: the sum of all changes in potential around any closed loop is zero. It is also written $\\sum E = \\sum IR$, where $E$ is emf and $IR$ is the voltage drop in a resistor.<br>Potential is energy per unit charge.<br>When a charge goes round the loop and returns to its starting point, its potential energy must be the same as before. The energy gained from the cells equals the energy lost in the resistors.<br>This is conservation of energy.<br>Conservation of charge gives the other rule, the junction rule.",
       "trick": "Loop rule ($\\sum IR=\\sum E$) comes from energy conservation, not charge."
     },
     {
@@ -336,7 +336,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "A smaller potential gradient ($E$ per unit length) means a larger balancing length for a given potential difference, allowing finer (more sensitive) measurement; this is achieved with a longer wire.",
+      "explanation": "Potential gradient $k$ is the voltage drop per unit length of the potentiometer wire: $k = \\dfrac{V}{L}$, where $V$ is the voltage across the wire and $L$ is its length.<br>A potential difference $\\varepsilon$ balances at length $l$, where $\\varepsilon = kl$, so $l = \\dfrac{\\varepsilon}{k}$.<br>If $k$ is smaller, the balancing length $l$ is longer. Then even a small change in voltage shifts the balance point by a length that is easy to see.<br>So a smaller gradient means better sensitivity. A longer wire makes $k = V/L$ smaller.<br>A larger current or a shorter wire makes $k$ larger, which reduces sensitivity.",
       "trick": "Lower potential gradient (longer wire) = higher potentiometer sensitivity."
     },
     {
@@ -392,7 +392,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "$P=I^2R=2^2\\times50=200$ W; heat $=P\\times t=200\\times60=12000$ J.",
+      "explanation": "Joule's law of heating: $H = I^2Rt$, where $I$ is current, $R$ is resistance and $t$ is time in seconds.<br>Time: $t = 1$ minute $= 60$ s.<br>$H = 2^2 \\times 50 \\times 60$<br>$H = 4 \\times 50 \\times 60 = 200 \\times 60$<br>$H = 12000$ J.<br>200 is only the heat per second (the power, 200 W), not the total heat.",
       "trick": "Heat $=I^2Rt$. Square the current, don't forget minutes to seconds."
     },
     {
@@ -406,7 +406,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "A semiconductor diode has a non-linear V-I characteristic and does not obey Ohm's law; metallic conductors at constant temperature are ohmic.",
+      "explanation": "Ohm's law: $V = IR$ with $R$ constant. The voltage is proportional to the current, so the V-I graph is a straight line through the origin.<br>A device that does not give such a graph is called non-ohmic.<br>A semiconductor diode lets current pass easily in one direction and almost none in the other. Its current also does not rise in proportion to the voltage, so its graph is a curve.<br>So the diode does not obey Ohm's law.<br>Metal wires (nichrome is an alloy) and carbon resistors have nearly constant resistance at a steady temperature, so they are ohmic.",
       "trick": "Non-ohmic = non-linear V-I graph; diodes, not simple resistors or metal wires."
     },
     {
@@ -420,7 +420,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "In semiconductors, increasing temperature releases more charge carriers, increasing conductivity and hence decreasing resistance, opposite to the behaviour of metals.",
+      "explanation": "The resistance of a material depends on how many free charge carriers it has. More carriers means less resistance.<br>In a pure semiconductor at low temperature, most electrons are held in bonds, so few are free.<br>When the temperature rises, heat energy breaks some bonds. Many more free electrons and holes are formed.<br>More carriers carry the current, so the resistance decreases.<br>In a metal the number of free electrons stays the same but they collide more often, so its resistance increases instead.",
       "trick": "Semiconductors: resistance DECREASES with rising temperature, opposite trend to metals."
     },
     {
@@ -434,7 +434,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Below its critical temperature, a superconductor offers zero resistance to the flow of current.",
+      "explanation": "In an ordinary metal, resistance falls slowly as the temperature falls, but some resistance always remains.<br>In some materials, when the temperature goes below a certain value, the resistance suddenly drops to exactly zero.<br>This temperature is called the critical temperature, and the material is then a superconductor.<br>For example, mercury becomes a superconductor below about 4.2 K.<br>The option about a sharp increase at low temperature is the opposite of what happens.",
       "trick": "Superconductor = exactly zero resistance below its critical temperature, not just low."
     },
     {
@@ -448,7 +448,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "EMF is the total work done per unit charge by the source in moving charge around the entire circuit; it equals the terminal voltage only when no current flows (open circuit).",
+      "explanation": "The emf of a cell is the work done by the cell per unit charge in taking the charge once around the complete circuit: $E = \\dfrac{W}{q}$, where $W$ is work and $q$ is charge. Its unit is volt.<br>The complete circuit includes the external resistance $R$ and the inside of the cell, which has internal resistance $r$. So $E = IR + Ir$.<br>The terminal voltage is only the part $IR = E - Ir$. It equals the emf only when no current flows ($I = 0$).<br>So the option about maximum current is wrong. At maximum current the terminal voltage is zero.",
       "trick": "EMF = work per unit charge round the WHOLE circuit, including inside the cell."
     },
     {
@@ -462,7 +462,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "With $R=0$, $I=E/(R+r)=E/r$, the maximum current the cell can deliver.",
+      "explanation": "Current from a cell: $I = \\dfrac{E}{R + r}$, where $E$ is the emf, $R$ is the external resistance and $r$ is the internal resistance.<br>Short circuit means the terminals are joined by a wire of no resistance, so $R = 0$.<br>$I = \\dfrac{E}{0 + r} = \\dfrac{E}{r}$.<br>This is the largest current the cell can give.<br>It is not infinite, because the internal resistance $r$ still limits the current.",
       "trick": "Short circuit ($R=0$): current is simply $E/r$, the cell's maximum output."
     },
     {
@@ -476,7 +476,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$I=10/(2+3)=2$ A; voltage across 3 $\\Omega$ $=IR=2\\times3=6$ V (voltage divider).",
+      "explanation": "In series the resistances add, and the same current flows through each resistor.<br>Total resistance $= 2 + 3 = 5\\,\\Omega$.<br>Ohm's law, $I = \\dfrac{V}{R}$: $I = \\dfrac{10}{5} = 2$ A.<br>Voltage across the 3 $\\Omega$ resistor: $V = IR = 2 \\times 3 = 6$ V.<br>Check: the 2 $\\Omega$ resistor has $2 \\times 2 = 4$ V, and $6 + 4 = 10$ V.",
       "trick": "Voltage divider in series: $V_i=I\\times R_i$, using the same series current throughout."
     },
     {
@@ -490,7 +490,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "By the current divider rule, the current through one branch is inversely proportional to its resistance: $I_2 = I_{total}\\times\\dfrac{R_3}{R_2+R_3}=5\\times\\dfrac{3}{5}=3$ A.",
+      "explanation": "Resistors in parallel have the same voltage across them. By Ohm's law $V = IR$, the smaller resistance carries the larger current.<br>Combined resistance: $R_p = \\dfrac{2 \\times 3}{2 + 3} = \\dfrac{6}{5} = 1.2\\,\\Omega$.<br>Voltage across both: $V = 5 \\times 1.2 = 6$ V.<br>Current through 2 $\\Omega$: $I = \\dfrac{V}{R} = \\dfrac{6}{2} = 3$ A.<br>Quick way (current divider): current in one branch = total current $\\times \\dfrac{\\text{other resistance}}{\\text{sum}} = 5 \\times \\dfrac{3}{5} = 3$ A.",
       "trick": "Current divider: current splits in INVERSE proportion to resistance in that branch."
     },
     {
@@ -504,7 +504,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Conductivity $\\sigma=1/\\rho$ has SI unit siemens per metre (S/m), the reciprocal of resistivity's unit ($\\Omega$ m).",
+      "explanation": "Conductivity $\\sigma$ tells how well a material conducts. It is the reciprocal of resistivity $\\rho$: $\\sigma = \\dfrac{1}{\\rho}$.<br>From $R = \\dfrac{\\rho l}{A}$, we get $\\rho = \\dfrac{RA}{l}$, so the unit of $\\rho$ is $\\dfrac{\\Omega\\,\\text{m}^2}{\\text{m}} = \\Omega$ m.<br>So the unit of $\\sigma$ is $\\dfrac{1}{\\Omega\\,\\text{m}} = \\Omega^{-1}$ m$^{-1}$.<br>$\\Omega^{-1}$ is called siemens (S), so the unit is siemens per metre (S/m).<br>Ohm metre is the unit of resistivity, not conductivity.",
       "trick": "Conductivity unit is S/m, reciprocal of resistivity's $\\Omega\\cdot$m, invert to recall."
     },
     {
@@ -518,7 +518,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Resistivity is a material property (depending only on the material and temperature), unaffected by changes in the conductor's dimensions; only the resistance $R=\\rho l/A$ changes.",
+      "explanation": "Resistance is $R = \\dfrac{\\rho l}{A}$, where $\\rho$ is resistivity, $l$ is length and $A$ is area.<br>Resistivity $\\rho$ is a property of the material. It depends only on which material it is and on its temperature.<br>Here the material is still copper and the temperature is not changed, so $\\rho$ stays the same.<br>What changes is the resistance $R$. When $A$ becomes smaller, $R$ becomes larger.<br>The option \"increases\" is true for resistance, not for resistivity.",
       "trick": "Resistivity is material-only: changing wire dimensions changes $R$, never $\\rho$."
     },
     {
@@ -532,7 +532,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "Parallel part: $\\dfrac{3\\times6}{3+6}=2\\,\\Omega$; total resistance $=2+2=4\\,\\Omega$; total current $=12/4=3$ A; voltage across parallel part $=3\\times2=6$ V; current through 6 $\\Omega$ $=6/6=1$ A.",
+      "explanation": "Step 1, parallel part (product divided by sum): $\\dfrac{3 \\times 6}{3 + 6} = \\dfrac{18}{9} = 2\\,\\Omega$.<br>Step 2, add the series resistor: total resistance $= 2 + 2 = 4\\,\\Omega$.<br>Step 3, total current by Ohm's law: $I = \\dfrac{V}{R} = \\dfrac{12}{4} = 3$ A.<br>Step 4, voltage across the parallel part: $V = IR = 3 \\times 2 = 6$ V. Both the 3 $\\Omega$ and 6 $\\Omega$ resistors have this same voltage.<br>Step 5, current through 6 $\\Omega$: $\\dfrac{6}{6} = 1$ A.<br>The other 2 A goes through the 3 $\\Omega$ resistor, and $1 + 2 = 3$ A.",
       "trick": "Reduce parallel branch, find total current, then back-calculate voltage across it for branch currents."
     },
     {
@@ -546,7 +546,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "In an electrolyte, current is due to the drift of both positive ions (towards the cathode) and negative ions (towards the anode) in opposite directions.",
+      "explanation": "An electrolyte is a liquid that conducts because its dissolved substance splits into ions. For example, salt in water gives Na$^+$ and Cl$^-$.<br>When a battery is connected, positive ions move towards the cathode (negative electrode).<br>Negative ions move towards the anode (positive electrode).<br>The two kinds of ions move in opposite directions, and both carry the current.<br>Free electrons carry the current in metals. There are no free electrons moving through an electrolyte.",
       "trick": "Electrolyte current: BOTH +ve and −ve ions move, in opposite directions, not electrons alone."
     },
     {
@@ -560,7 +560,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Ohm's law, $V=IR$ with constant $R$, gives a straight line through the origin with slope $R$.",
+      "explanation": "Ohm's law: $V = IR$, where $R$ is the resistance. At constant temperature $R$ is constant.<br>Compare this with the straight line $y = mx + c$. Here $y = V$, $x = I$, the slope $m = R$ and the intercept $c = 0$.<br>So the graph is a straight line, and when $I = 0$, $V = 0$, so it passes through the origin.<br>A line with a positive intercept would mean there is a voltage even with no current, which is not possible for a resistor.",
       "trick": "Ohmic conductor: $V$-$I$ graph is a straight line through the origin, slope = $R$."
     },
     {
@@ -588,7 +588,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Electrons moving left give a conventional current of $I=ne=5\\times10^{18}\\times1.6\\times10^{-19}=0.8$ A to the right; holes moving right also give 0.8 A to the right. Since both currents point the same way, they add: total $=1.6$ A.",
+      "explanation": "Conventional current is in the direction positive charge moves. Negative charge moving left is the same as a current to the right.<br>Current = charge crossing per second: $I = Ne$, where $N$ is the number of carriers crossing per second and $e$ is the charge of each.<br>Electrons moving left: $I_1 = 5 \\times 10^{18} \\times 1.6 \\times 10^{-19} = 0.8$ A, to the right.<br>Holes (positive) moving right: $I_2 = 5 \\times 10^{18} \\times 1.6 \\times 10^{-19} = 0.8$ A, to the right.<br>Both currents are in the same direction, so they add: $0.8 + 0.8 = 1.6$ A.<br>0 A is wrong because the two currents do not cancel.",
       "trick": "Electrons left + holes right both push conventional current the same way, add them."
     },
     {
@@ -602,7 +602,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Current $I=P/V=60/120=0.5$ A. Number of electrons per second $=I/e=0.5/(1.6\\times10^{-19})\\approx3.125\\times10^{18}$.",
+      "explanation": "Electric power: $P = VI$, where $V$ is voltage and $I$ is current. So $I = \\dfrac{P}{V}$.<br>$I = \\dfrac{60}{120} = 0.5$ A. This means 0.5 C of charge flows every second.<br>Each electron carries charge $e = 1.6 \\times 10^{-19}$ C.<br>Number of electrons per second $= \\dfrac{I}{e} = \\dfrac{0.5}{1.6 \\times 10^{-19}}$<br>$= 0.3125 \\times 10^{19} = 3.125 \\times 10^{18}$.",
       "trick": "Find $I=P/V$ first, then divide by $e$ to get electrons per second."
     },
     {
@@ -616,7 +616,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "Metals have a positive temperature coefficient of resistivity (more lattice vibrations scatter electrons), while semiconductors have a negative one (more charge carriers are released as temperature rises). Both statements are correct.",
+      "explanation": "Resistivity depends on two things: how many free charge carriers there are, and how often they collide.<br>Statement I (metal): the number of free electrons does not change with temperature. When the metal is hotter, its ions vibrate more and electrons collide more often, so resistivity increases. True.<br>Statement II (semiconductor): when it is hotter, more bonds break and many more electrons and holes become free. This effect is much larger than the extra collisions, so resistivity decreases. True.<br>So both statements are true.",
       "trick": "Metals: resistivity up with T. Semiconductors: resistivity down with T. Both true here."
     },
     {
@@ -630,7 +630,7 @@
       ],
       "answer": 0,
       "difficulty": "hard",
-      "explanation": "Since volume $=m/d$ is fixed for a given mass, $A=m/(dl)$, so $R=\\rho l/A=\\rho d\\,l^2/m$, i.e. $R\\propto l^2/m$. Using the ratios: $R_1:R_2:R_3=\\dfrac{9}{1}:\\dfrac{4}{2}:\\dfrac{1}{3}=9:2:\\dfrac13=27:6:1$.",
+      "explanation": "Resistance: $R = \\dfrac{\\rho l}{A}$, where $\\rho$ is resistivity, $l$ is length and $A$ is area. We need $A$ in terms of mass.<br>Mass = density $\\times$ volume: $m = d \\times A \\times l$, so $A = \\dfrac{m}{dl}$.<br>Put this in: $R = \\dfrac{\\rho d\\,l^2}{m}$. The material is the same, so $\\rho$ and $d$ are the same, and $R \\propto \\dfrac{l^2}{m}$.<br>With $l = 3, 2, 1$ and $m = 1, 2, 3$: $R_1 : R_2 : R_3 = \\dfrac{3^2}{1} : \\dfrac{2^2}{2} : \\dfrac{1^2}{3} = 9 : 2 : \\dfrac13$.<br>Multiply each by 3: $27 : 6 : 1$.",
       "trick": "Same-material wires: $R\\propto l^2/m$, combine length-squared and mass ratios."
     },
     {
@@ -644,7 +644,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "With volume constant, $R'=\\rho\\dfrac{1.1l}{A/1.1}=1.21\\,\\rho\\dfrac{l}{A}=1.21R$, a 21% increase. Resistivity depends only on material and temperature, so it stays unchanged.",
+      "explanation": "Resistance: $R = \\dfrac{\\rho l}{A}$, where $\\rho$ is resistivity, $l$ is length and $A$ is area.<br>Length increases by 10%, so the new length is $1.1l$.<br>Volume $A \\times l$ is constant, so the new area is $\\dfrac{A}{1.1}$.<br>New resistance: $R' = \\dfrac{\\rho \\times 1.1l}{A/1.1} = 1.1 \\times 1.1 \\times \\dfrac{\\rho l}{A} = 1.21R$.<br>Increase $= 1.21R - R = 0.21R$, which is 21%.<br>Resistivity depends only on the material and temperature, so it is unchanged.",
       "trick": "Length up by fraction $x$ (volume fixed) gives resistance up by $(1+x)^2$; resistivity never changes."
     },
     {
@@ -658,7 +658,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Since $P=V^2/R$, for small changes $\\dfrac{\\Delta P}{P}\\approx2\\dfrac{\\Delta V}{V}=2\\times4\\%=8\\%$.",
+      "explanation": "Power used by the bulb: $P = \\dfrac{V^2}{R}$, where $V$ is the supply voltage and $R$ is the bulb resistance (taken as constant). So $P \\propto V^2$.<br>The voltage drops by 4%, so the new voltage is $0.96V$.<br>New power $= (0.96)^2P = 0.9216P$.<br>Decrease $= 1 - 0.9216 = 0.0784$, which is 7.84%, or about 8%.<br>Quick way: for a small change in a squared quantity, the percentage change doubles: $2 \\times 4\\% = 8\\%$.",
       "trick": "$P\\propto V^2$: percentage change in $P$ is about double the percentage change in $V$."
     },
     {
@@ -672,7 +672,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Rated current $I=P/V=100/200=0.5$ A. The series resistor must drop the extra $260-200=60$ V, so $R=60/0.5=120\\,\\Omega$.",
+      "explanation": "To work at its rated values, the bulb must get 200 V and carry its rated current.<br>Rated current from $P = VI$: $I = \\dfrac{P}{V} = \\dfrac{100}{200} = 0.5$ A.<br>The supply is 260 V, so the series resistor must take the extra voltage: $260 - 200 = 60$ V.<br>In series the same current of 0.5 A flows through the resistor.<br>Ohm's law: $R = \\dfrac{V}{I} = \\dfrac{60}{0.5} = 120\\,\\Omega$.<br>400 $\\Omega$ is the resistance of the bulb itself, not of the series resistor.",
       "trick": "Series resistor drops the EXTRA voltage only; use rated current $I=P/V$."
     },
     {
@@ -686,7 +686,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Radius $=1\\times10^{-4}$ m, area $=\\pi r^2=3.14\\times10^{-8}$ m$^2$. $J=I/A=9.42\\times10^{-2}/3.14\\times10^{-8}=3\\times10^{6}$ A/m$^2$.",
+      "explanation": "Current density is current per unit area: $J = \\dfrac{I}{A}$, and for a round wire $A = \\pi r^2$, where $r$ is the radius.<br>Radius = half the diameter $= 0.1$ mm $= 1 \\times 10^{-4}$ m.<br>Area: $A = 3.14 \\times (10^{-4})^2 = 3.14 \\times 10^{-8}$ m$^2$.<br>Current: $I = 94.2$ mA $= 94.2 \\times 10^{-3}$ A $= 9.42 \\times 10^{-2}$ A.<br>$J = \\dfrac{9.42 \\times 10^{-2}}{3.14 \\times 10^{-8}}$<br>$J = 3 \\times 10^{6}$ A/m$^2$.",
       "trick": "$J=I/A$ with $A=\\pi r^2$, always use radius, not diameter, in the formula."
     },
     {
@@ -700,7 +700,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Equivalent current $I=ef=1.6\\times10^{-19}\\times1\\times10^{16}=1.6\\times10^{-3}$ A $=1.6$ mA.",
+      "explanation": "Current is the charge passing a point per second.<br>The electron passes any fixed point of its orbit once in every revolution. So the charge passing per second is $I = ef$, where $e$ is the electron charge and $f$ is the number of revolutions per second.<br>$I = 1.6 \\times 10^{-19} \\times 1 \\times 10^{16}$<br>$I = 1.6 \\times 10^{-3}$ A.<br>Since $10^{-3}$ A = 1 mA, $I = 1.6$ mA.",
       "trick": "Orbiting charge = current: $I=ef$, charge times revolutions per second."
     },
     {
@@ -714,7 +714,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "One reversed cell cancels itself and opposes one correct cell, so net emf $=(4-2)\\times2=4$ V. Internal resistances still add regardless of polarity: total $r=4\\times0.25=1\\,\\Omega$. Current $=\\dfrac{4}{4+1}=0.8$ A.",
+      "explanation": "In series, emfs in the same direction add, and a reversed cell is subtracted.<br>Three cells push one way: $3 \\times 2 = 6$ V. The reversed cell pushes back with 2 V.<br>Net emf $= 6 - 2 = 4$ V.<br>Internal resistance opposes current whichever way the cell faces, so all four add: $4 \\times 0.25 = 1\\,\\Omega$.<br>Current: $I = \\dfrac{\\text{net emf}}{\\text{total resistance}} = \\dfrac{4}{4 + 1} = 0.8$ A.",
       "trick": "One reversed cell among $n$: net emf $=(n-2)E$, but total internal resistance still $=nr$."
     },
     {
@@ -728,7 +728,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "The balance condition $R/X=l/(100-l)$ depends only on the ratio of the two wire-segment resistances, which equals the ratio of their lengths since both segments have identical cross-section and material. Changing the wire's radius scales both segments' resistance equally, so the balancing length is unaffected.",
+      "explanation": "Balance condition of a metre bridge: $\\dfrac{R}{X} = \\dfrac{\\text{resistance of left part of wire}}{\\text{resistance of right part of wire}}$, where $R$ and $X$ are the resistances in the two gaps.<br>Resistance of a wire is $\\dfrac{\\rho l}{A}$. Both parts have the same resistivity $\\rho$ and the same area $A$, so these cancel in the ratio.<br>This leaves $\\dfrac{R}{X} = \\dfrac{l}{100 - l}$, where $l$ is the balancing length.<br>Doubling the radius makes the area 4 times for both parts, and it still cancels.<br>$R$ and $X$ are the same, so the balancing length $l$ remains unchanged.",
       "trick": "Metre bridge balance depends only on the LENGTH ratio, not the wire's radius."
     },
     {
@@ -742,7 +742,7 @@
       ],
       "answer": 0,
       "difficulty": "easy",
-      "explanation": "Heat $H=I^2Rt$. With the same $I$ and $t$, $H\\propto R$, so the ratio is simply $2:3:5$.",
+      "explanation": "Joule's law of heating: $H = I^2Rt$, where $I$ is current, $R$ is resistance and $t$ is time.<br>In series $I$ is the same for all three, and the time is also the same.<br>So $I^2t$ is common to all, and $H \\propto R$.<br>$H_1 : H_2 : H_3 = I^2t \\times 2 : I^2t \\times 3 : I^2t \\times 5$<br>$= 2 : 3 : 5$.<br>4:9:25 is wrong because the current is squared in the formula, not the resistance.",
       "trick": "Series, same current: heat ratio equals resistance ratio directly."
     },
     {
@@ -756,7 +756,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "Same voltage across both: $H=V^2t/R$, so $H\\propto1/R$. Ratio $=\\dfrac{1/2}{1/4}=2:1$.",
+      "explanation": "In parallel, both resistors have the same voltage $V$. So use the heat formula with $V$: $H = \\dfrac{V^2t}{R}$, where $R$ is resistance and $t$ is time.<br>$V$ and $t$ are the same for both, so $H \\propto \\dfrac1R$.<br>$\\dfrac{H_1}{H_2} = \\dfrac{1/2}{1/4} = \\dfrac{4}{2} = \\dfrac{2}{1}$.<br>The ratio is 2:1. The smaller resistance gives more heat, because it draws more current.<br>1:2 would be the ratio if they were in series.",
       "trick": "Parallel, same voltage: heat ratio is INVERSE of resistance ratio."
     },
     {
@@ -770,7 +770,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "For a cube of edge resistance $R$, the standard result for resistance across the body diagonal is $\\dfrac{5R}{6}$. Here $R=6\\,\\Omega$, giving $\\dfrac{5\\times6}{6}=5\\,\\Omega$.",
+      "explanation": "Let a current $6I$ enter at one corner and leave at the diagonally opposite corner. Each edge has resistance $R = 6\\,\\Omega$.<br>At the first corner 3 equal edges meet, so the current divides equally: $2I$ in each.<br>At the next corner each $2I$ divides equally into 2 edges: $I$ in each.<br>At the last corner 3 edges join again, each carrying $2I$.<br>Voltage along one such path: $V = 2I \\times R + I \\times R + 2I \\times R = 5IR$.<br>Equivalent resistance $= \\dfrac{V}{6I} = \\dfrac{5IR}{6I} = \\dfrac{5R}{6}$.<br>With $R = 6\\,\\Omega$: $\\dfrac{5 \\times 6}{6} = 5\\,\\Omega$.",
       "trick": "Cube body-diagonal resistance is always $\\dfrac{5R}{6}$, memorise this standard result."
     },
     {
@@ -784,7 +784,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Shunt $S=\\dfrac{I_gG}{I-I_g}=\\dfrac{0.001\\times99}{0.1-0.001}=\\dfrac{0.099}{0.099}=1\\,\\Omega$.",
+      "explanation": "To make an ammeter, a small resistance called a shunt ($S$) is connected in parallel with the galvanometer. It carries the extra current.<br>Let $G$ be the galvanometer resistance, $I_g$ its full-scale current and $I$ the new range.<br>In parallel the voltages are equal: $I_gG = (I - I_g)S$, so $S = \\dfrac{I_gG}{I - I_g}$.<br>Current through the shunt: $I - I_g = 100 - 1 = 99$ mA.<br>$S = \\dfrac{1\\,\\text{mA} \\times 99\\,\\Omega}{99\\,\\text{mA}} = 1\\,\\Omega$.",
       "trick": "Ammeter shunt: $S=I_gG/(I-I_g)$, the shunt is always much smaller than $G$."
     },
     {
@@ -798,7 +798,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Series resistance $R=\\dfrac{V}{I_g}-G=\\dfrac{10}{0.001}-100=10000-100=9900\\,\\Omega$.",
+      "explanation": "To make a voltmeter, a large resistance $R$ is connected in series with the galvanometer. It limits the current.<br>At full scale, the current $I_g$ flows through both $R$ and the galvanometer resistance $G$: $V = I_g(R + G)$, where $V$ is the range.<br>So $R = \\dfrac{V}{I_g} - G$.<br>Here $I_g = 1$ mA $= 0.001$ A, so $\\dfrac{V}{I_g} = \\dfrac{10}{0.001} = 10000\\,\\Omega$. This is the total resistance needed.<br>$R = 10000 - 100 = 9900\\,\\Omega$.<br>10000 $\\Omega$ is wrong because the galvanometer already gives 100 $\\Omega$ of the total.",
       "trick": "Voltmeter series resistor: $R=V/I_g-G$, subtract galvanometer resistance at the end."
     },
     {
@@ -826,7 +826,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "For cells in parallel, $E_{eq}=\\dfrac{E_1/r_1+E_2/r_2}{1/r_1+1/r_2}=\\dfrac{4/2+2/1}{1/2+1}=\\dfrac{4}{1.5}=\\dfrac{8}{3}$ V.",
+      "explanation": "For two cells in parallel with like poles together: $E_{eq} = \\dfrac{\\dfrac{E_1}{r_1} + \\dfrac{E_2}{r_2}}{\\dfrac{1}{r_1} + \\dfrac{1}{r_2}}$, where $E_1, E_2$ are the emfs and $r_1, r_2$ are the internal resistances.<br>Top: $\\dfrac42 + \\dfrac21 = 2 + 2 = 4$.<br>Bottom: $\\dfrac12 + \\dfrac11 = 1.5$.<br>$E_{eq} = \\dfrac{4}{1.5} = \\dfrac83 \\approx 2.67$ V.<br>3 V is the simple average. It is wrong here because the internal resistances are different.",
       "trick": "Cells in parallel: use $E_{eq}=(E_1/r_1+E_2/r_2)/(1/r_1+1/r_2)$, not a simple average."
     },
     {
@@ -840,7 +840,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "Since $R=\\rho l/A$, tripling $A$ alone reduces resistance to one-third: $R'=R/3$.",
+      "explanation": "Resistance of a wire: $R = \\dfrac{\\rho l}{A}$, where $\\rho$ is resistivity, $l$ is length and $A$ is area.<br>The material and length are the same, so $\\rho$ and $l$ do not change.<br>The new area is $3A$.<br>$R' = \\dfrac{\\rho l}{3A} = \\dfrac13 \\times \\dfrac{\\rho l}{A} = \\dfrac{R}{3}$.<br>$R/9$ would be the answer if the radius, not the area, were tripled.",
       "trick": "$R\\propto1/A$ at fixed length: area up 3 times means resistance down to $R/3$."
     },
     {
@@ -868,7 +868,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "Use $V = E - Ir$. So $1.8 = E - r$ and $1.4 = E - 3r$. Subtracting, $2r = 0.4$, so $r = 0.2\\,\\Omega$. Then $E = 1.8 + 0.2 = 2.0$ V.",
+      "explanation": "Terminal voltage of a cell: $V = E - Ir$, where $E$ is the emf, $I$ is the current and $r$ is the internal resistance.<br>When $I = 1$ A: $1.8 = E - r$.<br>When $I = 3$ A: $1.4 = E - 3r$.<br>Subtract the second from the first: $1.8 - 1.4 = -r + 3r$, so $0.4 = 2r$ and $r = 0.2\\,\\Omega$.<br>Put $r$ in the first equation: $E = 1.8 + 0.2 = 2.0$ V.<br>So the emf is 2.0 V and the internal resistance is 0.2 $\\Omega$.",
       "trick": "In a graph of $V$ against $I$ for a cell, the intercept on the $V$ axis is $E$ and the size of the slope is $r$."
     },
     {
@@ -882,7 +882,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "From $V = IR$ with $V = El$ and $R = \\rho l/A$, we get $E = \\rho (I/A) = \\rho J$. Since $\\sigma = 1/\\rho$, $\\vec{J} = \\sigma\\vec{E}$.",
+      "explanation": "Start from Ohm's law $V = IR$ for a wire of length $l$ and area $A$.<br>Voltage across the wire: $V = El$. Resistance: $R = \\dfrac{\\rho l}{A}$.<br>Put these in: $El = I \\times \\dfrac{\\rho l}{A}$.<br>Cancel $l$: $E = \\rho \\times \\dfrac{I}{A}$. Since current density $J = \\dfrac{I}{A}$, we get $E = \\rho J$.<br>So $J = \\dfrac{E}{\\rho}$. Conductivity is $\\sigma = \\dfrac1\\rho$, so $J = \\sigma E$.<br>$\\vec{J}$ and $\\vec{E}$ point the same way, so $\\vec{J} = \\sigma\\vec{E}$.",
       "trick": "$\\sigma$ goes with $E$ and $\\rho$ goes with $J$: $J = \\sigma E$, $E = \\rho J$."
     },
     {
@@ -896,7 +896,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$t = \\dfrac{L}{v_d} = \\dfrac{neAL}{I} = \\dfrac{8\\times10^{28}\\times1.6\\times10^{-19}\\times10^{-6}\\times2}{2} = 1.28\\times10^{4}$ s.",
+      "explanation": "Time = distance divided by speed: $t = \\dfrac{L}{v_d}$, where $L$ is the wire length and $v_d$ is the drift speed.<br>Drift speed: $v_d = \\dfrac{I}{neA}$, where $I$ is current, $n$ is the free electron density, $e$ is the electron charge and $A$ is the area.<br>$neA = 8 \\times 10^{28} \\times 1.6 \\times 10^{-19} \\times 10^{-6} = 1.28 \\times 10^{4}$.<br>$v_d = \\dfrac{2}{1.28 \\times 10^{4}} = 1.5625 \\times 10^{-4}$ m/s.<br>$t = \\dfrac{2}{1.5625 \\times 10^{-4}} = 1.28 \\times 10^{4}$ s.<br>Quick way: join the two formulas to get $t = \\dfrac{neAL}{I}$.",
       "trick": "Drift time $t = \\dfrac{neAL}{I}$, which is the total free charge in the wire divided by the current."
     },
     {
@@ -924,7 +924,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "Sum $R_1 + R_2 = 10$. Also $\\dfrac{R_1R_2}{R_1+R_2} = 2.4$, so $R_1R_2 = 24$. Two numbers with sum 10 and product 24 are 6 and 4.",
+      "explanation": "Let the resistances be $R_1$ and $R_2$.<br>Series: $R_1 + R_2 = 10$.<br>Parallel: $\\dfrac{R_1R_2}{R_1 + R_2} = 2.4$.<br>Put the sum in the second equation: $R_1R_2 = 2.4 \\times 10 = 24$.<br>We need two numbers with sum 10 and product 24. Check 6 and 4: $6 + 4 = 10$ and $6 \\times 4 = 24$.<br>So the resistances are 6 $\\Omega$ and 4 $\\Omega$.<br>The other options also have sum 10, but their products are 16, 21 and 25, not 24.",
       "trick": "For two resistors, product of the resistances = (series value) $\\times$ (parallel value)."
     },
     {
@@ -938,7 +938,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "Current $I = \\dfrac{2E}{R+5+2}$. For the 5 $\\Omega$ cell, $E - 5I = 0$, so $I = E/5$. Then $\\dfrac{2E}{R+7} = \\dfrac{E}{5}$, which gives $R + 7 = 10$ and $R = 3\\,\\Omega$.",
+      "explanation": "Let each emf be $E$. In series and aiding, the emfs add to $2E$, and all resistances add to $R + 5 + 2 = R + 7$.<br>Current: $I = \\dfrac{2E}{R + 7}$.<br>Terminal voltage of a cell is $V = E - Ir$, where $r$ is its internal resistance.<br>For the 5 $\\Omega$ cell this is zero: $E - 5I = 0$, so $I = \\dfrac{E}{5}$.<br>Equate the two currents: $\\dfrac{2E}{R + 7} = \\dfrac{E}{5}$.<br>Cancel $E$ and cross-multiply: $R + 7 = 10$.<br>$R = 3\\,\\Omega$.",
       "trick": "For two equal emfs in series, the terminal voltage of cell 1 is zero when $R = r_1 - r_2$."
     },
     {
@@ -952,7 +952,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The resistances are $V/2$, $V/3$ and $V/6$. In series, $R = V\\left(\\dfrac12+\\dfrac13+\\dfrac16\\right) = V$. So $I = V/R = 1$ A.",
+      "explanation": "Let the battery voltage be $V$. Ohm's law gives the resistance of each conductor: $R = \\dfrac{V}{I}$.<br>$R_1 = \\dfrac{V}{2}$, $R_2 = \\dfrac{V}{3}$, $R_3 = \\dfrac{V}{6}$.<br>In series the resistances add: $R = \\dfrac{V}{2} + \\dfrac{V}{3} + \\dfrac{V}{6}$.<br>Take 6 as the common denominator: $R = \\dfrac{3V + 2V + V}{6} = \\dfrac{6V}{6} = V$. So the total resistance in ohms is equal in number to $V$.<br>Current: $I = \\dfrac{V}{R} = \\dfrac{V}{V} = 1$ A.<br>11 A is the total current if they were connected in parallel.",
       "trick": "Same ideal battery, conductors put in series: $\\dfrac1I = \\dfrac1{I_1}+\\dfrac1{I_2}+\\dfrac1{I_3}$."
     },
     {
@@ -966,7 +966,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For balance the effective value of $S$ must be 4 $\\Omega$. So $\\dfrac{1}{4} = \\dfrac16+\\dfrac1x$, which gives $\\dfrac1x = \\dfrac1{12}$ and $x = 12\\,\\Omega$.",
+      "explanation": "The bridge is balanced when $\\dfrac{P}{Q} = \\dfrac{R}{S'}$, where $S'$ is the resistance needed in the fourth arm.<br>$\\dfrac44 = \\dfrac{4}{S'}$, so $S' = 4\\,\\Omega$.<br>The arm now has $S = 6\\,\\Omega$. A resistor $x$ in parallel must bring it down to 4 $\\Omega$.<br>In parallel, reciprocals add: $\\dfrac14 = \\dfrac16 + \\dfrac1x$.<br>$\\dfrac1x = \\dfrac14 - \\dfrac16 = \\dfrac{3 - 2}{12} = \\dfrac{1}{12}$.<br>$x = 12\\,\\Omega$.",
       "trick": "To bring $S$ down to $S'$ with a shunt, use $x = \\dfrac{SS'}{S-S'}$."
     },
     {
@@ -980,7 +980,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "By the junction rule, $\\dfrac{10-V}{2}+\\dfrac{4-V}{4}+\\dfrac{0-V}{4} = 0$. Multiplying by 4, $20-2V+4-V-V = 0$, so $4V = 24$ and $V = 6$ V.",
+      "explanation": "Let the potential at O be $V$. The current from a point to O is $\\dfrac{\\text{potential of the point} - V}{\\text{resistance}}$ (Ohm's law).<br>Kirchhoff's junction rule: the sum of all currents flowing into O is zero.<br>$\\dfrac{10 - V}{2} + \\dfrac{4 - V}{4} + \\dfrac{0 - V}{4} = 0$.<br>Multiply every term by 4: $2(10 - V) + (4 - V) + (0 - V) = 0$.<br>$20 - 2V + 4 - V - V = 0$<br>$24 = 4V$, so $V = 6$ V.",
       "trick": "Potential of a junction: $V = \\dfrac{\\sum V_i/R_i}{\\sum 1/R_i}$."
     },
     {
@@ -994,7 +994,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The diameter divides the circle into two halves of 6 $\\Omega$ each. The two halves are in parallel, so $R = \\dfrac{6\\times6}{6+6} = 3\\,\\Omega$.",
+      "explanation": "The resistance of a uniform wire is proportional to its length.<br>The two ends of a diameter divide the circle into two equal halves. Each half has resistance $\\dfrac{12}{2} = 6\\,\\Omega$.<br>Current can go from one end to the other through either half, so the halves are in parallel.<br>For two resistors in parallel: $R = \\dfrac{R_1R_2}{R_1 + R_2}$.<br>$R = \\dfrac{6 \\times 6}{6 + 6} = \\dfrac{36}{12} = 3\\,\\Omega$.<br>6 $\\Omega$ is the resistance of only one half.",
       "trick": "Wire of resistance $R$ made into a circle: resistance across a diameter is $R/4$."
     },
     {
@@ -1008,7 +1008,7 @@
       ],
       "answer": 1,
       "difficulty": "medium",
-      "explanation": "$R = \\rho l/A$. Maximum: $l = 10$, $A = 2\\times1$, so $R_{max} = 5\\rho$ (per cm). Minimum: $l = 1$, $A = 10\\times2$, so $R_{min} = \\rho/20$ (per cm). Ratio $= 5\\times20 = 100$.",
+      "explanation": "Resistance: $R = \\dfrac{\\rho l}{A}$, where $\\rho$ is resistivity, $l$ is the distance between the two connected faces and $A$ is the area of each of these faces.<br>$R$ is maximum when $l$ is longest and $A$ is smallest: $l = 10$ cm, $A = 2 \\times 1 = 2$ cm$^2$. So $R_{max} = \\dfrac{10\\rho}{2} = 5\\rho$.<br>$R$ is minimum when $l$ is shortest and $A$ is largest: $l = 1$ cm, $A = 10 \\times 2 = 20$ cm$^2$. So $R_{min} = \\dfrac{\\rho}{20}$.<br>Ratio: $\\dfrac{R_{max}}{R_{min}} = 5\\rho \\times \\dfrac{20}{\\rho} = 100$.<br>So the ratio is 100 : 1. The lengths are all in cm, so the units cancel in the ratio.",
       "trick": "For a block, $R_{max}/R_{min} = (\\text{longest side}/\\text{shortest side})^2$."
     },
     {
@@ -1022,7 +1022,7 @@
       ],
       "answer": 2,
       "difficulty": "easy",
-      "explanation": "Heating increases the resistance $R$ of the metal coil. At balance $\\dfrac{R}{S} = \\dfrac{l}{100-l}$. When $R$ increases with $S$ fixed, $l$ increases, so the balance point moves to the right.",
+      "explanation": "Balance condition of a metre bridge: $\\dfrac{R}{S} = \\dfrac{l}{100 - l}$, where $R$ is in the left gap (the coil), $S$ is in the right gap and $l$ is the balancing length in cm from the left end.<br>The resistance of a metal increases when it is heated, so $R$ increases. $S$ stays the same.<br>So $\\dfrac{R}{S}$ increases, and $\\dfrac{l}{100 - l}$ must also increase. This needs a larger $l$.<br>Example: if $R = S$, then $l = 50$ cm. If $R$ becomes $1.5S$, then $l = 60$ cm.<br>A larger $l$ from the left end means the balance point shifts towards the right.",
       "trick": "In a metre bridge the balance point moves away from the gap whose resistance increases."
     },
     {
@@ -1036,7 +1036,7 @@
       ],
       "answer": 1,
       "difficulty": "hard",
-      "explanation": "First balance: $\\dfrac{X}{Y} = \\dfrac{40}{60} = \\dfrac23$. Second balance: $\\dfrac{X+10}{Y} = 1$, so $Y = X+10$. Then $3X = 2(X+10)$, so $X = 20\\,\\Omega$ and $Y = 30\\,\\Omega$.",
+      "explanation": "Balance condition of a metre bridge: $\\dfrac{\\text{left gap}}{\\text{right gap}} = \\dfrac{l}{100 - l}$, where $l$ is the balancing length in cm from the left end.<br>First balance, $l = 40$: $\\dfrac{X}{Y} = \\dfrac{40}{60} = \\dfrac23$, so $3X = 2Y$.<br>In series the 10 $\\Omega$ adds to $X$. Second balance, $l = 50$: $\\dfrac{X + 10}{Y} = \\dfrac{50}{50} = 1$, so $Y = X + 10$.<br>Put this in the first equation: $3X = 2(X + 10) = 2X + 20$.<br>$X = 20\\,\\Omega$.<br>$Y = 20 + 10 = 30\\,\\Omega$.",
       "trick": "Balance at 50 cm means the resistances in the two gaps are equal."
     },
     {
@@ -1064,7 +1064,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "Let the main current be $3I$. It divides as $2I$ in 3 $\\Omega$ and $I$ in 6 $\\Omega$. Heat $\\propto I^2R$: $4\\times3 : 1\\times6 : 9\\times2 = 12 : 6 : 18 = 2 : 1 : 3$.",
+      "explanation": "Heat: $H = I^2Rt$, where $I$ is current, $R$ is resistance and $t$ is time. The time is the same, so compare $I^2R$.<br>In parallel the voltage is the same, so $3I_1 = 6I_2$ and $I_1 = 2I_2$. The 3 $\\Omega$ resistor carries twice the current of the 6 $\\Omega$ resistor.<br>Let the current in 6 $\\Omega$ be $I$. Then 3 $\\Omega$ carries $2I$, and 2 $\\Omega$ carries the total, $3I$.<br>3 $\\Omega$: $(2I)^2 \\times 3 = 12I^2$.<br>6 $\\Omega$: $I^2 \\times 6 = 6I^2$.<br>2 $\\Omega$: $(3I)^2 \\times 2 = 18I^2$.<br>Ratio $= 12 : 6 : 18 = 2 : 1 : 3$.",
       "trick": "In mixed circuits first find each branch current, then compare $I^2R$."
     },
     {
@@ -1078,7 +1078,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "The current in the cable is $I = P/V$. The loss is $I^2R_c = \\dfrac{P^2R_c}{V^2}$. When $V$ becomes 10 times, the loss becomes $\\dfrac{1}{100}$ of its first value.",
+      "explanation": "Power sent through the cable: $P = VI$, where $V$ is the voltage and $I$ is the current. So $I = \\dfrac{P}{V}$.<br>Power lost as heat in the cable: $P_{loss} = I^2R_c$, where $R_c$ is the cable resistance.<br>Put in $I$: $P_{loss} = \\dfrac{P^2R_c}{V^2}$. Here $P$ and $R_c$ are the same in both cases, so $P_{loss} \\propto \\dfrac{1}{V^2}$.<br>When the voltage is $10V$, the current becomes $\\dfrac{1}{10}$ of its first value.<br>The loss depends on $I^2$, so it becomes $\\left(\\dfrac{1}{10}\\right)^2 = \\dfrac{1}{100}$ of the loss in the first case.",
       "trick": "For fixed power sent, cable loss $\\propto 1/V^2$, so power is sent at high voltage."
     },
     {
@@ -1092,7 +1092,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "$R_T = R_0(1+\\alpha T)$. So $70 = 50(1+0.004T)$, which gives $0.004T = 0.4$ and $T = 100$°C.",
+      "explanation": "Resistance and temperature: $R_T = R_0(1 + \\alpha T)$, where $R_0$ is the resistance at 0°C, $\\alpha$ is the temperature coefficient of resistance and $T$ is the temperature in °C.<br>Put in the values: $70 = 50(1 + 0.004T)$.<br>Divide by 50: $1.4 = 1 + 0.004T$.<br>Subtract 1: $0.4 = 0.004T$.<br>$T = \\dfrac{0.4}{0.004} = 100$°C.",
       "trick": "Temperature rise $= \\dfrac{R_T - R_0}{R_0\\,\\alpha}$."
     },
     {
@@ -1120,7 +1120,7 @@
       ],
       "answer": 2,
       "difficulty": "medium",
-      "explanation": "At first the total resistance is $1.5R$. So $B_1$ has voltage $\\frac{2V}{3}$ and $B_2$ has $\\frac{V}{3}$. After $B_3$ fuses, $B_1$ and $B_2$ are in series and each has $\\frac{V}{2}$. The voltage of $B_1$ falls and that of $B_2$ rises.",
+      "explanation": "Let each bulb have resistance $R$ and the battery voltage be $V$. A bulb is brighter when the voltage across it is larger, because its power is $\\dfrac{(\\text{voltage})^2}{R}$.<br>Before: $B_2$ and $B_3$ in parallel give $\\dfrac{R}{2}$. The total resistance is $R + \\dfrac{R}{2} = 1.5R$.<br>Main current $= \\dfrac{V}{1.5R}$, so $B_1$ has $\\dfrac{V}{1.5R} \\times R = \\dfrac{2V}{3}$. $B_2$ gets the rest, $\\dfrac{V}{3}$.<br>After $B_3$ fuses, no current flows in it. $B_1$ and $B_2$ are now in series and share the voltage equally, $\\dfrac{V}{2}$ each.<br>$B_1$ goes from $\\dfrac{2V}{3}$ down to $\\dfrac{V}{2}$, so it becomes dimmer.<br>$B_2$ goes from $\\dfrac{V}{3}$ up to $\\dfrac{V}{2}$, so it becomes brighter.",
       "trick": "Removing one parallel branch increases the total resistance, so the main current decreases."
     }
   ]
