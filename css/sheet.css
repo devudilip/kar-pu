@@ -19,6 +19,16 @@
   .sheet-notes h3 { break-after: avoid; }
   .sheet-notes table, .sheet-notes ul, .sheet-notes p { break-inside: avoid; }
 }
+/* On screen a wide table of formulas takes the full width instead of spilling out of its column;
+   on a phone it scrolls sideways inside itself. Print keeps the two-column layout (sized in js/views/sheet.js). */
+@media screen {
+  .sheet-page .sheet-notes table { display: block; max-width: 100%; overflow-x: auto; }
+}
+@media screen and (min-width: 720px) {
+  .sheet-page .sheet-notes table { column-span: all; display: table; width: 100%; }
+}
+/* The extra room given to fractions in explanations is not wanted on the one-page sheet */
+.sheet-one .katex .base:has(.mfrac) { margin: 0; }
 
 .sheet-one h2 { font-size: 1.1rem; margin: 14px 0 6px; }
 .sheet-must div { margin: 4px 0 7px; font-size: .92rem; }
