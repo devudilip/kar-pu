@@ -90,7 +90,7 @@ export default async function examday() {
     ] },
     { n: 1, tasks: [
       'Light day only: no new papers, no new chapters.',
-      'Go through <a href="#/flashcards">flashcards due</a> and formula sheets.',
+      'Go through <a href="#/flashcards">flashcards due</a> and your printed <a href="#/chapters">formula sheets</a>.',
       'Pack your bag (see checklist below) and sleep 7+ hours.'
     ] }
   ];

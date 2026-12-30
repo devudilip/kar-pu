@@ -20,10 +20,10 @@
   .sheet-notes table, .sheet-notes ul, .sheet-notes p { break-inside: avoid; }
 }
 
-.sheet-table { width: 100%; border-collapse: collapse; font-size: .88rem; margin: 8px 0; }
-.sheet-table th, .sheet-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; vertical-align: top; }
-.sheet-table th { background: var(--soft); color: var(--muted); text-transform: uppercase; font-size: .72rem; letter-spacing: .05em; }
-.sheet-table tr { break-inside: avoid; }
+.sheet-one h2 { font-size: 1.1rem; margin: 14px 0 6px; }
+.sheet-must div { margin: 4px 0 7px; font-size: .92rem; }
+.sheet-one + .sheet-one { margin-top: 34px; padding-top: 22px; border-top: 3px double var(--border); }
+@media (min-width: 720px) { .sheet-must { column-count: 2; column-gap: 28px; } .sheet-must div { break-inside: avoid; } }
 
 .sheet-footer { text-align: center; margin-top: 18px; font-size: .8rem; }
 
@@ -38,16 +38,15 @@
     --soft: #eee; --soft-2: #eee; --explain-bg: #f6f6f6; --trick-bg: #f6f6f6; --selected-bg: #f6f6f6;
   }
   .topbar, .bottomnav, #toast, .loader, .no-print { display: none !important; }
-  @page { size: A4; margin: 12mm; }
   html, body { background: #fff !important; color: #000 !important; font-size: 11pt; padding: 0 !important; margin: 0 !important; }
   .sheet-page { max-width: none; margin: 0; padding: 0; }
-  .sheet-notes { column-count: 2; column-gap: 12mm; }
-  .sheet-header, .sheet-notes, .sheet-table, .sheet-footer { color: #000 !important; }
+  main, #app { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  .sheet-header, .sheet-notes, .sheet-must, .sheet-footer { color: #000 !important; }
   .sheet-header { border-bottom-color: #000; }
   .pill { background: #eee !important; color: #000 !important; border: 1px solid #999; }
-  .sheet-table th, .sheet-table td, .sheet-notes table td, .sheet-notes table th { border-color: #999 !important; }
-  .sheet-table th { background: #eee !important; }
-  h3, li, tr, p, .sheet-table tr, .sheet-notes table tr { break-inside: avoid; page-break-inside: avoid; }
+  .sheet-notes table td, .sheet-notes table th { border-color: #999 !important; }
+  h3, li, tr, p, .sheet-notes table tr { break-inside: avoid; page-break-inside: avoid; }
+  .sheet-one + .sheet-one { margin-top: 0; padding-top: 0; border-top: 0; }
   a { color: #000 !important; text-decoration: none !important; }
   .katex { font-size: 1em; color: #000 !important; }
   .katex-display { overflow: visible; }

@@ -22,7 +22,7 @@ export default async function subject([id]) {
 
   const node = el(`<div>
     <div class="breadcrumb"><a href="#/">Home</a> › ${s.name}</div>
-    <div class="row spread"><h1>${s.name}</h1><a class="btn small" href="#/tests?subject=${id}">Subject test</a></div>
+    <div class="row spread"><h1>${s.name}</h1><span class="row" style="gap:6px"><a class="btn small secondary" href="#/sheet/${id}?puc=2">🖨 Formula sheets</a><a class="btn small" href="#/tests?subject=${id}">Subject test</a></span></div>
     ${hasPyq ? `<div class="muted" style="margin-bottom:6px">Pills show questions asked in KCET ${pys.join(' · ')} (from real papers).</div>` : ''}
     <div class="tabs"><button class="active" data-puc="1">1st PUC</button><button data-puc="2">2nd PUC</button></div>
     <div id="l1">${list(1)}</div>
