@@ -17,7 +17,7 @@
       ],
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Between the dees the electric field speeds the particle up, and inside a dee the magnetic force keeps changing its direction (centripetal acceleration), so it is accelerating throughout its motion."
+      "explanation": "Acceleration means any change in velocity, either in speed or in direction.<br>Between the dees: the electric field pushes the particle and its speed increases. So it accelerates.<br>Inside a dee: there is no electric field. The magnetic force acts at right angles to the velocity, so the speed stays the same but the direction keeps changing. This is centripetal acceleration.<br>So the particle undergoes acceleration all the time.<br>Option B is tempting, but the speeding up between the dees is due to the electric field, not the magnetic field."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Current sensitivity $=\\dfrac{NAB}{k}$ increases 3 times with N, while voltage sensitivity $=\\dfrac{NAB}{kR}$ also depends on resistance which increases with N (R $\\propto$ N), so it stays constant."
+      "explanation": "Current sensitivity is the deflection per unit current: $\\dfrac{\\phi}{I}=\\dfrac{NAB}{k}$.<br>Voltage sensitivity is the deflection per unit voltage: $\\dfrac{\\phi}{V}=\\dfrac{NAB}{kR}$.<br>Here $N$ = number of turns, $A$ = area of the coil, $B$ = magnetic field, $k$ = torsional constant of the spring, $R$ = coil resistance.<br>When $N$ becomes $3N$, current sensitivity becomes 3 times.<br>Three times the turns needs three times the length of wire, so $R$ also becomes $3R$.<br>New voltage sensitivity $=\\dfrac{(3N)AB}{k(3R)}=\\dfrac{NAB}{kR}$, which is the same as before.<br>So voltage sensitivity remains constant and current sensitivity increases 3 times."
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "The magnetic moment M is along the axis perpendicular to the loop's own plane; rotating the loop about that very axis does not change the angle between M and $\\vec B$, so no work is done."
+      "explanation": "Work done to rotate a magnetic moment in a uniform field: $W = MB(\\cos\\theta_1-\\cos\\theta_2)$.<br>Here $\\theta_1$ and $\\theta_2$ are the first and last angles between $\\vec M$ and $\\vec B$.<br>The magnetic moment $\\vec M$ of a loop points along the axis perpendicular to its plane.<br>The loop is turned about this same axis, so the direction of $\\vec M$ does not change.<br>So $\\theta_2=\\theta_1$ and $W = MB(\\cos\\theta_1-\\cos\\theta_1)=0$.<br>The 30$^\\circ$ is given to mislead you. It is not a change in the angle between $\\vec M$ and $\\vec B$."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 2,
       "chapter": "Magnetism and Matter",
-      "explanation": "A permanent magnet at room temperature is below saturation, so its domains are only partially aligned, not fully aligned."
+      "explanation": "A domain is a small region of a ferromagnet in which all the atomic magnetic moments point the same way.<br>In an unmagnetised piece the domains point in random directions and cancel out.<br>In a permanent magnet, many domains stay lined up even after the magnetising field is removed, so it has a net magnetism.<br>At room temperature, thermal motion and the absence of a strong external field prevent all of them from lining up.<br>So the domains are partially aligned.<br>Perfect alignment (option D) is saturation, which needs a very strong external field."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 2,
       "chapter": "Magnetism and Matter",
-      "explanation": "The demagnetizing field needed equals the coercivity: $H = nI \\Rightarrow I = H/n = 3\\times10^3/1000 = 3$ A."
+      "explanation": "Coercivity is the reverse magnetising field $H$ needed to bring the magnetism of a magnet to zero.<br>Magnetising field inside a solenoid: $H = nI$, where $n$ = turns per metre and $I$ = current.<br>To demagnetise the magnet, $H$ must equal the coercivity: $nI = 3\\times10^3$ A m$^{-1}$.<br>$I = \\dfrac{3\\times10^3}{1000}$<br>$I = 3$ A"
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "chapter": "Nuclei",
-      "explanation": "A steeper initial fall means a larger decay constant $\\lambda$, and mean life $= 1/\\lambda$, so the curve that decays fastest (A) has the shortest mean life.",
+      "explanation": "Mean life is the average time a nucleus survives: $\\tau=\\dfrac{1}{\\lambda}$, where $\\lambda$ is the decay constant.<br>Activity falls with time as $R = R_0e^{-\\lambda t}$, where $R_0$ is the activity at the start.<br>A larger $\\lambda$ makes the activity fall faster, so the curve is steeper.<br>Curve A falls the fastest, so A has the largest $\\lambda$.<br>Since $\\tau=\\dfrac{1}{\\lambda}$, the largest $\\lambda$ gives the shortest mean life.<br>So the answer is A.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q6.webp"
     },
@@ -97,7 +97,7 @@
       ],
       "answer": 3,
       "chapter": "Semiconductor Electronics",
-      "explanation": "In a semiconductor, conductivity $\\sigma = ne^2\\tau/m$; with rising temperature the carrier density n rises sharply while relaxation time $\\tau$ falls slightly, and the increase in n dominates, so $\\sigma$ increases."
+      "explanation": "Conductivity: $\\sigma=\\dfrac{ne^2\\tau}{m}$.<br>Here $n$ = number of charge carriers per unit volume, $e$ = electron charge, $m$ = mass of the carrier, $\\tau$ = relaxation time (average time between two collisions).<br>When temperature rises, more bonds break and more electrons and holes are set free. So $n$ increases very fast.<br>The atoms also vibrate more, so collisions are more frequent and $\\tau$ decreases a little.<br>The large increase in $n$ is much more than the small decrease in $\\tau$, so $\\sigma$ increases.<br>Option A is incomplete because it leaves out the change in $\\tau$. Option D gives the full reason."
     },
     {
       "n": 8,
@@ -110,7 +110,7 @@
       ],
       "answer": 2,
       "chapter": "Semiconductor Electronics",
-      "explanation": "A transistor amplifier's frequency response shows reduced gain at very low and very high frequencies (due to coupling/bypass capacitors and inter-electrode capacitance respectively) with a flat, maximum gain in the mid-frequency range."
+      "explanation": "Voltage gain is the output voltage divided by the input voltage: $A_v=\\dfrac{V_o}{V_i}$.<br>Low frequency: a capacitor has reactance $X_C=\\dfrac{1}{2\\pi fC}$, which is large when the frequency $f$ is small. The coupling capacitors then block part of the signal, so the gain is low.<br>High frequency: the small capacitances between the transistor terminals have low reactance and bypass part of the signal, so the gain is low again.<br>Middle frequencies: neither effect matters, so the gain is high and constant.<br>So the gain is low at high and low frequencies and constant at mid frequencies."
     },
     {
       "n": 9,
@@ -123,7 +123,7 @@
       ],
       "answer": 2,
       "chapter": "Semiconductor Electronics",
-      "explanation": "This is a NOR-gate SR latch: with inputs 1 and 0 applied as shown, the top NOR gate (input 1 present) outputs P = 0, and the bottom NOR gate (both its inputs 0) outputs Q = 1.",
+      "explanation": "Rule for a NOR gate: the output is 1 only when both inputs are 0. If any input is 1, the output is 0.<br>Start with the top gate, because one of its inputs is already 1.<br>Top gate: one input is 1, so $P = 0$ whatever the other input is.<br>Bottom gate: its inputs are 0 and $P = 0$. Both are 0, so $Q = 1$.<br>Check: the top gate now has inputs 1 and $Q = 1$, which still gives $P = 0$.<br>So $P = 0,\\ Q = 1$.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q9.webp"
     },
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Communication Systems",
-      "explanation": "For efficient radiation the antenna size should be about a quarter of the wavelength: $\\lambda = c/f = 3\\times10^8/5\\times10^6 = 60$ m, so size $\\approx \\lambda/4 = 15$ m."
+      "explanation": "For good transmission, the size of the antenna should be about one quarter of the wavelength: $l=\\dfrac{\\lambda}{4}$.<br>Wavelength: $\\lambda=\\dfrac{c}{f}$, where $c$ = speed of light and $f$ = frequency.<br>$\\lambda=\\dfrac{3\\times10^8}{5\\times10^6}=60$ m<br>$l=\\dfrac{60}{4}=15$ m"
     },
     {
       "n": 11,
@@ -151,7 +151,7 @@
       ],
       "answer": 0,
       "chapter": "Units and Measurements",
-      "explanation": "Since P and Q have different dimensions, the subtraction (P $-$ Q) is itself dimensionally meaningless, making option A never meaningful regardless of R."
+      "explanation": "Rule (principle of homogeneity): only quantities with the same dimensions can be added or subtracted. Quantities with different dimensions can still be multiplied or divided.<br>Option A has $P-Q$. $P$ and $Q$ have different dimensions, so this subtraction is never allowed.<br>Option B, $PQ-R$, is possible if the product $PQ$ has the same dimensions as $R$.<br>Option C, $\\dfrac{PQ}{R}$, has only multiplication and division, so it is always allowed.<br>Option D is possible if $PR$ has the same dimensions as $Q^2$.<br>So $\\dfrac{P-Q}{R}$ can never be meaningful."
     },
     {
       "n": 12,
@@ -164,7 +164,7 @@
       ],
       "answer": 2,
       "chapter": "Motion in a Straight Line",
-      "explanation": "Since v is linear in x, $v = v_0(1-x/x_m)$, so $dv/dx$ is a negative constant; then $a = v\\,dv/dx$ is linear in x, starting at its most negative value at x = 0 and rising to zero at $x=x_m$, matching the KEA key's chosen graph.",
+      "explanation": "When velocity is given in terms of position, use $a = v\\dfrac{dv}{dx}$.<br>Here $\\dfrac{dv}{dx}$ is the slope of the v-x graph.<br>The graph is a straight line falling from $v_0$ at $x=0$ to zero at $x=x_m$, so $v=v_0\\left(1-\\dfrac{x}{x_m}\\right)$.<br>Its slope is $\\dfrac{dv}{dx}=-\\dfrac{v_0}{x_m}$, a negative constant.<br>So $a=-\\dfrac{v_0^2}{x_m}\\left(1-\\dfrac{x}{x_m}\\right)$, which is also a straight line.<br>At $x=0$: $a=-\\dfrac{v_0^2}{x_m}$, the most negative value. At $x=x_m$: $a=0$.<br>So the graph starts at its most negative value and rises in a straight line to zero, as in option C.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q12.webp",
       "imgOpts": true
@@ -180,7 +180,7 @@
       ],
       "answer": 1,
       "chapter": "Motion in a Plane",
-      "explanation": "Comparing with $y = x\\tan\\theta - \\dfrac{g x^2}{2u^2\\cos^2\\theta}$: $\\tan\\theta = 1 \\Rightarrow \\theta = 45^\\circ$, and $\\dfrac{g}{2u^2\\cos^2\\theta} = \\dfrac{2}{5} \\Rightarrow u^2 = \\dfrac{5g}{4\\cos^2 45^\\circ} = \\dfrac{5\\times9.8}{2} \\approx 25 \\Rightarrow u \\approx 5$ ms$^{-1}$."
+      "explanation": "Equation of the path of a projectile: $y = x\\tan\\theta-\\dfrac{gx^2}{2u^2\\cos^2\\theta}$.<br>Here $u$ = initial speed, $\\theta$ = angle of projection, $g$ = acceleration due to gravity.<br>Compare with $y = x-\\dfrac{2x^2}{5}$.<br>Terms in $x$: $\\tan\\theta=1$, so $\\theta=45^\\circ$ and $\\cos^2\\theta=\\dfrac12$.<br>Terms in $x^2$: $\\dfrac{g}{2u^2\\times\\frac12}=\\dfrac25$, so $\\dfrac{g}{u^2}=\\dfrac25$.<br>Taking $g=10$ ms$^{-2}$: $u^2=\\dfrac{5\\times10}{2}=25$<br>$u=5$ ms$^{-1}$"
     },
     {
       "n": 14,
@@ -193,7 +193,7 @@
       ],
       "answer": 1,
       "chapter": "Laws of Motion",
-      "explanation": "Acceleration $\\vec a = \\vec F/m = (-0.6\\hat i + 0.8\\hat j)$ ms$^{-2}$; velocity is along the y-axis when the x-component vanishes: $6 - 0.6t = 0 \\Rightarrow t = 10$ s."
+      "explanation": "Newton's second law: $\\vec a=\\dfrac{\\vec F}{m}$. Equation of motion: $\\vec v=\\vec u+\\vec a t$, where $\\vec u$ is the initial velocity.<br>The velocity is along the y-axis when its x-component is zero. So we need only the x-components.<br>$a_x=\\dfrac{F_x}{m}=\\dfrac{-3}{5}=-0.6$ ms$^{-2}$<br>$v_x=u_x+a_xt = 6-0.6t$<br>Put $v_x=0$: $0.6t=6$<br>$t=10$ s"
     },
     {
       "n": 15,
@@ -206,7 +206,7 @@
       ],
       "answer": 2,
       "chapter": "Work, Energy and Power",
-      "explanation": "In any collision, in the absence of external forces, total linear momentum of the system is always conserved, even though kinetic energy is not conserved in an inelastic collision."
+      "explanation": "Law of conservation of linear momentum: if no external force acts on a system, its total momentum ($m_1\\vec v_1+m_2\\vec v_2$) does not change.<br>During a collision the two objects push each other with equal and opposite forces (Newton's third law). These are internal forces, so they cannot change the total momentum.<br>This is true for both elastic and inelastic collisions.<br>In an inelastic collision, some kinetic energy changes to heat, sound or deformation. So total kinetic energy and mechanical energy are not conserved.<br>The speed of each body also changes in general.<br>So total linear momentum is always conserved."
     },
     {
       "n": 16,
@@ -232,7 +232,7 @@
       ],
       "answer": 3,
       "chapter": "Atoms",
-      "explanation": "For the Bohr model, orbital radius $r_n \\propto n^2$ and speed $v_n \\propto 1/n$, so frequency $f = v_n/(2\\pi r_n) \\propto 1/n^3$."
+      "explanation": "Frequency of revolution is the number of rounds per second: $f=\\dfrac{v_n}{2\\pi r_n}$, which is speed divided by the circumference of the orbit.<br>From Bohr's model of the hydrogen atom:<br>Radius of the n$^{th}$ orbit: $r_n\\propto n^2$<br>Speed in the n$^{th}$ orbit: $v_n\\propto\\dfrac1n$<br>So $f\\propto\\dfrac{1/n}{n^2}$<br>$f\\propto\\dfrac{1}{n^3}$"
     },
     {
       "n": 18,
@@ -245,7 +245,7 @@
       ],
       "answer": 0,
       "chapter": "Atoms",
-      "explanation": "Absorbing 10.2 eV takes the electron from n = 1 to n = 2 (since $13.6(1-1/4)=10.2$ eV); the angular momentum increase is $(n_2-n_1)h/2\\pi = h/2\\pi = 1.05\\times10^{-34}$ Js."
+      "explanation": "Energy of the n$^{th}$ orbit of hydrogen: $E_n=-\\dfrac{13.6}{n^2}$ eV.<br>Ground state ($n=1$): $E_1=-13.6$ eV<br>After absorbing 10.2 eV: $E=-13.6+10.2=-3.4$ eV<br>$-\\dfrac{13.6}{n^2}=-3.4$ gives $n^2=4$, so $n=2$.<br>Bohr's rule for angular momentum: $L=\\dfrac{nh}{2\\pi}$, where $h$ = Planck's constant.<br>Increase in $L=\\dfrac{2h}{2\\pi}-\\dfrac{h}{2\\pi}=\\dfrac{h}{2\\pi}$<br>$=\\dfrac{6.63\\times10^{-34}}{2\\times3.14}=1.05\\times10^{-34}$ Js"
     },
     {
       "n": 19,
@@ -258,7 +258,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "Mass number drop of 24 needs 6 alpha particles (24/4); this alone drops Z by 12 (to 78), so 4 beta particles (each raising Z by 1) are needed to reach Z = 82."
+      "explanation": "One $\\alpha$ particle is a helium nucleus, $_2$He$^4$. Its emission lowers the mass number by 4 and the atomic number by 2.<br>One $\\beta^-$ emission does not change the mass number, but raises the atomic number by 1.<br>Only $\\alpha$ changes the mass number, so find $\\alpha$ first.<br>Fall in mass number $=232-208=24$, so number of $\\alpha=\\dfrac{24}{4}=6$.<br>After 6 $\\alpha$, the atomic number is $90-(6\\times2)=78$.<br>Lead has atomic number 82, so number of $\\beta=82-78=4$.<br>So 6 $\\alpha$ and 4 $\\beta$ particles are emitted."
     },
     {
       "n": 20,
@@ -271,7 +271,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "The nuclear force has a range of about 1-2 fm, so at a separation of 10 nm it is essentially zero while the Coulomb force still acts, giving F$_e \\gg$ F$_n$."
+      "explanation": "The nuclear force is very strong but has a very short range. It acts only up to a few femtometres (1 fm $=10^{-15}$ m).<br>The electromagnetic (Coulomb) force between two protons is $F_e=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{e^2}{r^2}$. It has a long range and never becomes exactly zero.<br>Given separation: 10 nm $=10^{-8}$ m $=10^7$ fm. This is far beyond the range of the nuclear force.<br>So $F_n$ is almost zero, while $F_e$ still acts.<br>So $F_e\\gg F_n$.<br>Option C would be true only inside a nucleus, where the protons are about 1 to 2 fm apart."
     },
     {
       "n": 21,
@@ -284,7 +284,7 @@
       ],
       "answer": 2,
       "chapter": "Wave Optics",
-      "explanation": "The graph slope gives $\\sin r/\\sin i = \\tan30^\\circ$, so refractive index $n = \\sin i/\\sin r = \\cot30^\\circ = \\sqrt3$; Brewster's angle satisfies $\\tan i_p = n = \\sqrt3 \\Rightarrow i_p = 60^\\circ$.",
+      "explanation": "Snell's law: $n=\\dfrac{\\sin i}{\\sin r}$, where $n$ = refractive index, $i$ = angle of incidence, $r$ = angle of refraction.<br>The graph has $\\sin r$ on the y-axis and $\\sin i$ on the x-axis, so its slope is $\\dfrac{\\sin r}{\\sin i}=\\tan30^\\circ=\\dfrac{1}{\\sqrt3}$.<br>This is $\\dfrac1n$, so $n=\\sqrt3$.<br>Brewster's law: $\\tan i_p=n$, where $i_p$ is the Brewster angle, at which the reflected light is completely polarised.<br>$\\tan i_p=\\sqrt3$<br>$i_p=60^\\circ$",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q21.webp"
     },
@@ -299,7 +299,7 @@
       ],
       "answer": 1,
       "chapter": "Wave Optics",
-      "explanation": "$I = 4I_0\\cos^2(\\phi/2)$; at path difference $\\lambda$, $\\phi=2\\pi$ gives $I=4I_0=K$; at path difference $\\lambda/3$, $\\phi = 2\\pi/3$ gives $I = 4I_0\\cos^2(\\pi/3) = 4I_0(1/4) = I_0 = K/4$."
+      "explanation": "Phase difference: $\\phi=\\dfrac{2\\pi}{\\lambda}\\times$ path difference.<br>Intensity in Young's experiment: $I=4I_0\\cos^2\\dfrac{\\phi}{2}$, where $I_0$ is the intensity from one slit alone.<br>Path difference $\\lambda$: $\\phi=2\\pi$, so $I=4I_0\\cos^2\\pi=4I_0$. This is given as $K$, so $4I_0=K$.<br>Path difference $\\dfrac{\\lambda}{3}$: $\\phi=\\dfrac{2\\pi}{3}$, so $\\dfrac{\\phi}{2}=\\dfrac{\\pi}{3}=60^\\circ$.<br>$I=4I_0\\cos^260^\\circ=K\\times\\left(\\dfrac12\\right)^2$<br>$I=\\dfrac{K}{4}$"
     },
     {
       "n": 23,
@@ -312,7 +312,7 @@
       ],
       "answer": 2,
       "chapter": "Wave Optics",
-      "explanation": "For the Doppler effect of light, $v = c\\dfrac{\\Delta\\lambda}{\\lambda} = 3\\times10^5 \\times \\dfrac{0.1}{6000} = 5$ km/s."
+      "explanation": "Doppler effect for light, when the speed of the source is much less than $c$: $\\dfrac{\\Delta\\lambda}{\\lambda}=\\dfrac{v}{c}$.<br>Here $\\Delta\\lambda$ = shift in wavelength, $\\lambda$ = original wavelength, $v$ = speed of the star, $c=3\\times10^5$ km/s.<br>So $v=c\\,\\dfrac{\\Delta\\lambda}{\\lambda}$<br>$v=3\\times10^5\\times\\dfrac{0.1}{6000}$<br>$v=\\dfrac{3\\times10^4}{6000}=5$ km/s"
     },
     {
       "n": 24,
@@ -325,7 +325,7 @@
       ],
       "answer": 0,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "Since $\\vec v \\perp \\vec B$, the magnetic force only changes direction, not speed, keeping the electron's speed (and hence its de Broglie wavelength $h/mv$) constant."
+      "explanation": "de Broglie wavelength: $\\lambda=\\dfrac{h}{mv}$, where $h$ = Planck's constant, $m$ = mass and $v$ = speed. So $\\lambda$ depends on the speed.<br>Magnetic force on a charge: $\\vec F=q(\\vec v\\times\\vec B)$. It is always at right angles to the velocity.<br>A force at right angles to the motion does no work, so the kinetic energy and the speed do not change.<br>The electron moves in a circle at constant speed. Only its direction changes.<br>Since $v$ is constant, $\\lambda=\\dfrac{h}{mv}$ remains constant."
     },
     {
       "n": 25,
@@ -338,7 +338,7 @@
       ],
       "answer": 1,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "Saturation current depends only on the intensity (number of photons per second) and not on frequency, so doubling the intensity doubles the saturation current."
+      "explanation": "Saturation current is the largest photoelectric current. It is reached when all the emitted electrons are collected.<br>It depends on how many electrons come out per second.<br>One photon can release one electron. In the photoelectric effect, intensity is taken as a measure of the number of photons falling per second. So saturation current $\\propto$ intensity.<br>Frequency decides the energy of each photon ($E=h\\nu$). A higher frequency gives faster electrons, not more electrons.<br>So doubling the frequency does not change the saturation current, and doubling the intensity doubles it.<br>The saturation current is doubled."
     },
     {
       "n": 26,
@@ -365,7 +365,7 @@
       ],
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Field inside toroid $B = \\mu_0 nI = 4\\pi\\times10^{-7}\\times500\\times2 = 1.257\\times10^{-3}$ T; energy density $u = B^2/2\\mu_0 \\approx 0.628$ J/m$^3$."
+      "explanation": "Magnetic field inside a toroid: $B=\\mu_0nI$, where $\\mu_0=4\\pi\\times10^{-7}$ T m/A, $n$ = turns per metre, $I$ = current.<br>Magnetic energy density (energy per unit volume): $u=\\dfrac{B^2}{2\\mu_0}$.<br>$B=4\\pi\\times10^{-7}\\times500\\times2=1.257\\times10^{-3}$ T<br>$u=\\dfrac{(1.257\\times10^{-3})^2}{2\\times4\\pi\\times10^{-7}}=\\dfrac{1.58\\times10^{-6}}{2.51\\times10^{-6}}$<br>$u\\approx0.628$ J/m$^3$<br>Quick way: put $B=\\mu_0nI$ into $u$ to get $u=\\dfrac12\\mu_0n^2I^2=\\dfrac12\\times4\\pi\\times10^{-7}\\times(1000)^2=0.628$ J/m$^3$."
     },
     {
       "n": 28,
@@ -378,7 +378,7 @@
       ],
       "answer": 1,
       "chapter": "Electromagnetic Induction",
-      "explanation": "The induced EMF depends only on the rate of change of the enclosed area, which is set by the perpendicular separation of the rails (effective length), not the shape of the sliding wire, so the current stays the same.",
+      "explanation": "EMF induced in a wire moving in a magnetic field: $e=Blv$.<br>Here $B$ = magnetic field, $v$ = speed, and $l$ = effective length, which is the straight line distance between the two ends of the wire, taken perpendicular to the velocity.<br>The straight wire AB joins the two rails, so $l$ = distance between the rails.<br>The ends of the semicircular wire are on the same two rails, so its effective length is also the distance between the rails.<br>So $e=Blv$ is the same.<br>Induced current $I=\\dfrac{e}{R}$, with the same resistance $R$ in the circuit, so the current will remain same.<br>The way the semicircle bulges does not matter, because the enclosed area changes at the same rate.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q28.webp"
     },
@@ -393,7 +393,7 @@
       ],
       "answer": 1,
       "chapter": "Alternating Current",
-      "explanation": "Current is at rms value when $\\sin\\omega t = 1/\\sqrt2$, i.e. $\\omega t = \\pi/4$, giving $t = T/8 = (1/50)/8 = 2.5\\times10^{-3}$ s to reach the peak."
+      "explanation": "Alternating current: $I=I_0\\sin\\omega t$, where $I_0$ = peak value and $\\omega=\\dfrac{2\\pi}{T}$.<br>The rms value is $\\dfrac{I_0}{\\sqrt2}$.<br>At the rms value: $\\sin\\omega t=\\dfrac{1}{\\sqrt2}$, so $\\omega t=\\dfrac{\\pi}{4}$ and $t_1=\\dfrac{T}{8}$.<br>At the peak: $\\sin\\omega t=1$, so $\\omega t=\\dfrac{\\pi}{2}$ and $t_2=\\dfrac{T}{4}$.<br>Time from rms to peak $=\\dfrac{T}{4}-\\dfrac{T}{8}=\\dfrac{T}{8}$.<br>Time period $T=\\dfrac1f=\\dfrac{1}{50}=0.02$ s<br>Time $=\\dfrac{0.02}{8}=2.5\\times10^{-3}$ s"
     },
     {
       "n": 30,
@@ -406,7 +406,7 @@
       ],
       "answer": 3,
       "chapter": "Alternating Current",
-      "explanation": "Since V$_L$ = V$_C$, they cancel at resonance and the entire supply voltage appears across R: I = 220/100 = 2.2 A, and the voltmeter across R reads the full 220 V.",
+      "explanation": "Voltage in a series LCR circuit: $V=\\sqrt{V_R^2+(V_L-V_C)^2}$.<br>Here $V_R$, $V_L$ and $V_C$ are the voltages across R, L and C. $V_L$ and $V_C$ are opposite in phase, so they are subtracted.<br>Given $V_L=V_C=50$ V, so $V_L-V_C=0$. This condition is called resonance.<br>$V=\\sqrt{V_R^2+0}$, so $V_R=V=220$ V. This is the voltmeter reading.<br>Ammeter reading: $I=\\dfrac{V_R}{R}=\\dfrac{220}{100}=2.2$ A<br>So the readings are 2.2 A and 220 V.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q30.webp"
     },
@@ -421,7 +421,7 @@
       ],
       "answer": 1,
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "With no external force, the momentum (and hence velocity) of the centre of mass of an initially-at-rest system stays zero at all times."
+      "explanation": "Velocity of the centre of mass: $v_{cm}=\\dfrac{\\text{total momentum}}{\\text{total mass}}$.<br>It can change only if an external force acts on the system.<br>The attraction between the two particles is an internal force. The two forces are equal and opposite, so they cancel for the system.<br>Both particles are at rest at the start, so the total momentum is zero.<br>With no external force, the total momentum stays zero.<br>So $v_{cm}$ is zero at every instant.<br>The speeds v and 2v are in opposite directions. The momenta cancel because the particle with speed v has twice the mass of the other."
     },
     {
       "n": 32,
@@ -449,7 +449,7 @@
       ],
       "answer": 0,
       "chapter": "Gravitation",
-      "explanation": "For a satellite in a close orbit, total energy $= -K$ (since KE = $|PE|/2$); to escape, total energy must become zero, so extra kinetic energy needed is K."
+      "explanation": "For a satellite in a circular orbit of radius $r$ around the earth (mass $M$, satellite mass $m$, gravitational constant $G$):<br>Kinetic energy: $K=\\dfrac{GMm}{2r}$<br>Potential energy: $U=-\\dfrac{GMm}{r}=-2K$<br>Total energy: $E=K+U=K-2K=-K$<br>To escape from the earth's gravity, the total energy must become at least zero.<br>Extra energy needed $=0-(-K)=K$<br>So the minimum extra kinetic energy is K."
     },
     {
       "n": 34,
@@ -477,7 +477,7 @@
       ],
       "answer": 0,
       "chapter": "Mechanical Properties of Fluids",
-      "explanation": "Efflux speed $v=\\sqrt{2gh}$ with h = 2 cm, and time to fall height H = 8 cm is $t=\\sqrt{2H/g}$; range $x = vt = 2\\sqrt{hH} = 2\\sqrt{2\\times8} = 8$ cm.",
+      "explanation": "Torricelli's law: the speed of water coming out of a hole is $v=\\sqrt{2gh}$, where $h$ = depth of the hole below the water surface.<br>The water leaves horizontally and falls a height $H$. From $H=\\dfrac12gt^2$, the time to fall is $t=\\sqrt{\\dfrac{2H}{g}}$.<br>Horizontal distance: $x=vt=\\sqrt{2gh}\\times\\sqrt{\\dfrac{2H}{g}}$<br>$x=2\\sqrt{hH}$<br>Put $h=2$ cm and $H=8$ cm: $x=2\\sqrt{2\\times8}=2\\sqrt{16}$<br>$x=8$ cm",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q35.webp"
     },
@@ -492,7 +492,7 @@
       ],
       "answer": 1,
       "chapter": "Alternating Current",
-      "explanation": "Impedance $Z=\\sqrt{R^2+\\omega^2L^2}$, rms current $I=V/Z$, and power $P=I^2R = V^2R/(R^2+\\omega^2L^2)$."
+      "explanation": "Average power in an ac circuit is lost only in the resistor: $P=I^2R$, where $I$ is the rms current. An ideal inductor uses no average power.<br>Impedance is the total opposition of the circuit to ac. For L and R in series: $Z=\\sqrt{R^2+\\omega^2L^2}$, where $\\omega L$ is the inductive reactance.<br>Current: $I=\\dfrac{V}{Z}=\\dfrac{V}{\\sqrt{R^2+\\omega^2L^2}}$, where $V$ is the rms voltage of the source.<br>Squaring: $I^2=\\dfrac{V^2}{R^2+\\omega^2L^2}$<br>$P=I^2R=\\dfrac{V^2R}{R^2+\\omega^2L^2}$"
     },
     {
       "n": 37,
@@ -505,7 +505,7 @@
       ],
       "answer": 3,
       "chapter": "Electromagnetic Waves",
-      "explanation": "For an EM wave travelling along x with E along y, B must be along z (since $\\hat i = \\hat j\\times\\hat k$) with amplitude $E_0/c$, so $\\vec B_z = (E_0/C)\\sin(kx-\\omega t)\\hat k$."
+      "explanation": "Two facts about an electromagnetic wave are needed.<br>Size: $\\dfrac{E_0}{B_0}=C$, so $B_0=\\dfrac{E_0}{C}$, where $E_0$, $B_0$ are the peak electric and magnetic fields and $C$ is the speed of light.<br>Direction: the wave travels along $\\vec E\\times\\vec B$.<br>The wave travels along $\\hat i$ and $\\vec E$ is along $\\hat j$. Since $\\hat j\\times\\hat k=\\hat i$, $\\vec B$ must be along $\\hat k$.<br>$\\vec B$ is in phase with $\\vec E$, so it has the same $\\sin(kx-\\omega t)$.<br>So $\\vec B_z=\\dfrac{E_0}{C}\\sin(kx-\\omega t)\\hat k$.<br>Option B has the right direction, but it multiplies by $C$ instead of dividing."
     },
     {
       "n": 38,
@@ -518,7 +518,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Communication Systems",
-      "explanation": "As with a mirage, the ionosphere's refractive index varies gradually with height, bending radio waves back down in a manner analogous to total internal reflection rather than a sharp mirror-like reflection."
+      "explanation": "Total internal reflection: a wave going from a denser to a rarer medium turns back when its angle of incidence is more than the critical angle.<br>In the ionosphere, the number of free electrons increases with height, so the refractive index for radio waves decreases with height.<br>A radio wave going up keeps bending away from the normal until it turns back to the earth.<br>In a mirage, the air near the hot ground is rarer. Light coming down bends away from the normal until it is totally internally reflected.<br>So both happen in the same way, and option B is correct.<br>It is not like a plane mirror, because the wave bends gradually through layers and does not bounce off one sharp surface."
     },
     {
       "n": 39,
@@ -531,7 +531,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "At t = 0, u = 50 cm = 2f, so the image is also at 50 cm; at t = 0.25 s the object has moved 25 cm to u = 25 cm = f, placing the image at infinity, so the average velocity of the image over this interval is infinite.",
+      "explanation": "Mirror formula: $\\dfrac1v+\\dfrac1u=\\dfrac1f$, where $u$ = object distance, $v$ = image distance, $f$ = focal length. For a concave mirror $f=-25$ cm.<br>At $t=0$: $u=-50$ cm. $\\dfrac1v=-\\dfrac{1}{25}+\\dfrac{1}{50}=-\\dfrac{1}{50}$, so the image is 50 cm in front of the mirror.<br>In 0.25 s the object moves $1\\times0.25=0.25$ m $=25$ cm towards the mirror.<br>At $t=0.25$ s: $u=-25$ cm, so the object is at the focus. $\\dfrac1v=-\\dfrac{1}{25}+\\dfrac{1}{25}=0$, so the image is at infinity.<br>Average velocity $=\\dfrac{\\text{displacement of image}}{\\text{time}}=\\dfrac{\\infty}{0.25}$<br>So the average velocity of the image is infinity.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q39.webp"
     },
@@ -546,7 +546,7 @@
       ],
       "answer": 2,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "The two incidence angles giving the same deviation satisfy $i_1+i_2 = A + D$, so $A = 42^\\circ+62^\\circ-44^\\circ = 60^\\circ$; at minimum deviation $i = \\dfrac{A+D_m}{2} = \\dfrac{60^\\circ+38^\\circ}{2} = 49^\\circ$."
+      "explanation": "Prism formula: $i_1+i_2=A+D$.<br>Here $i_1$ = angle of incidence, $i_2$ = angle of emergence, $A$ = angle of the prism, $D$ = deviation.<br>A ray can be reversed, so the two angles of incidence that give the same deviation are $i_1$ and $i_2$ of the same path.<br>$42^\\circ+62^\\circ=A+44^\\circ$<br>$A=104^\\circ-44^\\circ=60^\\circ$<br>At minimum deviation $D_m$, both angles are equal ($i_1=i_2=i$), so $2i=A+D_m$.<br>$i=\\dfrac{60^\\circ+38^\\circ}{2}=49^\\circ$"
     },
     {
       "n": 41,
@@ -559,7 +559,7 @@
       ],
       "answer": 0,
       "chapter": "Mechanical Properties of Fluids",
-      "explanation": "Water has its maximum density at 4 $^\\circ$C, so the buoyant force (which depends on fluid density) is greater there than at 0 $^\\circ$C, making buoyancy at 0 $^\\circ$C less than at 4 $^\\circ$C."
+      "explanation": "Buoyant force (Archimedes' principle): $F_B=V\\rho g$.<br>Here $V$ = volume of the sphere under water, $\\rho$ = density of water, $g$ = acceleration due to gravity.<br>The volume of the sphere is almost the same at 0 $^\\circ$C and 4 $^\\circ$C, so $F_B$ depends on the density of water.<br>Water expands in an unusual way (anomalous expansion). Its density is greatest at 4 $^\\circ$C and is less at 0 $^\\circ$C.<br>So the buoyancy in water at 0 $^\\circ$C is less than that at 4 $^\\circ$C."
     },
     {
       "n": 42,
@@ -572,7 +572,7 @@
       ],
       "answer": 2,
       "chapter": "Thermodynamics",
-      "explanation": "A to B: no work (constant V). B to C: $W=100\\times(10-5)=500$ J. C to A: $W=-\\dfrac{(100+400)}{2}\\times(10-5)=-1250$ J. Net work per cycle $=500-1250=-750$ J.",
+      "explanation": "Work done by a gas is the area under the P-V graph. It is positive when the volume increases and negative when the volume decreases.<br>A to B: the volume does not change, so $W=0$.<br>B to C: constant pressure, so $W=P\\Delta V=100\\times(10-5)=+500$ J.<br>C to A: the volume decreases from 10 to 5 m$^3$. The area is a trapezium, so $W=-\\dfrac{100+400}{2}\\times5=-1250$ J.<br>Net work $=0+500-1250=-750$ J<br>Quick way: net work = area of triangle ABC $=\\dfrac12\\times5\\times300=750$ J. The cycle runs anticlockwise, so the sign is negative: $-750$ J.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q42.webp"
     },
@@ -587,7 +587,7 @@
       ],
       "answer": 3,
       "chapter": "Thermodynamics",
-      "explanation": "At constant pressure $V\\propto T$, so doubling V means doubling T from 300 K to 600 K, a rise of 300 K; for a diatomic gas $Q=nC_p\\Delta T = 1\\times\\dfrac{7}{2}R\\times300 = 1050R$."
+      "explanation": "Heat added at constant pressure: $Q=nC_p\\Delta T$.<br>Here $n$ = number of moles, $C_p$ = molar specific heat at constant pressure, $\\Delta T$ = rise in temperature.<br>O$_2$ is a diatomic gas, so $C_p=\\dfrac72R$.<br>Charles's law: at constant pressure $V\\propto T$, with $T$ in kelvin. So doubling the volume doubles the temperature.<br>$T_1=27+273=300$ K and $T_2=600$ K, so $\\Delta T=300$ K.<br>$Q=1\\times\\dfrac72R\\times300$<br>$Q=1050R$"
     },
     {
       "n": 44,
@@ -600,7 +600,7 @@
       ],
       "answer": 0,
       "chapter": "Oscillations",
-      "explanation": "The block loses contact when $\\omega^2A = g$; with $\\omega=2\\pi(0.5)=\\pi$ rad/s, $A = g/\\omega^2 = 9.8/\\pi^2 \\approx 1$ m."
+      "explanation": "In S.H.M. the maximum acceleration is $a_{max}=\\omega^2A$, where $\\omega=2\\pi f$ is the angular frequency and $A$ is the amplitude.<br>At the top of the motion the acceleration is downward. Only gravity can pull the block down, so the block's downward acceleration cannot be more than $g$.<br>So the block stays in contact as long as $\\omega^2A\\le g$. The largest amplitude is $A=\\dfrac{g}{\\omega^2}$.<br>$\\omega=2\\pi\\times0.5=\\pi$ rad/s<br>$A=\\dfrac{9.8}{\\pi^2}=\\dfrac{9.8}{9.87}\\approx1$ m<br>The mass of 10 kg is not needed."
     },
     {
       "n": 45,
@@ -613,7 +613,7 @@
       ],
       "answer": 0,
       "chapter": "Waves",
-      "explanation": "Wave number $k=\\pi/15 \\Rightarrow \\lambda = 2\\pi/k = 30$ units; the node-to-next-antinode distance is $\\lambda/4 = 7.5$ units."
+      "explanation": "Equation of a stationary wave: $y=2a\\sin(kx)\\cos(\\omega t)$, where $k=\\dfrac{2\\pi}{\\lambda}$ is the wave number and $\\lambda$ is the wavelength.<br>Compare with the given equation: $k=\\dfrac{\\pi}{15}$.<br>$\\dfrac{2\\pi}{\\lambda}=\\dfrac{\\pi}{15}$, so $\\lambda=30$ units.<br>A node is a point that does not move. An antinode is a point with the largest vibration. The distance between a node and the next antinode is $\\dfrac{\\lambda}{4}$.<br>Distance $=\\dfrac{30}{4}=7.5$ units"
     },
     {
       "n": 46,
@@ -641,7 +641,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "The junction rule states that the sum of currents entering a junction equals the sum leaving it, which is simply a statement of conservation of electric charge."
+      "explanation": "Kirchhoff's junction rule: the sum of the currents entering a junction equals the sum of the currents leaving it.<br>Current is the charge flowing per second: $I=\\dfrac{q}{t}$.<br>Charge cannot collect at a junction, and it cannot be created or destroyed there. So the charge that enters each second must also leave each second.<br>So the junction rule comes from conservation of charges.<br>Conservation of energy (option B) is the basis of Kirchhoff's other rule, the loop rule."
     },
     {
       "n": 48,
@@ -654,7 +654,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "The y-intercept gives EMF = 3 V, and internal resistance is the magnitude of the slope: $r = 3/6 = 0.5\\Omega$.",
+      "explanation": "Terminal potential difference of a cell: $V=E-Ir$.<br>Here $E$ = emf, $I$ = current, $r$ = internal resistance.<br>From the graph, at $I=0$, $V=3$ V. Then $V=E$, so $E=3$ V.<br>Also from the graph, $V=0$ at $I=6$ A.<br>$0=3-6r$<br>$r=\\dfrac36=0.5\\,\\Omega$<br>So the emf is 3 V and the internal resistance is 0.5 $\\Omega$.",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q48.webp"
     },
@@ -669,7 +669,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "Internal resistance $r = R\\left(\\dfrac{l_1-l_2}{l_2}\\right) = 2\\times\\dfrac{240-120}{120} = 2\\Omega$."
+      "explanation": "In a potentiometer, the balancing length is proportional to the potential difference.<br>Cell alone: $E\\propto l_1$, where $E$ is the emf and $l_1=240$ cm.<br>Cell shunted with $R$: $V\\propto l_2$, where $V$ is the terminal potential difference and $l_2=120$ cm.<br>With $R$ connected, $E=I(R+r)$ and $V=IR$, so $\\dfrac{E}{V}=\\dfrac{R+r}{R}=\\dfrac{l_1}{l_2}$.<br>This gives the internal resistance: $r=R\\left(\\dfrac{l_1}{l_2}-1\\right)$<br>$r=2\\left(\\dfrac{240}{120}-1\\right)=2(2-1)$<br>$r=2\\,\\Omega$"
     },
     {
       "n": 50,
@@ -682,7 +682,7 @@
       ],
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "The current-carrying arc spans $360^\\circ-60^\\circ=300^\\circ = \\dfrac{5}{6}$ of a full circle, so $B = \\dfrac{5}{6}\\times\\dfrac{\\mu_0I}{2R} = \\dfrac{5}{12}\\dfrac{\\mu_0I}{R}$.",
+      "explanation": "Magnetic field at the centre of a full circular loop: $B=\\dfrac{\\mu_0I}{2R}$, where $I$ = current, $R$ = radius, $\\mu_0$ = permeability of free space.<br>For an arc of angle $\\theta$, only that fraction of the circle gives a field: $B=\\dfrac{\\theta}{360^\\circ}\\times\\dfrac{\\mu_0I}{2R}$.<br>The gap is 60$^\\circ$, so the arc has $\\theta=360^\\circ-60^\\circ=300^\\circ$.<br>$B=\\dfrac{300}{360}\\times\\dfrac{\\mu_0I}{2R}=\\dfrac56\\times\\dfrac{\\mu_0I}{2R}$<br>$B=\\dfrac{5}{12}\\dfrac{\\mu_0I}{R}$",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q50.webp"
     },
@@ -697,7 +697,7 @@
       ],
       "answer": 2,
       "chapter": "Electric Charges and Fields",
-      "explanation": "Electric field $= \\Delta V/d = (30-(-10))/0.02 = 2000$ V/m."
+      "explanation": "Uniform electric field between two parallel plates: $E=\\dfrac{\\Delta V}{d}$.<br>Here $\\Delta V$ = potential difference between the plates and $d$ = distance between them.<br>$\\Delta V=30-(-10)=40$ V<br>$d=2$ cm $=0.02$ m<br>$E=\\dfrac{40}{0.02}=2000$ V/m<br>Take care with the sign: subtracting $-10$ means adding 10, so the difference is 40 V and not 20 V."
     },
     {
       "n": 52,
@@ -710,7 +710,7 @@
       ],
       "answer": 1,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "The two 100 pF capacitors in series give 50 pF, which combines in parallel with the top 50 pF branch to give 100 pF; this 100 pF is then in series with the bottom 50 pF, giving $\\dfrac{100\\times50}{150} = \\dfrac{100}{3}$ pF.",
+      "explanation": "Capacitors in series: $\\dfrac1C=\\dfrac{1}{C_1}+\\dfrac{1}{C_2}$, so for two capacitors $C=\\dfrac{C_1C_2}{C_1+C_2}$.<br>Capacitors in parallel: $C=C_1+C_2$.<br>Middle branch, two 100 pF in series: $\\dfrac{100\\times100}{200}=50$ pF<br>This is in parallel with the top 50 pF: $50+50=100$ pF<br>This 100 pF is in series with the bottom 50 pF: $C=\\dfrac{100\\times50}{100+50}=\\dfrac{5000}{150}$<br>$C=\\dfrac{100}{3}$ pF",
       "figure": true,
       "img": "data/pyq/fig/2019-physics-q52.webp"
     },
@@ -725,7 +725,7 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Total charge Q is conserved and redistributes in proportion to capacitance across the two capacitors in parallel: $Q_1 = Q\\times\\dfrac{C}{3C} = Q/3$ and $Q_2 = Q\\times\\dfrac{2C}{3C} = 2Q/3$."
+      "explanation": "Charge on a capacitor: $Q=CV$, where $C$ = capacitance and $V$ = potential difference.<br>In parallel, both capacitors have the same final potential difference $V$. The total charge $Q$ is conserved.<br>Total capacitance $=C+2C=3C$<br>Common potential: $V=\\dfrac{Q}{3C}$<br>Charge on $C$: $C\\times\\dfrac{Q}{3C}=\\dfrac{Q}{3}$<br>Charge on $2C$: $2C\\times\\dfrac{Q}{3C}=\\dfrac{2Q}{3}$<br>So the final charges are $\\dfrac{Q}{3},\\dfrac{2Q}{3}$."
     },
     {
       "n": 54,
@@ -738,7 +738,7 @@
       ],
       "answer": 0,
       "chapter": "Current Electricity",
-      "explanation": "Current $I = neAv_d$; even with small e and $v_d$, the very large free-electron number density n in a conductor makes the current appreciable."
+      "explanation": "Current in a conductor: $I=neAv_d$.<br>Here $n$ = number of free electrons per unit volume, $e$ = electron charge, $A$ = area of cross-section, $v_d$ = drift velocity.<br>$e$ is very small ($1.6\\times10^{-19}$ C) and $v_d$ is also small (about 1 mm per second).<br>But $n$ is very large in a metal, about $10^{28}$ to $10^{29}$ per m$^3$.<br>This very large $n$ makes the product $neAv_d$ large, so the current is appreciable.<br>So the reason is that the electron number density is very large. Option B is wrong because the question itself says the drift velocity is small."
     },
     {
       "n": 55,
@@ -751,7 +751,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "Since $R = \\rho L/A = \\rho d L^2/m$ (using $A = m/(dL)$), $R \\propto L^2/m$; with masses 1:3:5 and lengths 5:3:1, $R_1:R_2:R_3 = 25/1 : 9/3 : 1/5 = 125:15:1$."
+      "explanation": "Resistance of a wire: $R=\\dfrac{\\rho L}{A}$, where $\\rho$ = resistivity, $L$ = length, $A$ = area of cross-section.<br>The area is not given, so find it from the mass: $m=d\\times A\\times L$, where $d$ = density. So $A=\\dfrac{m}{dL}$.<br>Then $R=\\dfrac{\\rho dL^2}{m}$. All three wires are copper, so $\\rho$ and $d$ are the same and $R\\propto\\dfrac{L^2}{m}$.<br>$R_1:R_2:R_3=\\dfrac{5^2}{1}:\\dfrac{3^2}{3}:\\dfrac{1^2}{5}$<br>$=25:3:\\dfrac15$<br>Multiply each by 5: $125:15:1$"
     },
     {
       "n": 56,
@@ -764,7 +764,7 @@
       ],
       "answer": 2,
       "chapter": "Electric Charges and Fields",
-      "explanation": "Force $F \\propto q_1(2Q-q_1)$ is maximum when $q_1 = Q$ (by calculus/AM-GM), so $Q/q_1 = 1$."
+      "explanation": "Coulomb's law: $F=\\dfrac{kq_1q_2}{r^2}$, where $r$ = distance between the charges and $k$ = a constant.<br>The total charge is $2Q$, so $q_2=2Q-q_1$.<br>$F=\\dfrac{k}{r^2}\\,(2Qq_1-q_1^2)$<br>For maximum force, $\\dfrac{dF}{dq_1}=0$: $2Q-2q_1=0$<br>So $q_1=Q$, and $q_2=Q$ also.<br>$\\dfrac{Q}{q_1}=1$<br>Quick way: when the sum of two numbers is fixed, their product is largest when they are equal. So $q_1=q_2=Q$."
     },
     {
       "n": 57,
@@ -777,7 +777,7 @@
       ],
       "answer": 2,
       "chapter": "Electric Charges and Fields",
-      "explanation": "By the work-energy theorem, KE gained equals work done by the field: $W = qEy$."
+      "explanation": "Work-energy theorem: the work done on a particle equals its gain in kinetic energy.<br>Force on a charge in an electric field: $F=qE$, where $q$ = charge and $E$ = electric field.<br>The field is uniform, so the force is constant. The particle starts from rest and moves along the force.<br>Work done in distance $y$: $W=F\\times y=qEy$<br>The initial kinetic energy is zero, so the kinetic energy attained is $qEy$."
     },
     {
       "n": 58,
@@ -790,7 +790,7 @@
       ],
       "answer": 0,
       "chapter": "Electric Charges and Fields",
-      "explanation": "In a non-uniform field the two charges of the dipole experience unequal forces, giving a net force, and since the field also varies in direction/magnitude across the dipole, a net torque generally results too."
+      "explanation": "An electric dipole has two equal and opposite charges, $+q$ and $-q$, a small distance apart. The force on a charge is $\\vec F=q\\vec E$.<br>Force: in a non-uniform field, $\\vec E$ is different at the two charges. The two forces are not equal, so they do not cancel and there is a net force.<br>Torque: the two forces act at different points in nearly opposite directions, so they turn the dipole. The torque is $\\vec\\tau=\\vec p\\times\\vec E$, where $\\vec p$ is the dipole moment.<br>So it generally experiences a force and torque.<br>Option C (torque but no force) is the case of a uniform field, where the two forces are equal and opposite."
     },
     {
       "n": 59,
@@ -804,7 +804,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2019-physics-q59.webp",
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "$E=-dV/dx$: in the flat regions A and C, E = 0 (so E$_A$ = E$_C$); in region B the slope magnitude is 2, and in region D it is 4, so E$_B$ < E$_D$."
+      "explanation": "Electric field and potential are related by $E=-\\dfrac{dV}{dx}$. So the magnitude of $E$ is the size of the slope of the V-x graph.<br>Region A: $V$ is constant, so $E_A=0$.<br>Region B: $V$ rises from 2 V to 4 V in 1 m, so $E_B=\\dfrac{4-2}{1}=2$ V/m.<br>Region C: $V$ is constant, so $E_C=0$.<br>Region D: $V$ falls from 4 V to 0 in 1 m, so $E_D=\\dfrac{4-0}{1}=4$ V/m.<br>So $E_A=E_C$ and $E_B\\lt E_D$.<br>A high potential does not mean a high field. Region C has $V=4$ V but zero field."
     },
     {
       "n": 60,
@@ -817,7 +817,7 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "PE $= kq_1q_2/r$; if the charges are of the same sign, PE is positive and decreases as r increases, but if of opposite sign, PE is negative and increases (towards zero) as r increases, so the PE may increase or decrease."
+      "explanation": "Potential energy of two charges: $U=\\dfrac{kq_1q_2}{r}$, where $q_1$, $q_2$ are the charges with their signs, $r$ = distance between them and $k$ = a positive constant.<br>Like charges: $q_1q_2$ is positive, so $U$ is positive. When $r$ increases, $U$ becomes smaller, so it decreases.<br>Unlike charges: $q_1q_2$ is negative, so $U$ is negative. When $r$ increases, $U$ moves up towards zero, so it increases. For example, a change from $-10$ J to $-5$ J is an increase.<br>The signs of the charges are not given, so the potential energy may increase or decrease."
     }
   ]
 }

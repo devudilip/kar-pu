@@ -17,7 +17,7 @@
       ],
       "answer": 1,
       "chapter": "Sets",
-      "explanation": "Since every family owns at least one, % owning scooter = 100 - 65 + 15 = 50%. So 50% of total = 15000, giving total = 30000."
+      "explanation": "Formula for two sets: $n(C\\cup S)=n(C)+n(S)-n(C\\cap S)$. Here C is the set of families with cellphones, S is the set with scooters, and $C\\cap S$ is the set with both.<br>Every family owns at least one, so $n(C\\cup S)=100\\%$.<br>Put in the values: $100=65+n(S)-15$.<br>So $n(S)=100-65+15=50\\%$.<br>50% of the total is 15000, so $\\dfrac{50}{100}\\times\\text{total}=15000$.<br>Total $=15000\\times2=30000$ families."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 3,
       "chapter": "Sets",
-      "explanation": "n(A)n(B)=35=7$\\times$5 with both >1, and since B$\\subset$A, n(A)=7, n(B)=5, so $^7C_5$=21."
+      "explanation": "Rule: $n(A\\times B)=n(A)\\times n(B)$, where $n(A)$ means the number of elements in A.<br>So $n(A)\\times n(B)=35$. The ways to factorise are $35\\times1$ and $7\\times5$.<br>Non-singleton means a set does not have exactly 1 element, so $35\\times1$ is ruled out.<br>$B\\subset A$ means every element of B is in A, so A is the bigger set: $n(A)=7$, $n(B)=5$.<br>Use $^nC_r=\\dfrac{n!}{r!(n-r)!}$ and $^nC_r={}^nC_{n-r}$.<br>$^7C_5={}^7C_2=\\dfrac{7\\times6}{2\\times1}=21$."
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 3,
       "chapter": "Relations and Functions",
-      "explanation": "The function is undefined when $|x|=1$, i.e. x = 1 or x = $-$1, so the domain is R $-$ {$-$1, 1}."
+      "explanation": "The domain is the set of all real x for which f(x) has a value.<br>A fraction has no value when its denominator is 0, so we need $1-|x|\\ne0$.<br>$1-|x|=0$ gives $|x|=1$.<br>$|x|$ is the distance of x from 0, so $|x|=1$ means $x=1$ or $x=-1$.<br>Every other real number is allowed.<br>Domain = R $-$ {$-1$, 1}.<br>R $-$ [$-1$, 1] is wrong because it also removes values like $x=0$, where $f(0)=0$ is defined."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 0,
       "chapter": "Trigonometric Functions",
-      "explanation": "cos1200$^\\circ$ = cos120$^\\circ$ = $-1/2$ and tan1485$^\\circ$ = tan45$^\\circ$ = 1, so the sum is 1/2."
+      "explanation": "Rule: cos repeats every $360^\\circ$ and tan repeats every $180^\\circ$, so we can subtract multiples of these.<br>$1200^\\circ=3\\times360^\\circ+120^\\circ$, so $\\cos1200^\\circ=\\cos120^\\circ$.<br>$\\cos120^\\circ=\\cos(180^\\circ-60^\\circ)=-\\cos60^\\circ=-\\dfrac12$.<br>$1485^\\circ=8\\times180^\\circ+45^\\circ$, so $\\tan1485^\\circ=\\tan45^\\circ=1$.<br>Sum $=-\\dfrac12+1=\\dfrac12$."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "Pairing tan$k^\\circ$ with tan(90$-k$)$^\\circ$ gives products of 1 for k=1..44, and tan45$^\\circ$=1, so the product is 1."
+      "explanation": "Rule: $\\tan(90^\\circ-\\theta)=\\cot\\theta=\\dfrac{1}{\\tan\\theta}$.<br>So $\\tan\\theta\\times\\tan(90^\\circ-\\theta)=1$ for two angles that add up to $90^\\circ$.<br>Pair the terms from the two ends:<br>$\\tan1^\\circ\\tan89^\\circ=1$, $\\tan2^\\circ\\tan88^\\circ=1$, and so on up to $\\tan44^\\circ\\tan46^\\circ=1$.<br>The middle term is left alone: $\\tan45^\\circ=1$.<br>The product is $1\\times1\\times\\dots\\times1=1$."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "(1+i)/(1-i) = i, and $i^x=1$ requires x to be a multiple of 4, so x = 4n, n$\\in$N."
+      "explanation": "First simplify the fraction. Multiply top and bottom by $1+i$, the conjugate of $1-i$. Remember $i^2=-1$.<br>$\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{(1-i)(1+i)}=\\dfrac{1+2i+i^2}{1-i^2}=\\dfrac{2i}{2}=i$<br>So the equation becomes $i^x=1$.<br>Powers of i repeat in a cycle of 4: $i^1=i$, $i^2=-1$, $i^3=-i$, $i^4=1$.<br>The value 1 comes only when the power is a multiple of 4.<br>So $x=4n$, $n\\in N$.<br>$x=2n$ is wrong because $x=2$ gives $i^2=-1$."
     },
     {
       "n": 7,
@@ -108,7 +108,7 @@
       ],
       "answer": 2,
       "chapter": "Permutations and Combinations",
-      "explanation": "Summing valid splits: $^6C_4{}^7C_6+{}^6C_5{}^7C_5+{}^6C_6{}^7C_4$ = 105+126+35 = 266."
+      "explanation": "Formula: $^nC_r=\\dfrac{n!}{r!(n-r)!}$ is the number of ways to choose r things from n.<br>He needs 10 questions with at least 4 from each part. Part A has only 6 questions, so the possible splits (A, B) are (4, 6), (5, 5) and (6, 4).<br>(4, 6): $^6C_4\\times{}^7C_6=15\\times7=105$<br>(5, 5): $^6C_5\\times{}^7C_5=6\\times21=126$<br>(6, 4): $^6C_6\\times{}^7C_4=1\\times35=35$<br>We multiply inside a split because both choices are made together. We add the splits because only one of them happens.<br>Total $=105+126+35=266$."
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
       ],
       "answer": 0,
       "chapter": "Sequences and Series",
-      "explanation": "For 51 terms, the middle (26th) term equals the average term, so sum = 51 $\\times$ 300 = 15300."
+      "explanation": "Formula for the sum of an A.P.: $S_n=\\dfrac n2[2a+(n-1)d]$, where a is the first term, d the common difference and n the number of terms.<br>For 51 terms the middle one is term number $\\dfrac{51+1}{2}=26$.<br>The 26th term is $a+25d=300$.<br>$S_{51}=\\dfrac{51}{2}[2a+50d]=51(a+25d)$<br>$S_{51}=51\\times300=15300$.<br>Quick way: with an odd number of terms, the middle term is the average, so sum = number of terms $\\times$ middle term."
     },
     {
       "n": 10,
@@ -134,7 +134,7 @@
       ],
       "answer": 1,
       "chapter": "Straight Lines",
-      "explanation": "The given line has slope $-\\tan\\theta$, so the perpendicular has slope $\\cot\\theta$; using the point, the line simplifies to x cos$\\theta$ $-$ y sin$\\theta$ = a cos2$\\theta$."
+      "explanation": "Rule: the slope of $Ax+By=C$ is $-\\dfrac AB$, and perpendicular lines have slopes whose product is $-1$.<br>Slope of the given line $=-\\dfrac{\\sec\\theta}{\\text{cosec}\\,\\theta}=-\\dfrac{\\sin\\theta}{\\cos\\theta}=-\\tan\\theta$.<br>So the perpendicular slope is $\\dfrac{1}{\\tan\\theta}=\\dfrac{\\cos\\theta}{\\sin\\theta}$.<br>Point-slope form $y-y_1=m(x-x_1)$: $y-a\\sin^3\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}(x-a\\cos^3\\theta)$.<br>Multiply by $\\sin\\theta$ and rearrange: $x\\cos\\theta-y\\sin\\theta=a(\\cos^4\\theta-\\sin^4\\theta)$.<br>$\\cos^4\\theta-\\sin^4\\theta=(\\cos^2\\theta-\\sin^2\\theta)(\\cos^2\\theta+\\sin^2\\theta)=\\cos2\\theta\\times1$.<br>So the line is $x\\cos\\theta-y\\sin\\theta=a\\cos2\\theta$."
     },
     {
       "n": 11,
@@ -147,7 +147,7 @@
       ],
       "answer": 1,
       "chapter": "Introduction to Three Dimensional Geometry",
-      "explanation": "The centroid of a triangle equals the centroid of its midpoint triangle: averaging the three midpoints gives (1, 4, 1/3)."
+      "explanation": "The centroid is the average of the three vertices: $G=\\left(\\dfrac{x_1+x_2+x_3}{3},\\dfrac{y_1+y_2+y_3}{3},\\dfrac{z_1+z_2+z_3}{3}\\right)$.<br>Each midpoint is half the sum of two vertices, and each vertex is used in two midpoints. So the sum of the three midpoints equals the sum of the three vertices.<br>This means we can average the midpoints to get the same centroid.<br>x: $\\dfrac{1+0+2}{3}=1$<br>y: $\\dfrac{5+4+3}{3}=4$<br>z: $\\dfrac{-1-2+4}{3}=\\dfrac13$<br>Centroid $=(1, 4, 1/3)$."
     },
     {
       "n": 12,
@@ -160,7 +160,7 @@
       ],
       "answer": 1,
       "chapter": "Limits and Derivatives",
-      "explanation": "Statement 1: substituting x=1 gives (a+b+c)/(c+b+a)=1, true. Statement 2 simplifies to $\\frac{1}{2x}$, which at x=$-$2 is $-1/4$, not $1/4$, so false."
+      "explanation": "Rule: if the denominator is not 0 at the point, the limit is found by putting in the value of x. If we get $\\dfrac00$, simplify first.<br>Statement 1: put $x=1$. The limit is $\\dfrac{a+b+c}{c+b+a}=1$, since $a+b+c\\ne0$. True.<br>Statement 2: $x=-2$ gives $\\dfrac00$, so simplify the top: $\\dfrac1x+\\dfrac12=\\dfrac{2+x}{2x}$.<br>Divide by $(x+2)$: $\\dfrac{2+x}{2x(x+2)}=\\dfrac{1}{2x}$.<br>Put $x=-2$: the limit is $\\dfrac{1}{2(-2)}=-\\dfrac14$, not $\\dfrac14$. False.<br>So only statement 1 is true."
     },
     {
       "n": 13,
@@ -173,7 +173,7 @@
       ],
       "answer": 1,
       "chapter": "Limits and Derivatives",
-      "explanation": "Differentiating term by term: $-4a/x^5 + 2b/x^3 - \\sin x$, matching m=$-4/x^5$, n=$2/x^3$, p=sinx."
+      "explanation": "Rules: $\\dfrac{d}{dx}(x^n)=nx^{n-1}$ and $\\dfrac{d}{dx}(\\cos x)=-\\sin x$.<br>Write the function with negative powers: $ax^{-4}-bx^{-2}+\\cos x$.<br>First term: $a(-4)x^{-5}=a\\left(-\\dfrac{4}{x^5}\\right)$<br>Second term: $-b(-2)x^{-3}=b\\left(\\dfrac{2}{x^3}\\right)$<br>Third term: $-\\sin x$<br>Compare the sum with $ma+nb-p$:<br>$m=-4/x^5$, $n=2/x^3$, $p=\\sin x$.<br>Note that the minus sign is already in $-p$, so p is $\\sin x$ and not $-\\sin x$."
     },
     {
       "n": 14,
@@ -186,7 +186,7 @@
       ],
       "answer": 2,
       "chapter": "Statistics",
-      "explanation": "For n=17 consecutive integers, SD = $\\sqrt{(n^2-1)/12}=\\sqrt{288/12}=\\sqrt{24}=2\\sqrt6$."
+      "explanation": "Formula: the standard deviation (SD) of the first n natural numbers is $\\sqrt{\\dfrac{n^2-1}{12}}$.<br>SD measures spread. Subtracting the same number from every value does not change it.<br>Subtract 30 from each number: 31, 32, ..., 47 becomes 1, 2, ..., 17.<br>So $n=17$.<br>SD $=\\sqrt{\\dfrac{17^2-1}{12}}=\\sqrt{\\dfrac{289-1}{12}}=\\sqrt{\\dfrac{288}{12}}$<br>$=\\sqrt{24}=2\\sqrt6$.<br>The option with $47^2$ is wrong because n is the count of numbers (17), not the last number."
     },
     {
       "n": 15,
@@ -199,7 +199,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "P(A'$\\cap$B') = 1 $-$ P(A$\\cup$B) = 1 $-$ (0.59+0.30$-$0.21) = 1$-$0.68 = 0.32."
+      "explanation": "De Morgan's law: $A'\\cap B'=(A\\cup B)'$. In words, \"neither A nor B\" is the opposite of \"A or B\".<br>So $P(A'\\cap B')=1-P(A\\cup B)$.<br>Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.<br>$P(A\\cup B)=0.59+0.30-0.21=0.68$<br>$P(A'\\cap B')=1-0.68=0.32$."
     },
     {
       "n": 16,
@@ -225,7 +225,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "The map $y=2x/(x-1)$ is one-one wherever defined, but since A excludes positive integers, some real y (whose pre-image is a positive integer) are never attained, so f is injective but not surjective."
+      "explanation": "Injective (one-one) means different inputs give different outputs. Surjective (onto) means every real number is an output.<br>One-one check: let $\\dfrac{2a}{a-1}=\\dfrac{2b}{b-1}$.<br>Then $2ab-2a=2ab-2b$, so $a=b$. f is injective.<br>Onto check: put $y=\\dfrac{2x}{x-1}$ and solve for x. $yx-y=2x$ gives $x=\\dfrac{y}{y-2}$.<br>For $y=2$ there is no x at all. For $y=4$ we get $x=\\dfrac42=2$, a positive integer, which is not in A.<br>So 2 and 4 are never outputs, and f is not surjective.<br>f is injective but not surjective."
     },
     {
       "n": 18,
@@ -238,7 +238,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "f(x) = 2sin(2x $-\\pi/6$) + 4 is one-one when its argument 2x $-\\pi/6$ lies in [$-\\pi/2$, $\\pi/2$], giving x $\\in$ [$-\\pi/6$, $\\pi/3$]."
+      "explanation": "Rule: $\\sin\\theta$ is one-one (never repeats a value) for $\\theta$ in $[-\\pi/2, \\pi/2]$.<br>First write f with a single sine. Take 2 common: $f(x)=2\\left(\\dfrac{\\sqrt3}{2}\\sin2x-\\dfrac12\\cos2x\\right)+4$.<br>Since $\\cos\\dfrac\\pi6=\\dfrac{\\sqrt3}{2}$ and $\\sin\\dfrac\\pi6=\\dfrac12$, use $\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B$:<br>$f(x)=2\\sin\\left(2x-\\dfrac\\pi6\\right)+4$.<br>So we need $-\\dfrac\\pi2\\le2x-\\dfrac\\pi6\\le\\dfrac\\pi2$.<br>Add $\\dfrac\\pi6$: $-\\dfrac\\pi3\\le2x\\le\\dfrac{2\\pi}{3}$.<br>Divide by 2: $-\\dfrac\\pi6\\le x\\le\\dfrac\\pi3$, which is $[-\\pi/6, \\pi/3]$."
     },
     {
       "n": 19,
@@ -251,7 +251,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "Need $([x]-3)([x]+2)>0$, i.e. [x] $\\ge$ 4 or [x] $\\le$ $-3$, which gives x $\\in$ ($-\\infty,-2)\\cup[4,\\infty)$. The paper printed a closed bracket at $\\infty$ in options A, B and C, as in [4, $\\infty$]; this is a misprint, because $\\infty$ is not a number and cannot be included."
+      "explanation": "A square root in the denominator needs the quantity inside to be greater than 0. So $[x]^2-[x]-6>0$.<br>Factorise: $([x]-3)([x]+2)>0$.<br>A product is positive when both factors have the same sign, so $[x]>3$ or $[x]<-2$.<br>$[x]$ is always an integer, so $[x]\\ge4$ or $[x]\\le-3$.<br>$[x]\\ge4$ means $x\\ge4$.<br>$[x]\\le-3$ means $x<-2$ (for example $[-2.1]=-3$, but $[-2]=-2$).<br>Domain $=(-\\infty,-2)\\cup[4,\\infty)$.<br>The paper printed a closed bracket at $\\infty$ in options A, B and C, as in [4, $\\infty$]; this is a misprint, because $\\infty$ is not a number and cannot be included."
     },
     {
       "n": 20,
@@ -264,7 +264,7 @@
       ],
       "answer": 3,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "cot$^{-1}(-\\sqrt3) = 5\\pi/6$; adding $\\pi/6$ gives $\\pi$, and cos$\\pi = -1$."
+      "explanation": "Rule: $\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$, because the principal values of $\\cot^{-1}$ lie between 0 and $\\pi$.<br>$\\cot\\dfrac\\pi6=\\sqrt3$, so $\\cot^{-1}(\\sqrt3)=\\dfrac\\pi6$.<br>$\\cot^{-1}(-\\sqrt3)=\\pi-\\dfrac\\pi6=\\dfrac{5\\pi}{6}$<br>Add: $\\dfrac{5\\pi}{6}+\\dfrac\\pi6=\\pi$.<br>$\\cos\\pi=-1$."
     },
     {
       "n": 21,
@@ -291,7 +291,7 @@
       ],
       "answer": 1,
       "chapter": "Matrices",
-      "explanation": "AB = $\\begin{bmatrix}-3 & -2\\\\ 10 & 7\\end{bmatrix}$, so its transpose (AB)' = $\\begin{bmatrix}-3 & 10\\\\ -2 & 7\\end{bmatrix}$."
+      "explanation": "Rule: each entry of AB is a row of A multiplied by a column of B, term by term, then added. The dash in (AB)' means transpose: rows become columns.<br>Row 1, column 1: $1(2)+(-2)(3)+1(1)=-3$<br>Row 1, column 2: $1(1)+(-2)(2)+1(1)=-2$<br>Row 2, column 1: $2(2)+1(3)+3(1)=10$<br>Row 2, column 2: $2(1)+1(2)+3(1)=7$<br>$AB=\\begin{bmatrix}-3 & -2\\\\ 10 & 7\\end{bmatrix}$<br>Change rows to columns: $(AB)'=\\begin{bmatrix}-3 & 10\\\\ -2 & 7\\end{bmatrix}$."
     },
     {
       "n": 23,
@@ -304,7 +304,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "A diagonal matrix with non-zero diagonal entries has non-zero determinant (product of diagonal entries), so it is always invertible."
+      "explanation": "Rule: a square matrix is invertible (has an inverse) only when its determinant is not 0.<br>Let the symmetric matrix be $M=\\begin{bmatrix}a & b\\\\ b & c\\end{bmatrix}$. Its determinant is $ac-b^2$.<br>If M is diagonal with non-zero diagonal entries, then $b=0$, $a\\ne0$ and $c\\ne0$. So $|M|=ac\\ne0$ and M is invertible.<br>The two options about a row being the transpose of a column do not make sure that $|M|\\ne0$. For example, $\\begin{bmatrix}1 & 1\\\\ 1 & 1\\end{bmatrix}$ satisfies them but has determinant 0.<br>If the products of the two diagonals are equal, then $ac=b^2$, so $|M|=0$ and M is not invertible."
     },
     {
       "n": 24,
@@ -317,7 +317,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "For a 3$\\times$3 matrix, |3AB| = $3^3$|A||B| = 27 $\\times$ 5 $\\times$ 3 = 405."
+      "explanation": "Two rules for square matrices of order n:<br>1. $|kA|=k^n|A|$, because k comes out once from each of the n rows.<br>2. $|AB|=|A||B|$.<br>Here $n=3$ and $k=3$.<br>$|3AB|=3^3\\times|A|\\times|B|$<br>$=27\\times5\\times3=405$."
     },
     {
       "n": 25,
@@ -330,7 +330,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "The first three are standard matrix identities; (A+B)$^{-1}$ = B$^{-1}$+A$^{-1}$ is not a valid identity in general."
+      "explanation": "Check each statement with the known rules for inverses.<br>$A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$, so $\\text{adj}A=|A|A^{-1}$. Correct.<br>$AA^{-1}=I$ gives $|A||A^{-1}|=1$, so $\\det(A^{-1})=[\\det A]^{-1}$. Correct.<br>$(AB)^{-1}=B^{-1}A^{-1}$ is the reversal law. Correct.<br>There is no such rule for a sum. Test with $A=B=I$, the identity matrix:<br>$(A+B)^{-1}=(2I)^{-1}=\\dfrac12I$, but $B^{-1}+A^{-1}=I+I=2I$.<br>They are different, so $(A+B)^{-1}=B^{-1}+A^{-1}$ is the statement that is not correct."
     },
     {
       "n": 26,
@@ -343,7 +343,7 @@
       ],
       "answer": 0,
       "chapter": "Limits and Derivatives",
-      "explanation": "Expanding along the first column, f(x) = cosx(4cos$^2$x $-$3); at x=$\\pi$, f($\\pi$) = ($-1)(4-3)=-1$."
+      "explanation": "Expand the determinant along the first column, because it has two zeros. Only the entry $\\cos x$ is left.<br>$f(x)=\\cos x\\begin{vmatrix}2\\cos x & 3\\\\ 1 & 2\\cos x\\end{vmatrix}$<br>Use $\\begin{vmatrix}a & b\\\\ c & d\\end{vmatrix}=ad-bc$:<br>$f(x)=\\cos x(4\\cos^2x-3)$<br>This function is continuous, so the limit is found by putting $x=\\pi$, where $\\cos\\pi=-1$.<br>Limit $=(-1)[4(-1)^2-3]=(-1)(4-3)=-1$."
     },
     {
       "n": 27,
@@ -356,7 +356,7 @@
       ],
       "answer": 0,
       "chapter": "Determinants",
-      "explanation": "The cubic has roots x=2,3,$-$3, and A simplifies to $-12x+60$; evaluating at x=$-$3 gives the maximum value 96."
+      "explanation": "Step 1: solve the cubic by grouping. $x^2(x-2)-9(x-2)=0$, so $(x-2)(x^2-9)=0$.<br>So $x=2$, $x=3$ or $x=-3$.<br>Step 2: expand A along the first row.<br>$A=1(9x-48)-2(36-42)+3(32-7x)$<br>$=9x-48+12+96-21x=60-12x$<br>Step 3: put in each root.<br>$x=2$: $A=60-24=36$<br>$x=3$: $A=60-36=24$<br>$x=-3$: $A=60+36=96$<br>The maximum value of A is 96."
     },
     {
       "n": 28,
@@ -369,7 +369,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Both one-sided limits and f(1) equal 0, so f is continuous; but the left derivative is 1 while the right derivative is 3, so it is not differentiable."
+      "explanation": "Continuous at $x=1$ means the left limit, the right limit and f(1) are all equal. Differentiable means the left and right derivatives (slopes) are also equal.<br>Left limit: $x-1\\to1-1=0$. Also $f(1)=1-1=0$.<br>Right limit: $x^3-1\\to1-1=0$.<br>All three are 0, so f is continuous.<br>Left derivative: $\\dfrac{d}{dx}(x-1)=1$.<br>Right derivative: $\\dfrac{d}{dx}(x^3-1)=3x^2=3$ at $x=1$.<br>$1\\ne3$, so f is not differentiable.<br>f is continuous and non-differentiable."
     },
     {
       "n": 29,
@@ -382,7 +382,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "dy/dx = 2cos(x$^2$)($-$sin(x$^2$))(2x) = $-4x\\sin(x^2)\\cos(x^2) = -2x\\sin2x^2$."
+      "explanation": "Chain rule: differentiate the outer function first, then multiply by the derivative of each inner function.<br>Outer: the square gives $2\\cos(x^2)$.<br>Middle: $\\cos(x^2)$ gives $-\\sin(x^2)$.<br>Inner: $x^2$ gives $2x$.<br>$\\dfrac{dy}{dx}=2\\cos(x^2)\\times(-\\sin(x^2))\\times2x$<br>Now use $2\\sin A\\cos A=\\sin2A$ with $A=x^2$:<br>$\\dfrac{dy}{dx}=-2x\\,[2\\sin(x^2)\\cos(x^2)]=-2x\\sin2x^2$."
     },
     {
       "n": 30,
@@ -395,7 +395,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Differentiating each term: $x^x(1+\\log x)$, $ax^{a-1}$, $a^x\\log a$, and 0 (a$^a$ is constant); summing gives option B."
+      "explanation": "Differentiate each term with its own rule.<br>$x^x$ (variable base and power): let $y=x^x$, so $\\log y=x\\log x$. Then $\\dfrac1y\\dfrac{dy}{dx}=\\log x+x\\times\\dfrac1x=1+\\log x$, so $\\dfrac{dy}{dx}=x^x(1+\\log x)$.<br>$x^a$ (constant power): the power rule gives $ax^{a-1}$.<br>$a^x$ (constant base): the exponential rule gives $a^x\\log a$.<br>$a^a$ is a constant, so its derivative is 0.<br>Sum: $x^x(1+\\log x)+ax^{a-1}+a^x\\log a$."
     },
     {
       "n": 31,
@@ -408,7 +408,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Statement 1 correctly gives dy/dx using the change of base rule; statement 2 wrongly states the derivative formulas (as per KEA key)."
+      "explanation": "Rules: $\\dfrac{d}{dx}(\\log_ex)=\\dfrac1x$, and change of base gives $\\log_{10}x=\\log_ex\\times\\log_{10}e$, where $\\log_{10}e$ is a constant.<br>So $\\dfrac{d}{dx}(\\log_{10}x)=\\dfrac{\\log_{10}e}{x}$.<br>Statement 1: $\\dfrac{dy}{dx}=\\dfrac{\\log_{10}e}{x}+\\dfrac1x$. True.<br>Statement 2 gives $\\dfrac{\\log x}{\\log10}$ and $\\dfrac{\\log x}{\\log e}$ as the derivatives. By change of base, these are $\\log_{10}x$ and $\\log_ex$ themselves, not their derivatives. False.<br>So statement 1 is true and statement 2 is false."
     },
     {
       "n": 32,
@@ -421,7 +421,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "dx/d$\\theta$ = cos$^2\\theta$/sin$\\theta$ and dy/d$\\theta$=cos$\\theta$, so dy/dx = tan$\\theta$, which is 0 when $\\theta=n\\pi$."
+      "explanation": "Parametric rule: $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$.<br>$\\dfrac{dy}{d\\theta}=\\cos\\theta$<br>The derivative of $\\log\\tan(\\theta/2)$ is $\\dfrac{1}{\\tan(\\theta/2)}\\times\\sec^2(\\theta/2)\\times\\dfrac12=\\dfrac{1}{2\\sin(\\theta/2)\\cos(\\theta/2)}=\\dfrac{1}{\\sin\\theta}$.<br>So $\\dfrac{dx}{d\\theta}=-\\sin\\theta+\\dfrac{1}{\\sin\\theta}=\\dfrac{1-\\sin^2\\theta}{\\sin\\theta}=\\dfrac{\\cos^2\\theta}{\\sin\\theta}$.<br>$\\dfrac{dy}{dx}=\\cos\\theta\\times\\dfrac{\\sin\\theta}{\\cos^2\\theta}=\\tan\\theta$<br>$\\tan\\theta=0$ when $\\theta=n\\pi$, $n\\in z$."
     },
     {
       "n": 33,
@@ -434,7 +434,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Using logarithmic differentiation, y'/y = 2/(x-1)+3/(x-2)+5/(x-3); at x=4, y=72 and y'/y=43/6, giving y'=516."
+      "explanation": "Use logarithmic differentiation: take log on both sides so that the product becomes a sum, then differentiate.<br>$\\log y=2\\log(x-1)+3\\log(x-2)+5\\log(x-3)$<br>$\\dfrac1y\\dfrac{dy}{dx}=\\dfrac{2}{x-1}+\\dfrac{3}{x-2}+\\dfrac{5}{x-3}$<br>At $x=4$: $y=3^2\\times2^3\\times1^5=9\\times8\\times1=72$.<br>Right side: $\\dfrac23+\\dfrac32+5=\\dfrac{4+9+30}{6}=\\dfrac{43}{6}$.<br>$\\dfrac{dy}{dx}=72\\times\\dfrac{43}{6}=12\\times43=516$."
     },
     {
       "n": 34,
@@ -447,7 +447,7 @@
       ],
       "answer": 3,
       "chapter": "Application of Derivatives",
-      "explanation": "$\\omega=d\\theta/dt=t/10+1/5$; at t=4, $\\omega$=0.6=k, so 5k=3."
+      "explanation": "Angular velocity $\\omega$ is the rate of change of angular displacement: $\\omega=\\dfrac{d\\theta}{dt}$, where $\\theta$ is the angle in radians and t is the time.<br>$\\theta=\\dfrac{t^2}{20}+\\dfrac t5$<br>$\\omega=\\dfrac{2t}{20}+\\dfrac15=\\dfrac{t}{10}+\\dfrac15$<br>At $t=4$: $\\omega=\\dfrac{4}{10}+\\dfrac15=0.4+0.2=0.6$.<br>So $k=0.6$.<br>$5k=5\\times0.6=3$."
     },
     {
       "n": 35,
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Derivatives",
-      "explanation": "Passing through (0,2) gives $\\beta$=2; the tangent slope 2$\\alpha$x$-$6=0 at x=3/2 gives $\\alpha$=2."
+      "explanation": "Two facts are needed: a point on the curve satisfies its equation, and a tangent parallel to the x axis has slope $\\dfrac{dy}{dx}=0$.<br>Put (0, 2) in $y=\\alpha x^2-6x+\\beta$: $2=0-0+\\beta$, so $\\beta=2$.<br>Slope: $\\dfrac{dy}{dx}=2\\alpha x-6$.<br>At $x=\\dfrac32$ the slope is 0: $2\\alpha\\times\\dfrac32-6=0$.<br>$3\\alpha=6$, so $\\alpha=2$.<br>So $\\alpha=2$, $\\beta=2$."
     },
     {
       "n": 36,
@@ -473,7 +473,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "f'(x) = 2x $-$ 2 < 0 gives x < 1, so f is strictly decreasing on ($-\\infty$, 1)."
+      "explanation": "Rule: a function is strictly decreasing where its derivative f'(x) is negative.<br>$f(x)=x^2-2x$, so $f'(x)=2x-2$.<br>Decreasing: $2x-2<0$<br>$2x<2$, so $x<1$.<br>So f is strictly decreasing on $(-\\infty, 1)$.<br>For $x>1$, f'(x) is positive, so f increases there."
     },
     {
       "n": 37,
@@ -486,7 +486,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Derivatives",
-      "explanation": "Slope y' = $-3x^2+6x+2$; maximizing gives x=1, so maximum slope = $-3+6+2=5$."
+      "explanation": "The slope of a curve is $\\dfrac{dy}{dx}$. Call it m. We need the maximum of m, so we solve $\\dfrac{dm}{dx}=0$ and check that $\\dfrac{d^2m}{dx^2}$ is negative.<br>$m=\\dfrac{dy}{dx}=-3x^2+6x+2$<br>$\\dfrac{dm}{dx}=-6x+6=0$, so $x=1$.<br>$\\dfrac{d^2m}{dx^2}=-6$, which is negative, so m is maximum at $x=1$.<br>Maximum slope $=-3(1)^2+6(1)+2=5$."
     },
     {
       "n": 38,
@@ -499,7 +499,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "Substituting u = tan$^{-1}(x^4)$, du = $4x^3/(1+x^8)dx$, the integral becomes $-\\cos u/4+C$."
+      "explanation": "Method: substitution. Choose u as the inner function whose derivative is also in the integral.<br>Rule: $\\dfrac{d}{dx}(\\tan^{-1}t)=\\dfrac{1}{1+t^2}\\times\\dfrac{dt}{dx}$.<br>Let $u=\\tan^{-1}(x^4)$. Then $du=\\dfrac{4x^3}{1+x^8}dx$.<br>So $\\dfrac{x^3}{1+x^8}dx=\\dfrac{du}{4}$.<br>The integral becomes $\\dfrac14\\displaystyle\\int\\sin u\\,du=-\\dfrac14\\cos u+C$.<br>Put u back: $\\dfrac{-\\cos(\\tan^{-1}(x^4))}{4}+C$."
     },
     {
       "n": 39,
@@ -512,7 +512,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "Substituting u = x$^3$, du = 3x$^2$dx, the integral becomes $\\frac13\\log|x^3+\\sqrt{x^6+a^6}|+c$."
+      "explanation": "Standard integral: $\\displaystyle\\int\\dfrac{du}{\\sqrt{u^2+k^2}}=\\log|u+\\sqrt{u^2+k^2}|+c$, where k is a constant.<br>Write $x^6=(x^3)^2$ and $a^6=(a^3)^2$.<br>Let $u=x^3$. Then $du=3x^2dx$, so $x^2dx=\\dfrac{du}{3}$.<br>The integral becomes $\\dfrac13\\displaystyle\\int\\dfrac{du}{\\sqrt{u^2+(a^3)^2}}$.<br>$=\\dfrac13\\log|u+\\sqrt{u^2+a^6}|+c$<br>Put $u=x^3$: $\\dfrac13\\log|x^3+\\sqrt{x^6+a^6}|+c$."
     },
     {
       "n": 40,
@@ -525,7 +525,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Since $\\frac{d}{dx}\\left[\\frac{e^x}{1+x}\\right]=\\frac{xe^x}{(1+x)^2}$, the integral is $\\dfrac{e^x}{1+x}+c$."
+      "explanation": "Standard result: $\\displaystyle\\int e^x[f(x)+f'(x)]dx=e^xf(x)+c$.<br>Write the x on top as $(1+x)-1$:<br>$\\dfrac{x}{(1+x)^2}=\\dfrac{(1+x)-1}{(1+x)^2}=\\dfrac{1}{1+x}-\\dfrac{1}{(1+x)^2}$<br>Take $f(x)=\\dfrac{1}{1+x}$. Its derivative is $f'(x)=-\\dfrac{1}{(1+x)^2}$.<br>So the integral has the form $\\displaystyle\\int e^x[f(x)+f'(x)]dx$.<br>Answer: $\\dfrac{e^x}{1+x}+c$."
     },
     {
       "n": 41,
@@ -538,7 +538,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "$\\frac{1+\\sin x}{1+\\cos x}=\\tan(x/2)+\\frac12\\sec^2(x/2)$, which is of the form f(x)+f'(x) with f(x)=tan(x/2), giving $e^x\\tan(x/2)+c$."
+      "explanation": "Standard result: $\\displaystyle\\int e^x[f(x)+f'(x)]dx=e^xf(x)+c$.<br>Use the half-angle formulas $1+\\cos x=2\\cos^2\\dfrac x2$ and $\\sin x=2\\sin\\dfrac x2\\cos\\dfrac x2$.<br>$\\dfrac{1+\\sin x}{1+\\cos x}=\\dfrac{1}{2\\cos^2(x/2)}+\\dfrac{2\\sin(x/2)\\cos(x/2)}{2\\cos^2(x/2)}$<br>$=\\dfrac12\\sec^2\\dfrac x2+\\tan\\dfrac x2$<br>Take $f(x)=\\tan\\dfrac x2$. Then $f'(x)=\\dfrac12\\sec^2\\dfrac x2$, which is the other term.<br>So the integral is $e^x\\tan(x/2)+c$."
     },
     {
       "n": 42,
@@ -551,7 +551,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Using $I_n+I_{n-2}=\\frac{1}{n-1}$, we get $I_{10}+I_8=\\frac{1}{9}$."
+      "explanation": "Identity: $1+\\tan^2x=\\sec^2x$.<br>$I_{10}+I_8=\\displaystyle\\int_0^{\\pi/4}(\\tan^{10}x+\\tan^8x)dx=\\int_0^{\\pi/4}\\tan^8x(\\tan^2x+1)dx$<br>$=\\displaystyle\\int_0^{\\pi/4}\\tan^8x\\sec^2x\\,dx$<br>Let $u=\\tan x$, so $du=\\sec^2x\\,dx$. When $x=0$, $u=0$. When $x=\\pi/4$, $u=1$.<br>$=\\displaystyle\\int_0^1u^8du=\\left[\\dfrac{u^9}{9}\\right]_0^1=\\dfrac19$<br>Quick way: $I_n+I_{n-2}=\\dfrac{1}{n-1}$. With $n=10$ this gives $\\dfrac19$."
     },
     {
       "n": 43,
@@ -564,7 +564,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Using $\\int_0^a f(x)dx=\\int_0^a f(a-x)dx$, twice the integral equals 4042, so the integral is 2021."
+      "explanation": "Property of definite integrals: $\\displaystyle\\int_0^af(x)dx=\\int_0^af(a-x)dx$.<br>Here $a=4042$. Call the integral I.<br>$I=\\displaystyle\\int_0^{4042}\\dfrac{\\sqrt x}{\\sqrt x+\\sqrt{4042-x}}dx$<br>Replace x by $4042-x$: $I=\\displaystyle\\int_0^{4042}\\dfrac{\\sqrt{4042-x}}{\\sqrt{4042-x}+\\sqrt x}dx$<br>Add the two. The denominators are the same, so the sum of the fractions is 1:<br>$2I=\\displaystyle\\int_0^{4042}1\\,dx=4042$<br>$I=\\dfrac{4042}{2}=2021$."
     },
     {
       "n": 44,
@@ -591,7 +591,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "Area of ellipse = $\\pi ab = \\pi(5)|\\lambda|=20\\pi$, giving $|\\lambda|=4$, so $\\lambda=\\pm4$."
+      "explanation": "Formula: the area of the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ is $\\pi ab$, where a and b are the lengths of the semi-axes (both positive).<br>Here $a^2=25$, so $a=5$. Also $b^2=\\lambda^2$, so $b=|\\lambda|$.<br>Area: $\\pi\\times5\\times|\\lambda|=20\\pi$<br>$|\\lambda|=\\dfrac{20}{5}=4$<br>The equation has $\\lambda^2$, so both signs are possible: $\\lambda=\\pm4$."
     },
     {
       "n": 46,
@@ -604,7 +604,7 @@
       ],
       "answer": 2,
       "chapter": "Differential Equations",
-      "explanation": "Separating variables, dy/y = dx/x, giving y = kx, a straight line through the origin."
+      "explanation": "Method: separate the variables, so that y terms are on one side and x terms on the other, then integrate.<br>$x\\,dy=y\\,dx$<br>$\\dfrac{dy}{y}=\\dfrac{dx}{x}$<br>Integrate: $\\log|y|=\\log|x|+\\log|k|$, where $\\log|k|$ is the constant of integration.<br>So $y=kx$.<br>This is the form $y=mx$, a line with slope k and no constant term. Putting $x=0$ gives $y=0$.<br>So it is a straight line passing through the origin."
     },
     {
       "n": 47,
@@ -633,7 +633,7 @@
       ],
       "answer": 1,
       "chapter": "Vector Algebra",
-      "explanation": "Equal acute angles give direction cosines $1/\\sqrt3$ each; projection = $\\vec b\\cdot\\hat a=(5+7-1)/\\sqrt3=11/\\sqrt3$."
+      "explanation": "Formula: projection of $\\vec b$ on $\\vec a$ is $\\vec b\\cdot\\hat a$, where $\\hat a$ is the unit vector along $\\vec a$.<br>The components of $\\hat a$ are its direction cosines l, m, n, and $l^2+m^2+n^2=1$.<br>Equal angles with the axes mean $l=m=n$, so $3l^2=1$. The angles are acute, so l is positive: $l=\\dfrac{1}{\\sqrt3}$.<br>$\\hat a=\\dfrac{1}{\\sqrt3}(\\hat i+\\hat j+\\hat k)$<br>$\\vec b\\cdot\\hat a=\\dfrac{5(1)+7(1)+(-1)(1)}{\\sqrt3}=\\dfrac{11}{\\sqrt3}$."
     },
     {
       "n": 49,
@@ -660,7 +660,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "cos60$^\\circ = |\\vec a|/|\\vec a+\\vec b| = 1/2$, so $|\\vec a+\\vec b|=2|\\vec a|$; since $\\vec a\\cdot\\vec b=0$, $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2$ gives $|\\vec b|=\\sqrt3|\\vec a|$."
+      "explanation": "Formula: $\\cos\\theta=\\dfrac{\\vec u\\cdot\\vec v}{|\\vec u||\\vec v|}$, where $\\theta$ is the angle between $\\vec u$ and $\\vec v$.<br>Take $\\vec u=\\vec a$ and $\\vec v=\\vec a+\\vec b$.<br>$\\vec a\\cdot(\\vec a+\\vec b)=|\\vec a|^2+\\vec a\\cdot\\vec b=|\\vec a|^2+0$<br>$\\cos60^\\circ=\\dfrac{|\\vec a|^2}{|\\vec a||\\vec a+\\vec b|}=\\dfrac{|\\vec a|}{|\\vec a+\\vec b|}=\\dfrac12$, so $|\\vec a+\\vec b|=2|\\vec a|$.<br>Since $\\vec a\\cdot\\vec b=0$, $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2$.<br>$4|\\vec a|^2=|\\vec a|^2+|\\vec b|^2$, so $|\\vec b|^2=3|\\vec a|^2$.<br>So $\\sqrt3|\\vec a|=|\\vec b|$."
     },
     {
       "n": 51,
@@ -673,7 +673,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "$(3\\vec a+2\\vec b)\\times(\\vec a+3\\vec b)=7(\\vec a\\times\\vec b)$, so the new area = 7 $\\times$ 15 = 105."
+      "explanation": "Formula: the area of a parallelogram with adjacent sides $\\vec a$ and $\\vec b$ is $|\\vec a\\times\\vec b|$. Here it is 15.<br>Rules: $\\vec a\\times\\vec a=\\vec0$, $\\vec b\\times\\vec b=\\vec0$ and $\\vec b\\times\\vec a=-\\vec a\\times\\vec b$.<br>$(3\\vec a+2\\vec b)\\times(\\vec a+3\\vec b)$<br>$=3(\\vec a\\times\\vec a)+9(\\vec a\\times\\vec b)+2(\\vec b\\times\\vec a)+6(\\vec b\\times\\vec b)$<br>$=9(\\vec a\\times\\vec b)-2(\\vec a\\times\\vec b)=7(\\vec a\\times\\vec b)$<br>New area $=7\\times15=105$ sq. units."
     },
     {
       "n": 52,
@@ -686,7 +686,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Direction ratios are (4,$-$6,$-$4), i.e. (2,$-$3,$-$2) or equivalently ($-$2,3,2), giving the equation in option B."
+      "explanation": "Formula: the line through $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ is $\\dfrac{x-x_1}{x_2-x_1}=\\dfrac{y-y_1}{y_2-y_1}=\\dfrac{z-z_1}{z_2-z_1}$. The denominators are the direction ratios.<br>Direction ratios: $1-(-3)=4$, $-2-4=-6$, $7-11=-4$.<br>The line is $\\dfrac{x+3}{4}=\\dfrac{y-4}{-6}=\\dfrac{z-11}{-4}$.<br>Direction ratios can be divided by any non-zero number. Divide by $-2$: $(-2, 3, 2)$.<br>$\\dfrac{x+3}{-2}=\\dfrac{y-4}{3}=\\dfrac{z-11}{2}$"
     },
     {
       "n": 53,
@@ -699,7 +699,7 @@
       ],
       "answer": 2,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "cos$\\theta$ = 3/16+1/16$-$3/4 = $-1/2$; taking the acute angle between the lines (absolute value), $\\theta=\\pi/3$."
+      "explanation": "Formula: if two lines have direction cosines $(l_1,m_1,n_1)$ and $(l_2,m_2,n_2)$, the acute angle $\\theta$ between them is given by $\\cos\\theta=|l_1l_2+m_1m_2+n_1n_2|$.<br>$l_1l_2=\\dfrac{\\sqrt3}{4}\\times\\dfrac{\\sqrt3}{4}=\\dfrac{3}{16}$<br>$m_1m_2=\\dfrac14\\times\\dfrac14=\\dfrac{1}{16}$<br>$n_1n_2=\\dfrac{\\sqrt3}{2}\\times\\left(-\\dfrac{\\sqrt3}{2}\\right)=-\\dfrac34$<br>Sum $=\\dfrac{4}{16}-\\dfrac34=-\\dfrac12$<br>The angle between two lines is taken as the acute one, so $\\cos\\theta=\\left|-\\dfrac12\\right|=\\dfrac12$.<br>$\\theta=\\pi/3$."
     },
     {
       "n": 54,
@@ -712,7 +712,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "With intercepts p,q,r, centroid = (p/3,q/3,r/3) = (1,2,3) gives p=3,q=6,r=9, so the plane is x/3+y/6+z/9=1."
+      "explanation": "Intercept form of a plane: $\\dfrac xp+\\dfrac yq+\\dfrac zr=1$, where p, q, r are the points where it cuts the x, y and z axes.<br>So $A=(p,0,0)$, $B=(0,q,0)$, $C=(0,0,r)$.<br>The centroid is the average of the three vertices: $\\left(\\dfrac p3,\\dfrac q3,\\dfrac r3\\right)$.<br>This equals (1, 2, 3), so $p=3$, $q=6$, $r=9$.<br>The plane is $\\dfrac x3+\\dfrac y6+\\dfrac z9=1$."
     },
     {
       "n": 55,
@@ -725,7 +725,7 @@
       ],
       "answer": 0,
       "chapter": "Vector Algebra",
-      "explanation": "Area = $\\frac12|\\vec{AC}\\times\\vec{BD}| = \\frac12|(6,-12,12)| = \\frac12(18)=9$ sq. units."
+      "explanation": "Formula: area of a quadrilateral $=\\dfrac12|\\vec{AC}\\times\\vec{BD}|$, where AC and BD are its diagonals.<br>$\\vec{AC}=C-A=(4-0,\\,5-4,\\,0-1)=(4,1,-1)$<br>$\\vec{BD}=D-B=(2-2,\\,6-3,\\,2-(-1))=(0,3,3)$<br>$\\vec{AC}\\times\\vec{BD}=\\begin{vmatrix}\\hat i & \\hat j & \\hat k\\\\ 4 & 1 & -1\\\\ 0 & 3 & 3\\end{vmatrix}=\\hat i(3+3)-\\hat j(12-0)+\\hat k(12-0)$<br>$=6\\hat i-12\\hat j+12\\hat k$<br>Magnitude $=\\sqrt{36+144+144}=\\sqrt{324}=18$<br>Area $=\\dfrac12\\times18=9$ sq. units."
     },
     {
       "n": 56,
@@ -738,7 +738,7 @@
       ],
       "answer": 2,
       "chapter": "Linear Programming",
-      "explanation": "The shaded region lies on the far side of the line 5x+4y=20 from the origin, bounded also by x $\\le$ 6 and y $\\le$ 3 (as per KEA key).",
+      "explanation": "Method: for each line, find which side the shaded region lies on. For a slanting line, test the origin (0, 0).<br>Line $5x+4y=20$: at the origin, $5(0)+4(0)=0$, which is less than 20. The shaded region is on the side away from the origin, so $5x+4y\\ge20$.<br>Line $x=6$: the region is to its left, so $x\\le6$.<br>Line $y=3$: the region is below it, so $y\\le3$.<br>The region is in the first quadrant, so $x\\ge0$, $y\\ge0$.<br>Together: $5x+4y\\ge20$, $x\\le6$, $y\\le3$, $x\\ge0$, $y\\ge0$, which matches the KEA key.<br>Check with the point (5, 1), which is in the shaded part: $25+4=29\\ge20$, $5\\le6$, $1\\le3$.",
       "figure": true,
       "img": "data/pyq/fig/2021-maths-q56.webp"
     },
@@ -753,7 +753,7 @@
       ],
       "answer": 1,
       "chapter": "Probability",
-      "explanation": "P(A$\\cap$B) = P(A/B)P(B) = 3/10; P(A) = P(A$\\cup$B) $-$ P(B) + P(A$\\cap$B) = 4/5$-$3/5+3/10 = 1/2."
+      "explanation": "Conditional probability: $P(A/B)=\\dfrac{P(A\\cap B)}{P(B)}$ is the probability of A when B has happened.<br>So $P(A\\cap B)=P(A/B)\\times P(B)=\\dfrac12\\times\\dfrac35=\\dfrac{3}{10}$.<br>Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.<br>$\\dfrac45=P(A)+\\dfrac35-\\dfrac{3}{10}$<br>$P(A)=\\dfrac45-\\dfrac35+\\dfrac{3}{10}=\\dfrac{8-6+3}{10}=\\dfrac{5}{10}=\\dfrac12$."
     },
     {
       "n": 58,
@@ -766,7 +766,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "P(exactly two) + P(all three) = $3P^2(1-P)+P^3 = 3P^2-2P^3$."
+      "explanation": "Rule: for independent events, multiply the probabilities. Each event occurs with probability P and does not occur with probability $1-P$.<br>\"At least two\" means exactly two occur or all three occur.<br>Exactly two: the one that does not occur can be A, B or C, so there are 3 cases, each with probability $P\\times P\\times(1-P)$. Total $=3P^2(1-P)$.<br>All three: $P\\times P\\times P=P^3$.<br>Add: $3P^2(1-P)+P^3=3P^2-3P^3+P^3$<br>$=3P^2-2P^3$."
     },
     {
       "n": 59,
@@ -779,7 +779,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "Outcomes with sum < 6: 1+2+3+4 = 10 (for sums 2,3,4,5); outcomes with sum 3 = 2; probability = 2/10 = 1/5."
+      "explanation": "This is conditional probability. We know the sum is less than 6, so we count only those outcomes.<br>$P(E/F)=\\dfrac{n(E\\cap F)}{n(F)}$, where F is \"sum less than 6\" and E is \"sum is 3\".<br>Sum 2: (1,1), 1 way<br>Sum 3: (1,2), (2,1), 2 ways<br>Sum 4: (1,3), (2,2), (3,1), 3 ways<br>Sum 5: (1,4), (2,3), (3,2), (4,1), 4 ways<br>$n(F)=1+2+3+4=10$ and $n(E\\cap F)=2$.<br>Probability $=\\dfrac{2}{10}=\\dfrac15$.<br>The option 1/18 comes from $\\dfrac{2}{36}$, which ignores the given condition."
     },
     {
       "n": 60,
@@ -792,7 +792,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "P(X|std) = (0.7 $\\times$ 0.8)/(0.7 $\\times$ 0.8 + 0.3 $\\times$ 0.9) = 0.56/0.83 = 56/83."
+      "explanation": "Use Bayes' theorem: $P(X/S)=\\dfrac{P(X)P(S/X)}{P(X)P(S/X)+P(Y)P(S/Y)}$. Here S means the car is of standard quality, and X, Y mean it came from that plant.<br>$P(X)=0.7$, $P(S/X)=0.8$<br>$P(Y)=0.3$, $P(S/Y)=0.9$<br>Standard cars from X: $0.7\\times0.8=0.56$<br>Standard cars from Y: $0.3\\times0.9=0.27$<br>All standard cars: $0.56+0.27=0.83$<br>$P(X/S)=\\dfrac{0.56}{0.83}=\\dfrac{56}{83}$."
     }
   ]
 }

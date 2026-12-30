@@ -17,7 +17,7 @@
       ],
       "answer": 2,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Distance of a point from the x-axis is $\\sqrt{y^2+z^2} = \\sqrt{b^2+c^2}$."
+      "explanation": "Every point on the x-axis has the form $(x, 0, 0)$.<br>The foot of the perpendicular from $P(a, b, c)$ to the x-axis is $M(a, 0, 0)$, because it has the same x-coordinate as P.<br>Distance formula: $PM=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$<br>$PM=\\sqrt{(a-a)^2+(b-0)^2+(c-0)^2}$<br>$PM=\\sqrt{b^2+c^2}$<br>Quick way: for the distance from an axis, leave out that axis's own coordinate."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 0,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "The line's direction ratios (1,2,3) are the plane's normal, so the plane is $1(x-2)+2(y-3)+3(z-4)=0 \\Rightarrow x+2y+3z=20$."
+      "explanation": "Equation of a plane through $(x_1, y_1, z_1)$: $A(x-x_1)+B(y-y_1)+C(z-z_1)=0$, where $A, B, C$ are the direction ratios of the normal (a line perpendicular to the plane).<br>The given line is perpendicular to the plane, so it is along the normal.<br>The denominators of the line give its direction ratios: $1, 2, 3$. So $A=1, B=2, C=3$.<br>Put in the point $(2, 3, 4)$: $1(x-2)+2(y-3)+3(z-4)=0$<br>$x+2y+3z-2-6-12=0$<br>$x+2y+3z=20$"
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "A line is parallel to a plane when its direction ratios (3,4,5) are perpendicular to the plane's normal. For option (2), normal (2,1,-2): $2(3)+1(4)-2(5)=0$."
+      "explanation": "A line with direction ratios $a, b, c$ is parallel to the plane $Ax+By+Cz=D$ when it is perpendicular to the plane's normal $(A, B, C)$.<br>Condition: $aA+bB+cC=0$<br>The denominators of the line give $a=3, b=4, c=5$.<br>$x+y+z=2$: $3+4+5=12$, not 0.<br>$2x+y-2z=0$: $3(2)+4(1)+5(-2)=6+4-10=0$, so the condition holds.<br>$3x+4y+5z=7$: $9+16+25=50$, not 0.<br>$2x+3y+4z=0$: $6+12+20=38$, not 0.<br>So the line is parallel to $2x+y-2z=0$."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 3,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Taking diagonal direction vectors like (1,1,1) and (-1,1,1), $\\cos\\theta = \\dfrac{|{-1+1+1}|}{3} = \\dfrac{1}{3}$, so $\\theta=\\cos^{-1}(1/3)$."
+      "explanation": "Angle between two lines with direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$: $\\cos\\theta=\\dfrac{|a_1a_2+b_1b_2+c_1c_2|}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$<br>Take a cube of side 1 with one corner at the origin and edges along the axes.<br>Diagonal from $(0,0,0)$ to $(1,1,1)$: direction ratios $(1,1,1)$.<br>Diagonal from $(1,0,0)$ to $(0,1,1)$: direction ratios $(-1,1,1)$.<br>$\\cos\\theta=\\dfrac{|(1)(-1)+(1)(1)+(1)(1)|}{\\sqrt3\\times\\sqrt3}=\\dfrac{1}{3}$<br>$\\theta=\\cos^{-1}\\left(\\dfrac{1}{3}\\right)$"
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 2,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Setting the scalar triple product of $(P_2-P_1)$, $(1,1,-K)$ and $(K,2,1)$ to zero gives $-K^2-3K=0$, so $K=0$ or $K=-3$; $K=0$ is listed."
+      "explanation": "Two lines are coplanar (lie in one plane) when $\\begin{vmatrix}x_2-x_1&y_2-y_1&z_2-z_1\\\\a_1&b_1&c_1\\\\a_2&b_2&c_2\\end{vmatrix}=0$. Here $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ are points on the lines, and $a, b, c$ are their direction ratios.<br>The points are $(2,3,4)$ and $(1,4,5)$, so the first row is $-1, 1, 1$.<br>The direction ratios are $(1,1,-K)$ and $(K,2,1)$.<br>Expand along the first row: $-1(1+2K)-1(1+K^2)+1(2-K)=0$<br>$-1-2K-1-K^2+2-K=0$<br>$-K^2-3K=0$, so $K(K+3)=0$<br>$K=0$ or $K=-3$. Only $K=0$ is in the options."
     },
     {
       "n": 6,
@@ -95,7 +95,7 @@
       ],
       "answer": 3,
       "chapter": "Probability",
-      "explanation": "Pairs summing to 5: (1,4),(2,3),(3,2),(4,1). 4 out of 36 outcomes = $\\dfrac{4}{36}=\\dfrac{1}{9}$."
+      "explanation": "Probability $=\\dfrac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$, when all outcomes are equally likely.<br>Each die can show 6 numbers, so the total is $6\\times6=36$ outcomes.<br>Pairs with a sum of 5: $(1,4), (2,3), (3,2), (4,1)$. That is 4 outcomes.<br>$(1,4)$ and $(4,1)$ are counted separately because the two dice are different.<br>Probability $=\\dfrac{4}{36}=\\dfrac{1}{9}$"
     },
     {
       "n": 8,
@@ -121,7 +121,7 @@
       ],
       "answer": 1,
       "chapter": "Probability",
-      "explanation": "Probability a single bulb is not defective is 9/10; for 5 independent draws (with replacement assumption), probability none is defective is $(9/10)^5$."
+      "explanation": "Binomial probability: $P(X=r)={}^nC_r\\,p^r q^{n-r}$. Here $n$ is the number of bulbs drawn, $p$ is the chance that a bulb is defective, and $q=1-p$.<br>This needs the same $p$ in every draw, so we take the bulbs as drawn with replacement.<br>$p=\\dfrac{10}{100}=\\dfrac{1}{10}$ and $q=1-\\dfrac{1}{10}=\\dfrac{9}{10}$<br>None defective means $r=0$, with $n=5$.<br>$P(X=0)={}^5C_0\\left(\\dfrac{1}{10}\\right)^0\\left(\\dfrac{9}{10}\\right)^5=\\left(\\dfrac{9}{10}\\right)^5$<br>Quick way: all 5 bulbs must be good, so multiply $\\dfrac{9}{10}$ five times."
     },
     {
       "n": 10,
@@ -134,7 +134,7 @@
       ],
       "answer": 0,
       "chapter": "Vector Algebra",
-      "explanation": "Cross product $(\\hat i+\\hat k)\\times(2\\hat i+\\hat j+\\hat k) = \\hat i(0-1)-\\hat j(1-2)+\\hat k(1-0) = -\\hat i+\\hat j+\\hat k$, magnitude $\\sqrt{3}$."
+      "explanation": "Area of a parallelogram with adjacent sides $\\vec a$ and $\\vec b$ is $|\\vec a\\times\\vec b|$, the magnitude of their cross product.<br>$\\vec a=\\hat i+0\\hat j+\\hat k$ and $\\vec b=2\\hat i+\\hat j+\\hat k$<br>$\\vec a\\times\\vec b=\\hat i(0\\cdot1-1\\cdot1)-\\hat j(1\\cdot1-1\\cdot2)+\\hat k(1\\cdot1-0\\cdot2)$<br>$\\vec a\\times\\vec b=-\\hat i+\\hat j+\\hat k$<br>Area $=\\sqrt{(-1)^2+1^2+1^2}=\\sqrt3$"
     },
     {
       "n": 11,
@@ -147,7 +147,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "$|\\vec a+\\vec b|^2 = 1+1+2\\cos(\\pi/3) = 2+1=3$, so $|\\vec a+\\vec b|=\\sqrt3 > 1$."
+      "explanation": "Formula: $|\\vec a+\\vec b|^2=|\\vec a|^2+|\\vec b|^2+2|\\vec a||\\vec b|\\cos\\theta$, where $\\theta$ is the angle between the vectors.<br>Unit vectors have length 1, so $|\\vec a|=|\\vec b|=1$. Also $\\theta=\\dfrac{\\pi}{3}$ and $\\cos\\dfrac{\\pi}{3}=\\dfrac12$.<br>$|\\vec a+\\vec b|^2=1+1+2(1)(1)\\left(\\dfrac12\\right)=3$<br>$|\\vec a+\\vec b|=\\sqrt3\\approx1.73$<br>This is greater than 1."
     },
     {
       "n": 12,
@@ -160,7 +160,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "The vectors $\\vec a-\\vec b$, $\\vec b-\\vec c$, $\\vec c-\\vec a$ sum to zero, so they are coplanar and their scalar triple product is 0."
+      "explanation": "$[\\vec p\\ \\vec q\\ \\vec r]$ is the scalar triple product $\\vec p\\cdot(\\vec q\\times\\vec r)$. It gives the volume of the box (parallelepiped) made by the three vectors. If the vectors lie in one plane (coplanar), the volume is 0.<br>Add the three vectors: $(\\vec a-\\vec b)+(\\vec b-\\vec c)+(\\vec c-\\vec a)=\\vec 0$<br>So $\\vec c-\\vec a=-(\\vec a-\\vec b)-(\\vec b-\\vec c)$.<br>The third vector is made from the other two, so it lies in their plane. The three vectors are coplanar.<br>Hence $[\\vec a-\\vec b\\ \\ \\vec b-\\vec c\\ \\ \\vec c-\\vec a]=0$.<br>Do not mix this up with $[\\vec a+\\vec b\\ \\ \\vec b+\\vec c\\ \\ \\vec c+\\vec a]=2[\\vec a\\ \\vec b\\ \\vec c]$, which has plus signs."
     },
     {
       "n": 13,
@@ -173,7 +173,7 @@
       ],
       "answer": 1,
       "chapter": "Linear Programming",
-      "explanation": "Checking corner points of the feasible region, $3x+2y$ is largest at (2,0), giving value 6."
+      "explanation": "Corner point method: the maximum of a linear function over a bounded feasible region occurs at a corner point of the region.<br>The region $x+y\\le2$, $x\\ge0$, $y\\ge0$ is a triangle with corners $(0,0)$, $(2,0)$ and $(0,2)$.<br>Put each corner in $Z=3x+2y$:<br>At $(0,0)$: $Z=0$<br>At $(2,0)$: $Z=3(2)+2(0)=6$<br>At $(0,2)$: $Z=3(0)+2(2)=4$<br>The largest value is 6, at $(2,0)$."
     },
     {
       "n": 14,
@@ -200,7 +200,7 @@
       ],
       "answer": 3,
       "chapter": "Trigonometric Functions",
-      "explanation": "In the third quadrant cos x = -4/5. Since x/2 lies in the second quadrant, cos(x/2) is negative: $\\cos(x/2)=-\\sqrt{(1+\\cos x)/2}=-\\sqrt{(1/5)/2}=-1/\\sqrt{10}$."
+      "explanation": "Half angle formula: $\\cos\\dfrac{x}{2}=\\pm\\sqrt{\\dfrac{1+\\cos x}{2}}$. The sign depends on the quadrant of $\\dfrac{x}{2}$.<br>$\\tan x=\\dfrac34$ means opposite side 3 and adjacent side 4, so the hypotenuse is $\\sqrt{3^2+4^2}=5$.<br>$x$ is in the third quadrant, where cos is negative, so $\\cos x=-\\dfrac45$.<br>Divide $\\pi\\lt x\\lt\\dfrac{3\\pi}{2}$ by 2: $\\dfrac{\\pi}{2}\\lt\\dfrac{x}{2}\\lt\\dfrac{3\\pi}{4}$. This is the second quadrant, so $\\cos\\dfrac{x}{2}$ is negative.<br>$\\cos\\dfrac{x}{2}=-\\sqrt{\\dfrac{1-\\frac45}{2}}=-\\sqrt{\\dfrac{1}{10}}$<br>$\\cos\\dfrac{x}{2}=-\\dfrac{1}{\\sqrt{10}}$"
     },
     {
       "n": 16,
@@ -213,7 +213,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "Using projection formulas $b\\cos C = \\frac{a^2+b^2-c^2}{2a}$ and $c\\cos B=\\frac{a^2+c^2-b^2}{2a}$, so $a(b\\cos C-c\\cos B)=b^2-c^2$."
+      "explanation": "Cosine rule: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$ and $\\cos B=\\dfrac{a^2+c^2-b^2}{2ac}$, where $a, b, c$ are the sides opposite to angles $A, B, C$.<br>Open the bracket: $a(b\\cos C-c\\cos B)=ab\\cos C-ac\\cos B$<br>$ab\\cos C=\\dfrac{a^2+b^2-c^2}{2}$<br>$ac\\cos B=\\dfrac{a^2+c^2-b^2}{2}$<br>Subtract: $\\dfrac{a^2+b^2-c^2-a^2-c^2+b^2}{2}=\\dfrac{2b^2-2c^2}{2}$<br>The value is $b^2-c^2$."
     },
     {
       "n": 17,
@@ -226,7 +226,7 @@
       ],
       "answer": 0,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "This is a standard identity: whenever $|\\beta|=1$, $\\left|\\dfrac{\\beta-\\alpha}{1-\\bar\\alpha\\beta}\\right|=1$ for any complex $\\alpha$."
+      "explanation": "Facts needed: $\\beta\\bar\\beta=|\\beta|^2$, $|\\bar z|=|z|$ and $|z_1z_2|=|z_1||z_2|$, where $\\bar z$ is the conjugate of $z$.<br>Since $|\\beta|=1$, we have $\\beta\\bar\\beta=1$.<br>Put this in place of 1 in the denominator: $1-\\bar\\alpha\\beta=\\beta\\bar\\beta-\\bar\\alpha\\beta=\\beta(\\bar\\beta-\\bar\\alpha)$<br>Take the modulus: $|1-\\bar\\alpha\\beta|=|\\beta|\\,|\\overline{\\beta-\\alpha}|=1\\times|\\beta-\\alpha|$<br>So the numerator and the denominator have the same modulus.<br>$\\left|\\dfrac{\\beta-\\alpha}{1-\\bar\\alpha\\beta}\\right|=\\dfrac{|\\beta-\\alpha|}{|\\beta-\\alpha|}=1$"
     },
     {
       "n": 18,
@@ -239,7 +239,7 @@
       ],
       "answer": 3,
       "chapter": "Linear Inequalities",
-      "explanation": "|2x+3|<7 gives -10<2x<4, i.e. -5&lt;x<2, which is the same as 0&lt;x+5<7."
+      "explanation": "Rule: $|y|\\lt k$ means $-k\\lt y\\lt k$, for a positive number $k$.<br>Here $y=2x+3$ and $k=7$: $-7\\lt2x+3\\lt7$<br>Subtract 3 from every part: $-10\\lt2x\\lt4$<br>Divide by 2: $-5\\lt x\\lt2$<br>The options are in other forms, so add 5 to every part: $0\\lt x+5\\lt7$<br>This is the set $D=\\{x : 0\\lt x+5\\lt7\\}$."
     },
     {
       "n": 19,
@@ -252,7 +252,7 @@
       ],
       "answer": 2,
       "chapter": "Permutations and Combinations",
-      "explanation": "The first two digits are fixed as 6,7. The remaining 3 digits are chosen from the other 8 digits without repetition: $8\\times7\\times6=336$."
+      "explanation": "Multiplication principle: if one step can be done in $m$ ways and the next in $n$ ways, both together can be done in $m\\times n$ ways.<br>The number has 5 places. The first two are fixed as 6 and 7.<br>There are 10 digits from 0 to 9. After using 6 and 7, 8 digits are left.<br>Third place: 8 ways.<br>Fourth place: 7 ways, as no digit repeats.<br>Fifth place: 6 ways.<br>Total $=8\\times7\\times6=336$"
     },
     {
       "n": 20,
@@ -282,7 +282,7 @@
       ],
       "answer": 0,
       "chapter": "Sequences and Series",
-      "explanation": "The sum gives $\\dfrac{a}{1-r}=4$, so $a=4(1-r)$. The second term gives $ar=\\dfrac{3}{4}$, so $4r(1-r)=\\dfrac{3}{4}$, that is $16r^2-16r+3=0$. Hence $r=\\dfrac{1}{4}$ with $a=3$, or $r=\\dfrac{3}{4}$ with $a=1$. Only $a=3$, $r=\\dfrac{1}{4}$ is among the options.",
+      "explanation": "Sum of an infinite geometric series: $S=\\dfrac{a}{1-r}$ for $|r|\\lt1$, where $a$ is the first term and $r$ is the common ratio. The second term is $ar$.<br>Sum is 4: $\\dfrac{a}{1-r}=4$, so $a=4(1-r)$<br>Second term is $\\dfrac34$: $ar=\\dfrac34$<br>Put in $a$: $4r(1-r)=\\dfrac34$, which gives $16r^2-16r+3=0$<br>Factorise: $(4r-1)(4r-3)=0$, so $r=\\dfrac14$ or $r=\\dfrac34$<br>If $r=\\dfrac14$, $a=4\\times\\dfrac34=3$. If $r=\\dfrac34$, $a=4\\times\\dfrac14=1$.<br>Only $a=3$, $r=\\dfrac14$ is among the options.",
       "note": "the value of a in the fourth option is reconstructed; print illegible"
     },
     {
@@ -296,7 +296,7 @@
       ],
       "answer": 0,
       "chapter": "Straight Lines",
-      "explanation": "The line is $3x+5y-15=0$. Distance from (4,4): $\\dfrac{|12+20-15|}{\\sqrt{34}}=\\dfrac{17}{\\sqrt{34}}=\\sqrt{17/2}$.",
+      "explanation": "Intercept form of a line: $\\dfrac{x}{a}+\\dfrac{y}{b}=1$, where $a$ and $b$ are the cuts on the x-axis and y-axis.<br>Here $a=5$, $b=3$: $\\dfrac{x}{5}+\\dfrac{y}{3}=1$, so $3x+5y-15=0$<br>Distance of $(x_1,y_1)$ from the line $Ax+By+C=0$: $d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$<br>For $(4,4)$: $d=\\dfrac{|3(4)+5(4)-15|}{\\sqrt{3^2+5^2}}=\\dfrac{17}{\\sqrt{34}}$<br>Since $34=17\\times2$: $d=\\dfrac{17}{\\sqrt{17}\\sqrt2}=\\dfrac{\\sqrt{17}}{\\sqrt2}$<br>$d=\\sqrt{\\dfrac{17}{2}}$",
       "note": "The scanned paper is very faint here. Option 4 reads as a number over $\\sqrt{34}$; the numerator is hard to read and is taken as 15."
     },
     {
@@ -310,7 +310,7 @@
       ],
       "answer": 3,
       "chapter": "Conic Sections",
-      "explanation": "$(x+a)^2+(y+b)^2=a^2-b^2 \\Rightarrow x^2+y^2+2ax+2by+2b^2=0$."
+      "explanation": "Equation of a circle with centre $(h,k)$ and radius $r$: $(x-h)^2+(y-k)^2=r^2$<br>Here $h=-a$, $k=-b$ and $r^2=a^2-b^2$.<br>$(x+a)^2+(y+b)^2=a^2-b^2$<br>Expand: $x^2+2ax+a^2+y^2+2by+b^2=a^2-b^2$<br>Cancel $a^2$ and bring $-b^2$ to the left: $x^2+y^2+2ax+2by+2b^2=0$"
     },
     {
       "n": 24,
@@ -323,7 +323,7 @@
       ],
       "answer": 2,
       "chapter": "Conic Sections",
-      "explanation": "For $x^2=4ay$ with $a=3$, the latus rectum endpoints are $(\\pm6,3)$; area with vertex (0,0) is $\\dfrac12\\times12\\times3=18$ sq. units."
+      "explanation": "For the parabola $x^2=4ay$, the vertex is $(0,0)$ and the focus is $(0,a)$. The latus rectum is the chord through the focus perpendicular to the axis. Its ends are $(2a,a)$ and $(-2a,a)$.<br>Compare $x^2=12y$ with $x^2=4ay$: $4a=12$, so $a=3$.<br>The ends are $(6,3)$ and $(-6,3)$.<br>Base of the triangle $=6-(-6)=12$<br>Height $=$ distance of the vertex from the latus rectum $=3$<br>Area $=\\dfrac12\\times\\text{base}\\times\\text{height}=\\dfrac12\\times12\\times3=18$ sq. units"
     },
     {
       "n": 25,
@@ -336,7 +336,7 @@
       ],
       "answer": 1,
       "chapter": "Statistics",
-      "explanation": "CV $= \\dfrac{\\sigma}{\\bar x}\\times100 \\Rightarrow \\bar x = \\dfrac{21\\times100}{60}=35$."
+      "explanation": "Coefficient of variation: $CV=\\dfrac{\\sigma}{\\bar x}\\times100$, where $\\sigma$ is the standard deviation and $\\bar x$ is the arithmetic mean.<br>Put in $CV=60$ and $\\sigma=21$: $60=\\dfrac{21}{\\bar x}\\times100$<br>$\\bar x=\\dfrac{21\\times100}{60}=\\dfrac{2100}{60}$<br>$\\bar x=35$"
     },
     {
       "n": 26,
@@ -349,7 +349,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "A V-shaped graph like |x-1| is continuous everywhere but has a sharp corner (unequal one-sided derivatives) at the vertex x=1.",
+      "explanation": "Continuous at a point means the graph has no break there. Differentiable means the graph has one definite tangent there, so the slopes from the left and from the right are equal.<br>The graph is V-shaped with its vertex at $x=1$, like $y=|x-1|$.<br>You can draw it through $x=1$ without lifting the pen, so it is continuous there.<br>To the left of $x=1$ the line goes down (negative slope). To the right it goes up (positive slope).<br>The two slopes are not equal, so there is a sharp corner and no derivative at $x=1$.<br>So the function is continuous but not differentiable at $x=1$.",
       "figure": true,
       "img": "data/pyq/fig/2014-maths-q26.webp"
     },
@@ -364,7 +364,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\lim_{x\\to0}\\dfrac{3\\sin\\pi x}{5x}=\\dfrac{3\\pi}{5}$. For continuity, $2K=\\dfrac{3\\pi}{5}$, so $K=\\dfrac{3\\pi}{10}$."
+      "explanation": "A function is continuous at $x=0$ when $\\lim_{x\\to0}f(x)=f(0)$.<br>Standard limit: $\\lim_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1$<br>Multiply and divide by $\\pi$ to use it: $\\dfrac{3\\sin\\pi x}{5x}=\\dfrac{3\\pi}{5}\\times\\dfrac{\\sin\\pi x}{\\pi x}$<br>So $\\lim_{x\\to0}f(x)=\\dfrac{3\\pi}{5}\\times1=\\dfrac{3\\pi}{5}$<br>Given $f(0)=2K$, so $2K=\\dfrac{3\\pi}{5}$<br>$K=\\dfrac{3\\pi}{10}$"
     },
     {
       "n": 28,
@@ -377,7 +377,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "The graph of $b^x$ passes through (0,1), not (1,0), so statement (2) is not correct."
+      "explanation": "Any positive number to the power 0 is 1, so $f(0)=b^0=1$. The graph always passes through $(0,1)$.<br>At $x=1$, $f(1)=b^1=b$. As $b\\gt1$, this is never 0, so $(1,0)$ is not on the graph. This statement is the one that is not correct.<br>The point $(1,0)$ belongs to the graph of $\\log_b x$, which is why it looks familiar.<br>The other statements are true: $b^x$ is defined for every real $x$, its values are all the positive real numbers, and it gets very close to 0 when $x$ is a very large negative number."
     },
     {
       "n": 29,
@@ -390,7 +390,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Using product rule at x=1 where each factor equals 2: $y'(1) = 1\\cdot2\\cdot2 + 2\\cdot1\\cdot2\\cdot2 + 4\\cdot1\\cdot2\\cdot2 = 4+8+16=28$."
+      "explanation": "Product rule for three functions: $(uvw)'=u'vw+uv'w+uvw'$<br>Take $u=1+x$, $v=1+x^2$, $w=1+x^4$.<br>Derivatives: $u'=1$, $v'=2x$, $w'=4x^3$<br>At $x=1$: $u=v=w=2$ and $u'=1$, $v'=2$, $w'=4$<br>$\\dfrac{dy}{dx}=(1)(2)(2)+(2)(2)(2)+(2)(2)(4)$<br>$\\dfrac{dy}{dx}=4+8+16=28$"
     },
     {
       "n": 30,
@@ -403,7 +403,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Differentiating twice and simplifying the given combination yields the constant 2."
+      "explanation": "Here $y_1=\\dfrac{dy}{dx}$ and $y_2=\\dfrac{d^2y}{dx^2}$. We need $\\dfrac{d}{dx}(\\tan^{-1}x)=\\dfrac{1}{1+x^2}$.<br>By the chain rule: $y_1=2\\tan^{-1}x\\cdot\\dfrac{1}{1+x^2}$<br>Multiply by $(1+x^2)$: $(1+x^2)y_1=2\\tan^{-1}x$<br>Differentiate again, with the product rule on the left: $(1+x^2)y_2+2x\\,y_1=\\dfrac{2}{1+x^2}$<br>Multiply by $(1+x^2)$: $(x^2+1)^2y_2+2x(x^2+1)y_1=2$"
     },
     {
       "n": 31,
@@ -416,7 +416,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "Both functions are continuous and differentiable, so MVT holds (a). g(-2)=g(2)=0 so g satisfies Rolle's theorem, but f(-2)$\\neq$f(2) so f does not; hence only (a) and (c) are correct."
+      "explanation": "Mean value theorem (MVT) needs $f$ to be continuous on $[a,b]$ and differentiable on $(a,b)$. Rolle's theorem needs these two and also $f(a)=f(b)$.<br>$x^3$ and $x^3-4x$ are polynomials, so both are continuous and differentiable everywhere. Both satisfy MVT, so (a) is correct.<br>Now check the end values for Rolle's theorem.<br>$f(-2)=-8$ and $f(2)=8$. They are not equal, so $f$ does not satisfy it.<br>$g(-2)=-8+8=0$ and $g(2)=8-8=0$. They are equal, so $g$ satisfies it.<br>So (b) is wrong and (c) is correct. The answer is (a) and (c)."
     },
     {
       "n": 32,
@@ -445,7 +445,7 @@
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "explanation": "Since the denominator $\\to0$, the numerator must also $\\to0$ for a finite limit, so $f(1)-2=0$, giving $\\lim_{x\\to1}f(x)=2$."
+      "explanation": "Limit of a product: $\\lim(uv)=\\lim u\\times\\lim v$, when both limits exist.<br>Write $f(x)-2=\\dfrac{f(x)-2}{x^2-1}\\times(x^2-1)$<br>As $x\\to1$, the first factor tends to $\\pi$ (given).<br>The second factor tends to $1^2-1=0$.<br>So $\\lim_{x\\to1}[f(x)-2]=\\pi\\times0=0$<br>Hence $\\lim_{x\\to1}f(x)=2$<br>Quick way: if the denominator tends to 0 and the limit is finite, the numerator must also tend to 0."
     },
     {
       "n": 34,
@@ -473,7 +473,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "f'(x) = $x^{99}+x^{98}+\\ldots+x+1$, so f'(0) equals the constant term = 1."
+      "explanation": "Power rule: $\\dfrac{d}{dx}(x^n)=nx^{n-1}$. The derivative of a constant is 0.<br>For each term: $\\dfrac{d}{dx}\\left(\\dfrac{x^n}{n}\\right)=\\dfrac{nx^{n-1}}{n}=x^{n-1}$<br>So $\\dfrac{x^{100}}{100}$ gives $x^{99}$, and so on down to $\\dfrac{x^2}{2}$, which gives $x$. The term $x$ gives 1 and the constant 1 gives 0.<br>$f'(x)=x^{99}+x^{98}+\\ldots+x+1$<br>Put $x=0$: every term with $x$ becomes 0.<br>$f'(0)=1$"
     },
     {
       "n": 36,
@@ -486,7 +486,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Since f($e+\\pi-x$)=f(x), $\\int_e^\\pi xf(x)dx = \\dfrac{e+\\pi}{2}\\int_e^\\pi f(x)dx = \\dfrac{e+\\pi}{2}\\cdot\\dfrac{2}{e+\\pi}=1$."
+      "explanation": "Property of definite integrals: $\\int_a^b h(x)\\,dx=\\int_a^b h(a+b-x)\\,dx$<br>Let $I=\\int_e^\\pi x f(x)\\,dx$. Here $a+b=e+\\pi$.<br>Using the property: $I=\\int_e^\\pi(e+\\pi-x)f(e+\\pi-x)\\,dx$<br>Given $f(\\pi+e-x)=f(x)$, so $I=\\int_e^\\pi(e+\\pi-x)f(x)\\,dx$<br>Split it: $I=(e+\\pi)\\int_e^\\pi f(x)\\,dx-I$<br>$2I=(e+\\pi)\\times\\dfrac{2}{e+\\pi}=2$<br>$I=1$"
     },
     {
       "n": 37,
@@ -499,7 +499,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Differentiating the RHS and matching coefficients of cos x and sin x gives f(x)=2x+2 and g(x)=3(x-1)."
+      "explanation": "Integration is the reverse of differentiation, so the derivative of the right side must equal the function inside the integral.<br>By the product rule, the derivative of $f\\cos x+g\\sin x$ is $(f'+g)\\cos x+(g'-f)\\sin x$.<br>Match the coefficients: $f'+g=3x-1$ and $g'-f=1-2x$<br>$f$ and $g$ are linear, so let $f=ax+b$ and $g=cx+d$. Then $f'=a$ and $g'=c$.<br>First equation: $a+cx+d=3x-1$, so $c=3$ and $a+d=-1$<br>Second equation: $c-ax-b=1-2x$, so $a=2$ and $c-b=1$, which gives $b=2$<br>Then $d=-1-2=-3$<br>$g(x)=3x-3=3(x-1)$ and $f(x)=2x+2$. So the correct option is $g(x)=3(x-1)$."
     },
     {
       "n": 38,
@@ -512,7 +512,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Since $\\sec(-\\theta)-\\tan(-\\theta)=\\sec\\theta+\\tan\\theta=1/(\\sec\\theta-\\tan\\theta)$, $f(-\\theta)=-f(\\theta)$: the integrand is an odd function, so the integral over a symmetric interval is 0."
+      "explanation": "Property: $\\int_{-a}^{a}f(\\theta)\\,d\\theta=0$ when $f$ is an odd function, that is, when $f(-\\theta)=-f(\\theta)$.<br>Let $f(\\theta)=\\log(\\sec\\theta-\\tan\\theta)$.<br>$\\sec(-\\theta)=\\sec\\theta$ and $\\tan(-\\theta)=-\\tan\\theta$, so $f(-\\theta)=\\log(\\sec\\theta+\\tan\\theta)$<br>The identity $\\sec^2\\theta-\\tan^2\\theta=1$ gives $\\sec\\theta+\\tan\\theta=\\dfrac{1}{\\sec\\theta-\\tan\\theta}$<br>So $f(-\\theta)=\\log\\dfrac{1}{\\sec\\theta-\\tan\\theta}=-\\log(\\sec\\theta-\\tan\\theta)=-f(\\theta)$<br>$f$ is odd and the limits are $-\\dfrac{\\pi}{4}$ to $\\dfrac{\\pi}{4}$, so the integral is 0."
     },
     {
       "n": 39,
@@ -525,7 +525,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Writing the denominator as $1+\\cos^2x$ and noting $d(\\cos^2x)=-\\sin2x\\,dx$, the integral is $-\\log(1+\\cos^2x)+C$."
+      "explanation": "Rule used: $\\int\\dfrac{dt}{t}=\\log|t|+C$, after a substitution.<br>Rewrite the denominator with $\\sin^2x+\\cos^2x=1$: $\\sin^2x+2\\cos^2x=1+\\cos^2x$<br>Let $t=1+\\cos^2x$.<br>Then $dt=2\\cos x(-\\sin x)\\,dx=-\\sin2x\\,dx$, because $\\sin2x=2\\sin x\\cos x$.<br>So $\\sin2x\\,dx=-dt$<br>The integral becomes $-\\int\\dfrac{dt}{t}=-\\log|t|+C$<br>$=-\\log(1+\\cos^2x)+C$"
     },
     {
       "n": 40,
@@ -538,7 +538,7 @@
       ],
       "answer": 1,
       "chapter": "Relations and Functions",
-      "explanation": "R is reflexive ($|a-a|=0\\le1$) and symmetric ($|a-b|=|b-a|$), but not transitive (e.g. $|1-2|\\le1,|2-3|\\le1$ but $|1-3|=2>1$)."
+      "explanation": "Reflexive means $aRa$ for every $a$. Symmetric means $aRb$ gives $bRa$. Transitive means $aRb$ and $bRc$ together give $aRc$.<br>Here $aRb$ means the distance between $a$ and $b$ is at most 1.<br>Reflexive: $|a-a|=0\\le1$, so yes.<br>Symmetric: $|a-b|=|b-a|$, so if one is at most 1, so is the other. Yes.<br>Transitive: take 1, 2, 3. $|1-2|=1$ and $|2-3|=1$, so $1R2$ and $2R3$. But $|1-3|=2\\gt1$, so 1 is not related to 3. No.<br>So R is reflexive and symmetric but not transitive."
     },
     {
       "n": 41,
@@ -551,7 +551,7 @@
       ],
       "answer": 2,
       "chapter": "Relations and Functions",
-      "explanation": "a*b=1+ab=b*a so it's commutative. But $(a*b)*c=1+(1+ab)c \\neq a*(b*c)=1+a(1+bc)$ in general, so it is not associative."
+      "explanation": "Commutative means $a*b=b*a$. Associative means $(a*b)*c=a*(b*c)$.<br>Commutative: $a*b=1+ab$ and $b*a=1+ba$. These are equal because $ab=ba$. Yes.<br>Associative: $(a*b)*c=(1+ab)*c=1+(1+ab)c=1+c+abc$<br>$a*(b*c)=a*(1+bc)=1+a(1+bc)=1+a+abc$<br>These are equal only when $a=c$, so it is not associative. For example, with $a=1, b=1, c=2$ we get 5 and 4.<br>So * is commutative but not associative."
     },
     {
       "n": 42,
@@ -564,7 +564,7 @@
       ],
       "answer": 3,
       "chapter": "Relations and Functions",
-      "explanation": "Every natural number appears as an image (onto), but f(1)=1=f(2), so it is not one-one."
+      "explanation": "One-one means different inputs give different outputs. Onto means every element of the codomain (here N) is the output of some input.<br>One-one: $f(1)=\\dfrac{1+1}{2}=1$ because 1 is odd. $f(2)=\\dfrac{2}{2}=1$ because 2 is even.<br>Two different inputs give the same output 1, so $f$ is not one-one.<br>Onto: take any natural number $m$. The number $2m$ is even, so $f(2m)=\\dfrac{2m}{2}=m$.<br>Every $m$ in N is an output, so $f$ is onto.<br>So $f$ is onto but not one-one."
     },
     {
       "n": 43,
@@ -577,7 +577,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "The reflection of f in y=x is its inverse: from $y=(x+1)^2$, $x=\\sqrt y-1$, so $g(x)=\\sqrt x-1$."
+      "explanation": "Fact: the reflection of the graph of $f$ in the line $y=x$ is the graph of the inverse function $f^{-1}$. So $g=f^{-1}$.<br>Write $y=(x+1)^2$ and solve for $x$.<br>Take the square root: $x+1=\\pm\\sqrt y$<br>Given $x\\ge-1$, so $x+1\\ge0$. We keep only the positive root: $x+1=\\sqrt y$<br>$x=\\sqrt y-1$<br>Interchange $x$ and $y$: $g(x)=\\sqrt x-1$<br>The option $-\\sqrt x-1$ comes from the negative root, which is not allowed here."
     },
     {
       "n": 44,
@@ -604,7 +604,7 @@
       ],
       "answer": 1,
       "chapter": "Sets",
-      "explanation": "Students playing at least one game = 25+20-10=35. Students playing neither = 60-35=25."
+      "explanation": "Formula for two sets: $n(C\\cup T)=n(C)+n(T)-n(C\\cap T)$. Here $C$ is the set of cricket players, $T$ is the set of tennis players, $C\\cup T$ is those who play at least one game and $C\\cap T$ is those who play both.<br>We subtract the 10 who play both because they are counted twice.<br>$n(C\\cup T)=25+20-10=35$<br>Neither $=$ total $-\\,n(C\\cup T)=60-35$<br>Neither $=25$"
     },
     {
       "n": 46,
@@ -617,7 +617,7 @@
       ],
       "answer": 3,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "The bracketed sine expression simplifies to $\\sin(\\pi/4+\\sin^{-1}x)$, so the angle inside tan reduces to $\\pi/4$, giving $\\tan(\\pi/4)=1$."
+      "explanation": "Formula: $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$<br>Let $\\sin^{-1}x=\\theta$. Then $x=\\sin\\theta$ and $\\sqrt{1-x^2}=\\cos\\theta$.<br>Also $\\dfrac{1}{\\sqrt2}=\\cos\\dfrac{\\pi}{4}=\\sin\\dfrac{\\pi}{4}$.<br>$\\dfrac{x}{\\sqrt2}+\\dfrac{\\sqrt{1-x^2}}{\\sqrt2}=\\sin\\theta\\cos\\dfrac{\\pi}{4}+\\cos\\theta\\sin\\dfrac{\\pi}{4}=\\sin\\left(\\theta+\\dfrac{\\pi}{4}\\right)$<br>Since $0\\le x\\le\\dfrac12$, $\\theta$ is from 0 to $\\dfrac{\\pi}{6}$. So $\\theta+\\dfrac{\\pi}{4}$ is less than $\\dfrac{\\pi}{2}$, and $\\sin^{-1}$ gives back $\\theta+\\dfrac{\\pi}{4}$.<br>The expression is $\\tan\\left[\\theta+\\dfrac{\\pi}{4}-\\theta\\right]=\\tan\\dfrac{\\pi}{4}=1$<br>Quick check: put $x=0$. It gives $\\tan\\left(\\sin^{-1}\\dfrac{1}{\\sqrt2}\\right)=1$."
     },
     {
       "n": 47,
@@ -630,7 +630,7 @@
       ],
       "answer": 0,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "Let $\\theta=\\sin^{-1}0.8$, so $\\cos\\theta=0.6$. Then $\\sin2\\theta=2(0.8)(0.6)=0.96$."
+      "explanation": "Double angle formula: $\\sin2\\theta=2\\sin\\theta\\cos\\theta$<br>Let $\\theta=\\sin^{-1}0.8$, so $\\sin\\theta=0.8$.<br>From $\\sin^2\\theta+\\cos^2\\theta=1$: $\\cos\\theta=\\sqrt{1-0.64}=\\sqrt{0.36}=0.6$<br>$\\cos\\theta$ is positive because $\\sin^{-1}0.8$ lies between 0 and $\\dfrac{\\pi}{2}$.<br>$\\sin2\\theta=2\\times0.8\\times0.6=0.96$<br>The option sin 1.6° is a trap: $2\\sin^{-1}0.8$ is not $1.6$, because 0.8 is the sine of the angle and not the angle."
     },
     {
       "n": 48,
@@ -643,7 +643,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "A' is $4\\times3$. For A'B to be defined B must have 3 rows; for BA' to be defined B must have 4 columns, so B is $3\\times4$."
+      "explanation": "Rule: the product $PQ$ is defined only when the number of columns of $P$ equals the number of rows of $Q$.<br>$A'$ is the transpose of $A$ (rows and columns interchanged). $A$ is $3\\times4$, so $A'$ is $4\\times3$.<br>Let $B$ be of the type $m\\times n$.<br>$A'B$ is defined: columns of $A'$ $=$ rows of $B$, so $m=3$.<br>$BA'$ is defined: columns of $B$ $=$ rows of $A'$, so $n=4$.<br>So $B$ is of the type $3\\times4$."
     },
     {
       "n": 49,
@@ -656,7 +656,7 @@
       ],
       "answer": 0,
       "chapter": "Matrices",
-      "explanation": "The symmetric part is $\\tfrac12(A+A^T) = \\begin{pmatrix}1&4&3\\\\4&8&0\\\\3&0&7\\end{pmatrix}$."
+      "explanation": "Any square matrix $A$ can be written as a symmetric part plus a skew-symmetric part. The symmetric part is $\\dfrac12(A+A')$, where $A'$ is the transpose (rows written as columns).<br>$A'=\\begin{pmatrix}1&6&2\\\\2&8&-2\\\\4&2&7\\end{pmatrix}$<br>$A+A'=\\begin{pmatrix}2&8&6\\\\8&16&0\\\\6&0&14\\end{pmatrix}$<br>Divide each entry by 2: $\\begin{pmatrix}1&4&3\\\\4&8&0\\\\3&0&7\\end{pmatrix}$<br>Quick check: the diagonal must stay $1, 8, 7$ and the matrix must be symmetric. Only this option fits both."
     },
     {
       "n": 50,
@@ -669,7 +669,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "A(adj A)=|A|I, so |A|=10. For a 3x3 matrix, $|\\text{adj }A|=|A|^{n-1}=10^2=100$."
+      "explanation": "Two results are needed for a square matrix $A$ of order $n$: $A(\\text{adj }A)=|A|\\,I$ and $|\\text{adj }A|=|A|^{n-1}$. Here adj $A$ is the adjoint, $|A|$ is the determinant and $I$ is the identity matrix.<br>Given $A(\\text{adj }A)=10\\,I$. Compare with the first result: $|A|=10$<br>The order is $n=3$.<br>$|\\text{adj }A|=10^{3-1}=10^2=100$"
     },
     {
       "n": 51,
@@ -696,7 +696,7 @@
       ],
       "answer": 0,
       "chapter": "Determinants",
-      "explanation": "For a diagonal matrix, the inverse is the diagonal matrix of reciprocals: $\\text{diag}(1/2,1/3,1/4)$."
+      "explanation": "The inverse $A^{-1}$ is the matrix for which $AA^{-1}=I$, where $I$ is the identity matrix (1 on the diagonal, 0 elsewhere).<br>$A$ is a diagonal matrix. When two diagonal matrices are multiplied, the diagonal entries multiply one by one.<br>So each diagonal entry of $A^{-1}$ must be the reciprocal of the entry in $A$:<br>$2\\times\\dfrac12=1$, $3\\times\\dfrac13=1$, $4\\times\\dfrac14=1$<br>$A^{-1}=\\begin{pmatrix}\\frac12&0&0\\\\0&\\frac13&0\\\\0&0&\\frac14\\end{pmatrix}$"
     },
     {
       "n": 53,
@@ -709,7 +709,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "Since a, b, c are in A.P. ($2b=a+c$), applying $R_1-2R_2+R_3$ produces a zero row (columns 1,2 always give 0, and column 3 gives $a-2b+c=0$), making the determinant 0."
+      "explanation": "Facts needed: if $a, b, c$ are in A.P., then $b-a=c-b$, so $a+c=2b$. Also, a row operation such as $R_1\\to R_1+R_3-2R_2$ does not change a determinant, and a determinant with a row of zeros is 0.<br>Apply $R_1\\to R_1+R_3-2R_2$:<br>First column: $(x+2)+(x+6)-2(x+4)=0$<br>Second column: $(x+3)+(x+7)-2(x+5)=0$<br>Third column: $(x+a)+(x+c)-2(x+b)=a+c-2b=0$<br>The first row is now $0, 0, 0$, so the value of the determinant is 0."
     },
     {
       "n": 54,
@@ -736,7 +736,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "A=$\\pi r^2$, so $dA/dt = 2\\pi r\\,dr/dt = 2\\pi(8)(5)=80\\pi$ cm$^2$/s."
+      "explanation": "Area of a circle: $A=\\pi r^2$, where $r$ is the radius.<br>Both $A$ and $r$ change with time $t$, so differentiate with respect to $t$ using the chain rule: $\\dfrac{dA}{dt}=2\\pi r\\,\\dfrac{dr}{dt}$<br>$\\dfrac{dr}{dt}$ is the speed at which the radius grows, which is 5 cm/s.<br>Put in $r=8$ cm: $\\dfrac{dA}{dt}=2\\pi\\times8\\times5$<br>$\\dfrac{dA}{dt}=80\\pi$ cm$^2$/s"
     },
     {
       "n": 56,
@@ -749,7 +749,7 @@
       ],
       "answer": 3,
       "chapter": "Application of Derivatives",
-      "explanation": "Area dug $=\\int_0^t\\frac{2}{\\sqrt t}\\,dt = 4\\sqrt t$. Setting $4\\sqrt t=40$ gives $\\sqrt t=10$, so $t=100$ minutes."
+      "explanation": "The rate of digging is the derivative of the area: $\\dfrac{dA}{dt}=\\dfrac{2}{\\sqrt t}$, where $A$ is the area dug in $t$ minutes. To get the area, integrate the rate.<br>Power rule: $\\int t^n\\,dt=\\dfrac{t^{n+1}}{n+1}$. Here $\\dfrac{1}{\\sqrt t}=t^{-1/2}$.<br>$A=\\int_0^t2t^{-1/2}\\,dt=2\\times\\dfrac{t^{1/2}}{1/2}=4\\sqrt t$<br>Put $A=40$: $4\\sqrt t=40$, so $\\sqrt t=10$<br>$t=10^2=100$ minutes"
     },
     {
       "n": 57,
@@ -762,7 +762,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Integrals",
-      "explanation": "Area $=\\int_1^2 mx\\,dx = m\\left(\\dfrac{4-1}{2}\\right)=\\dfrac{3m}{2}=6 \\Rightarrow m=4$."
+      "explanation": "Area between a curve $y=f(x)$ and the x-axis from $x=a$ to $x=b$ is $\\int_a^b y\\,dx$, when the curve is above the axis.<br>Here $y=mx$, $a=1$, $b=2$.<br>Area $=\\int_1^2mx\\,dx=m\\left[\\dfrac{x^2}{2}\\right]_1^2$<br>$=m\\left(\\dfrac{4}{2}-\\dfrac{1}{2}\\right)=\\dfrac{3m}{2}$<br>Given area is 6: $\\dfrac{3m}{2}=6$<br>$m=\\dfrac{12}{3}=4$"
     },
     {
       "n": 58,
@@ -775,7 +775,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Integrals",
-      "explanation": "Area $=\\int_0^1(\\sqrt x - x^2)\\,dx = \\left[\\dfrac{2}{3}x^{3/2}-\\dfrac{x^3}{3}\\right]_0^1=\\dfrac23-\\dfrac13=\\dfrac13$."
+      "explanation": "Area between two curves: $\\int_a^b(\\text{upper curve}-\\text{lower curve})\\,dx$, where $a$ and $b$ are the x-values at which the curves meet.<br>To find where they meet, put $y=x^2$ in $x=y^2$: $x=x^4$, so $x(x^3-1)=0$ and $x=0$ or $x=1$.<br>Between 0 and 1, the upper curve is $y=\\sqrt x$ (from $x=y^2$) and the lower curve is $y=x^2$.<br>Area $=\\int_0^1(\\sqrt x-x^2)\\,dx=\\left[\\dfrac23x^{3/2}-\\dfrac{x^3}{3}\\right]_0^1$<br>$=\\dfrac23-\\dfrac13=\\dfrac13$ sq. units"
     },
     {
       "n": 59,
@@ -788,7 +788,7 @@
       ],
       "answer": 3,
       "chapter": "Differential Equations",
-      "explanation": "Writing $p=dy/dx$ and clearing the fraction gives $xp^2-yp+2=0$, a first order equation of degree 2."
+      "explanation": "Order is the order of the highest derivative in the equation. Degree is the power of that highest derivative, after the equation is cleared of fractions and roots in the derivatives.<br>The only derivative is $\\dfrac{dy}{dx}$, a first derivative, so the order is 1.<br>There is a derivative in a denominator, so multiply every term by $\\dfrac{dy}{dx}$:<br>$y\\dfrac{dy}{dx}=x\\left(\\dfrac{dy}{dx}\\right)^2+2$<br>The highest power of $\\dfrac{dy}{dx}$ is now 2, so the degree is 2.<br>Order and degree are 1, 2. The option 1, 1 is tempting if you do not clear the fraction first."
     },
     {
       "n": 60,

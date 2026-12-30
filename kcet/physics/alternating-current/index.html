@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>Voltage leads the current by 90°</li><li>Current leads the voltage by 90°</li><li>Voltage and current are in same phase with each other</li><li>Current leads the voltage by 180°</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Voltage and current are in same phase with each other</p>
-<div>For a pure resistor, current and voltage reach their peak and zero values simultaneously, i.e., they are in phase.</div>
+<div>Let the AC source voltage be $V = V_m\sin\omega t$, where $V_m$ is the peak voltage.<br>A resistor obeys Ohm's law at every instant: $I = \dfrac{V}{R} = \dfrac{V_m}{R}\sin\omega t$<br>Both $V$ and $I$ contain the same $\sin\omega t$. They become zero together and reach their peaks together.<br>So voltage and current are in the same phase.<br>A 90° difference occurs for a pure inductor (voltage leads) or a pure capacitor (current leads).</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>AC voltage and AC current</li><li>AC voltage and DC current</li><li>DC voltage and DC current</li><li>DC voltage and AC current</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> AC voltage and AC current</p>
-<div>Domestic mains supply an alternating voltage which drives an alternating current through the load.</div>
+<div>AC (alternating current) changes its direction again and again. DC (direct current) flows in one direction only.<br>The mains supply comes from AC generators, which give a voltage that varies as a sine wave: $V=V_0\sin\omega t$. In India it is 220 V, 50 Hz.<br>When this voltage is applied to a load, the current changes direction with it, so the current is also alternating.<br>AC is used because a transformer can step its voltage up or down, which reduces power loss in long distance lines.<br>So both the voltage and the current are AC.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>$\pi$</li><li>$\dfrac{\pi}{4}$</li><li>$\dfrac{\pi}{2}$</li><li>zero</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> zero</p>
-<div>At resonance the impedance of a series LCR circuit is purely resistive, so voltage and current are in phase (phase difference zero).</div>
+<div>In a series LCR circuit the phase difference $\phi$ between voltage and current is given by $\tan\phi=\dfrac{X_L-X_C}{R}$, where $X_L$ is the inductive reactance, $X_C$ is the capacitive reactance and $R$ is the resistance.<br>Resonance is the condition $X_L=X_C$.<br>So $\tan\phi=\dfrac{0}{R}=0$ and $\phi=0$.<br>The circuit behaves like a pure resistor, so voltage and current are in phase. The phase difference is zero.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>$\sqrt{\dfrac{i_1^2+i_2^2}{2}}$</li><li>$\dfrac{i_1+i_2}{\sqrt2}$</li><li>$\sqrt{\dfrac{i_1^2+i_2^2}{\sqrt2}}$</li><li>$\dfrac{i_1-i_2}{\sqrt2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\sqrt{\dfrac{i_1^2+i_2^2}{2}}$</p>
-<div>For two out-of-phase sinusoidal components of the same frequency, the rms value combines as $\sqrt{\dfrac{i_1^2+i_2^2}{2}}$.</div>
+<div>The rms current is the square root of the average of $i^2$ over one cycle: $i_{rms}=\sqrt{\overline{i^2}}$<br>Squaring: $i^2=i_1^2\sin^2\omega t+i_2^2\cos^2\omega t+2i_1i_2\sin\omega t\cos\omega t$<br>Over one full cycle, the average of $\sin^2\omega t$ is $\dfrac{1}{2}$, the average of $\cos^2\omega t$ is $\dfrac{1}{2}$, and the average of $\sin\omega t\cos\omega t$ is 0.<br>$\overline{i^2}=\dfrac{i_1^2}{2}+\dfrac{i_2^2}{2}=\dfrac{i_1^2+i_2^2}{2}$<br>$i_{rms}=\sqrt{\dfrac{i_1^2+i_2^2}{2}}$<br>Quick way: sine and cosine differ in phase by $90^\circ$, so the peak current is $\sqrt{i_1^2+i_2^2}$. Divide it by $\sqrt2$ to get the rms value.</div>
 </div></details>
 </article>
 <article class="q">
@@ -166,7 +166,7 @@
 <ol class="opts" type="A"><li>90V, 2A</li><li>0V, 2A</li><li>90V, 1A</li><li>0V, 1A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 0V, 2A</p>
-<div>Since X$_L$=X$_C$, the series L-C branch is at resonance and has zero net impedance, i.e. it behaves as a short circuit; the voltmeter, connected across this short, reads 0 V. The full source voltage then drops across R alone, so the ammeter reads I = 90V/45$\Omega$ = 2 A.</div>
+<div>Impedance of a series L-C-R circuit: $Z=\sqrt{R^2+(X_L-X_C)^2}$, where $R$ is the resistance, $X_L$ is the inductive reactance and $X_C$ is the capacitive reactance.<br>Here $X_L=X_C=4\ \Omega$, so $X_L-X_C=0$. This is resonance.<br>$Z=R=45\ \Omega$<br>Ammeter: $I=\dfrac VZ=\dfrac{90}{45}=2$ A<br>Voltmeter: the voltages across L and C are opposite in phase, so they subtract.<br>$V_{LC}=I(X_L-X_C)=2\times0=0$ V<br>The readings are 0 V and 2 A.</div>
 </div></details>
 </article>
 </section>

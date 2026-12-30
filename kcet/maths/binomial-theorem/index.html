@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>8</li><li>6</li><li>7</li><li>9</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 7</p>
-<div>Number of terms = 3n+1 = 22, so n = 7.</div>
+<div>Fact: the expansion of $(a + b)^m$ has $m + 1$ terms, one more than the power.<br>Here the power is $m = 3n$, so the number of terms is $3n + 1$.<br>$3n + 1 = 22$<br>$3n = 21$<br>$n = 7$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>$\dfrac{n(n+1)}{2}$</li><li>$\dfrac{n}{2}$</li><li>$\dfrac{n+1}{2}$</li><li>$3n(n+1)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{n(n+1)}{2}$</p>
-<div>Since $\dfrac{C_r}{C_{r-1}}=\dfrac{n-r+1}{r}$, the $r$-th term $r\cdot\dfrac{C_r}{C_{r-1}}=n-r+1$. Summing $r=1$ to $n$ gives $n+(n-1)+\dots+1=\dfrac{n(n+1)}{2}$.</div>
+<div>Here $C_r={}^nC_r=\dfrac{n!}{r!(n-r)!}$. The ratio of two neighbouring coefficients is $\dfrac{C_r}{C_{r-1}}=\dfrac{n-r+1}{r}$.<br>The $r$-th term of the series is $r\cdot\dfrac{C_r}{C_{r-1}}=r\cdot\dfrac{n-r+1}{r}=n-r+1$.<br>For $r=1$ the term is $n$, for $r=2$ it is $n-1$, and for $r=n$ it is $1$.<br>Sum $=n+(n-1)+\dots+2+1$, the sum of the first $n$ natural numbers.<br>So the sum is $\dfrac{n(n+1)}{2}$.<br>Quick check with $n=2$: $\dfrac{2}{1}+2\cdot\dfrac{1}{2}=3$, and $\dfrac{2\times3}{2}=3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>12</li><li>10</li><li>8</li><li>14</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 12</p>
-<div>Middle term (r = n/2) has exponent of x equal to $2n-3r = n/2$. Setting $n/2 = 6$ gives $n=12$, and $\binom{12}{6}=924$ confirms it.</div>
+<div>General term of $(a+b)^n$: $T_{r+1} = \binom{n}{r}a^{n-r}b^r$.<br>Here $a = x^2$ and $b = \dfrac{1}{x} = x^{-1}$, so:<br>$T_{r+1} = \binom{n}{r}x^{2(n-r)}x^{-r} = \binom{n}{r}x^{2n-3r}$<br>When $n$ is even there are $n+1$ terms, and the middle one has $r = \dfrac{n}{2}$.<br>Power of $x$ in the middle term: $2n - \dfrac{3n}{2} = \dfrac{n}{2}$<br>The middle term is $924x^6$, so $\dfrac{n}{2} = 6$ and $n = 12$.<br>Check: $\binom{12}{6} = 924$, which matches.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>66</li><li>142</li><li>11</li><li>110</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 66</p>
-<div>Number of terms $=\binom{10+2}{2}=\binom{12}{2}=66$.</div>
+<div>The number of terms in $(x+y+z)^n$ is ${}^{n+2}C_2=\dfrac{(n+1)(n+2)}{2}$.<br>Reason: each term has the form $x^ay^bz^c$ with $a+b+c=n$. If $a$ is fixed, $b$ can be $0,1,\ldots,n-a$, which gives $n-a+1$ terms.<br>Adding for $a=0,1,\ldots,n$ gives $(n+1)+n+\cdots+1=\dfrac{(n+1)(n+2)}{2}$.<br>Put $n=10$: $\dfrac{11\times12}{2}=66$.<br>The option $11$ is the number of terms for two variables, as in $(x+y)^{10}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>0</li><li>13</li><li>26</li><li>50</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 13</p>
-<div>Only the odd-power terms in $y^2$ survive the subtraction, giving the 13 terms corresponding to odd $k=1,3,\dots,25$.</div>
+<div>Binomial theorem: $(a+b)^n$ has the terms $^nC_k\,a^{n-k}b^k$ for $k=0,1,\dots,n$. In $(a-b)^n$ the terms with odd $k$ get a minus sign.<br>Here $a=x^2,\ b=y^2,\ n=25$.<br>On subtracting, the terms with even $k$ are the same in both expansions, so they cancel.<br>The terms with odd $k$ have opposite signs, so they double: $2\left[{}^{25}C_1a^{24}b+{}^{25}C_3a^{22}b^3+\cdots+{}^{25}C_{25}b^{25}\right]$.<br>The odd values $k=1,3,5,\dots,25$ number $\dfrac{25+1}{2}=13$.<br>So there are 13 terms.</div>
 </div></details>
 </article>
 </section>

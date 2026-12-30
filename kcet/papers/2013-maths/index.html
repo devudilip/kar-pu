@@ -40,7 +40,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{2}$</li><li>$\dfrac{\pi}{6}$</li><li>0</li><li>$\dfrac{5\pi}{6}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{5\pi}{6}$</p>
-<div>Comparing coefficients gives $A=1,B=0,C=2$, so $\sin^{-1}1+\tan^{-1}0+\sec^{-1}2=\pi/2+0+\pi/3=5\pi/6$.</div>
+<div>Partial fractions: multiply both sides by $x(x^2+1)$ to remove the denominators.<br>$x^2+2x+1=A(x^2+1)+(Bx+C)x=(A+B)x^2+Cx+A$<br>Compare constants: $A=1$.<br>Compare $x$ terms: $C=2$.<br>Compare $x^2$ terms: $A+B=1$, so $B=0$.<br>Inverse values: $\sin^{-1}1=\dfrac{\pi}{2}$, $\tan^{-1}0=0$, $\sec^{-1}2=\dfrac{\pi}{3}$ (since $\sec\dfrac{\pi}{3}=2$).<br>Sum $=\dfrac{\pi}{2}+0+\dfrac{\pi}{3}=\dfrac{5\pi}{6}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -49,7 +49,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2^{n+1}}{n+2}+1$</li><li>$\dfrac{2^{n+1}}{n+2}-1$</li><li>$\dfrac{2^{n+1}}{n+2}+2$</li><li>$\dfrac{2^{n+1}}{n+2}-2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{2^{n+1}}{n+2}-1$</p>
-<div>The general term telescopes as $b_{k+1}-b_k$ with $b_k=\dfrac{2^k}{k+1}$, giving the sum $\dfrac{2^{n+1}}{n+2}-1$.</div>
+<div>Method of differences: write each term as a difference, so that the middle terms cancel when we add.<br>The $k$th term is $T_k=\dfrac{k\cdot2^k}{(k+1)(k+2)}$.<br>Partial fractions give $\dfrac{k}{(k+1)(k+2)}=\dfrac{2}{k+2}-\dfrac{1}{k+1}$.<br>So $T_k=\dfrac{2^{k+1}}{k+2}-\dfrac{2^k}{k+1}$.<br>Adding from $k=1$ to $n$, only the last first part and the first second part remain.<br>$S_n=\dfrac{2^{n+1}}{n+2}-\dfrac{2^1}{2}=\dfrac{2^{n+1}}{n+2}-1$<br>Quick check with $n=1$: first term $=\dfrac13$, and $\dfrac{4}{3}-1=\dfrac13$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -58,7 +58,7 @@
 <ol class="opts" type="A"><li>9c</li><li>18c</li><li>27c</li><li>-27c</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> -27c</p>
-<div>The middle root equals $-a/3$; substituting into the cubic and simplifying gives $2a^3-9ab=-27c$.</div>
+<div>Sum of roots of $x^3+ax^2+bx+c=0$ is $-a$.<br>Take the roots in A.P. as $p-d,\ p,\ p+d$, where $d$ is the common difference.<br>Sum $=3p=-a$, so the middle root is $p=-\dfrac{a}{3}$.<br>A root satisfies the equation, so put $x=-\dfrac{a}{3}$:<br>$-\dfrac{a^3}{27}+\dfrac{a^3}{9}-\dfrac{ab}{3}+c=0$<br>Multiply by 27: $-a^3+3a^3-9ab+27c=0$.<br>So $2a^3-9ab=-27c$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -67,7 +67,7 @@
 <ol class="opts" type="A"><li>7</li><li>5</li><li>6</li><li>9</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 7</p>
-<div>$\sum(k+1)\binom{n}{k}=n\cdot2^{n-1}+2^n=2^{n-1}(n+2)=576$ gives $n=7$.</div>
+<div>Here $C_k$ means $\binom{n}{k}$. Two standard sums are needed:<br>$C_0+C_1+\ldots+C_n=2^n$<br>$1\cdot C_1+2\cdot C_2+\ldots+n\cdot C_n=n\cdot2^{n-1}$<br>The general term $(k+1)C_k=k\,C_k+C_k$, so the given series is the sum of these two.<br>Series $=n\cdot2^{n-1}+2^n=2^{n-1}(n+2)$<br>So $2^{n-1}(n+2)=576=64\times9=2^6\times9$.<br>With $n=7$: $2^6\times9=576$, which matches. So $n=7$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -76,7 +76,7 @@
 <ol class="opts" type="A"><li>$(\sim r)\to(\sim p)\vee q$</li><li>$(\sim p)\vee q\to(\sim r)$</li><li>$r\to p\wedge(\sim q)$</li><li>$(\sim p)\vee(\sim q)\to r$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(\sim p)\vee q\to(\sim r)$</p>
-<div>Negating both the hypothesis and conclusion of $(p\wedge\sim q)\to r$ gives $(\sim p\vee q)\to\sim r$.</div>
+<div>The inverse of $P\to Q$ is $(\sim P)\to(\sim Q)$: negate both parts and keep the order.<br>Here $P=p\wedge\sim q$ and $Q=r$.<br>De Morgan's law: to negate an 'and', negate each part and change $\wedge$ to $\vee$.<br>$\sim(p\wedge\sim q)=(\sim p)\vee q$<br>So the inverse is $(\sim p)\vee q\to(\sim r)$.<br>Do not mix it up with $(\sim r)\to(\sim p)\vee q$, which is the contrapositive (negated and also reversed).</div>
 </div></details>
 </article>
 <article class="q">
@@ -85,7 +85,7 @@
 <ol class="opts" type="A"><li>$\{0\}$</li><li>$\{0,-1\}$</li><li>$\{0,\pm\sin1\}$</li><li>$\{0,-\sin1\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\{0,-\sin1\}$</p>
-<div>$[x]=0$ for $0\le x<\pi/4$ giving $\sin0=0$, and $[x]=-1$ for $-\pi/4\lt x<0$ giving $\sin(-1)=-\sin1$.</div>
+<div>$[x]$ is the greatest integer less than or equal to $x$. Note that $\dfrac{\pi}{4}\approx0.785$, which is less than 1.<br>For $0\le x\lt\dfrac{\pi}{4}$: $[x]=0$, so $f(x)=\sin0=0$.<br>For $-\dfrac{\pi}{4}\lt x\lt0$: $[x]=-1$, so $f(x)=\sin(-1)=-\sin1$, because $\sin(-\theta)=-\sin\theta$.<br>The range is the set of all values taken: $\{0,-\sin1\}$.<br>The option $\{0,-1\}$ is a trap: $-1$ is the value of $[x]$, not of $\sin[x]$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -94,7 +94,7 @@
 <ol class="opts" type="A"><li>-7</li><li>-2</li><li>7</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> -7</p>
-<div>The coefficient of y must vanish: $-7-\lambda=0\Rightarrow\lambda=-7$.</div>
+<div>A line parallel to the y-axis has the form $x=$ constant, so its equation has no $y$ term.<br>Collect terms: $(6+3\lambda)x+(-7-\lambda)y+(8+5\lambda)=0$.<br>Coefficient of $y$ must be zero: $-7-\lambda=0$.<br>So $\lambda=-7$.<br>Check: the coefficient of $x$ is $6-21=-15$, which is not zero, so it is a valid line.</div>
 </div></details>
 </article>
 <article class="q">
@@ -103,7 +103,7 @@
 <ol class="opts" type="A"><li>$90°$</li><li>$\alpha$</li><li>$\dfrac{\alpha}{2}$</li><li>$2\alpha$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $90°$</p>
-<div>Using $\tan\theta=\dfrac{2\sqrt{h^2-ab}}{a+b}$ with $a+b=0$ here, the angle is $90°$.</div>
+<div>For the pair of lines $ax^2+2hxy+by^2=0$, the angle $\theta$ satisfies $\tan\theta=\left|\dfrac{2\sqrt{h^2-ab}}{a+b}\right|$.<br>If $a+b=0$, the lines are perpendicular.<br>Here $a$ (coefficient of $x^2$) $=\cos^2\alpha-1=-\sin^2\alpha$.<br>$b$ (coefficient of $y^2$) $=\sin^2\alpha$.<br>$a+b=-\sin^2\alpha+\sin^2\alpha=0$<br>So the angle between the lines is $90°$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -112,7 +112,7 @@
 <ol class="opts" type="A"><li>144</li><li>$\dfrac{25}{2}$</li><li>$\dfrac{49}{4}$</li><li>12</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 12</p>
-<div>Area $=\dfrac12\cdot\dfrac{4}{\cos\theta}\cdot\dfrac{3}{\sin\theta}=\dfrac{12}{\sin2\theta}$, minimized at $\sin2\theta=1$ giving area 12.</div>
+<div>Area of a right triangle formed with the axes $=\dfrac12\times$ (x-intercept) $\times$ (y-intercept).<br>Put $y=0$: x-intercept $=\dfrac{12}{3\cos\theta}=\dfrac{4}{\cos\theta}$.<br>Put $x=0$: y-intercept $=\dfrac{12}{4\sin\theta}=\dfrac{3}{\sin\theta}$.<br>Area $=\dfrac12\cdot\dfrac{4}{\cos\theta}\cdot\dfrac{3}{\sin\theta}=\dfrac{6}{\sin\theta\cos\theta}$<br>Use $\sin2\theta=2\sin\theta\cos\theta$: Area $=\dfrac{12}{\sin2\theta}$.<br>The area is least when $\sin2\theta$ is greatest, which is 1.<br>Minimum area $=12$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -121,7 +121,7 @@
 <ol class="opts" type="A"><li>is positive</li><li>is negative</li><li>lies between 1 and 180</li><li>is zero</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> is zero</p>
-<div>Since $\sin90°=1$, the factor $\log(\sin90°)=0$ makes the whole product zero.</div>
+<div>Fact needed: $\log1=0$, and a product is zero if any one factor is zero.<br>The angles run from $1°$ to $179°$, so $90°$ is one of them.<br>$\sin90°=1$, so $\log(\sin90°)=\log1=0$.<br>One factor is 0 and all the other factors are finite numbers, so the whole product is zero.</div>
 </div></details>
 </article>
 <article class="q">
@@ -130,7 +130,7 @@
 <ol class="opts" type="A"><li>$\dfrac38$</li><li>$-\dfrac38$</li><li>$\dfrac43$</li><li>$-\dfrac43$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac43$</p>
-<div>Dividing the sum-to-product forms gives $\cot\dfrac{x+y}{2}=-\dfrac12$, so $\tan(x+y)=\dfrac{2(-2)}{1-4}=\dfrac43$.</div>
+<div>Sum to product formulas:<br>$\sin x-\sin y=2\cos\dfrac{x+y}{2}\sin\dfrac{x-y}{2}=\dfrac12$<br>$\cos x-\cos y=-2\sin\dfrac{x+y}{2}\sin\dfrac{x-y}{2}=1$<br>Divide the first by the second: $-\cot\dfrac{x+y}{2}=\dfrac12$.<br>So $\tan\dfrac{x+y}{2}=-2$.<br>Use $\tan2\theta=\dfrac{2\tan\theta}{1-\tan^2\theta}$ with $\theta=\dfrac{x+y}{2}$:<br>$\tan(x+y)=\dfrac{2(-2)}{1-(-2)^2}=\dfrac{-4}{-3}=\dfrac43$</div>
 </div></details>
 </article>
 <article class="q">
@@ -139,7 +139,7 @@
 <ol class="opts" type="A"><li>$2\sqrt3$</li><li>$\sqrt3$</li><li>$\dfrac{\sqrt3}{2}$</li><li>$\dfrac{\sqrt3}{4}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\sqrt3$</p>
-<div>The condition forces the triangle to be equilateral, so with side 2 the area is $\sqrt3$.</div>
+<div>Sine rule: $a=2R\sin A,\ b=2R\sin B,\ c=2R\sin C$, where $R$ is the circumradius.<br>Put these in the given condition: $\dfrac{\cos A}{2R\sin A}=\dfrac{\cos B}{2R\sin B}=\dfrac{\cos C}{2R\sin C}$.<br>So $\cot A=\cot B=\cot C$, which gives $A=B=C=60°$.<br>The triangle is equilateral with side $a=2$.<br>Area of an equilateral triangle $=\dfrac{\sqrt3}{4}a^2=\dfrac{\sqrt3}{4}\times4=\sqrt3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -148,7 +148,7 @@
 <ol class="opts" type="A"><li>$\log_e3$</li><li>0</li><li>$\log_3e$</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\log_3e$</p>
-<div>Using $\ln(1+x)\sim x$ and $3^x-1\sim x\ln3$, the limit is $\dfrac{1}{\ln3}=\log_3e$.</div>
+<div>Two standard limits are needed:<br>$\displaystyle\lim_{x\to0}\dfrac{\log_e(1+x)}{x}=1$ and $\displaystyle\lim_{x\to0}\dfrac{a^x-1}{x}=\log_ea$<br>Divide the numerator and the denominator by $x$:<br>$\displaystyle\lim_{x\to0}\dfrac{\log_e(1+x)/x}{(3^x-1)/x}=\dfrac{1}{\log_e3}$<br>Change of base rule: $\dfrac{1}{\log_ba}=\log_ab$.<br>So the limit is $\log_3e$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -157,7 +157,7 @@
 <ol class="opts" type="A"><li>continuous everywhere</li><li>discontinuous everywhere</li><li>continuous only at $x=0$</li><li>continuous at all rational numbers</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> continuous only at $x=0$</p>
-<div>Near $x=0$ both rational and irrational sequences give function values approaching 0, but at any other point they give different limits, so f is continuous only at $x=0$.</div>
+<div>$f$ is continuous at $c$ if $f(x)$ approaches $f(c)$ as $x$ approaches $c$. Near every real number there are both rational and irrational numbers.<br>As $x\to c$ through rational numbers, $f(x)=0$, so the limit is 0.<br>As $x\to c$ through irrational numbers, $f(x)=x$, so the limit is $c$.<br>The limit exists only if both are equal, so $c=0$.<br>At $x=0$, $f(0)=0$, which equals the limit.<br>So $f$ is continuous only at $x=0$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -166,7 +166,7 @@
 <ol class="opts" type="A"><li>5</li><li>3</li><li>4</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 4</p>
-<div>In a regular graph, sum of degrees $=n\cdot d=15d=60\Rightarrow d=4$.</div>
+<div>The degree of a vertex is the number of edges meeting at it. In a regular graph every vertex has the same degree $d$.<br>Sum of degrees $=$ (number of vertices) $\times d$<br>$60=15\times d$<br>$d=\dfrac{60}{15}=4$</div>
 </div></details>
 </article>
 <article class="q">
@@ -175,7 +175,7 @@
 <ol class="opts" type="A"><li>2</li><li>4</li><li>0</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0</p>
-<div>$10^{10}\equiv4\pmod6$, so the three factors are $\equiv4,5,0\pmod6$; since one factor is divisible by 6, the product's remainder is 0.</div>
+<div>Fact needed: the product of three consecutive integers is always divisible by 6. Among them at least one is even and exactly one is a multiple of 3.<br>Let $N=10^{10}$. The given product is $N(N+1)(N+2)$, which is three consecutive integers.<br>So it is divisible by $2\times3=6$.<br>The remainder is 0.</div>
 </div></details>
 </article>
 <article class="q">
@@ -184,7 +184,7 @@
 <ol class="opts" type="A"><li>14</li><li>22</li><li>24</li><li>12</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 24</p>
-<div>Reducing gives $26x\equiv4\pmod{31}$; since $5^{-1}\equiv25\pmod{31}$, solving yields $x\equiv24\pmod{31}$.</div>
+<div>$a\equiv b\pmod{31}$ means that $a-b$ is divisible by 31. We may replace each number by its remainder on division by 31.<br>$150=31\times4+26$, so $150\equiv26$.<br>$35=31+4$, so $35\equiv4$.<br>The congruence becomes $26x\equiv4\pmod{31}$.<br>Since $26\equiv-5$, this is $-5x\equiv4$, or $5x\equiv-4\pmod{31}$.<br>Add multiples of 31 to $-4$ until 5 divides it: $-4+124=120$.<br>$5x\equiv120$, so $x\equiv24\pmod{31}$.<br>Check: $26\times24=624=31\times20+4$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -193,7 +193,7 @@
 <ol class="opts" type="A"><li>$<\sqrt a$</li><li>$=\sqrt a$</li><li>$>\sqrt a$</li><li>$\le\sqrt a$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\le\sqrt a$</p>
-<div>If the smallest prime factor exceeded $\sqrt a$, all its factors would exceed $\sqrt a$, making the product exceed a; hence it is $\le\sqrt a$.</div>
+<div>A composite number has a divisor other than 1 and itself.<br>Let $p$ be the smallest divisor of $a$ greater than 1. Then $a=p\times q$, where $q$ is also a divisor greater than 1.<br>Since $p$ is the smallest such divisor, $p\le q$.<br>Multiply by $p$: $p^2\le pq=a$.<br>So $p\le\sqrt a$.<br>Both cases occur: for $a=9$, $p=3=\sqrt9$. For $a=6$, $p=2\lt\sqrt6$. So $\le\sqrt a$ is the right option.</div>
 </div></details>
 </article>
 <article class="q">
@@ -202,7 +202,7 @@
 <ol class="opts" type="A"><li>Either of A or B is zero matrix.</li><li>A = B</li><li>AB = BA</li><li>Either of A or B is an identity matrix.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> AB = BA</p>
-<div>Expanding $(A-B)(A+B)=A^2+AB-BA-B^2$ and equating to $A^2-B^2$ gives $AB=BA$.</div>
+<div>For matrices, $AB$ and $BA$ are in general different, so the order must be kept while multiplying.<br>$(A-B)(A+B)=A^2+AB-BA-B^2$<br>This is given to be equal to $A^2-B^2$.<br>So $AB-BA=O$, where $O$ is the zero matrix.<br>Hence $AB=BA$.<br>The other options are special cases where this holds, but they need not be true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -211,7 +211,7 @@
 <ol class="opts" type="A"><li>$\pm1$</li><li>$\pm2$</li><li>$\pm3$</li><li>$\pm5$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\pm3$</p>
-<div>$|A|^3=(\alpha^2-4)^3=125\Rightarrow\alpha^2-4=5\Rightarrow\alpha=\pm3$.</div>
+<div>Property of determinants: $|A^n|=|A|^n$.<br>For a 2 by 2 matrix, $|A|=ad-bc=\alpha\cdot\alpha-2\cdot2=\alpha^2-4$.<br>$|A^3|=|A|^3=125=5^3$, so $|A|=5$.<br>$\alpha^2-4=5$<br>$\alpha^2=9$<br>$\alpha=\pm3$</div>
 </div></details>
 </article>
 <article class="q">
@@ -220,7 +220,7 @@
 <ol class="opts" type="A"><li>3B+1</li><li>3B</li><li>-3B</li><li>1-3B</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 3B</p>
-<div>$A=x^3-3x+2$, so $\dfrac{dA}{dx}=3x^2-3=3(x^2-1)=3B$.</div>
+<div>Expand $A$ along the first row:<br>$A=x(x^2-1)-1(x-1)+1(1-x)$<br>$A=x^3-x-x+1+1-x=x^3-3x+2$<br>Differentiate: $\dfrac{dA}{dx}=3x^2-3=3(x^2-1)$.<br>Expand $B$: $B=x\cdot x-1\cdot1=x^2-1$.<br>So $\dfrac{dA}{dx}=3B$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -229,7 +229,7 @@
 <ol class="opts" type="A"><li>0.2</li><li>$\pm5$</li><li>$\dfrac{1}{\sqrt[5]{625}}$</li><li>$\pm0.2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\pm0.2$</p>
-<div>$|\mathrm{adj}\,A|=|A|^{2}=25\Rightarrow|A|=\pm5$, so $|A^{-1}|=1/|A|=\pm0.2$.</div>
+<div>Two properties for a square matrix $A$ of order $n$:<br>$|\mathrm{adj}\,A|=|A|^{n-1}$ and $|A^{-1}|=\dfrac{1}{|A|}$<br>Here $n=3$, so $|A|^2=25$.<br>$|A|=\pm5$<br>$|A^{-1}|=\dfrac{1}{\pm5}=\pm0.2$<br>The option $\pm5$ is the determinant of $A$ itself, not of its inverse.</div>
 </div></details>
 </article>
 <article class="q">
@@ -238,7 +238,7 @@
 <ol class="opts" type="A"><li>$\begin{bmatrix}2&4\\4&-1\end{bmatrix}$</li><li>$\begin{bmatrix}0&-2\\2&0\end{bmatrix}$</li><li>$\begin{bmatrix}0&1\\-1&0\end{bmatrix}$</li><li>$\begin{bmatrix}0&-1\\1&0\end{bmatrix}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\begin{bmatrix}0&-1\\1&0\end{bmatrix}$</p>
-<div>$B=\dfrac{M-M^T}{2}=\dfrac12\begin{bmatrix}0&-2\\2&0\end{bmatrix}=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$.</div>
+<div>Any square matrix $M$ can be written as symmetric part $A=\dfrac{M+M^T}{2}$ plus skew symmetric part $B=\dfrac{M-M^T}{2}$. $M^T$ is the transpose (rows and columns interchanged).<br>$M=\begin{bmatrix}2&3\\5&-1\end{bmatrix}$, $M^T=\begin{bmatrix}2&5\\3&-1\end{bmatrix}$<br>$M-M^T=\begin{bmatrix}0&-2\\2&0\end{bmatrix}$<br>Divide by 2: $B=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$.<br>The option with $-2$ and $2$ is what you get if you forget to divide by 2.</div>
 </div></details>
 </article>
 <article class="q">
@@ -247,7 +247,7 @@
 <ol class="opts" type="A"><li>$a=a^{-1}$</li><li>$a=\sqrt e$</li><li>$a=\dfrac{1}{a^2}$</li><li>a = e</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $a=a^{-1}$</p>
-<div>$a^2=e\Rightarrow a\cdot a=e\Rightarrow a=a^{-1}$.</div>
+<div>In a group, the inverse $a^{-1}$ is the element for which $a*a^{-1}=e$.<br>Here $a^2$ means $a*a$, so $a*a=e$.<br>Operate with $a^{-1}$ on both sides: $a^{-1}*(a*a)=a^{-1}*e$.<br>The left side is $a$ and the right side is $a^{-1}$.<br>So $a=a^{-1}$.<br>$a=e$ need not be true. In the group $\{1,-1\}$ under multiplication, $(-1)^2=1$ but $-1$ is not the identity.</div>
 </div></details>
 </article>
 <article class="q">
@@ -256,7 +256,7 @@
 <ol class="opts" type="A"><li>n</li><li>-n</li><li>-3n</li><li>3n</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 3n</p>
-<div>The identity element is n; solving $(-n)*b=n$ gives $-n+b-n=n\Rightarrow b=3n$.</div>
+<div>First find the identity $e$, which satisfies $a*e=a$.<br>$a+e-n=a$, so $e=n$.<br>The inverse $b$ of an element $a$ satisfies $a*b=e$.<br>Put $a=-n$: $(-n)*b=n$.<br>$-n+b-n=n$<br>$b=3n$<br>So the inverse of $(-n)$ is $3n$. The identity here is $n$, not 0, so the usual negative does not work.</div>
 </div></details>
 </article>
 <article class="q">
@@ -275,7 +275,7 @@
 <ol class="opts" type="A"><li>-1</li><li>1</li><li>$-\dfrac{|\vec a|^2}{|\vec b|^2}$</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $-\dfrac{|\vec a|^2}{|\vec b|^2}$</p>
-<div>Expanding the dot product using $\vec a\cdot\vec b=0$ gives $|\vec a|^2+m|\vec b|^2=0\Rightarrow m=-|\vec a|^2/|\vec b|^2$.</div>
+<div>Two vectors are perpendicular when their dot product is zero.<br>$\vec a\perp\vec b$ gives $\vec a\cdot\vec b=0$.<br>The second condition gives $(\vec a+\vec b)\cdot(\vec a+m\vec b)=0$.<br>Expand: $\vec a\cdot\vec a+m\,\vec a\cdot\vec b+\vec b\cdot\vec a+m\,\vec b\cdot\vec b=0$.<br>Use $\vec a\cdot\vec a=|\vec a|^2$ and $\vec a\cdot\vec b=0$: $|\vec a|^2+m|\vec b|^2=0$.<br>So $m=-\dfrac{|\vec a|^2}{|\vec b|^2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -284,7 +284,7 @@
 <ol class="opts" type="A"><li>$\dfrac32$</li><li>$-\dfrac32$</li><li>$\dfrac23$</li><li>$\dfrac12$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $-\dfrac32$</p>
-<div>Squaring $\vec a+\vec b+\vec c=0$ gives $3+2(\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a)=0$, so the sum is $-3/2$.</div>
+<div>Identity: $|\vec a+\vec b+\vec c|^2=|\vec a|^2+|\vec b|^2+|\vec c|^2+2(\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a)$.<br>The vectors are unit vectors, so $|\vec a|=|\vec b|=|\vec c|=1$.<br>The sum of the vectors is $\vec 0$, so the left side is 0.<br>$0=1+1+1+2(\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a)$<br>So $\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a=-\dfrac32$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -293,7 +293,7 @@
 <ol class="opts" type="A"><li>$\vec a\cdot(\vec b\times\vec c)=0$</li><li>$\vec a\times(\vec b\times\vec c)=\vec 0$</li><li>$\vec a\times(\vec b+\vec c)=\vec 0$</li><li>$\vec a+(\vec b+\vec c)=\vec 0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\vec a\times(\vec b\times\vec c)=\vec 0$</p>
-<div>Since $\vec a$ is parallel to $\vec b\times\vec c$, their cross product vanishes.</div>
+<div>The cross product $\vec b\times\vec c$ is a vector perpendicular to both $\vec b$ and $\vec c$.<br>$\vec a$ is also perpendicular to both $\vec b$ and $\vec c$.<br>So $\vec a$ and $\vec b\times\vec c$ lie along the same line, that is, they are parallel.<br>The cross product of parallel vectors is zero, because $\sin0°=0$.<br>So $\vec a\times(\vec b\times\vec c)=\vec 0$.<br>The dot product $\vec a\cdot(\vec b\times\vec c)$ is zero for perpendicular vectors, not for parallel ones, so the first option is wrong.</div>
 </div></details>
 </article>
 <article class="q">
@@ -302,7 +302,7 @@
 <ol class="opts" type="A"><li>$\sqrt{10}$</li><li>2</li><li>$2\sqrt2$</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 2</p>
-<div>The tangent length from B equals $\sqrt{\text{power of }B}=\sqrt{2^2+1^2-1.5(2)+2(1)}=\sqrt4=2$.</div>
+<div>Length of the tangent from $(x_1,y_1)$ to the circle $x^2+y^2+2gx+2fy+c=0$ is $\sqrt{x_1^2+y_1^2+2gx_1+2fy_1+c}$.<br>The coefficients of $x^2$ and $y^2$ must be 1, so divide the given equation by 2:<br>$x^2+y^2-\dfrac32x+2y=0$<br>Put $B(2,1)$: $AB=\sqrt{4+1-3+2}$.<br>$AB=\sqrt4=2$<br>If you forget to divide by 2, you get the wrong value $\sqrt8=2\sqrt2$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -311,7 +311,7 @@
 <ol class="opts" type="A"><li>$16\pi$ sq. units</li><li>$4\pi$ sq. units</li><li>$12\pi$ sq. units</li><li>$25\pi$ sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $16\pi$ sq. units</p>
-<div>Radius $=\dfrac{|15+48-11|}{13}=4$, so area $=16\pi$.</div>
+<div>If a line touches a circle, the radius equals the perpendicular distance from the centre to the line.<br>Distance from $(x_1,y_1)$ to $ax+by+c=0$ is $\dfrac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$.<br>$r=\dfrac{|5(3)+12(4)-11|}{\sqrt{5^2+12^2}}=\dfrac{|15+48-11|}{13}$<br>$r=\dfrac{52}{13}=4$<br>Area $=\pi r^2=\pi\times4^2=16\pi$ sq. units</div>
 </div></details>
 </article>
 <article class="q">
@@ -330,7 +330,7 @@
 <ol class="opts" type="A"><li>3</li><li>8</li><li>9</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 6</p>
-<div>Setting $x=0$ gives $y^2+2y-8=0\Rightarrow y=2,-4$, so the chord length is 6.</div>
+<div>Every point on the y-axis has $x=0$. Put $x=0$ in the circle to find where it cuts the y-axis.<br>$y^2+2y-8=0$<br>$(y+4)(y-2)=0$<br>$y=-4$ or $y=2$<br>The chord joins $(0,-4)$ and $(0,2)$.<br>Length $=2-(-4)=6$<br>Quick way: the y-intercept is $2\sqrt{f^2-c}=2\sqrt{1+8}=6$, where $f=1$ and $c=-8$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -339,7 +339,7 @@
 <ol class="opts" type="A"><li>$x^2+y^2=3$</li><li>$9x^2+9y^2=2$</li><li>$2x^2+2y^2=9$</li><li>$3x^2+3y^2=2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $9x^2+9y^2=2$</p>
-<div>The centroid is $\left(\dfrac{\cos\theta+\sin\theta}{3},\dfrac{\sin\theta-\cos\theta}{3}\right)$, so $x^2+y^2=\dfrac29$, i.e. $9x^2+9y^2=2$.</div>
+<div>The centroid of a triangle is the average of its vertices: $\left(\dfrac{x_1+x_2+x_3}{3},\dfrac{y_1+y_2+y_3}{3}\right)$.<br>With $O(0,0)$, $A$ and $B$: $x=\dfrac{\cos\theta+\sin\theta}{3}$, $y=\dfrac{\sin\theta-\cos\theta}{3}$.<br>So $3x=\cos\theta+\sin\theta$ and $3y=\sin\theta-\cos\theta$.<br>Square and add to remove $\theta$:<br>$9x^2+9y^2=(1+2\sin\theta\cos\theta)+(1-2\sin\theta\cos\theta)$<br>$9x^2+9y^2=2$</div>
 </div></details>
 </article>
 <article class="q">
@@ -348,7 +348,7 @@
 <ol class="opts" type="A"><li>2</li><li>$\sqrt{\dfrac73}$</li><li>$\sqrt7$</li><li>$\sqrt3$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 2</p>
-<div>For the ellipse $e^2=1-3/4=1/4$ and for the hyperbola $e^2=1+3/4=7/4$; their sum is 2.</div>
+<div>Eccentricity formulas, with $a^2$ under $x^2$ and $b^2$ under $y^2$:<br>Ellipse ($a>b$): $e^2=1-\dfrac{b^2}{a^2}$<br>Hyperbola: $e^2=1+\dfrac{b^2}{a^2}$<br>Here $a^2=4$ and $b^2=3$ for both curves.<br>Ellipse: $e_1^2=1-\dfrac34=\dfrac14$<br>Hyperbola: $e_2^2=1+\dfrac34=\dfrac74$<br>Sum $=\dfrac14+\dfrac74=2$</div>
 </div></details>
 </article>
 <article class="q">
@@ -357,7 +357,7 @@
 <ol class="opts" type="A"><li>$x+y-4=0$</li><li>$x-y+4=0$</li><li>$x-y-1=0$</li><li>$x-y+1=0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $x-y+1=0$</p>
-<div>Using $y=mx+1/m$ with $m=1$ (since $4a=4\Rightarrow a=1$) gives $y=x+1$, i.e. $x-y+1=0$.</div>
+<div>A tangent of slope $m$ to the parabola $y^2=4ax$ is $y=mx+\dfrac{a}{m}$.<br>Compare $y^2=4x$ with $y^2=4ax$: $a=1$.<br>Slope $m=\tan\dfrac{\pi}{4}=1$.<br>So $y=x+\dfrac11=x+1$.<br>That is, $x-y+1=0$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -366,7 +366,7 @@
 <ol class="opts" type="A"><li>$\sqrt2:1$</li><li>1:2</li><li>$\sqrt3:\sqrt2$</li><li>2:1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\sqrt2:1$</p>
-<div>$\dfrac{2ae}{2a/e}=e^2=\dfrac32\Rightarrow b^2/a^2=1/2\Rightarrow a:b=\sqrt2:1$.</div>
+<div>For the hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ with eccentricity $e$:<br>Distance between foci $=2ae$. Distance between directrices $=\dfrac{2a}{e}$.<br>Ratio $=2ae\div\dfrac{2a}{e}=e^2$, so $e^2=\dfrac32$.<br>Use $e^2=1+\dfrac{b^2}{a^2}$: $\dfrac{b^2}{a^2}=\dfrac32-1=\dfrac12$.<br>So $\dfrac{a^2}{b^2}=2$ and $\dfrac ab=\sqrt2$.<br>$a:b=\sqrt2:1$</div>
 </div></details>
 </article>
 <article class="q">
@@ -375,7 +375,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{\sqrt3}$</li><li>$\dfrac12$</li><li>$\dfrac{1}{\sqrt2}$</li><li>$\dfrac{\sqrt3}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{\sqrt3}{2}$</p>
-<div>$\pi a^2=2\pi ab\Rightarrow a=2b$, so $e^2=1-b^2/a^2=3/4\Rightarrow e=\sqrt3/2$.</div>
+<div>The auxiliary circle of an ellipse has the major axis as its diameter, so its radius is $a$ and its area is $\pi a^2$.<br>Area of the ellipse $=\pi ab$.<br>Given: $\pi a^2=2\pi ab$, so $a=2b$ and $\dfrac ba=\dfrac12$.<br>Eccentricity: $e=\sqrt{1-\dfrac{b^2}{a^2}}=\sqrt{1-\dfrac14}$.<br>$e=\dfrac{\sqrt3}{2}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -384,7 +384,7 @@
 <ol class="opts" type="A"><li>$\dfrac15$</li><li>$\dfrac{-2\sqrt6}{5}$</li><li>$-\dfrac15$</li><li>$\dfrac{\sqrt6}{5}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{-2\sqrt6}{5}$</p>
-<div>Writing the angle as $\cos^{-1}(1/5)+\pi/2$, the cosine becomes $-\sin(\cos^{-1}(1/5))=-2\sqrt6/5$.</div>
+<div>Identity: $\sin^{-1}x+\cos^{-1}x=\dfrac{\pi}{2}$.<br>Let $\alpha=\cos^{-1}\dfrac15$, so $\cos\alpha=\dfrac15$.<br>The angle is $2\alpha+\sin^{-1}\dfrac15=\alpha+\left(\cos^{-1}\dfrac15+\sin^{-1}\dfrac15\right)=\alpha+\dfrac{\pi}{2}$.<br>Use $\cos\left(\dfrac{\pi}{2}+\alpha\right)=-\sin\alpha$.<br>$\sin\alpha=\sqrt{1-\cos^2\alpha}=\sqrt{1-\dfrac{1}{25}}=\dfrac{\sqrt{24}}{5}=\dfrac{2\sqrt6}{5}$<br>So the value is $\dfrac{-2\sqrt6}{5}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -393,7 +393,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{4}$</li><li>$-\dfrac{\pi}{4}$</li><li>$\dfrac{\pi}{2}$</li><li>$-\dfrac{\pi}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{\pi}{4}$</p>
-<div>This is a standard identity: $\tan^{-1}(x/y)-\tan^{-1}\left(\dfrac{x-y}{x+y}\right)=\pi/4$ for $x,y>0$.</div>
+<div>Formula: $\tan^{-1}p-\tan^{-1}q=\tan^{-1}\left(\dfrac{p-q}{1+pq}\right)$ when $pq>-1$.<br>Divide the numerator and denominator of the second term by $y$:<br>$\dfrac{x-y}{x+y}=\dfrac{\frac xy-1}{1+\frac xy\cdot1}$<br>This is the formula with $p=\dfrac xy$ and $q=1$, so<br>$\tan^{-1}\left(\dfrac{x-y}{x+y}\right)=\tan^{-1}\dfrac xy-\tan^{-1}1=\tan^{-1}\dfrac xy-\dfrac{\pi}{4}$<br>Subtract this from $\tan^{-1}\dfrac xy$: the value is $\dfrac{\pi}{4}$.<br>Quick check: put $x=y=1$. Then $\tan^{-1}1-\tan^{-1}0=\dfrac{\pi}{4}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -402,7 +402,7 @@
 <ol class="opts" type="A"><li>$2n\pi+\dfrac{3\pi}{4}$</li><li>$n\pi$</li><li>$(2n+1)\pi$</li><li>$2n\pi$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $2n\pi+\dfrac{3\pi}{4}$</p>
-<div>$\sqrt2\sin(x-\pi/4)=\sqrt2\Rightarrow\sin(x-\pi/4)=1\Rightarrow x=2n\pi+3\pi/4$.</div>
+<div>To solve $a\sin x+b\cos x=c$, divide by $\sqrt{a^2+b^2}$. Here it is $\sqrt{1+1}=\sqrt2$.<br>$\dfrac{1}{\sqrt2}\sin x-\dfrac{1}{\sqrt2}\cos x=1$<br>Since $\cos\dfrac{\pi}{4}=\sin\dfrac{\pi}{4}=\dfrac{1}{\sqrt2}$, the left side is $\sin\left(x-\dfrac{\pi}{4}\right)$.<br>So $\sin\left(x-\dfrac{\pi}{4}\right)=1$.<br>Sine is 1 only at $2n\pi+\dfrac{\pi}{2}$, so $x-\dfrac{\pi}{4}=2n\pi+\dfrac{\pi}{2}$.<br>$x=2n\pi+\dfrac{3\pi}{4}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -411,7 +411,7 @@
 <ol class="opts" type="A"><li>$\sqrt2$ and $\dfrac{\pi}{6}$</li><li>1 and $\dfrac{\pi}{4}$</li><li>1 and 0</li><li>1 and $\dfrac{\pi}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 1 and 0</p>
-<div>$(1-i)^2=-2i$, so the expression is $\dfrac{1+2i}{1+2i}=1$, with modulus 1 and amplitude 0.</div>
+<div>For $z=x+iy$, the modulus is $\sqrt{x^2+y^2}$. The amplitude is the angle that $z$ makes with the positive real axis.<br>Simplify the denominator using $i^2=-1$:<br>$(1-i)^2=1-2i+i^2=-2i$<br>$1-(1-i)^2=1+2i$<br>So $z=\dfrac{1+2i}{1+2i}=1=1+0i$.<br>Modulus $=\sqrt{1^2+0^2}=1$.<br>The point $(1,0)$ lies on the positive real axis, so the amplitude is 0.</div>
 </div></details>
 </article>
 <article class="q">
@@ -420,7 +420,7 @@
 <ol class="opts" type="A"><li>32</li><li>64</li><li>-64</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 0</p>
-<div>Here $x$ is a complex cube root of unity satisfying $x^2+x+1=0$; the brackets reduce to $-2x^2$ and $-2x$, whose sixth powers are $64x^{12}=64$ and $64x^6=64$ (as $x^3=1$), giving the difference 0.</div>
+<div>$x=\dfrac{-1+\sqrt3i}{2}$ is a complex cube root of unity, usually written $\omega$.<br>Its properties are $1+x+x^2=0$ and $x^3=1$.<br>First bracket: $1+x=-x^2$, so $1-x^2+x=-x^2-x^2=-2x^2$.<br>Second bracket: $1+x^2=-x$, so $1-x+x^2=-x-x=-2x$.<br>$(-2x^2)^6=64x^{12}=64(x^3)^4=64$<br>$(-2x)^6=64x^6=64(x^3)^2=64$<br>Difference $=64-64=0$</div>
 </div></details>
 </article>
 <article class="q">
@@ -429,7 +429,7 @@
 <ol class="opts" type="A"><li>$\dfrac{-2}{y^3}$</li><li>$\dfrac{2}{y^3}$</li><li>$\dfrac1y$</li><li>$\dfrac{-1}{y}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{2}{y^3}$</p>
-<div>Differentiating gives $dy/dx=-(1+y^2)/y^2$; differentiating again shows $f(y)=2/y^3$.</div>
+<div>Use $\dfrac{d}{dx}\tan^{-1}y=\dfrac{1}{1+y^2}\dfrac{dy}{dx}$.<br>Differentiate $x+y=\tan^{-1}y$: $1+\dfrac{dy}{dx}=\dfrac{1}{1+y^2}\dfrac{dy}{dx}$.<br>$1=\dfrac{dy}{dx}\left(\dfrac{1}{1+y^2}-1\right)=\dfrac{dy}{dx}\cdot\dfrac{-y^2}{1+y^2}$<br>$\dfrac{dy}{dx}=-\dfrac{1+y^2}{y^2}=-\dfrac{1}{y^2}-1$<br>Differentiate again by the chain rule: $\dfrac{d^2y}{dx^2}=\dfrac{2}{y^3}\cdot\dfrac{dy}{dx}$.<br>Compare with $f(y)\dfrac{dy}{dx}$: $f(y)=\dfrac{2}{y^3}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -438,7 +438,7 @@
 <ol class="opts" type="A"><li>$f(x)$ is not differentiable at $x=a$.</li><li>$f(x)$ is discontinuous at $x=a$.</li><li>$f(x)$ is continuous for all $x\lt a$.</li><li>$f(x)$ is differentiable for all $x\ge a$.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $f(x)$ is not differentiable at $x=a$.</p>
-<div>The function is continuous at $x=a$ (both pieces equal $a$), but the left derivative $-1$ differs from the right derivative $3$.</div>
+<div>$f$ is differentiable at $x=a$ only if the left and right derivatives there are equal.<br>Continuity: the left limit is $2a-a=a$, and the right value is $3a-2a=a$. They are equal, so $f$ is continuous at $x=a$.<br>Left derivative: $\dfrac{d}{dx}(2a-x)=-1$.<br>Right derivative: $\dfrac{d}{dx}(3x-2a)=3$.<br>Since $-1\ne3$, $f(x)$ is not differentiable at $x=a$. The graph has a sharp corner there.<br>The third option is not right because $f$ is defined only for $x>-a$, not for all $x\lt a$. The last option fails at $x=a$ itself.</div>
 </div></details>
 </article>
 <article class="q">
@@ -447,7 +447,7 @@
 <ol class="opts" type="A"><li>0.5</li><li>1</li><li>0</li><li>-1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 1</p>
-<div>Writing $2\cos x-3\sin x=\sqrt{13}\cos(x+\phi)$ gives $f(x)=x+\phi$, so $f'(x)=1$ everywhere.</div>
+<div>Use $\cos(x+\phi)=\cos x\cos\phi-\sin x\sin\phi$.<br>Choose the acute angle $\phi$ with $\cos\phi=\dfrac{2}{\sqrt{13}}$ and $\sin\phi=\dfrac{3}{\sqrt{13}}$. This is allowed because $\dfrac{4}{13}+\dfrac{9}{13}=1$.<br>Then $\dfrac{1}{\sqrt{13}}(2\cos x-3\sin x)=\cos(x+\phi)$.<br>So $f(x)=\cos^{-1}[\cos(x+\phi)]$.<br>At $x=0.5$, $x+\phi\approx0.5+0.98=1.48$, which lies between 0 and $\pi$. So near this point $f(x)=x+\phi$.<br>$\phi$ is a constant, so $f'(x)=1$ and $f'(0.5)=1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -456,7 +456,7 @@
 <ol class="opts" type="A"><li>0</li><li>3</li><li>5</li><li>8</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 8</p>
-<div>$g'(x)=2f'(x)[f(x)+f''(x)]=0$, so g is constant; hence $g(8)=g(3)=8$.</div>
+<div>Fact needed: if $g'(x)=0$ for all $x$, then $g(x)$ is a constant.<br>Differentiate $g(x)=[f(x)]^2+[f'(x)]^2$ by the chain rule:<br>$g'(x)=2f(x)f'(x)+2f'(x)f''(x)$<br>$g'(x)=2f'(x)[f(x)+f''(x)]$<br>It is given that $f''(x)+f(x)=0$, so $g'(x)=0$.<br>So $g$ has the same value everywhere, and $g(8)=g(3)=8$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -465,7 +465,7 @@
 <ol class="opts" type="A"><li>$e^{\frac{x}{2}}$</li><li>$e^x$</li><li>$e^{2x}$</li><li>$e^{4x}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $e^{\frac{x}{2}}$</p>
-<div>Differentiating shows $f'(x)=f(x)-f'(x)$, so $2f'=f$, giving $f(x)=e^{x/2}$ since $f(0)=1$.</div>
+<div>Given: $f=f'+f''+f'''+\ldots$<br>Differentiate both sides: $f'=f''+f'''+\ldots$<br>The right side is the original series without its first term $f'$, so it equals $f-f'$.<br>$f'=f-f'$, so $2f'=f$ and $\dfrac{f'}{f}=\dfrac12$.<br>Integrate: $\log f=\dfrac x2+c$, so $f(x)=Ce^{x/2}$.<br>Use $f(0)=1$: $C=1$.<br>So $f(x)=e^{\frac x2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -474,7 +474,7 @@
 <ol class="opts" type="A"><li>$(-3,3)$</li><li>$(-\infty,3)$</li><li>$(3,\infty)$</li><li>$(-9,9)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $(-3,3)$</p>
-<div>$f'(x)=\dfrac13-\dfrac{3}{x^2}<0\Rightarrow x^2<9\Rightarrow -3\lt x<3$.</div>
+<div>A function decreases where its derivative is negative.<br>$f(x)=\dfrac x3+3x^{-1}$, so $f'(x)=\dfrac13-\dfrac{3}{x^2}$.<br>Put $f'(x)\lt0$: $\dfrac13\lt\dfrac{3}{x^2}$.<br>Multiply by $3x^2$, which is positive: $x^2\lt9$.<br>So $-3\lt x\lt3$, and the matching option is $(-3,3)$.<br>Note that $f$ is not defined at $x=0$. Strictly, $f$ decreases on $(-3,0)$ and on $(0,3)$ separately.</div>
 </div></details>
 </article>
 <article class="q">
@@ -483,7 +483,7 @@
 <ol class="opts" type="A"><li>1</li><li>0</li><li>$\dfrac{1}{\sqrt2}$</li><li>$\dfrac{\sqrt3}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{1}{\sqrt2}$</p>
-<div>The tangent slopes at $(2,2)$ are 0 and $-1$, so $\tan\theta=1\Rightarrow\theta=45°$, giving $a=\sin45°=1/\sqrt2$.</div>
+<div>The angle between two curves is the angle between their tangents: $\tan\theta=\left|\dfrac{m_1-m_2}{1+m_1m_2}\right|$, where $m_1,m_2$ are the slopes at the common point.<br>Curve 1: $x^2+y^2=4x$ gives $2x+2y\dfrac{dy}{dx}=4$, so $\dfrac{dy}{dx}=\dfrac{2-x}{y}$. At $(2,2)$, $m_1=0$.<br>Curve 2: $x^2+y^2=8$ gives $\dfrac{dy}{dx}=-\dfrac xy$. At $(2,2)$, $m_2=-1$.<br>$\tan\theta=\left|\dfrac{0+1}{1+0}\right|=1$, so $\theta=45°$.<br>Given $\theta=\sin^{-1}a$, so $a=\sin45°=\dfrac{1}{\sqrt2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -492,7 +492,7 @@
 <ol class="opts" type="A"><li>$8\pi$ sq. units</li><li>4 sq. units</li><li>5 sq. units</li><li>8 sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 8 sq. units</p>
-<div>The maximum-area rectangle is a square with diagonal 4, giving side $2\sqrt2$ and area 8.</div>
+<div>The diagonal of a rectangle inscribed in a circle is a diameter, so it is $2\times2=4$ units.<br>Let the sides be $x$ and $y$. By Pythagoras, $x^2+y^2=16$.<br>Since $(x-y)^2\ge0$, we get $2xy\le x^2+y^2=16$.<br>So area $xy\le8$.<br>The value 8 is reached when $x=y=2\sqrt2$, that is, when the rectangle is a square.<br>Maximum area $=8$ sq. units</div>
 </div></details>
 </article>
 <article class="q">
@@ -501,7 +501,7 @@
 <ol class="opts" type="A"><li>any non-zero real number</li><li>2</li><li>-2</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> any non-zero real number</p>
-<div>The subtangent is $y/y'=-nx$, which is proportional to the abscissa x for any value of n.</div>
+<div>Length of the subtangent $=\left|\dfrac{y}{dy/dx}\right|$. The abscissa is the $x$ coordinate.<br>Take logs of $xy^n=a$: $\log x+n\log y=\log a$.<br>Differentiate: $\dfrac1x+\dfrac ny\dfrac{dy}{dx}=0$, so $\dfrac{dy}{dx}=-\dfrac{y}{nx}$.<br>$\dfrac{y}{dy/dx}=-nx$<br>This is a constant $(-n)$ times $x$, so it is proportional to the abscissa for every $n$ except 0.<br>If $n=0$, the curve is the vertical line $x=a$ and the relation has no meaning.<br>So $n$ is any non-zero real number.</div>
 </div></details>
 </article>
 <article class="q">
@@ -510,7 +510,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\cot^nx}{n}$</li><li>$\dfrac{-\cot^{n-1}x}{n-1}$</li><li>$\dfrac{-\cot^nx}{n}$</li><li>$\dfrac{\cot^{n-1}x}{n-1}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{-\cot^nx}{n}$</p>
-<div>Writing the integrand as $\cot^{n-1}x\csc^2x$ and substituting $u=\cot x$ gives $-\dfrac{\cot^nx}{n}+C$.</div>
+<div>Use $\cot x=\dfrac{\cos x}{\sin x}$ and $\dfrac{d}{dx}\cot x=-\mathrm{cosec}^2x$.<br>Split $\sin^{n+1}x=\sin^{n-1}x\cdot\sin^2x$:<br>$\dfrac{\cos^{n-1}x}{\sin^{n+1}x}=\cot^{n-1}x\cdot\mathrm{cosec}^2x$<br>Put $u=\cot x$, so $du=-\mathrm{cosec}^2x\,dx$.<br>The integral becomes $-\displaystyle\int u^{n-1}\,du=-\dfrac{u^n}{n}+C$.<br>So the answer is $\dfrac{-\cot^nx}{n}$ (plus a constant).</div>
 </div></details>
 </article>
 <article class="q">
@@ -519,7 +519,7 @@
 <ol class="opts" type="A"><li>$\dfrac{e^x}{x+1}$</li><li>$\dfrac{e^x}{(x+1)^2}$</li><li>$\dfrac{e^x}{(x+1)^3}$</li><li>$\dfrac{x\cdot e^x}{(x+1)}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{e^x}{(x+1)^2}$</p>
-<div>With $f(x)=1/(x+1)^2$, $f(x)+f'(x)=(x-1)/(x+1)^3$, so by $\int e^x[f+f']dx=e^xf(x)$ the integral is $e^x/(x+1)^2$.</div>
+<div>Standard result: $\displaystyle\int e^x[f(x)+f'(x)]\,dx=e^xf(x)+C$.<br>Write the numerator as $x-1=(x+1)-2$:<br>$\dfrac{x-1}{(x+1)^3}=\dfrac{1}{(x+1)^2}-\dfrac{2}{(x+1)^3}$<br>Take $f(x)=\dfrac{1}{(x+1)^2}$. Then $f'(x)=-\dfrac{2}{(x+1)^3}$, which is the second part.<br>So the integral is $e^xf(x)=\dfrac{e^x}{(x+1)^2}$ (plus a constant).</div>
 </div></details>
 </article>
 <article class="q">
@@ -528,7 +528,7 @@
 <ol class="opts" type="A"><li>$I_1=I_2$</li><li>$I_1+I_2=0$</li><li>$I_1=\dfrac{\pi}{2}\cdot I_2$</li><li>$I_1+I_2=\dfrac{\pi}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $I_1+I_2=\dfrac{\pi}{2}$</p>
-<div>Integration by parts gives $I_1=1$ and $I_2=\pi/2-1$, so $I_1+I_2=\pi/2$.</div>
+<div>Integration by parts: $\displaystyle\int u\,dv=uv-\int v\,du$. Take $u=x$ in both.<br>$I_1=\big[-x\cos x\big]_0^{\pi/2}+\displaystyle\int_0^{\pi/2}\cos x\,dx$<br>$I_1=0+\big[\sin x\big]_0^{\pi/2}=1$<br>$I_2=\big[x\sin x\big]_0^{\pi/2}-\displaystyle\int_0^{\pi/2}\sin x\,dx$<br>$I_2=\dfrac{\pi}{2}-\big[-\cos x\big]_0^{\pi/2}=\dfrac{\pi}{2}-1$<br>So $I_1+I_2=1+\dfrac{\pi}{2}-1=\dfrac{\pi}{2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -537,7 +537,7 @@
 <ol class="opts" type="A"><li>0</li><li>1</li><li>2</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 1</p>
-<div>$|x|/x=-1$ on $(-1,0)$ and $1$ on $(0,2)$, giving $-1+2=1$.</div>
+<div>Definition: $|x|=x$ when $x>0$ and $|x|=-x$ when $x\lt0$.<br>So $\dfrac{|x|}{x}=-1$ for $x\lt0$ and $\dfrac{|x|}{x}=1$ for $x>0$.<br>Split the integral at $x=0$:<br>$\displaystyle\int_{-1}^{0}(-1)\,dx+\int_0^2 1\,dx$<br>$=-1\times1+1\times2$<br>$=-1+2=1$</div>
 </div></details>
 </article>
 <article class="q">
@@ -546,7 +546,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{4}$</li><li>$\dfrac{\pi}{2}$</li><li>$\dfrac{\pi}{8}$</li><li>$\pi$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{\pi}{2}$</p>
-<div>On $[0,\pi/2]$, $\int\cos^4/(\cos^4+\sin^4)\,dx+\int\sin^4/(\cos^4+\sin^4)\,dx=\pi/2$, and by symmetry the two are equal, so each is $\pi/4$; by $f(\pi-x)=f(x)$ the integral over $[\pi/2,\pi]$ repeats this, giving a total of $\pi/2$.</div>
+<div>Two properties of definite integrals are needed.<br>If $f(\pi-x)=f(x)$, then $\displaystyle\int_0^{\pi}f(x)\,dx=2\int_0^{\pi/2}f(x)\,dx$. This holds here because $\cos^4(\pi-x)=\cos^4x$ and $\sin^4(\pi-x)=\sin^4x$.<br>Let $J=\displaystyle\int_0^{\pi/2}\dfrac{\cos^4x}{\cos^4x+\sin^4x}\,dx$.<br>Replace $x$ by $\dfrac{\pi}{2}-x$, which leaves the value unchanged: $J=\displaystyle\int_0^{\pi/2}\dfrac{\sin^4x}{\sin^4x+\cos^4x}\,dx$.<br>Add the two forms: $2J=\displaystyle\int_0^{\pi/2}1\,dx=\dfrac{\pi}{2}$.<br>The required integral is $2J=\dfrac{\pi}{2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -555,7 +555,7 @@
 <ol class="opts" type="A"><li>9</li><li>0</li><li>6</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 6</p>
-<div>Over $[0,3\pi]$, $x/3$ ranges over $[0,\pi]$ where sine is non-negative, so area $=\int_0^{3\pi}\sin(x/3)\,dx=6$.</div>
+<div>Area between a curve and the x-axis $=\displaystyle\int_a^b y\,dx$ when $y\ge0$.<br>For $x$ from 0 to $3\pi$, $\dfrac x3$ goes from 0 to $\pi$, where sine is not negative. So one integral is enough.<br>Use $\displaystyle\int\sin\dfrac x3\,dx=-3\cos\dfrac x3$.<br>Area $=\left[-3\cos\dfrac x3\right]_0^{3\pi}=-3\cos\pi+3\cos0$<br>$=3+3=6$ sq. units</div>
 </div></details>
 </article>
 <article class="q">
@@ -564,7 +564,7 @@
 <ol class="opts" type="A"><li>$\sin(xy)=x+c$</li><li>$\sin^{-1}(xy)+x=c$</li><li>$\sin(x+c)=xy$</li><li>$\sin(xy)+x=c$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\sin(x+c)=xy$</p>
-<div>Since $y\,dx+x\,dy=d(xy)$, the equation becomes $\sqrt{1-u^2}\,dx=du$ with $u=xy$, integrating to $u=\sin(x+c)$, i.e. $\sin(x+c)=xy$.</div>
+<div>Product rule in differential form: $d(xy)=y\,dx+x\,dy$. This is the right side of the equation.<br>Put $u=xy$: $\sqrt{1-u^2}\,dx=du$.<br>Separate the variables: $\dfrac{du}{\sqrt{1-u^2}}=dx$.<br>Integrate, using $\displaystyle\int\dfrac{du}{\sqrt{1-u^2}}=\sin^{-1}u$:<br>$\sin^{-1}u=x+c$<br>So $u=\sin(x+c)$, that is, $\sin(x+c)=xy$.<br>The option $\sin^{-1}(xy)+x=c$ has the wrong sign for $x$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -573,7 +573,7 @@
 <ol class="opts" type="A"><li>m=3, n=5</li><li>m=3, n=1</li><li>m=3, n=3</li><li>m=3, n=2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> m=3, n=2</p>
-<div>Clearing the fraction by multiplying through by $y'''$ gives $(y'')^5y'''+4(y'')^3+(y''')^2=y'''\sin x$, a polynomial equation of order 3 (highest derivative $y'''$) and degree 2.</div>
+<div>Order $=$ the order of the highest derivative present. Degree $=$ the power of that highest derivative, after the equation is made free of fractions and roots in the derivatives.<br>The highest derivative is $y'''$, so the order is $m=3$.<br>$y'''$ is in a denominator, so multiply every term by $y'''$:<br>$(y'')^5y'''+4(y'')^3+(y''')^2=y'''\sin x$<br>The highest power of $y'''$ is now 2, so the degree is $n=2$.<br>The power 5 belongs to $y''$, which is not the highest derivative, so it does not decide the degree.<br>So $m=3,\ n=2$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/pyq">Attempt this paper as a timed test →</a></p>

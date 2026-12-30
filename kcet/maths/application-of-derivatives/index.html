@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$(-3,8)$</li><li>$(3,-8)$</li><li>$(3,8)$</li><li>$(-3,-8)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $(3,8)$</p>
-<div>$\dfrac{dy}{dx}=x^2=9\Rightarrow x=\pm3$. At $x=3$: $3y=27-3=24\Rightarrow y=8$, giving the point $(3,8)$.</div>
+<div>Rate of change: "$y$ changes 9 times as fast as $x$" means $\dfrac{dy}{dt}=9\dfrac{dx}{dt}$, where $t$ is time.<br>Differentiate $3y=x^3-3$ with respect to $t$: $3\dfrac{dy}{dt}=3x^2\dfrac{dx}{dt}$, so $\dfrac{dy}{dt}=x^2\dfrac{dx}{dt}$.<br>Compare the two: $x^2=9$, so $x=3$ or $x=-3$.<br>At $x=3$: $3y=27-3=24$, so $y=8$. The point is $(3,8)$.<br>At $x=-3$: $3y=-27-3=-30$, so $y=-10$. The point $(-3,-10)$ is not in the options.<br>So the answer is $(3,8)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>0</li><li>-1</li><li>1</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 0</p>
-<div>sin x has maximum value 1, so 1 - sin x has minimum value 0.</div>
+<div>Fact: for every $x$, $\sin x$ lies between $-1$ and $1$.<br>$1 - \sin x$ is smallest when we subtract the largest value of $\sin x$, which is 1.<br>Minimum value $= 1 - 1 = 0$. This happens at $x = \dfrac{\pi}{2}$.<br>The value 2 is the maximum, which comes when $\sin x = -1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>a point of minimum</li><li>a point of inflexion</li><li>not a critical point</li><li>a point of maximum</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> a point of inflexion</p>
-<div>$f'(x)=3x^2-12x+12$ so $f'(2)=0$; $f''(x)=6x-12$ so $f''(2)=0$; $f'''(2)=6\neq0$, hence $x=2$ is a point of inflexion.</div>
+<div>A critical point is where $f'(x)=0$. A point of inflexion is where the curve changes its bending, so $f''(x)$ changes sign there.<br>$f'(x)=3x^2-12x+12=3(x-2)^2$, so $f'(2)=0$ and $x=2$ is a critical point.<br>$f''(x)=6x-12=6(x-2)$, so $f''(2)=0$ and the second derivative test gives no answer.<br>$f''(x)$ is negative for $x\lt2$ and positive for $x\gt2$, so the bending changes at $x=2$.<br>Also $f'(x)=3(x-2)^2$ is positive on both sides of 2, so $f$ keeps increasing and there is no maximum or minimum.<br>Hence $x=2$ is a point of inflexion.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>5.05 $\pi$ cm$^2$/sec</li><li>5.2 $\pi$ cm$^2$/sec</li><li>0.52 $\pi$ cm$^2$/sec</li><li>27.4 $\pi$ cm$^2$/sec</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0.52 $\pi$ cm$^2$/sec</p>
-<div>$A=\pi r^2 \Rightarrow \dfrac{dA}{dt} = 2\pi r \dfrac{dr}{dt} = 2\pi(5.2)(0.05) = 0.52\pi$ cm$^2$/sec.</div>
+<div>Area of a circle: $A = \pi r^2$, where $r$ is the radius.<br>Differentiate with respect to time $t$ (chain rule): $\dfrac{dA}{dt} = 2\pi r\dfrac{dr}{dt}$<br>Here $r = 5.2$ cm and $\dfrac{dr}{dt} = 0.05$ cm/sec.<br>$\dfrac{dA}{dt} = 2\pi \times 5.2 \times 0.05$<br>$\dfrac{dA}{dt} = 0.52\pi$ cm$^2$/sec<br>The starting radius 5 cm is not used, because the rate is asked at $r = 5.2$ cm.</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>$(-\infty, \infty)$</li><li>$(-1, \infty)$</li><li>$(\infty, -1)$</li><li>$(-\infty, 0)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(-1, \infty)$</p>
-<div>$f'(x) = \frac{1}{1+x} - \frac{4}{(2+x)^2} = \frac{x^2}{(1+x)(2+x)^2} \ge 0$ whenever $x>-1$, so f is increasing on $(-1,\infty)$.</div>
+<div>A function is increasing where $f'(x)\ge0$ (with $f'(x)=0$ only at separate points).<br>Domain: $\log(1+x)$ needs $1+x\gt0$, so $x\gt-1$<br>Quotient rule: $\frac{d}{dx}\left(\frac{2x}{2+x}\right)=\frac{2(2+x)-2x}{(2+x)^2}=\frac{4}{(2+x)^2}$<br>$f'(x)=\frac{1}{1+x}-\frac{4}{(2+x)^2}=\frac{(2+x)^2-4(1+x)}{(1+x)(2+x)^2}$<br>The top is $4+4x+x^2-4-4x=x^2$, so $f'(x)=\frac{x^2}{(1+x)(2+x)^2}$<br>For $x\gt-1$ the bottom is positive and $x^2\ge0$, so $f'(x)\ge0$. It is zero only at $x=0$.<br>So f is increasing on $(-1,\infty)$</div>
 </div></details>
 </article>
 </section>

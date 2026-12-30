@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$3$</li><li>$\dfrac{25}{61}$</li><li>$\dfrac{1}{3}$</li><li>$\dfrac{19}{73}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{1}{3}$</p>
-<div>The numerator is $(x+1)^3$ and the denominator is $(x+1)^4$, so the expression is $\dfrac{1}{x+1}$. At $x=2$ it equals $\dfrac{1}{3}$.</div>
+<div>Binomial expansions: $(x+1)^3=x^3+3x^2+3x+1$ and $(x+1)^4=x^4+4x^3+6x^2+4x+1$.<br>So the numerator is $(x+1)^3$ and the denominator is $(x+1)^4$.<br>The expression becomes $\dfrac{(x+1)^3}{(x+1)^4}=\dfrac{1}{x+1}$.<br>At $x=2$: $\dfrac{1}{2+1}=\dfrac13$.<br>Check by direct substitution: $\dfrac{8+12+6+1}{16+32+24+8+1}=\dfrac{27}{81}=\dfrac13$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>0</li><li>7</li><li>does not exist</li><li>$\dfrac12$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 7</p>
-<div>Put $t=\sqrt x\to1$: expression becomes $\dfrac{t^8-t}{t-1}=t(t^6+t^5+\cdots+1)\to 7$.</div>
+<div>Standard limit: $\displaystyle\lim_{t\to1}\dfrac{t^n - 1}{t - 1} = n$.<br>Putting $x = 1$ directly gives $\dfrac00$, so we change the form first.<br>Let $t = \sqrt x$. Then $x^4 = t^8$, and $t \to 1$ as $x \to 1$.<br>The expression becomes $\dfrac{t^8 - t}{t - 1} = t \cdot \dfrac{t^7 - 1}{t - 1}$.<br>As $t \to 1$, the first factor tends to 1 and the second tends to 7 (here $n = 7$).<br>Limit $= 1 \times 7 = 7$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>2</li><li>$\sqrt2$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{1}{\sqrt2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{1}{2}$</p>
-<div>By L'Hopital's rule, the limit reduces to $\dfrac{-\sqrt2\sin x}{-\csc^2x}$ at $x=\pi/4$, giving $\sqrt2\cdot\dfrac{1}{\sqrt2}\cdot\dfrac12=\dfrac12$.</div>
+<div>At $x=\dfrac{\pi}{4}$ the top is $\sqrt2\cdot\dfrac{1}{\sqrt2}-1=0$ and the bottom is $1-1=0$, so the form is $\dfrac00$.<br>L'Hopital's rule: for a $\dfrac00$ form, differentiate the top and the bottom separately, then take the limit.<br>Derivative of the top: $-\sqrt2\sin x$. Derivative of the bottom: $-\text{cosec}^2x$.<br>Limit $=\dfrac{-\sqrt2\sin x}{-\text{cosec}^2x}=\sqrt2\sin x\cdot\sin^2x=\sqrt2\sin^3x$ at $x=\dfrac{\pi}{4}$.<br>$\sin^3\dfrac{\pi}{4}=\left(\dfrac{1}{\sqrt2}\right)^3=\dfrac{1}{2\sqrt2}$.<br>So the limit is $\sqrt2\times\dfrac{1}{2\sqrt2}=\dfrac12$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>2, 1</li><li>2, 2</li><li>1, 1</li><li>1, 2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 2, 2</p>
-<div>$\sin(2+x)-\sin(2-x) = 2\cos 2 \sin x$, so the limit $= 2\cos2 \cdot \lim \dfrac{\sin x}{x} = 2\cos2$. So $A=2, B=2$.</div>
+<div>Formula: $\sin C - \sin D = 2\cos\dfrac{C+D}{2}\sin\dfrac{C-D}{2}$<br>Here $C = 2+x$ and $D = 2-x$.<br>$\dfrac{C+D}{2} = 2$ and $\dfrac{C-D}{2} = x$<br>So $\sin(2+x) - \sin(2-x) = 2\cos 2 \sin x$.<br>Standard limit: $\displaystyle\lim_{x \to 0}\dfrac{\sin x}{x} = 1$<br>Required limit $= 2\cos 2 \times 1 = 2\cos 2$<br>Compare with $A\cos B$: $A = 2$ and $B = 2$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>$x^2-14x+49=0$</li><li>$x^2-6x+9=0$</li><li>$x^2-10x+21=0$</li><li>$x^2-7x+8=0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $x^2-10x+21=0$</p>
-<div>$\lim_{x\to2^-}f(x)=4-1=3$ and $\lim_{x\to2^+}f(x)=4+3=7$. Equation with roots 3, 7: $x^2-10x+21=0$.</div>
+<div>$x\to2^-$ means $x$ comes close to 2 from the left ($x\lt2$), so use $x^2-1$. $x\to2^+$ means from the right ($x\gt2$), so use $2x+3$.<br>Left limit $=2^2-1=3$<br>Right limit $=2(2)+3=7$<br>A quadratic equation with given roots is $x^2-(\text{sum of roots})x+(\text{product of roots})=0$<br>Sum $=3+7=10$ and product $=3\times7=21$<br>The equation is $x^2-10x+21=0$</div>
 </div></details>
 </article>
 </section>

@@ -18,7 +18,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2021-physics-q1.webp",
       "chapter": "Motion in a Straight Line",
-      "explanation": "Displacement = area under v-t graph. During uniform acceleration the velocity is lower on average (rising from a lower value) than during the following uniform-motion phase at the higher constant velocity, and the accelerating part also lasts for a shorter time on the graph. So the area, and hence the displacement, is less during uniform acceleration."
+      "explanation": "Rule: displacement = area under the velocity-time (v-t) graph.<br>Let the starting velocity be $u$, the final constant velocity be $v$, the acceleration time be $t_1$ and the uniform motion time be $t_2$.<br>Uniform acceleration: area of a trapezium, $s_1=\\dfrac{u+v}{2}\\,t_1$<br>Uniform motion: area of a rectangle, $s_2=v\\,t_2$<br>The average velocity $\\dfrac{u+v}{2}$ is less than $v$, and from the graph $t_1$ is less than $t_2$.<br>Both factors are smaller, so $s_1\\lt s_2$. The displacement during uniform acceleration is less than that during uniform motion."
     },
     {
       "n": 2,
@@ -32,7 +32,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2021-physics-q2.webp",
       "chapter": "Motion in a Straight Line",
-      "explanation": "Maximum speed = area under the a-t graph = $\\dfrac{1}{2}\\times 10\\times 8 = 40$ ms$^{-1}$."
+      "explanation": "Rule: change in velocity = area under the acceleration-time (a-t) graph, because $a=\\dfrac{dv}{dt}$.<br>The acceleration stays positive until $t=10$ s, so the speed keeps increasing until then. The speed is maximum at $t=10$ s.<br>The graph is a triangle of base 10 s and height 8 ms$^{-2}$.<br>Area $=\\dfrac12\\times10\\times8=40$ ms$^{-1}$<br>The particle starts from rest, so maximum speed $=0+40=40$ ms$^{-1}$.<br>The option 80 ms$^{-1}$ comes from forgetting the $\\dfrac12$."
     },
     {
       "n": 3,
@@ -45,7 +45,7 @@
       ],
       "answer": 2,
       "chapter": "Motion in a Plane",
-      "explanation": "Maximum range $R_{max}=\\dfrac{u^2}{g}$, so $u=\\sqrt{R_{max}\\,g}=\\sqrt{16000\\times10}=400$ ms$^{-1}$."
+      "explanation": "Range of a projectile: $R=\\dfrac{u^2\\sin2\\theta}{g}$, where $u$ is the launch (muzzle) speed and $\\theta$ is the angle of projection.<br>The range is maximum when $\\sin2\\theta=1$, that is $\\theta=45^\\circ$. So $R_{max}=\\dfrac{u^2}{g}$.<br>Rearrange: $u=\\sqrt{R_{max}\\,g}$<br>Put $R_{max}=16$ km $=16000$ m and $g=10$ ms$^{-2}$:<br>$u=\\sqrt{16000\\times10}=\\sqrt{160000}=400$ ms$^{-1}$"
     },
     {
       "n": 4,
@@ -58,7 +58,7 @@
       ],
       "answer": 3,
       "chapter": "Motion in a Plane",
-      "explanation": "Neglecting air resistance, a projectile follows a parabolic path; with air resistance the path deviates from a parabola."
+      "explanation": "The trajectory is the path followed by the projectile.<br>Without air resistance, the horizontal velocity stays constant and the only acceleration is $g$ downward.<br>The path is then $y=x\\tan\\theta-\\dfrac{g x^2}{2u^2\\cos^2\\theta}$, where $u$ is the launch speed and $\\theta$ is the launch angle.<br>This has the form $y=ax-bx^2$, which is the equation of a parabola.<br>With air resistance, the horizontal velocity also decreases, so the path is no longer a parabola. This is why \"a parabola always\" is wrong.<br>The path is a parabola in the absence of air resistance."
     },
     {
       "n": 5,
@@ -71,7 +71,7 @@
       ],
       "answer": 0,
       "chapter": "Motion in a Plane",
-      "explanation": "Acceleration is constant (vertically downward). The vertical component of velocity changes steadily from +u sin$\\theta$ (upward, at launch) to -u sin$\\theta$ (downward, at landing) while the horizontal component stays fixed, so the angle between velocity and acceleration decreases monotonically over the flight and is smallest only at the single instant of landing."
+      "explanation": "In projectile motion the acceleration is $g$, always vertically downward. The velocity is along the tangent to the path.<br>Going up: velocity has an upward part, so its angle with $g$ is more than $90^\\circ$ (obtuse).<br>At the highest point: velocity is horizontal, so the angle is exactly $90^\\circ$.<br>Coming down: velocity has a downward part, so the angle is less than $90^\\circ$ (acute).<br>During the fall the downward part keeps growing while the horizontal part stays the same, so the angle keeps decreasing.<br>It is smallest at the instant of landing, which is only one point."
     },
     {
       "n": 6,
@@ -84,7 +84,7 @@
       ],
       "answer": 3,
       "chapter": "Motion in a Plane",
-      "explanation": "$x=\\tfrac12(8)t^2=4t^2=16\\Rightarrow t=2$ s. $y=10t+\\tfrac12(2)t^2=20+4=24$ m."
+      "explanation": "Equation of motion, used separately along x and y: $s=ut+\\dfrac12at^2$, where $u$ is the initial velocity and $a$ is the acceleration in that direction.<br>Along x: $u_x=0$, $a_x=8$ ms$^{-2}$<br>$16=0+\\dfrac12(8)t^2=4t^2$<br>$t^2=4$, so $t=2$ s<br>Along y: $u_y=10$ ms$^{-1}$, $a_y=2$ ms$^{-2}$<br>$y=10(2)+\\dfrac12(2)(2)^2=20+4=24$ m"
     },
     {
       "n": 7,
@@ -97,7 +97,7 @@
       ],
       "answer": 0,
       "chapter": "Laws of Motion",
-      "explanation": "Slipping condition: $\\mu m g = m\\omega^2 r \\Rightarrow r\\propto \\dfrac{1}{\\omega^2}$. Doubling $\\omega$ reduces $r$ to $\\dfrac{4}{4}=1$ cm."
+      "explanation": "The coin moves in a circle, so it needs a centripetal force $m\\omega^2r$. Here $m$ is the mass, $\\omega$ is the angular velocity and $r$ is the distance from the centre.<br>Friction gives this force, and its maximum value is $\\mu mg$ ($\\mu$ = coefficient of friction).<br>At the point of slipping: $m\\omega^2r=\\mu mg$, so $r=\\dfrac{\\mu g}{\\omega^2}$<br>$\\mu$ and $g$ are fixed, so $r\\propto\\dfrac{1}{\\omega^2}$.<br>When $\\omega$ becomes $2\\omega$: $r'=\\dfrac{r}{2^2}=\\dfrac{4}{4}=1$ cm"
     },
     {
       "n": 8,
@@ -110,7 +110,7 @@
       ],
       "answer": 1,
       "chapter": "Work, Energy and Power",
-      "explanation": "Using momentum conservation $v_1+2v_2=-36$ and restitution $v_2-v_1=e(u_1-u_2)=\\tfrac23(36)=24$, solving gives $v_1=-28$ ms$^{-1}$ (1 kg ball) and $v_2=-4$ ms$^{-1}$ (2 kg ball)."
+      "explanation": "Take the direction of the 1 kg ball as positive: $u_1=12$ ms$^{-1}$, $u_2=-24$ ms$^{-1}$.<br>Conservation of momentum: $m_1u_1+m_2u_2=m_1v_1+m_2v_2$<br>$1(12)+2(-24)=v_1+2v_2$, so $v_1+2v_2=-36$ ... (1)<br>Coefficient of restitution: $e=\\dfrac{v_2-v_1}{u_1-u_2}$ (speed of separation divided by speed of approach)<br>$v_2-v_1=\\dfrac23\\,[12-(-24)]=\\dfrac23\\times36=24$ ... (2)<br>Add (1) and (2): $3v_2=-12$, so $v_2=-4$ ms$^{-1}$<br>From (2): $v_1=v_2-24=-28$ ms$^{-1}$<br>The velocities are $-28$ ms$^{-1}$ (1 kg ball) and $-4$ ms$^{-1}$ (2 kg ball)."
     },
     {
       "n": 9,
@@ -123,7 +123,7 @@
       ],
       "answer": 2,
       "chapter": "Work, Energy and Power",
-      "explanation": "The ball alone loses momentum and energy on rebound (inelastic), but treating the ball+earth as an isolated system, total momentum of the ball and earth together is conserved."
+      "explanation": "Law of conservation of momentum: the total momentum of a system stays constant when no external force acts on it.<br>Ball alone: the floor pushes on it, and its velocity changes direction. So the momentum of the ball is not conserved.<br>Ball and earth together: the push of the floor on the ball and the push of the ball on the floor are internal forces. They are equal and opposite, so the total momentum is conserved.<br>Energy: in an inelastic collision some kinetic energy changes into heat and sound. So mechanical energy is not conserved for the ball, nor for the ball and the earth together."
     },
     {
       "n": 10,
@@ -137,7 +137,7 @@
       "answer": 2,
       "img": "data/pyq/fig/2021-physics-q10.webp",
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "$E=\\tfrac12 m(1+k^2/R^2)V_{cm}^2$; slope $=3/4=\\tfrac12(1+k^2/R^2)\\Rightarrow k^2/R^2=0.5$, which corresponds to a disc."
+      "explanation": "Total kinetic energy in pure rolling: $E=\\dfrac12mV_{cm}^2\\left(1+\\dfrac{k^2}{R^2}\\right)$, where $k$ is the radius of gyration and $R$ is the radius.<br>The graph passes through $(4,3)$, so $V_{cm}^2=4$ m$^2$ s$^{-2}$ when $E=3$ J. Also $m=1$ kg.<br>$3=\\dfrac12\\times1\\times4\\left(1+\\dfrac{k^2}{R^2}\\right)$<br>$1+\\dfrac{k^2}{R^2}=\\dfrac32$, so $\\dfrac{k^2}{R^2}=\\dfrac12$<br>Known values of $\\dfrac{k^2}{R^2}$: solid sphere $\\dfrac25$, disc $\\dfrac12$, ring and hollow cylinder $1$.<br>So the object is a disc."
     },
     {
       "n": 11,
@@ -150,7 +150,7 @@
       ],
       "answer": 1,
       "chapter": "Gravitation",
-      "explanation": "The resultant gravitational pull of the two 8 kg masses on the 2 kg mass (angle AGB = 120°) has magnitude $G\\cdot8\\cdot2=16G$ directed away from C. Setting the 4 kg mass's pull $\\dfrac{G\\cdot4\\cdot2}{d^2}$ equal to this gives $d=\\dfrac{1}{\\sqrt2}$ m along CG."
+      "explanation": "Newton's law of gravitation: $F=\\dfrac{Gm_1m_2}{d^2}$, where $d$ is the distance between the masses.<br>Pull of each 8 kg mass on the 2 kg mass at G: $F=\\dfrac{G\\times8\\times2}{1^2}=16G$<br>The angle between these two pulls (angle AGB) is $120^\\circ$. Two equal forces $F$ at $120^\\circ$ have a resultant equal to $F$, because $2F\\cos60^\\circ=F$.<br>So the resultant is $16G$, directed away from C (towards the midpoint of AB).<br>To balance it, the 4 kg mass must pull towards C with a force $16G$. So it lies on the line CG, on the side of C, at distance $d$ from G.<br>$\\dfrac{G\\times4\\times2}{d^2}=16G$<br>$d^2=\\dfrac{8}{16}=\\dfrac12$, so $PG=d=\\dfrac{1}{\\sqrt2}$ m"
     },
     {
       "n": 12,
@@ -163,7 +163,7 @@
       ],
       "answer": 1,
       "chapter": "Mechanical Properties of Fluids",
-      "explanation": "Since $h\\propto \\dfrac{1}{d}$, $\\dfrac{h_P}{h_Q}=\\dfrac{d_Q}{d_P}=\\dfrac23 \\Rightarrow \\dfrac{d_P}{d_Q}=\\dfrac32$, i.e. 3:2."
+      "explanation": "Capillary rise: $h=\\dfrac{2S\\cos\\theta}{r\\rho g}$, where $S$ is the surface tension, $\\theta$ is the angle of contact, $r$ is the tube radius and $\\rho$ is the density of the liquid.<br>Both tubes are in the same water, so only $r$ differs: $h\\propto\\dfrac1r$. Diameter $d=2r$, so $h\\propto\\dfrac1d$.<br>So $\\dfrac{d_P}{d_Q}=\\dfrac{h_Q}{h_P}$<br>Given $h_P=\\dfrac23h_Q$, so $\\dfrac{h_Q}{h_P}=\\dfrac32$<br>$d_P:d_Q=3:2$. The tube with the smaller rise is the wider one."
     },
     {
       "n": 13,
@@ -178,7 +178,7 @@
       "img": "data/pyq/fig/2021-physics-q13.webp",
       "imgOpts": true,
       "chapter": "Thermal Properties of Matter",
-      "explanation": "For an ideal gas at constant pressure, $V\\propto T$ so $\\alpha_v=\\dfrac{1}{V}\\dfrac{dV}{dT}=\\dfrac{1}{T}$, which is a straight line through the origin when plotted against $1/T$."
+      "explanation": "Coefficient of volume expansion: $\\alpha_v=\\dfrac1V\\dfrac{dV}{dT}$, the fractional change in volume per kelvin.<br>Ideal gas equation: $PV=nRT$, so $V=\\dfrac{nRT}{P}$<br>At constant pressure: $\\dfrac{dV}{dT}=\\dfrac{nR}{P}$<br>$\\alpha_v=\\dfrac1V\\times\\dfrac{nR}{P}=\\dfrac{nR}{PV}=\\dfrac{nR}{nRT}=\\dfrac1T$<br>So $\\alpha_v$ is directly proportional to $\\dfrac1T$. The graph of $\\alpha_v$ against $\\dfrac1T$ is a rising straight line, which is graph (B).<br>Against $T$, the graph would be a falling curve, not a straight line, so (A) and (D) are wrong."
     },
     {
       "n": 14,
@@ -193,7 +193,7 @@
       "img": "data/pyq/fig/2021-physics-q14.webp",
       "imgOpts": true,
       "chapter": "Thermodynamics",
-      "explanation": "Carnot efficiency $\\eta = 1-\\dfrac{T_L}{T_H}$ increases monotonically with $T_H$ and asymptotically approaches 1 (a concave, ever-increasing, flattening curve), matching graph (B)."
+      "explanation": "Efficiency of a Carnot engine: $\\eta=1-\\dfrac{T_L}{T_H}$, where $T_L$ is the cold reservoir temperature and $T_H$ is the hot reservoir temperature (in kelvin).<br>At $T_H=T_L$: $\\eta=1-1=0$, so the graph starts from zero at $T_L$.<br>As $T_H$ increases, $\\dfrac{T_L}{T_H}$ becomes smaller, so $\\eta$ increases.<br>For very large $T_H$, $\\dfrac{T_L}{T_H}$ is close to 0, so $\\eta$ comes close to 1 but never crosses it. The curve flattens out.<br>A curve that rises from $T_L$ and flattens is graph (B). Graph (C) is wrong because a straight line would go beyond 1."
     },
     {
       "n": 15,
@@ -206,7 +206,7 @@
       ],
       "answer": 2,
       "chapter": "Kinetic Theory",
-      "explanation": "$U=\\tfrac32(2)RT+\\tfrac52(2)RT=3RT+5RT=8RT$."
+      "explanation": "Internal energy of an ideal gas: $U=\\dfrac f2\\,nRT$, where $f$ is the number of degrees of freedom, $n$ is the number of moles, $R$ is the gas constant and $T$ is the temperature.<br>Monoatomic gas: $f=3$ (3 translational)<br>$U_1=\\dfrac32\\times2\\times RT=3RT$<br>Diatomic gas: $f=5$ (3 translational and 2 rotational)<br>$U_2=\\dfrac52\\times2\\times RT=5RT$<br>Total: $U=3RT+5RT=8RT$"
     },
     {
       "n": 16,
@@ -219,7 +219,7 @@
       ],
       "answer": 0,
       "chapter": "Oscillations",
-      "explanation": "A simple pendulum behaves as a point mass (bob size negligible) and executes SHM only for small angular amplitudes (< 10°); both conditions are necessary."
+      "explanation": "Motion is simple harmonic when the restoring force is proportional to the displacement and directed towards the mean position.<br>Condition (I): the formulas of a simple pendulum treat the bob as a point mass at the end of the string. This holds only if the bob is very small compared with the length. So (I) is correct.<br>Condition (II): the restoring force is $mg\\sin\\theta$, where $\\theta$ is the angular displacement. This is not proportional to $\\theta$ in general.<br>For small angles (less than about $10^\\circ$), $\\sin\\theta\\approx\\theta$ in radians. The force becomes $mg\\theta$, which is proportional to $\\theta$. So (II) is correct.<br>Both (I) and (II) are correct."
     },
     {
       "n": 17,
@@ -247,7 +247,7 @@
       ],
       "answer": 0,
       "chapter": "Electric Charges and Fields",
-      "explanation": "In the rotating frame, the electric force on a free electron balances the centripetal requirement: $eE=m\\omega^2 x \\Rightarrow E=\\dfrac{m\\omega^2x}{e}$."
+      "explanation": "A free electron in the rod moves in a circle with the rod, so it needs a centripetal force $m\\omega^2x$. Here $m$ is the electron mass, $\\omega$ is the angular velocity and $x$ is its distance from the axis.<br>As the rod rotates, free electrons shift slightly outward. This charge separation sets up an electric field $E$ in the rod.<br>The electric force $eE$ on an electron ($e$ = size of its charge) gives the centripetal force.<br>$eE=m\\omega^2x$<br>$E=\\dfrac{m\\omega^2x}{e}$"
     },
     {
       "n": 19,
@@ -260,7 +260,7 @@
       ],
       "answer": 1,
       "chapter": "Electric Charges and Fields",
-      "explanation": "By Gauss's law, the field of an infinite line charge is $E=\\dfrac{\\lambda}{2\\pi\\epsilon_0 r}\\propto \\dfrac{1}{r}$."
+      "explanation": "Gauss's law: total electric flux through a closed surface $=\\dfrac{q}{\\epsilon_0}$, where $q$ is the charge inside.<br>Choose a cylinder of radius $r$ and length $l$ with the wire as its axis. The field points straight outward from the wire, so flux passes only through the curved surface, of area $2\\pi rl$.<br>Charge inside $=\\lambda l$, where $\\lambda$ is the charge per unit length.<br>$E\\times2\\pi rl=\\dfrac{\\lambda l}{\\epsilon_0}$<br>$E=\\dfrac{\\lambda}{2\\pi\\epsilon_0r}$<br>So $E\\propto\\dfrac1r$. The $\\dfrac{1}{r^2}$ law is for a point charge, not a long wire."
     },
     {
       "n": 20,
@@ -273,7 +273,7 @@
       ],
       "answer": 2,
       "chapter": "Electric Charges and Fields",
-      "explanation": "Work-energy theorem: $QEx=\\Delta KE \\Rightarrow Q=\\dfrac{0.12}{300\\times0.5}=8\\times10^{-4}$ C $=800\\ \\mu$C (positive, since it accelerates along E)."
+      "explanation": "Work-energy theorem: work done on the object = change in its kinetic energy.<br>Force on a charge $Q$ in a field $E$ is $QE$. Work done over a distance $x$ along the field is $QEx$.<br>The object starts from rest, so $QEx=0.12$ J.<br>$Q\\times300\\times0.5=0.12$<br>$Q=\\dfrac{0.12}{150}=8\\times10^{-4}$ C $=800\\times10^{-6}$ C $=800\\ \\mu$C<br>Sign: the object moves along $+x$, the direction of $\\vec E$. A charge pushed along the field is positive.<br>The mass of 2 g is not needed."
     },
     {
       "n": 21,
@@ -286,7 +286,7 @@
       ],
       "answer": 1,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "$\\Delta d = t\\left(1-\\dfrac1K\\right) \\Rightarrow 3.5\\times10^{-3}=4\\times10^{-3}\\left(1-\\dfrac1K\\right)\\Rightarrow K=8$."
+      "explanation": "Capacitance with a slab: $C=\\dfrac{\\epsilon_0A}{d-t+\\frac tK}$, where $A$ is the plate area, $d$ is the plate separation, $t$ is the slab thickness and $K$ is the dielectric constant.<br>The slab reduces the effective separation by $t-\\dfrac tK$. To get back the original capacitance, the plates must be moved apart by the same amount.<br>$\\Delta d=t\\left(1-\\dfrac1K\\right)$<br>$3.5\\times10^{-3}=4\\times10^{-3}\\left(1-\\dfrac1K\\right)$<br>$1-\\dfrac1K=\\dfrac{3.5}{4}=\\dfrac78$<br>$\\dfrac1K=\\dfrac18$, so $K=8$"
     },
     {
       "n": 22,
@@ -299,7 +299,7 @@
       ],
       "answer": 0,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Volume conservation gives $R=2r$ (since $8\\times\\tfrac43\\pi r^3=\\tfrac43\\pi R^3$). Since $C\\propto r$, the capacitance becomes 2 times."
+      "explanation": "Capacitance of a spherical drop: $C=4\\pi\\epsilon_0r$, so $C\\propto r$ ($r$ = radius).<br>The total volume of mercury does not change. Let $R$ be the radius of the big drop.<br>$\\dfrac43\\pi R^3=8\\times\\dfrac43\\pi r^3$<br>$R^3=8r^3$, so $R=2r$<br>$\\dfrac{C_{big}}{C_{small}}=\\dfrac Rr=2$<br>The capacitance of the big drop is 2 times that of each small drop.<br>Quick way: for $n$ equal drops, $C_{big}=n^{1/3}C_{small}=8^{1/3}C_{small}=2C_{small}$."
     },
     {
       "n": 23,
@@ -312,7 +312,7 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Polar molecules do possess permanent dipole moments even without an external field, so statement (C) is false."
+      "explanation": "A polar molecule is one in which the centres of positive and negative charge do not coincide, even with no external field.<br>Two equal and opposite charges $q$ separated by a distance $d$ have a dipole moment $p=qd$. So a polar molecule always has a permanent dipole moment.<br>Statement (C) says polar molecules do not possess permanent dipole moments. This is false, so (C) is the answer. It describes non-polar molecules such as O$_2$.<br>(A) and (B) are true because the separation exists with or without a field.<br>(D) is true because HCl is a standard example: the H end is slightly positive and the Cl end is slightly negative."
     },
     {
       "n": 24,
@@ -325,7 +325,7 @@
       ],
       "answer": 3,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "3 capacitors in series (500 V each) withstand 1500 V and give $\\tfrac{2}{3}\\ \\mu$F; to get 6 μF total, 9 such series strings are needed in parallel: $9\\times3=27$ capacitors."
+      "explanation": "Rules: capacitors in series share the voltage, and $n$ equal capacitors $C$ in series give $\\dfrac Cn$. Capacitors in parallel add up.<br>Step 1, voltage: each capacitor can take 500 V, and the total is 1.5 kV $=1500$ V.<br>Number in series in one row $=\\dfrac{1500}{500}=3$<br>Step 2, capacitance of one row $=\\dfrac23\\ \\mu$F<br>Step 3, number of rows in parallel to get 6 $\\mu$F: $m\\times\\dfrac23=6$, so $m=9$<br>Total capacitors $=3\\times9=27$"
     },
     {
       "n": 25,
@@ -339,7 +339,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2021-physics-q25.webp",
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "$C=\\dfrac{Q}{V}=\\dfrac{120}{10}=12\\ \\mu$F; Energy $=\\tfrac12CV^2=\\tfrac12(12\\times10^{-6})(10)^2=600\\ \\mu$J."
+      "explanation": "Capacitance: $C=\\dfrac QV$, where $Q$ is the charge and $V$ is the potential difference. It is the slope of the Q-V graph.<br>$C=\\dfrac{120\\ \\mu\\text{C}}{10\\ \\text{V}}=12\\ \\mu$F<br>Energy stored: $U=\\dfrac12QV$. It is the area of the triangle under the Q-V graph.<br>$U=\\dfrac12\\times120\\ \\mu\\text{C}\\times10\\ \\text{V}=600\\ \\mu$J<br>The value 1200 $\\mu$J comes from forgetting the $\\dfrac12$."
     },
     {
       "n": 26,
@@ -352,7 +352,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "For constant volume, $R\\propto l^2$, so stretching to twice the length gives $R'=3\\times2^2=12\\ \\Omega$."
+      "explanation": "Resistance of a wire: $R=\\dfrac{\\rho l}{A}$, where $\\rho$ is the resistivity, $l$ is the length and $A$ is the area of cross-section.<br>Stretching does not change the volume $A\\times l$. When the length becomes $2l$, the area becomes $\\dfrac A2$.<br>$R'=\\dfrac{\\rho(2l)}{A/2}=4\\times\\dfrac{\\rho l}{A}=4R$<br>$R'=4\\times3=12\\ \\Omega$<br>Quick way: for a stretched wire $R\\propto l^2$, so $R'=3\\times2^2=12\\ \\Omega$.<br>The option 6 $\\Omega$ comes from forgetting that the wire also becomes thinner."
     },
     {
       "n": 27,
@@ -366,7 +366,7 @@
       "answer": 0,
       "img": "data/pyq/fig/2021-physics-q27.webp",
       "chapter": "Current Electricity",
-      "explanation": "The balance condition $\\dfrac{R_1}{R_2}=\\dfrac{\\text{resistance of }AD}{\\text{resistance of }DB}$ depends only on the length ratio (resistivity and area being uniform along the wire), so it is independent of the wire's radius; the null point X remains unchanged."
+      "explanation": "Balance condition of a metre bridge: $\\dfrac{R_1}{R_2}=\\dfrac{\\text{resistance of }AD}{\\text{resistance of }DB}$<br>Resistance of a wire is $\\dfrac{\\rho l}{A}$, where $\\rho$ is the resistivity, $l$ is the length and $A$ is the area of cross-section.<br>With $AD=X$ cm and $DB=(100-X)$ cm:<br>$\\dfrac{R_1}{R_2}=\\dfrac{\\rho X/A}{\\rho(100-X)/A}=\\dfrac{X}{100-X}$<br>The area $A$ cancels because the whole wire has the same thickness. Doubling the radius changes both parts by the same factor.<br>$R_1$ and $R_2$ are unchanged, so the balance length remains $X$."
     },
     {
       "n": 28,
@@ -379,7 +379,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "$v_d=\\dfrac{I}{nAe}=\\dfrac{1}{(8\\times10^{28})(5\\times10^{-7})(1.6\\times10^{-19})}\\approx1.56\\times10^{-4}$ m/s; time $=\\dfrac{l}{v_d}=\\dfrac{1}{1.56\\times10^{-4}}\\approx6.4\\times10^3$ s."
+      "explanation": "Current and drift velocity: $I=nAev_d$, where $n$ is the number of free electrons per m$^3$, $A$ is the area, $e=1.6\\times10^{-19}$ C and $v_d$ is the drift velocity.<br>$v_d=\\dfrac{I}{nAe}$<br>$nAe=(8\\times10^{28})(5\\times10^{-7})(1.6\\times10^{-19})=6.4\\times10^3$<br>$v_d=\\dfrac{1}{6.4\\times10^3}\\approx1.56\\times10^{-4}$ m/s<br>Time $=\\dfrac{\\text{length}}{v_d}=1\\times6.4\\times10^3=6.4\\times10^3$ s"
     },
     {
       "n": 29,
@@ -392,7 +392,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "The drift speed (and hence average KE of charge carriers) stays essentially constant; the electric PE lost by the charge as it moves through the potential difference (IV$\\Delta t$) is entirely converted into thermal (Joule heating) energy of the conductor, so (II) and (III) are correct."
+      "explanation": "Charge that moves in time $\\Delta t$: $\\Delta q=I\\Delta t$.<br>Statement (II): when charge $\\Delta q$ moves through a potential difference $V$, it loses potential energy $V\\Delta q=IV\\Delta t$. So (II) is correct.<br>Statement (I): the electrons collide again and again with the ions of the conductor. They move with a constant average drift speed, so their kinetic energy does not increase. (I) is wrong.<br>Statement (III): the lost potential energy goes to the ions in these collisions and appears as heat (Joule heating). Heat produced $=IV\\Delta t$, so (III) is correct.<br>The correct statements are (II) and (III)."
     },
     {
       "n": 30,
@@ -405,7 +405,7 @@
       ],
       "answer": 2,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "The magnetic force is $q\\vec v\\times\\vec B$; since v = 0 for a stationary electron, the force is zero and it remains stationary."
+      "explanation": "Magnetic force on a moving charge: $F=qvB\\sin\\theta$, where $q$ is the charge, $v$ is its speed, $B$ is the magnetic field and $\\theta$ is the angle between $\\vec v$ and $\\vec B$.<br>The electron is stationary, so $v=0$.<br>$F=q\\times0\\times B\\sin\\theta=0$, however strong the field is.<br>With no force, the electron remains stationary.<br>Moving opposite to the field is what an electron does in an electric field, not in a magnetic field."
     },
     {
       "n": 31,
@@ -418,7 +418,7 @@
       ],
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "$\\dfrac{F}{l}=\\dfrac{\\mu_0 I_1I_2}{2\\pi d}=\\dfrac{4\\pi\\times10^{-7}\\times10\\times10}{2\\pi\\times0.1}=2\\times10^{-4}$ N/m; currents in the same direction attract."
+      "explanation": "Force per unit length between two long parallel wires: $\\dfrac Fl=\\dfrac{\\mu_0I_1I_2}{2\\pi d}$, where $\\mu_0=4\\pi\\times10^{-7}$ T m A$^{-1}$, $I_1$ and $I_2$ are the currents and $d$ is the distance between the wires.<br>Here $I_1=I_2=10$ A and $d=10$ cm $=0.1$ m.<br>$\\dfrac Fl=\\dfrac{4\\pi\\times10^{-7}\\times10\\times10}{2\\pi\\times0.1}$<br>$=\\dfrac{2\\times10^{-7}\\times100}{0.1}=2\\times10^{-4}$ N m$^{-1}$<br>Direction: parallel currents in the same direction attract, and in opposite directions repel. So the force is attractive."
     },
     {
       "n": 32,
@@ -448,7 +448,7 @@
       ],
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Inside the solenoid $B=\\mu_0nI$; the particle moves in a circle of radius $R=\\dfrac{mv}{qB}$ and just grazes the solenoid wall when $2R=r$ (the circular path's diameter equals the solenoid radius as it starts at the axis), giving $v_{max}=\\dfrac{qBr}{2m}=\\dfrac{\\mu_0nIqr}{2m}$."
+      "explanation": "Field inside a long solenoid: $B=\\mu_0nI$, along the axis.<br>The particle moves perpendicular to $B$, so it goes in a circle of radius $R=\\dfrac{mv}{qB}$, where $v$ is its speed.<br>The circle passes through the starting point on the axis. The farthest point of the circle from the axis is one diameter away, at a distance $2R$.<br>To avoid striking the solenoid, this distance must not exceed the solenoid radius: $2R\\le r$.<br>At maximum speed: $\\dfrac{2mv_{max}}{qB}=r$<br>$v_{max}=\\dfrac{qBr}{2m}=\\dfrac{\\mu_0nIqr}{2m}$"
     },
     {
       "n": 34,
@@ -461,7 +461,7 @@
       ],
       "answer": 1,
       "chapter": "Magnetism and Matter",
-      "explanation": "At the magnetic poles the field is entirely vertical (dip angle 90°), so the horizontal component is zero there."
+      "explanation": "Horizontal component of the earth's field: $B_H=B\\cos\\delta$, where $B$ is the total field and $\\delta$ is the angle of dip (the angle between the field and the horizontal).<br>At the magnetic poles the field is vertical, so $\\delta=90^\\circ$.<br>$B_H=B\\cos90^\\circ=0$<br>At the magnetic equator $\\delta=0^\\circ$, so $B_H=B$, which is its maximum value.<br>So the horizontal component is absent only at the magnetic poles."
     },
     {
       "n": 35,
@@ -506,7 +506,7 @@
       ],
       "answer": 3,
       "chapter": "Electromagnetic Induction",
-      "explanation": "The henry (Wb/A) is the SI unit of both self-inductance and mutual inductance."
+      "explanation": "Self inductance $L$: flux linked with a coil is $\\Phi=LI$, where $I$ is the current in the same coil. So $L=\\dfrac{\\Phi}{I}$.<br>Mutual inductance $M$: flux linked with one coil is $\\Phi=MI$, where $I$ is the current in the other coil. So $M=\\dfrac{\\Phi}{I}$.<br>Flux is measured in weber (Wb) and current in ampere (A).<br>So both $L$ and $M$ have the unit Wb A$^{-1}$, which is also called henry (H).<br>Magnetic flux alone has the unit Wb, so (C) is wrong. The answer is both (A) and (B)."
     },
     {
       "n": 38,
@@ -520,7 +520,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2021-physics-q38.webp",
       "chapter": "Alternating Current",
-      "explanation": "Since X$_L$=X$_C$, the series L-C branch is at resonance and has zero net impedance, i.e. it behaves as a short circuit; the voltmeter, connected across this short, reads 0 V. The full source voltage then drops across R alone, so the ammeter reads I = 90V/45$\\Omega$ = 2 A."
+      "explanation": "Impedance of a series L-C-R circuit: $Z=\\sqrt{R^2+(X_L-X_C)^2}$, where $R$ is the resistance, $X_L$ is the inductive reactance and $X_C$ is the capacitive reactance.<br>Here $X_L=X_C=4\\ \\Omega$, so $X_L-X_C=0$. This is resonance.<br>$Z=R=45\\ \\Omega$<br>Ammeter: $I=\\dfrac VZ=\\dfrac{90}{45}=2$ A<br>Voltmeter: the voltages across L and C are opposite in phase, so they subtract.<br>$V_{LC}=I(X_L-X_C)=2\\times0=0$ V<br>The readings are 0 V and 2 A."
     },
     {
       "n": 39,
@@ -533,7 +533,7 @@
       ],
       "answer": 2,
       "chapter": "Alternating Current",
-      "explanation": "Comparing energies $\\tfrac12 L\\dot q^2 \\leftrightarrow \\tfrac12 mv^2$ and $\\tfrac{q^2}{2C}\\leftrightarrow\\tfrac12 kx^2$ shows $L\\leftrightarrow m$ and $\\dfrac{1}{C}\\leftrightarrow k$, so the spring constant corresponds to the reciprocal of capacitance."
+      "explanation": "Compare the energies of the two systems.<br>Spring and block: potential energy $=\\dfrac12kx^2$, where $k$ is the force constant and $x$ is the displacement.<br>LC circuit: energy in the capacitor $=\\dfrac{q^2}{2C}=\\dfrac12\\left(\\dfrac1C\\right)q^2$, where $q$ is the charge and $C$ is the capacitance.<br>Charge $q$ plays the role of displacement $x$. Matching the two forms, $\\dfrac1C$ takes the place of $k$.<br>In the same way, $\\dfrac12LI^2$ matches $\\dfrac12mv^2$, so $L$ is like the mass $m$.<br>So the equivalent of the force constant is the reciprocal of capacitance."
     },
     {
       "n": 40,
@@ -546,7 +546,7 @@
       ],
       "answer": 1,
       "chapter": "Alternating Current",
-      "explanation": "Energy conservation: $\\tfrac12 LI^2=\\tfrac{Q_{max}^2}{2C}\\Rightarrow Q_{max}=I\\sqrt{LC}=2\\sqrt{(3\\times10^{-3})(2.7\\times10^{-6})}=18\\times10^{-5}$ C."
+      "explanation": "In an LC circuit the total energy is constant. It moves between the inductor, $\\dfrac12LI^2$, and the capacitor, $\\dfrac{Q^2}{2C}$.<br>At $t=0$ the charge is zero, so all the energy is in the inductor and $I=2$ A is the maximum current.<br>When the charge is maximum, all the energy is in the capacitor:<br>$\\dfrac{Q_{max}^2}{2C}=\\dfrac12LI^2$, so $Q_{max}=I\\sqrt{LC}$<br>$LC=(3\\times10^{-3})(2.7\\times10^{-6})=8.1\\times10^{-9}=81\\times10^{-10}$<br>$\\sqrt{LC}=9\\times10^{-5}$ s<br>$Q_{max}=2\\times9\\times10^{-5}=18\\times10^{-5}$ C"
     },
     {
       "n": 41,
@@ -559,7 +559,7 @@
       ],
       "answer": 2,
       "chapter": "Electromagnetic Waves",
-      "explanation": "$B_0=E_0/c=400$ nT (correct); $\\omega=2\\pi f=\\pi\\times10^8$ rad/s (correct); $\\lambda=c/f=6$ m (correct); but $k=\\omega/c=\\pi/3\\approx1.05$ rad/m, not 2.1 rad/m, so (C) is incorrectly computed."
+      "explanation": "Check each value, with $c=3\\times10^8$ m/s and $f=50\\times10^6$ Hz.<br>(A) Magnetic field amplitude: $B_0=\\dfrac{E_0}{c}=\\dfrac{120}{3\\times10^8}=4\\times10^{-7}$ T $=400$ nT. Correct.<br>(B) Angular frequency: $\\omega=2\\pi f=2\\pi\\times50\\times10^6=\\pi\\times10^8$ rad/s. Correct.<br>(D) Wavelength: $\\lambda=\\dfrac cf=\\dfrac{3\\times10^8}{50\\times10^6}=6$ m. Correct.<br>(C) Propagation constant: $k=\\dfrac{2\\pi}{\\lambda}=\\dfrac{2\\times3.14}{6}\\approx1.05$ rad/m. The value given is 2.1 rad/m, which is wrong.<br>So (C) is the incorrectly computed value."
     },
     {
       "n": 42,
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "chapter": "Electromagnetic Waves",
-      "explanation": "Only an accelerating charge radiates electromagnetic waves; a charge moving in a circular orbit is centripetally accelerated."
+      "explanation": "Rule: only an accelerated charge radiates electromagnetic waves.<br>A charge at rest gives only a steady electric field, so there is no wave.<br>A charge with constant velocity has zero acceleration, so it does not radiate.<br>A charge moving parallel to a magnetic field feels no force, since $F=qvB\\sin0^\\circ=0$. So it has no acceleration.<br>A charge in a circular orbit keeps changing direction, so it has centripetal acceleration $\\dfrac{v^2}{r}$ even if its speed is constant. It radiates electromagnetic waves."
     },
     {
       "n": 43,
@@ -585,7 +585,7 @@
       ],
       "answer": 1,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "Refraction (bending) occurs because the speed of light changes between media while frequency remains unchanged."
+      "explanation": "Refractive index of the second medium with respect to the first: $\\mu=\\dfrac{v_1}{v_2}=\\dfrac{\\sin i}{\\sin r}$. Here $v_1$ and $v_2$ are the speeds of light in the two media, $i$ is the angle of incidence and $r$ is the angle of refraction.<br>If $v_1=v_2$, then $i=r$ and the light does not bend.<br>If the speeds are different, then $i$ and $r$ are different and the light bends. So the cause of bending is the change in speed.<br>Frequency depends only on the source. It does not change on entering the second medium, so (A) is wrong."
     },
     {
       "n": 44,
@@ -598,7 +598,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "$\\dfrac{1}{f}\\propto\\left(\\dfrac{\\mu_g}{\\mu_{medium}}-1\\right)$. In air: $\\tfrac32-1=\\tfrac12$; in water: $\\dfrac{3/2}{4/3}-1=\\dfrac98-1=\\tfrac18$. So $\\dfrac{f_{water}}{f_{air}}=\\dfrac{1/(1/8)}{1/(1/2)}=\\dfrac{8}{2}=4$, i.e. 4:1."
+      "explanation": "Lens maker's formula: $\\dfrac1f=\\left(\\dfrac{\\mu_g}{\\mu_m}-1\\right)\\left(\\dfrac1{R_1}-\\dfrac1{R_2}\\right)$, where $\\mu_g$ and $\\mu_m$ are the refractive indices of glass and of the surrounding medium. $R_1$ and $R_2$ are the radii of the lens surfaces.<br>The lens is the same, so call the second bracket $K$.<br>In air: $\\dfrac{1}{f_a}=\\left(\\dfrac32-1\\right)K=\\dfrac K2$, so $f_a=\\dfrac2K$<br>In water: $\\dfrac{\\mu_g}{\\mu_w}=\\dfrac{3/2}{4/3}=\\dfrac98$<br>$\\dfrac1{f_w}=\\left(\\dfrac98-1\\right)K=\\dfrac K8$, so $f_w=\\dfrac8K$<br>$\\dfrac{f_w}{f_a}=\\dfrac82=4$, that is 4:1"
     },
     {
       "n": 45,
@@ -611,7 +611,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "For lenses in contact, powers add: $P_1=\\tfrac1{f_1}+\\tfrac1{f_2}=\\dfrac{f_1+f_2}{f_1f_2}$. Combining a convex with the biconcave (negative power $-1/f_3$): $P_2=\\tfrac1{f_1}-\\tfrac1{f_3}=\\dfrac{f_3-f_1}{f_1f_3}$ and $P_3=\\tfrac1{f_2}-\\tfrac1{f_3}=\\dfrac{f_3-f_2}{f_2f_3}$."
+      "explanation": "Power of a lens: $P=\\dfrac1f$, where $f$ is the focal length. For thin lenses in contact, the powers add.<br>Sign rule: a convex lens has positive power and a concave lens has negative power. So the powers are $\\dfrac1{f_1}$, $\\dfrac1{f_2}$ and $-\\dfrac1{f_3}$.<br>Lenses 1 and 2: $P_1=\\dfrac1{f_1}+\\dfrac1{f_2}=\\dfrac{f_1+f_2}{f_1f_2}$<br>Lenses 1 and 3: $P_2=\\dfrac1{f_1}-\\dfrac1{f_3}=\\dfrac{f_3-f_1}{f_1f_3}$<br>Lenses 2 and 3: $P_3=\\dfrac1{f_2}-\\dfrac1{f_3}=\\dfrac{f_3-f_2}{f_2f_3}$<br>These match option (D)."
     },
     {
       "n": 46,
@@ -624,7 +624,7 @@
       ],
       "answer": 1,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "The concave lens sees a virtual object 4 cm behind it (30‑26): $u=+4$ cm, $f=-20$ cm. $\\dfrac1v=\\dfrac1f+\\dfrac1u=-\\dfrac1{20}+\\dfrac14=\\dfrac15\\Rightarrow v=5$ cm. Magnification $=v/u=5/4=1.25$, new size $=2\\times1.25=2.5$ cm."
+      "explanation": "Lens formula: $\\dfrac1v-\\dfrac1u=\\dfrac1f$, and magnification $m=\\dfrac vu$. Here $u$ is the object distance, $v$ is the image distance and $f$ is the focal length.<br>The object is at infinity, so the convex lens forms its image at its focus, 30 cm away.<br>The concave lens is 26 cm from the convex lens, so this image is $30-26=4$ cm beyond the concave lens. It acts as a virtual object: $u=+4$ cm.<br>For the concave lens $f=-20$ cm:<br>$\\dfrac1v=\\dfrac1f+\\dfrac1u=-\\dfrac1{20}+\\dfrac14=\\dfrac{-1+5}{20}=\\dfrac15$<br>$v=5$ cm<br>$m=\\dfrac vu=\\dfrac54=1.25$<br>New size $=1.25\\times2=2.5$ cm"
     },
     {
       "n": 47,
@@ -637,7 +637,7 @@
       ],
       "answer": 1,
       "chapter": "Wave Optics",
-      "explanation": "First minimum: $a\\sin\\theta=\\lambda\\Rightarrow a=\\dfrac{6500\\times10^{-10}}{\\sin30^\\circ}=1.3\\times10^{-6}$ m $=1.3$ micron."
+      "explanation": "Condition for minima in single slit diffraction: $a\\sin\\theta=n\\lambda$, where $a$ is the slit width, $\\theta$ is the angle of the minimum, $n$ is its order and $\\lambda$ is the wavelength.<br>For the first minimum $n=1$, so $a=\\dfrac{\\lambda}{\\sin\\theta}$<br>$\\lambda=6500$ A° $=6500\\times10^{-10}$ m $=6.5\\times10^{-7}$ m, and $\\sin30^\\circ=0.5$<br>$a=\\dfrac{6.5\\times10^{-7}}{0.5}=13\\times10^{-7}$ m $=1.3\\times10^{-6}$ m<br>1 micron $=10^{-6}$ m, so $a=1.3$ micron."
     },
     {
       "n": 48,
@@ -650,7 +650,7 @@
       ],
       "answer": 0,
       "chapter": "Wave Optics",
-      "explanation": "In single-slit diffraction, fringe widths are unequal (central maximum is widest) and light energy is conserved (redistributed, not lost): (i) and (iii) are correct."
+      "explanation": "Fringe widths in single slit diffraction: the central bright fringe has width $\\dfrac{2\\lambda D}{a}$, and each other bright fringe has width $\\dfrac{\\lambda D}{a}$. Here $\\lambda$ is the wavelength, $D$ is the screen distance and $a$ is the slit width.<br>The central fringe is twice as wide as the others, so the widths are unequal. (i) is correct and (ii) is wrong.<br>Light energy is only redistributed: less at the dark places and more at the bright places. No energy is lost, so (iii) is correct.<br>The central fringe is the brightest, and the intensity drops quickly on both sides. So (iv) is wrong.<br>The correct statements are (i) and (iii)."
     },
     {
       "n": 49,
@@ -663,7 +663,7 @@
       ],
       "answer": 1,
       "chapter": "Wave Optics",
-      "explanation": "Path difference $=\\dfrac{dx}{D}$, phase $\\phi=\\dfrac{2\\pi dx}{\\lambda D}$; intensity $I=4I_0\\cos^2(\\phi/2)=4I_0\\cos^2\\left(\\dfrac{\\pi dx}{\\lambda D}\\right)$."
+      "explanation": "Intensity from two equal coherent sources: $I=4I_0\\cos^2\\left(\\dfrac\\phi2\\right)$, where $I_0$ is the intensity from each slit and $\\phi$ is the phase difference at the point.<br>Path difference at P: $\\Delta=\\dfrac{xd}{D}$, where $d$ is the slit separation and $D$ is the distance to the screen.<br>Phase difference: $\\phi=\\dfrac{2\\pi}{\\lambda}\\times\\Delta=\\dfrac{2\\pi xd}{\\lambda D}$<br>So $\\dfrac\\phi2=\\dfrac{\\pi xd}{\\lambda D}$<br>$I=4I_0\\cos^2\\left(\\dfrac{\\pi d}{\\lambda D}x\\right)$<br>Check: at O, $x=0$ and $I=4I_0$, the central bright fringe."
     },
     {
       "n": 50,
@@ -676,7 +676,7 @@
       ],
       "answer": 3,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "$E_{photon}=\\dfrac{1240}{300}\\approx4.13$ eV; $KE_{max}=4.13-1=3.13$ eV; $v=\\sqrt{2KE/m}\\approx1\\times10^6$ ms$^{-1}$."
+      "explanation": "Einstein's photoelectric equation: $KE_{max}=\\dfrac{hc}{\\lambda}-\\phi_0$, where $\\dfrac{hc}\\lambda$ is the photon energy and $\\phi_0$ is the work function.<br>Use $hc=1240$ eV nm and $\\lambda=3000$ A° $=300$ nm.<br>Photon energy $=\\dfrac{1240}{300}\\approx4.13$ eV<br>$KE_{max}=4.13-1=3.13$ eV $=3.13\\times1.6\\times10^{-19}\\approx5\\times10^{-19}$ J<br>$KE=\\dfrac12mv^2$, so $v=\\sqrt{\\dfrac{2KE}{m}}$ with electron mass $m=9.1\\times10^{-31}$ kg<br>$v=\\sqrt{\\dfrac{2\\times5\\times10^{-19}}{9.1\\times10^{-31}}}\\approx\\sqrt{1.1\\times10^{12}}\\approx1\\times10^6$ ms$^{-1}$"
     },
     {
       "n": 51,
@@ -689,7 +689,7 @@
       ],
       "answer": 3,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "Using $KE=\\dfrac{P_1^2}{2m}=\\dfrac{mc^2}{8}\\Rightarrow P_1=\\dfrac{mc}{2}$. Photon momentum $P_2=\\dfrac{KE}{c}=\\dfrac{mc}{8}$. $\\dfrac{P_1-P_2}{P_1}=\\dfrac{mc/2-mc/8}{mc/2}=\\dfrac34$."
+      "explanation": "Formulas: kinetic energy of the proton $K=\\dfrac{P_1^2}{2m}$, rest mass energy $=mc^2$, and momentum of a photon of energy $E$ is $\\dfrac Ec$. Here $m$ is the proton mass and $c$ is the speed of light.<br>Proton: $\\dfrac{P_1^2}{2m}=\\dfrac{mc^2}8$<br>$P_1^2=\\dfrac{m^2c^2}4$, so $P_1=\\dfrac{mc}2$<br>Photon: its energy is $E=K=\\dfrac{mc^2}8$, so $P_2=\\dfrac Ec=\\dfrac{mc}8$<br>$\\dfrac{P_2}{P_1}=\\dfrac{mc/8}{mc/2}=\\dfrac14$<br>$\\dfrac{P_1-P_2}{P_1}=1-\\dfrac{P_2}{P_1}=1-\\dfrac14=\\dfrac34$"
     },
     {
       "n": 52,
@@ -704,7 +704,7 @@
       "img": "data/pyq/fig/2021-physics-q52.webp",
       "imgOpts": true,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "Einstein's equation $KE=hf-\\phi_0$ gives a straight line of slope h with KE = 0 at the threshold frequency $f_0=\\phi_0/h$, matching graph (D)."
+      "explanation": "Einstein's photoelectric equation: $KE=hf-\\phi_0$, where $h$ is Planck's constant, $f$ is the frequency of the light and $\\phi_0$ is the work function of the metal.<br>Compare with the straight line $y=mx+c$: the slope is $h$, which is positive, and the intercept on the KE axis is $-\\phi_0$, which is negative.<br>$KE=0$ when $hf_0=\\phi_0$, so $f_0=\\dfrac{\\phi_0}h$. This is the threshold frequency, and no electrons come out below it.<br>So the line starts from a positive value $f_0$ on the frequency axis and rises. This is graph (D).<br>Graph (B) is wrong because it would mean that the work function is zero."
     },
     {
       "n": 53,
@@ -717,7 +717,7 @@
       ],
       "answer": 1,
       "chapter": "Atoms",
-      "explanation": "$E_n=-\\dfrac{13.6Z^2}{n^2}$eV. $E_2$(H) uses $Z=1,n=2$; for He$^+$ ($Z=2,n=3$): ratio $=\\dfrac{Z^2/n^2}{1/4}=\\dfrac{4/9}{1/4}=\\dfrac{16}{9}$, so energy $=\\dfrac{16}{9}E_2$."
+      "explanation": "Energy of an electron in a hydrogen-like atom: $E_n=-13.6\\,\\dfrac{Z^2}{n^2}$ eV, where $Z$ is the atomic number and $n$ is the orbit number.<br>Hydrogen, second orbit ($Z=1$, $n=2$): $E_2=-13.6\\times\\dfrac14$ eV<br>He$^+$, third orbit ($Z=2$, $n=3$): $E=-13.6\\times\\dfrac49$ eV<br>Divide: $\\dfrac E{E_2}=\\dfrac{4/9}{1/4}=\\dfrac49\\times4=\\dfrac{16}9$<br>$E=\\dfrac{16}9E_2$"
     },
     {
       "n": 54,
@@ -748,7 +748,7 @@
       ],
       "answer": 1,
       "chapter": "Atoms",
-      "explanation": "Angular momentum $\\dfrac{3h}{2\\pi}=\\dfrac{nh}{2\\pi}\\Rightarrow n=3$. Radius $r_n=\\dfrac{n^2a_0}{Z}=\\dfrac{9a_0}{3}=3a_0$. de Broglie wavelength $\\lambda=\\dfrac{2\\pi r_n}{n}=\\dfrac{2\\pi(3a_0)}{3}=2\\pi a_0=P\\pi a_0 \\Rightarrow P=2$."
+      "explanation": "Bohr's quantisation rule: angular momentum $L=\\dfrac{nh}{2\\pi}$, where $n$ is the orbit number.<br>Given $L=\\dfrac{3h}{2\\pi}$, so $n=3$.<br>Orbit radius: $r_n=\\dfrac{n^2a_0}Z$, where $a_0$ is the Bohr radius. For Li$^{2+}$, $Z=3$.<br>$r_3=\\dfrac{9a_0}3=3a_0$<br>de Broglie condition: the circumference holds $n$ whole wavelengths, $2\\pi r_n=n\\lambda$.<br>$\\lambda=\\dfrac{2\\pi\\times3a_0}3=2\\pi a_0$<br>Compare with $P\\pi a_0$: $P=2$"
     },
     {
       "n": 56,
@@ -776,7 +776,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "In an elastic collision, maximum kinetic energy is transferred when the colliding masses are comparable; heavy nuclei barely slow down fast neutrons, so light nuclei (like those in water or graphite) are used as moderators instead."
+      "explanation": "A moderator slows down fast neutrons by elastic collisions with its nuclei.<br>Fraction of kinetic energy a neutron loses in a head-on elastic collision: $\\dfrac{4mM}{(m+M)^2}$, where $m$ is the neutron mass and $M$ is the mass of the nucleus.<br>Light nucleus, $M=m$ (hydrogen): fraction $=\\dfrac{4m^2}{4m^2}=1$, so the neutron can lose all its energy.<br>Heavy nucleus, $M=200m$: fraction $=\\dfrac{800}{201^2}\\approx0.02$, so it loses only about 2%.<br>The neutron bounces off a heavy nucleus with almost the same speed, like a ball hitting a wall. So heavy nuclei will not slow neutrons down.<br>This is why light substances such as water, heavy water and graphite are used."
     },
     {
       "n": 58,
@@ -790,7 +790,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2021-physics-q58.webp",
       "chapter": "Semiconductor Electronics",
-      "explanation": "A NAND gate with both inputs tied together acts as a NOT gate, so the second gate inverts the first NAND's output: NOT(NAND(A,B)) = AND(A,B)."
+      "explanation": "A NAND gate gives $\\overline{A\\cdot B}$, which is the opposite of AND.<br>First gate: output $Y_1=\\overline{A\\cdot B}$<br>Second gate: both its inputs are $Y_1$, so its output is $Y=\\overline{Y_1\\cdot Y_1}=\\overline{Y_1}$. A NAND gate with its inputs joined works as a NOT gate.<br>$Y=\\overline{\\overline{A\\cdot B}}=A\\cdot B$, since inverting twice gives back the original.<br>Check: for $A=B=1$, $Y_1=0$ and $Y=1$. For any other inputs, $Y_1=1$ and $Y=0$.<br>This is the AND operation."
     },
     {
       "n": 59,
@@ -803,7 +803,7 @@
       ],
       "answer": 3,
       "chapter": "Semiconductor Electronics",
-      "explanation": "LEDs are heavily doped (not lightly doped) to produce large electron-hole recombination and hence significant light output on forward bias, making statement (D) incorrect."
+      "explanation": "Check each statement.<br>(A) Forward bias opposes the barrier potential, so the depletion region becomes narrower. True.<br>(B) Reverse bias adds to the barrier potential, so the barrier increases. True.<br>(C) A photodiode is used in reverse bias because the change in current due to light is easier to measure there. True.<br>(D) An LED is a heavily doped P-N junction, not a lightly doped one. Heavy doping gives many electrons and holes, which recombine in forward bias and give out enough light. So (D) is false.<br>The incorrect statement is (D)."
     },
     {
       "n": 60,
@@ -816,7 +816,7 @@
       ],
       "answer": 2,
       "chapter": "Semiconductor Electronics",
-      "explanation": "Photon energy $=\\dfrac{1240}{600}\\approx2.07$ eV. Only D$_2$ (band gap 2 eV, less than the photon energy) can absorb and detect this light; D$_1$ and D$_3$ have larger band gaps than the photon energy."
+      "explanation": "A photodiode detects light only if the photon energy is at least equal to the band gap: $\\dfrac{hc}\\lambda\\ge E_g$. Only then can a photon lift an electron from the valence band to the conduction band.<br>Photon energy, with $hc=1240$ eV nm and $\\lambda=600$ nm:<br>$E=\\dfrac{1240}{600}\\approx2.07$ eV<br>D$_1$: $E_g=2.5$ eV, more than 2.07 eV, so it cannot detect the light.<br>D$_2$: $E_g=2$ eV, less than 2.07 eV, so it can detect the light.<br>D$_3$: $E_g=3$ eV, more than 2.07 eV, so it cannot detect the light.<br>The answer is D$_2$ only."
     }
   ]
 }

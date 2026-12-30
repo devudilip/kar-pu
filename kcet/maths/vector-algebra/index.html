@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>2</li><li>-1</li><li>0</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 1</p>
-<div>$|\vec a+\vec b|=|\vec a-\vec b|\Rightarrow \vec a\cdot\vec b=0\Rightarrow 2\alpha+2\beta-2=0\Rightarrow \alpha+\beta=1$.</div>
+<div>Formula: $|\vec a\pm\vec b|^2=|\vec a|^2+|\vec b|^2\pm2\,\vec a\cdot\vec b$.<br>Square both sides of $|\vec a+\vec b|=|\vec a-\vec b|$: $2\,\vec a\cdot\vec b=-2\,\vec a\cdot\vec b$.<br>So $4\,\vec a\cdot\vec b=0$, which means $\vec a\cdot\vec b=0$ (the vectors are perpendicular).<br>Dot product: multiply matching components and add. $2(\alpha)+2(\beta)+(-1)(2)=0$.<br>$2\alpha+2\beta=2$.<br>$\alpha+\beta=1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>1</li><li>$\pm1$</li><li>-1</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> -1</p>
-<div>$\vec a\cdot\vec c=4$, $\vec b\cdot\vec c=4$; $(\vec a+\lambda\vec b)\cdot\vec c=0\Rightarrow4+4\lambda=0\Rightarrow\lambda=-1$.</div>
+<div>Rule: two vectors are perpendicular when their dot product is 0. To find a dot product, multiply matching components and add.<br>So $(\vec a + \lambda\vec b)\cdot\vec c = 0$, which means $\vec a\cdot\vec c + \lambda(\vec b\cdot\vec c) = 0$.<br>$\vec a\cdot\vec c = (1)(1) + (2)(1) + (1)(1) = 4$.<br>$\vec b\cdot\vec c = (1)(1) + (-1)(1) + (4)(1) = 4$.<br>$4 + 4\lambda = 0$<br>$\lambda = -1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>$\sqrt{18}$</li><li>$\sqrt{72}$</li><li>$\sqrt{33}$</li><li>$\sqrt{288}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\sqrt{33}$</p>
-<div>The median from A is $\dfrac12(\vec{AB}+\vec{AC})=\dfrac12(8\hat i-2\hat j+8\hat k)=4\hat i-\hat j+4\hat k$, with length $\sqrt{16+1+16}=\sqrt{33}$.</div>
+<div>The median through $A$ joins $A$ to the mid-point $D$ of $BC$. Taking $A$ as the origin, the mid-point formula gives $\vec{AD}=\dfrac12(\vec{AB}+\vec{AC})$.<br>Add the vectors: $\vec{AB}+\vec{AC}=(3+5)\hat i+(0-2)\hat j+(4+4)\hat k=8\hat i-2\hat j+8\hat k$.<br>Take half: $\vec{AD}=4\hat i-\hat j+4\hat k$.<br>Length of $a\hat i+b\hat j+c\hat k$ is $\sqrt{a^2+b^2+c^2}$.<br>$|\vec{AD}|=\sqrt{16+1+16}=\sqrt{33}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>$\vec a$ and $\vec b$ are coincident.</li><li>$\vec a$ and $\vec b$ are perpendicular.</li><li>Inclined to each other at 60°.</li><li>$\vec a$ and $\vec b$ are parallel.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\vec a$ and $\vec b$ are perpendicular.</p>
-<div>Squaring both sides gives $\vec a \cdot \vec b = 0$, so $\vec a$ and $\vec b$ are perpendicular.</div>
+<div>Formulas: $|\vec a+\vec b|^2 = |\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b$ and $|\vec a-\vec b|^2 = |\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b$<br>The two lengths are equal, so their squares are equal:<br>$2\vec a\cdot\vec b = -2\vec a\cdot\vec b$<br>$4\vec a\cdot\vec b = 0$, so $\vec a\cdot\vec b = 0$<br>Since $\vec a\cdot\vec b = |\vec a||\vec b|\cos\theta$, for non-zero vectors $\cos\theta = 0$ and $\theta = 90°$.<br>So $\vec a$ and $\vec b$ are perpendicular.<br>Picture: $\vec a+\vec b$ and $\vec a-\vec b$ are the diagonals of a parallelogram. Equal diagonals mean it is a rectangle.</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>11/15</li><li>$11/\sqrt3$</li><li>4/5</li><li>$3/(5\sqrt3)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $11/\sqrt3$</p>
-<div>Equal acute angles give direction cosines $1/\sqrt3$ each; projection = $\vec b\cdot\hat a=(5+7-1)/\sqrt3=11/\sqrt3$.</div>
+<div>Formula: projection of $\vec b$ on $\vec a$ is $\vec b\cdot\hat a$, where $\hat a$ is the unit vector along $\vec a$.<br>The components of $\hat a$ are its direction cosines l, m, n, and $l^2+m^2+n^2=1$.<br>Equal angles with the axes mean $l=m=n$, so $3l^2=1$. The angles are acute, so l is positive: $l=\dfrac{1}{\sqrt3}$.<br>$\hat a=\dfrac{1}{\sqrt3}(\hat i+\hat j+\hat k)$<br>$\vec b\cdot\hat a=\dfrac{5(1)+7(1)+(-1)(1)}{\sqrt3}=\dfrac{11}{\sqrt3}$.</div>
 </div></details>
 </article>
 </section>

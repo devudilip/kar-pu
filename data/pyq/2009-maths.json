@@ -17,7 +17,7 @@
    ],
    "answer": 3,
    "chapter": "Old syllabus: Number Theory",
-   "explanation": "Since $ax+by=1$, any common factor of $a,b$ must divide 1, so $(a,b)=1$; similarly $(a,y)=1$ (a prime dividing both $a,y$ would divide the sum, forcing it to divide 1). But $b$ and $y$ can share a common factor while $ax$ absorbs the rest, so $(b,y)=1$ need not hold."
+   "explanation": "Here $(a,b)$ means the greatest common divisor (GCD) of $a$ and $b$. If it is 1, the numbers have no common factor except 1.<br>Fact used: if a number $d$ divides both terms $ax$ and $by$, it divides their sum. The sum is 1, so $d = 1$.<br>A common factor of $a$ and $b$, of $a$ and $y$, or of $x$ and $y$ divides both $ax$ and $by$. So $(a,b) = 1$, $(a,y) = 1$ and $(x,y) = 1$ are all true.<br>But $b$ and $y$ are both in the same term $by$, so a common factor of theirs need not divide $ax$.<br>Example: $a = 1, x = -3, b = 2, y = 2$ gives $-3 + 4 = 1$, but $(b,y) = 2$.<br>So $(b,y) = 1$ is the statement that is not true."
   },
   {
    "n": 2,
@@ -30,7 +30,7 @@
    ],
    "answer": 0,
    "chapter": "Old syllabus: Number Theory",
-   "explanation": "$2009!$ has $5$ and $2$ as factors many times over, so it ends in $0$. The units digit of $3^n$ cycles as $3,9,7,1$; since $7886 \\equiv 2 \\pmod 4$, $3^{7886}$ ends in $9$. So the sum ends in $0+9=9$."
+   "explanation": "To find the unit digit of a sum, add the unit digits of its terms.<br>$2009! = 1\\times2\\times3\\times\\cdots\\times2009$ contains $2\\times5 = 10$ as a factor, so its unit digit is 0.<br>Unit digits of powers of 3: $3^1 \\to 3$, $3^2 \\to 9$, $3^3 \\to 7$, $3^4 \\to 1$. Then they repeat after every 4 powers.<br>Divide the power by 4: $7886 = 4\\times1971 + 2$. The remainder is 2.<br>So $3^{7886}$ has the same unit digit as $3^2$, which is 9.<br>Unit digit of the sum $= 0 + 9 = 9$."
   },
   {
    "n": 3,
@@ -43,7 +43,7 @@
    ],
    "answer": 0,
    "chapter": "Determinants",
-   "explanation": "Applying $R_1 \\to R_1 - R_2$ and $R_2 \\to R_2 - R_3$ gives rows $(-1,-1,a-b)$ and $(-1,-1,b-c)$; for the determinant to vanish identically these rows must be proportional, which forces $a-b=b-c$, i.e. $a,b,c$ are in A.P."
+   "explanation": "Rule: subtracting one row from another does not change the value of a determinant.<br>$R_1 \\to R_1 - R_2$ gives the row $(-1, -1, a-b)$.<br>$R_2 \\to R_2 - R_3$ gives the row $(-1, -1, b-c)$.<br>Again $R_1 \\to R_1 - R_2$ gives the row $(0, 0, a-2b+c)$.<br>Expand along $R_1$: $(a-2b+c)[(-1)(x+4) - (-1)(x+3)] = -(a-2b+c)$.<br>This is 0, so $a - 2b + c = 0$, or $2b = a + c$.<br>That is the condition for three numbers to be in A.P. (the middle one is the average of the other two). So $a, b, c$ are in A.P."
   },
   {
    "n": 4,
@@ -56,7 +56,7 @@
    ],
    "answer": 1,
    "chapter": "Determinants",
-   "explanation": "Writing every entry in terms of natural logs, row 2 becomes a scalar multiple of row 1 after simplification (columns become proportional), so the determinant is $0$."
+   "explanation": "Change of base rule: $\\log_x y = \\dfrac{\\log y}{\\log x}$, where both logs on the right have the same base. Also $1 = \\dfrac{\\log x}{\\log x}$.<br>Row 1 becomes $\\dfrac{1}{\\log x}(\\log x, \\log y, \\log z)$.<br>Row 2 becomes $\\dfrac{1}{\\log y}(\\log x, \\log y, \\log z)$.<br>Row 3 becomes $\\dfrac{1}{\\log z}(\\log x, \\log y, \\log z)$.<br>Take the factors $\\dfrac{1}{\\log x}, \\dfrac{1}{\\log y}, \\dfrac{1}{\\log z}$ out of the rows. All three rows are now the same.<br>A determinant with two equal rows is 0, so the value is 0."
   },
   {
    "n": 5,
@@ -69,7 +69,7 @@
    ],
    "answer": 0,
    "chapter": "Determinants",
-   "explanation": "$|A| = 2(4-0) - 1(0-1) + 0 = 9$. For a $3\\times3$ matrix, $|\\text{adj }A| = |A|^{2} = 81$."
+   "explanation": "Formula: $|\\text{adj }A| = |A|^{n-1}$, where $n$ is the order of the square matrix $A$ and $\\text{adj }A$ is its adjoint.<br>Expand $|A|$ along the first row:<br>$|A| = 2(2\\times2 - 1\\times0) - 1(0\\times2 - 1\\times1) + 0$<br>$|A| = 2(4) - 1(-1) = 8 + 1 = 9$<br>Here $n = 3$, so $|\\text{adj }A| = 9^{3-1} = 9^2 = 81$."
   },
   {
    "n": 6,
@@ -82,7 +82,7 @@
    ],
    "answer": 1,
    "chapter": "Matrices",
-   "explanation": "$(A+B)(A-B)=A^2-B^2$ forces $AB=BA$. Then $(ABA^{-1})^2 = AB(A^{-1}A)BA^{-1} = AB^2A^{-1} = B^2AA^{-1} = B^2$ using $AB=BA$."
+   "explanation": "Matrix multiplication is not always commutative, so $AB$ and $BA$ can be different.<br>Expand: $(A+B)(A-B) = A^2 - AB + BA - B^2$.<br>This is given equal to $A^2 - B^2$, so $-AB + BA = 0$, which means $AB = BA$.<br>Now replace $AB$ by $BA$: $ABA^{-1} = BAA^{-1}$.<br>Since $AA^{-1} = I$ (the identity matrix), $ABA^{-1} = BI = B$.<br>So $(ABA^{-1})^2 = B^2$."
   },
   {
    "n": 7,
@@ -124,7 +124,7 @@
    ],
    "answer": 1,
    "chapter": "Vector Algebra",
-   "explanation": "The volume with edges $\\vec b+\\vec c, \\vec c+\\vec a, \\vec a+\\vec b$ is always $2[\\vec a\\,\\vec b\\,\\vec c] = 2\\times40=80$."
+   "explanation": "The volume of a parallelopiped with edges $\\vec a, \\vec b, \\vec c$ is the size of the scalar triple product $[\\vec a\\ \\vec b\\ \\vec c] = \\vec a\\cdot(\\vec b\\times\\vec c)$. Here it is 40.<br>New volume $= (\\vec b+\\vec c)\\cdot[(\\vec c+\\vec a)\\times(\\vec a+\\vec b)]$.<br>Expand the cross product, using $\\vec a\\times\\vec a = \\vec 0$: $\\vec c\\times\\vec a + \\vec c\\times\\vec b + \\vec a\\times\\vec b$.<br>In the dot product, any triple product with a repeated vector is 0. Two terms are left:<br>$\\vec b\\cdot(\\vec c\\times\\vec a) + \\vec c\\cdot(\\vec a\\times\\vec b) = [\\vec a\\ \\vec b\\ \\vec c] + [\\vec a\\ \\vec b\\ \\vec c]$<br>So the new volume $= 2[\\vec a\\ \\vec b\\ \\vec c] = 2\\times40 = 80$ cubic units."
   },
   {
    "n": 10,
@@ -137,7 +137,7 @@
    ],
    "answer": 2,
    "chapter": "Old syllabus: Groups",
-   "explanation": "The additive inverse of $3$ mod $6$ is $3$ itself. So $2+3+4=9\\equiv3\\pmod6$, and the inverse of $3$ is again $3$."
+   "explanation": "In addition modulo 6, we add and keep the remainder after dividing by 6. The identity is 0.<br>The inverse of $a$ is the element which added to $a$ gives 0. It is not $\\dfrac{1}{a}$.<br>$3 + 3 = 6$, which leaves remainder 0, so $3^{-1} = 3$.<br>The bracket is $2 + 3 + 4 = 9$, which leaves remainder 3 on dividing by 6.<br>So the bracket is 3, and we need its inverse: $3^{-1} = 3$.<br>The answer is 3."
   },
   {
    "n": 11,
@@ -150,7 +150,7 @@
    ],
    "answer": 2,
    "chapter": "Old syllabus: Groups",
-   "explanation": "The fourth roots of unity $\\{1,-1,i,-i\\}$ form a group under multiplication, not addition (they aren't even closed under addition), so statement (3) is false."
+   "explanation": "A set is a group under an operation only if it is closed, which means combining any two members gives a member of the same set. It also needs an identity, inverses and the associative law.<br>The fourth roots of unity are $\\{1, -1, i, -i\\}$.<br>Test addition: $1 + 1 = 2$, and 2 is not in the set. So the set is not closed under addition. The additive identity 0 is also missing.<br>So the statement that they form an additive abelian group is not true. They form an abelian group under multiplication.<br>The other three statements (unique identity, unique inverse, cancellation laws) are standard properties of every group."
   },
   {
    "n": 12,
@@ -163,7 +163,7 @@
    ],
    "answer": 0,
    "chapter": "Old syllabus: Groups",
-   "explanation": "$Z_5$ has prime order, so by Lagrange's theorem its only subgroups are the trivial subgroup $\\{0\\}$ and $Z_5$ itself: 2 in all."
+   "explanation": "Lagrange's theorem: in a finite group, the order (number of elements) of a subgroup divides the order of the group.<br>$Z_5 = \\{0, 1, 2, 3, 4\\}$ has order 5.<br>5 is a prime number, so its only divisors are 1 and 5.<br>Subgroup of order 1: $\\{0\\}$, which has only the identity.<br>Subgroup of order 5: $Z_5$ itself.<br>So there are 2 subgroups."
   },
   {
    "n": 13,
@@ -190,7 +190,7 @@
    ],
    "answer": 2,
    "chapter": "Old syllabus: Logarithms",
-   "explanation": "$\\dfrac{1}{\\log_k n} = \\log_n k$, so the sum is $\\log_n(2\\cdot3\\cdots2020) = \\log_n(2020!) = \\log_n n = 1$."
+   "explanation": "Rule: $\\dfrac{1}{\\log_k n} = \\log_n k$ (swapping the base and the number gives the reciprocal).<br>So the sum becomes $\\log_n 2 + \\log_n 3 + \\log_n 4 + \\ldots + \\log_n 2020$.<br>Product rule: $\\log_n a + \\log_n b = \\log_n(ab)$.<br>Sum $= \\log_n(2\\cdot3\\cdot4\\cdots2020) = \\log_n(2020!)$.<br>But $2020! = n$, so the sum $= \\log_n n = 1$."
   },
   {
    "n": 15,
@@ -203,7 +203,7 @@
    ],
    "answer": 0,
    "chapter": "Old syllabus: Mathematical Induction",
-   "explanation": "$n^3+2n = (n^3-n) + 3n$; $n^3-n$ is a product of three consecutive integers and hence divisible by 3, and $3n$ is obviously divisible by 3, so the sum is always divisible by 3."
+   "explanation": "Fact used: among any three consecutive integers, one is a multiple of 3. So their product is divisible by 3.<br>Write $n^3 + 2n = (n^3 - n) + 3n$.<br>Factorise: $n^3 - n = n(n^2-1) = (n-1)\\,n\\,(n+1)$, a product of three consecutive integers, so it is divisible by 3.<br>$3n$ is also a multiple of 3.<br>So the sum $n^3 + 2n$ is always divisible by 3.<br>Check the other options with $n = 1$: $1 + 2 = 3$, which is not divisible by 2, 6 or 15. So the answer is 3."
   },
   {
    "n": 16,
@@ -216,7 +216,7 @@
    ],
    "answer": 3,
    "chapter": "Relations and Functions",
-   "explanation": "$f(1)=f(3)=0$ (and $f(0)=0$ too), so it is not injective. But every integer $m$ is attained as $f(2m)=m$, so it is surjective. Hence $f$ is surjective but not injective."
+   "explanation": "Injective (one-one) means different inputs always give different outputs. Surjective (onto) means every element of the codomain $Z$ is the output of some input.<br>Injective? $f(1) = 0$ and $f(3) = 0$, since 1 and 3 are odd. Two inputs give the same output, so $f$ is not injective.<br>Surjective? Take any integer $m$. The number $2m$ is even, so $f(2m) = \\dfrac{2m}{2} = m$. Every integer is an output, so $f$ is surjective.<br>So $f$ is surjective but not injective."
   },
   {
    "n": 17,
@@ -229,7 +229,7 @@
    ],
    "answer": 2,
    "chapter": "Complex Numbers and Quadratic Equations",
-   "explanation": "$\\alpha,\\beta$ are the complex cube roots of unity $\\omega,\\omega^2$. Since $\\omega^3=1$, $\\omega^{16}=\\omega$ and $\\omega^{32}=\\omega^2$, so the sum is $\\omega+\\omega^2=-1$."
+   "explanation": "The roots of $x^2 + x + 1 = 0$ are $\\omega$ and $\\omega^2$, the complex cube roots of 1.<br>They satisfy $\\omega^3 = 1$ and $1 + \\omega + \\omega^2 = 0$.<br>Take $\\alpha = \\omega$ and $\\beta = \\omega^2$.<br>$\\alpha^{16} = \\omega^{16} = (\\omega^3)^5\\cdot\\omega = \\omega$<br>$\\beta^{16} = \\omega^{32} = (\\omega^3)^{10}\\cdot\\omega^2 = \\omega^2$<br>Sum $= \\omega + \\omega^2 = -1$, from $1 + \\omega + \\omega^2 = 0$."
   },
   {
    "n": 18,
@@ -242,7 +242,7 @@
    ],
    "answer": 1,
    "chapter": "Binomial Theorem",
-   "explanation": "Odd-power terms cancel, leaving only even powers of $y$ from $y^0$ to $y^{100}$, giving $51$ terms."
+   "explanation": "Binomial theorem: $(x+y)^n$ has $n+1$ terms of the form ${}^nC_r\\,x^{n-r}y^r$, with $r = 0, 1, \\ldots, n$.<br>In $(x-y)^{100}$ the terms are the same, but those with odd $r$ have a minus sign.<br>On adding the two expansions, the odd $r$ terms cancel and the even $r$ terms double.<br>The terms left have $r = 0, 2, 4, \\ldots, 100$.<br>Number of terms $= \\dfrac{100}{2} + 1 = 51$."
   },
   {
    "n": 19,
@@ -255,7 +255,7 @@
    ],
    "answer": 1,
    "chapter": "Inverse Trigonometric Functions",
-   "explanation": "$\\cot^{-1}(2n^2) = \\tan^{-1}\\!\\left(\\dfrac{1}{2n^2}\\right) = \\tan^{-1}(2n+1) - \\tan^{-1}(2n-1)$, which telescopes to $\\tan^{-1}(\\infty) - \\tan^{-1}(1) = \\pi/2 - \\pi/4 = \\pi/4$."
+   "explanation": "Formulas: $\\cot^{-1}p = \\tan^{-1}\\dfrac{1}{p}$ for $p > 0$, and $\\tan^{-1}A - \\tan^{-1}B = \\tan^{-1}\\dfrac{A-B}{1+AB}$ for $AB > -1$.<br>The $n$th term is $\\cot^{-1}(2n^2) = \\tan^{-1}\\dfrac{1}{2n^2} = \\tan^{-1}\\dfrac{2}{4n^2}$.<br>Take $A = 2n+1$ and $B = 2n-1$. Then $A - B = 2$ and $1 + AB = 1 + 4n^2 - 1 = 4n^2$.<br>So the $n$th term $= \\tan^{-1}(2n+1) - \\tan^{-1}(2n-1)$.<br>Sum $= (\\tan^{-1}3 - \\tan^{-1}1) + (\\tan^{-1}5 - \\tan^{-1}3) + \\ldots$<br>The middle terms cancel. The sum of $n$ terms is $\\tan^{-1}(2n+1) - \\tan^{-1}1$.<br>As $n \\to \\infty$, this becomes $\\dfrac{\\pi}{2} - \\dfrac{\\pi}{4} = \\dfrac{\\pi}{4}$."
   },
   {
    "n": 20,
@@ -268,7 +268,7 @@
    ],
    "answer": 1,
    "chapter": "Inverse Trigonometric Functions",
-   "explanation": "For $x<0$, $\\sin^{-1}x$ is negative while $\\cos^{-1}\\sqrt{1-x^2}$ is always non-negative, so $\\sin^{-1}x = -\\cos^{-1}\\sqrt{1-x^2}$."
+   "explanation": "Ranges needed: $\\sin^{-1}x$ lies in $\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]$ and $\\cos^{-1}$ of a number lies in $[0, \\pi]$, so $\\cos^{-1}$ is never negative.<br>Let $\\sin^{-1}x = \\theta$, so $\\sin\\theta = x$. Since $x$ is negative, $\\theta$ is negative.<br>$\\cos\\theta = \\sqrt{1-\\sin^2\\theta} = \\sqrt{1-x^2}$.<br>Since $\\cos(-\\theta) = \\cos\\theta$ and $-\\theta$ is positive, $\\cos^{-1}\\sqrt{1-x^2} = -\\theta$.<br>So $\\sin^{-1}x = \\theta = -\\cos^{-1}\\sqrt{1-x^2}$.<br>Check with $x = -\\dfrac{1}{2}$: $\\sin^{-1}x = -\\dfrac{\\pi}{6}$ and $\\cos^{-1}\\dfrac{\\sqrt3}{2} = \\dfrac{\\pi}{6}$, so the minus sign is needed."
   },
   {
    "n": 21,
@@ -281,7 +281,7 @@
    ],
    "answer": 3,
    "chapter": "Trigonometric Functions",
-   "explanation": "The sum of the infinite G.P. is $\\dfrac{1}{1-\\sin x} = 4+2\\sqrt3$, giving $\\sin x = \\dfrac{\\sqrt3}{2}$, so $x = \\pi/3$ or $2\\pi/3$."
+   "explanation": "Sum of an infinite G.P.: $S = \\dfrac{a}{1-r}$, where $a$ is the first term and $r$ is the common ratio with $|r| \\lt 1$.<br>Here $a = 1$ and $r = \\sin x$, so $\\dfrac{1}{1-\\sin x} = 4 + 2\\sqrt3$.<br>Take the reciprocal: $1 - \\sin x = \\dfrac{1}{4+2\\sqrt3}$.<br>Multiply top and bottom by $4 - 2\\sqrt3$: $1 - \\sin x = \\dfrac{4-2\\sqrt3}{16-12} = 1 - \\dfrac{\\sqrt3}{2}$.<br>So $\\sin x = \\dfrac{\\sqrt3}{2}$.<br>Between 0 and $\\pi$, sine has this value at $x = \\dfrac{\\pi}{3}$ and $x = \\pi - \\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3}$."
   },
   {
    "n": 22,
@@ -294,7 +294,7 @@
    ],
    "answer": 1,
    "chapter": "Complex Numbers and Quadratic Equations",
-   "explanation": "$\\dfrac{1+2i}{1-i} = \\dfrac{(1+2i)(1+i)}{2} = \\dfrac{-1+3i}{2}$, which has negative real part and positive imaginary part, so it lies in the second quadrant."
+   "explanation": "To divide complex numbers, multiply top and bottom by the conjugate of the denominator. The conjugate of $1-i$ is $1+i$.<br>Denominator: $(1-i)(1+i) = 1 - i^2 = 2$, since $i^2 = -1$.<br>Numerator: $(1+2i)(1+i) = 1 + i + 2i + 2i^2 = -1 + 3i$.<br>So the number is $-\\dfrac{1}{2} + \\dfrac{3}{2}i$, which is the point $\\left(-\\dfrac{1}{2}, \\dfrac{3}{2}\\right)$.<br>The real part is negative and the imaginary part is positive, so it lies in the second quadrant."
   },
   {
    "n": 23,
@@ -307,7 +307,7 @@
    ],
    "answer": 1,
    "chapter": "Complex Numbers and Quadratic Equations",
-   "explanation": "Since $OQ=OP$ and $\\angle POQ = 90^\\circ$, Q is P rotated by $\\pm90^\\circ$ about O, i.e. $P$ multiplied by $\\pm i$: $i(\\sqrt3+i)=-1+i\\sqrt3$ or $-i(\\sqrt3+i)=1-i\\sqrt3$."
+   "explanation": "Rule: multiplying a complex number by $i$ turns it through $90^\\circ$ anticlockwise about the origin O. Multiplying by $-i$ turns it through $90^\\circ$ clockwise. The distance from O does not change.<br>The triangle is right angled at O and isosceles, so $OQ = OP$ and $\\angle POQ = 90^\\circ$.<br>So Q is P multiplied by $i$ or by $-i$.<br>$i(\\sqrt3 + i) = i\\sqrt3 + i^2 = -1 + i\\sqrt3$<br>$-i(\\sqrt3 + i) = -i\\sqrt3 - i^2 = 1 - i\\sqrt3$<br>So Q is $-1 + i\\sqrt3$ or $1 - i\\sqrt3$."
   },
   {
    "n": 24,
@@ -320,7 +320,7 @@
    ],
    "answer": 1,
    "chapter": "Complex Numbers and Quadratic Equations",
-   "explanation": "Writing $\\sin(\\pi/8)=\\cos(3\\pi/8)$ and $\\cos(\\pi/8)=\\sin(3\\pi/8)$, the bracket simplifies to $e^{i\\cdot3\\pi/8}$, so the expression is $e^{i\\,3n\\pi/8}$; this is purely imaginary when $3n\\pi/8$ is an odd multiple of $\\pi/2$, first satisfied at $n=4$."
+   "explanation": "Use $\\sin\\dfrac{\\pi}{8} = \\cos\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{8}\\right) = \\cos\\dfrac{3\\pi}{8}$ and $\\cos\\dfrac{\\pi}{8} = \\sin\\dfrac{3\\pi}{8}$. Let $\\alpha = \\dfrac{3\\pi}{8}$.<br>The bracket is $\\dfrac{1+\\cos\\alpha+i\\sin\\alpha}{1+\\cos\\alpha-i\\sin\\alpha}$.<br>Use $1+\\cos\\alpha = 2\\cos^2\\dfrac{\\alpha}{2}$ and $\\sin\\alpha = 2\\sin\\dfrac{\\alpha}{2}\\cos\\dfrac{\\alpha}{2}$, then cancel $2\\cos\\dfrac{\\alpha}{2}$:<br>$\\dfrac{\\cos\\frac{\\alpha}{2}+i\\sin\\frac{\\alpha}{2}}{\\cos\\frac{\\alpha}{2}-i\\sin\\frac{\\alpha}{2}} = \\cos\\alpha + i\\sin\\alpha$<br>De Moivre's theorem: $(\\cos\\alpha+i\\sin\\alpha)^n = \\cos n\\alpha + i\\sin n\\alpha$.<br>Purely imaginary means the real part is 0: $\\cos\\dfrac{3n\\pi}{8} = 0$, so $\\dfrac{3n\\pi}{8}$ is an odd multiple of $\\dfrac{\\pi}{2}$, which means $3n = 4, 12, 20, \\ldots$<br>The smallest one that gives a whole number $n$ is $3n = 12$, so $n = 4$."
   },
   {
    "n": 25,
@@ -346,7 +346,7 @@
    ],
    "answer": 0,
    "chapter": "Old syllabus: Properties of Triangles",
-   "explanation": "With $a=2b$ and $A-B=60^\\circ$, the sine rule gives $\\sin A = 2\\sin B$, i.e. $\\sin(B+60^\\circ)=2\\sin B \\Rightarrow \\tfrac{\\sqrt3}{2}\\cos B = \\tfrac32\\sin B \\Rightarrow \\tan B = \\tfrac{1}{\\sqrt3}$, so $B=30^\\circ$ and $A=90^\\circ$, i.e. the triangle is right angled."
+   "explanation": "Sine rule: $\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B}$, where side $a$ is opposite angle $A$ and side $b$ is opposite angle $B$.<br>Let $a = 2b$. Then $\\sin A = 2\\sin B$. The larger side has the larger angle, so $A = B + 60^\\circ$.<br>So $\\sin(B+60^\\circ) = 2\\sin B$.<br>Expand: $\\dfrac{1}{2}\\sin B + \\dfrac{\\sqrt3}{2}\\cos B = 2\\sin B$.<br>So $\\dfrac{\\sqrt3}{2}\\cos B = \\dfrac{3}{2}\\sin B$, which gives $\\tan B = \\dfrac{1}{\\sqrt3}$.<br>So $B = 30^\\circ$ and $A = 30^\\circ + 60^\\circ = 90^\\circ$. The triangle is right angled."
   },
   {
    "n": 27,
@@ -359,7 +359,7 @@
    ],
    "answer": 2,
    "chapter": "Trigonometric Functions",
-   "explanation": "Using $(\\sin x-\\cos x)^2=1-\\sin2x$, $(\\sin x+\\cos x)^2=1+\\sin2x$ and $\\sin^6x+\\cos^6x=1-\\tfrac34\\sin^2 2x$, the expression simplifies (all $\\sin2x$ terms cancel) to $3+6+4=13$."
+   "explanation": "Let $s = \\sin2x = 2\\sin x\\cos x$. Use $\\sin^2x + \\cos^2x = 1$.<br>$(\\sin x-\\cos x)^2 = 1 - s$, so $(\\sin x-\\cos x)^4 = (1-s)^2 = 1 - 2s + s^2$.<br>$(\\sin x+\\cos x)^2 = 1 + s$.<br>From $p^3+q^3 = (p+q)^3 - 3pq(p+q)$ with $p = \\sin^2x$, $q = \\cos^2x$: $\\sin^6x+\\cos^6x = 1 - 3\\sin^2x\\cos^2x = 1 - \\dfrac{3}{4}s^2$.<br>Put these in: $3(1-2s+s^2) + 6(1+s) + 4\\left(1-\\dfrac{3}{4}s^2\\right)$<br>$= 3 - 6s + 3s^2 + 6 + 6s + 4 - 3s^2 = 13$<br>Quick way: the answer is the same for every $x$, so put $x = 0$: $3(1) + 6(1) + 4(1) = 13$."
   },
   {
    "n": 28,
@@ -372,7 +372,7 @@
    ],
    "answer": 0,
    "chapter": "Trigonometric Functions",
-   "explanation": "Arc length $= r\\theta$ with $\\theta = 72^\\circ = \\dfrac{2\\pi}{5}$ radians, so $r = \\dfrac{44}{2\\pi/5} = \\dfrac{220}{2\\pi} \\approx 35$ metres (using $\\pi=22/7$)."
+   "explanation": "Arc length formula: $s = r\\theta$, where $s$ is the length of the arc, $r$ is the radius and $\\theta$ is the angle at the centre in radians.<br>The rope is the radius $r$, and the cow walks along the arc, so $s = 44$ m.<br>Change to radians: $\\theta = 72\\times\\dfrac{\\pi}{180} = \\dfrac{2\\pi}{5}$.<br>$r = \\dfrac{s}{\\theta} = 44\\times\\dfrac{5}{2\\pi} = \\dfrac{110}{\\pi}$<br>With $\\pi = \\dfrac{22}{7}$: $r = 110\\times\\dfrac{7}{22} = 35$ metres."
   },
   {
    "n": 29,
@@ -385,7 +385,7 @@
    ],
    "answer": 0,
    "chapter": "Determinants",
-   "explanation": "Subtracting row 1 from rows 2 and 3 and expanding gives the determinant $4\\sin2\\theta-2=0$, so $\\sin2\\theta=\\dfrac12$; then $\\cos4\\theta=1-2\\sin^22\\theta=1-\\dfrac12=\\dfrac12$."
+   "explanation": "Rule: subtracting one row from another does not change a determinant. Use $\\sin^2\\theta + \\cos^2\\theta = 1$ at the end.<br>$R_1 \\to R_1 - R_2$ gives $(1, -1, 0)$.<br>$R_2 \\to R_2 - R_3$ gives $(0, 1, 1)$.<br>$R_3$ stays as $(\\sin^2\\theta, \\cos^2\\theta, 4\\sin2\\theta-1)$.<br>Expand along $R_1$: $1[(4\\sin2\\theta-1) - \\cos^2\\theta] + 1[0 - \\sin^2\\theta] = 4\\sin2\\theta - 2$.<br>This is 0, so $\\sin2\\theta = \\dfrac{1}{2}$.<br>Formula: $\\cos4\\theta = 1 - 2\\sin^22\\theta = 1 - 2\\times\\dfrac{1}{4} = \\dfrac{1}{2}$."
   },
   {
    "n": 30,
@@ -398,7 +398,7 @@
    ],
    "answer": 2,
    "chapter": "Conic Sections",
-   "explanation": "If a chord of $x^2+y^2=a^2$ subtends a right angle at the centre, the distance of the chord from the centre is $a/\\sqrt2$, so the midpoint locus is $x^2+y^2 = a^2/2 = 2$."
+   "explanation": "The circle $x^2+y^2=4$ has centre O (the origin) and radius $r = 2$.<br>Let AB be the chord and $M(x, y)$ its mid point. The line from the centre to the mid point of a chord is perpendicular to the chord.<br>$OA = OB = 2$ and $\\angle AOB = 90^\\circ$. OM bisects this angle, so $\\angle AOM = 45^\\circ$.<br>In the right triangle OMA: $OM = OA\\cos45^\\circ = 2\\times\\dfrac{1}{\\sqrt2} = \\sqrt2$.<br>So M is always at distance $\\sqrt2$ from the origin: $\\sqrt{x^2+y^2} = \\sqrt2$.<br>The locus is $x^2+y^2 = 2$."
   },
   {
    "n": 31,
@@ -411,7 +411,7 @@
    ],
    "answer": 1,
    "chapter": "Conic Sections",
-   "explanation": "Chord length $= 2r\\sin(\\Delta\\theta/2) = 2(4)\\sin30^\\circ = 4$."
+   "explanation": "A point on the circle $x^2+y^2=r^2$ can be written $(r\\cos\\theta, r\\sin\\theta)$, where $\\theta$ is its angle at the centre.<br>Chord length formula: $2r\\sin\\dfrac{\\alpha}{2}$, where $\\alpha$ is the angle between the two radii.<br>Here $r = 4$ and $\\alpha = (\\theta+60^\\circ) - \\theta = 60^\\circ$.<br>Length $= 2\\times4\\times\\sin30^\\circ = 8\\times\\dfrac{1}{2} = 4$.<br>Quick way: two equal radii with $60^\\circ$ between them make an equilateral triangle, so the chord equals the radius, 4."
   },
   {
    "n": 32,
@@ -424,7 +424,7 @@
    ],
    "answer": 2,
    "chapter": "Conic Sections",
-   "explanation": "Centres are $(0,\\tfrac12)$ and $(0,-\\tfrac12)$, both radius $\\tfrac12$; the distance between centres is $1 = r_1+r_2$, so the circles touch externally and have 3 common tangents."
+   "explanation": "For $x^2+y^2+2gx+2fy+c=0$, the centre is $(-g,-f)$ and the radius is $\\sqrt{g^2+f^2-c}$.<br>First circle: $g = 0$, $f = -\\dfrac{1}{2}$, $c = 0$. Centre $\\left(0,\\dfrac{1}{2}\\right)$, radius $r_1 = \\dfrac{1}{2}$.<br>Second circle: $g = 0$, $f = \\dfrac{1}{2}$, $c = 0$. Centre $\\left(0,-\\dfrac{1}{2}\\right)$, radius $r_2 = \\dfrac{1}{2}$.<br>Distance between the centres: $d = \\dfrac{1}{2}+\\dfrac{1}{2} = 1$. Also $r_1 + r_2 = 1$.<br>When $d = r_1 + r_2$, the circles touch each other from outside.<br>Such circles have 2 common tangents on the outer sides and 1 at the point of contact, so there are 3 in all."
   },
   {
    "n": 33,
@@ -437,7 +437,7 @@
    ],
    "answer": 0,
    "chapter": "Conic Sections",
-   "explanation": "The centre lies on the diameter $x-y+1=0$ and the radius is its distance from the origin, so the circle is smallest when the centre is the foot of the perpendicular from the origin to $x-y+1=0$; that foot is $(-1/2, 1/2)$."
+   "explanation": "A diameter passes through the centre, so the centre lies on $y = x + 1$. Let the centre be $(h, h+1)$.<br>The circle passes through the origin, so the radius is the distance from the centre to $(0,0)$.<br>$r^2 = h^2 + (h+1)^2 = 2h^2 + 2h + 1$<br>The circle is smallest when $r^2$ is least. Set the derivative to zero: $4h + 2 = 0$, so $h = -\\dfrac{1}{2}$. (The second derivative is $4 > 0$, so this is a minimum.)<br>Then $h + 1 = \\dfrac{1}{2}$.<br>The centre is $\\left(\\dfrac{-1}{2}, \\dfrac{1}{2}\\right)$."
   },
   {
    "n": 34,
@@ -450,7 +450,7 @@
    ],
    "answer": 3,
    "chapter": "Conic Sections",
-   "explanation": "Setting up the three orthogonality conditions $2gg_i+2ff_i=c+c_i$ and solving gives $g=-3,f=-4,c=21$, so the radius$^2=g^2+f^2-c=9+16-21=4$, radius $=2$, diameter $=4$."
+   "explanation": "Two circles cut orthogonally (at right angles) when $2g_1g_2 + 2f_1f_2 = c_1 + c_2$, where each circle is written as $x^2+y^2+2gx+2fy+c=0$.<br>Let the required circle have constants $g, f, c$. The three conditions are:<br>(1) $-g - f = c - 14$<br>(2) $3g - 5f = c - 10$<br>(3) $-2g + 3f = c - 27$<br>(2) minus (1): $4g - 4f = 4$, so $g - f = 1$.<br>(3) minus (1): $-g + 4f = -13$.<br>Add these two: $3f = -12$, so $f = -4$ and $g = -3$. From (1), $7 = c - 14$, so $c = 21$.<br>Radius $= \\sqrt{g^2+f^2-c} = \\sqrt{9+16-21} = 2$, so the diameter is 4."
   },
   {
    "n": 35,
@@ -463,7 +463,7 @@
    ],
    "answer": 0,
    "chapter": "Conic Sections",
-   "explanation": "For $y^2=4x$, focal distance $= x+1 = 17 \\Rightarrow x=16$, and $y^2=64 \\Rightarrow y=\\pm8$."
+   "explanation": "For the parabola $y^2 = 4ax$, the focal distance of a point $P(x, y)$ is its distance from the focus $(a, 0)$. It equals $x + a$.<br>Comparing $y^2 = 4x$ with $y^2 = 4ax$ gives $a = 1$.<br>So $x + 1 = 17$, which gives $x = 16$.<br>Put this in the parabola: $y^2 = 4\\times16 = 64$, so $y = \\pm8$.<br>P is $(16, 8)$ or $(16, -8)$."
   },
   {
    "n": 36,
@@ -476,7 +476,7 @@
    ],
    "answer": 1,
    "chapter": "Conic Sections",
-   "explanation": "For $y^2=12x$ the directrix is $x=-3$; the point $(-3,2)$ lies on the directrix, and tangents drawn from any point on the directrix of a parabola are always perpendicular."
+   "explanation": "For $y^2 = 4ax$, a line of slope $m$ is a tangent if it has the form $y = mx + \\dfrac{a}{m}$.<br>Here $4a = 12$, so $a = 3$.<br>The tangent passes through $(-3, 2)$: $2 = -3m + \\dfrac{3}{m}$.<br>Multiply by $m$: $3m^2 + 2m - 3 = 0$.<br>The roots $m_1, m_2$ are the slopes of the two tangents. Their product is $\\dfrac{-3}{3} = -1$.<br>Lines whose slopes multiply to $-1$ are perpendicular, so the angle is $90^\\circ$.<br>Quick way: the directrix is $x = -a = -3$, and the point lies on it. Tangents from any point on the directrix are always perpendicular."
   },
   {
    "n": 37,
@@ -489,7 +489,7 @@
    ],
    "answer": 2,
    "chapter": "Conic Sections",
-   "explanation": "The tangency condition for $y=mx+c$ to $\\dfrac{x^2}{4}+y^2=1$ is $c^2 = 4m^2+1 = 4(16)+1=65$, giving two values $c=\\pm\\sqrt{65}$."
+   "explanation": "Condition for tangency: the line $y = mx + c$ touches the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ when $c^2 = a^2m^2 + b^2$.<br>Here $m$ is the slope of the line. From the question, $m = 4$, $a^2 = 4$ and $b^2 = 1$.<br>$c^2 = 4\\times4^2 + 1 = 64 + 1 = 65$<br>So $c = \\sqrt{65}$ or $c = -\\sqrt{65}$.<br>There are 2 values of $c$."
   },
   {
    "n": 38,
@@ -502,7 +502,7 @@
    ],
    "answer": 0,
    "chapter": "Conic Sections",
-   "explanation": "Substituting $y=c^2/x$ gives $x^4-a^2x^2+c^4=0$; since the $x^3$ coefficient is 0, the four roots sum to 0 (and their product is $c^4$, not $2c^4$, so options 3 and 4 are false)."
+   "explanation": "At the points of intersection both equations hold. From $xy = c^2$, $y = \\dfrac{c^2}{x}$.<br>Put this in the circle: $x^2 + \\dfrac{c^4}{x^2} = a^2$.<br>Multiply by $x^2$: $x^4 - a^2x^2 + c^4 = 0$. Its roots are $x_1, x_2, x_3, x_4$.<br>For $x^4 + px^3 + qx^2 + rx + s = 0$, the sum of the roots is $-p$ and the product is $s$.<br>There is no $x^3$ term, so $p = 0$ and $x_1+x_2+x_3+x_4 = 0$.<br>The product is $x_1x_2x_3x_4 = c^4$, not $2c^4$. The equation in $y$ has the same form, so the sum of the $y$ values is 0 (not 2) and their product is $c^4$. So the other options are false."
   },
   {
    "n": 39,
@@ -515,7 +515,7 @@
    ],
    "answer": 3,
    "chapter": "Straight Lines",
-   "explanation": "Foot $= (2,4) - \\dfrac{(2+4-4)}{2}(1,1) = (2,4)-(1,1) = (1,3)$."
+   "explanation": "The foot of the perpendicular is the point where the perpendicular line through $(2, 4)$ meets the given line.<br>The slope of $x + y = 4$ is $-1$. Slopes of perpendicular lines multiply to $-1$, so the perpendicular has slope 1.<br>Its equation: $y - 4 = 1(x - 2)$, so $y = x + 2$.<br>Put this in $x + y = 4$: $x + x + 2 = 4$, so $x = 1$.<br>Then $y = 1 + 2 = 3$.<br>The foot is $(1, 3)$."
   },
   {
    "n": 40,
@@ -528,7 +528,7 @@
    ],
    "answer": 2,
    "chapter": "Straight Lines",
-   "explanation": "This is a right triangle (right angle at $(6,6)$), so the circumcentre is the midpoint of the hypotenuse $=(3,3)$; the centroid is $(4,4)$; the distance between them is $\\sqrt{1+1}=\\sqrt2$."
+   "explanation": "The circumcentre is the point at equal distance from all three vertices. In a right angled triangle it is the mid point of the hypotenuse. The centroid is the average of the three vertices.<br>The side from $(6,6)$ to $(0,6)$ is horizontal and the side from $(6,6)$ to $(6,0)$ is vertical. So the right angle is at $(6,6)$, and the hypotenuse joins $(6,0)$ and $(0,6)$.<br>Circumcentre $= \\left(\\dfrac{6+0}{2}, \\dfrac{0+6}{2}\\right) = (3, 3)$<br>Centroid $= \\left(\\dfrac{6+0+6}{3}, \\dfrac{0+6+6}{3}\\right) = (4, 4)$<br>Distance $= \\sqrt{(4-3)^2 + (4-3)^2} = \\sqrt2$."
   },
   {
    "n": 41,
@@ -541,7 +541,7 @@
    ],
    "answer": 2,
    "chapter": "Old syllabus: Pair of Straight Lines",
-   "explanation": "Here $a=1,b=-1,h=1$, so $a+b=0$, which makes $\\tan\\theta$ undefined, i.e. $\\theta=\\pi/2$."
+   "explanation": "For the pair of lines $ax^2 + 2hxy + by^2 = 0$, the angle $\\theta$ between them is given by $\\tan\\theta = \\dfrac{2\\sqrt{h^2-ab}}{|a+b|}$.<br>If $a + b = 0$, the denominator is 0, so the lines are perpendicular.<br>Compare with $x^2 + 2xy - y^2 = 0$: $a = 1$, $h = 1$, $b = -1$.<br>$a + b = 1 + (-1) = 0$<br>So the angle is $\\dfrac{\\pi}{2}$."
   },
   {
    "n": 42,
@@ -554,7 +554,7 @@
    ],
    "answer": 3,
    "chapter": "Limits and Derivatives",
-   "explanation": "Dividing numerator and denominator by $5^n$: the terms with $(2/5)^n$ vanish as $n\\to\\infty$, leaving $\\dfrac{-4\\cdot5}{7} = \\dfrac{-20}{7}$."
+   "explanation": "Fact used: if $|r| \\lt 1$, then $r^n \\to 0$ as $n \\to \\infty$. So we divide by the fastest growing power, $5^n$.<br>Write $2^{n+1} = 2\\cdot2^n$ and $5^{n+1} = 5\\cdot5^n$.<br>The expression is $\\dfrac{6\\cdot2^n - 20\\cdot5^n}{5\\cdot2^n + 7\\cdot5^n}$.<br>Divide top and bottom by $5^n$: $\\dfrac{6\\left(\\frac{2}{5}\\right)^n - 20}{5\\left(\\frac{2}{5}\\right)^n + 7}$.<br>As $n \\to \\infty$, $\\left(\\dfrac{2}{5}\\right)^n \\to 0$.<br>Limit $= \\dfrac{0 - 20}{0 + 7} = \\dfrac{-20}{7}$."
   },
   {
    "n": 43,
@@ -567,7 +567,7 @@
    ],
    "answer": 2,
    "chapter": "Continuity and Differentiability",
-   "explanation": "As $x\\to0$, $\\log(1+ax)\\approx ax$ and $\\log(1-bx)\\approx -bx$, so $f(x) \\to \\dfrac{ax+bx}{x} = a+b$."
+   "explanation": "A function is continuous at $x = 0$ when $f(0) = \\lim\\limits_{x\\to0}f(x)$. So we need this limit.<br>Standard limit: $\\lim\\limits_{x\\to0}\\dfrac{\\log(1+kx)}{x} = k$, where $k$ is a constant.<br>Split the function: $f(x) = \\dfrac{\\log(1+ax)}{x} - \\dfrac{\\log(1-bx)}{x}$.<br>The first part has $k = a$, so its limit is $a$.<br>The second part has $k = -b$, so its limit is $-b$.<br>Limit $= a - (-b) = a + b$. So $f(0)$ should be $a + b$."
   },
   {
    "n": 44,
@@ -580,7 +580,7 @@
    ],
    "answer": 3,
    "chapter": "Continuity and Differentiability",
-   "explanation": "$f(x)=(1+x)^n$, so $f''(x)=n(n-1)(1+x)^{n-2}$, giving $f''(1)=n(n-1)2^{n-2}$."
+   "explanation": "Binomial theorem: $(1+x)^n = 1 + nx + \\dfrac{n(n-1)}{2!}x^2 + \\dfrac{n(n-1)(n-2)}{3!}x^3 + \\ldots + x^n$.<br>The given series is the same, since $2! = 2$ and $3! = 6$. So $f(x) = (1+x)^n$.<br>First derivative: $f'(x) = n(1+x)^{n-1}$<br>Second derivative: $f''(x) = n(n-1)(1+x)^{n-2}$<br>Put $x = 1$: $f''(1) = n(n-1)2^{n-2}$."
   },
   {
    "n": 45,
@@ -607,7 +607,7 @@
    ],
    "answer": 0,
    "chapter": "Continuity and Differentiability",
-   "explanation": "$\\dfrac{dy}{dx} = n\\sin^{n-1}x\\cos x\\cos nx - n\\sin^n x\\sin nx = n\\sin^{n-1}x[\\cos x\\cos nx - \\sin x \\sin nx] = n\\sin^{n-1}x\\cos(n+1)x$."
+   "explanation": "Product rule: $\\dfrac{d}{dx}(uv) = u'v + uv'$. Here $u = \\sin^nx$ and $v = \\cos nx$.<br>By the chain rule, $u' = n\\sin^{n-1}x\\cos x$ and $v' = -n\\sin nx$.<br>$\\dfrac{dy}{dx} = n\\sin^{n-1}x\\cos x\\cos nx - n\\sin^nx\\sin nx$<br>Take out $n\\sin^{n-1}x$: $\\dfrac{dy}{dx} = n\\sin^{n-1}x\\,[\\cos x\\cos nx - \\sin x\\sin nx]$<br>Use $\\cos A\\cos B - \\sin A\\sin B = \\cos(A+B)$ with $A = nx$, $B = x$.<br>$\\dfrac{dy}{dx} = n\\sin^{n-1}x\\cos(n+1)x$"
   },
   {
    "n": 47,
@@ -620,7 +620,7 @@
    ],
    "answer": 0,
    "chapter": "Continuity and Differentiability",
-   "explanation": "Both $g(x)+g(-x)$ and $h(x)+h(-x)$ are even functions of $x$, so $f(x)$ is even; the derivative of an even function is odd, and an odd function must vanish at $x=0$, so $f'(0)=0$."
+   "explanation": "Since $\\dfrac{1}{p^{-1}} = p$, the function is $f(x) = \\dfrac{g(x)+g(-x)}{2} + 2[h(x)+h(-x)]$.<br>Chain rule: the derivative of $g(-x)$ is $-g'(-x)$, and the derivative of $h(-x)$ is $-h'(-x)$.<br>$f'(x) = \\dfrac{g'(x)-g'(-x)}{2} + 2[h'(x)-h'(-x)]$<br>Put $x = 0$: $f'(0) = \\dfrac{g'(0)-g'(0)}{2} + 2[h'(0)-h'(0)] = 0$.<br>Quick way: $f(-x) = f(x)$, so $f$ is an even function. The derivative of an even function is always 0 at $x = 0$."
   },
   {
    "n": 48,
@@ -633,7 +633,7 @@
    ],
    "answer": 2,
    "chapter": "Application of Derivatives",
-   "explanation": "A tangent perpendicular to the x-axis is a vertical line, i.e. its slope is infinite; equivalently $\\dfrac{dx}{dy}=0$."
+   "explanation": "The slope of the tangent to $y = f(x)$ is $\\dfrac{dy}{dx} = \\tan\\theta$, where $\\theta$ is the angle the tangent makes with the x-axis.<br>If the tangent is perpendicular to the x-axis, $\\theta = 90^\\circ$ and $\\tan90^\\circ$ is not defined (the slope is infinite).<br>So we use the reciprocal: $\\dfrac{dx}{dy} = \\cot\\theta = \\cot90^\\circ = 0$.<br>So the condition is $\\dfrac{dx}{dy} = 0$.<br>Do not mix this up with $\\dfrac{dy}{dx} = 0$, which means the tangent is parallel to the x-axis."
   },
   {
    "n": 49,
@@ -646,7 +646,7 @@
    ],
    "answer": 3,
    "chapter": "Application of Derivatives",
-   "explanation": "The expression equals $3^{3\\cos2x+4\\sin2x}$; since $3\\cos2x+4\\sin2x$ ranges over $[-5,5]$, the minimum value is $3^{-5}=1/243$."
+   "explanation": "Fact used: $a\\cos\\theta + b\\sin\\theta$ lies between $-\\sqrt{a^2+b^2}$ and $\\sqrt{a^2+b^2}$.<br>Write both numbers as powers of 3: $27 = 3^3$ and $81 = 3^4$.<br>$27^{\\cos2x}\\,81^{\\sin2x} = 3^{3\\cos2x}\\cdot3^{4\\sin2x} = 3^{3\\cos2x+4\\sin2x}$<br>The least value of the power $3\\cos2x + 4\\sin2x$ is $-\\sqrt{3^2+4^2} = -\\sqrt{25} = -5$.<br>Since the base 3 is more than 1, the smallest power gives the smallest value.<br>Minimum value $= 3^{-5} = \\dfrac{1}{243}$. The option $-5$ is only the least power, not the least value."
   },
   {
    "n": 50,
@@ -659,7 +659,7 @@
    ],
    "answer": 3,
    "chapter": "Application of Derivatives",
-   "explanation": "$s$ is maximum when $ds/dt=48-32t=0 \\Rightarrow t=1.5$, giving $s_{max}=48(1.5)-16(1.5)^2=36$; total height above ground $=64+36=100$ metres."
+   "explanation": "Here $s$ is the height above the top of the tower at time $t$. At the greatest height the velocity $v = \\dfrac{ds}{dt}$ is 0.<br>$\\dfrac{ds}{dt} = 48 - 32t = 0$, so $t = \\dfrac{48}{32} = 1.5$ s.<br>Put $t = 1.5$ in $s$: $s = 48(1.5) - 16(1.5)^2 = 72 - 36 = 36$ metres.<br>This 36 metres is measured from the top of the tower. The tower is 64 metres high.<br>Height above the ground $= 64 + 36 = 100$ metres."
   },
   {
    "n": 51,
@@ -672,7 +672,7 @@
    ],
    "answer": 1,
    "chapter": "Application of Derivatives",
-   "explanation": "Subtangent $= y\\dfrac{dx}{dy} = a(1-\\cos t)\\cdot\\dfrac{1+\\cos t}{\\sin t} = a\\dfrac{\\sin^2 t}{\\sin t} = a\\sin t$."
+   "explanation": "The length of the subtangent at a point of a curve is $\\dfrac{y}{dy/dx}$.<br>For a curve given by $t$: $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$.<br>$\\dfrac{dx}{dt} = a(1+\\cos t)$ and $\\dfrac{dy}{dt} = a\\sin t$, so $\\dfrac{dy}{dx} = \\dfrac{\\sin t}{1+\\cos t}$.<br>Subtangent $= a(1-\\cos t)\\times\\dfrac{1+\\cos t}{\\sin t} = \\dfrac{a(1-\\cos^2t)}{\\sin t}$<br>Since $1-\\cos^2t = \\sin^2t$, this is $\\dfrac{a\\sin^2t}{\\sin t} = a\\sin t$."
   },
   {
    "n": 52,
@@ -685,7 +685,7 @@
    ],
    "answer": 1,
    "chapter": "Integrals",
-   "explanation": "Note $\\dfrac{d}{dx}\\left[xe^{\\tan^{-1}x}\\right] = e^{\\tan^{-1}x}\\left(1+\\dfrac{x}{1+x^2}\\right)$, so the integral is $xe^{\\tan^{-1}x}+c$."
+   "explanation": "Integration is the reverse of differentiation, so we look for a function whose derivative is the given expression.<br>Useful result: $\\dfrac{d}{dx}\\left(e^{\\tan^{-1}x}\\right) = e^{\\tan^{-1}x}\\cdot\\dfrac{1}{1+x^2}$ (chain rule).<br>Open the bracket: the integrand is $e^{\\tan^{-1}x} + x\\cdot\\dfrac{e^{\\tan^{-1}x}}{1+x^2}$.<br>This has the product rule form $u'v + uv'$ with $u = x$ and $v = e^{\\tan^{-1}x}$.<br>So the integrand is $\\dfrac{d}{dx}\\left(xe^{\\tan^{-1}x}\\right)$.<br>The integral is $xe^{\\tan^{-1}x} + c$."
   },
   {
    "n": 53,
@@ -714,7 +714,7 @@
    ],
    "answer": 2,
    "chapter": "Integrals",
-   "explanation": "$f(x) = \\int_{-1}^{0}(-t)dt + \\int_0^x t\\,dt = \\dfrac12 + \\dfrac{x^2}{2} = \\dfrac12(1+x^2)$."
+   "explanation": "Definition of modulus: $|t| = -t$ when $t \\lt 0$, and $|t| = t$ when $t \\geq 0$. So we split the integral at $t = 0$.<br>$f(x) = \\displaystyle\\int_{-1}^{0}(-t)\\,dt + \\int_0^x t\\,dt$<br>First part: $\\left[-\\dfrac{t^2}{2}\\right]_{-1}^{0} = 0 - \\left(-\\dfrac{1}{2}\\right) = \\dfrac{1}{2}$<br>Second part: $\\left[\\dfrac{t^2}{2}\\right]_0^x = \\dfrac{x^2}{2}$<br>Add: $f(x) = \\dfrac{1}{2} + \\dfrac{x^2}{2} = \\dfrac{1}{2}(1+x^2)$."
   },
   {
    "n": 55,
@@ -727,7 +727,7 @@
    ],
    "answer": 1,
    "chapter": "Integrals",
-   "explanation": "Using $\\int_a^b f(x)dx = \\int_a^b f(a+b-x)dx$ with $a+b=4$, the integrand transforms into its complement, so twice the integral equals $\\int_1^3 1\\,dx = 2$, giving the integral $=1$."
+   "explanation": "Property used: $\\displaystyle\\int_a^b f(x)\\,dx = \\int_a^b f(a+b-x)\\,dx$. Here $a + b = 1 + 3 = 4$, so we replace $x$ by $4 - x$.<br>Let $I = \\displaystyle\\int_1^3\\dfrac{\\sqrt{4-x}}{\\sqrt{x}+\\sqrt{4-x}}\\,dx$.<br>After replacing: $I = \\displaystyle\\int_1^3\\dfrac{\\sqrt{x}}{\\sqrt{4-x}+\\sqrt{x}}\\,dx$.<br>Add the two. The denominators are the same, and the numerators add up to the denominator:<br>$2I = \\displaystyle\\int_1^3 1\\,dx = 3 - 1 = 2$<br>So $I = 1$."
   },
   {
    "n": 56,
@@ -740,7 +740,7 @@
    ],
    "answer": 3,
    "chapter": "Application of Integrals",
-   "explanation": "The curves meet at $y=-2,4$. Integrating w.r.t. $y$: $\\int_{-2}^{4}\\left[\\dfrac{y+4}{2}-\\dfrac{y^2}{4}\\right]dy = 9$ sq. units."
+   "explanation": "Area between two curves, using $y$: $\\displaystyle\\int_{y_1}^{y_2}(x_{\\text{right}} - x_{\\text{left}})\\,dy$, where $y_1, y_2$ are the $y$ values where the curves meet.<br>Line: $x = \\dfrac{y+4}{2}$ (right side). Parabola: $x = \\dfrac{y^2}{4}$ (left side).<br>They meet where $\\dfrac{y^2}{4} = \\dfrac{y+4}{2}$, so $y^2 - 2y - 8 = 0$, or $(y-4)(y+2) = 0$. So $y = -2$ and $y = 4$.<br>Area $= \\displaystyle\\int_{-2}^{4}\\left(\\dfrac{y}{2} + 2 - \\dfrac{y^2}{4}\\right)dy = \\left[\\dfrac{y^2}{4} + 2y - \\dfrac{y^3}{12}\\right]_{-2}^{4}$<br>At $y = 4$: $4 + 8 - \\dfrac{16}{3} = \\dfrac{20}{3}$<br>At $y = -2$: $1 - 4 + \\dfrac{2}{3} = -\\dfrac{7}{3}$<br>Area $= \\dfrac{20}{3} + \\dfrac{7}{3} = 9$ sq. units."
   },
   {
    "n": 57,
@@ -753,7 +753,7 @@
    ],
    "answer": 1,
    "chapter": "Differential Equations",
-   "explanation": "Such circles are $x^2+y^2-2ax=0$; differentiating gives $a=x+y y'$, and substituting back into $a=(x^2+y^2)/2x$ gives $y^2=x^2+2xy\\,dy/dx$."
+   "explanation": "To get the differential equation of a family, write its equation, differentiate, and remove the constant.<br>If the centre is $(a, 0)$ and the circle passes through the origin, its radius is $|a|$.<br>Equation: $(x-a)^2 + y^2 = a^2$, which becomes $x^2 + y^2 = 2ax$.<br>Differentiate: $2x + 2y\\dfrac{dy}{dx} = 2a$.<br>Put this value of $2a$ in the equation: $x^2 + y^2 = x\\left(2x + 2y\\dfrac{dy}{dx}\\right) = 2x^2 + 2xy\\dfrac{dy}{dx}$.<br>Take $x^2$ to the right side: $y^2 = x^2 + 2xy\\dfrac{dy}{dx}$."
   },
   {
    "n": 58,
@@ -766,7 +766,7 @@
    ],
    "answer": 2,
    "chapter": "Differential Equations",
-   "explanation": "$dP/dt=0.1P \\Rightarrow P=P_0e^{0.1t}$; doubling needs $e^{0.1t}=2 \\Rightarrow t = 10\\ln2$."
+   "explanation": "Growth law: the rate of growth is proportional to the population, $\\dfrac{dP}{dt} = kP$, where $P$ is the population at time $t$ (in years) and $k$ is the growth rate.<br>Here $k = 10\\% = \\dfrac{1}{10}$ per year.<br>Separate the variables: $\\dfrac{dP}{P} = \\dfrac{1}{10}\\,dt$.<br>Integrate from $P_0$ (the population at the start) to $P$: $\\log\\dfrac{P}{P_0} = \\dfrac{t}{10}$. Here log is the natural log (base $e$).<br>For doubling, $P = 2P_0$: $\\log2 = \\dfrac{t}{10}$.<br>So $t = 10\\log2$ years."
   },
   {
    "n": 59,
@@ -779,7 +779,7 @@
    ],
    "answer": 3,
    "chapter": "Relations and Functions",
-   "explanation": "Only $a*b=a+3b$ is guaranteed to stay a natural number for all $a,b\\in N$; the others can give negative, non-integer, or non-natural results."
+   "explanation": "An operation $*$ is a binary operation on N if $a*b$ is a natural number for every $a$ and $b$ in N. One failure is enough to reject an option.<br>$3a - 4b$: for $a = 1, b = 1$ it is $-1$, not a natural number.<br>$\\sqrt{ab}$: for $a = 1, b = 2$ it is $\\sqrt2$, not a natural number.<br>$\\dfrac{a-b}{a+b}$: for $a = 1, b = 2$ it is $-\\dfrac{1}{3}$, not a natural number.<br>$a + 3b$: the product $3b$ is a natural number, and the sum of two natural numbers is a natural number. This always works.<br>So $a*b = a + 3b$ is the binary operation."
   },
   {
    "n": 60,

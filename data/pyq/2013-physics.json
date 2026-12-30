@@ -33,7 +33,7 @@
       ],
       "answer": 3,
       "chapter": "Laws of Motion",
-      "explanation": "Inside the accelerating lift, the effective gravity is $g'=g+a=15\\ \\text{ms}^{-2}$. Using $h=\\dfrac{1}{2}g't^2$, $t=\\sqrt{2h/g'}=\\sqrt{2(1.25)/15}\\approx0.41\\text{ s}\\approx0.4\\text{ s}$."
+      "explanation": "In a lift accelerating upward, a dropped ball seems to fall faster. Its acceleration relative to the lift is the effective gravity $g'=g+a$, where $a$ is the acceleration of the lift.<br>$g'=10+5=15\\ \\text{ms}^{-2}$<br>The ball starts from rest relative to the lift, so $h=\\dfrac12 g't^2$, where $h$ is the height and $t$ is the time.<br>Rearranging, $t=\\sqrt{\\dfrac{2h}{g'}}=\\sqrt{\\dfrac{2\\times1.25}{15}}=\\sqrt{0.167}$<br>$t\\approx0.41$ s, which is nearly 0.4 second."
     },
     {
       "n": 3,
@@ -46,7 +46,7 @@
       ],
       "answer": 2,
       "chapter": "Laws of Motion",
-      "explanation": "By momentum conservation the gun and bullet have equal and opposite momentum $p$. Since $KE=p^2/2m$, the much heavier gun (larger $m$) has a smaller kinetic energy than the bullet's $K$."
+      "explanation": "Law of conservation of momentum: the gun and bullet are at rest before firing, so the total momentum stays zero.<br>So the gun and the bullet get equal and opposite momentum, each of size $p$.<br>Kinetic energy in terms of momentum is $KE=\\dfrac{p^2}{2m}$, where $m$ is the mass.<br>$p$ is the same for both, so $KE\\propto\\dfrac1m$: the heavier body gets less kinetic energy.<br>The gun is much heavier than the bullet, so its kinetic energy is less than K."
     },
     {
       "n": 4,
@@ -77,7 +77,7 @@
       ],
       "answer": 0,
       "chapter": "Work, Energy and Power",
-      "explanation": "Work done = $\\Delta KE$. From $v$ to $2v$: $\\dfrac12 m(4v^2-v^2)=\\dfrac32 mv^2$, which is 3 times the work $\\dfrac12 mv^2$ done in accelerating from rest to $v$."
+      "explanation": "Work-energy theorem: work done = change in kinetic energy, where $KE=\\dfrac12mv^2$.<br>From rest to $v$: $W_1=\\dfrac12mv^2-0=\\dfrac12mv^2$<br>From $v$ to $2v$: $W_2=\\dfrac12m(2v)^2-\\dfrac12mv^2=\\dfrac12m(4v^2-v^2)=\\dfrac32mv^2$<br>$\\dfrac{W_2}{W_1}=\\dfrac{3/2}{1/2}=3$<br>So the work done is three times the work done in accelerating it from rest to $v$.<br>Four times is tempting, but that is the ratio of the final kinetic energies, not of the work done."
     },
     {
       "n": 6,
@@ -121,7 +121,7 @@
       ],
       "answer": 3,
       "chapter": "Thermodynamics",
-      "explanation": "Efficiency $\\eta=1-T_c/T_h$. Computing each pair gives 33.3%, 50%, 40% and 66.7% respectively, so (300 K, 100 K) gives the maximum efficiency."
+      "explanation": "Efficiency of a Carnot engine: $\\eta=1-\\dfrac{T_2}{T_1}$, where $T_1$ is the source temperature and $T_2$ is the sink temperature, both in kelvin.<br>600 K, 400 K: $\\eta=1-\\dfrac{400}{600}=33.3\\%$<br>400 K, 200 K: $\\eta=1-\\dfrac{200}{400}=50\\%$<br>500 K, 300 K: $\\eta=1-\\dfrac{300}{500}=40\\%$<br>300 K, 100 K: $\\eta=1-\\dfrac{100}{300}=66.7\\%$<br>The efficiency is maximum for 300 K, 100 K.<br>Quick way: the difference is 200 K in every pair, so the pair with the lowest source temperature wins."
     },
     {
       "n": 9,
@@ -134,7 +134,7 @@
       ],
       "answer": 3,
       "chapter": "Thermal Properties of Matter",
-      "explanation": "The core and shell conduct heat in parallel (same length, no radial loss); their cross-sectional areas are $\\pi R^2$ and $3\\pi R^2$, so $K_{eff}=\\dfrac{K_1(\\pi R^2)+K_2(3\\pi R^2)}{4\\pi R^2}=\\dfrac{K_1+3K_2}{4}$."
+      "explanation": "Rate of heat flow by conduction: $H=\\dfrac{KA\\,\\Delta T}{L}$, where $K$ is the thermal conductivity, $A$ the area of cross-section, $L$ the length and $\\Delta T$ the temperature difference between the ends.<br>The cylinder and the shell have the same $L$ and the same $\\Delta T$, so they are in parallel and their heat flows add: $K_{eff}A=K_1A_1+K_2A_2$<br>Area of the cylinder: $A_1=\\pi R^2$<br>Area of the shell: $A_2=\\pi(2R)^2-\\pi R^2=3\\pi R^2$<br>Total area: $A=4\\pi R^2$<br>$K_{eff}=\\dfrac{K_1(\\pi R^2)+K_2(3\\pi R^2)}{4\\pi R^2}=\\dfrac{K_1+3K_2}{4}$"
     },
     {
       "n": 10,
@@ -147,7 +147,7 @@
       ],
       "answer": 2,
       "chapter": "Thermal Properties of Matter",
-      "explanation": "By Wien's displacement law, $T\\propto1/\\lambda_{max}$, so $T_A:T_B=\\lambda_B:\\lambda_A=480:360=4:3$."
+      "explanation": "Wien's displacement law: $\\lambda_{max}T=b$, where $\\lambda_{max}$ is the wavelength at which the body radiates maximum energy, $T$ is its surface temperature in kelvin and $b$ is a constant.<br>So $\\lambda_AT_A=\\lambda_BT_B$<br>$\\dfrac{T_A}{T_B}=\\dfrac{\\lambda_B}{\\lambda_A}=\\dfrac{480}{360}=\\dfrac43$<br>The ratio is 4 : 3. The star with the shorter wavelength is hotter."
     },
     {
       "n": 11,
@@ -160,7 +160,7 @@
       ],
       "answer": 1,
       "chapter": "Mechanical Properties of Fluids",
-      "explanation": "For a floating body, the fraction immersed equals the ratio of its density to water's density: $\\rho_P=0.5\\rho_w$, $\\rho_Q=\\dfrac23\\rho_w$, so $\\rho_P:\\rho_Q=0.5:\\dfrac23=3:4$."
+      "explanation": "Law of floatation: the weight of a floating body equals the weight of the liquid it displaces.<br>$V\\rho g=V_{in}\\rho_wg$, where $V$ is the total volume, $V_{in}$ the immersed volume, $\\rho$ the density of the body and $\\rho_w$ the density of water.<br>So $\\rho=\\dfrac{V_{in}}{V}\\rho_w$, that is, density = fraction immersed $\\times$ density of water.<br>For P: $\\rho_P=\\dfrac12\\rho_w$<br>For Q: $\\rho_Q=\\dfrac23\\rho_w$<br>$\\dfrac{\\rho_P}{\\rho_Q}=\\dfrac{1/2}{2/3}=\\dfrac12\\times\\dfrac32=\\dfrac34$"
     },
     {
       "n": 12,
@@ -173,7 +173,7 @@
       ],
       "answer": 1,
       "chapter": "Waves",
-      "explanation": "Comparing with $y=A\\sin(\\omega t-kx)$: $\\omega=2\\pi$ rad/s, $k=0.02\\pi$ rad/m. Wavelength (the least separation between particles in the same phase) $\\lambda=2\\pi/k=100$ m; wave speed $v=\\omega/k=100\\ \\text{ms}^{-1}$."
+      "explanation": "Standard wave equation: $y=A\\sin(\\omega t-kx)$, where $\\omega$ is the angular frequency and $k=\\dfrac{2\\pi}{\\lambda}$ is the propagation constant.<br>The given equation is $y=0.05\\sin(2\\pi t-0.02\\pi x)$, so $\\omega=2\\pi$ rad/s and $k=0.02\\pi$ rad/m.<br>The minimum distance between two particles in phase is one wavelength $\\lambda$.<br>$\\lambda=\\dfrac{2\\pi}{k}=\\dfrac{2\\pi}{0.02\\pi}=100$ m<br>Wave velocity: $v=\\dfrac{\\omega}{k}=\\dfrac{2\\pi}{0.02\\pi}=100\\ \\text{ms}^{-1}$<br>The answer is 100 m, 100 ms$^{-1}$."
     },
     {
       "n": 13,
@@ -186,7 +186,7 @@
       ],
       "answer": 0,
       "chapter": "Waves",
-      "explanation": "Open pipe 2nd overtone (3rd harmonic): $f=3v/2L_o$. Closed pipe 1st overtone (3rd harmonic): $f=3v/4L_c$. Equating gives $L_o:L_c=2:1$."
+      "explanation": "Let $v$ be the speed of sound, $L_o$ the length of the open pipe and $L_c$ the length of the closed pipe.<br>Open pipe: the frequencies are $\\dfrac{v}{2L_o}$ multiplied by 1, 2, 3 and so on. The second overtone is the third of these: $f=\\dfrac{3v}{2L_o}$<br>Closed pipe: only odd multiples of $\\dfrac{v}{4L_c}$ are present, that is 1, 3, 5 and so on. The first overtone is the second of these: $f=\\dfrac{3v}{4L_c}$<br>The two frequencies are equal: $\\dfrac{3v}{2L_o}=\\dfrac{3v}{4L_c}$<br>So $2L_o=4L_c$, which gives $\\dfrac{L_o}{L_c}=\\dfrac21$<br>The ratio is 2 : 1."
     },
     {
       "n": 14,
@@ -199,7 +199,7 @@
       ],
       "answer": 1,
       "chapter": "Waves",
-      "explanation": "The wall receives sound from a source (the person) approaching at 2 ms$^{-1}$: $f'=f\\dfrac{v}{v-v_s}=338\\times\\dfrac{340}{338}=340$ Hz. The person (now a moving observer approaching the wall) hears this reflected wave as $f''=f'\\dfrac{v+v_o}{v}=340\\times\\dfrac{342}{340}=342$ Hz. Beats $=f''-f=342-338=4$."
+      "explanation": "Doppler effect: the frequency heard rises when the source and the listener approach each other. Here $v=340\\ \\text{ms}^{-1}$ is the speed of sound and the person moves at $2\\ \\text{ms}^{-1}$.<br>Step 1, the wall receives sound from an approaching source: $f'=f\\,\\dfrac{v}{v-v_s}=338\\times\\dfrac{340}{340-2}=340$ Hz<br>Step 2, the wall reflects 340 Hz and the person moves towards it as an observer: $f''=f'\\,\\dfrac{v+v_o}{v}=340\\times\\dfrac{342}{340}=342$ Hz<br>The person hears the fork directly at 338 Hz and the echo at 342 Hz.<br>Beats per second = difference of the frequencies $=342-338=4$"
     },
     {
       "n": 15,
@@ -212,7 +212,7 @@
       ],
       "answer": 2,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "Normal (apparent) shift $=t(1-1/n)$; as the refractive index $n$ increases, $1/n$ decreases, so the shift actually increases, making statement (3) the wrong one."
+      "explanation": "Normal shift is how much an object seems raised when seen straight down through a medium: $\\text{shift}=t\\left(1-\\dfrac1n\\right)$, where $t$ is the thickness and $n$ is the refractive index.<br>When $n$ increases, $\\dfrac1n$ decreases, so $1-\\dfrac1n$ increases.<br>Example: for $n=1.5$ the shift is $\\dfrac t3$, and for $n=2$ it is $\\dfrac t2$.<br>So normal shift increases with refractive index, and statement (3) is the wrong one.<br>Lateral shift is $\\dfrac{t\\sin(i-r)}{\\cos r}$, where $i$ and $r$ are the angles of incidence and refraction. It increases with $i$ and with $n$, and both shifts are proportional to $t$, so the other statements are correct."
     },
     {
       "n": 16,
@@ -243,7 +243,7 @@
       ],
       "answer": 1,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "With $|u|+v=0.72$ and $v=2|u|$, $|u|=0.24$ m, $v=0.48$ m, giving $f=0.16$ m. Moving the object to $|u'|=0.20$ m gives $v'=0.8$ m and new magnification $m'=v'/u'=4$."
+      "explanation": "For a real image, magnification $m=\\dfrac vu$, where $u$ and $v$ are the sizes of the object and image distances.<br>$v=2u$ and $u+v=0.72$ m, so $3u=0.72$, giving $u=0.24$ m and $v=0.48$ m.<br>Lens formula for a real image, using sizes only: $\\dfrac1f=\\dfrac1v+\\dfrac1u$, where $f$ is the focal length.<br>$\\dfrac1f=\\dfrac1{0.48}+\\dfrac1{0.24}=\\dfrac{3}{0.48}$, so $f=0.16$ m.<br>New object distance: $u'=0.24-0.04=0.20$ m<br>$\\dfrac1{v'}=\\dfrac1{0.16}-\\dfrac1{0.20}=6.25-5=1.25$, so $v'=0.8$ m.<br>New magnification $=\\dfrac{v'}{u'}=\\dfrac{0.8}{0.20}=4$"
     },
     {
       "n": 18,
@@ -256,7 +256,7 @@
       ],
       "answer": 0,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "$n_1=c/v_1=2$, $n_2=c/v_2=1.5$. Critical angle $\\theta_c=\\sin^{-1}(n_2/n_1)=\\sin^{-1}(3/4)$. Total internal reflection occurs only when the angle of incidence exceeds this critical angle."
+      "explanation": "Refractive index $n=\\dfrac cv$, where $c=3\\times10^8\\ \\text{ms}^{-1}$ is the speed of light in vacuum and $v$ is its speed in the medium.<br>$n_1=\\dfrac{3\\times10^8}{1.5\\times10^8}=2$ and $n_2=\\dfrac{3\\times10^8}{2\\times10^8}=1.5$<br>The ray goes from the denser medium M$_1$ to the rarer medium M$_2$, so total internal reflection is possible.<br>The critical angle $\\theta_c$ is the angle of incidence for which the refracted ray grazes the surface: $\\sin\\theta_c=\\dfrac{n_2}{n_1}=\\dfrac{1.5}{2}=\\dfrac34$<br>Total internal reflection needs an angle of incidence greater than $\\theta_c$.<br>So $\\theta>\\sin^{-1}\\left(\\dfrac34\\right)$."
     },
     {
       "n": 19,
@@ -269,7 +269,7 @@
       ],
       "answer": 2,
       "chapter": "Wave Optics",
-      "explanation": "Interference and diffraction are explained only by wave theory. The lower speed of light in a denser medium (predicted by Huygens' wave theory, contrary to Newton's corpuscular theory) also supports the wave nature; scattering does not specifically favour either theory."
+      "explanation": "Check whether each phenomenon needs light to be a wave.<br>(b) Interference is the adding up of two waves to give bright and dark fringes. Only waves do this.<br>(c) Diffraction is the bending of light around the edges of an obstacle or slit. This is also a wave property.<br>(d) Huygens' wave theory predicts that light is slower in a denser medium. Newton's particle theory predicted the opposite. Experiment agrees with the wave theory.<br>(a) Scattering does not favour one theory over the other, so it is not taken as support for the wave theory.<br>The answer is b, c, d."
     },
     {
       "n": 20,
@@ -282,7 +282,7 @@
       ],
       "answer": 2,
       "chapter": "Wave Optics",
-      "explanation": "For reflected light: minima $2\\mu t=m\\lambda$, maxima $2\\mu t=(n+\\tfrac12)\\lambda$. Taking the adjacent orders $m=2$ (for 450 nm) and $n=1$ (for 600 nm) gives $2\\mu t=900$ nm, so $t=900/(2\\times1.5)=300$ nm $=3\\times10^{-7}$ m."
+      "explanation": "In a thin film, light reflected from the front surface gets an extra path of $\\dfrac\\lambda2$. So for reflected light at normal incidence:<br>Maximum: $2\\mu t=\\left(n+\\dfrac12\\right)\\lambda_1$<br>Minimum: $2\\mu t=m\\lambda_2$<br>Here $\\mu$ is the refractive index, $t$ the thickness, and $n$, $m$ are whole numbers.<br>The film is the same, so $\\left(n+\\dfrac12\\right)600=m\\times450$.<br>Try the smallest values: $n=1$ gives $1.5\\times600=900$ nm, and $m=2$ gives $2\\times450=900$ nm. These match.<br>So $2\\mu t=900$ nm<br>$t=\\dfrac{900}{2\\times1.5}=300$ nm $=3\\times10^{-7}$ m, and the answer is 3."
     },
     {
       "n": 21,
@@ -295,7 +295,7 @@
       ],
       "answer": 0,
       "chapter": "Wave Optics",
-      "explanation": "Optical rotation $\\theta\\propto$ concentration $\\times$ length. Spreading the same amount of sugar over a longer tube (0.3 m instead of 0.2 m, same radius) reduces its concentration to $\\dfrac{0.2}{0.3}C=\\dfrac23C$, so the new rotation $=k\\times\\dfrac23C\\times0.3=k\\times C\\times0.2=\\theta$, unchanged."
+      "explanation": "Optical rotation: $\\theta=S\\,l\\,C$, where $S$ is the specific rotation (a constant for sugar), $l$ is the length of the solution and $C$ is its concentration.<br>First tube: $\\theta=S\\times0.2\\times C$<br>In the second tube the same sugar fills a length of 0.3 m with the same radius, so the volume is $\\dfrac{0.3}{0.2}$ times larger and the solution is diluted.<br>New concentration: $C'=\\dfrac{0.2}{0.3}C=\\dfrac23C$<br>New rotation: $\\theta'=S\\times0.3\\times\\dfrac23C=S\\times0.2\\times C=\\theta$<br>The length goes up and the concentration goes down by the same factor, so the rotation stays $\\theta$."
     },
     {
       "n": 22,
@@ -308,7 +308,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "For a biconvex lens, $\\dfrac1f=(n-1)\\left(\\dfrac{1}{R_1}-\\dfrac{1}{R_2}\\right)$ with $R_2=-2R_1$: $\\dfrac16=0.5\\left(\\dfrac{1}{R_1}+\\dfrac{1}{2R_1}\\right)=\\dfrac{0.75}{R_1}$, giving $R_1=4.5$ cm and $R_2=9$ cm."
+      "explanation": "Lens maker's formula: $\\dfrac1f=(n-1)\\left(\\dfrac1{R_1}-\\dfrac1{R_2}\\right)$, where $f$ is the focal length, $n$ the refractive index and $R_1$, $R_2$ the radii of curvature.<br>For a biconvex (converging) lens the second radius is negative. Take $R_1=R$ and $R_2=-2R$.<br>$\\dfrac16=(1.5-1)\\left(\\dfrac1R+\\dfrac1{2R}\\right)$<br>$\\dfrac16=0.5\\times\\dfrac{3}{2R}=\\dfrac{0.75}{R}$<br>$R=0.75\\times6=4.5$ cm<br>The other radius is $2R=9$ cm.<br>The radii are 4.5 cm and 9 cm."
     },
     {
       "n": 23,
@@ -353,7 +353,7 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Connecting the spheres by a wire brings them to the same potential, so the total charge (60 mC) divides in the ratio of their radii: $Q_1=\\dfrac{0.01}{0.01+0.02}\\times60=20\\times10^{-3}$ C."
+      "explanation": "When two conductors are joined by a wire, charge flows until both have the same potential.<br>Potential of a sphere: $V=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac Qr$, where $Q$ is its charge and $r$ its radius.<br>Equal $V$ means $Q\\propto r$, so $Q_1:Q_2=0.01:0.02=1:2$<br>Total charge is conserved: $15+45=60$ mC<br>The first sphere gets 1 part out of 3: $Q_1=\\dfrac13\\times60=20$ mC $=20\\times10^{-3}$ C<br>The answer is 20."
     },
     {
       "n": 26,
@@ -366,7 +366,7 @@
       ],
       "answer": 0,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Both shells contribute to the centre's potential: $V=\\dfrac{1}{4\\pi\\epsilon_0}\\left(\\dfrac{q_1}{R}+\\dfrac{q_2}{r}\\right)$. Using $q=\\sigma\\times4\\pi(\\text{radius})^2$ for each shell gives $V=\\dfrac{\\sigma}{\\epsilon_0}(R+r)$."
+      "explanation": "Potential at the centre of a charged spherical shell: $V=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{q}{\\text{radius}}$. Potential is a scalar, so the two values add.<br>$V=\\dfrac{1}{4\\pi\\epsilon_0}\\left(\\dfrac{q_1}{R}+\\dfrac{q_2}{r}\\right)$<br>Surface charge density $\\sigma$ is charge per unit area, so $q_1=4\\pi R^2\\sigma$ and $q_2=4\\pi r^2\\sigma$.<br>$V=\\dfrac{1}{4\\pi\\epsilon_0}\\left(\\dfrac{4\\pi R^2\\sigma}{R}+\\dfrac{4\\pi r^2\\sigma}{r}\\right)$<br>$V=\\dfrac{\\sigma}{\\epsilon_0}(R+r)$"
     },
     {
       "n": 27,
@@ -379,7 +379,7 @@
       ],
       "answer": 3,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Energy $U=q^2/2C$. $(q+2)^2=1.21q^2\\Rightarrow q+2=1.1q\\Rightarrow q=20$ C."
+      "explanation": "Energy stored in a capacitor: $U=\\dfrac{q^2}{2C}$, where $q$ is the charge and $C$ is the capacitance. $C$ does not change, so $U\\propto q^2$.<br>The energy increases by 21%, so the new energy is $1.21U$.<br>$\\dfrac{(q+2)^2}{q^2}=1.21$<br>Take the square root: $\\dfrac{q+2}{q}=1.1$<br>$q+2=1.1q$, so $0.1q=2$<br>$q=20$ C"
     },
     {
       "n": 28,
@@ -392,7 +392,7 @@
       ],
       "answer": 1,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Writing charge-conservation (node) equations for this capacitor bridge with the given source and requiring the total charge drawn to equal 0.75 mC gives C = 2 $\\mu$F.",
+      "explanation": "Capacitance of the whole system: $C_{eq}=\\dfrac QV$, where $Q$ is the charge stored and $V$ the applied voltage.<br>$C_{eq}=\\dfrac{0.75\\times10^{-3}}{10^3}=0.75\\ \\mu$F<br>Two capacitors in series give $\\dfrac{C_1C_2}{C_1+C_2}$. Capacitors in parallel add.<br>The bottom and right capacitors are in series: $\\dfrac{2\\times2}{2+2}=1\\ \\mu$F. This is in parallel with the diagonal C, giving $(C+1)\\ \\mu$F between A and the top-right corner.<br>The two top capacitors are in series: $1\\ \\mu$F. This is in series with $(C+1)$.<br>$\\dfrac{1\\times(C+1)}{1+(C+1)}=0.75$<br>$C+1=0.75C+1.5$, so $0.25C=0.5$<br>$C=2\\ \\mu$F",
       "figure": true,
       "img": "data/pyq/fig/2013-physics-q28.webp"
     },
@@ -407,7 +407,7 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "The charge on the isolated middle plate Q splits between its two faces inversely with distance (since both P and R are grounded): the face towards P (gap $d$) carries $\\dfrac23$ of the total charge. $V_Q=\\dfrac{q_{top}\\,d}{\\epsilon_0 A}=\\dfrac{(2/3)(8.85\\times10^{-8})(2\\times10^{-3})}{8.85\\times10^{-12}\\times2}\\approx6.67$ V.",
+      "explanation": "Capacitance of a parallel plate capacitor: $C=\\dfrac{\\epsilon_0A}{\\text{gap}}$, where $A$ is the plate area and $\\epsilon_0=8.85\\times10^{-12}\\ \\text{F m}^{-1}$.<br>P and R are both grounded (0 V), so Q forms two capacitors in parallel, one with P and one with R.<br>With P (gap $d$): $C_1=\\dfrac{8.85\\times10^{-12}\\times2}{2\\times10^{-3}}=8.85\\times10^{-9}$ F<br>With R (gap $2d$): $C_2=\\dfrac{C_1}2=4.425\\times10^{-9}$ F<br>Total: $C=C_1+C_2=13.275\\times10^{-9}$ F<br>Potential of Q: $V=\\dfrac QC=\\dfrac{8.85\\times10^{-8}}{13.275\\times10^{-9}}\\approx6.67$ V",
       "figure": true,
       "img": "data/pyq/fig/2013-physics-q29.webp"
     },
@@ -452,7 +452,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "$R=\\rho L/A$ and mass $=\\rho_d A L$, so $R\\propto L^2/\\text{mass}$. With $L$ in ratio 5:3:1 and mass in ratio 1:3:5: $R\\propto25/1,\\,9/3,\\,1/5=25:3:0.2=125:15:1$."
+      "explanation": "Resistance of a wire: $R=\\dfrac{\\rho L}{A}$, where $\\rho$ is the resistivity, $L$ the length and $A$ the area of cross-section.<br>The areas are not given, so find $A$ from the mass: $m=DAL$, where $D$ is the density. So $A=\\dfrac{m}{DL}$.<br>Put this in: $R=\\dfrac{\\rho DL^2}{m}$<br>All the wires are copper, so $\\rho$ and $D$ are the same and $R\\propto\\dfrac{L^2}{m}$.<br>$R_1:R_2:R_3=\\dfrac{5^2}{1}:\\dfrac{3^2}{3}:\\dfrac{1^2}{5}=25:3:\\dfrac15$<br>Multiply by 5: the ratio is 125 : 15 : 1."
     },
     {
       "n": 33,
@@ -465,7 +465,7 @@
       ],
       "answer": 1,
       "chapter": "Alternating Current",
-      "explanation": "Step-up turns ratio 3 gives $V_s=3\\times100=300$ V. Input power $=100\\times2=200$ W; output power $=0.75\\times200=150$ W; $I_s=150/300=0.5$ A."
+      "explanation": "Transformer voltage rule: $\\dfrac{V_s}{V_p}=\\dfrac{N_s}{N_p}$, where $N_s$ and $N_p$ are the numbers of turns in the secondary and primary coils.<br>The turns ratio is 3, so $V_s=3\\times100=300$ V.<br>Efficiency = output power $\\div$ input power, and power $=VI$.<br>Input power $=100\\times2=200$ W<br>Output power $=0.75\\times200=150$ W<br>$I_s=\\dfrac{\\text{output power}}{V_s}=\\dfrac{150}{300}=0.5$ A<br>The answer is 300 V, 0.5 A."
     },
     {
       "n": 34,
@@ -478,7 +478,7 @@
       ],
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "$r=\\sqrt{2mKE}/(qB)$. For a proton ($m,\\,q=e$) versus a He nucleus ($4m,\\,q=2e$) at the same $KE$: $r_p/r_{He}=\\dfrac{\\sqrt{m}/e}{\\sqrt{4m}/2e}=1$."
+      "explanation": "A charge moving at right angles to a magnetic field goes in a circle of radius $r=\\dfrac{mv}{qB}$, where $m$ is the mass, $v$ the speed, $q$ the charge and $B$ the field.<br>Momentum in terms of kinetic energy $K$ is $mv=\\sqrt{2mK}$, so $r=\\dfrac{\\sqrt{2mK}}{qB}$.<br>$K$ and $B$ are the same for both, so $r\\propto\\dfrac{\\sqrt m}{q}$.<br>Proton: mass $m$, charge $e$. Helium nucleus: mass $4m$, charge $2e$.<br>$\\dfrac{r_p}{r_{He}}=\\dfrac{\\sqrt m}{e}\\times\\dfrac{2e}{\\sqrt{4m}}=\\dfrac{2}{2}=1$<br>The ratio is 1 : 1."
     },
     {
       "n": 35,
@@ -491,7 +491,7 @@
       ],
       "answer": 2,
       "chapter": "Electromagnetic Induction",
-      "explanation": "By Lenz's law, the current induced in B opposes the increasing flux from A, which makes the facing sides of A and B act like similar magnetic poles, so B is repelled."
+      "explanation": "Lenz's law: an induced current always flows in the direction that opposes the change that produces it.<br>When the current in A increases, the magnetic flux (field passing) through B increases.<br>To oppose this increase, the current induced in B flows opposite to the current in A.<br>The facing sides of the two coils then behave like similar magnetic poles, and similar poles repel.<br>So B is repelled by A. It would be attracted if the current in A were decreasing."
     },
     {
       "n": 36,
@@ -504,7 +504,7 @@
       ],
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Field at O due to the loop $=\\dfrac{\\mu_0I_1}{2R}$; field at O due to the wire (at distance $2R$) $=\\dfrac{\\mu_0I_2}{2\\pi(2R)}=\\dfrac{\\mu_0I_2}{4\\pi R}$. Equating (opposing directions) gives $I_1/I_2=\\dfrac{1}{2\\pi}$.",
+      "explanation": "Field at the centre of a circular loop: $B_1=\\dfrac{\\mu_0I_1}{2R}$, where $R$ is the radius of the loop.<br>Field of a long straight wire at distance $r$: $B_2=\\dfrac{\\mu_0I_2}{2\\pi r}$<br>The wire is at B, so its distance from O is $r=OA+AB=2R$.<br>$B_2=\\dfrac{\\mu_0I_2}{2\\pi(2R)}=\\dfrac{\\mu_0I_2}{4\\pi R}$<br>The net field at O is zero, so the two fields are equal and opposite: $\\dfrac{\\mu_0I_1}{2R}=\\dfrac{\\mu_0I_2}{4\\pi R}$<br>$\\dfrac{I_1}{I_2}=\\dfrac{2}{4\\pi}=\\dfrac{1}{2\\pi}$",
       "figure": true,
       "img": "data/pyq/fig/2013-physics-q36.webp"
     },
@@ -533,7 +533,7 @@
       ],
       "answer": 2,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "For a velocity selector (undeflected path), $qE=qvB$, so $E=vB=2\\times10^3\\times1.5=3\\times10^3\\ \\text{NC}^{-1}$."
+      "explanation": "The electric force on a charge is $qE$ and the magnetic force is $qvB$, where $q$ is the charge, $v$ its speed, $E$ the electric field and $B$ the magnetic field.<br>The particle is not deflected, so these two forces are equal and opposite.<br>$qE=qvB$, so $E=vB$<br>$E=2\\times10^3\\times1.5=3\\times10^3\\ \\text{NC}^{-1}$"
     },
     {
       "n": 39,
@@ -546,7 +546,7 @@
       ],
       "answer": 0,
       "chapter": "Alternating Current",
-      "explanation": "Equal PDs across R, L, C mean the circuit is at resonance ($X_L=X_C=R$ numerically) with source voltage 20 V. Doubling $R$ preserves resonance ($X_L=X_C$ unchanged), halving the current; $V_R$ stays 20 V (since $Z=R$ at resonance, so $V_R=$ source voltage), while $V_L=V_C$ each halve to 10 V."
+      "explanation": "Source voltage in a series R-L-C circuit: $V=\\sqrt{V_R^2+(V_L-V_C)^2}$, where $V_R$, $V_L$ and $V_C$ are the voltages across R, L and C.<br>$V=\\sqrt{20^2+(20-20)^2}=20$ V<br>$V_L=V_C$ means $X_L=X_C$, where $X_L$ and $X_C$ are the reactances (opposition to a.c.) of L and C. This is resonance, and the impedance is $Z=R$.<br>Doubling $R$ does not change $X_L$ or $X_C$, so the circuit stays at resonance and the full source voltage is across R: $V_R=20$ V.<br>The current $I=\\dfrac VR$ becomes half.<br>$V_L=IX_L$ and $V_C=IX_C$ also become half, that is 10 V each.<br>The answer is 20 V, 10 V, 10 V."
     },
     {
       "n": 40,
@@ -573,7 +573,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "Current splits as $I_R:I_{2R}=2:1$ (inversely as resistance). Heat $\\propto I^2R$: $H_R:H_{2R}=\\left(\\dfrac{2I}{3}\\right)^2R:\\left(\\dfrac{I}{3}\\right)^2(2R)=4:2$; with $H_{1.5R}=I^2(1.5R)$, overall $H_R:H_{2R}:H_{1.5R}=\\dfrac49:\\dfrac29:\\dfrac32=8:4:27$.",
+      "explanation": "Heat produced in a resistor (Joule's law): $H=I^2Rt$, where $I$ is the current, $R$ the resistance and $t$ the time. The time is the same for all three.<br>Let the total current be $I$. In a parallel combination the current divides inversely as the resistance, so R gets $\\dfrac{2I}3$ and 2R gets $\\dfrac I3$.<br>The resistor 1.5R is in series, so it carries the full current $I$.<br>Heat in R: $\\left(\\dfrac{2I}3\\right)^2R=\\dfrac49I^2R$<br>Heat in 2R: $\\left(\\dfrac I3\\right)^2(2R)=\\dfrac29I^2R$<br>Heat in 1.5R: $I^2(1.5R)=\\dfrac32I^2R$<br>Multiply $\\dfrac49:\\dfrac29:\\dfrac32$ by 18: the ratio is 8 : 4 : 27.",
       "figure": true,
       "img": "data/pyq/fig/2013-physics-q41.webp"
     },
@@ -588,7 +588,7 @@
       ],
       "answer": 0,
       "chapter": "Alternating Current",
-      "explanation": "Same voltage, halved current, and $X_C$ tripling (since $\\omega\\to\\omega/3$) at the same $R$ gives $Z_2=2Z_1$: $R^2+9X_C^2=4(R^2+X_C^2)\\Rightarrow5X_C^2=3R^2\\Rightarrow X_C/R=\\sqrt{0.6}$."
+      "explanation": "Impedance of a series R-C circuit: $Z=\\sqrt{R^2+X_C^2}$, where $X_C=\\dfrac{1}{\\omega C}$ is the capacitive reactance. The current is $I=\\dfrac VZ$.<br>When $\\omega$ becomes $\\dfrac\\omega3$, the reactance becomes $3X_C$.<br>The voltage is the same and the current is halved, so the impedance is doubled: $Z_2=2Z_1$, or $Z_2^2=4Z_1^2$.<br>$R^2+(3X_C)^2=4(R^2+X_C^2)$<br>$R^2+9X_C^2=4R^2+4X_C^2$<br>$5X_C^2=3R^2$<br>$\\dfrac{X_C}{R}=\\sqrt{\\dfrac35}=\\sqrt{0.6}$"
     },
     {
       "n": 43,
@@ -618,7 +618,7 @@
       ],
       "answer": 3,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "The $n=3\\to2$ photon energy ($\\approx1.89$ eV for hydrogen) just equals the metal's work function. Checking each transition's energy (10.2 eV, 12.09 eV, 2.86 eV, 0.66 eV), only $n=4\\to3$ (0.66 eV) is less than the work function, so photoelectric emission is not possible for it."
+      "explanation": "Photoelectric effect happens only if the photon energy is at least equal to the work function, the minimum energy needed to free an electron from the metal.<br>Energy levels of hydrogen: $E_n=-\\dfrac{13.6}{n^2}$ eV. The photon energy is the difference between two levels.<br>$n=3$ to $n=2$: $13.6\\left(\\dfrac14-\\dfrac19\\right)=1.89$ eV. This light is barely able to free electrons, so the work function is 1.89 eV.<br>$n=2$ to $n=1$: 10.2 eV, which is enough.<br>$n=3$ to $n=1$: 12.09 eV, which is enough.<br>$n=5$ to $n=2$: 2.86 eV, which is enough.<br>$n=4$ to $n=3$: $13.6\\left(\\dfrac19-\\dfrac1{16}\\right)=0.66$ eV, which is less than 1.89 eV.<br>So the effect is not possible for $n=4$ to $n=3$."
     },
     {
       "n": 45,
@@ -631,7 +631,7 @@
       ],
       "answer": 1,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "$KE=h^2/2m\\lambda^2\\propto1/\\lambda^2$. Halving $\\lambda$ quadruples $KE$, so the additional energy needed $=4KE-KE=3\\times$(initial $KE$)."
+      "explanation": "de Broglie wavelength: $\\lambda=\\dfrac hp$, where $h$ is Planck's constant and $p$ is the momentum.<br>Kinetic energy: $K=\\dfrac{p^2}{2m}=\\dfrac{h^2}{2m\\lambda^2}$, so $K\\propto\\dfrac{1}{\\lambda^2}$<br>$\\dfrac{K_2}{K_1}=\\left(\\dfrac{\\lambda_1}{\\lambda_2}\\right)^2=\\left(\\dfrac{1}{0.5}\\right)^2=4$<br>So the new kinetic energy is $4K_1$.<br>Additional energy $=4K_1-K_1=3K_1$, that is 3 times the initial kinetic energy.<br>Option 4 is tempting, but 4 times is the final energy, not the energy added."
     },
     {
       "n": 46,
@@ -644,7 +644,7 @@
       ],
       "answer": 1,
       "chapter": "Atoms",
-      "explanation": "Removing the first electron needs the given 24.6 eV. The remaining electron sees a hydrogen-like ion with $Z=2$, needing $13.6\\times2^2=54.4$ eV. Total $=24.6+54.4=79$ eV."
+      "explanation": "Remove the two electrons one after the other and add the energies.<br>First electron: 24.6 eV (given).<br>What remains is He$^+$, which has one electron like hydrogen. For such an ion the ground state ionisation energy is $13.6Z^2$ eV, where $Z$ is the atomic number.<br>Second electron, with $Z=2$: $13.6\\times2^2=54.4$ eV<br>Total $=24.6+54.4=79$ eV<br>49.2 eV (twice 24.6) is tempting but wrong. The second electron is held more tightly because no other electron is left to shield it from the nucleus."
     },
     {
       "n": 47,
@@ -657,7 +657,7 @@
       ],
       "answer": 0,
       "chapter": "Atoms",
-      "explanation": "$\\lambda\\propto1/\\Delta E$. $\\Delta E(3E\\to E)=2E$ gives $\\lambda$; $\\Delta E(5E/3\\to E)=2E/3$, one-third as much, so its wavelength is three times as long: $3\\lambda$.",
+      "explanation": "Energy of the emitted photon: $\\Delta E=\\dfrac{hc}{\\lambda}$, where $\\Delta E$ is the difference between the two levels, $h$ is Planck's constant and $c$ is the speed of light. So $\\lambda\\propto\\dfrac{1}{\\Delta E}$.<br>From 3E to E: $\\Delta E_1=3E-E=2E$, with wavelength $\\lambda$.<br>From $\\dfrac{5E}3$ to E: $\\Delta E_2=\\dfrac{5E}3-E=\\dfrac{2E}3$, with wavelength $\\lambda'$.<br>$\\dfrac{\\lambda'}{\\lambda}=\\dfrac{\\Delta E_1}{\\Delta E_2}=\\dfrac{2E}{2E/3}=3$<br>$\\lambda'=3\\lambda$",
       "figure": true,
       "img": "data/pyq/fig/2013-physics-q47.webp"
     },
@@ -672,7 +672,7 @@
       ],
       "answer": 2,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "$eV_0=\\dfrac12mv^2\\Rightarrow V_0=\\dfrac12\\left(\\dfrac{m}{e}\\right)v^2=\\dfrac12\\times\\dfrac{1}{1.8\\times10^{11}}\\times(1.8\\times10^6)^2=9$ V."
+      "explanation": "The stopping potential $V_0$ is the voltage that stops even the fastest photoelectron. So the work done by it equals the maximum kinetic energy: $eV_0=\\dfrac12mv^2$<br>Here $v$ is the maximum velocity and $\\dfrac em$ is the specific charge of the electron.<br>$V_0=\\dfrac{v^2}{2(e/m)}$<br>$v^2=(1.8\\times10^6)^2=3.24\\times10^{12}$<br>$V_0=\\dfrac{3.24\\times10^{12}}{2\\times1.8\\times10^{11}}=\\dfrac{3.24\\times10^{12}}{3.6\\times10^{11}}=9$ V"
     },
     {
       "n": 49,
@@ -685,7 +685,7 @@
       ],
       "answer": 0,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "Since $\\lambda_1$ causes photoemission, it has the higher photon energy and hence the shorter wavelength. Fringe width $\\beta=\\lambda D/d\\propto\\lambda$, so the shorter $\\lambda_1$ gives the smaller fringe width: $\\beta_1<\\beta_2$."
+      "explanation": "Photoelectric effect happens only when the photon energy $E=\\dfrac{hc}\\lambda$ is large enough, that is, when the wavelength is not longer than a limit called the threshold wavelength.<br>$\\lambda_1$ produces the effect and $\\lambda_2$ does not, so $\\lambda_1$ is shorter than $\\lambda_2$.<br>Fringe width in Young's double slit experiment: $\\beta=\\dfrac{\\lambda D}{d}$, where $D$ is the distance from the slits to the screen and $d$ is the distance between the slits.<br>$D$ and $d$ are the same, so $\\beta\\propto\\lambda$.<br>The shorter wavelength gives the smaller fringe width, so $\\beta_1$ is less than $\\beta_2$."
     },
     {
       "n": 50,
@@ -698,7 +698,7 @@
       ],
       "answer": 3,
       "chapter": "Nuclei",
-      "explanation": "Nuclear force is charge-independent and nuclear fusion powers stars, so (b) and (c) are correct. $\\beta^-$ decay is actually accompanied by an antineutrino (not a neutrino), so strictly, statement (a) is not correct as worded."
+      "explanation": "Check each statement.<br>(a) In $\\beta^-$ decay a neutron changes into a proton, and an electron and an antineutrino come out: $n\\to p+e^-+\\bar\\nu$. The statement says neutrino, so it is not correct. A neutrino comes out in $\\beta^+$ (positron) decay.<br>(b) The nuclear force between two protons, two neutrons, or a proton and a neutron is nearly the same. So it does not depend on charge, and the statement is correct.<br>(c) Stars get their energy from fusion, in which hydrogen nuclei join to form helium. The statement is correct.<br>So (b) and (c) are correct."
     },
     {
       "n": 51,
@@ -711,7 +711,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "By momentum conservation, $4v=(A-4)V$, so the daughter's recoil speed $V=\\dfrac{4v}{A-4}$."
+      "explanation": "Law of conservation of momentum: the nucleus is at rest before the decay, so the total momentum after the decay is also zero.<br>The $\\alpha$-particle has mass number 4 and speed $v$. The daughter nucleus has mass number $A-4$ and recoil speed $V$.<br>The two momenta are equal in size and opposite in direction: $(A-4)V=4v$<br>$V=\\dfrac{4v}{A-4}$"
     },
     {
       "n": 52,
@@ -724,7 +724,7 @@
       ],
       "answer": 2,
       "chapter": "Nuclei",
-      "explanation": "The ratio of decays in successive equal intervals gives $e^{-2\\lambda}=50/100=0.5$, so $2\\lambda=\\ln2=0.693$ and mean life $=1/\\lambda=2/0.693$ s."
+      "explanation": "The half life is the time in which the activity (decays in a given time) falls to half.<br>The number of beta particles falls from 100 in the first 2 seconds to 50 in the next 2 seconds, so it halves in 2 seconds.<br>So the half life is $T_{1/2}=2$ seconds.<br>Half life and decay constant $\\lambda$ are related by $T_{1/2}=\\dfrac{0.693}{\\lambda}$. The mean life is $\\tau=\\dfrac1\\lambda$.<br>So $\\tau=\\dfrac{T_{1/2}}{0.693}=\\dfrac{2}{0.693}$ seconds"
     },
     {
       "n": 53,
@@ -737,7 +737,7 @@
       ],
       "answer": 2,
       "chapter": "Semiconductor Electronics",
-      "explanation": "Doping tetravalent germanium with trivalent gallium (an acceptor impurity) creates a p-type semiconductor; the other options use pentavalent dopants (bismuth, antimony, phosphorus), which give n-type semiconductors."
+      "explanation": "Germanium and silicon have 4 valence electrons. The type of semiconductor depends on the impurity added.<br>An impurity with 3 valence electrons (trivalent) leaves one bond incomplete. This gap is a hole, so holes are the majority carriers and the semiconductor is p-type.<br>An impurity with 5 valence electrons (pentavalent) gives one extra free electron, so the semiconductor is n-type.<br>Gallium is trivalent, so germanium doped with gallium is p-type.<br>Bismuth, antimony and phosphorus are pentavalent, so the other three options give n-type."
     },
     {
       "n": 54,
@@ -750,7 +750,7 @@
       ],
       "answer": 0,
       "chapter": "Semiconductor Electronics",
-      "explanation": "Reverse bias pulls majority carriers further away from the junction, widening the depletion region."
+      "explanation": "The depletion region is the thin layer at the junction that has no free electrons or holes.<br>In reverse bias, the p side is joined to the negative terminal and the n side to the positive terminal.<br>Holes in the p side and electrons in the n side are pulled away from the junction, so the layer without free carriers becomes wider.<br>In forward bias the carriers are pushed towards the junction, so the layer becomes narrower.<br>So the width is increased by reverse bias."
     },
     {
       "n": 55,
@@ -763,7 +763,7 @@
       ],
       "answer": 3,
       "chapter": "Semiconductor Electronics",
-      "explanation": "For amplification the emitter-base junction is forward biased (low resistance) and the collector-base junction is reverse biased (high resistance), giving voltage/power gain."
+      "explanation": "In a transistor the emitter supplies charge carriers, the thin base lets most of them pass, and the collector collects them.<br>The emitter-base junction must be forward biased, so that the emitter can push carriers into the base. This side has low resistance.<br>The collector-base junction must be reverse biased, so that its field pulls the carriers from the base into the collector. This side has high resistance.<br>Nearly the same current flows from a low resistance input to a high resistance output, so the output voltage and power are larger. This is amplification.<br>If both junctions are forward biased, the transistor is saturated and acts as a closed switch, not as an amplifier."
     },
     {
       "n": 56,
@@ -776,7 +776,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "Neutrons, protons and pions are hadrons built from quarks; the positron is a lepton (the electron's antiparticle) and has no internal quark structure."
+      "explanation": "Quarks are the basic particles that make up hadrons, such as protons, neutrons and mesons.<br>Proton: made of 3 quarks (uud).<br>Neutron: made of 3 quarks (udd).<br>$\\pi$-meson: made of a quark and an antiquark.<br>The positron is the antiparticle of the electron. Both are leptons, which are elementary particles and are not made of quarks.<br>So the answer is positron."
     },
     {
       "n": 57,
@@ -789,7 +789,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "A negative packing fraction indicates a relatively high binding energy per nucleon and hence greater (but not absolute) stability, so statement (2) is not universally correct; the other three statements are correct."
+      "explanation": "Packing fraction $=\\dfrac{M-A}{A}$, where $M$ is the actual atomic mass in u and $A$ is the mass number.<br>A negative value means some mass has changed into binding energy, so the nucleus is generally more tightly bound. But this does not guarantee that the element is stable.<br>Example: cobalt-60 has mass 59.93 u, which is less than 60, so its packing fraction is negative. Yet it is radioactive.<br>So statement (2) is not always correct, and it is the answer.<br>The other statements are correct: a forward biased diode conducts, binding energy is $\\Delta m\\,c^2$ (the energy equal to the mass defect $\\Delta m$), and heavy radioactive elements such as uranium can undergo spontaneous fission."
     },
     {
       "n": 58,
@@ -802,7 +802,7 @@
       ],
       "answer": 3,
       "chapter": "Semiconductor Electronics",
-      "explanation": "Feeding the same signal to both inputs of a NAND gate makes it act as a NOT gate; NOT(OR(inputs)) is exactly the NOR function."
+      "explanation": "Let the inputs of the OR gate be A and B. Its output is $A+B$.<br>A NAND gate with inputs X and Y gives $\\overline{X\\cdot Y}$. Here both inputs are the same, $X=Y=A+B$.<br>Since $X\\cdot X=X$, the NAND gate gives $\\overline{X}$. So it works as a NOT gate.<br>Final output $=\\overline{A+B}$<br>This is OR followed by NOT, which is the NOR gate."
     },
     {
       "n": 59,
@@ -815,7 +815,7 @@
       ],
       "answer": 3,
       "chapter": "Nuclei",
-      "explanation": "With equal initial atoms $N_0$: $\\lambda_A=\\ln2/1$ per day, $\\lambda_B=\\ln2/2$ per day, and $N_0(\\lambda_A+\\lambda_B)=1200$ fixes $N_0$. After 4 days, $N_A\\to N_0/16$ and $N_B\\to N_0/4$; the new activity $N_0(\\lambda_A/16+\\lambda_B/4)\\approx150$ dis/min."
+      "explanation": "Activity is the number of decays per minute: $A=\\lambda N$, where $N$ is the number of atoms and $\\lambda=\\dfrac{0.693}{T}$ is the decay constant for half life $T$.<br>$N$ is the same for both at the start, so activity $\\propto\\dfrac1T$.<br>Half lives are 1 day and 2 days, so the activities of A and B are in the ratio 2 : 1.<br>Total is 1200, so A has 800 dis/min and B has 400 dis/min.<br>After 4 days, A has passed 4 half lives: $\\dfrac{800}{2^4}=\\dfrac{800}{16}=50$ dis/min<br>B has passed 2 half lives: $\\dfrac{400}{2^2}=\\dfrac{400}{4}=100$ dis/min<br>Total activity $=50+100=150$ dis/min"
     },
     {
       "n": 60,
@@ -828,7 +828,7 @@
       ],
       "answer": 2,
       "chapter": "Nuclei",
-      "explanation": "Total binding energy of 2 deuterons $=2\\times2\\times1.1=4.4$ MeV; binding energy of one He-4 $=4\\times7=28$ MeV. Energy released $=28-4.4=23.6$ MeV."
+      "explanation": "Energy released in fusion = binding energy of the product $-$ binding energy of the starting nuclei.<br>Total binding energy of a nucleus = binding energy per nucleon $\\times$ number of nucleons.<br>One deuteron has 2 nucleons: $2\\times1.1=2.2$ MeV<br>Two deuterons: $2\\times2.2=4.4$ MeV<br>One helium nucleus has 4 nucleons: $4\\times7=28$ MeV<br>Energy released $=28-4.4=23.6$ MeV"
     }
   ]
 }

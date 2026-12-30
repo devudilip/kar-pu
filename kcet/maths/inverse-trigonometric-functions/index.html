@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$\tan^{-1}\left(\dfrac{n}{n+2}\right)$</li><li>$\tan^{-1}\left(\dfrac{n+1}{n}\right)$</li><li>$\tan^{-1}\left(\dfrac{n}{n+1}\right)$</li><li>$\tan^{-1}\left(\dfrac{n+2}{n}\right)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\tan^{-1}\left(\dfrac{n}{n+2}\right)$</p>
-<div>Each term is $\tan^{-1}(k+1)-\tan^{-1}(k)$, so the sum telescopes to $\tan^{-1}(n+1)-\tan^{-1}(1)=\tan^{-1}\left(\dfrac{n}{n+2}\right)$.</div>
+<div>Formula: $\tan^{-1}a-\tan^{-1}b=\tan^{-1}\left(\dfrac{a-b}{1+ab}\right)$ for positive $a,b$.<br>General term: put $a=k+1$, $b=k$. Then $a-b=1$, so $\tan^{-1}\left(\dfrac{1}{1+k(k+1)}\right)=\tan^{-1}(k+1)-\tan^{-1}k$.<br>Write the sum for $k=1$ to $n$: $(\tan^{-1}2-\tan^{-1}1)+(\tan^{-1}3-\tan^{-1}2)+\cdots+(\tan^{-1}(n+1)-\tan^{-1}n)$.<br>The middle terms cancel in pairs. What is left is $\tan^{-1}(n+1)-\tan^{-1}1$.<br>Use the formula again: $\tan^{-1}\left(\dfrac{(n+1)-1}{1+(n+1)\cdot1}\right)=\tan^{-1}\left(\dfrac{n}{n+2}\right)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>1</li><li>5</li><li>15</li><li>10</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 15</p>
-<div>$\sec^2(\tan^{-1}2)=1+4=5$ and $\text{cosec}^2(\cot^{-1}3)=1+9=10$; sum = 15.</div>
+<div>Identities: $\sec^2\theta = 1 + \tan^2\theta$ and $\text{cosec}^2\theta = 1 + \cot^2\theta$.<br>Let $\alpha = \tan^{-1}2$, so $\tan\alpha = 2$.<br>$\sec^2\alpha = 1 + 2^2 = 5$.<br>Let $\beta = \cot^{-1}3$, so $\cot\beta = 3$.<br>$\text{cosec}^2\beta = 1 + 3^2 = 10$.<br>Sum $= 5 + 10 = 15$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>0</li><li>1</li><li>6</li><li>12</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 6</p>
-<div>Since each $\cos^{-1}$ term is at most $\pi$, the sum $3\pi$ forces $x=y=z=-1$. Then $x(y+z)+y(z+x)+z(x+y)=2(xy+yz+zx)=2(3)=6$.</div>
+<div>The principal value of $\cos^{-1}$ lies between $0$ and $\pi$, so each term is at most $\pi$.<br>Three such terms can add up to $3\pi$ only if each one equals $\pi$.<br>$\cos^{-1}x=\pi$ gives $x=\cos\pi=-1$. In the same way $y=-1$ and $z=-1$.<br>$x(y+z)=(-1)(-1-1)=(-1)(-2)=2$.<br>The other two terms are also 2 each.<br>Sum $=2+2+2=6$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>$\pi - \dfrac{x}{3}$</li><li>$\dfrac{x}{2}$</li><li>$\pi - \dfrac{x}{2}$</li><li>$\dfrac{x}{2} - \pi$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\pi - \dfrac{x}{2}$</p>
-<div>Using $1\pm\sin x = (\cos(x/2)\pm\sin(x/2))^2$, the fraction simplifies to $-\cot(x/2)$, and $\cot^{-1}(-\cot(x/2)) = \pi - \dfrac{x}{2}$.</div>
+<div>Use $1 = \cos^2\dfrac{x}{2} + \sin^2\dfrac{x}{2}$ and $\sin x = 2\sin\dfrac{x}{2}\cos\dfrac{x}{2}$.<br>Then $1 \pm \sin x = \left(\cos\dfrac{x}{2} \pm \sin\dfrac{x}{2}\right)^2$.<br>For $x \in \left(0, \dfrac{\pi}{4}\right)$, $\cos\dfrac{x}{2} > \sin\dfrac{x}{2}$, so the square roots are:<br>$\sqrt{1-\sin x} = \cos\dfrac{x}{2} - \sin\dfrac{x}{2}$ and $\sqrt{1+\sin x} = \cos\dfrac{x}{2} + \sin\dfrac{x}{2}$<br>Numerator (sum) $= 2\cos\dfrac{x}{2}$<br>Denominator (difference) $= -2\sin\dfrac{x}{2}$<br>Fraction $= -\cot\dfrac{x}{2}$<br>Rule: $\cot^{-1}(-y) = \pi - \cot^{-1}y$<br>Value $= \pi - \cot^{-1}\left(\cot\dfrac{x}{2}\right) = \pi - \dfrac{x}{2}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>$(-1, 2]$</li><li>$[-1, 2]$</li><li>$(-1, 2)$</li><li>$[-1, 2)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $[-1, 2)$</p>
-<div>We need $[x]\in\{-1,0,1\}$, which holds for $x\in[-1,2)$.</div>
+<div>$\cos^{-1}t$ is defined only when $-1\le t\le1$. Here $t=[x]$, the greatest integer less than or equal to $x$.<br>$[x]$ is always an integer, so it can be $-1$, $0$ or $1$.<br>$[x]=-1$ when $-1\le x\lt0$<br>$[x]=0$ when $0\le x\lt1$<br>$[x]=1$ when $1\le x\lt2$<br>Join the three parts: $-1\le x\lt2$, so the domain is $[-1,2)$<br>$x=2$ is not included because $[2]=2$, which is more than 1.</div>
 </div></details>
 </article>
 </section>

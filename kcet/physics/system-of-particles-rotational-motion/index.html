@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>net external force is applied</li><li>net pressure is applied</li><li>net external torque is applied</li><li>net external torque is not applied</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> net external torque is not applied</p>
-<div>By the law of conservation of angular momentum, it remains constant when the net external torque acting on the system is zero.</div>
+<div>Newton's second law for rotation: $\vec\tau_{ext} = \dfrac{d\vec L}{dt}$, where $\vec\tau_{ext}$ is the net external torque (turning effect) and $\vec L$ the angular momentum.<br>If no net external torque acts, $\dfrac{d\vec L}{dt} = 0$, so $\vec L$ does not change with time.<br>This is the law of conservation of angular momentum.<br>If a net external torque is applied, $\vec L$ changes. Zero net force is the condition for constant linear momentum, not angular momentum.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>(0,0)</li><li>$\left(\dfrac{7}{12},\dfrac{3\sqrt3}{12}\right)$</li><li>$\left(\dfrac{9}{12},\dfrac{3\sqrt3}{12}\right)$</li><li>$\left(\dfrac{7}{12},\dfrac{6+3\sqrt3}{12}\right)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\left(\dfrac{7}{12},\dfrac{3\sqrt3}{12}\right)$</p>
-<div>With $A=(0,0)$, $B=(1,0)$, $C=\left(0.5,\dfrac{\sqrt3}{2}\right)$: $x_{cm}=\dfrac{1(0)+2(1)+3(0.5)}{6}=\dfrac{7}{12}$, $y_{cm}=\dfrac{3(\sqrt3/2)}{6}=\dfrac{3\sqrt3}{12}$.</div>
+<div>Centre of mass: $x_{cm}=\dfrac{m_1x_1+m_2x_2+m_3x_3}{m_1+m_2+m_3}$, and the same form for $y_{cm}$.<br>Place A at the origin and AB along the x axis. The side is 1 m, so $A=(0,0)$ and $B=(1,0)$.<br>C is above the midpoint of AB at height $\sqrt{1^2-0.5^2}=\dfrac{\sqrt3}{2}$, so $C=\left(\dfrac12,\dfrac{\sqrt3}{2}\right)$.<br>Total mass $=1+2+3=6$ kg.<br>$x_{cm}=\dfrac{1(0)+2(1)+3(0.5)}{6}=\dfrac{3.5}{6}=\dfrac{7}{12}$ m.<br>$y_{cm}=\dfrac{1(0)+2(0)+3(\sqrt3/2)}{6}=\dfrac{\sqrt3}{4}=\dfrac{3\sqrt3}{12}$ m.<br>Centre of mass $=\left(\dfrac{7}{12},\dfrac{3\sqrt3}{12}\right)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>does not depend on its shape.</li><li>depends on the position of axis of rotation.</li><li>does not depend on its size.</li><li>does not depend on its mass.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> depends on the position of axis of rotation.</p>
-<div>Moment of inertia depends on the mass distribution relative to the chosen axis, so it changes with the position of the axis of rotation.</div>
+<div>Moment of inertia: $I=\sum m_ir_i^2$, where $m_i$ is the mass of each particle of the body and $r_i$ is its distance from the axis of rotation.<br>If the axis is moved, every distance $r_i$ changes, so $I$ changes. Hence $I$ depends on the position of the axis.<br>Example: for a thin rod, $I=\dfrac{ML^2}{12}$ about its centre but $\dfrac{ML^2}{3}$ about its end.<br>The other options are wrong because $I$ also depends on the mass, the size and the shape of the body.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>6$\pi$ rad/s$^2$</li><li>2$\pi$ rad/s$^2$</li><li>8$\pi$ rad/s$^2$</li><li>4$\pi$ rad/s$^2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 4$\pi$ rad/s$^2$</p>
-<div>$\omega_1=1200\times2\pi/60=40\pi$ rad/s, $\omega_2=3120\times2\pi/60=104\pi$ rad/s; $\alpha=\dfrac{104\pi-40\pi}{16}=4\pi$ rad/s$^2$.</div>
+<div>Angular acceleration: $\alpha=\dfrac{\omega_2-\omega_1}{t}$<br>Here $\omega_1,\omega_2$ = initial and final angular speeds in rad/s, $t$ = time.<br>To change rpm to rad/s, use $\omega=\dfrac{2\pi N}{60}$, because one revolution is $2\pi$ rad and one minute is 60 s.<br>$\omega_1=\dfrac{2\pi\times1200}{60}=40\pi$ rad/s<br>$\omega_2=\dfrac{2\pi\times3120}{60}=104\pi$ rad/s<br>$\alpha=\dfrac{104\pi-40\pi}{16}=\dfrac{64\pi}{16}=4\pi$ rad/s$^2$</div>
 </div></details>
 </article>
 <article class="q">
@@ -166,7 +166,7 @@
 <ol class="opts" type="A"><li>sphere</li><li>ring</li><li>disc</li><li>Hollow Cylinder</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> disc</p>
-<div>$E=\tfrac12 m(1+k^2/R^2)V_{cm}^2$; slope $=3/4=\tfrac12(1+k^2/R^2)\Rightarrow k^2/R^2=0.5$, which corresponds to a disc.</div>
+<div>Total kinetic energy in pure rolling: $E=\dfrac12mV_{cm}^2\left(1+\dfrac{k^2}{R^2}\right)$, where $k$ is the radius of gyration and $R$ is the radius.<br>The graph passes through $(4,3)$, so $V_{cm}^2=4$ m$^2$ s$^{-2}$ when $E=3$ J. Also $m=1$ kg.<br>$3=\dfrac12\times1\times4\left(1+\dfrac{k^2}{R^2}\right)$<br>$1+\dfrac{k^2}{R^2}=\dfrac32$, so $\dfrac{k^2}{R^2}=\dfrac12$<br>Known values of $\dfrac{k^2}{R^2}$: solid sphere $\dfrac25$, disc $\dfrac12$, ring and hollow cylinder $1$.<br>So the object is a disc.</div>
 </div></details>
 </article>
 </section>

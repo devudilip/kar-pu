@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$1-x^2$</li><li>$\dfrac{1}{2}\log(1-x^2)$</li><li>$\dfrac{x}{1-x^2}$</li><li>$\sqrt{1-x^2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\sqrt{1-x^2}$</p>
-<div>Writing as $\dfrac{dy}{dx}-\dfrac{x}{1-x^2}y=\dfrac{1}{1-x^2}$, I.F. $=e^{\int -\frac{x}{1-x^2}dx}=e^{\frac12\ln(1-x^2)}=\sqrt{1-x^2}$.</div>
+<div>Formula: for a linear equation $\dfrac{dy}{dx}+Py=Q$ ($P,Q$ are functions of $x$), the integrating factor is I.F. $=e^{\int P\,dx}$.<br>Divide the given equation by $(1-x^2)$: $\dfrac{dy}{dx}-\dfrac{x}{1-x^2}y=\dfrac{1}{1-x^2}$.<br>So $P=-\dfrac{x}{1-x^2}$.<br>Put $t=1-x^2$, so $dt=-2x\,dx$ and $-x\,dx=\dfrac{dt}{2}$.<br>$\int P\,dx=\dfrac12\int\dfrac{dt}{t}=\dfrac12\log(1-x^2)=\log\sqrt{1-x^2}$.<br>I.F. $=e^{\log\sqrt{1-x^2}}=\sqrt{1-x^2}$, because $e^{\log m}=m$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>$y\sec x=\tan x+c$</li><li>$y\tan x=\sec x+c$</li><li>$\text{cosec}\,x=y\tan x+c$</li><li>$x\sec x=\tan y+c$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $y\sec x=\tan x+c$</p>
-<div>Integrating factor is sec x; multiplying and integrating gives y sec x = tan x + c.</div>
+<div>This is a linear differential equation $\dfrac{dy}{dx} + Py = Q$, where P and Q depend only on $x$.<br>Its solution is $y \times \text{I.F.} = \displaystyle\int Q \times \text{I.F.}\,dx + c$, where the integrating factor is $\text{I.F.} = e^{\int P\,dx}$.<br>Here $P = \tan x$ and $Q = \sec x$.<br>$\displaystyle\int\tan x\,dx = \log(\sec x)$, so $\text{I.F.} = e^{\log(\sec x)} = \sec x$.<br>$y\sec x = \displaystyle\int\sec x\cdot\sec x\,dx + c = \int\sec^2 x\,dx + c$<br>$y\sec x = \tan x + c$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>$y-2=x\log x-x$</li><li>$y-x-3=x\log x$</li><li>$y-x-3=(x+1)\log(x+1)$</li><li>$y+x-3=(x+1)\log(x+1)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $y+x-3=(x+1)\log(x+1)$</p>
-<div>$\dfrac{dy}{dx}=\log(x+1) \Rightarrow y=(x+1)\log(x+1)-(x+1)+C$. Using $y(0)=3$ gives $C=4$, which rearranges to $y+x-3=(x+1)\log(x+1)$.</div>
+<div>Take log on both sides to free $\dfrac{dy}{dx}$: $\dfrac{dy}{dx}=\log(x+1)$.<br>Integrate with the standard result $\displaystyle\int\log u\,du=u\log u-u+C$, where $u=x+1$.<br>$y=(x+1)\log(x+1)-(x+1)+C$.<br>Use $y(0)=3$, which means $y=3$ when $x=0$: $3=1\cdot\log1-1+C$.<br>Since $\log1=0$, $C=4$.<br>So $y=(x+1)\log(x+1)-x-1+4=(x+1)\log(x+1)-x+3$.<br>Rearrange: $y+x-3=(x+1)\log(x+1)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>(-1, 2)</li><li>(2, 2)</li><li>$(\sqrt3, 0)$</li><li>(3, 0)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> (2, 2)</p>
-<div>$x\dfrac{dy}{dx}=y \Rightarrow y=kx$; through $(1,1)$, $k=1$ so $y=x$, which passes through $(2,2)$.</div>
+<div>The slope of the tangent at $(x, y)$ is $\dfrac{dy}{dx}$.<br>Given: slope $\times$ x-coordinate $=$ y-coordinate, so $x\dfrac{dy}{dx} = y$.<br>Separate the variables: $\dfrac{dy}{y} = \dfrac{dx}{x}$<br>Integrate both sides: $\log y = \log x + \log k$, so $y = kx$, where $k$ is a constant.<br>The curve passes through $(1,1)$: $1 = k \times 1$, so $k = 1$.<br>The curve is $y = x$, so both coordinates must be equal.<br>Only $(2,2)$ fits.</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>4</li><li>5</li><li>6</li><li>7</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 5</p>
-<div>Cubing both sides gives $(1+y_1^2)^2=y_2^3$, a polynomial equation of degree 3 in the highest derivative $y_2$ (order 2). Sum = 2+3 = 5.</div>
+<div>Order is the order of the highest derivative in the equation. Degree is the power of that highest derivative, after the equation is cleared of fractional powers of derivatives.<br>Here $y_1=\frac{dy}{dx}$ and $y_2=\frac{d^2y}{dx^2}$.<br>The highest derivative is $y_2$, so the order is 2.<br>Remove the power $\frac23$ by cubing both sides: $(1+y_1^2)^2=y_2^3$<br>The power of $y_2$ is now 3, so the degree is 3.<br>Sum $=2+3=5$</div>
 </div></details>
 </article>
 </section>

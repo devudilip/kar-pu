@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>64</li><li>65</li><li>57</li><li>59</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 57</p>
-<div>Total subsets $=2^6=64$. Removing the empty set (1) and singletons (6) leaves $64-1-6=57$.</div>
+<div>Formula: a set with $n$ elements has $2^n$ subsets.<br>Here $n=6$, so the total is $2^6=64$ subsets.<br>"At least 2 elements" means 2 or more. So remove the subsets with 0 or 1 element.<br>Subsets with 0 elements: 1 (the empty set).<br>Subsets with 1 element: 6 (one for each element).<br>Required number $=64-1-6=57$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>{-3, 3, 4}</li><li>{2, 3, 4}</li><li>{3, 4, 5}</li><li>{2, 3, 5}</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> {-3, 3, 4}</p>
-<div>A = {-3, 3}, B = {2, 3, 4}, C = {2, 3}, so B - C = {4}; union with A gives {-3, 3, 4}.</div>
+<div>$B - C$ means the elements of B that are not in C. $\cup$ (union) means put all the elements together.<br>A: $x^2 = 9$ gives $x = \pm 3$, so $A = \{-3, 3\}$.<br>B: natural numbers from 2 up to 4 (5 is not included), so $B = \{2, 3, 4\}$.<br>C: prime numbers up to 4, so $C = \{2, 3\}$.<br>Remove 2 and 3 from B: $B - C = \{4\}$.<br>$(B - C) \cup A = \{4\} \cup \{-3, 3\} = \{-3, 3, 4\}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>7, 6</li><li>5, 1</li><li>6, 3</li><li>8, 7</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 6, 3</p>
-<div>$2^m-2^n=56=2^3(2^3-1)$. Taking $n=3$ gives $2^m=64=2^6$, so $m=6,n=3$.</div>
+<div>A set with $n$ elements has $2^n$ subsets.<br>The first set has $2^m$ subsets and the second has $2^n$, so $2^m-2^n=56$.<br>Take $2^n$ common: $2^n(2^{m-n}-1)=56$.<br>Write 56 as a power of 2 times an odd number: $56=8\times7=2^3(2^3-1)$.<br>Compare: $n=3$ and $m-n=3$, so $m=6$.<br>Check: $2^6-2^3=64-8=56$. So $m=6,\ n=3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>$\{x : x^2 - 9 = 0, x \in R\}$</li><li>$\{x : x^2 - 1 = 0, x \in R\}$</li><li>$\{x : x^2 = x + 2, x \in R\}$</li><li>$\{x : x^2 + 1 = 0, x \in R\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\{x : x^2 + 1 = 0, x \in R\}$</p>
-<div>$x^2+1=0$ has no real solutions, so this set is empty; the others each have real solutions ($\pm3$, $\pm1$, and $2,-1$ respectively).</div>
+<div>An empty set has no elements. So look for the equation that has no real solution.<br>$x^2-9 = 0$ gives $x = \pm3$. Not empty.<br>$x^2-1 = 0$ gives $x = \pm1$. Not empty.<br>$x^2 = x+2$ gives $(x-2)(x+1) = 0$, so $x = 2$ or $-1$. Not empty.<br>$x^2+1 = 0$ gives $x^2 = -1$. The square of a real number is never negative, so there is no real solution.<br>So $\{x : x^2+1 = 0, x \in R\}$ is the empty set.</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>31</li><li>32</li><li>27</li><li>30</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 31</p>
-<div>The odd numbers {1,3,5,7,9} form a 5-element set, which has $2^5=32$ subsets; excluding the empty subset gives 31 non-empty subsets containing only odd numbers.</div>
+<div>A set with $n$ elements has $2^n$ subsets, because each element is either taken or left out.<br>The odd numbers in A are $\{1,3,5,7,9\}$, so $n=5$<br>Number of subsets made from these $=2^5=32$<br>This count includes the empty set, which contains no odd number at all, so remove it.<br>Number of subsets containing only odd numbers $=32-1=31$<br>The option 32 is tempting, but it counts the empty set.</div>
 </div></details>
 </article>
 </section>

@@ -17,7 +17,7 @@
       ],
       "answer": 1,
       "chapter": "Units and Measurements",
-      "explanation": "Planck's constant has dimensions of angular momentum (J s = kg m$^2$/s); dividing by moment of inertia (kg m$^2$) leaves dimensions of s$^{-1}$, i.e. frequency."
+      "explanation": "Find the dimensions of each quantity, then divide.<br>Planck constant: from $E=h\\nu$ (E is photon energy, $\\nu$ is frequency), $h=\\dfrac{E}{\\nu}$.<br>$[h]=\\dfrac{[ML^2T^{-2}]}{[T^{-1}]}=[ML^2T^{-1}]$<br>Moment of inertia: $I=mr^2$, so $[I]=[ML^2]$.<br>Ratio: $\\dfrac{[ML^2T^{-1}]}{[ML^2]}=[T^{-1}]$<br>$[T^{-1}]$ means 1/time, which is the dimension of frequency."
     },
     {
       "n": 2,
@@ -31,7 +31,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2015-physics-q2.webp",
       "chapter": "Motion in a Straight Line",
-      "explanation": "Acceleration equals the slope of the v-t graph. Line A makes 25° with the time axis (slope tan25°) and line B makes 40° with the velocity axis, i.e. 50° with the time axis (slope tan50°); ratio = tan25° : tan50°."
+      "explanation": "Acceleration is the slope of the velocity-time graph: $a=\\dfrac{\\Delta v}{\\Delta t}=\\tan\\theta$, where $\\theta$ is the angle the line makes with the <b>time axis</b>.<br>Line A makes 25° with the time axis, so $a_A=\\tan25°$.<br>Line B makes 40° with the velocity axis. The two axes are at 90°, so its angle with the time axis is $90°-40°=50°$.<br>So $a_B=\\tan50°$.<br>Ratio $a_A:a_B=\\tan25°:\\tan50°$.<br>The option with tan 40° is a trap, because 40° is not measured from the time axis."
     },
     {
       "n": 3,
@@ -59,7 +59,7 @@
       ],
       "answer": 1,
       "chapter": "Laws of Motion",
-      "explanation": "Neglecting air resistance, the only force acting is gravity: F = mg = 0.05 × 9.8 = 0.49 N, directed vertically downwards throughout the motion."
+      "explanation": "After the stone leaves the hand, the only force on it is its weight (neglecting air resistance).<br>Weight: $F=mg$, where m is the mass and $g=9.8$ m/s$^2$ is the acceleration due to gravity.<br>$F=0.05\\times9.8=0.49$ N<br>Gravity always pulls towards the earth, so the force is downwards even while the stone moves up. This is why the stone slows down as it rises.<br>Net force = 0.49 N vertically downwards."
     },
     {
       "n": 5,
@@ -72,7 +72,7 @@
       ],
       "answer": 2,
       "chapter": "Work, Energy and Power",
-      "explanation": "KE $=\\dfrac{p^2}{2m}=\\dfrac{6^2}{2\\times4}=\\dfrac{36}{8}=4.5$ J."
+      "explanation": "Kinetic energy in terms of momentum: $KE=\\dfrac{p^2}{2m}$, where p is momentum and m is mass.<br>This comes from $KE=\\dfrac12mv^2$ with $v=\\dfrac{p}{m}$.<br>$KE=\\dfrac{6^2}{2\\times4}$<br>$KE=\\dfrac{36}{8}=4.5$ J<br>Check: $v=\\dfrac64=1.5$ m/s, so $\\dfrac12\\times4\\times1.5^2=4.5$ J."
     },
     {
       "n": 6,
@@ -85,7 +85,7 @@
       ],
       "answer": 0,
       "chapter": "Motion in a Plane",
-      "explanation": "The second hand completes a revolution in 60 s, the hour hand in 12 h = 43200 s; ratio of angular speeds = 43200/60 = 720 : 1."
+      "explanation": "Angular speed: $\\omega=\\dfrac{2\\pi}{T}$, where T is the time for one full turn. So $\\omega\\propto\\dfrac1T$.<br>Second hand: $T_s=60$ s.<br>Hour hand: $T_h=12$ hours $=12\\times3600=43200$ s.<br>$\\dfrac{\\omega_s}{\\omega_h}=\\dfrac{T_h}{T_s}=\\dfrac{43200}{60}=720$<br>Ratio = 720 : 1.<br>The option 3600 : 1 is a trap: it takes the hour hand's full turn as 60 hours instead of 12 hours."
     },
     {
       "n": 7,
@@ -111,7 +111,7 @@
       ],
       "answer": 2,
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "$I=\\dfrac{mL^2}{12}$ for the rod. Bending it into a ring of circumference L gives radius $r=L/2\\pi$, and $I'=\\dfrac12 mr^2=\\dfrac{mL^2}{8\\pi^2}$ about a diameter. So $I/I'=\\dfrac{2\\pi^2}{3}$."
+      "explanation": "Let the rod have mass m and length L.<br>Rod about the perpendicular axis through its centre: $I=\\dfrac{mL^2}{12}$<br>When bent into a ring, the length becomes the circumference: $L=2\\pi r$, so $r=\\dfrac{L}{2\\pi}$.<br>Ring about its diameter: $I'=\\dfrac12mr^2$ (half of $mr^2$, by the perpendicular axes theorem).<br>$I'=\\dfrac12m\\times\\dfrac{L^2}{4\\pi^2}=\\dfrac{mL^2}{8\\pi^2}$<br>$\\dfrac{I}{I'}=\\dfrac{mL^2}{12}\\times\\dfrac{8\\pi^2}{mL^2}=\\dfrac{8\\pi^2}{12}=\\dfrac23\\pi^2$"
     },
     {
       "n": 9,
@@ -124,7 +124,7 @@
       ],
       "answer": 1,
       "chapter": "Mechanical Properties of Solids",
-      "explanation": "By definition, the ratio of hydraulic (volume) stress to volumetric strain is the bulk modulus."
+      "explanation": "Hydraulic stress is the equal pressure a fluid applies on a body from all sides. It changes the volume of the body, not its shape.<br>The strain produced is volume strain, $\\dfrac{\\Delta V}{V}$.<br>Bulk modulus: $B=\\dfrac{\\text{hydraulic stress}}{\\text{volume strain}}=-\\dfrac{p}{\\Delta V/V}$, where p is the pressure applied. The minus sign shows that volume falls when pressure rises.<br>Why not the others: Young's modulus is for a change in length, rigidity modulus is for a change in shape, and compressibility is the reciprocal, $\\dfrac1B$."
     },
     {
       "n": 10,
@@ -137,7 +137,7 @@
       ],
       "answer": 3,
       "chapter": "Thermodynamics",
-      "explanation": "$\\eta=1-\\dfrac{T_2}{T_1}=1-\\dfrac{300}{500}=0.4=40\\%$."
+      "explanation": "Efficiency of a Carnot engine: $\\eta=1-\\dfrac{T_2}{T_1}$, where $T_1$ is the source (hot) temperature and $T_2$ is the sink (cold) temperature, both in kelvin.<br>$\\eta=1-\\dfrac{300}{500}$<br>$\\eta=1-0.6=0.4$<br>In percent: $0.4\\times100=40\\%$"
     },
     {
       "n": 11,
@@ -150,7 +150,7 @@
       ],
       "answer": 3,
       "chapter": "Thermal Properties of Matter",
-      "explanation": "Water shows anomalous expansion: its volume decreases from 0°C to 4°C (density is maximum at 4°C) and then increases from 4°C to 10°C."
+      "explanation": "Most liquids expand when heated, but water behaves differently between 0 °C and 4 °C. This is called the anomalous expansion of water.<br>From 0 °C to 4 °C: water contracts, so its volume decreases.<br>At 4 °C: volume is least and density is greatest.<br>From 4 °C to 10 °C: water expands like other liquids, so its volume increases.<br>So from 0 °C to 10 °C the volume first decreases and then increases."
     },
     {
       "n": 12,
@@ -163,7 +163,7 @@
       ],
       "answer": 1,
       "chapter": "Thermal Properties of Matter",
-      "explanation": "Heat released by 1 g of steam condensing (540 cal) far exceeds the heat needed to melt the ice and raise it to 100°C (80+100=180 cal), so the equilibrium temperature is 100°C, with some steam left uncondensed."
+      "explanation": "Compare the heat the ice needs with the heat the steam can give.<br>Formulas: $Q=mL$ for a change of state (L is latent heat) and $Q=mc\\Delta T$ for a change of temperature (c is specific heat).<br>Melting 1 g of ice at 0 °C: $1\\times80=80$ cal<br>Heating 1 g of water from 0 °C to 100 °C: $1\\times1\\times100=100$ cal<br>Total needed $=80+100=180$ cal<br>Heat given if 1 g of steam condenses fully at 100 °C: $1\\times540=540$ cal<br>Only 180 cal of the 540 cal is used, so part of the steam stays as steam. Water and steam together stay at 100 °C."
     },
     {
       "n": 13,
@@ -176,7 +176,7 @@
       ],
       "answer": 0,
       "chapter": "Oscillations",
-      "explanation": "PE $=\\dfrac12 kx^2$ with $x=A/2$ gives PE $=\\dfrac{kA^2}{8}$; total energy $E=\\dfrac12 kA^2$, so KE $=E-$PE$=\\dfrac{3kA^2}{8}$; KE:PE = 3:1."
+      "explanation": "Energies of a particle in SHM at distance x from the equilibrium position (k is the force constant, A is the amplitude):<br>Potential energy: $PE=\\dfrac12kx^2$<br>Kinetic energy: $KE=\\dfrac12k(A^2-x^2)$<br>Put $x=\\dfrac A2$:<br>$PE=\\dfrac12k\\times\\dfrac{A^2}{4}$<br>$KE=\\dfrac12k\\left(A^2-\\dfrac{A^2}{4}\\right)=\\dfrac12k\\times\\dfrac{3A^2}{4}$<br>$KE:PE=\\dfrac34:\\dfrac14=3:1$"
     },
     {
       "n": 14,
@@ -189,7 +189,7 @@
       ],
       "answer": 1,
       "chapter": "Waves",
-      "explanation": "Filing a tuning fork's prongs increases its frequency. Since the beat frequency increased after filing, A's original frequency must have been above B's, i.e. 384+4=388 Hz, so filing moves it further from 384 Hz."
+      "explanation": "Beat frequency is the difference of the two frequencies: $|f_A-f_B|=4$ Hz.<br>So $f_A=384+4=388$ Hz or $f_A=384-4=380$ Hz.<br>Filing a prong makes it lighter, so the frequency of A increases.<br>If $f_A$ were 380 Hz, a small increase would bring it closer to 384 Hz and the beats would decrease.<br>If $f_A$ is 388 Hz, an increase takes it further from 384 Hz and the beats increase, as given.<br>So $f_A=388$ Hz."
     },
     {
       "n": 15,
@@ -215,7 +215,7 @@
       ],
       "answer": 2,
       "chapter": "Electric Charges and Fields",
-      "explanation": "New charges become +3 μC and +6 μC (product 18) versus the original 6×9=54; since force ∝ product of charges, new force = F×(18/54) = F/3."
+      "explanation": "Coulomb's law: $F=\\dfrac{kq_1q_2}{d^2}$, where $q_1$ and $q_2$ are the charges, d is the distance and k is a constant.<br>The distance is the same, so $F\\propto q_1q_2$.<br>Original charges: +6 μC and +9 μC, product $=54$.<br>Add $-3$ μC to each: $6-3=3$ μC and $9-3=6$ μC, product $=18$.<br>$\\dfrac{F'}{F}=\\dfrac{18}{54}=\\dfrac13$<br>New force $F'=\\dfrac F3$"
     },
     {
       "n": 17,
@@ -241,7 +241,7 @@
       ],
       "answer": 2,
       "chapter": "Electric Charges and Fields",
-      "explanation": "On the equatorial line, the field is directed opposite to the dipole moment, so the angle between them is 180°."
+      "explanation": "The dipole moment $\\vec p$ points from the negative charge to the positive charge.<br>Take a point on the equatorial plane. It is at equal distances from both charges, so their fields there are equal in size.<br>The field due to $+q$ points away from $+q$, and the field due to $-q$ points towards $-q$.<br>The parts perpendicular to the dipole axis cancel. The parts along the axis add up, and they point from the $+q$ side to the $-q$ side.<br>So the field is opposite to $\\vec p$: $\\vec E=-\\dfrac{\\vec p}{4\\pi\\varepsilon_0r^3}$ (for a short dipole, r is the distance from its centre).<br>Opposite directions mean an angle of 180°. The angle is 0° on the axial line."
     },
     {
       "n": 19,
@@ -268,7 +268,7 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Inside a charged shell the potential is constant and equal to the surface potential ($V_1=V_2$), while outside it falls as 1/r, so $V_3 < V_1 = V_2$."
+      "explanation": "Potential of a charged spherical shell of radius R with charge q ($k=\\dfrac{1}{4\\pi\\varepsilon_0}$):<br>Inside and on the surface: $V=\\dfrac{kq}{R}$. It is the same everywhere, because the field inside is zero and no work is needed to move a charge there.<br>Outside, at distance r from the centre: $V=\\dfrac{kq}{r}$, which falls as r increases.<br>Here $R=10$ cm.<br>5 cm is inside: $V_1=\\dfrac{kq}{10\\text{ cm}}$<br>10 cm is on the surface: $V_2=\\dfrac{kq}{10\\text{ cm}}$<br>15 cm is outside: $V_3=\\dfrac{kq}{15\\text{ cm}}$, which is smaller.<br>So $V_1=V_2\\gt V_3$ (taking q as positive)."
     },
     {
       "n": 21,
@@ -281,7 +281,7 @@
       ],
       "answer": 3,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "An isolated capacitor keeps charge Q constant; increasing separation decreases capacitance $C=\\varepsilon_0A/d$, so $V=Q/C$ increases."
+      "explanation": "Charge: an isolated capacitor is not connected to a battery, so charge cannot enter or leave. Q stays constant.<br>Capacitance: $C=\\dfrac{\\varepsilon_0A}{d}$, where A is the plate area and d is the separation. When d increases, C decreases.<br>Potential: $V=\\dfrac QC$. Q is constant and C decreases, so V increases.<br>So charge, potential and capacitance are: constant, increases, decreases."
     },
     {
       "n": 22,
@@ -294,7 +294,7 @@
       ],
       "answer": 2,
       "chapter": "Current Electricity",
-      "explanation": "Reversing one cell subtracts its emf: net emf = 3E − E = 2E; internal resistances still add in series regardless of polarity, giving 4r."
+      "explanation": "Cells in series: the emfs add with their signs, and the internal resistances always add.<br>Three cells are connected correctly: emf $=+3E$.<br>One cell is reversed, so it opposes the others: emf $=-E$.<br>Net emf $=3E-E=2E$<br>Internal resistance does not depend on which way the cell is connected: $r+r+r+r=4r$<br>So the combination has emf 2E and internal resistance 4r.<br>Quick way: each reversed cell reduces the total emf by 2E, so $4E-2E=2E$."
     },
     {
       "n": 23,
@@ -307,7 +307,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "With the same voltage across each, current ∝ 1/R, so the ratio is 1/2 : 1/3 : 1/4 = 6 : 4 : 3."
+      "explanation": "Resistances in parallel have the same potential difference V across them.<br>Ohm's law: $I=\\dfrac VR$, so $I\\propto\\dfrac1R$ when V is the same.<br>$I_1:I_2:I_3=\\dfrac12:\\dfrac13:\\dfrac14$<br>Multiply each term by 12 (the LCM of 2, 3 and 4):<br>$I_1:I_2:I_3=6:4:3$<br>The smallest resistance carries the largest current."
     },
     {
       "n": 24,
@@ -321,7 +321,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2015-physics-q24.webp",
       "chapter": "Current Electricity",
-      "explanation": "Net emf $=E_1-E_2$ drives current $I=\\dfrac{E_1-E_2}{r_1+r_2+R}$; terminal p.d. across R $=IR=\\dfrac{(E_1-E_2)R}{r_1+r_2+R}$."
+      "explanation": "In opposition, the two cells try to send current in opposite directions, so their emfs subtract.<br>Net emf $=E_1-E_2$ (since $E_1\\gt E_2$)<br>All resistances are in series, so total resistance $=r_1+r_2+R$.<br>Ohm's law for the full circuit: $I=\\dfrac{\\text{net emf}}{\\text{total resistance}}=\\dfrac{E_1-E_2}{r_1+r_2+R}$<br>The terminal potential difference is the voltage across the external resistance R: $V=IR$<br>$V=\\dfrac{E_1-E_2}{r_1+r_2+R}\\times R$"
     },
     {
       "n": 25,
@@ -335,7 +335,7 @@
       "answer": 2,
       "img": "data/pyq/fig/2015-physics-q25.webp",
       "chapter": "Current Electricity",
-      "explanation": "The voltmeter reads the voltage across the ammeter+R branch. Since a real ammeter has a small but non-zero resistance, R = V/I − R_A is slightly less than 6/3 = 2 Ω."
+      "explanation": "Ohm's law: $V=IR$. The voltmeter is across the ammeter and R together, so it reads the voltage across both.<br>Let $R_A$ be the resistance of the ammeter. It is in series with R.<br>$V=I(R+R_A)$<br>$R+R_A=\\dfrac VI=\\dfrac63=2$ Ω<br>$R=2-R_A$<br>A real ammeter has a small resistance that is not zero, so R is a little less than 2 Ω.<br>R would be exactly 2 Ω only for an ideal ammeter."
     },
     {
       "n": 26,
@@ -348,7 +348,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "Balance requires P/Q = R/S', i.e. S' = 2 Ω. Shunting S=3Ω with resistance x to get 2Ω: 1/2 = 1/3 + 1/x, giving x = 6 Ω."
+      "explanation": "Balance condition of a Wheatstone bridge: $\\dfrac PQ=\\dfrac{R}{S'}$, where $S'$ is the resistance needed in the fourth arm.<br>$\\dfrac22=\\dfrac{2}{S'}$, so $S'=2$ Ω.<br>But $S=3$ Ω, so it must be reduced to 2 Ω. A shunt is a resistance x joined in parallel with S.<br>$\\dfrac{1}{S'}=\\dfrac1S+\\dfrac1x$<br>$\\dfrac12=\\dfrac13+\\dfrac1x$<br>$\\dfrac1x=\\dfrac12-\\dfrac13=\\dfrac16$<br>$x=6$ Ω"
     },
     {
       "n": 27,
@@ -361,7 +361,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "Using $R_0=100/(1+0.005\\times100)=66.7\\,\\Omega$, solving $200=66.7(1+0.005T)$ gives T = 400 °C."
+      "explanation": "Resistance and temperature: $R_T=R_0(1+\\alpha T)$, where $R_0$ is the resistance at 0 °C, $\\alpha$ is the temperature coefficient and T is the temperature in °C.<br>At 100 °C: $100=R_0(1+0.005\\times100)=1.5R_0$<br>At temperature T: $200=R_0(1+0.005T)$<br>Divide the second equation by the first: $\\dfrac{200}{100}=\\dfrac{1+0.005T}{1.5}$<br>$1+0.005T=3$<br>$0.005T=2$<br>$T=\\dfrac{2}{0.005}=400$ °C"
     },
     {
       "n": 28,
@@ -374,7 +374,7 @@
       ],
       "answer": 2,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "$B_1=\\mu_0(3)/(2r)$, $B_2=\\mu_0(4)/(2r)$ with $r=0.02\\pi$ m; since the coils are perpendicular, $B=\\sqrt{B_1^2+B_2^2}=\\mu_0(5)/(2r)=5\\times10^{-5}$ T."
+      "explanation": "Field at the centre of a circular coil of one turn: $B=\\dfrac{\\mu_0I}{2r}$, where I is the current, r is the radius and $\\mu_0=4\\pi\\times10^{-7}$ T m/A.<br>$r=2\\pi$ cm $=2\\pi\\times10^{-2}$ m<br>$B_1=\\dfrac{4\\pi\\times10^{-7}\\times3}{2\\times2\\pi\\times10^{-2}}=3\\times10^{-5}$ T<br>$B_2=\\dfrac{4\\pi\\times10^{-7}\\times4}{2\\times2\\pi\\times10^{-2}}=4\\times10^{-5}$ T<br>Each field is along the axis of its coil. The coils are at right angles, so the fields are also at right angles.<br>$B=\\sqrt{B_1^2+B_2^2}=\\sqrt{3^2+4^2}\\times10^{-5}$<br>$B=5\\times10^{-5}$ Wb m$^{-2}$"
     },
     {
       "n": 29,
@@ -387,7 +387,7 @@
       ],
       "answer": 2,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "$r=\\dfrac{v}{(q/m)B}=\\dfrac{10^9}{10^{11}\\times10^{-4}}=100$ m."
+      "explanation": "A charge moving at right angles to a magnetic field goes in a circle. The magnetic force gives the centripetal force.<br>$qvB=\\dfrac{mv^2}{r}$, so $r=\\dfrac{mv}{qB}=\\dfrac{v}{(q/m)B}$<br>Here v is the speed, B is the field and $\\dfrac qm$ is the specific charge (charge per unit mass).<br>$r=\\dfrac{10^9}{10^{11}\\times10^{-4}}$<br>$r=\\dfrac{10^9}{10^7}=10^2=100$ m"
     },
     {
       "n": 30,
@@ -400,7 +400,7 @@
       ],
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "A cyclotron can accelerate any charged particle, positive or negative (with the dee-voltage polarity matched to the sign of the charge); it cannot accelerate neutral particles such as neutrons."
+      "explanation": "A cyclotron uses two fields. The electric field between the dees (two hollow D-shaped metal boxes) speeds up the particle. The magnetic field bends it into a circle so that it crosses the gap again and again.<br>Electric force is $qE$ and magnetic force is $qvB$. Both need a charge q, but q can be positive or negative.<br>A negative charge circles in the opposite sense, and the alternating voltage still speeds it up at each crossing.<br>So a cyclotron can accelerate both positively and negatively charged particles.<br>A neutron has $q=0$, so no force acts on it and it cannot be accelerated."
     },
     {
       "n": 31,
@@ -413,7 +413,7 @@
       ],
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Total resistance needed $=V/I=3/(5\\times10^{-4})=6000\\,\\Omega$; series resistance $=6000-50=5950\\,\\Omega$."
+      "explanation": "To turn a galvanometer into a voltmeter, a large resistance R is joined in series with it.<br>At full scale: $V=I_g(G+R)$, where $I_g$ is the full scale current and G is the galvanometer resistance.<br>So $R=\\dfrac{V}{I_g}-G$<br>$\\dfrac{V}{I_g}=\\dfrac{3}{5\\times10^{-4}}=6000$ Ω<br>$R=6000-50=5950$ Ω"
     },
     {
       "n": 32,
@@ -426,7 +426,7 @@
       ],
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "$F/L=\\dfrac{\\mu_0 I_1 I_2}{2\\pi d}=\\dfrac{4\\pi\\times10^{-7}\\times1\\times3}{2\\pi\\times1}=6\\times10^{-7}$ N/m; opposite currents repel."
+      "explanation": "Force per unit length between two long parallel wires: $\\dfrac FL=\\dfrac{\\mu_0I_1I_2}{2\\pi d}$, where $I_1$ and $I_2$ are the currents, d is the distance between the wires and $\\mu_0=4\\pi\\times10^{-7}$ T m/A.<br>$\\dfrac FL=\\dfrac{4\\pi\\times10^{-7}\\times1\\times3}{2\\pi\\times1}$<br>$\\dfrac FL=2\\times10^{-7}\\times3=6\\times10^{-7}$ N m$^{-1}$<br>Direction rule: currents in the same direction attract, currents in opposite directions repel.<br>Here the currents are opposite, so the force is repulsive."
     },
     {
       "n": 33,
@@ -439,7 +439,7 @@
       ],
       "answer": 2,
       "chapter": "Magnetism and Matter",
-      "explanation": "The oscillating magnet's time period is $T=2\\pi\\sqrt{I/(MB)}$, where I is moment of inertia, M the magnetic moment and B the field."
+      "explanation": "A magnet of magnetic moment M turned by a small angle $\\theta$ in a field B feels a restoring torque: $\\tau=-MB\\sin\\theta\\approx-MB\\theta$.<br>With no torsion in the thread, this is the only torque.<br>Also $\\tau=I\\alpha$, where I is the moment of inertia and $\\alpha$ is the angular acceleration.<br>So $\\alpha=-\\dfrac{MB}{I}\\theta$<br>Compare with the SHM equation $\\alpha=-\\omega^2\\theta$: $\\omega=\\sqrt{\\dfrac{MB}{I}}$<br>Time period $T=\\dfrac{2\\pi}{\\omega}=2\\pi\\sqrt{\\dfrac{I}{MB}}$"
     },
     {
       "n": 34,
@@ -452,7 +452,7 @@
       ],
       "answer": 0,
       "chapter": "Magnetism and Matter",
-      "explanation": "Electromagnet cores (e.g. soft iron) need high permeability for strong magnetization and low retentivity so they demagnetize quickly when the current is switched off."
+      "explanation": "Permeability tells how easily a material lets magnetic field lines pass through it and gets magnetised.<br>Retentivity is the magnetism left in the material after the magnetising field is removed.<br>An electromagnet must be strong when the current is on, so its core needs high permeability.<br>It must lose its magnetism when the current is off, so its core needs low retentivity.<br>Soft iron has both properties, so it is used.<br>High retentivity is wanted for permanent magnets, not for electromagnets."
     },
     {
       "n": 35,
@@ -465,7 +465,7 @@
       ],
       "answer": 2,
       "chapter": "Magnetism and Matter",
-      "explanation": "By Curie's law $\\chi\\propto1/T$ (T in kelvin): $T_1=200$K, $T_2=100$K; $\\chi_2=\\chi_1\\times(T_1/T_2)=0.0075\\times2=0.015$."
+      "explanation": "Curie's law for a paramagnetic material: $\\chi=\\dfrac{C\\mu_0}{T}$, so $\\chi\\propto\\dfrac1T$. Here $\\chi$ is the magnetic susceptibility, C is Curie's constant and T is the temperature in kelvin.<br>Change to kelvin by adding 273:<br>$T_1=-73+273=200$ K<br>$T_2=-173+273=100$ K<br>$\\dfrac{\\chi_2}{\\chi_1}=\\dfrac{T_1}{T_2}=\\dfrac{200}{100}=2$<br>$\\chi_2=2\\times0.0075=0.015$"
     },
     {
       "n": 36,
@@ -478,7 +478,7 @@
       ],
       "answer": 1,
       "chapter": "Electromagnetic Induction",
-      "explanation": "$\\varepsilon_{max}=Mi_m\\omega=0.005\\times10\\times100\\pi=5\\pi$ V."
+      "explanation": "Emf induced in the second coil by mutual induction: $\\varepsilon=M\\dfrac{di}{dt}$ (in size), where M is the mutual inductance and $\\dfrac{di}{dt}$ is the rate of change of current in the first coil.<br>$i=i_m\\sin\\omega t$, so $\\dfrac{di}{dt}=i_m\\omega\\cos\\omega t$<br>The largest value of $\\cos\\omega t$ is 1, so $\\varepsilon_{max}=Mi_m\\omega$<br>$\\varepsilon_{max}=0.005\\times10\\times100\\pi$<br>$\\varepsilon_{max}=5\\pi$ V"
     },
     {
       "n": 37,
@@ -491,7 +491,7 @@
       ],
       "answer": 2,
       "chapter": "Electromagnetic Induction",
-      "explanation": "$v=1080$ km/hr $=300$ m/s; emf $=B_vLv=1.75\\times10^{-5}\\times40\\times300=0.21$ V."
+      "explanation": "Motional emf: $\\varepsilon=Blv$, where B is the field perpendicular to the motion and to the rod, l is the length of the rod and v is its speed.<br>The wings act as a rod of length 40 m. They move horizontally, so they cut the vertical component of the earth's field.<br>Speed: $v=1080\\times\\dfrac{5}{18}=300$ m/s<br>$\\varepsilon=1.75\\times10^{-5}\\times40\\times300$<br>$\\varepsilon=1.75\\times10^{-5}\\times12000=0.21$ V"
     },
     {
       "n": 38,
@@ -504,7 +504,7 @@
       ],
       "answer": 0,
       "chapter": "Alternating Current",
-      "explanation": "At resonance, $X_L=X_C$, so the impedance is purely resistive and the current is in phase with the voltage."
+      "explanation": "Impedance of a series LCR circuit: $Z=\\sqrt{R^2+(X_L-X_C)^2}$, where $X_L$ is the inductive reactance and $X_C$ is the capacitive reactance.<br>Resonance happens when $X_L=X_C$.<br>Phase angle: $\\tan\\phi=\\dfrac{X_L-X_C}{R}=0$, so $\\phi=0$. The current and voltage are in phase.<br>Why the others are wrong: at resonance $Z=R$, which is the minimum impedance, so the current $I=\\dfrac VZ$ is maximum, not minimum."
     },
     {
       "n": 39,
@@ -517,7 +517,7 @@
       ],
       "answer": 0,
       "chapter": "Alternating Current",
-      "explanation": "Input power = 220×0.5 = 110 W; output (lamp) power = 100 W; efficiency = 100/110 ≈ 90%."
+      "explanation": "Efficiency of a transformer: $\\eta=\\dfrac{\\text{output power}}{\\text{input power}}\\times100\\%$<br>Output power is the power used by the lamp: 100 W.<br>Input power is mains voltage times mains current: $P=VI=220\\times0.5=110$ W<br>$\\eta=\\dfrac{100}{110}\\times100\\%=90.9\\%$<br>The nearest option is 90%."
     },
     {
       "n": 40,
@@ -530,7 +530,7 @@
       ],
       "answer": 3,
       "chapter": "Alternating Current",
-      "explanation": "In a pure inductor, current lags voltage by 90°, so the average power (∝ cos90° = 0) dissipated is zero."
+      "explanation": "Average power in an ac circuit: $P=VI\\cos\\phi$, where V and I are rms values and $\\phi$ is the phase angle between voltage and current.<br>In a pure inductor the current lags the voltage by 90°, so $\\phi=90°$.<br>$P=VI\\cos90°=VI\\times0=0$<br>Meaning: the inductor stores energy in its magnetic field during one quarter of the cycle and returns it to the source in the next quarter. No energy is lost over a full cycle."
     },
     {
       "n": 41,
@@ -543,7 +543,7 @@
       ],
       "answer": 1,
       "chapter": "Electromagnetic Waves",
-      "explanation": "Speed of light in the medium $v=1/\\sqrt{\\mu\\varepsilon}$ and in vacuum $c=1/\\sqrt{\\mu_0\\varepsilon_0}$; refractive index $n=c/v=\\sqrt{\\mu\\varepsilon/(\\mu_0\\varepsilon_0)}$."
+      "explanation": "Refractive index: $n=\\dfrac cv$, where c is the speed of light in free space and v is its speed in the medium.<br>Speed of an electromagnetic wave in free space: $c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$<br>Speed in the medium: $v=\\dfrac{1}{\\sqrt{\\mu\\varepsilon}}$<br>$n=\\dfrac cv=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\times\\sqrt{\\mu\\varepsilon}$<br>$n=\\sqrt{\\dfrac{\\mu\\varepsilon}{\\mu_0\\varepsilon_0}}$"
     },
     {
       "n": 42,
@@ -556,7 +556,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "$f=15$ cm; for a real, inverted image with $m=-3$, $v=3u$; using $\\dfrac1v+\\dfrac1u=\\dfrac1f$ gives $u=20$ cm."
+      "explanation": "Mirror formula: $\\dfrac1v+\\dfrac1u=\\dfrac1f$, and magnification $m=-\\dfrac vu$. Here u is the object distance, v is the image distance and f is the focal length.<br>$f=\\dfrac R2=\\dfrac{30}{2}=15$ cm. For a concave mirror, $f=-15$ cm.<br>A real image is inverted, so $m=-3$. This gives $v=3u$.<br>$\\dfrac{1}{3u}+\\dfrac1u=\\dfrac{1}{-15}$<br>$\\dfrac{4}{3u}=-\\dfrac{1}{15}$<br>$u=-\\dfrac{4\\times15}{3}=-20$ cm<br>The minus sign means in front of the mirror, so he should stand 20 cm in front of it."
     },
     {
       "n": 43,
@@ -569,7 +569,7 @@
       ],
       "answer": 1,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "To read at the normal near point (25 cm) with a lens that forms a virtual image at his near point (75 cm): $\\dfrac1f=\\dfrac{1}{-75}-\\dfrac{1}{-25}=\\dfrac{2}{75}$, so $f=37.5$ cm."
+      "explanation": "This person cannot see clearly anything closer than 75 cm. The reading glass must take a book at the normal reading distance, 25 cm, and form its virtual image at 75 cm.<br>Lens formula: $\\dfrac1f=\\dfrac1v-\\dfrac1u$, where u is the object distance and v is the image distance.<br>Both are on the same side as the incoming light, so $u=-25$ cm and $v=-75$ cm.<br>$\\dfrac1f=\\dfrac{1}{-75}-\\dfrac{1}{-25}=-\\dfrac{1}{75}+\\dfrac{3}{75}=\\dfrac{2}{75}$<br>$f=\\dfrac{75}{2}=37.5$ cm"
     },
     {
       "n": 44,
@@ -596,7 +596,7 @@
       ],
       "answer": 3,
       "chapter": "Wave Optics",
-      "explanation": "Noticeable diffraction occurs when the obstacle/aperture size is comparable to (of the order of) the wavelength of the wave."
+      "explanation": "Diffraction is the bending of a wave around the edges of an obstacle or a narrow opening.<br>For an opening or obstacle of size a, the angle of spreading is about $\\theta\\approx\\dfrac{\\lambda}{a}$, where $\\lambda$ is the wavelength.<br>If a is much larger than $\\lambda$, then $\\theta$ is very small. The bending is too small to notice and light seems to travel in straight lines.<br>If a is close to $\\lambda$, then $\\theta$ is large enough to see.<br>So the obstacle should be of the order of the wavelength. It need not be exactly $\\lambda/2$."
     },
     {
       "n": 46,
@@ -609,7 +609,7 @@
       ],
       "answer": 1,
       "chapter": "Wave Optics",
-      "explanation": "At Brewster's (polarizing) angle, the refracted and reflected rays are perpendicular, so the angle of refraction = 90° − 57° = 33°."
+      "explanation": "The polarizing angle (Brewster's angle) $i_p$ is the angle of incidence at which the reflected light is completely polarized.<br>At this angle the reflected ray and the refracted ray are at 90° to each other.<br>The angle of reflection is also $i_p$. The angles on the straight line of the normal add up to 180°: $i_p+90°+r=180°$, where r is the angle of refraction.<br>So $i_p+r=90°$<br>$r=90°-57°=33°$"
     },
     {
       "n": 47,
@@ -622,7 +622,7 @@
       ],
       "answer": 2,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "$KE_1=1-0.5=0.5$ eV, $KE_2=2.5-0.5=2$ eV; since $v\\propto\\sqrt{KE}$, ratio $=\\sqrt{0.5}:\\sqrt{2}=1:2$."
+      "explanation": "Einstein's photoelectric equation: $KE_{max}=h\\nu-\\phi$, where $h\\nu$ is the photon energy and $\\phi$ is the work function (the least energy needed to free an electron).<br>First light: $KE_1=1-0.5=0.5$ eV<br>Second light: $KE_2=2.5-0.5=2$ eV<br>Since $KE=\\dfrac12mv^2$ and m is the same, $v\\propto\\sqrt{KE}$.<br>$\\dfrac{v_1}{v_2}=\\sqrt{\\dfrac{0.5}{2}}=\\sqrt{\\dfrac14}=\\dfrac12$<br>Ratio of maximum speeds = 1 : 2."
     },
     {
       "n": 48,
@@ -635,7 +635,7 @@
       ],
       "answer": 2,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "$\\lambda=\\dfrac{1.227}{\\sqrt{E(\\text{eV})}}$ nm $=\\dfrac{1.227}{\\sqrt{120}}\\approx0.112$ nm $=112$ pm."
+      "explanation": "de Broglie wavelength: $\\lambda=\\dfrac hp$, where h is Planck's constant and p is the momentum.<br>Since $p=\\sqrt{2mK}$ (K is the kinetic energy), $\\lambda=\\dfrac{h}{\\sqrt{2mK}}$.<br>For an electron, putting in h and m gives the short form $\\lambda=\\dfrac{1.227}{\\sqrt K}$ nm, with K in eV.<br>$\\sqrt{120}\\approx10.95$<br>$\\lambda=\\dfrac{1.227}{10.95}\\approx0.112$ nm<br>$1$ nm $=1000$ pm, so $\\lambda\\approx112$ pm."
     },
     {
       "n": 49,
@@ -648,7 +648,7 @@
       ],
       "answer": 1,
       "chapter": "Atoms",
-      "explanation": "$r_0=\\dfrac{2kZe^2}{E}=\\dfrac{2\\times9\\times10^9\\times79\\times(1.6\\times10^{-19})^2}{8\\times10^{-13}}\\approx4.5\\times10^{-14}$ m $\\approx10^{-12}$ cm."
+      "explanation": "At the distance of closest approach $r_0$, the α-particle stops for a moment. All its kinetic energy K has become electrostatic potential energy.<br>$K=\\dfrac{k(2e)(Ze)}{r_0}$, so $r_0=\\dfrac{2kZe^2}{K}$<br>Here $2e$ is the charge of the α-particle, $Z=79$ for gold and $k=9\\times10^9$ N m$^2$ C$^{-2}$.<br>$K=5$ MeV $=5\\times10^6\\times1.6\\times10^{-19}=8\\times10^{-13}$ J<br>$r_0=\\dfrac{2\\times9\\times10^9\\times79\\times(1.6\\times10^{-19})^2}{8\\times10^{-13}}$<br>$r_0\\approx4.5\\times10^{-14}$ m $=4.5\\times10^{-12}$ cm<br>So it is of the order of $10^{-12}$ cm. Watch the unit: the options are in cm, not m."
     },
     {
       "n": 50,
@@ -661,7 +661,7 @@
       ],
       "answer": 3,
       "chapter": "Atoms",
-      "explanation": "$f=RC\\left(\\dfrac{1}{2^2}-\\dfrac{1}{3^2}\\right)=RC\\left(\\dfrac14-\\dfrac19\\right)=\\dfrac{5RC}{36}$."
+      "explanation": "Rydberg formula for hydrogen: $\\dfrac1\\lambda=R\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)$, where $\\lambda$ is the wavelength, $n_1$ is the lower level and $n_2$ is the upper level.<br>Frequency $f=\\dfrac C\\lambda$, so $f=RC\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)$<br>Here $n_1=2$ and $n_2=3$.<br>$f=RC\\left(\\dfrac14-\\dfrac19\\right)$<br>$f=RC\\left(\\dfrac{9-4}{36}\\right)=\\dfrac{5RC}{36}$"
     },
     {
       "n": 51,
@@ -674,7 +674,7 @@
       ],
       "answer": 2,
       "chapter": "Atoms",
-      "explanation": "Least energetic Lyman transition is $n=2\\to1$: $E=13.6(1-1/4)=10.2$ eV; $\\lambda=hc/E=1240/10.2\\approx122$ nm."
+      "explanation": "In the Lyman series the electron falls to $n=1$ from a higher level. The least energetic photon comes from the smallest jump, $n=2$ to $n=1$.<br>Energy of a level in hydrogen: $E_n=-\\dfrac{13.6}{n^2}$ eV<br>$E_1=-13.6$ eV and $E_2=-\\dfrac{13.6}{4}=-3.4$ eV<br>Photon energy: $E=E_2-E_1=-3.4+13.6=10.2$ eV<br>Wavelength: $\\lambda=\\dfrac{hc}{E}=\\dfrac{1240}{10.2}\\approx122$ nm"
     },
     {
       "n": 52,
@@ -687,7 +687,7 @@
       ],
       "answer": 0,
       "chapter": "Nuclei",
-      "explanation": "Mass $\\propto r^3$, so masses are in ratio 1:8; by momentum conservation $m_1v_1=m_2v_2$, velocities are in the inverse ratio 8:1."
+      "explanation": "Two facts are needed.<br>1. Nuclear radius: $R=R_0A^{1/3}$, where A is the mass number and $R_0$ is a constant. So mass $m\\propto A\\propto R^3$.<br>$\\dfrac{m_1}{m_2}=\\left(\\dfrac12\\right)^3=\\dfrac18$<br>2. Conservation of momentum: the nucleus was at rest, so the two parts move apart with equal and opposite momenta.<br>$m_1v_1=m_2v_2$<br>$\\dfrac{v_1}{v_2}=\\dfrac{m_2}{m_1}=\\dfrac81$<br>Velocities are in the ratio 8 : 1. The lighter part moves faster."
     },
     {
       "n": 53,
@@ -700,7 +700,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "50% decay occurs at 1 half-life (20 min); 87.5% decay (1/8 remaining) occurs at 3 half-lives (60 min); difference = 40 minutes."
+      "explanation": "Radioactive decay: $\\dfrac{N}{N_0}=\\left(\\dfrac12\\right)^n$, where $\\dfrac{N}{N_0}$ is the fraction left undecayed and $n=\\dfrac{t}{T_{1/2}}$ is the number of half-lives.<br>50% decay: 50% is left $=\\dfrac12$, so $n=1$ and $t_1=1\\times20=20$ min.<br>87.5% decay: 12.5% is left $=\\dfrac18=\\left(\\dfrac12\\right)^3$, so $n=3$ and $t_2=3\\times20=60$ min.<br>Time between them $=60-20=40$ minutes.<br>Quick way: the part left goes 50% to 25% to 12.5%. That is 2 half-lives, so $2\\times20=40$ minutes."
     },
     {
       "n": 54,
@@ -713,7 +713,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "An isotope has the same atomic number Z. One α decay reduces Z by 2; two β decays each increase Z by 1, restoring the original Z."
+      "explanation": "Isotopes are atoms with the same atomic number Z but different mass number A.<br>One α emission (helium nucleus): Z decreases by 2 and A decreases by 4.<br>One β emission (electron): Z increases by 1 and A does not change.<br>To get the same Z back, the decrease of 2 must be cancelled by two β emissions.<br>One α and two β: change in Z $=-2+1+1=0$, change in A $=-4$.<br>Z is the same and A is different, so the new nucleus is an isotope of the original."
     },
     {
       "n": 55,
@@ -726,7 +726,7 @@
       ],
       "answer": 2,
       "chapter": "Semiconductor Electronics",
-      "explanation": "$\\lambda=\\dfrac{hc}{E}=\\dfrac{1240\\text{ eV nm}}{1.9\\text{ eV}}\\approx653$ nm $=6.5\\times10^{-7}$ m."
+      "explanation": "In an LED, an electron and a hole combine and release a photon with energy about equal to the energy gap $E_g$.<br>Photon energy: $E_g=\\dfrac{hc}{\\lambda}$, so $\\lambda=\\dfrac{hc}{E_g}$, where h is Planck's constant and c is the speed of light.<br>A useful value is $hc=1240$ eV nm.<br>$\\lambda=\\dfrac{1240}{1.9}\\approx653$ nm<br>$1$ nm $=10^{-9}$ m, so $\\lambda\\approx6.5\\times10^{-7}$ m. This is red light."
     },
     {
       "n": 56,
@@ -739,7 +739,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Communication Systems",
-      "explanation": "AM produces a carrier plus two sidebands (upper and lower), symmetric about the carrier frequency."
+      "explanation": "In amplitude modulation (AM), the amplitude of a high frequency carrier wave is changed according to the message signal.<br>Let the carrier frequency be $f_c$ and the message frequency be $f_m$. The AM wave then contains three frequencies:<br>Carrier: $f_c$<br>Upper side band: $f_c+f_m$<br>Lower side band: $f_c-f_m$<br>So AM has one carrier with two side band frequencies.<br>\"One carrier\" alone is incomplete, because the message is carried in the side bands."
     },
     {
       "n": 57,
@@ -766,7 +766,7 @@
       ],
       "answer": 0,
       "chapter": "Semiconductor Electronics",
-      "explanation": "Input characteristics of a CE transistor plot base current $I_B$ versus base-emitter voltage $V_{BE}$ at a fixed collector-emitter voltage $V_{CE}$."
+      "explanation": "In CE (common emitter) mode, the emitter is common to the input and the output.<br>Input side: between base and emitter. The input current is $I_B$ and the input voltage is $V_{BE}$.<br>Output side: between collector and emitter. The output current is $I_C$ and the output voltage is $V_{CE}$.<br>An input characteristic shows how the input current changes with the input voltage, with the output voltage kept fixed.<br>So it is the graph of $I_B$ against $V_{BE}$ at constant $V_{CE}$.<br>The options with $I_C$ are wrong because $I_C$ is an output quantity."
     },
     {
       "n": 59,
@@ -779,7 +779,7 @@
       ],
       "answer": 2,
       "chapter": "Semiconductor Electronics",
-      "explanation": "Y is 0 only when both inputs are 1 (otherwise 1), which is the truth table of a NAND gate."
+      "explanation": "A NAND gate is an AND gate followed by a NOT gate: $Y=\\overline{A\\cdot B}$.<br>AND gives 1 only when both inputs are 1. NOT then reverses the output.<br>AND output for (0,0), (0,1), (1,0), (1,1): 0, 0, 0, 1<br>After NOT: 1, 1, 1, 0<br>This matches the given table, so it is a NAND gate.<br>It is not a NOR gate, because NOR gives 1 only for (0,0), so its outputs are 1, 0, 0, 0."
     },
     {
       "n": 60,
@@ -792,7 +792,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Communication Systems",
-      "explanation": "Line-of-sight communication (used for TV and microwave links) employs space waves, which travel in a straight line between the transmitter and receiver."
+      "explanation": "Line-of-sight (LOS) communication means the wave travels in a straight line from the transmitting antenna to the receiving antenna, with nothing blocking the path.<br>Space waves travel in this way. They are used for TV broadcast, microwave links and satellite communication.<br>Why not the others:<br>Ground waves travel along the surface of the earth.<br>Sky waves reach the receiver after being reflected by the ionosphere.<br>Sound waves are not radio waves and are not used for this."
     }
   ]
 }

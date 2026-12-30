@@ -125,7 +125,7 @@
 <ol class="opts" type="A"><li>0</li><li>$\dfrac{1}{6}$</li><li>$\dfrac{1}{12}$</li><li>$\dfrac{1}{36}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{1}{36}$</p>
-<div>The only even prime is 2. P(2 on each die) $=\dfrac{1}{6}\times\dfrac{1}{6}=\dfrac{1}{36}$.</div>
+<div>Fact: a prime number has exactly two factors, 1 and itself. The only even prime is 2.<br>So both dice must show 2.<br>For one die, $P(2)=\dfrac{\text{favourable outcomes}}{\text{total outcomes}}=\dfrac16$.<br>The two dice are independent (one does not affect the other), so multiply: $P(A\cap B)=P(A)\times P(B)$.<br>$P(2\text{ on both})=\dfrac16\times\dfrac16=\dfrac{1}{36}$.<br>Quick check: only $(2,2)$ is favourable out of 36 outcomes.</div>
 </div></details>
 </article>
 <article class="q">
@@ -134,7 +134,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2}{3}$</li><li>$\dfrac{1}{3}$</li><li>$\dfrac{1}{6}$</li><li>$\dfrac{1}{12}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{2}{3}$</p>
-<div>$a+b=1/12$; total probability 1 gives $P(w_3)=1-(1/6+1/12+1/12)=2/3$.</div>
+<div>Rule: the probabilities of all outcomes of an experiment add up to 1.<br>From $12a + 12b - 1 = 0$: $12(a + b) = 1$, so $a + b = \dfrac{1}{12}$.<br>$P(w_1) + P(w_2) + P(w_3) + P(w_4) + P(w_5) = 1$<br>$\dfrac16 + a + P(w_3) + b + \dfrac{1}{12} = 1$<br>$P(w_3) = 1 - \left(\dfrac16 + \dfrac{1}{12} + \dfrac{1}{12}\right) = 1 - \dfrac{4}{12}$<br>$P(w_3) = \dfrac{8}{12} = \dfrac23$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -143,7 +143,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2}{3}$</li><li>$\dfrac{1}{6}$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{1}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{1}{3}$</p>
-<div>$P(A\cap B)=P(B/A)P(A)=\dfrac23\cdot\dfrac14=\dfrac16$; $P(B)=\dfrac{P(A\cap B)}{P(A/B)}=\dfrac{1/6}{1/2}=\dfrac13$.</div>
+<div>Conditional probability: $P(A/B)$ is the probability of $A$ when $B$ has happened.<br>$P(A/B) = \dfrac{P(A\cap B)}{P(B)}$ and $P(B/A) = \dfrac{P(A\cap B)}{P(A)}$<br>From the second: $P(A\cap B) = P(B/A)\times P(A) = \dfrac{2}{3}\times\dfrac{1}{4} = \dfrac{1}{6}$<br>From the first: $P(B) = \dfrac{P(A\cap B)}{P(A/B)} = \dfrac{1/6}{1/2}$<br>$P(B) = \dfrac{1}{6}\times2 = \dfrac{1}{3}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -152,7 +152,7 @@
 <ol class="opts" type="A"><li>$\dfrac{5}{14}$</li><li>$\dfrac{9}{14}$</li><li>$\dfrac{8}{15}$</li><li>$\dfrac{7}{15}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{8}{15}$</p>
-<div>P(A)=0.25. For independent events, $0.25+x-0.25x=0.65\Rightarrow0.75x=0.4\Rightarrow x=\frac{8}{15}$.</div>
+<div>Addition rule: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.<br>For independent events (one does not affect the other), $P(A\cap B)=P(A)P(B)$.<br>$P(A)=1-P(\bar A)=1-0.75=0.25$<br>Put in the values: $0.65=0.25+x-0.25x$<br>$0.65-0.25=0.75x$, so $0.75x=0.40$<br>$x=\frac{0.40}{0.75}=\frac{40}{75}=\frac{8}{15}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -161,7 +161,7 @@
 <ol class="opts" type="A"><li>0.11</li><li>0.38</li><li>0.32</li><li>0.35</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0.32</p>
-<div>P(A'$\cap$B') = 1 $-$ P(A$\cup$B) = 1 $-$ (0.59+0.30$-$0.21) = 1$-$0.68 = 0.32.</div>
+<div>De Morgan's law: $A'\cap B'=(A\cup B)'$. In words, "neither A nor B" is the opposite of "A or B".<br>So $P(A'\cap B')=1-P(A\cup B)$.<br>Addition rule: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.<br>$P(A\cup B)=0.59+0.30-0.21=0.68$<br>$P(A'\cap B')=1-0.68=0.32$.</div>
 </div></details>
 </article>
 </section>

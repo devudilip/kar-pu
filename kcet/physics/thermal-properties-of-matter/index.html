@@ -130,7 +130,7 @@
 <ol class="opts" type="A"><li>45°C</li><li>60°C</li><li>30°C</li><li>20°C</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 60°C</p>
-<div>Heat balance at the junction with identical rods gives $T_x-0=2(90-T_x)$, so $3T_x=180$ and $T_x=60\,{}^\circ C$.</div>
+<div>Rate of heat flow through a rod: $H=\dfrac{KA(T_1-T_2)}{L}$, where $K$ is thermal conductivity, $A$ the area, $L$ the length and $T_1-T_2$ the temperature difference between the ends.<br>The rods are identical, so $\dfrac{KA}{L}$ is the same for all and cancels.<br>In steady state, heat reaching the junction = heat leaving it.<br>Heat comes in through the two rods with ends at $90^\circ C$ and goes out through the rod with its end at $0^\circ C$.<br>$(90-T_x)+(90-T_x)=T_x-0$<br>$180=3T_x$<br>$T_x=60^\circ C$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -139,7 +139,7 @@
 <ol class="opts" type="A"><li>$ms_1(\theta_1-\theta_0)+ms_2(\theta_2-\theta_1)$</li><li>$mL_f+ms_2(\theta_2-\theta_1)+mL_v$</li><li>$ms_1(\theta_1-\theta_0)+mL_f+ms_2(\theta_2-\theta_1)+mL_v$</li><li>$ms_1(\theta_1-\theta_0)+mL_f+ms_2(\theta_2-\theta_0)+mL_v$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $ms_1(\theta_1-\theta_0)+mL_f+ms_2(\theta_2-\theta_1)+mL_v$</p>
-<div>Total heat = heating the solid + melting + heating the liquid + vaporising: $Q=ms_1(\theta_1-\theta_0)+mL_f+ms_2(\theta_2-\theta_1)+mL_v$.</div>
+<div>Two formulas are needed. To raise the temperature: $Q=ms\Delta\theta$, where $s$ is the specific heat. To change the state at constant temperature: $Q=mL$, where $L$ is the latent heat.<br>Add the heat for each stage in order:<br>1. Heat the solid from $\theta_0$ to $\theta_1$: $ms_1(\theta_1-\theta_0)$<br>2. Melt it at $\theta_1$: $mL_f$<br>3. Heat the liquid from $\theta_1$ to $\theta_2$: $ms_2(\theta_2-\theta_1)$<br>4. Vaporise it at $\theta_2$: $mL_v$<br>Total: $Q=ms_1(\theta_1-\theta_0)+mL_f+ms_2(\theta_2-\theta_1)+mL_v$<br>The last option is wrong because the liquid starts at $\theta_1$, not at $\theta_0$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -148,7 +148,7 @@
 <ol class="opts" type="A"><li>10 °C</li><li>50 °C</li><li>1 °C</li><li>40 °C</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 10 °C</p>
-<div>Heat balance: 0.1×4200×(100−T) = 0.1×3.36×10$^5$ + 0.1×4200×T. Solving gives T = 10 °C.</div>
+<div>Principle of calorimetry: heat lost by the hot body = heat gained by the cold body.<br>Heat to melt ice is $mL_f$ ($L_f$ is the latent heat of fusion). Heat to change the temperature of water is $mS_w\Delta T$ ($S_w$ is the specific heat of water).<br>Let the final temperature be $T$ °C. Each mass is $0.1$ kg.<br>Heat lost by hot water $=0.1\times4200\times(100-T)=42000-420T$.<br>Heat gained by ice $=0.1\times3.36\times10^5+0.1\times4200\times T=33600+420T$ (first it melts, then the melted water warms up).<br>Equate: $42000-420T=33600+420T$, so $840T=8400$.<br>$T=10$ °C.<br>50 °C is wrong because it ignores the heat needed to melt the ice.</div>
 </div></details>
 </article>
 <article class="q">
@@ -158,7 +158,7 @@
 <ol class="opts" type="A"><li>Graph (A)</li><li>Graph (B)</li><li>Graph (C)</li><li>Graph (D)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> Graph (B)</p>
-<div>For an ideal gas at constant pressure, $V\propto T$ so $\alpha_v=\dfrac{1}{V}\dfrac{dV}{dT}=\dfrac{1}{T}$, which is a straight line through the origin when plotted against $1/T$.</div>
+<div>Coefficient of volume expansion: $\alpha_v=\dfrac1V\dfrac{dV}{dT}$, the fractional change in volume per kelvin.<br>Ideal gas equation: $PV=nRT$, so $V=\dfrac{nRT}{P}$<br>At constant pressure: $\dfrac{dV}{dT}=\dfrac{nR}{P}$<br>$\alpha_v=\dfrac1V\times\dfrac{nR}{P}=\dfrac{nR}{PV}=\dfrac{nR}{nRT}=\dfrac1T$<br>So $\alpha_v$ is directly proportional to $\dfrac1T$. The graph of $\alpha_v$ against $\dfrac1T$ is a rising straight line, which is graph (B).<br>Against $T$, the graph would be a falling curve, not a straight line, so (A) and (D) are wrong.</div>
 </div></details>
 </article>
 <article class="q">
@@ -167,7 +167,7 @@
 <ol class="opts" type="A"><li>4 minutes</li><li>2 minutes</li><li>1 minute</li><li>3 minutes</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 4 minutes</p>
-<div>By Newton's law of cooling, (θ$_1$−θ$_2$)/t = k(θ$_{avg}$−θ$_0$). First case: 3/1 = k(64−22.5) ⟹ k = 3/41.5. Second case: 6/t = k(43.5−22.5) = k(21) ⟹ t = 6/(21×3/41.5) ≈ 4 minutes.</div>
+<div>Newton's law of cooling (average form): $\dfrac{\theta_1 - \theta_2}{t} = k(\theta_{avg} - \theta_0)$. Here $\theta_1$ and $\theta_2$ are the starting and final temperatures, $\theta_{avg}$ is their average, $\theta_0$ is the room temperature and k is a constant.<br>First cooling: $\theta_{avg} = \dfrac{65.5 + 62.5}{2} = 64$°C.<br>$\dfrac{3}{1} = k(64 - 22.5) = 41.5k$, so $k = \dfrac{3}{41.5}$ per minute.<br>Second cooling: $\theta_{avg} = \dfrac{46.5 + 40.5}{2} = 43.5$°C.<br>$\dfrac{6}{t} = k(43.5 - 22.5) = 21k$<br>$t = \dfrac{6}{21k} = \dfrac{6 \times 41.5}{21 \times 3} = 3.95$ minutes, which is about 4 minutes.</div>
 </div></details>
 </article>
 </section>

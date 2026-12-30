@@ -17,7 +17,7 @@
       ],
       "answer": 2,
       "chapter": "Linear Inequalities",
-      "explanation": "$|x+5|\\geq 10$ gives $x+5\\geq 10$ or $x+5\\leq -10$, so $x\\geq 5$ or $x\\leq -15$."
+      "explanation": "Rule: if $|t|\\geq k$ (with $k\\gt 0$), then $t\\geq k$ or $t\\leq -k$, because $t$ is at least $k$ units away from 0.<br>Here $t=x+5$ and $k=10$.<br>Case 1: $x+5\\geq 10$, so $x\\geq 5$.<br>Case 2: $x+5\\leq -10$, so $x\\leq -15$.<br>Joining both cases: $x\\in(-\\infty,-15]\\cup[5,\\infty)$.<br>The last option is wrong because $-\\infty$ is not a number, so it always takes a round bracket."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 1,
       "chapter": "Permutations and Combinations",
-      "explanation": "$^nC_2=45 \\Rightarrow n(n-1)=90 \\Rightarrow n=10$."
+      "explanation": "Each handshake needs 2 persons, so the number of handshakes is the number of ways to choose 2 persons from $n$.<br>Formula: $^nC_2=\\dfrac{n(n-1)}{2}$, where $n$ is the number of persons.<br>$\\dfrac{n(n-1)}{2}=45$<br>$n(n-1)=90=10\\times 9$<br>So $n=10$ persons."
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 0,
       "chapter": "Binomial Theorem",
-      "explanation": "General term $T_{r+1}={}^{16}C_r(-1)^rx^{32-4r}$; constant term needs $32-4r=0\\Rightarrow r=8$, giving $^{16}C_8$."
+      "explanation": "General term of $(a+b)^n$: $T_{r+1}={}^nC_r\\,a^{n-r}b^r$.<br>Here $a=x^2$, $b=-\\dfrac{1}{x^2}$, $n=16$.<br>$T_{r+1}={}^{16}C_r\\,(x^2)^{16-r}\\left(-\\dfrac{1}{x^2}\\right)^r$<br>$={}^{16}C_r(-1)^r\\,x^{32-2r-2r}={}^{16}C_r(-1)^r\\,x^{32-4r}$<br>The constant term has no $x$, so the power of $x$ is 0: $32-4r=0$, which gives $r=8$.<br>Constant term $={}^{16}C_8(-1)^8={}^{16}C_8$."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Mathematical Induction",
-      "explanation": "$2^{2n}-1=4^n-1$ is always divisible by $4-1=3$."
+      "explanation": "Fact: $a^n-1$ is always divisible by $a-1$, for every natural number $n$.<br>Write $2^{2n}-1=(2^2)^n-1=4^n-1$.<br>With $a=4$, it is divisible by $4-1=3$.<br>Check: $n=1$ gives $3$, $n=2$ gives $15$, $n=3$ gives $63$. All are divisible by 3.<br>The value $n=1$ gives 3, which is not divisible by 6, 7 or 2, so those options fail.<br>So $k=3$."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 0,
       "chapter": "Straight Lines",
-      "explanation": "Line $3x-4y+c=0$ through $(-2,3)$: $-6-12+c=0\\Rightarrow c=18$."
+      "explanation": "Rule: parallel lines have the same slope, so a line parallel to $ax+by+c=0$ has the form $ax+by+k=0$. Only the constant changes.<br>Let the required line be $3x-4y+k=0$.<br>It passes through $(-2,3)$, so put $x=-2$, $y=3$:<br>$3(-2)-4(3)+k=0$<br>$-6-12+k=0$, so $k=18$.<br>The line is $3x-4y+18=0$."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 1,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$\\dfrac{1-i}{1+i}=-i$, so $(-i)^{96}=(i^4)^{24}\\cdot(-1)^{96}\\cdot i^{0}=1$, giving $(1,0)$."
+      "explanation": "To simplify a complex fraction, multiply top and bottom by the conjugate of the denominator. The conjugate of $1+i$ is $1-i$. Also $i^2=-1$.<br>$\\dfrac{1-i}{1+i}=\\dfrac{(1-i)^2}{(1+i)(1-i)}=\\dfrac{1-2i+i^2}{1-i^2}$<br>$=\\dfrac{-2i}{2}=-i$<br>Powers of $i$ repeat after every 4, and $(-i)^4=1$.<br>$(-i)^{96}=\\left[(-i)^4\\right]^{24}=1^{24}=1$<br>So $a+ib=1+0i$, which gives $(a,b)=(1,0)$."
     },
     {
       "n": 7,
@@ -111,7 +111,7 @@
       ],
       "answer": 3,
       "chapter": "Permutations and Combinations",
-      "explanation": "Arrange 5 girls in $5!$ ways creating 6 gaps; place 3 boys in gaps in $^6P_3$ ways: $120\\times120=14400$."
+      "explanation": "Gap method: to keep the boys apart, seat the girls first and then put the boys in the gaps between them.<br>5 girls can sit in a row in $5!=120$ ways.<br>They make 6 gaps: 4 between the girls and 2 at the ends.<br>The 3 boys go into 3 different gaps, and order matters, so use $^nP_r=\\dfrac{n!}{(n-r)!}$.<br>$^6P_3=6\\times5\\times4=120$ ways.<br>Total $=120\\times120=14400$."
     },
     {
       "n": 9,
@@ -124,7 +124,7 @@
       ],
       "answer": 3,
       "chapter": "Sequences and Series",
-      "explanation": "Since $xz=y^2$ (GP) and exponents sum to zero using the AP condition, the expression simplifies to 1."
+      "explanation": "In an AP the difference between neighbouring terms is a constant $d$. In a GP the ratio is a constant $r$.<br>AP: $b=a+d$, $c=a+2d$. So $b-c=-d$, $c-a=2d$, $a-b=-d$.<br>GP: $y=xr$, $z=xr^2$.<br>The expression becomes $x^{-d}\\cdot(xr)^{2d}\\cdot(xr^2)^{-d}$.<br>Power of $x$: $-d+2d-d=0$.<br>Power of $r$: $2d-2d=0$.<br>So the value is $x^0\\cdot r^0=1$."
     },
     {
       "n": 10,
@@ -137,7 +137,7 @@
       ],
       "answer": 3,
       "chapter": "Limits and Derivatives",
-      "explanation": "Left-hand limit is $-1$ and right-hand limit is $1$, so the limit does not exist."
+      "explanation": "A limit exists only when the left-hand limit and the right-hand limit are equal.<br>Definition: $|x|=x$ for $x\\gt 0$ and $|x|=-x$ for $x\\lt 0$.<br>Right side ($x\\gt 0$): $\\dfrac{|x|}{x}=\\dfrac{x}{x}=1$, so the limit is $1$.<br>Left side ($x\\lt 0$): $\\dfrac{|x|}{x}=\\dfrac{-x}{x}=-1$, so the limit is $-1$.<br>Since $1\\neq -1$, the limit does not exist."
     },
     {
       "n": 11,
@@ -150,7 +150,7 @@
       ],
       "answer": 1,
       "chapter": "Limits and Derivatives",
-      "explanation": "$f'(x)=1+\\dfrac{1}{x^2}$, so $f'(-1)=1+1=2$."
+      "explanation": "Power rule: $\\dfrac{d}{dx}(x^n)=nx^{n-1}$.<br>Write $f(x)=x-x^{-1}$.<br>$f'(x)=1-(-1)x^{-2}=1+\\dfrac{1}{x^2}$<br>Put $x=-1$: $f'(-1)=1+\\dfrac{1}{(-1)^2}=1+1=2$."
     },
     {
       "n": 12,
@@ -163,7 +163,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Mathematical Reasoning",
-      "explanation": "Negation of \"P and Q\" is \"not P or not Q\"."
+      "explanation": "De Morgan's law: the negation of \"P and Q\" is \"not P or not Q\". An \"and\" statement becomes false as soon as any one part is false.<br>P: 72 is divisible by 2. Q: 72 is divisible by 3.<br>Negation: 72 is not divisible by 2 or 72 is not divisible by 3.<br>The option \"72 is not divisible by 2 and 3\" is tempting, but the \"and\" has to change to \"or\"."
     },
     {
       "n": 13,
@@ -176,7 +176,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "$P(\\text{neither})=1-P(A\\cup B)=1-(0.5+0.3)=0.2$."
+      "explanation": "Mutually exclusive events cannot happen together, so $P(A\\cap B)=0$ and $P(A\\cup B)=P(A)+P(B)$.<br>$P(A\\cup B)$ is the probability that A or B happens.<br>$P(A\\cup B)=0.5+0.3=0.8$<br>\"Neither A nor B\" is the complement (opposite) of \"A or B\".<br>$P(\\text{neither})=1-P(A\\cup B)=1-0.8=0.2$"
     },
     {
       "n": 14,
@@ -189,7 +189,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "Sums 8 to 12 give $5+4+3+2+1=15$ outcomes, so probability $=\\dfrac{15}{36}=\\dfrac{5}{12}$."
+      "explanation": "Formula: probability $=\\dfrac{\\text{favourable outcomes}}{\\text{total outcomes}}$.<br>Two dice give $6\\times6=36$ outcomes.<br>A total more than 7 means 8, 9, 10, 11 or 12.<br>Number of ways: 8 has 5, 9 has 4, 10 has 3, 11 has 2, 12 has 1. For example, 8 comes from (2,6), (3,5), (4,4), (5,3), (6,2).<br>Favourable outcomes $=5+4+3+2+1=15$.<br>Probability $=\\dfrac{15}{36}=\\dfrac{5}{12}$."
     },
     {
       "n": 15,
@@ -202,7 +202,7 @@
       ],
       "answer": 0,
       "chapter": "Probability",
-      "explanation": "$P(A\\cup B)=P(A)+P(B)=\\dfrac{3}{5}+\\dfrac{1}{5}=\\dfrac{4}{5}=0.8$."
+      "explanation": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$, where $A\\cup B$ means \"A or B\" and $A\\cap B$ means \"A and B\".<br>Mutually exclusive events cannot happen together, so $P(A\\cap B)=0$.<br>$P(A\\cup B)=\\dfrac{3}{5}+\\dfrac{1}{5}=\\dfrac{4}{5}=0.8$"
     },
     {
       "n": 16,
@@ -215,7 +215,7 @@
       ],
       "answer": 2,
       "chapter": "Relations and Functions",
-      "explanation": "For $x<0$, $g(x)=-2x>0$, so $f(g(x))=|{-2x}|+(-2x)=-2x-2x=-4x$."
+      "explanation": "$(fog)(x)$ means $f(g(x))$: find $g(x)$ first, then put it into $f$.<br>For $x\\lt 0$, $|x|=-x$.<br>So $g(x)=|x|-x=-x-x=-2x$.<br>Since $x$ is negative, $-2x$ is positive. For a positive number $t$, $|t|=t$, so $f(t)=t+t=2t$.<br>Put $t=-2x$: $f(g(x))=2(-2x)=-4x$."
     },
     {
       "n": 17,
@@ -228,7 +228,7 @@
       ],
       "answer": 2,
       "chapter": "Relations and Functions",
-      "explanation": "Total functions $=6^6$, bijections $=6!$, so non-bijections $=6^6-6!$."
+      "explanation": "A bijection is a function that is one-one and onto: each element goes to a different element and none is left out.<br>Total functions from A to A: each of the 6 elements has 6 choices of image, so there are $6^6$.<br>Bijections: the first element has 6 choices, the next has 5, and so on, so there are $6\\times5\\times4\\times3\\times2\\times1=6!$.<br>Functions that are not bijections $=6^6-6!$."
     },
     {
       "n": 18,
@@ -255,7 +255,7 @@
       ],
       "answer": 1,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "Using $\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$ and similarly for y, $\\cos^{-1}x+\\sin^{-1}y=\\pi-\\dfrac{2\\pi}{5}=\\dfrac{3\\pi}{5}$."
+      "explanation": "Identity: $\\sin^{-1}t+\\cos^{-1}t=\\dfrac{\\pi}{2}$ for $-1\\leq t\\leq 1$.<br>So $\\cos^{-1}x=\\dfrac{\\pi}{2}-\\sin^{-1}x$ and $\\sin^{-1}y=\\dfrac{\\pi}{2}-\\cos^{-1}y$.<br>Add them: $\\cos^{-1}x+\\sin^{-1}y=\\pi-(\\sin^{-1}x+\\cos^{-1}y)$<br>$=\\pi-\\dfrac{2\\pi}{5}=\\dfrac{3\\pi}{5}$"
     },
     {
       "n": 20,
@@ -268,7 +268,7 @@
       ],
       "answer": 1,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "With $\\cos\\theta=\\dfrac{2}{\\sqrt5}$, $\\tan(\\theta/2)=\\dfrac{\\sin\\theta}{1+\\cos\\theta}=\\dfrac{1/\\sqrt5}{1+2/\\sqrt5}=\\sqrt5-2$."
+      "explanation": "Half-angle formula: $\\tan\\dfrac{\\theta}{2}=\\dfrac{\\sin\\theta}{1+\\cos\\theta}$.<br>Let $\\theta=\\cos^{-1}\\dfrac{2}{\\sqrt5}$, so $\\cos\\theta=\\dfrac{2}{\\sqrt5}$.<br>$\\sin\\theta=\\sqrt{1-\\cos^2\\theta}=\\sqrt{1-\\dfrac45}=\\dfrac{1}{\\sqrt5}$<br>$\\tan\\dfrac{\\theta}{2}=\\dfrac{1/\\sqrt5}{1+2/\\sqrt5}=\\dfrac{1}{\\sqrt5+2}$ (multiplying top and bottom by $\\sqrt5$)<br>Multiply top and bottom by $\\sqrt5-2$: $\\dfrac{\\sqrt5-2}{5-4}=\\sqrt5-2$"
     },
     {
       "n": 21,
@@ -281,7 +281,7 @@
       ],
       "answer": 3,
       "chapter": "Matrices",
-      "explanation": "$A^2=4A$, and by induction $A^n=4^{n-1}A=2^{2(n-1)}A$, so $k=2(n-1)$."
+      "explanation": "Find $A^2$ first and look for a pattern.<br>$A^2=\\begin{bmatrix}2&-2\\\\-2&2\\end{bmatrix}\\begin{bmatrix}2&-2\\\\-2&2\\end{bmatrix}=\\begin{bmatrix}8&-8\\\\-8&8\\end{bmatrix}=4A$<br>$A^3=A^2\\cdot A=4A\\cdot A=4A^2=4^2A$<br>Each extra $A$ gives one more factor of 4, so $A^n=4^{n-1}A$.<br>Since $4=2^2$, $A^n=2^{2(n-1)}A$.<br>Comparing with $A^n=2^kA$: $k=2(n-1)$."
     },
     {
       "n": 22,
@@ -294,7 +294,7 @@
       ],
       "answer": 3,
       "chapter": "Matrices",
-      "explanation": "$x+y=2$ and $-x+y=4$ give $y=3, x=-1$."
+      "explanation": "Matrix multiplication: multiply each row of the first matrix by the column, then compare with the right side.<br>Row 1: $x+y=2$<br>Row 2: $-x+y=4$<br>Add the two equations: $2y=6$, so $y=3$.<br>Put $y=3$ in $x+y=2$: $x=2-3=-1$.<br>So $x$ and $y$ are $-1,3$."
     },
     {
       "n": 23,
@@ -307,7 +307,7 @@
       ],
       "answer": 3,
       "chapter": "Matrices",
-      "explanation": "$AA'=\\begin{bmatrix}\\cos^2\\alpha+\\sin^2\\alpha & 0\\\\ 0 & \\sin^2\\alpha+\\cos^2\\alpha\\end{bmatrix}=I$."
+      "explanation": "$A'$ is the transpose of $A$: its rows are the columns of $A$.<br>$A'=\\begin{bmatrix}\\cos\\alpha&-\\sin\\alpha\\\\ \\sin\\alpha&\\cos\\alpha\\end{bmatrix}$<br>Multiply the rows of $A$ by the columns of $A'$:<br>Row 1, column 1: $\\cos^2\\alpha+\\sin^2\\alpha=1$<br>Row 1, column 2: $-\\cos\\alpha\\sin\\alpha+\\sin\\alpha\\cos\\alpha=0$<br>Row 2, column 1: $-\\sin\\alpha\\cos\\alpha+\\cos\\alpha\\sin\\alpha=0$<br>Row 2, column 2: $\\sin^2\\alpha+\\cos^2\\alpha=1$<br>So $AA'=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}=I$, the identity matrix."
     },
     {
       "n": 24,
@@ -320,7 +320,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "Each row satisfies (col1)-(col2)=4, so $C_1\\to C_1-C_2-4C_3$ makes every entry of column 1 equal to $4-4=0$; a determinant with a zero column is 0."
+      "explanation": "Identity: $(p+q)^2-(p-q)^2=4pq$.<br>In row 1, $p=5^x$ and $q=5^{-x}$, so $pq=5^x\\cdot5^{-x}=5^0=1$. The same happens in rows 2 and 3.<br>So in every row, (column 1) $-$ (column 2) $=4$.<br>Apply $C_1\\to C_1-C_2$, which does not change the determinant. Column 1 becomes $4,4,4$.<br>Column 3 is $1,1,1$, so column 1 is 4 times column 3.<br>When two columns are proportional, the determinant is $0$."
     },
     {
       "n": 25,
@@ -347,7 +347,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "The determinant with column of 4's is 4 times the standard area determinant (which equals $2k$), so squaring gives $16\\times(2k)^2=64k^2$."
+      "explanation": "Area of a triangle: $k=\\dfrac12\\left|D\\right|$, where $D=\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}$.<br>So $D=\\pm2k$.<br>The given determinant has 4 in place of 1 in the last column. A common factor of a column can be taken outside, so it equals $4D$.<br>$4D=\\pm8k$<br>Squaring: $(\\pm8k)^2=64k^2$."
     },
     {
       "n": 27,
@@ -360,7 +360,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "$|kA|=k^n|A|$ for an $n\\times n$ matrix; here $5^3|A|=125|A|$."
+      "explanation": "Rule: $|kA|=k^n|A|$, where $k$ is a number and $n$ is the order of the square matrix $A$.<br>Reason: in $kA$ every row is multiplied by $k$, and one $k$ comes out of the determinant from each of the $n$ rows.<br>Here $k=5$ and $n=3$.<br>$|5A|=5^3|A|=125|A|$"
     },
     {
       "n": 28,
@@ -373,7 +373,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Left limit as $x\\to0$ is $k$ (rationalising), right value at $x=0$ is $\\dfrac{1}{-1}=-1$; equating gives $k=-1$."
+      "explanation": "Continuity at $x=0$ means: left-hand limit = right-hand limit = $f(0)$.<br>Left side ($x\\lt 0$): multiply top and bottom by $\\sqrt{1+kx}+\\sqrt{1-kx}$.<br>The top becomes $(1+kx)-(1-kx)=2kx$.<br>So the function is $\\dfrac{2kx}{x(\\sqrt{1+kx}+\\sqrt{1-kx})}=\\dfrac{2k}{\\sqrt{1+kx}+\\sqrt{1-kx}}$.<br>As $x\\to0$ this tends to $\\dfrac{2k}{1+1}=k$.<br>Right side: $f(0)=\\dfrac{2(0)+1}{0-1}=-1$.<br>Equating the two: $k=-1$."
     },
     {
       "n": 29,
@@ -386,7 +386,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Implicit differentiation and substituting $x=\\dfrac{\\cos y}{\\cos(a+y)}$ gives $\\dfrac{dy}{dx}=\\dfrac{\\cos^2(a+y)}{\\sin a}$."
+      "explanation": "Write $x$ in terms of $y$: $x=\\dfrac{\\cos y}{\\cos(a+y)}$.<br>Quotient rule: $\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^2}$.<br>Here $u=\\cos y$, $u'=-\\sin y$, $v=\\cos(a+y)$, $v'=-\\sin(a+y)$.<br>The top $u'v-uv'$ is $\\sin(a+y)\\cos y-\\cos(a+y)\\sin y$.<br>By $\\sin(P-Q)=\\sin P\\cos Q-\\cos P\\sin Q$, this is $\\sin(a+y-y)=\\sin a$.<br>So $\\dfrac{dx}{dy}=\\dfrac{\\sin a}{\\cos^2(a+y)}$.<br>Turn it over: $\\dfrac{dy}{dx}=\\dfrac{\\cos^2(a+y)}{\\sin a}$."
     },
     {
       "n": 30,
@@ -399,7 +399,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Near $x=\\pi/6$, $\\cos x>\\sin x$, so $f(x)=\\cos x-\\sin x$ and $f'(x)=-\\sin x-\\cos x$; at $\\pi/6$: $-\\dfrac12-\\dfrac{\\sqrt3}{2}=-\\dfrac12(1+\\sqrt3)$."
+      "explanation": "Rule: $|t|=t$ when $t$ is positive, so first check the sign inside the modulus.<br>At $x=\\dfrac{\\pi}{6}$: $\\cos x=\\dfrac{\\sqrt3}{2}$ and $\\sin x=\\dfrac12$, so $\\cos x-\\sin x$ is positive.<br>So near this point $f(x)=\\cos x-\\sin x$.<br>Differentiate: $f'(x)=-\\sin x-\\cos x$.<br>$f'\\left(\\dfrac{\\pi}{6}\\right)=-\\dfrac12-\\dfrac{\\sqrt3}{2}=-\\dfrac12(1+\\sqrt3)$"
     },
     {
       "n": 31,
@@ -412,7 +412,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$y^2=x+y\\Rightarrow 2y\\,y'=1+y'\\Rightarrow y'(2y-1)=1\\Rightarrow y'=\\dfrac{1}{2y-1}$."
+      "explanation": "The root goes on for ever, so the part after the first $x+$ is again the same expression $y$.<br>So $y=\\sqrt{x+y}$.<br>Square both sides: $y^2=x+y$.<br>Differentiate with respect to $x$: $2y\\dfrac{dy}{dx}=1+\\dfrac{dy}{dx}$.<br>Collect terms: $(2y-1)\\dfrac{dy}{dx}=1$.<br>So $\\dfrac{dy}{dx}=\\dfrac{1}{2y-1}$."
     },
     {
       "n": 32,
@@ -425,7 +425,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\lim\\limits_{x\\to1}\\dfrac{\\log_e x}{x-1}=1$ (standard limit), so $k=1$."
+      "explanation": "Continuity at $x=1$ means $\\lim\\limits_{x\\to1}f(x)=f(1)=k$.<br>Standard limit: $\\lim\\limits_{h\\to0}\\dfrac{\\log_e(1+h)}{h}=1$.<br>Put $x=1+h$. Then $x-1=h$, and $h\\to0$ as $x\\to1$.<br>$\\lim\\limits_{x\\to1}\\dfrac{\\log_e x}{x-1}=\\lim\\limits_{h\\to0}\\dfrac{\\log_e(1+h)}{h}=1$<br>So $k=1$."
     },
     {
       "n": 33,
@@ -438,7 +438,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "$dV=3x^2\\,dx$ with $dx=0.03x$, so $dV=0.09x^3\\,m^3$."
+      "explanation": "Approximation formula: $dV=\\dfrac{dV}{dx}\\,\\Delta x$, where $\\Delta x$ is the small change in the side.<br>Volume of a cube: $V=x^3$, so $\\dfrac{dV}{dx}=3x^2$.<br>The side increases by 3%: $\\Delta x=\\dfrac{3}{100}x=0.03x$.<br>$dV=3x^2\\times0.03x=0.09x^3\\,m^3$"
     },
     {
       "n": 34,
@@ -451,7 +451,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Derivatives",
-      "explanation": "Taking logs and differentiating, the maximum occurs at $x=1/e$, giving value $e^{1/e}$."
+      "explanation": "At a maximum, $\\dfrac{dy}{dx}=0$ and it changes from positive to negative. As $x$ is in the power, take logs first.<br>Let $y=\\left(\\dfrac1x\\right)^x$, so $\\log y=x\\log\\dfrac1x=-x\\log x$.<br>Differentiate (product rule): $\\dfrac1y\\dfrac{dy}{dx}=-(\\log x+1)$.<br>Put this equal to 0: $\\log x=-1$, so $x=e^{-1}=\\dfrac1e$.<br>For $x\\lt\\dfrac1e$ the derivative is positive, and for $x\\gt\\dfrac1e$ it is negative, so this is a maximum.<br>Maximum value: $\\left(\\dfrac{1}{1/e}\\right)^{1/e}=e^{1/e}$."
     },
     {
       "n": 35,
@@ -464,7 +464,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "$\\ln f=x\\ln x$; $f'/f=\\ln x+1=0\\Rightarrow x=1/e$."
+      "explanation": "A stationary point is where $f'(x)=0$. As $x$ is in the power, take logs first.<br>$\\log f(x)=x\\log x$<br>Differentiate (product rule on the right): $\\dfrac{f'(x)}{f(x)}=x\\cdot\\dfrac1x+\\log x=1+\\log x$.<br>So $f'(x)=x^x(1+\\log x)$.<br>$x^x$ is never 0, so $1+\\log x=0$.<br>$\\log x=-1$, so $x=e^{-1}=\\dfrac1e$."
     },
     {
       "n": 36,
@@ -477,7 +477,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Derivatives",
-      "explanation": "For a circle of radius r, the maximum inscribed rectangle (a square) has area $2r^2$; here $r^2=64$, so area $=128$ sq. units."
+      "explanation": "Circle: $(x-h)^2+(y-k)^2=r^2$, where $r$ is the radius. Here $r^2=64$, so $r=8$.<br>The diagonal of a rectangle inside a circle is the diameter, $2r=16$.<br>If the sides are $a$ and $b$, then $a^2+b^2=16^2=256$.<br>Since $(a-b)^2\\geq0$, we have $ab\\leq\\dfrac{a^2+b^2}{2}=\\dfrac{256}{2}=128$.<br>Equality holds when $a=b$, so the largest rectangle is a square.<br>Maximum area $=128$ sq. units. Quick way: maximum area $=2r^2=2\\times64=128$."
     },
     {
       "n": 37,
@@ -490,7 +490,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "$\\int\\dfrac{1}{1+e^x}dx=\\int\\left(1-\\dfrac{e^x}{1+e^x}\\right)dx=x-\\ln(1+e^x)+c=\\ln\\dfrac{e^x}{e^x+1}+c$."
+      "explanation": "Rule: $\\int\\dfrac{f'(x)}{f(x)}dx=\\log_e|f(x)|+c$ (the top is the derivative of the bottom).<br>Write the top as $1=(1+e^x)-e^x$:<br>$\\dfrac{1}{1+e^x}=1-\\dfrac{e^x}{1+e^x}$<br>The derivative of $1+e^x$ is $e^x$, so the rule fits the second part.<br>Integral $=x-\\log_e(1+e^x)+c$<br>Since $x=\\log_e e^x$, use $\\log A-\\log B=\\log\\dfrac{A}{B}$:<br>$=\\log_e\\left(\\dfrac{e^x}{e^x+1}\\right)+c$"
     },
     {
       "n": 38,
@@ -503,7 +503,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "Completing the square: $3-6x-9x^2=4-(3x+1)^2$, so the integral is $\\dfrac13\\sin^{-1}\\left(\\dfrac{3x+1}{2}\\right)+c$."
+      "explanation": "Formula: $\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}+c$.<br>Complete the square: $9x^2+6x=(3x+1)^2-1$.<br>So $3-6x-9x^2=3-\\left[(3x+1)^2-1\\right]=4-(3x+1)^2$.<br>Here $a=2$ and $u=3x+1$, so $du=3\\,dx$ and $dx=\\dfrac{du}{3}$.<br>Integral $=\\dfrac13\\int\\dfrac{du}{\\sqrt{2^2-u^2}}=\\dfrac13\\sin^{-1}\\left(\\dfrac{3x+1}{2}\\right)+c$<br>The first option misses the factor $\\dfrac13$ that comes from $du=3\\,dx$."
     },
     {
       "n": 39,
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "Let $u=\\sin x$; the integral becomes $\\int e^u(u+1)\\,du=u\\,e^u+c=\\sin x\\cdot e^{\\sin x}+c$."
+      "explanation": "Formula: $\\int e^u\\left[f(u)+f'(u)\\right]du=e^u f(u)+c$.<br>Since $\\dfrac{1}{\\sec x}=\\cos x$, the integral is $\\int e^{\\sin x}(\\sin x+1)\\cos x\\,dx$.<br>Let $u=\\sin x$, so $du=\\cos x\\,dx$.<br>The integral becomes $\\int e^u(u+1)\\,du$.<br>Here $f(u)=u$ and $f'(u)=1$, so it equals $u\\,e^u+c$.<br>Put $u=\\sin x$ back: $\\sin x\\cdot e^{\\sin x}+c$."
     },
     {
       "n": 40,
@@ -529,7 +529,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "The integrand is even; splitting at the sign changes of $\\cos\\pi x$ on $[0,2]$ and integrating by parts gives total value $\\dfrac{8}{\\pi}$."
+      "explanation": "Even function rule: if $f(-x)=f(x)$, then $\\int_{-a}^{a}f\\,dx=2\\int_0^a f\\,dx$. Here $|x\\cos\\pi x|$ is even, so $I=2\\int_0^2 x|\\cos\\pi x|\\,dx$.<br>By parts: $F(x)=\\int x\\cos\\pi x\\,dx=\\dfrac{x\\sin\\pi x}{\\pi}+\\dfrac{\\cos\\pi x}{\\pi^2}$.<br>On $[0,2]$, $\\cos\\pi x$ is negative only between $\\dfrac12$ and $\\dfrac32$, so the sign changes there.<br>Values: $F(0)=\\dfrac{1}{\\pi^2}$, $F\\left(\\dfrac12\\right)=\\dfrac{1}{2\\pi}$, $F\\left(\\dfrac32\\right)=-\\dfrac{3}{2\\pi}$, $F(2)=\\dfrac{1}{\\pi^2}$.<br>0 to $\\dfrac12$: $\\dfrac{1}{2\\pi}-\\dfrac{1}{\\pi^2}$<br>$\\dfrac12$ to $\\dfrac32$ (sign changed): $\\dfrac{1}{2\\pi}+\\dfrac{3}{2\\pi}=\\dfrac{2}{\\pi}$<br>$\\dfrac32$ to 2: $\\dfrac{1}{\\pi^2}+\\dfrac{3}{2\\pi}$<br>The sum is $\\dfrac{4}{\\pi}$, so $I=2\\times\\dfrac{4}{\\pi}=\\dfrac{8}{\\pi}$."
     },
     {
       "n": 41,
@@ -542,7 +542,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "$\\int_0^1\\dfrac{e^x}{e^{2x}+1}dx=[\\tan^{-1}(e^x)]_0^1=\\tan^{-1}(e)-\\dfrac{\\pi}{4}$."
+      "explanation": "Formula: $\\int\\dfrac{dt}{1+t^2}=\\tan^{-1}t+c$.<br>Multiply top and bottom by $e^x$: $\\dfrac{1}{e^x+e^{-x}}=\\dfrac{e^x}{e^{2x}+1}$.<br>Let $t=e^x$, so $dt=e^x\\,dx$.<br>Limits: $x=0$ gives $t=1$, and $x=1$ gives $t=e$.<br>Integral $=\\int_1^e\\dfrac{dt}{1+t^2}=\\tan^{-1}(e)-\\tan^{-1}(1)$<br>Since $\\tan^{-1}(1)=\\dfrac{\\pi}{4}$, the value is $\\tan^{-1}(e)-\\dfrac{\\pi}{4}$."
     },
     {
       "n": 42,
@@ -555,7 +555,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "Substituting $x=\\sin\\theta$ and then $t=\\tan\\theta$ gives $\\dfrac{1}{\\sqrt2}\\tan^{-1}\\sqrt{2/3}$."
+      "explanation": "For $\\sqrt{1-x^2}$, put $x=\\sin\\theta$. Then $dx=\\cos\\theta\\,d\\theta$ and $\\sqrt{1-x^2}=\\cos\\theta$.<br>Limits: $x=0$ gives $\\theta=0$, and $x=\\dfrac12$ gives $\\theta=\\dfrac{\\pi}{6}$.<br>The $\\cos\\theta$ cancels: $I=\\int_0^{\\pi/6}\\dfrac{d\\theta}{1+\\sin^2\\theta}$.<br>Divide top and bottom by $\\cos^2\\theta$, using $\\sec^2\\theta=1+\\tan^2\\theta$: $I=\\int_0^{\\pi/6}\\dfrac{\\sec^2\\theta\\,d\\theta}{1+2\\tan^2\\theta}$.<br>Put $t=\\tan\\theta$, $dt=\\sec^2\\theta\\,d\\theta$: $I=\\int_0^{1/\\sqrt3}\\dfrac{dt}{1+(\\sqrt2\\,t)^2}$.<br>$I=\\dfrac{1}{\\sqrt2}\\left[\\tan^{-1}(\\sqrt2\\,t)\\right]_0^{1/\\sqrt3}=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\sqrt{\\dfrac23}$"
     },
     {
       "n": 43,
@@ -568,7 +568,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Integrals",
-      "explanation": "Area $=\\int_0^{\\pi/2}\\cos x\\,dx+\\int_{\\pi/2}^{\\pi}(-\\cos x)\\,dx=1+1=2$ sq. units."
+      "explanation": "Area between a curve and the x-axis $=\\int|y|\\,dx$. The part below the axis must be counted as positive.<br>$\\cos x$ is positive from $0$ to $\\dfrac{\\pi}{2}$ and negative from $\\dfrac{\\pi}{2}$ to $\\pi$.<br>First part: $\\int_0^{\\pi/2}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/2}=1-0=1$<br>Second part: $\\int_{\\pi/2}^{\\pi}(-\\cos x)\\,dx=\\left[-\\sin x\\right]_{\\pi/2}^{\\pi}=0+1=1$<br>Total area $=1+1=2$ sq. units."
     },
     {
       "n": 44,
@@ -581,7 +581,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Integrals",
-      "explanation": "Area $=\\int_{-1}^0(-x)dx+\\int_0^2 x\\,dx=\\dfrac12+2=\\dfrac52$."
+      "explanation": "Area between a line and the x-axis $=\\int|y|\\,dx$. The part below the axis must be counted as positive.<br>$y=x$ is below the axis from $-1$ to $0$ and above it from $0$ to $2$.<br>First part: $\\int_{-1}^0(-x)\\,dx=\\left[-\\dfrac{x^2}{2}\\right]_{-1}^0=\\dfrac12$<br>Second part: $\\int_0^2x\\,dx=\\left[\\dfrac{x^2}{2}\\right]_0^2=2$<br>Total area $=\\dfrac12+2=\\dfrac52$ sq. units.<br>Integrating $x$ from $-1$ to $2$ in one go gives $\\dfrac32$, which is wrong because the lower part gets subtracted."
     },
     {
       "n": 45,
@@ -594,7 +594,7 @@
       ],
       "answer": 1,
       "chapter": "Differential Equations",
-      "explanation": "Cubing gives $\\left(\\dfrac{d^2y}{dx^2}\\right)^3=1+\\left(\\dfrac{dy}{dx}\\right)^2$; degree = 3, order = 2."
+      "explanation": "Order is the highest derivative in the equation. Degree is the power of that highest derivative, after removing roots and fractional powers of derivatives.<br>Remove the cube root by cubing both sides:<br>$\\left(\\dfrac{d^2y}{dx^2}\\right)^3=1+\\left(\\dfrac{dy}{dx}\\right)^2$<br>The highest derivative is $\\dfrac{d^2y}{dx^2}$, so the order is 2.<br>Its power is 3, so the degree is 3.<br>The question asks for degree first, then order: 3 and 2."
     },
     {
       "n": 46,
@@ -607,7 +607,7 @@
       ],
       "answer": 0,
       "chapter": "Differential Equations",
-      "explanation": "Solving the linear ODE gives $y=Cx-3$, a family of straight lines."
+      "explanation": "Method: separate the variables, with $y$ on one side and $x$ on the other, then integrate.<br>$x\\dfrac{dy}{dx}=y+3$<br>$\\dfrac{dy}{y+3}=\\dfrac{dx}{x}$<br>Integrate: $\\log|y+3|=\\log|x|+\\log C$<br>So $y+3=Cx$, which is $y=Cx-3$.<br>This has the form $y=mx+c$, so for each value of $C$ it is a straight line (through $(0,-3)$)."
     },
     {
       "n": 47,
@@ -620,7 +620,7 @@
       ],
       "answer": 2,
       "chapter": "Differential Equations",
-      "explanation": "Rewriting as $\\dfrac{dy}{dx}+y\\left(1-\\dfrac1x\\right)=\\dfrac1x$, the integrating factor is $e^{x-\\ln x}=\\dfrac{e^x}{x}$."
+      "explanation": "For a linear equation $\\dfrac{dy}{dx}+Py=Q$, the integrating factor is $e^{\\int P\\,dx}$, where $P$ and $Q$ depend only on $x$.<br>Split the right side: $\\dfrac{dy}{dx}+y=\\dfrac1x+\\dfrac{y}{x}$.<br>Take the $y$ term to the left: $\\dfrac{dy}{dx}+\\left(1-\\dfrac1x\\right)y=\\dfrac1x$.<br>So $P=1-\\dfrac1x$ and $\\int P\\,dx=x-\\log x$.<br>Integrating factor $=e^{x-\\log x}=\\dfrac{e^x}{e^{\\log x}}=\\dfrac{e^x}{x}$."
     },
     {
       "n": 48,
@@ -633,7 +633,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "Using $|\\vec a\\times\\vec b|^2+|\\vec a\\cdot\\vec b|^2=|\\vec a|^2|\\vec b|^2$, $16|\\vec b|^2=144\\Rightarrow|\\vec b|=3$."
+      "explanation": "Let $\\theta$ be the angle between the vectors.<br>$|\\vec a\\times\\vec b|=|\\vec a||\\vec b|\\sin\\theta$ and $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$.<br>Square and add, using $\\sin^2\\theta+\\cos^2\\theta=1$:<br>$|\\vec a\\times\\vec b|^2+|\\vec a\\cdot\\vec b|^2=|\\vec a|^2|\\vec b|^2$<br>Put in the values: $144=4^2\\,|\\vec b|^2=16|\\vec b|^2$.<br>$|\\vec b|^2=9$, so $|\\vec b|=3$."
     },
     {
       "n": 49,
@@ -646,7 +646,7 @@
       ],
       "answer": 1,
       "chapter": "Vector Algebra",
-      "explanation": "$=15|\\vec a|^2-12|\\vec b|^2+(\\text{cross terms}=0)=15-12=3$."
+      "explanation": "Facts: a unit vector has length 1, so $\\vec a\\cdot\\vec a=\\vec b\\cdot\\vec b=1$. Perpendicular vectors have dot product 0, so $\\vec a\\cdot\\vec b=0$.<br>Multiply out the brackets:<br>$(3\\vec a+2\\vec b)\\cdot(5\\vec a-6\\vec b)$<br>$=15\\,\\vec a\\cdot\\vec a-18\\,\\vec a\\cdot\\vec b+10\\,\\vec b\\cdot\\vec a-12\\,\\vec b\\cdot\\vec b$<br>$=15(1)-0+0-12(1)$<br>$=3$"
     },
     {
       "n": 50,
@@ -659,7 +659,7 @@
       ],
       "answer": 1,
       "chapter": "Vector Algebra",
-      "explanation": "Setting the determinant of the three vectors to zero and expanding gives $abc-(a+b+c)=-2$."
+      "explanation": "Coplanar vectors lie in one plane. The condition is that their scalar triple product, the determinant of their components, is 0.<br>$\\begin{vmatrix}a&1&1\\\\1&b&1\\\\1&1&c\\end{vmatrix}=0$<br>Expand along row 1: $a(bc-1)-1(c-1)+1(1-b)=0$<br>$abc-a-c+1+1-b=0$<br>$abc-(a+b+c)+2=0$<br>So $abc-(a+b+c)=-2$."
     },
     {
       "n": 51,
@@ -672,7 +672,7 @@
       ],
       "answer": 0,
       "chapter": "Vector Algebra",
-      "explanation": "Orthogonality gives $\\mu+\\lambda=2$; equal magnitudes give $\\mu^2-\\lambda^2=3$; solving yields $\\lambda=1/4,\\ \\mu=7/4$."
+      "explanation": "Orthogonal vectors are perpendicular, so $\\vec a\\cdot\\vec b=0$.<br>$(1)(\\mu)+(\\lambda)(1)+(2)(-1)=0$, so $\\lambda+\\mu=2$.<br>Magnitude: $|x\\hat i+y\\hat j+z\\hat k|=\\sqrt{x^2+y^2+z^2}$. From $|\\vec a|=|\\vec b|$:<br>$1+\\lambda^2+4=\\mu^2+1+1$, so $\\mu^2-\\lambda^2=3$.<br>Factorise: $(\\mu-\\lambda)(\\mu+\\lambda)=3$, so $\\mu-\\lambda=\\dfrac32$.<br>Add this to $\\mu+\\lambda=2$: $2\\mu=\\dfrac72$, so $\\mu=\\dfrac74$ and $\\lambda=2-\\dfrac74=\\dfrac14$.<br>$(\\lambda,\\mu)=\\left(\\dfrac14,\\dfrac74\\right)$"
     },
     {
       "n": 52,
@@ -685,7 +685,7 @@
       ],
       "answer": 0,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "The foot of perpendicular is $(1,3,5)$ (at $t=1$); the image is $2(1,3,5)-(1,6,3)=(1,0,7)$."
+      "explanation": "The foot of the perpendicular from the point to the line is the midpoint of the point and its image.<br>Put each fraction equal to $t$. Any point on the line is $F=(t,\\,2t+1,\\,3t+2)$.<br>From $P(1,6,3)$ to $F$ the direction is $(t-1,\\,2t-5,\\,3t-1)$.<br>This is perpendicular to the line's direction $(1,2,3)$, so the dot product is 0:<br>$(t-1)+2(2t-5)+3(3t-1)=0$<br>$14t-14=0$, so $t=1$ and $F=(1,3,5)$.<br>Image $=2F-P=(2-1,\\,6-6,\\,10-3)=(1,0,7)$."
     },
     {
       "n": 53,
@@ -698,7 +698,7 @@
       ],
       "answer": 2,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Direction ratios are $(3,2,-6)$ and $(2,-12,-3)$; their dot product is 0, so the lines are perpendicular."
+      "explanation": "Two lines are perpendicular when $a_1a_2+b_1b_2+c_1c_2=0$, where $a,b,c$ are the direction ratios (denominators in $\\dfrac{x}{a}=\\dfrac{y}{b}=\\dfrac{z}{c}$).<br>Line 1: divide $2x=3y=-z$ by 6 to get $\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{-6}$. Direction ratios: $3,2,-6$.<br>Line 2: divide $6x=-y=-4z$ by 12 to get $\\dfrac{x}{2}=\\dfrac{y}{-12}=\\dfrac{z}{-3}$. Direction ratios: $2,-12,-3$.<br>$(3)(2)+(2)(-12)+(-6)(-3)=6-24+18=0$<br>So the angle is $90°$."
     },
     {
       "n": 54,
@@ -711,7 +711,7 @@
       ],
       "answer": 3,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "The point $(4,2,k)$ must satisfy the plane: $8-8+k=7\\Rightarrow k=7$ (and the direction vector is perpendicular to the normal)."
+      "explanation": "If a line lies on a plane, every point of the line satisfies the equation of the plane.<br>The line $\\dfrac{x-x_1}{a}=\\dfrac{y-y_1}{b}=\\dfrac{z-z_1}{c}$ passes through $(x_1,y_1,z_1)$. Here the point is $(4,2,k)$.<br>Put it in $2x-4y+z=7$:<br>$2(4)-4(2)+k=7$<br>$8-8+k=7$, so $k=7$.<br>Check: the line's direction $(1,1,2)$ and the plane's normal $(2,-4,1)$ have dot product $2-4+2=0$, so the line is parallel to the plane and lies on it."
     },
     {
       "n": 55,
@@ -724,7 +724,7 @@
       ],
       "answer": 3,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "$y(x+z)=0$ gives planes $y=0$ and $x+z=0$, whose normals $(0,1,0)$ and $(1,0,1)$ are perpendicular (dot product 0)."
+      "explanation": "Factorise: $xy+yz=y(x+z)=0$.<br>So $y=0$ or $x+z=0$. In three dimensions each of these is a plane, so we have a pair of planes, not lines.<br>The normal to the plane $ax+by+cz=d$ has direction $(a,b,c)$. Two planes are perpendicular when the dot product of their normals is 0.<br>Normals: $(0,1,0)$ for $y=0$, and $(1,0,1)$ for $x+z=0$.<br>Dot product: $0\\times1+1\\times0+0\\times1=0$.<br>So it is a pair of perpendicular planes."
     },
     {
       "n": 56,
@@ -739,7 +739,7 @@
       "figure": true,
       "img": "data/pyq/fig/2018-maths-q56.webp",
       "chapter": "Linear Programming",
-      "explanation": "Evaluating $z=3x+9y$ at each corner point, the minimum $z=60$ occurs at $(5,5)$."
+      "explanation": "Corner point rule: for a bounded feasible region, the minimum and maximum of $z$ occur at corner points. So find $z=3x+9y$ at each corner.<br>$(0,20)$: $z=0+180=180$<br>$(15,15)$: $z=45+135=180$<br>$(5,5)$: $z=15+45=60$<br>$(0,10)$: $z=0+90=90$<br>The smallest value is $60$, so the minimum occurs at $(5,5)$."
     },
     {
       "n": 57,
@@ -752,7 +752,7 @@
       ],
       "answer": 3,
       "chapter": "Linear Programming",
-      "explanation": "The constraints $x+2y\\leq2$ and $x+2y\\geq8$ contradict each other, so there is no feasible region."
+      "explanation": "The feasible region is the set of points that satisfy all the constraints together.<br>The first constraint says $x+2y$ is at most 2.<br>The second says $x+2y$ is at least 8.<br>No number can be at most 2 and at least 8 at the same time, so no point satisfies both. On a graph, the two shaded regions lie on opposite sides of two parallel lines and never meet.<br>With no feasible region, $z$ has no maximum: the LPP has no feasible solution."
     },
     {
       "n": 58,
@@ -765,7 +765,7 @@
       ],
       "answer": 1,
       "chapter": "Probability",
-      "explanation": "$E(X)=1/3$, $E(X^2)=7/18$, Var $=7/18-1/9=5/18$, so $\\sigma=\\sqrt{5/18}=\\dfrac13\\sqrt{5/2}$."
+      "explanation": "Standard deviation: $\\sigma=\\sqrt{E(X^2)-[E(X)]^2}$, where $E(X)=\\sum x_iP_i$ is the mean and $E(X^2)=\\sum x_i^2P_i$.<br>$E(X)=0+1\\times\\dfrac{5}{18}+2\\times\\dfrac{1}{36}=\\dfrac{10}{36}+\\dfrac{2}{36}=\\dfrac13$<br>$E(X^2)=0+1\\times\\dfrac{5}{18}+4\\times\\dfrac{1}{36}=\\dfrac{10}{36}+\\dfrac{4}{36}=\\dfrac{7}{18}$<br>Variance $=\\dfrac{7}{18}-\\dfrac19=\\dfrac{5}{18}$<br>$\\sigma=\\sqrt{\\dfrac{5}{18}}=\\sqrt{\\dfrac19\\times\\dfrac52}=\\dfrac13\\sqrt{\\dfrac52}$"
     },
     {
       "n": 59,
@@ -778,7 +778,7 @@
       ],
       "answer": 0,
       "chapter": "Probability",
-      "explanation": "There are 8 even numbers; $P=\\dfrac{8}{17}\\times\\dfrac{7}{16}=\\dfrac{7}{34}$."
+      "explanation": "Multiplication rule: $P(A\\cap B)=P(A)\\times P(B|A)$, where $P(B|A)$ is the probability of B after A has happened.<br>Even numbers from 1 to 17: 2, 4, 6, 8, 10, 12, 14, 16. That is 8 tickets.<br>First ticket even: $\\dfrac{8}{17}$.<br>It is not put back, so 16 tickets remain and 7 are even. Second ticket even: $\\dfrac{7}{16}$.<br>Both even: $\\dfrac{8}{17}\\times\\dfrac{7}{16}=\\dfrac{7}{34}$."
     },
     {
       "n": 60,
@@ -791,7 +791,7 @@
       ],
       "answer": 0,
       "chapter": "Probability",
-      "explanation": "$P=\\dfrac{^4C_3}{^{10}C_3}=\\dfrac{4}{120}=\\dfrac{1}{30}$."
+      "explanation": "Probability $=\\dfrac{\\text{favourable selections}}{\\text{total selections}}$, and $^nC_r$ is the number of ways to choose $r$ things from $n$.<br>Total: choose 3 batteries from 10, $^{10}C_3=\\dfrac{10\\times9\\times8}{3\\times2\\times1}=120$.<br>Favourable: choose 3 from the 4 dead ones, $^4C_3=4$.<br>$P=\\dfrac{4}{120}=\\dfrac{1}{30}$<br>Check by drawing one at a time: $\\dfrac{4}{10}\\times\\dfrac39\\times\\dfrac28=\\dfrac{1}{30}$."
     }
   ]
 }

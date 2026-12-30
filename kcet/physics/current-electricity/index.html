@@ -132,7 +132,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>6A, 1.5A and 1A</li><li>4A, 2.5A and 2A</li><li>4A, 2.5A and 1A</li><li>6A, 4.5A and 1.5A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 4A, 2.5A and 1A</p>
-<div>At the first junction: 5A = I$_1$ + 1A ⟹ I$_1$ = 4A. At the second junction: I$_1$ = 1.5A + I$_2$ ⟹ I$_2$ = 2.5A. At the third junction: I$_2$ = 1.5A + I$_3$ ⟹ I$_3$ = 1A.</div>
+<div>Kirchhoff's junction rule: the total current entering a junction equals the total current leaving it, because charge does not collect at a junction.<br>First junction: 5 A enters, 1 A and I$_1$ leave.<br>$5 = 1 + I_1$, so $I_1 = 4$ A<br>Second junction: I$_1$ enters, 1.5 A and I$_2$ leave.<br>$4 = 1.5 + I_2$, so $I_2 = 2.5$ A<br>Third junction: I$_2$ enters, 1.5 A and I$_3$ leave.<br>$2.5 = 1.5 + I_3$, so $I_3 = 1$ A<br>So the currents are 4A, 2.5A and 1A.</div>
 </div></details>
 </article>
 <article class="q">
@@ -142,7 +142,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>0.52 V</li><li>1.68 V</li><li>1.95 V</li><li>2.71 V</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 1.95 V</p>
-<div>$I=\dfrac{2}{0.1+3.9}=0.5$ A. Terminal voltage $=E-Ir=2-0.5(0.1)=1.95$ V.</div>
+<div>Current in the circuit: $I=\dfrac{E}{R+r}$, where $E$ is the emf, $R$ is the external resistance and $r$ is the internal resistance of the cell.<br>$I=\dfrac{2}{3.9+0.1}=\dfrac{2}{4}=0.5$ A.<br>Terminal voltage is the emf minus the voltage lost inside the cell: $V=E-Ir$.<br>$V=2-0.5\times0.1=2-0.05=1.95$ V.<br>Check: $V=IR=0.5\times3.9=1.95$ V.</div>
 </div></details>
 </article>
 <article class="q">
@@ -151,7 +151,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>$\vec E=\sigma\vec j$</li><li>$\vec j=\rho\vec E$</li><li>$\vec E=\rho\vec j$</li><li>$\vec E.\vec j=\rho$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\vec E=\rho\vec j$</p>
-<div>From $V=iR$, $\dfrac{V}{\ell}=\dfrac{i}{A}\rho$, which gives $\vec E=\rho\vec j$.</div>
+<div>Start with Ohm's law: $V=IR$. For a conductor of length $\ell$ and area $A$, the resistance is $R=\dfrac{\rho\ell}{A}$, where $\rho$ is the resistivity.<br>So $V=\dfrac{I\rho\ell}{A}$.<br>Divide by $\ell$: $\dfrac{V}{\ell}=\rho\dfrac{I}{A}$<br>Here $\dfrac{V}{\ell}=E$ (electric field) and $\dfrac{I}{A}=j$ (current density).<br>So $\vec E=\rho\vec j$.<br>Since $\sigma=\dfrac{1}{\rho}$, this is the same as $\vec j=\sigma\vec E$. The first two options have $\sigma$ and $\rho$ interchanged.</div>
 </div></details>
 </article>
 <article class="q">
@@ -160,7 +160,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>v$_d$ remains the same, μ increases</li><li>v$_d$ decreases, μ remains the same</li><li>v$_d$ remains the same, μ decreases</li><li>v$_d$ increases, μ remains the same</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> v$_d$ increases, μ remains the same</p>
-<div>I = nAev$_d$, so increasing current increases v$_d$ proportionally; mobility μ = v$_d$/E depends on the relaxation time (hence temperature) and stays unchanged at constant temperature.</div>
+<div>Current and drift velocity are related by $I=nAev_d$, where $n$ is the number of free electrons per unit volume, $A$ is the area of the wire and $e$ is the electron charge.<br>For the same wire $n$, $A$ and $e$ are fixed, so $v_d\propto I$. When the current increases, $v_d$ increases.<br>Mobility is the drift velocity per unit electric field: $\mu=\dfrac{v_d}{E}=\dfrac{e\tau}{m}$, where $\tau$ is the relaxation time (average time between collisions) and $m$ is the electron mass.<br>$\tau$ depends on temperature. The temperature is constant, so $\mu$ remains the same.</div>
 </div></details>
 </article>
 <article class="q">
@@ -169,7 +169,7 @@ Choose the correct option.</div>
 <ol class="opts" type="A"><li>1.4 A</li><li>1.2 A</li><li>1.8 A</li><li>1.5 A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 1.5 A</p>
-<div>Equivalent current $I=ef=1.6\times10^{-19}\times9.4\times10^{18}\approx1.5$ A.</div>
+<div>Current is the charge passing a point in one second: $I=\dfrac{q}{t}$<br>The electron passes any point of its orbit $f$ times each second, where $f$ = revolutions per second. So $I=ef$, where $e$ = charge of the electron.<br>$I=1.6\times10^{-19}\times9.4\times10^{18}$<br>$I=15.04\times10^{-1}=1.504$ A<br>$I\approx1.5$ A<br>The radius 0.72 Å is not needed.</div>
 </div></details>
 </article>
 </section>

@@ -17,7 +17,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "Domain of $g$ is $[-1/2, 3/2]$ (from $4x^2-4x-3\\le 0$) and domain of $f$ is $(-1,1)$; the intersection is $[-1/2, 1)$."
+      "explanation": "The domain of $f+g$ is the set of $x$ where both $f$ and $g$ are defined, so we take the common part of the two domains.<br>Domain of $f$: it is given as $-1 \\lt x \\lt 1$, and $\\tan\\left(\\dfrac{\\pi x}{2}\\right)$ is defined for all these values.<br>Domain of $g$: the quantity under a square root must not be negative, so $3+4x-4x^2\\ge 0$.<br>Multiply by $-1$ and reverse the sign: $4x^2-4x-3\\le 0$.<br>Factorise: $(2x+1)(2x-3)\\le 0$.<br>A product of this kind is $\\le 0$ between its roots, so $-\\dfrac12\\le x\\le\\dfrac32$.<br>Common part of $(-1,1)$ and $\\left[-\\dfrac12,\\dfrac32\\right]$ is $\\left[-\\dfrac12, 1\\right)$. Here $1$ is left out because $f$ is not defined there."
     },
     {
       "n": 2,
@@ -56,7 +56,7 @@
       ],
       "answer": 2,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$|Z| = \\dfrac{|\\sqrt3+i|^3|4+3i|^2}{|8+6i|^2} = \\dfrac{2^3\\cdot 5^2}{10^2} = \\dfrac{200}{100}=2$."
+      "explanation": "Modulus of $a+ib$: $|a+ib|=\\sqrt{a^2+b^2}$.<br>Rules used: $|z_1z_2|=|z_1||z_2|$, $\\left|\\dfrac{z_1}{z_2}\\right|=\\dfrac{|z_1|}{|z_2|}$ and $|z^n|=|z|^n$.<br>$|\\sqrt3+i|=\\sqrt{3+1}=2$<br>$|4+3i|=\\sqrt{16+9}=5$<br>$|8+6i|=\\sqrt{64+36}=10$<br>So $|Z|=\\dfrac{2^3\\times 5^2}{10^2}=\\dfrac{8\\times 25}{100}=\\dfrac{200}{100}=2$."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 0,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$\\alpha+\\beta=a$, $\\alpha\\beta=b^2$, so $\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=a^2-2b^2$."
+      "explanation": "For $Ax^2+Bx+C=0$, sum of roots $=-\\dfrac{B}{A}$ and product of roots $=\\dfrac{C}{A}$.<br>Here $A=1$, $B=-a$, $C=b^2$.<br>So $\\alpha+\\beta=a$ and $\\alpha\\beta=b^2$.<br>Use the identity $(\\alpha+\\beta)^2=\\alpha^2+\\beta^2+2\\alpha\\beta$.<br>Then $\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta$<br>$=a^2-2b^2$."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "chapter": "Sequences and Series",
-      "explanation": "$ar=24,\\ ar^4=3 \\Rightarrow r^3=1/8 \\Rightarrow r=1/2,\\ a=48$. $S_6=\\dfrac{48(1-(1/2)^6)}{1-1/2}=\\dfrac{189}{2}$."
+      "explanation": "The $n$th term of a G.P. is $a_n=ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio.<br>2nd term: $ar=24$. 5th term: $ar^4=3$.<br>Divide: $\\dfrac{ar^4}{ar}=r^3=\\dfrac{3}{24}=\\dfrac18$, so $r=\\dfrac12$.<br>Then $a=\\dfrac{24}{r}=24\\times 2=48$.<br>Sum of $n$ terms: $S_n=\\dfrac{a(1-r^n)}{1-r}$.<br>$S_6=\\dfrac{48\\left(1-\\frac{1}{64}\\right)}{1-\\frac12}=96\\times\\dfrac{63}{64}=\\dfrac{189}{2}$."
     },
     {
       "n": 7,
@@ -95,7 +95,7 @@
       ],
       "answer": 3,
       "chapter": "Binomial Theorem",
-      "explanation": "For $n=10$ the middle term is $T_6$ (r=5): $\\binom{10}{5}\\left(\\dfrac{10}{x}\\right)^5\\left(\\dfrac{x}{10}\\right)^5={}^{10}C_5$."
+      "explanation": "General term of $(a+b)^n$: $T_{r+1}={}^nC_r\\,a^{n-r}b^r$.<br>Here $n=10$, so there are $11$ terms and the middle one is the 6th term, $T_6$. So $r=5$.<br>$T_6={}^{10}C_5\\left(\\dfrac{10}{x}\\right)^5\\left(\\dfrac{x}{10}\\right)^5$<br>The two brackets are reciprocals of each other, so their product is $1$.<br>Middle term $={}^{10}C_5$."
     },
     {
       "n": 8,
@@ -108,7 +108,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "Area $=\\dfrac12\\left|\\det\\begin{pmatrix}x_1/a & y_1/a & 1\\\\ x_2/b & y_2/b & 1\\\\ x_3/c & y_3/c & 1\\end{pmatrix}\\right|$, which on scaling rows of the given determinant works out to $\\dfrac18$."
+      "explanation": "Area of a triangle with vertices $(X_1,Y_1),(X_2,Y_2),(X_3,Y_3)$ is $\\dfrac12\\left|\\det\\begin{pmatrix}X_1 & Y_1 & 1\\\\ X_2 & Y_2 & 1\\\\ X_3 & Y_3 & 1\\end{pmatrix}\\right|$.<br>Here the rows are $\\left(\\dfrac{x_1}{a},\\dfrac{y_1}{a},1\\right)$, $\\left(\\dfrac{x_2}{b},\\dfrac{y_2}{b},1\\right)$ and $\\left(\\dfrac{x_3}{c},\\dfrac{y_3}{c},1\\right)$.<br>Take $\\dfrac1a,\\dfrac1b,\\dfrac1c$ common from the three rows. The rows become $(x_1,y_1,a)$, $(x_2,y_2,b)$, $(x_3,y_3,c)$ with $\\dfrac{1}{abc}$ outside.<br>In the given determinant, take $2$ common from the first column: $2D=\\dfrac{abc}{2}$, so $D=\\dfrac{abc}{4}$, where $D$ has rows $(a,x_1,y_1)$, $(b,x_2,y_2)$, $(c,x_3,y_3)$.<br>Moving the first column to the last place needs two column interchanges, so the value of $D$ does not change.<br>Area $=\\dfrac12\\times\\dfrac{1}{abc}\\times\\dfrac{abc}{4}=\\dfrac18$."
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
       ],
       "answer": 0,
       "chapter": "Linear Inequalities",
-      "explanation": "The line through $(0,14)$ and $(5,0)$ is $14x+5y=70$; the shaded triangle above this line and below $y=14$, with $x-y\\le5$, matches option (1).",
+      "explanation": "Find the equation of each side of the triangle, then test an inside point to fix the sign.<br>Side through $(5,0)$ and $(0,14)$, using the intercept form $\\dfrac{x}{a}+\\dfrac{y}{b}=1$: $\\dfrac{x}{5}+\\dfrac{y}{14}=1$, so $14x+5y=70$.<br>Side through $(0,14)$ and $(19,14)$: $y=14$.<br>Side through $(5,0)$ and $(19,14)$: slope $=\\dfrac{14-0}{19-5}=1$, so $y=x-5$, that is $x-y=5$.<br>Take the inside point $(5,10)$.<br>$14(5)+5(10)=120$, which is more than $70$, so $14x+5y\\ge 70$.<br>$10$ is less than $14$, so $y\\le 14$.<br>$5-10=-5$, which is less than $5$, so $x-y\\le 5$.<br>This matches option (1).",
       "figure": true,
       "img": "data/pyq/fig/2015-maths-q9.webp"
     },
@@ -150,7 +150,7 @@
       ],
       "answer": 1,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "With $\\sin\\theta_1=2\\sqrt2/3,\\cos\\theta_1=1/3$ and $\\sin\\theta_2=1/3,\\cos\\theta_2=2\\sqrt2/3$, $\\sin(\\theta_1+\\theta_2)=8/9+1/9=1$, so the sum is $\\pi/2$."
+      "explanation": "Rule: $\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$ for $-1\\le x\\le 1$. So we change the first term into a $\\cos^{-1}$.<br>Let $\\theta=\\sin^{-1}\\left(\\dfrac{2\\sqrt2}{3}\\right)$, so $\\sin\\theta=\\dfrac{2\\sqrt2}{3}$.<br>$\\cos\\theta=\\sqrt{1-\\sin^2\\theta}=\\sqrt{1-\\dfrac89}=\\dfrac13$<br>So $\\theta=\\cos^{-1}\\left(\\dfrac13\\right)$.<br>The sum becomes $\\cos^{-1}\\left(\\dfrac13\\right)+\\sin^{-1}\\left(\\dfrac13\\right)=\\dfrac{\\pi}{2}$."
     },
     {
       "n": 12,
@@ -163,7 +163,7 @@
       ],
       "answer": 1,
       "chapter": "Conic Sections",
-      "explanation": "The line meets the x-axis (focus) at $(3,0)$, so $ae=3 \\Rightarrow a=12/5$; transverse axis $=2a=24/5$."
+      "explanation": "For $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$, the foci are $(\\pm ae,0)$ and the transverse axis has length $2a$. Here $e$ is the eccentricity.<br>A focal chord is a chord that passes through a focus. The foci lie on the x-axis, so find where the line cuts the x-axis.<br>Put $y=0$ in $2x+3y-6=0$: $2x=6$, so $x=3$.<br>The focus is $(3,0)$, so $ae=3$.<br>$a\\times\\dfrac54=3$, so $a=\\dfrac{12}{5}$.<br>Transverse axis $=2a=\\dfrac{24}{5}$."
     },
     {
       "n": 13,
@@ -176,7 +176,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "Area $=\\dfrac12|\\vec a||\\vec b|\\sin\\theta=\\dfrac12(3)(5)\\left(\\dfrac12\\right)=\\dfrac{15}{4}$."
+      "explanation": "Area of a triangle with $\\vec a$ and $\\vec b$ as two sides $=\\dfrac12|\\vec a\\times\\vec b|=\\dfrac12|\\vec a||\\vec b|\\sin\\theta$, where $\\theta$ is the angle between them.<br>$|\\vec a|=\\sqrt{1^2+2^2+2^2}=\\sqrt9=3$<br>$|\\vec b|=5$ and $\\sin\\dfrac{\\pi}{6}=\\dfrac12$<br>Area $=\\dfrac12\\times 3\\times 5\\times\\dfrac12=\\dfrac{15}{4}$.<br>Note that $\\dfrac{15}{2}$ is the area of the parallelogram, not of the triangle."
     },
     {
       "n": 14,
@@ -189,7 +189,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "$|\\vec a-\\vec b|^2=|\\vec a|^2-2\\vec a\\cdot\\vec b+|\\vec b|^2=14-2|\\vec b|^2+|\\vec b|^2=14-|\\vec b|^2=7\\Rightarrow|\\vec b|=\\sqrt7$."
+      "explanation": "Formula: $|\\vec a-\\vec b|^2=|\\vec a|^2-2\\,\\vec a\\cdot\\vec b+|\\vec b|^2$.<br>$|\\vec a|^2=1^2+(-2)^2+3^2=14$<br>$|\\vec a-\\vec b|^2=(\\sqrt7)^2=7$<br>It is given that $\\vec a\\cdot\\vec b=|\\vec b|^2$. Put these in:<br>$7=14-2|\\vec b|^2+|\\vec b|^2$<br>$7=14-|\\vec b|^2$, so $|\\vec b|^2=7$.<br>$|\\vec b|=\\sqrt7$."
     },
     {
       "n": 15,
@@ -216,7 +216,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Direction of the line of intersection $=\\vec n_1\\times\\vec n_2=(1,-2,-1)\\times(1,1,3)=(-5,-4,3)$, giving option (2)."
+      "explanation": "The line of intersection of two planes lies in both planes, so it is perpendicular to both normals. Its direction is $\\vec n_1\\times\\vec n_2$.<br>The normals are the coefficients of $x,y,z$: $\\vec n_1=(1,-2,-1)$ and $\\vec n_2=(1,1,3)$.<br>x part: $(-2)(3)-(-1)(1)=-6+1=-5$<br>y part: $(-1)(1)-(1)(3)=-1-3=-4$<br>z part: $(1)(1)-(-2)(1)=1+2=3$<br>So the direction ratios are $-5,-4,3$.<br>A line through $(x_1,y_1,z_1)$ with direction ratios $l,m,n$ is $\\dfrac{x-x_1}{l}=\\dfrac{y-y_1}{m}=\\dfrac{z-z_1}{n}$.<br>Through $(2,3,1)$: $\\dfrac{x-2}{-5}=\\dfrac{y-3}{-4}=\\dfrac{z-1}{3}$."
     },
     {
       "n": 17,
@@ -229,7 +229,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Foot $=t(2,-3,4)$ with $t=29/(4+9+16)=1$, giving $(2,-3,4)$."
+      "explanation": "The perpendicular from the origin to a plane runs along the normal of the plane.<br>For $2x-3y+4z=29$ the normal is $(2,-3,4)$.<br>So any point on this perpendicular is $(2t,-3t,4t)$ for some number $t$.<br>The foot also lies on the plane, so put it in the equation:<br>$2(2t)-3(-3t)+4(4t)=29$<br>$4t+9t+16t=29t=29$, so $t=1$.<br>Foot of the perpendicular $=(2,-3,4)$."
     },
     {
       "n": 18,
@@ -242,7 +242,7 @@
       ],
       "answer": 3,
       "chapter": "Probability",
-      "explanation": "$P(\\text{sum}\\le5)=10/36$, so $P(\\text{sum}>5)=1-10/36=26/36=13/18$."
+      "explanation": "Two dice give $6\\times 6=36$ equally likely outcomes.<br>It is shorter to count the opposite event, sum $\\le 5$, and use $P(A)=1-P(\\text{not }A)$.<br>Sum 2: 1 way. Sum 3: 2 ways. Sum 4: 3 ways. Sum 5: 4 ways.<br>Total $=1+2+3+4=10$ ways, so $P(\\text{sum}\\le 5)=\\dfrac{10}{36}$.<br>$P(\\text{sum more than }5)=1-\\dfrac{10}{36}=\\dfrac{26}{36}=\\dfrac{13}{18}$."
     },
     {
       "n": 19,
@@ -255,7 +255,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\dfrac{dy}{dx}=f'(x^2+2)\\cdot 2x$; at $x=1$, $=f'(3)\\cdot2=5\\cdot2=10$."
+      "explanation": "Chain rule: if $y=f(u)$ and $u$ is a function of $x$, then $\\dfrac{dy}{dx}=f'(u)\\times\\dfrac{du}{dx}$.<br>Here $u=x^2+2$, so $\\dfrac{du}{dx}=2x$.<br>$\\dfrac{dy}{dx}=f'(x^2+2)\\times 2x$<br>At $x=1$: $x^2+2=3$ and $2x=2$.<br>$\\dfrac{dy}{dx}=f'(3)\\times 2=5\\times 2=10$."
     },
     {
       "n": 20,
@@ -268,7 +268,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{3a\\sin^2\\theta\\cos\\theta}{-3a\\cos^2\\theta\\sin\\theta}=-\\tan\\theta$, so $1+\\tan^2\\theta=\\sec^2\\theta$."
+      "explanation": "When $x$ and $y$ are both given in terms of $\\theta$: $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$.<br>$\\dfrac{dx}{d\\theta}=3a\\cos^2\\theta\\times(-\\sin\\theta)=-3a\\cos^2\\theta\\sin\\theta$<br>$\\dfrac{dy}{d\\theta}=3a\\sin^2\\theta\\cos\\theta$<br>$\\dfrac{dy}{dx}=\\dfrac{3a\\sin^2\\theta\\cos\\theta}{-3a\\cos^2\\theta\\sin\\theta}=-\\dfrac{\\sin\\theta}{\\cos\\theta}=-\\tan\\theta$<br>$1+\\left(\\dfrac{dy}{dx}\\right)^2=1+\\tan^2\\theta=\\sec^2\\theta$, by the identity $\\sec^2\\theta=1+\\tan^2\\theta$."
     },
     {
       "n": 21,
@@ -281,7 +281,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "$\\dfrac{dy}{dx}=2x+\\dfrac{2}{x^3}$; at $x=-1$ this is $-4$, so slope of normal $=-1/(-4)=1/4$."
+      "explanation": "The slope of the tangent at a point is $\\dfrac{dy}{dx}$ there. The normal is perpendicular to the tangent, so slope of normal $=-\\dfrac{1}{dy/dx}$.<br>Write $y=x^2-x^{-2}$.<br>$\\dfrac{dy}{dx}=2x+2x^{-3}=2x+\\dfrac{2}{x^3}$<br>At $x=-1$: $\\dfrac{dy}{dx}=-2+\\dfrac{2}{-1}=-4$.<br>Slope of normal $=-\\dfrac{1}{-4}=\\dfrac14$.<br>The option $-4$ is the slope of the tangent, not of the normal."
     },
     {
       "n": 22,
@@ -294,7 +294,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "Differentiating $-(1+x^4)^{1/4}/x$ gives exactly $1/(x^2(1+x^4)^{3/4})$, so this is the antiderivative."
+      "explanation": "Method: take $x^4$ out of the bracket, then substitute.<br>$(x^4+1)^{3/4}=\\left[x^4\\left(1+\\dfrac{1}{x^4}\\right)\\right]^{3/4}=x^3\\left(1+x^{-4}\\right)^{3/4}$<br>So the integral is $\\int\\dfrac{x^{-5}}{(1+x^{-4})^{3/4}}\\,dx$.<br>Put $t=1+x^{-4}$. Then $dt=-4x^{-5}dx$, so $x^{-5}dx=-\\dfrac{dt}{4}$.<br>Integral $=-\\dfrac14\\int t^{-3/4}\\,dt=-\\dfrac14\\times\\dfrac{t^{1/4}}{1/4}+C=-t^{1/4}+C$<br>Now $t^{1/4}=\\left(\\dfrac{x^4+1}{x^4}\\right)^{1/4}=\\dfrac{(1+x^4)^{1/4}}{x}$.<br>Answer: $\\dfrac{-(1+x^4)^{1/4}}{x}+C$."
     },
     {
       "n": 23,
@@ -320,7 +320,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "$=\\cos15\\cos75-\\sin15\\sin75=\\cos(15+75)=\\cos90^\\circ=0$."
+      "explanation": "A $2\\times 2$ determinant is $\\begin{vmatrix}a & b\\\\ c & d\\end{vmatrix}=ad-bc$.<br>So the value is $\\cos15^\\circ\\cos75^\\circ-\\sin15^\\circ\\sin75^\\circ$.<br>Use $\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B$ with $A=15^\\circ$, $B=75^\\circ$.<br>Value $=\\cos(15^\\circ+75^\\circ)=\\cos90^\\circ=0$."
     },
     {
       "n": 25,
@@ -333,7 +333,7 @@
       ],
       "answer": 1,
       "chapter": "Probability",
-      "explanation": "He needs 6 forward & 5 backward steps (or 5 forward, 6 backward); $P={}^{11}C_6p^6q^5+{}^{11}C_5p^5q^6={}^{11}C_6(0.4\\cdot0.6)^5={}^{11}C_6(0.24)^5$."
+      "explanation": "Binomial distribution: the probability of exactly $r$ successes in $n$ trials is ${}^nC_r\\,p^rq^{n-r}$.<br>Here a success is a forward step, so $n=11$, $p=0.4$, $q=0.6$.<br>To end one step away, the forward and backward counts must differ by 1: either 6 forward and 5 backward, or 5 forward and 6 backward.<br>$P={}^{11}C_6\\,p^6q^5+{}^{11}C_5\\,p^5q^6$<br>Since ${}^{11}C_5={}^{11}C_6$, take out the common part: $P={}^{11}C_6\\,p^5q^5(p+q)$.<br>$p+q=1$, so $P={}^{11}C_6\\,(0.4\\times 0.6)^5={}^{11}C_6\\times(0.24)^5$."
     },
     {
       "n": 26,
@@ -346,7 +346,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "The integral equals $\\int_0^{\\pi/4}\\log(1+\\tan x)\\,dx$, a standard result equal to $\\dfrac{\\pi}{8}\\log2$."
+      "explanation": "Divide inside the log by $\\cos x$: $\\dfrac{\\sin x+\\cos x}{\\cos x}=1+\\tan x$. So $I=\\int_0^{\\pi/4}\\log(1+\\tan x)\\,dx$.<br>Property used: $\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$, with $a=\\dfrac{\\pi}{4}$.<br>$\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1-\\tan x}{1+\\tan x}$, so $1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{2}{1+\\tan x}$.<br>So $I=\\int_0^{\\pi/4}\\left[\\log2-\\log(1+\\tan x)\\right]dx=\\dfrac{\\pi}{4}\\log2-I$.<br>$2I=\\dfrac{\\pi}{4}\\log2$<br>$I=\\dfrac{\\pi}{8}\\log2$."
     },
     {
       "n": 27,
@@ -359,7 +359,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Integrals",
-      "explanation": "$y=8$ meets $y=x^3$ at $x=2$; area $=\\int_0^2(8-x^3)dx=[8x-x^4/4]_0^2=16-4=12$."
+      "explanation": "Area between two curves $=\\int_a^b(\\text{upper }y-\\text{lower }y)\\,dx$.<br>Find where they meet: $x^3=8$ gives $x=2$. The other boundary is $x=0$.<br>Between $x=0$ and $x=2$ the line $y=8$ is above the curve $y=x^3$.<br>Area $=\\int_0^2(8-x^3)\\,dx=\\left[8x-\\dfrac{x^4}{4}\\right]_0^2$<br>$=16-\\dfrac{16}{4}=16-4=12$ sq. units."
     },
     {
       "n": 28,
@@ -372,7 +372,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "A vector $x\\vec a+y\\vec b$ in the plane must have equal first and third components; only $4i-j+4k$ satisfies this, and its projection on $\\vec c$ has magnitude $1/\\sqrt3$."
+      "explanation": "Any vector in the plane of $\\vec a$ and $\\vec b$ can be written as $\\vec r=x\\vec a+y\\vec b$.<br>$\\vec r=(x+y)i+(2x-y)j+(x+y)k$<br>So the $i$ and $k$ components must be equal. Among the options only $4i-j+4k$ has this property.<br>Projection of $\\vec r$ on $\\vec c$ is $\\dfrac{\\vec r\\cdot\\vec c}{|\\vec c|}$, where $|\\vec c|=\\sqrt{1+1+1}=\\sqrt3$.<br>For $4i-j+4k$: $\\vec r\\cdot\\vec c=4(1)+(-1)(1)+4(-1)=-1$.<br>The projection has magnitude $\\dfrac{1}{\\sqrt3}$, as needed. The minus sign means it points opposite to $\\vec c$.<br>So the answer is $4i-j+4k$."
     },
     {
       "n": 29,
@@ -414,7 +414,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$g'(x)=x^{199}+x^{198}+\\cdots+x+1$; at $x=0$ only the constant term $1$ survives."
+      "explanation": "Power rule: $\\dfrac{d}{dx}(x^n)=nx^{n-1}$, and the derivative of a constant is $0$.<br>For each term, $\\dfrac{d}{dx}\\left(\\dfrac{x^n}{n}\\right)=\\dfrac{nx^{n-1}}{n}=x^{n-1}$.<br>The term $x$ gives $1$ and the constant $5$ gives $0$.<br>$g'(x)=x^{199}+x^{198}+x^{197}+\\cdots+x+1$<br>Put $x=0$: every term with $x$ becomes $0$ and only $1$ is left.<br>$g'(0)=1$."
     },
     {
       "n": 32,
@@ -440,7 +440,7 @@
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "explanation": "Standard limit $\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}=\\dfrac12$."
+      "explanation": "Two facts are used: $1-\\cos x=2\\sin^2\\dfrac{x}{2}$, and the standard limit $\\lim\\limits_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1$.<br>$\\dfrac{1-\\cos x}{x^2}=\\dfrac{2\\sin^2(x/2)}{x^2}$<br>Write $x^2=4\\left(\\dfrac{x}{2}\\right)^2$. The expression becomes $\\dfrac{2}{4}\\left(\\dfrac{\\sin(x/2)}{x/2}\\right)^2$.<br>As $x\\to0$, the bracket tends to $1$.<br>Limit $=\\dfrac12\\times 1^2=\\dfrac12$."
     },
     {
       "n": 34,
@@ -453,7 +453,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Continuity at $x=5$ requires $2k=3(5)-8=7\\Rightarrow k=7/2$."
+      "explanation": "A function is continuous at a point when the left limit, the right limit and the value there are all equal. The rule for $f$ changes at $x=5$, so check that point.<br>Left limit and value at $x=5$: $3(5)-8=15-8=7$.<br>Right limit at $x=5$: $2k$.<br>For continuity, $2k=7$.<br>$k=\\dfrac72$."
     },
     {
       "n": 35,
@@ -466,7 +466,7 @@
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "explanation": "$f(3.8)=28.88,\\ f(4)=32$; ratio $=\\dfrac{-3.12}{-0.2}=15.6$."
+      "explanation": "Put each number in $f(x)=2x^2$.<br>$f(3.8)=2\\times(3.8)^2=2\\times 14.44=28.88$<br>$f(4)=2\\times 4^2=32$<br>$\\dfrac{f(3.8)-f(4)}{3.8-4}=\\dfrac{28.88-32}{-0.2}=\\dfrac{-3.12}{-0.2}=15.6$<br>Quick way: $\\dfrac{2a^2-2b^2}{a-b}=2(a+b)$, so the value is $2(3.8+4)=2\\times 7.8=15.6$."
     },
     {
       "n": 36,
@@ -479,7 +479,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{-c/t^2}{c}=-\\dfrac{1}{t^2}$; at $t=2$, $=-1/4$."
+      "explanation": "When $x$ and $y$ are both given in terms of $t$: $\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$.<br>$x=ct$ gives $\\dfrac{dx}{dt}=c$.<br>$y=ct^{-1}$ gives $\\dfrac{dy}{dt}=-\\dfrac{c}{t^2}$.<br>$\\dfrac{dy}{dx}=\\dfrac{-c/t^2}{c}=-\\dfrac{1}{t^2}$<br>At $t=2$: $\\dfrac{dy}{dx}=-\\dfrac14$."
     },
     {
       "n": 37,
@@ -492,7 +492,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "$\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}=10\\Rightarrow \\dfrac{dr}{dt}=\\dfrac{10}{4\\pi(225)}=\\dfrac{1}{90\\pi}$."
+      "explanation": "Volume of a sphere: $V=\\dfrac43\\pi r^3$, where $r$ is the radius.<br>Differentiate with respect to time $t$ using the chain rule: $\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$.<br>Given: $\\dfrac{dV}{dt}=10$ cm$^3$/sec and $r=15$ cm.<br>$10=4\\pi(15)^2\\dfrac{dr}{dt}=900\\pi\\dfrac{dr}{dt}$<br>$\\dfrac{dr}{dt}=\\dfrac{10}{900\\pi}=\\dfrac{1}{90\\pi}$ cm/sec."
     },
     {
       "n": 38,
@@ -505,7 +505,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "$\\dfrac{\\sin^2x}{1+\\cos x}=1-\\cos x$, so the integral is $x-\\sin x+C$."
+      "explanation": "Use the identity $\\sin^2x=1-\\cos^2x$ and factorise it.<br>$\\sin^2x=(1-\\cos x)(1+\\cos x)$<br>So $\\dfrac{\\sin^2x}{1+\\cos x}=\\dfrac{(1-\\cos x)(1+\\cos x)}{1+\\cos x}=1-\\cos x$.<br>$\\int(1-\\cos x)\\,dx=x-\\sin x+C$, because $\\int\\cos x\\,dx=\\sin x$."
     },
     {
       "n": 39,
@@ -518,7 +518,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "$\\dfrac{1+\\sin x}{1+\\cos x}=\\tan(x/2)+\\dfrac12\\sec^2(x/2)=f(x)+f'(x)$ with $f(x)=\\tan(x/2)$, so $\\int e^x[f+f']dx=e^x\\tan(x/2)+C$."
+      "explanation": "Formula: $\\int e^x\\left[f(x)+f'(x)\\right]dx=e^xf(x)+C$. So we write the bracket as a function plus its derivative.<br>Half-angle identities: $1+\\cos x=2\\cos^2\\dfrac{x}{2}$ and $\\sin x=2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}$.<br>$\\dfrac{1+\\sin x}{1+\\cos x}=\\dfrac{1}{2\\cos^2(x/2)}+\\dfrac{2\\sin(x/2)\\cos(x/2)}{2\\cos^2(x/2)}$<br>$=\\dfrac12\\sec^2\\dfrac{x}{2}+\\tan\\dfrac{x}{2}$<br>Take $f(x)=\\tan\\dfrac{x}{2}$. Then $f'(x)=\\dfrac12\\sec^2\\dfrac{x}{2}$, which is the other term.<br>So the integral is $e^x\\tan\\left(\\dfrac{x}{2}\\right)+C$."
     },
     {
       "n": 40,
@@ -531,7 +531,7 @@
       ],
       "answer": 3,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$1-\\omega+\\omega^2=-2\\omega$ and $1+\\omega-\\omega^2=-2\\omega^2$ (using $1+\\omega+\\omega^2=0$); product $=4\\omega^3=4$."
+      "explanation": "Cube roots of unity satisfy $1+\\omega+\\omega^2=0$ and $\\omega^3=1$.<br>From the first, $1+\\omega^2=-\\omega$ and $1+\\omega=-\\omega^2$.<br>First bracket: $(1+\\omega^2)-\\omega=-\\omega-\\omega=-2\\omega$<br>Second bracket: $(1+\\omega)-\\omega^2=-\\omega^2-\\omega^2=-2\\omega^2$<br>Product $=(-2\\omega)(-2\\omega^2)=4\\omega^3=4\\times 1=4$."
     },
     {
       "n": 41,
@@ -544,7 +544,7 @@
       ],
       "answer": 3,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "LHS $=\\dfrac{\\pi}{4}-\\tan^{-1}x$, so $\\dfrac{\\pi}{4}-\\tan^{-1}x=\\dfrac12\\tan^{-1}x\\Rightarrow\\tan^{-1}x=\\dfrac{\\pi}{6}\\Rightarrow x=\\dfrac{1}{\\sqrt3}$."
+      "explanation": "Formula: $\\tan^{-1}\\left(\\dfrac{a-b}{1+ab}\\right)=\\tan^{-1}a-\\tan^{-1}b$, valid here for $a=1$, $b=x$ and $x\\gt 0$.<br>So $\\tan^{-1}\\left(\\dfrac{1-x}{1+x}\\right)=\\tan^{-1}1-\\tan^{-1}x=\\dfrac{\\pi}{4}-\\tan^{-1}x$.<br>The equation becomes $\\dfrac{\\pi}{4}-\\tan^{-1}x=\\dfrac12\\tan^{-1}x$.<br>$\\dfrac{\\pi}{4}=\\dfrac32\\tan^{-1}x$<br>$\\tan^{-1}x=\\dfrac{\\pi}{4}\\times\\dfrac23=\\dfrac{\\pi}{6}$<br>$x=\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}$."
     },
     {
       "n": 42,
@@ -557,7 +557,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "Subtracting the equations gives $(a-3)z=b-10$; for no solution, $a=3$ but $b\\ne10$."
+      "explanation": "A system has no solution when the equations contradict each other, for example when they lead to $0=$ a non-zero number.<br>The second and third equations both start with $x+2y$, so subtract the second from the third:<br>$(x+2y+az)-(x+2y+3z)=b-10$<br>$(a-3)z=b-10$<br>If $a\\ne 3$, we can divide and find $z$, so a solution exists.<br>If $a=3$, the left side is $0$, so we get $0=b-10$. This is impossible when $b\\ne 10$.<br>So there is no solution when $a=3,\\ b\\ne 10$."
     },
     {
       "n": 43,
@@ -570,7 +570,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "$\\tan1^\\circ+\\cot1^\\circ=\\dfrac{1}{\\sin1^\\circ\\cos1^\\circ}=\\dfrac{2}{\\sin2^\\circ}$."
+      "explanation": "Rule: $\\tan(90^\\circ-\\theta)=\\cot\\theta$, so $\\tan89^\\circ=\\cot1^\\circ$.<br>$\\tan1^\\circ+\\cot1^\\circ=\\dfrac{\\sin1^\\circ}{\\cos1^\\circ}+\\dfrac{\\cos1^\\circ}{\\sin1^\\circ}$<br>$=\\dfrac{\\sin^2 1^\\circ+\\cos^2 1^\\circ}{\\sin1^\\circ\\cos1^\\circ}=\\dfrac{1}{\\sin1^\\circ\\cos1^\\circ}$<br>Double angle formula: $\\sin2\\theta=2\\sin\\theta\\cos\\theta$, so $\\sin1^\\circ\\cos1^\\circ=\\dfrac{\\sin2^\\circ}{2}$.<br>The value is $\\dfrac{2}{\\sin(2^\\circ)}$."
     },
     {
       "n": 44,
@@ -583,7 +583,7 @@
       ],
       "answer": 0,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "Comparing coefficients gives $A=1, B=0, C=2$; so $\\text{cosec}^{-1}1+\\cot^{-1}(\\infty)+\\sec^{-1}2=\\dfrac{\\pi}{2}+0+\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{6}$."
+      "explanation": "First find $A,B,C$ by partial fractions. Note that $x^3+x=x(x^2+1)$. Multiply both sides by it:<br>$(x+1)^2=A(x^2+1)+(Bx+C)x$<br>$x^2+2x+1=(A+B)x^2+Cx+A$<br>Compare coefficients: $A=1$, $C=2$, and $A+B=1$ gives $B=0$.<br>Now the angles. $\\text{cosec}^{-1}\\left(\\dfrac1A\\right)=\\text{cosec}^{-1}1=\\dfrac{\\pi}{2}$.<br>$\\cot^{-1}\\left(\\dfrac1B\\right)$ is taken as $\\tan^{-1}B=\\tan^{-1}0=0$. (As $B\\to0$ from the positive side, $\\dfrac1B\\to\\infty$ and $\\cot^{-1}$ tends to $0$.)<br>$\\sec^{-1}2=\\dfrac{\\pi}{3}$, because $\\cos\\dfrac{\\pi}{3}=\\dfrac12$.<br>Sum $=\\dfrac{\\pi}{2}+0+\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{6}$."
     },
     {
       "n": 45,
@@ -596,7 +596,7 @@
       ],
       "answer": 0,
       "chapter": "Permutations and Combinations",
-      "explanation": "For $n\\ge4$, $n!$ is divisible by 12, so the remainder is that of $1!+2!+3!=9$."
+      "explanation": "$n!$ means $1\\times2\\times3\\times\\cdots\\times n$.<br>$4!=24=12\\times 2$, so $4!$ is divisible by 12.<br>Every larger factorial contains $4!$ as a factor (for example $5!=5\\times4!$). So $4!,5!,\\ldots,11!$ all leave remainder $0$.<br>Only the first three terms matter: $1!+2!+3!=1+2+6=9$.<br>$9$ is less than $12$, so the remainder is $9$."
     },
     {
       "n": 46,
@@ -609,7 +609,7 @@
       ],
       "answer": 2,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "$2\\sin^{-1}x+\\cos^{-1}x=\\sin^{-1}x+\\dfrac{\\pi}{2}$, and $\\sin^{-1}x\\in[-\\pi/2,\\pi/2]$, so the expression ranges over $[0,\\pi]$."
+      "explanation": "Rule: $\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$.<br>Split the expression: $2\\sin^{-1}x+\\cos^{-1}x=\\sin^{-1}x+(\\sin^{-1}x+\\cos^{-1}x)=\\sin^{-1}x+\\dfrac{\\pi}{2}$.<br>The principal values of $\\sin^{-1}x$ satisfy $-\\dfrac{\\pi}{2}\\le\\sin^{-1}x\\le\\dfrac{\\pi}{2}$.<br>Add $\\dfrac{\\pi}{2}$ to every part: $0\\le\\sin^{-1}x+\\dfrac{\\pi}{2}\\le\\pi$.<br>So $\\alpha=0,\\ \\beta=\\pi$."
     },
     {
       "n": 47,
@@ -622,7 +622,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "$A^2=\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$."
+      "explanation": "$A^2=A\\times A$. Each entry of the product is a row of the first matrix multiplied by a column of the second, term by term, and added.<br>Row 1, column 1: $0\\times0+1\\times1=1$<br>Row 1, column 2: $0\\times1+1\\times0=0$<br>Row 2, column 1: $1\\times0+0\\times1=0$<br>Row 2, column 2: $1\\times1+0\\times0=1$<br>So $A^2=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$, the identity matrix.<br>Squaring each entry separately is a common mistake. It gives the wrong option (1)."
     },
     {
       "n": 48,
@@ -635,7 +635,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$[x]$ is discontinuous only at integers; $1.5$ is not an integer, so it is continuous there."
+      "explanation": "$[x]$ is the greatest integer less than or equal to $x$. For example, $[1.5]=1$ and $[2]=2$.<br>At every integer the value jumps by 1. At $x=1$, the left limit is $0$ but the right limit is $1$. So $[x]$ is not continuous at $4$, $-2$ or $1$.<br>Between two integers the value stays constant. For all $x$ near $1.5$, $[x]=1$.<br>So the left limit, the right limit and the value at $1.5$ are all $1$, and $f$ is continuous at $1.5$."
     },
     {
       "n": 49,
@@ -648,7 +648,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$y=\\log(1-x^2)-\\log(1+x^2)$, so $\\dfrac{dy}{dx}=\\dfrac{-2x}{1-x^2}-\\dfrac{2x}{1+x^2}=\\dfrac{-4x}{1-x^4}$."
+      "explanation": "Log rule: $\\log\\left(\\dfrac{a}{b}\\right)=\\log a-\\log b$. Derivative: $\\dfrac{d}{dx}\\log u=\\dfrac{1}{u}\\times\\dfrac{du}{dx}$.<br>$y=\\log(1-x^2)-\\log(1+x^2)$<br>$\\dfrac{dy}{dx}=\\dfrac{-2x}{1-x^2}-\\dfrac{2x}{1+x^2}$<br>Take the common denominator $(1-x^2)(1+x^2)=1-x^4$:<br>$\\dfrac{dy}{dx}=\\dfrac{-2x(1+x^2)-2x(1-x^2)}{1-x^4}$<br>$=\\dfrac{-2x-2x^3-2x+2x^3}{1-x^4}=\\dfrac{-4x}{1-x^4}$."
     },
     {
       "n": 50,
@@ -661,7 +661,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "These are the real and imaginary parts of $z^3=\\text{const}$-type families, which are known to be mutually orthogonal, so the curves cut at right angles."
+      "explanation": "Two curves cut at right angles when the product of their slopes at the common point is $-1$, that is $m_1m_2=-1$.<br>First curve, $x^3-3xy^2+2=0$. Differentiate: $3x^2-3y^2-6xy\\dfrac{dy}{dx}=0$.<br>So $m_1=\\dfrac{3x^2-3y^2}{6xy}=\\dfrac{x^2-y^2}{2xy}$.<br>Second curve, $3x^2y-y^3=2$. Differentiate: $6xy+3x^2\\dfrac{dy}{dx}-3y^2\\dfrac{dy}{dx}=0$.<br>So $m_2=\\dfrac{-6xy}{3x^2-3y^2}=\\dfrac{-2xy}{x^2-y^2}$.<br>$m_1m_2=\\dfrac{x^2-y^2}{2xy}\\times\\dfrac{-2xy}{x^2-y^2}=-1$<br>So the curves cut at right angle."
     },
     {
       "n": 51,
@@ -674,7 +674,7 @@
       ],
       "answer": 0,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$x^2-8x+17=(x-4)^2+1$, whose minimum value is $1$."
+      "explanation": "Method: complete the square, then use the fact that the square of a real number is never negative.<br>Half of $8$ is $4$, and $4^2=16$.<br>$x^2-8x+17=(x^2-8x+16)+1=(x-4)^2+1$<br>The least value of $(x-4)^2$ is $0$, when $x=4$.<br>So the minimum value is $0+1=1$."
     },
     {
       "n": 52,
@@ -687,7 +687,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "$\\dfrac{1}{1+\\cos2x}=\\dfrac{1}{2\\cos^2x}$, so the integral is $\\dfrac12[\\tan x]_{-\\pi/4}^{\\pi/4}=\\dfrac12(1-(-1))=1$."
+      "explanation": "Identity: $1+\\cos2x=2\\cos^2x$.<br>So $\\dfrac{1}{1+\\cos2x}=\\dfrac{1}{2\\cos^2x}=\\dfrac12\\sec^2x$.<br>Since $\\int\\sec^2x\\,dx=\\tan x$, the integral is $\\dfrac12\\left[\\tan x\\right]_{-\\pi/4}^{\\pi/4}$.<br>$\\tan\\dfrac{\\pi}{4}=1$ and $\\tan\\left(-\\dfrac{\\pi}{4}\\right)=-1$.<br>Value $=\\dfrac12\\left[1-(-1)\\right]=\\dfrac12\\times 2=1$."
     },
     {
       "n": 53,
@@ -700,7 +700,7 @@
       ],
       "answer": 1,
       "chapter": "Differential Equations",
-      "explanation": "The family $(x-h)^2+(y-k)^2=a^2$ has two arbitrary constants $h,k$, so the order of its differential equation is 2."
+      "explanation": "Rule: the order of the differential equation of a family of curves equals the number of independent arbitrary constants in its equation.<br>A circle with centre $(h,k)$ and radius $a$ is $(x-h)^2+(y-k)^2=a^2$.<br>The radius $a$ is given, so it is fixed and is not an arbitrary constant.<br>The centre can be anywhere, so $h$ and $k$ are the arbitrary constants. There are 2 of them.<br>We must differentiate twice to remove both, so the order is 2."
     },
     {
       "n": 54,
@@ -713,7 +713,7 @@
       ],
       "answer": 3,
       "chapter": "Differential Equations",
-      "explanation": "This is linear with I.F. $x^2$: $yx^2=\\int x^3\\,dx=\\dfrac{x^4}{4}+C_1$, giving $y=\\dfrac{x^4+4C_1}{4x^2}$, matching option (4)."
+      "explanation": "Linear differential equation: $\\dfrac{dy}{dx}+Py=Q$, where $P$ and $Q$ depend on $x$ only. Its integrating factor is I.F. $=e^{\\int P\\,dx}$ and its solution is $y\\times\\text{I.F.}=\\int Q\\times\\text{I.F.}\\,dx+C$.<br>Divide the given equation by $x$: $\\dfrac{dy}{dx}+\\dfrac{2}{x}y=x$. So $P=\\dfrac2x$ and $Q=x$.<br>I.F. $=e^{\\int\\frac2x dx}=e^{2\\log x}=x^2$<br>$yx^2=\\int x\\times x^2\\,dx=\\int x^3\\,dx=\\dfrac{x^4}{4}+C_1$<br>$yx^2=\\dfrac{x^4+4C_1}{4}$. Write the constant $4C_1$ as $C$.<br>$y=\\dfrac{x^4+C}{4x^2}$."
     },
     {
       "n": 55,
@@ -726,7 +726,7 @@
       ],
       "answer": 3,
       "chapter": "Trigonometric Functions",
-      "explanation": "Dividing sum-to-product forms gives $\\tan\\left(\\dfrac{x+y}{2}\\right)=\\dfrac12$, so $\\tan(x+y)=\\dfrac{2(1/2)}{1-(1/2)^2}=\\dfrac43$."
+      "explanation": "Sum to product formulas:<br>$\\sin x+\\sin y=2\\sin\\dfrac{x+y}{2}\\cos\\dfrac{x-y}{2}=\\dfrac12$<br>$\\cos x+\\cos y=2\\cos\\dfrac{x+y}{2}\\cos\\dfrac{x-y}{2}=1$<br>Divide the first by the second. The factor $2\\cos\\dfrac{x-y}{2}$ cancels: $\\tan\\dfrac{x+y}{2}=\\dfrac12$.<br>Double angle formula: $\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}$ with $\\theta=\\dfrac{x+y}{2}$.<br>$\\tan(x+y)=\\dfrac{2\\times\\frac12}{1-\\frac14}=\\dfrac{1}{3/4}=\\dfrac43$."
     },
     {
       "n": 56,
@@ -739,7 +739,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "$|A|=\\alpha^2-4$; $|A|^3=27\\Rightarrow|A|=3\\Rightarrow\\alpha^2=7\\Rightarrow\\alpha=\\pm\\sqrt7$."
+      "explanation": "Rule: $|A^n|=|A|^n$, because the determinant of a product is the product of the determinants.<br>So $|A^3|=|A|^3=27$, which gives $|A|=3$.<br>Now find $|A|$ from the matrix: $|A|=\\alpha\\times\\alpha-2\\times2=\\alpha^2-4$.<br>$\\alpha^2-4=3$<br>$\\alpha^2=7$, so $\\alpha=\\pm\\sqrt7$."
     },
     {
       "n": 57,
@@ -752,7 +752,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "$P=x^2-1$ and $Q=x^3-3x+2$, so $\\dfrac{dQ}{dx}=3x^2-3=3(x^2-1)=3P$."
+      "explanation": "Expand both determinants, then differentiate $Q$.<br>$P=x\\times x-1\\times1=x^2-1$<br>Expand $Q$ along the first row: $Q=x(x^2-1)-1(x-1)+1(1-x)$<br>$=x^3-x-x+1+1-x=x^3-3x+2$<br>$\\dfrac{dQ}{dx}=3x^2-3=3(x^2-1)$<br>Since $x^2-1=P$, $\\dfrac{dQ}{dx}=3P$."
     },
     {
       "n": 58,
@@ -765,7 +765,7 @@
       ],
       "answer": 2,
       "chapter": "Straight Lines",
-      "explanation": "Perpendicular slope $=1/3$; line: $y-2=\\dfrac13(x-2)$. At $x=0$, $y=\\dfrac43$."
+      "explanation": "Two lines are perpendicular when the product of their slopes is $-1$.<br>Given line: $y=-3x+3$, so its slope is $-3$.<br>Slope of the required line $=-\\dfrac{1}{-3}=\\dfrac13$.<br>Point-slope form $y-y_1=m(x-x_1)$ through $(2,2)$: $y-2=\\dfrac13(x-2)$.<br>The y-intercept is the value of $y$ when $x=0$:<br>$y=2-\\dfrac23=\\dfrac43$."
     },
     {
       "n": 59,
@@ -778,7 +778,7 @@
       ],
       "answer": 3,
       "chapter": "Relations and Functions",
-      "explanation": "$f$ is not defined at $x=0$ even though the domain is stated as all of $R$, so $f$ is not a valid function as defined."
+      "explanation": "For $f: R\\to R$ to be a function, every real number $x$ must have a value $f(x)$ in $R$.<br>Here $x=0$ is in the domain $R$, but $f(0)=\\dfrac10$ has no meaning.<br>So $f$ is not defined on the whole of $R$, and it is not a function from $R$ to $R$.<br>One-one, onto and bijective are properties of functions, so they cannot be used here. $\\dfrac1x$ would be one-one if $0$ were removed from the domain, which is why option (1) is tempting."
     },
     {
       "n": 60,
@@ -791,7 +791,7 @@
       ],
       "answer": 2,
       "chapter": "Linear Inequalities",
-      "explanation": "Since $|x+4|>0$ for $x\\ne-4$, the inequality reduces to $(x+7)(x-1)<0$, i.e. $-7\\lt x<1$, excluding $x=-4$: $(-7,-4)\\cup(-4,1)$."
+      "explanation": "A fraction with a positive denominator is negative only when its numerator is negative.<br>The denominator $|x+4|$ is a modulus, so it is positive for every $x$ except $x=-4$. At $x=-4$ it is $0$, so the fraction is not defined there.<br>So we need $x^2+6x-7\\lt 0$ with $x\\ne-4$.<br>Factorise: $(x+7)(x-1)\\lt 0$.<br>The product is negative between the roots $-7$ and $1$, so $-7\\lt x\\lt 1$.<br>Remove $x=-4$, which lies inside this interval: $(-7,-4)\\cup(-4,1)$."
     }
   ]
 }

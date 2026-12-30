@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>E$_K$ = -13.6 eV, E$_P$ = 27.2 eV, E$_T$ = 13.6 eV</li><li>E$_K$ = 13.6 eV, E$_P$ = -27.2 eV, E$_T$ = -13.6 eV</li><li>E$_K$ = -27.2 eV, E$_P$ = -13.6 eV, E$_T$ = 13.6 eV</li><li>E$_K$ = 13.6 eV, E$_P$ = -6.8 eV, E$_T$ = -13.6 eV</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> E$_K$ = 13.6 eV, E$_P$ = -27.2 eV, E$_T$ = -13.6 eV</p>
-<div>For the first Bohr orbit of hydrogen, total energy E$_T$ = -13.6 eV, kinetic energy E$_K$ = -E$_T$ = 13.6 eV, and potential energy E$_P$ = 2E$_T$ = -27.2 eV.</div>
+<div>For an electron at distance $r$ from the hydrogen nucleus:<br>$E_K = \dfrac{e^2}{8\pi\epsilon_0r}$, $E_P = -\dfrac{e^2}{4\pi\epsilon_0r}$, $E_T = E_K + E_P = -\dfrac{e^2}{8\pi\epsilon_0r}$<br>So $E_K = -E_T$ and $E_P = 2E_T$.<br>Potential energy with $r = 5.3\times10^{-11}$ m: $E_P = -\dfrac{9\times10^9\times1.6\times10^{-19}}{5.3\times10^{-11}}$ eV $\approx -27.2$ eV<br>E$_K$ is half of this in size and positive: E$_K$ = 13.6 eV<br>E$_T$ = 13.6 - 27.2 = -13.6 eV<br>Quick check: kinetic energy is always positive, and the total energy of a bound electron is negative.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>2r</li><li>8r</li><li>4r</li><li>$2\sqrt2\,r$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 4r</p>
-<div>Bohr radius $r_n \propto n^2$, so for $n=2$, $r_2 = 4r_1 = 4r$.</div>
+<div>Radius of the $n$th Bohr orbit: $r_n=n^2r_1$, where $n$ is the orbit number and $r_1$ is the radius of the first orbit (for the same atom).<br>So the radius is proportional to $n^2$.<br>Given $r_1=r$.<br>For the second orbit, $n=2$: $r_2=2^2\times r=4r$.<br>The option $2r$ comes from forgetting to square $n$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>4 d</li><li>2 d</li><li>$\dfrac{d}{2}$</li><li>$\dfrac{d}{4}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{d}{4}$</p>
-<div>The distance of closest approach $d\propto\dfrac{1}{v^2}$, so doubling v reduces d to $\dfrac{d}{4}$.</div>
+<div>At the distance of closest approach $d$, the alpha particle stops for a moment. All its kinetic energy has become electrostatic potential energy.<br>$\dfrac12mv^2=\dfrac{1}{4\pi\varepsilon_0}\dfrac{(2e)(Ze)}{d}$, where $2e$ is the charge of the alpha particle and $Ze$ is the charge of the nucleus.<br>So $d=\dfrac{1}{4\pi\varepsilon_0}\dfrac{4Ze^2}{mv^2}$, which means $d\propto\dfrac{1}{v^2}$.<br>When $v$ becomes $2v$: $\dfrac{d'}{d}=\left(\dfrac{v}{2v}\right)^2=\dfrac14$<br>$d'=\dfrac{d}{4}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>is always 90°</li><li>decreases</li><li>increases</li><li>remains the same</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> decreases</p>
-<div>A larger impact parameter means the alpha particle passes farther from the nucleus, experiencing weaker repulsion and hence smaller deflection (scattering angle decreases).</div>
+<div>The impact parameter $b$ is the perpendicular distance between the initial path of the alpha particle and the centre of the nucleus.<br>The nucleus repels the alpha particle with a Coulomb force $F\propto\dfrac{1}{r^2}$, where $r$ is the distance between them.<br>If $b$ is large, the particle passes far from the nucleus. The force is weak, so it bends only a little.<br>If $b$ is nearly zero, the collision is head-on and the particle turns back by nearly $180°$.<br>So as the impact parameter increases, the scattering angle decreases.</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>8.57 $\times$ 10$^{64}$</li><li>5.98 $\times$ 10$^{86}$</li><li>2.57 $\times$ 10$^{74}$</li><li>2.57 $\times$ 10$^{38}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 2.57 $\times$ 10$^{74}$</p>
-<div>Angular momentum $L=mvr=6\times10^{24}\times3\times10^4\times1.5\times10^{11}=2.7\times10^{40}$ kg m$^2$ s$^{-1}$. Using $L=n\hbar$, $n=L/\hbar \approx 2.7\times10^{40}/1.05\times10^{-34}\approx 2.57\times10^{74}$.</div>
+<div>Bohr's quantum condition: $mvr=\dfrac{nh}{2\pi}$<br>Here $m$ = mass, $v$ = speed, $r$ = orbit radius, $n$ = quantum number, $h=6.6\times10^{-34}$ J s (Planck's constant).<br>Angular momentum: $mvr=6\times10^{24}\times3\times10^4\times1.5\times10^{11}=2.7\times10^{40}$ kg m$^2$ s$^{-1}$<br>$\dfrac{h}{2\pi}=\dfrac{6.6\times10^{-34}}{2\times3.14}\approx1.05\times10^{-34}$ J s<br>$n=\dfrac{mvr}{h/2\pi}=\dfrac{2.7\times10^{40}}{1.05\times10^{-34}}$<br>$n\approx2.57\times10^{74}$</div>
 </div></details>
 </article>
 </section>

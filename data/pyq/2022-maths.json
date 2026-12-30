@@ -17,7 +17,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "By chain rule, d/dx[f(f(f(x)))] at x=1 = f'(1)·f'(1)·f'(1) = 27 (since f(1)=1 repeatedly). d/dx[(f(x))^2] at x=1 = 2f(1)f'(1) = 6. Total = 27+6 = 33."
+      "explanation": "Chain rule: the derivative of $f(g(x))$ is $f'(g(x))\\cdot g'(x)$. Differentiate the outer function first, then multiply by the derivative of the inner one.<br>First part: $\\frac{d}{dx}f(f(f(x))) = f'(f(f(x)))\\cdot f'(f(x))\\cdot f'(x)$<br>At $x=1$, $f(1)=1$, so $f(f(1))=1$ also. Every bracket becomes $f'(1)$.<br>First part $= 3\\times3\\times3 = 27$<br>Second part: $\\frac{d}{dx}(f(x))^2 = 2f(x)f'(x)$, which at $x=1$ is $2\\times1\\times3 = 6$<br>Total $= 27+6 = 33$"
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Using logarithmic differentiation, at $x=\\frac{\\pi}{2}$: derivative of $x^{\\sin x}$ works out to 1, and derivative of $(\\sin x)^x$ works out to 0, giving dy/dx = 1."
+      "explanation": "When both the base and the power contain $x$, use logarithmic differentiation: take log of both sides, then differentiate.<br>Let $u=x^{\\sin x}$. Then $\\log u=\\sin x\\log x$, so $\\frac{du}{dx}=x^{\\sin x}\\left[\\cos x\\log x+\\frac{\\sin x}{x}\\right]$<br>At $x=\\frac{\\pi}{2}$, $\\sin x=1$ and $\\cos x=0$: $\\frac{du}{dx}=\\frac{\\pi}{2}\\left[0+\\frac{2}{\\pi}\\right]=1$<br>Let $v=(\\sin x)^x$. Then $\\log v=x\\log(\\sin x)$, so $\\frac{dv}{dx}=(\\sin x)^x\\left[\\log(\\sin x)+x\\cot x\\right]$<br>At $x=\\frac{\\pi}{2}$, $\\log 1=0$ and $\\cot\\frac{\\pi}{2}=0$: $\\frac{dv}{dx}=1\\times[0+0]=0$<br>$\\frac{dy}{dx}=\\frac{du}{dx}+\\frac{dv}{dx}=1+0=1$"
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "$|A_n| = (1-n)^2 - n^2 = 1-2n$. Summing n=1 to 2021: $2021 - 2\\cdot\\frac{2021\\cdot2022}{2} = 2021 - 2021\\cdot2022 = -(2021)^2$."
+      "explanation": "For a $2\\times2$ matrix with rows $(a, b)$ and $(c, d)$, the determinant is $ad-bc$.<br>$|A_n|=(1-n)^2-n^2=1-2n+n^2-n^2=1-2n$<br>Add these from $n=1$ to $n=2021$: sum $=2021-2(1+2+\\dots+2021)$<br>Sum of the first $N$ natural numbers is $\\frac{N(N+1)}{2}$, so $1+2+\\dots+2021=\\frac{2021\\times2022}{2}$<br>Sum $=2021-2021\\times2022=2021(1-2022)$<br>$=2021\\times(-2021)=-(2021)^2$"
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\frac{dy}{dx} = 2x\\tan^{-1}x + (1+x^2)\\cdot\\frac{1}{1+x^2} - 1 = 2x\\tan^{-1}x + 1 - 1 = 2x\\tan^{-1}x$."
+      "explanation": "Product rule: $\\frac{d}{dx}(uv)=u'v+uv'$. Also $\\frac{d}{dx}\\tan^{-1}x=\\frac{1}{1+x^2}$.<br>Take $u=1+x^2$ and $v=\\tan^{-1}x$, so $u'=2x$ and $v'=\\frac{1}{1+x^2}$<br>$\\frac{dy}{dx}=2x\\tan^{-1}x+(1+x^2)\\cdot\\frac{1}{1+x^2}-1$<br>$=2x\\tan^{-1}x+1-1$<br>$=2x\\tan^{-1}x$"
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "dy/dx = (cosθ-sinθ)/(sinθ+cosθ). Since x=y=1 forces tanθ=1 i.e. θ=π/4, dy/dx = (cos45°-sin45°)/(sin45°+cos45°) = 0."
+      "explanation": "When $x$ and $y$ are both given in terms of a parameter $\\theta$, $\\frac{dy}{dx}=\\frac{dy/d\\theta}{dx/d\\theta}$.<br>By the product rule, $\\frac{dx}{d\\theta}=e^\\theta\\sin\\theta+e^\\theta\\cos\\theta=x+y$<br>$\\frac{dy}{d\\theta}=e^\\theta\\cos\\theta-e^\\theta\\sin\\theta=y-x$<br>So $\\frac{dy}{dx}=\\frac{y-x}{y+x}$<br>Put $x=1$, $y=1$: $\\frac{dy}{dx}=\\frac{1-1}{1+1}=0$<br>Note: the point $(1,1)$ does not lie exactly on this curve. The question means a point where $x = y$, and the formula gives $0$ at any such point."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Let $L = \\sqrt{xL}$ (infinite nested radical), giving $L=x$, so $y=e^x$ and $y''=e^x$. At $x=\\ln 3$, $y''=e^{\\ln 3}=3$."
+      "explanation": "The root repeats without end, so the part inside it is the same expression again.<br>Let $L=\\sqrt{x\\sqrt{x\\sqrt{x\\cdots}}}$. Then $L=\\sqrt{xL}$<br>Square both sides: $L^2=xL$. Since $L\\ne0$, divide by $L$ to get $L=x$<br>So $y=e^x$. The derivative of $e^x$ is $e^x$, so $\\frac{dy}{dx}=e^x$ and $\\frac{d^2y}{dx^2}=e^x$<br>Use $e^{\\log_e a}=a$. At $x=\\log_e3$, $\\frac{d^2y}{dx^2}=e^{\\log_e3}=3$"
     },
     {
       "n": 7,
@@ -95,7 +95,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "$\\int_0^8[x]\\,dx = \\sum_{k=0}^{7}k\\cdot1 = 0+1+\\dots+7 = 28$."
+      "explanation": "$[x]$ is the greatest integer less than or equal to $x$. So it stays constant between two integers: $[x]=k$ for $k\\le x\\lt k+1$.<br>Split the integral from 0 to 8 into 8 pieces of width 1.<br>On $[0,1)$ the value is 0, on $[1,2)$ it is 1, and so on up to 7 on $[7,8)$.<br>Each piece gives (value) $\\times$ (width) $=k\\times1$<br>$\\int_0^8[x]\\,dx=0+1+2+3+4+5+6+7=28$<br>Quick way: $\\int_0^n[x]\\,dx=\\frac{n(n-1)}{2}=\\frac{8\\times7}{2}=28$"
     },
     {
       "n": 8,
@@ -108,7 +108,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Put $u=\\sin\\theta$: $\\int_0^1 u^{1/2}(1-u^2)\\,du = \\frac{2}{3}-\\frac{2}{7} = \\frac{8}{21}$."
+      "explanation": "Use substitution. There is an odd power of $\\cos\\theta$, so keep one $\\cos\\theta$ aside and use $\\cos^2\\theta=1-\\sin^2\\theta$.<br>$\\cos^3\\theta\\,d\\theta=(1-\\sin^2\\theta)\\cos\\theta\\,d\\theta$<br>Put $u=\\sin\\theta$, so $du=\\cos\\theta\\,d\\theta$. Limits: $\\theta=0$ gives $u=0$, and $\\theta=\\frac{\\pi}{2}$ gives $u=1$<br>Integral $=\\int_0^1u^{1/2}(1-u^2)\\,du=\\int_0^1(u^{1/2}-u^{5/2})\\,du$<br>Use $\\int u^n\\,du=\\frac{u^{n+1}}{n+1}$: $\\left[\\frac{2}{3}u^{3/2}-\\frac{2}{7}u^{7/2}\\right]_0^1=\\frac23-\\frac27$<br>$=\\frac{14-6}{21}=\\frac{8}{21}$"
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "At x=0, y=1. Implicit differentiation gives y' = -y/(e^y+x) = -1/e, and differentiating again gives y'' = 1/e^2."
+      "explanation": "Use implicit differentiation: differentiate every term with respect to $x$, treating $y$ as a function of $x$.<br>Find $y$ first. At $x=0$: $e^y+0=e$, so $y=1$<br>Differentiate once: $e^yy'+xy'+y=0$<br>Put $x=0$, $y=1$: $ey'+1=0$, so $y'=-\\frac1e$<br>Differentiate again: $e^y(y')^2+e^yy''+xy''+y'+y'=0$<br>Put $x=0$, $y=1$, $y'=-\\frac1e$: $e\\cdot\\frac{1}{e^2}+ey''-\\frac2e=0$<br>$ey''=\\frac2e-\\frac1e=\\frac1e$, so $y''=\\frac{1}{e^2}$<br>The ordered pair is $\\left(\\frac{-1}{e},\\frac{1}{e^2}\\right)$"
     },
     {
       "n": 10,
@@ -134,7 +134,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "$f'(x) = \\frac{1}{1+x} - \\frac{4}{(2+x)^2} = \\frac{x^2}{(1+x)(2+x)^2} \\ge 0$ whenever $x>-1$, so f is increasing on $(-1,\\infty)$."
+      "explanation": "A function is increasing where $f'(x)\\ge0$ (with $f'(x)=0$ only at separate points).<br>Domain: $\\log(1+x)$ needs $1+x\\gt0$, so $x\\gt-1$<br>Quotient rule: $\\frac{d}{dx}\\left(\\frac{2x}{2+x}\\right)=\\frac{2(2+x)-2x}{(2+x)^2}=\\frac{4}{(2+x)^2}$<br>$f'(x)=\\frac{1}{1+x}-\\frac{4}{(2+x)^2}=\\frac{(2+x)^2-4(1+x)}{(1+x)(2+x)^2}$<br>The top is $4+4x+x^2-4-4x=x^2$, so $f'(x)=\\frac{x^2}{(1+x)(2+x)^2}$<br>For $x\\gt-1$ the bottom is positive and $x^2\\ge0$, so $f'(x)\\ge0$. It is zero only at $x=0$.<br>So f is increasing on $(-1,\\infty)$"
     },
     {
       "n": 11,
@@ -147,7 +147,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "Differentiating, $y'=-\\sqrt{y}/\\sqrt{x}$. Equally inclined means slope magnitude 1, so x=y; then $2\\sqrt{x}=6\\Rightarrow x=y=9$."
+      "explanation": "The slope of the tangent is $\\frac{dy}{dx}$. A line equally inclined to both axes makes $45^\\circ$ or $135^\\circ$ with the x-axis, so its slope is $1$ or $-1$.<br>Differentiate $\\sqrt x+\\sqrt y=6$: $\\frac{1}{2\\sqrt x}+\\frac{1}{2\\sqrt y}\\frac{dy}{dx}=0$<br>So $\\frac{dy}{dx}=-\\frac{\\sqrt y}{\\sqrt x}$<br>This is negative, so the slope must be $-1$: $\\frac{\\sqrt y}{\\sqrt x}=1$, which gives $y=x$<br>Put $y=x$ in the curve: $2\\sqrt x=6$, so $\\sqrt x=3$ and $x=9$<br>The point is $(9, 9)$"
     },
     {
       "n": 12,
@@ -160,7 +160,7 @@
       ],
       "answer": 3,
       "chapter": "Application of Derivatives",
-      "explanation": "$f'(x)=12\\cos x(\\sin^2x-\\sin x+1)$; the quadratic factor is always positive, so the sign of f'(x) equals the sign of $\\cos x$, which is negative on $(\\pi/2,\\pi)$, making f strictly decreasing there."
+      "explanation": "A function is strictly decreasing where $f'(x)\\lt0$ and strictly increasing where $f'(x)\\gt0$.<br>By the chain rule, $f'(x)=12\\sin^2x\\cos x-12\\sin x\\cos x+12\\cos x$<br>$=12\\cos x(\\sin^2x-\\sin x+1)$<br>The bracket equals $\\left(\\sin x-\\frac12\\right)^2+\\frac34$, which is always positive.<br>So $f'(x)$ has the same sign as $\\cos x$.<br>In $\\left(\\frac{\\pi}{2},\\pi\\right)$, $\\cos x$ is negative, so f is strictly decreasing there.<br>Other options: $\\cos x$ is positive in $\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, so f increases there. It is negative in $\\left(\\pi,\\frac{3\\pi}{2}\\right)$, so f decreases there."
     },
     {
       "n": 13,
@@ -173,7 +173,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Integrals",
-      "explanation": "Area $= \\int_0^{\\pi/3}\\tan x\\,dx = [-\\ln\\cos x]_0^{\\pi/3} = -\\ln(1/2) = \\ln 2$."
+      "explanation": "Area between a curve above the x-axis and the x-axis is $\\int_a^b y\\,dx$.<br>The curve $y=\\tan x$ meets the x-axis at $x=0$, so the limits are $0$ and $\\frac{\\pi}{3}$.<br>Standard integral: $\\int\\tan x\\,dx=-\\log|\\cos x|+c$<br>Area $=\\left[-\\log\\cos x\\right]_0^{\\pi/3}=-\\log\\cos\\frac{\\pi}{3}+\\log\\cos0$<br>$=-\\log\\frac12+\\log1$<br>Since $\\log1=0$ and $-\\log\\frac12=\\log2$, the area is $\\log2$"
     },
     {
       "n": 14,
@@ -186,7 +186,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "$\\int_2^3 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_2^3 = \\frac{27}{3}-\\frac{8}{3} = \\frac{19}{3}$."
+      "explanation": "The limit of a sum gives the same value as the definite integral, so the quick way in the exam is to integrate directly.<br>Formula: $\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}$. Then subtract the value at the lower limit from the value at the upper limit.<br>$\\int_2^3x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_2^3$<br>$=\\frac{3^3}{3}-\\frac{2^3}{3}=\\frac{27}{3}-\\frac{8}{3}$<br>$=\\frac{19}{3}$"
     },
     {
       "n": 15,
@@ -199,7 +199,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Put $u=\\sin x$: $\\int_0^1\\frac{u}{1+u}\\,du = \\int_0^1\\left(1-\\frac{1}{1+u}\\right)du = 1-\\ln 2$."
+      "explanation": "Use substitution, because $\\cos x$ is the derivative of $\\sin x$.<br>Put $u=\\sin x$, so $du=\\cos x\\,dx$. Limits: $x=0$ gives $u=0$, and $x=\\frac{\\pi}{2}$ gives $u=1$<br>Integral $=\\int_0^1\\frac{u}{1+u}\\,du$<br>Write the top as $(1+u)-1$: $\\frac{u}{1+u}=1-\\frac{1}{1+u}$<br>Use $\\int\\frac{du}{1+u}=\\log|1+u|$: integral $=\\left[u-\\log(1+u)\\right]_0^1$<br>$=(1-\\log2)-(0-\\log1)=1-\\log2$"
     },
     {
       "n": 16,
@@ -212,7 +212,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "Using sum-to-product identities the integrand simplifies to $2\\cos x + 2\\cos\\alpha$, which integrates to $2(\\sin x + x\\cos\\alpha)+c$."
+      "explanation": "Use the double angle formula $\\cos2A=2\\cos^2A-1$.<br>Top: $\\cos2x-\\cos2\\alpha=(2\\cos^2x-1)-(2\\cos^2\\alpha-1)=2(\\cos^2x-\\cos^2\\alpha)$<br>Use $a^2-b^2=(a-b)(a+b)$: top $=2(\\cos x-\\cos\\alpha)(\\cos x+\\cos\\alpha)$<br>Cancel $\\cos x-\\cos\\alpha$ with the bottom. The integrand becomes $2(\\cos x+\\cos\\alpha)$<br>Here $\\cos\\alpha$ is a constant, so its integral is $x\\cos\\alpha$. Also $\\int\\cos x\\,dx=\\sin x$<br>Integral $=2(\\sin x+x\\cos\\alpha)+c$"
     },
     {
       "n": 17,
@@ -225,7 +225,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Since $\\frac{d}{dx}\\left[\\frac{e^x}{(x+2)^2}\\right] = \\frac{xe^x}{(x+2)^3}$, the definite integral equals $\\left[\\frac{e^x}{(x+2)^2}\\right]_0^1 = \\frac{e}{9}-\\frac{1}{4}$."
+      "explanation": "Use the standard result $\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+c$, where $f'(x)$ is the derivative of $f(x)$.<br>Write $x=(x+2)-2$: $\\frac{x}{(x+2)^3}=\\frac{1}{(x+2)^2}-\\frac{2}{(x+2)^3}$<br>Take $f(x)=\\frac{1}{(x+2)^2}$. Its derivative is $f'(x)=\\frac{-2}{(x+2)^3}$, which is the second term.<br>So the integral $=\\left[\\frac{e^x}{(x+2)^2}\\right]_0^1$<br>$=\\frac{e^1}{3^2}-\\frac{e^0}{2^2}$<br>$=\\frac19\\cdot e-\\frac14$"
     },
     {
       "n": 18,
@@ -238,7 +238,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "Partial fractions give $\\frac{1}{5(x+2)} - \\frac{x}{5(x^2+1)} + \\frac{2}{5(x^2+1)}$, integrating to $\\frac{1}{5}\\ln|x+2| - \\frac{1}{10}\\ln(x^2+1) + \\frac{2}{5}\\tan^{-1}x + c$, so $a=-1/10, b=2/5$."
+      "explanation": "Use partial fractions: split the fraction into simpler ones. A factor $x^2+1$ needs $Bx+C$ on top.<br>$\\frac{1}{(x+2)(x^2+1)}=\\frac{A}{x+2}+\\frac{Bx+C}{x^2+1}$, so $1=A(x^2+1)+(Bx+C)(x+2)$<br>Put $x=-2$: $1=5A$, so $A=\\frac15$<br>Compare $x^2$ terms: $0=A+B$, so $B=-\\frac15$<br>Compare constants: $1=A+2C$, so $C=\\frac25$<br>$\\int\\frac{-x/5}{x^2+1}\\,dx=-\\frac{1}{10}\\log|1+x^2|$, because $2x$ is the derivative of $x^2+1$<br>$\\int\\frac{2/5}{x^2+1}\\,dx=\\frac25\\tan^{-1}x$<br>So $a=\\frac{-1}{10}$ and $b=\\frac25$"
     },
     {
       "n": 19,
@@ -293,7 +293,7 @@
       ],
       "answer": 1,
       "chapter": "Differential Equations",
-      "explanation": "Cubing both sides gives $(1+y_1^2)^2=y_2^3$, a polynomial equation of degree 3 in the highest derivative $y_2$ (order 2). Sum = 2+3 = 5."
+      "explanation": "Order is the order of the highest derivative in the equation. Degree is the power of that highest derivative, after the equation is cleared of fractional powers of derivatives.<br>Here $y_1=\\frac{dy}{dx}$ and $y_2=\\frac{d^2y}{dx^2}$.<br>The highest derivative is $y_2$, so the order is 2.<br>Remove the power $\\frac23$ by cubing both sides: $(1+y_1^2)^2=y_2^3$<br>The power of $y_2$ is now 3, so the degree is 3.<br>Sum $=2+3=5$"
     },
     {
       "n": 23,
@@ -306,7 +306,7 @@
       ],
       "answer": 2,
       "chapter": "Differential Equations",
-      "explanation": "IF = x, giving $xy=\\frac{x^4}{4}+C$, so $y=\\frac{x^3}{4}+\\frac{C}{x}$. Then $2y(2)-y(1)=2\\left(2+\\frac C2\\right)-\\left(\\frac14+C\\right)=4-\\frac14=\\frac{15}{4}$ (C cancels)."
+      "explanation": "This is a linear differential equation $\\frac{dy}{dx}+Py=Q$, with $P=\\frac1x$ and $Q=x^2$.<br>Integrating factor: IF $=e^{\\int P\\,dx}=e^{\\log x}=x$<br>Solution: $y\\times$ IF $=\\int Q\\times$ IF $dx+C$<br>$xy=\\int x^3\\,dx+C=\\frac{x^4}{4}+C$, so $y=\\frac{x^3}{4}+\\frac Cx$<br>$y(2)=\\frac84+\\frac C2=2+\\frac C2$, so $2y(2)=4+C$<br>$y(1)=\\frac14+C$<br>$2y(2)-y(1)=4+C-\\frac14-C=\\frac{15}{4}$"
     },
     {
       "n": 24,
@@ -319,7 +319,7 @@
       ],
       "answer": 0,
       "chapter": "Differential Equations",
-      "explanation": "Put $v=x+y$: $\\frac{dv}{dx}=1+v^2$, so $\\tan^{-1}v = x+c$, i.e. $\\tan^{-1}(x+y)=x+c$."
+      "explanation": "The right side depends only on $x+y$, so substitute $v=x+y$.<br>Differentiate: $\\frac{dv}{dx}=1+\\frac{dy}{dx}$<br>Since $\\frac{dy}{dx}=v^2$, we get $\\frac{dv}{dx}=1+v^2$<br>Separate the variables: $\\frac{dv}{1+v^2}=dx$<br>Integrate both sides, using $\\int\\frac{dv}{1+v^2}=\\tan^{-1}v$: $\\tan^{-1}v=x+c$<br>Put back $v=x+y$: $\\tan^{-1}(x+y)=x+c$"
     },
     {
       "n": 25,
@@ -346,7 +346,7 @@
       ],
       "answer": 0,
       "chapter": "Linear Programming",
-      "explanation": "Solving the calcium, iron and cholesterol constraints pairwise gives the feasible region's corner points as (2, 72), (40, 15) and (15, 20), the standard result for this diet LPP."
+      "explanation": "Corner points are where two boundary lines meet and all the other conditions also hold. Let $x$ and $y$ be the number of packets of X and Y.<br>Calcium: $12x+3y\\ge240$, or $4x+y\\ge80$<br>Iron: $4x+20y\\ge460$, or $x+5y\\ge115$<br>Cholesterol: $6x+4y\\le300$, or $3x+2y\\le150$<br>Calcium and cholesterol lines: put $y=80-4x$ in $3x+2y=150$. Then $160-5x=150$, so the point is $(2,72)$<br>Iron and cholesterol lines: put $x=115-5y$ in $3x+2y=150$. Then $345-13y=150$, so the point is $(40,15)$<br>Calcium and iron lines: put $y=80-4x$ in $x+5y=115$. Then $400-19x=115$, so the point is $(15,20)$<br>Other options fail: $(0,23)$ gives only 69 units of calcium, and $(115,0)$ gives 690 units of cholesterol.<br>Corner points: $(2,72)$, $(40,15)$, $(15,20)$"
     },
     {
       "n": 27,
@@ -359,7 +359,7 @@
       ],
       "answer": 0,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Distance $=\\dfrac{|2(1)+1(-2)+(-1)(4)-4|}{\\sqrt{1+4+16}}=\\dfrac{|-8|}{\\sqrt{21}}=\\dfrac{8}{\\sqrt{21}}$."
+      "explanation": "Distance of a point with position vector $\\vec a$ from the plane $\\vec r\\cdot\\vec n=d$ is $\\frac{|\\vec a\\cdot\\vec n-d|}{|\\vec n|}$, where $\\vec n$ is the normal to the plane.<br>Here $\\vec a=2\\hat i+\\hat j-\\hat k$, $\\vec n=\\hat i-2\\hat j+4\\hat k$ and $d=4$<br>$\\vec a\\cdot\\vec n=(2)(1)+(1)(-2)+(-1)(4)=-4$<br>$|\\vec n|=\\sqrt{1^2+(-2)^2+4^2}=\\sqrt{21}$<br>Distance $=\\frac{|-4-4|}{\\sqrt{21}}=\\frac{8}{\\sqrt{21}}$<br>A distance is never negative, so the options with a minus sign are wrong."
     },
     {
       "n": 28,
@@ -372,7 +372,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Foot $=\\left(\\frac{2d}{29},\\frac{-3d}{29},\\frac{4d}{29}\\right)$ with $d=29$, giving (2, -3, 4)."
+      "explanation": "The perpendicular to the plane $ax+by+cz=d$ is along its normal, which has direction ratios $(a,b,c)$.<br>Here the normal is $(2,-3,4)$. The perpendicular passes through the origin, so any point on it is $(2t,-3t,4t)$<br>The foot lies on the plane, so put this point in $2x-3y+4z=29$:<br>$2(2t)-3(-3t)+4(4t)=29$<br>$4t+9t+16t=29t=29$, so $t=1$<br>The foot is $(2,-3,4)$"
     },
     {
       "n": 29,
@@ -399,7 +399,7 @@
       ],
       "answer": 2,
       "chapter": "Linear Programming",
-      "explanation": "z equals 12 at both (0,2) and (3,0); since the minimum value is attained at two adjacent corner points, it is attained at every point on the segment joining them: infinite number of points."
+      "explanation": "In an LPP, the minimum of $z$ occurs at a corner point. If two corner points give the same minimum, every point on the line segment joining them gives it too.<br>Put each corner point in $z=4x+6y$:<br>$(0,2)$: $z=12$<br>$(3,0)$: $z=12$<br>$(6,0)$: $z=24$<br>$(6,8)$: $z=24+48=72$<br>$(0,5)$: $z=30$<br>The minimum value 12 occurs at both $(0,2)$ and $(3,0)$. So it occurs at every point on the segment joining them, which is an infinite number of points."
     },
     {
       "n": 31,
@@ -412,7 +412,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "P(A)=0.25. For independent events, $0.25+x-0.25x=0.65\\Rightarrow0.75x=0.4\\Rightarrow x=\\frac{8}{15}$."
+      "explanation": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.<br>For independent events (one does not affect the other), $P(A\\cap B)=P(A)P(B)$.<br>$P(A)=1-P(\\bar A)=1-0.75=0.25$<br>Put in the values: $0.65=0.25+x-0.25x$<br>$0.65-0.25=0.75x$, so $0.75x=0.40$<br>$x=\\frac{0.40}{0.75}=\\frac{40}{75}=\\frac{8}{15}$"
     },
     {
       "n": 32,
@@ -425,7 +425,7 @@
       ],
       "answer": 0,
       "chapter": "Probability",
-      "explanation": "Mean $= np = 3 \\times \\frac12 = 1.5$."
+      "explanation": "The number of heads follows a binomial distribution. Its mean is $np$, where $n$ is the number of trials and $p$ is the probability of success in one trial.<br>Here $n=3$ tosses and $p=P(\\text{head})=\\frac12$ for a fair coin.<br>Mean $=np=3\\times\\frac12=1.5$<br>Check by listing: P(0, 1, 2, 3 heads) $=\\frac18,\\frac38,\\frac38,\\frac18$, so the mean is $\\frac{0+3+6+3}{8}=1.5$"
     },
     {
       "n": 33,
@@ -438,7 +438,7 @@
       ],
       "answer": 0,
       "chapter": "Probability",
-      "explanation": "P(A∩B) = P(A|B)P(B) = 1/12. P(A∪B) = 1/2+1/3-1/12 = 3/4. So P(A'∩B') = 1 - 3/4 = 1/4."
+      "explanation": "Three rules are needed.<br>Conditional probability: $P(A|B)=\\frac{P(A\\cap B)}{P(B)}$, so $P(A\\cap B)=P(A|B)\\times P(B)=\\frac14\\times\\frac13=\\frac{1}{12}$<br>Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=\\frac12+\\frac13-\\frac{1}{12}$<br>$=\\frac{6+4-1}{12}=\\frac{9}{12}=\\frac34$<br>De Morgan's law: $A'\\cap B'=(A\\cup B)'$, which means neither A nor B happens.<br>$P(A'\\cap B')=1-P(A\\cup B)=1-\\frac34=\\frac14$"
     },
     {
       "n": 34,
@@ -451,7 +451,7 @@
       ],
       "answer": 0,
       "chapter": "Probability",
-      "explanation": "By total probability: $0.7\\times0.8+0.3\\times0.3=0.56+0.09=0.65$."
+      "explanation": "Theorem of total probability: if either $L$ or $L'$ must happen, then $P(C)=P(L)P(C|L)+P(L')P(C|L')$.<br>Here $L$ is lockdown, $L'$ is no lockdown, and $C$ is the pandemic being controlled in one month.<br>$P(L)=0.7$, so $P(L')=1-0.7=0.3$<br>$P(C|L)=0.8$ and $P(C|L')=0.3$<br>$P(C)=0.7\\times0.8+0.3\\times0.3$<br>$=0.56+0.09=0.65$"
     },
     {
       "n": 35,
@@ -464,7 +464,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "$\\frac{\\pi}{32}$ rad $=\\frac{180}{32}°=5.625°=5°+0.625\\times60'=5°37'30''$."
+      "explanation": "$\\pi$ radians $=180^\\circ$. Also $1^\\circ=60'$ (minutes) and $1'=60''$ (seconds).<br>$\\frac{\\pi}{32}$ radians $=\\frac{180^\\circ}{32}=5.625^\\circ$<br>The whole part is $5^\\circ$. Change the rest to minutes: $0.625\\times60=37.5'$<br>The whole part is $37'$. Change the rest to seconds: $0.5\\times60=30''$<br>So $\\frac{\\pi}{32}=5^\\circ\\,37'\\,30''$"
     },
     {
       "n": 36,
@@ -477,7 +477,7 @@
       ],
       "answer": 3,
       "chapter": "Trigonometric Functions",
-      "explanation": "$\\sin A\\sin B=\\frac12[\\cos(A-B)-\\cos(A+B)]=\\frac12[\\cos(\\pi/3)-\\cos(\\pi/2)]=\\frac12\\left[\\frac12-0\\right]=\\frac14$."
+      "explanation": "Product to sum formula: $\\sin A\\sin B=\\frac12[\\cos(A-B)-\\cos(A+B)]$.<br>Here $A=\\frac{5\\pi}{12}$ and $B=\\frac{\\pi}{12}$<br>$A-B=\\frac{4\\pi}{12}=\\frac{\\pi}{3}$ and $A+B=\\frac{6\\pi}{12}=\\frac{\\pi}{2}$<br>Value $=\\frac12\\left[\\cos\\frac{\\pi}{3}-\\cos\\frac{\\pi}{2}\\right]$<br>$=\\frac12\\left[\\frac12-0\\right]=\\frac14$"
     },
     {
       "n": 37,
@@ -490,7 +490,7 @@
       ],
       "answer": 2,
       "chapter": "Trigonometric Functions",
-      "explanation": "Using $2+2\\cos X=4\\cos^2(X/2)$ repeatedly (with $X=8\\theta$, then $4\\theta$, then $2\\theta$) reduces the nested radical to $2\\cos\\theta$."
+      "explanation": "Use $1+\\cos2A=2\\cos^2A$. Multiplying by 2 gives $2+2\\cos2A=4\\cos^2A$, so $\\sqrt{2+2\\cos2A}=2\\cos A$ (taking $\\cos A$ positive).<br>Each use removes one root and halves the angle. Start from the innermost root.<br>$\\sqrt{2+2\\cos8\\theta}=2\\cos4\\theta$<br>Next root: $\\sqrt{2+2\\cos4\\theta}=2\\cos2\\theta$<br>Last root: $\\sqrt{2+2\\cos2\\theta}=2\\cos\\theta$<br>The value is $2\\cos\\theta$"
     },
     {
       "n": 38,
@@ -503,7 +503,7 @@
       ],
       "answer": 0,
       "chapter": "Sets",
-      "explanation": "The odd numbers {1,3,5,7,9} form a 5-element set, which has $2^5=32$ subsets; excluding the empty subset gives 31 non-empty subsets containing only odd numbers."
+      "explanation": "A set with $n$ elements has $2^n$ subsets, because each element is either taken or left out.<br>The odd numbers in A are $\\{1,3,5,7,9\\}$, so $n=5$<br>Number of subsets made from these $=2^5=32$<br>This count includes the empty set, which contains no odd number at all, so remove it.<br>Number of subsets containing only odd numbers $=32-1=31$<br>The option 32 is tempting, but it counts the empty set."
     },
     {
       "n": 39,
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "chapter": "Sets",
-      "explanation": "Since $pq=7$ (7 prime), $(p,q)=(1,7)$ or $(7,1)$, giving $p^2+q^2=1+49=50$ in either case."
+      "explanation": "$A\\times B$ is the set of all ordered pairs $(a,b)$ with $a$ from A and $b$ from B. Its number of elements is $n(A)\\times n(B)$.<br>So $pq=7$<br>7 is a prime number, so its only factors are 1 and 7. One of $p,q$ is 1 and the other is 7.<br>$p^2+q^2=1^2+7^2=1+49=50$"
     },
     {
       "n": 40,
@@ -529,7 +529,7 @@
       ],
       "answer": 3,
       "chapter": "Relations and Functions",
-      "explanation": "Need $x\\ge-2$, $1-x>0\\Rightarrow x<1$, and $\\log_{10}(1-x)\\ne0\\Rightarrow x\\ne0$, giving $[-2,0)\\cup(0,1)$."
+      "explanation": "The domain is the set of all $x$ for which every part of $f(x)$ is defined.<br>Square root: $x+2\\ge0$, so $x\\ge-2$<br>Logarithm: its input must be positive, so $1-x\\gt0$, which gives $x\\lt1$<br>Fraction: the bottom must not be zero. $\\log_{10}(1-x)=0$ when $1-x=1$, so $x\\ne0$<br>Together: $x$ goes from $-2$ (included) to $1$ (not included), leaving out $0$.<br>Domain $=[-2,0)\\cup(0,1)$<br>The first option uses $\\cap$ (common part), which would give an empty set."
     },
     {
       "n": 41,
@@ -542,7 +542,7 @@
       ],
       "answer": 3,
       "chapter": "Trigonometric Functions",
-      "explanation": "For $x\\in(\\pi/2,\\pi)$, tan x rises from $-\\infty$ (just past $\\pi/2$) to 0 (at $\\pi$), i.e. it increases from $-\\infty$ to 0."
+      "explanation": "Use $\\tan x=\\frac{\\sin x}{\\cos x}$. In the II quadrant, $x$ goes from $\\frac{\\pi}{2}$ to $\\pi$. There $\\sin x$ is positive and $\\cos x$ is negative, so $\\tan x$ is negative.<br>A little after $\\frac{\\pi}{2}$, $\\sin x$ is near 1 and $\\cos x$ is a very small negative number, so $\\tan x$ is near $-\\infty$.<br>At $x=\\pi$, $\\tan\\pi=0$.<br>In between, for example, $\\tan120^\\circ=-1.73$, $\\tan135^\\circ=-1$ and $\\tan150^\\circ=-0.58$. The values go up.<br>So $\\tan x$ increases from $-\\infty$ to 0."
     },
     {
       "n": 42,
@@ -555,7 +555,7 @@
       ],
       "answer": 0,
       "chapter": "Introduction to Three Dimensional Geometry",
-      "explanation": "Signs (+, -, -) correspond to the eighth octant."
+      "explanation": "The three coordinate planes divide space into 8 octants. The signs of $(x,y,z)$ tell us the octant.<br>For $z$ positive, octants 1 to 4 follow the four quadrants of the xy-plane: I $(+,+,+)$, II $(-,+,+)$, III $(-,-,+)$, IV $(+,-,+)$.<br>For $z$ negative, octants 5 to 8 lie below these in the same order: V $(+,+,-)$, VI $(-,+,-)$, VII $(-,-,-)$, VIII $(+,-,-)$.<br>The point $(2,-4,-7)$ has signs $(+,-,-)$, so it lies in the eighth octant.<br>The fourth octant is tempting, but there $z$ is positive."
     },
     {
       "n": 43,
@@ -568,7 +568,7 @@
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "explanation": "$\\lim_{x\\to2^-}f(x)=4-1=3$ and $\\lim_{x\\to2^+}f(x)=4+3=7$. Equation with roots 3, 7: $x^2-10x+21=0$."
+      "explanation": "$x\\to2^-$ means $x$ comes close to 2 from the left ($x\\lt2$), so use $x^2-1$. $x\\to2^+$ means from the right ($x\\gt2$), so use $2x+3$.<br>Left limit $=2^2-1=3$<br>Right limit $=2(2)+3=7$<br>A quadratic equation with given roots is $x^2-(\\text{sum of roots})x+(\\text{product of roots})=0$<br>Sum $=3+7=10$ and product $=3\\times7=21$<br>The equation is $x^2-10x+21=0$"
     },
     {
       "n": 44,
@@ -608,7 +608,7 @@
       ],
       "answer": 2,
       "chapter": "Sequences and Series",
-      "explanation": "$a_3/a_1=r^2=25\\Rightarrow r=5$. Then $a_9/a_5=r^4=5^4$."
+      "explanation": "In a geometric progression, each term is the previous term multiplied by the common ratio $r$. The $n$th term is $a_n=a_1r^{n-1}$.<br>$\\frac{a_3}{a_1}=\\frac{a_1r^2}{a_1}=r^2$, so $r^2=25$<br>$\\frac{a_9}{a_5}=\\frac{a_1r^8}{a_1r^4}=r^4$<br>$r^4=(r^2)^2=25^2=(5^2)^2=5^4$"
     },
     {
       "n": 47,
@@ -621,7 +621,7 @@
       ],
       "answer": 2,
       "chapter": "Straight Lines",
-      "explanation": "The given line has slope $2/3$, so the perpendicular slope is $-3/2$. $\\frac{\\beta-17}{15-7}=-\\frac32\\Rightarrow\\beta=17-12=5$."
+      "explanation": "If two lines are perpendicular, the product of their slopes is $-1$: $m_1m_2=-1$.<br>Slope of $ax+by+c=0$ is $-\\frac ab$. For $2x-3y+17=0$, $m_1=-\\frac{2}{-3}=\\frac23$<br>So $m_2=-\\frac32$<br>Slope of the line through two points is $\\frac{y_2-y_1}{x_2-x_1}$, so $m_2=\\frac{\\beta-17}{15-7}=\\frac{\\beta-17}{8}$<br>$\\frac{\\beta-17}{8}=-\\frac32$, so $\\beta-17=-12$<br>$\\beta=5$"
     },
     {
       "n": 48,
@@ -634,7 +634,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "For $a,b\\in N$, $3a+2b=27$ needs a odd; a=1,3,5,7 give b=12,9,6,3, so R = {(1,12),(3,9),(5,6),(7,3)}."
+      "explanation": "R is the set of ordered pairs $(a,b)$ with $3a+2b=27$, where both $a$ and $b$ are natural numbers $(1,2,3,\\dots)$.<br>Solve for $b$: $b=\\frac{27-3a}{2}$. For $b$ to be a whole number, $27-3a$ must be even, so $a$ must be odd.<br>$a=1$: $b=\\frac{24}{2}=12$<br>$a=3$: $b=\\frac{18}{2}=9$<br>$a=5$: $b=\\frac{12}{2}=6$<br>$a=7$: $b=\\frac{6}{2}=3$<br>$a=9$ gives $b=0$, and 0 is not a natural number, so $(9,0)$ is left out.<br>R = {(1, 12), (3, 9), (5, 6), (7, 3)}"
     },
     {
       "n": 49,
@@ -647,7 +647,7 @@
       ],
       "answer": 0,
       "chapter": "Limits and Derivatives",
-      "explanation": "With $t=y^3\\to0$, the limit is the derivative of $\\sqrt{3+t}$ at $t=0$, which is $\\dfrac{1}{2\\sqrt3}$."
+      "explanation": "Putting $y=0$ gives $\\frac00$, so rationalise: multiply top and bottom by $\\sqrt{3+y^3}+\\sqrt3$.<br>Use $(a-b)(a+b)=a^2-b^2$. The top becomes $(3+y^3)-3=y^3$<br>The expression is $\\frac{y^3}{y^3(\\sqrt{3+y^3}+\\sqrt3)}$<br>Cancel $y^3$: $\\frac{1}{\\sqrt{3+y^3}+\\sqrt3}$<br>Now put $y=0$: $\\frac{1}{\\sqrt3+\\sqrt3}=\\frac{1}{2\\sqrt3}$"
     },
     {
       "n": 50,
@@ -660,7 +660,7 @@
       ],
       "answer": 3,
       "chapter": "Statistics",
-      "explanation": "Mean $=k/4$. Setting variance $=\\frac{2+k^2}{4}-\\frac{k^2}{16}=5$ gives $8+3k^2=80\\Rightarrow k^2=24\\Rightarrow k=2\\sqrt6$."
+      "explanation": "Variance is the square of the standard deviation: $\\sigma^2=\\frac{\\sum x^2}{n}-(\\bar x)^2$, where $\\bar x$ is the mean and $n$ is the number of values.<br>Here $n=4$ and $\\sigma^2=(\\sqrt5)^2=5$<br>Mean: $\\bar x=\\frac{-1+0+1+k}{4}=\\frac k4$<br>Sum of squares: $\\sum x^2=1+0+1+k^2=2+k^2$<br>$\\frac{2+k^2}{4}-\\frac{k^2}{16}=5$<br>Multiply by 16: $8+4k^2-k^2=80$, so $3k^2=72$ and $k^2=24$<br>Since $k\\gt0$, $k=\\sqrt{24}=2\\sqrt6$"
     },
     {
       "n": 51,
@@ -673,7 +673,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "A bijection requires equal cardinalities; since $7\\ne8$, there are no bijections."
+      "explanation": "A bijection is a function that is both one-one (different elements have different images) and onto (every element of the second set is an image).<br>So a bijection pairs the elements of the two sets exactly, and both sets must have the same number of elements.<br>Here x has 7 elements and y has 8. A function from x to y has at most 7 images, so at least one element of y is left out.<br>No function from x to y can be onto, so the number of bijections is 0.<br>$^8P_7$ is tempting, but it counts the one-one functions, not the bijections."
     },
     {
       "n": 52,
@@ -699,7 +699,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "Since $A^2=0$, the binomial expansion of $(aI+bA)^n$ truncates after the linear term: $a^nI + na^{n-1}bA$."
+      "explanation": "Find $A^2$ first. $A^2=\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}$<br>So $A^2=0$, and every higher power $A^3,A^4,\\dots$ is also 0.<br>The binomial theorem can be used here because $I$ and $A$ commute ($IA=AI=A$):<br>$(aI+bA)^n=(aI)^n+n(aI)^{n-1}(bA)+\\text{terms with }A^2,A^3,\\dots$<br>All the terms after the second are 0. Also $I^n=I$.<br>$(aI+bA)^n=a^nI+n\\cdot a^{n-1}b\\cdot A$"
     },
     {
       "n": 54,
@@ -712,7 +712,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "$|5\\,\\text{adj}A|=5^3|\\text{adj}A|=125|A|^2=5\\Rightarrow|A|^2=\\frac{1}{25}\\Rightarrow|A|=\\pm\\frac15$."
+      "explanation": "For a square matrix of order $n$: $|kA|=k^n|A|$ and $|\\text{adj}\\,A|=|A|^{n-1}$, where $k$ is a number.<br>Here $n=3$, so $|5\\,\\text{adj}\\,A|=5^3|\\text{adj}\\,A|$<br>$|\\text{adj}\\,A|=|A|^{3-1}=|A|^2$<br>So $125|A|^2=5$<br>$|A|^2=\\frac{5}{125}=\\frac{1}{25}$<br>$|A|=\\pm\\frac15$"
     },
     {
       "n": 55,
@@ -725,7 +725,7 @@
       ],
       "answer": 0,
       "chapter": "Determinants",
-      "explanation": "Expanding, $2a^2+8a+44=86\\Rightarrow a^2+4a-21=0\\Rightarrow(a+7)(a-3)=0$, so $a=-7,3$ and their sum is $-4$."
+      "explanation": "Expand the determinant along the first row. The signs are $+,-,+$, and each element multiplies the $2\\times2$ determinant left after removing its row and column.<br>$\\Delta=1[(a)(2a)-(-1)(4)]-(-2)[(2)(2a)-(-1)(0)]+5[(2)(4)-(a)(0)]$<br>$=(2a^2+4)+2(4a)+5(8)=2a^2+8a+44$<br>Put $\\Delta=86$: $2a^2+8a-42=0$, so $a^2+4a-21=0$<br>$(a+7)(a-3)=0$, so $a=-7$ or $a=3$<br>Sum $=-7+3=-4$<br>Quick way: the sum of the roots of $pa^2+qa+r=0$ is $-\\frac qp=-\\frac41=-4$"
     },
     {
       "n": 56,
@@ -738,7 +738,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "Area $=\\frac12|(-2)(-6-5)+3(5-6)+1(6+6)|=\\frac12|22-3+12|=15.5$ sq. units."
+      "explanation": "Area of a triangle with vertices $(x_1,y_1)$, $(x_2,y_2)$, $(x_3,y_3)$ is $\\frac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.<br>Here the vertices are $(-2,6)$, $(3,-6)$ and $(1,5)$.<br>First term: $-2(-6-5)=22$<br>Second term: $3(5-6)=-3$<br>Third term: $1(6-(-6))=12$<br>Area $=\\frac12|22-3+12|=\\frac{31}{2}=15.5$ sq. units"
     },
     {
       "n": 57,
@@ -751,7 +751,7 @@
       ],
       "answer": 3,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "We need $[x]\\in\\{-1,0,1\\}$, which holds for $x\\in[-1,2)$."
+      "explanation": "$\\cos^{-1}t$ is defined only when $-1\\le t\\le1$. Here $t=[x]$, the greatest integer less than or equal to $x$.<br>$[x]$ is always an integer, so it can be $-1$, $0$ or $1$.<br>$[x]=-1$ when $-1\\le x\\lt0$<br>$[x]=0$ when $0\\le x\\lt1$<br>$[x]=1$ when $1\\le x\\lt2$<br>Join the three parts: $-1\\le x\\lt2$, so the domain is $[-1,2)$<br>$x=2$ is not included because $[2]=2$, which is more than 1."
     },
     {
       "n": 58,
@@ -764,7 +764,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "$(A^2)^{-1} = (A^{-1})^2$ by the standard inverse-of-a-power identity."
+      "explanation": "Reversal law for inverses: $(AB)^{-1}=B^{-1}A^{-1}$, where $A$ and $B$ are invertible matrices of the same order. Here we take $A$ to be invertible.<br>Write $A^2=A\\cdot A$ and use the law with $B=A$:<br>$(A^2)^{-1}=(A\\cdot A)^{-1}=A^{-1}\\cdot A^{-1}$<br>$=(A^{-1})^2$<br>Check: $A^2(A^{-1})^2=A(AA^{-1})A^{-1}=A\\,I\\,A^{-1}=I$, so $(A^{-1})^2$ is the inverse of $A^2$.<br>Note: $(-A)^2=A^2$, so the option $(-A)^{-2}$ has the same value. The official key gives the standard form $(A^{-1})^2$, so mark that one."
     },
     {
       "n": 59,
@@ -777,7 +777,7 @@
       ],
       "answer": 0,
       "chapter": "Matrices",
-      "explanation": "Direct computation gives $A^2=I$, so $A^3=A$, and hence $(A^3)^{-1}=A^{-1}=A$ (since here $A^{-1}=A$)."
+      "explanation": "The inverse of a matrix $M$ is the matrix that gives $I$ (the identity matrix) when multiplied by $M$. Find $A^2$ first.<br>$A^2=\\begin{bmatrix}2&-1\\\\3&-2\\end{bmatrix}\\begin{bmatrix}2&-1\\\\3&-2\\end{bmatrix}=\\begin{bmatrix}4-3&-2+2\\\\6-6&-3+4\\end{bmatrix}=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}=I$<br>So $A^3=A^2\\cdot A=I\\cdot A=A$<br>Since $A\\cdot A=I$, the inverse of $A$ is $A$ itself.<br>$(A^3)^{-1}=A^{-1}=A$"
     },
     {
       "n": 60,
@@ -790,7 +790,7 @@
       ],
       "answer": 3,
       "chapter": "Matrices",
-      "explanation": "For skew symmetric A ($A^T=-A$), odd powers satisfy $(A^n)^T=(-A)^n=-A^n$ for odd n, so $A^{2021}$ is also skew symmetric."
+      "explanation": "A matrix is skew symmetric if its transpose equals its negative: $A^T=-A$. It is symmetric if $A^T=A$.<br>Rule for powers: $(A^n)^T=(A^T)^n$<br>So $(A^{2021})^T=(-A)^{2021}=(-1)^{2021}A^{2021}$<br>2021 is odd, so $(-1)^{2021}=-1$<br>$(A^{2021})^T=-A^{2021}$, so $A^{2021}$ is a skew symmetric matrix.<br>For an even power the sign would be $+1$ and the matrix would be symmetric."
     }
   ]
 }

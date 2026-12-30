@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>250000</li><li>251600</li><li>256100</li><li>265100</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 251600</p>
-<div>$\sigma^2=\dfrac{\sum x^2}{n}-\bar x^2 \Rightarrow \sum x^2=n(\sigma^2+\bar x^2)=100(16+2500)=251600$.</div>
+<div>Formula: $\sigma^2=\dfrac{\sum x^2}{n}-(\bar x)^2$, where $\sigma$ is the standard deviation, $\bar x$ is the mean, $n$ is the number of items and $\sum x^2$ is the sum of their squares.<br>Rearrange: $\sum x^2=n\left(\sigma^2+\bar x^2\right)$.<br>Put in $n=100$, $\sigma=4$, $\bar x=50$: $\sum x^2=100(4^2+50^2)$.<br>$=100(16+2500)=100\times2516$.<br>$=251600$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>10</li><li>3</li><li>8.5</li><li>4.03</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 3</p>
-<div>Mean = 10; sum of |deviations| = 6+3+2+1+0+2+3+7 = 24; mean deviation = 24/8 = 3.</div>
+<div>Mean deviation about the mean $= \dfrac{\sum |x_i - \bar x|}{n}$. Here $\bar x$ is the mean, $n$ is the number of values, and $|x_i - \bar x|$ is the distance of each value from the mean.<br>$\bar x = \dfrac{4+7+8+9+10+12+13+17}{8} = \dfrac{80}{8} = 10$.<br>Distances from 10: 6, 3, 2, 1, 0, 2, 3, 7.<br>Their sum $= 24$.<br>Mean deviation $= \dfrac{24}{8} = 3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>kS</li><li>S+k</li><li>$\dfrac{S}{k}$</li><li>S</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> S</p>
-<div>Adding the same constant $k$ to every observation shifts the mean by $k$ but does not change the spread, so the standard deviation stays $S$.</div>
+<div>Standard deviation: $S=\sqrt{\dfrac{\sum(x_i-m)^2}{n}}$, where $m$ is the mean and $n$ is the number of observations. It depends only on the distances of the observations from the mean.<br>When $k$ is added to every observation, the new mean is $\dfrac{(a+b+c+d+e)+5k}{5}=m+k$.<br>New distance from the mean: $(a+k)-(m+k)=a-m$, the same as before. This holds for all five observations.<br>So no term in the formula changes, and the standard deviation stays $S$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>250000</li><li>50000</li><li>255000</li><li>252500</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 252500</p>
-<div>$\sum x_i^2 = n(\sigma^2+\bar x^2) = 100(25+2500) = 252500$.</div>
+<div>Variance formula: $\sigma^2 = \dfrac{\sum x_i^2}{n} - \bar{x}^2$<br>Here $\sigma$ is the standard deviation, $\bar{x}$ is the mean and $n$ is the number of observations.<br>Rearrange: $\sum x_i^2 = n(\sigma^2 + \bar{x}^2)$<br>Put $n = 100$, $\sigma = 5$, $\bar{x} = 50$:<br>$\sum x_i^2 = 100(25 + 2500) = 100 \times 2525$<br>$\sum x_i^2 = 252500$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>$4\sqrt{\dfrac{5}{3}}$</li><li>$2\sqrt{\dfrac{10}{3}}$</li><li>$\sqrt6$</li><li>$2\sqrt6$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $2\sqrt6$</p>
-<div>Mean $=k/4$. Setting variance $=\frac{2+k^2}{4}-\frac{k^2}{16}=5$ gives $8+3k^2=80\Rightarrow k^2=24\Rightarrow k=2\sqrt6$.</div>
+<div>Variance is the square of the standard deviation: $\sigma^2=\frac{\sum x^2}{n}-(\bar x)^2$, where $\bar x$ is the mean and $n$ is the number of values.<br>Here $n=4$ and $\sigma^2=(\sqrt5)^2=5$<br>Mean: $\bar x=\frac{-1+0+1+k}{4}=\frac k4$<br>Sum of squares: $\sum x^2=1+0+1+k^2=2+k^2$<br>$\frac{2+k^2}{4}-\frac{k^2}{16}=5$<br>Multiply by 16: $8+4k^2-k^2=80$, so $3k^2=72$ and $k^2=24$<br>Since $k\gt0$, $k=\sqrt{24}=2\sqrt6$</div>
 </div></details>
 </article>
 </section>

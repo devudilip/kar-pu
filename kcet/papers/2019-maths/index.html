@@ -40,7 +40,7 @@
 <ol class="opts" type="A"><li>$\dfrac{x}{y}$</li><li>$x+y$</li><li>$x-y$</li><li>$\dfrac{y}{x}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{y}{x}$</p>
-<div>Taking logs and differentiating implicitly gives $y'(2x^2-3xy)=y(2x-3y)$, so $\dfrac{dy}{dx}=\dfrac{y}{x}$.</div>
+<div>Remove the roots first, then use logs: $\log(ab)=\log a+\log b$ and $\log a^m=m\log a$.<br>Raise both sides to the power 6: $y^2x^3=(x+y)^5$.<br>Take logs: $2\log y+3\log x=5\log(x+y)$.<br>Differentiate with respect to $x$ (chain rule, $y$ depends on $x$): $\dfrac{2}{y}\dfrac{dy}{dx}+\dfrac{3}{x}=\dfrac{5}{x+y}\left(1+\dfrac{dy}{dx}\right)$.<br>Collect the $\dfrac{dy}{dx}$ terms: $\left(\dfrac{2}{y}-\dfrac{5}{x+y}\right)\dfrac{dy}{dx}=\dfrac{5}{x+y}-\dfrac{3}{x}$.<br>Simplify each side: $\dfrac{2x-3y}{y(x+y)}\dfrac{dy}{dx}=\dfrac{2x-3y}{x(x+y)}$.<br>Cancel the common factors: $\dfrac{dy}{dx}=\dfrac{y}{x}$.<br>Quick way: if $x^my^n=(x+y)^{m+n}$, then $\dfrac{dy}{dx}=\dfrac{y}{x}$ always. Here $m=3,\ n=2$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -49,7 +49,7 @@
 <ol class="opts" type="A"><li>$f(x) = x^2-4x+5$ in $[1,3]$</li><li>$f(x)=x^2-x$ in $[0,1]$</li><li>$f(x)=|x|$ in $[-2,2]$</li><li>$f(x)=[x]$ in $[2.5,2.7]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $f(x)=|x|$ in $[-2,2]$</p>
-<div>$f(x)=|x|$ is not differentiable at $x=0\in(-2,2)$, so Rolle's theorem cannot be applied there.</div>
+<div>Rolle's theorem needs three conditions on $[a,b]$: $f$ is continuous on $[a,b]$, $f$ is differentiable on $(a,b)$, and $f(a)=f(b)$.<br>$f(x)=|x|$ in $[-2,2]$: it is continuous and $f(-2)=f(2)=2$, but its graph has a sharp corner at $x=0$.<br>At $x=0$ the left derivative is $-1$ and the right derivative is $1$, so $f$ is not differentiable there. The second condition fails.<br>The other cases satisfy all three conditions:<br>$x^2-4x+5$ is a polynomial with $f(1)=f(3)=2$.<br>$x^2-x$ is a polynomial with $f(0)=f(1)=0$.<br>$[x]$ equals the constant 2 everywhere in $[2.5,2.7]$.<br>So Rolle's theorem is not applicable to $f(x)=|x|$ in $[-2,2]$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -58,7 +58,7 @@
 <ol class="opts" type="A"><li>$(-\infty,1)\cup(3,\infty)$</li><li>$(-\infty,1]\cup[3,\infty)$</li><li>$[1,3]$</li><li>$(-\infty,-1]\cup[3,\infty)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(-\infty,1]\cup[3,\infty)$</p>
-<div>$f'(x)=3(x-1)(x-3)\ge0$ for $x\le1$ or $x\ge3$, so $f$ is increasing on $(-\infty,1]\cup[3,\infty)$.</div>
+<div>Rule: a function is increasing where its derivative $f'(x)\ge0$.<br>Differentiate: $f'(x)=3x^2-12x+9$.<br>Factorise: $f'(x)=3(x^2-4x+3)=3(x-1)(x-3)$.<br>The derivative is zero at $x=1$ and $x=3$. Check the sign in each part:<br>For $x\lt1$ both factors are negative, so $f'(x)>0$.<br>For $1\lt x\lt3$ the factors have opposite signs, so $f'(x)\lt0$.<br>For $x>3$ both factors are positive, so $f'(x)>0$.<br>So $f$ is increasing on $(-\infty,1]\cup[3,\infty)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -77,7 +77,7 @@
 <ol class="opts" type="A"><li>4.999</li><li>4.899</li><li>5.001</li><li>4.897</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 4.999</p>
-<div>Using differentials, $\sqrt{25-0.01}\approx 5-\dfrac{0.01}{2\times5}=4.999$.</div>
+<div>Approximation by differentials: $f(x+\Delta x)\approx f(x)+f'(x)\,\Delta x$, where $\Delta x$ is a small change in $x$.<br>Take $f(x)=\sqrt x$, so $f'(x)=\dfrac{1}{2\sqrt x}$.<br>Choose the nearest perfect square: $x=25$ and $\Delta x=24.99-25=-0.01$.<br>$\sqrt{24.99}\approx\sqrt{25}+\dfrac{1}{2\sqrt{25}}\times(-0.01)$<br>$=5-\dfrac{0.01}{10}=5-0.001=4.999$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -86,7 +86,7 @@
 <ol class="opts" type="A"><li>$-1\le x\le \dfrac{7}{3}$</li><li>$1\le x\le \dfrac{7}{3}$</li><li>$1\le x\le \dfrac{9}{3}$</li><li>$-1\le x\le \dfrac{9}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $1\le x\le \dfrac{7}{3}$</p>
-<div>$-2\le 3x-5\le 2 \Rightarrow 3\le 3x\le 7 \Rightarrow 1\le x\le \dfrac{7}{3}$.</div>
+<div>Rule: $|u|\le a$ means $-a\le u\le a$ (for $a>0$), because $u$ is at most $a$ units away from 0.<br>Here $u=3x-5$ and $a=2$: $-2\le 3x-5\le 2$.<br>Add 5 to all three parts: $3\le 3x\le 7$.<br>Divide all three parts by 3: $1\le x\le \dfrac{7}{3}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -105,7 +105,7 @@
 <ol class="opts" type="A"><li>$\dfrac{3}{10}$</li><li>$\dfrac{2}{3}$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{1}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{1}{2}$</p>
-<div>$P(A'|B)=1-P(A|B)=1-0.5=\dfrac{1}{2}$.</div>
+<div>Complement rule for conditional probability: $P(A'|B)=1-P(A|B)$.<br>Here $P(A|B)$ is the probability of $A$ when $B$ has happened, and $A'$ means $A$ does not happen.<br>Once $B$ has happened, either $A$ happens or it does not, so the two probabilities add up to 1.<br>$P(A'|B)=1-0.5=0.5=\dfrac{1}{2}$.<br>The values $P(A)$ and $P(B)$ are not needed.</div>
 </div></details>
 </article>
 <article class="q">
@@ -124,7 +124,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2}{5}$</li><li>$\dfrac{1}{5}$</li><li>$\dfrac{1}{10}$</li><li>$\dfrac{3}{5}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{3}{5}$</p>
-<div>By Bayes' theorem, $P(\text{even}\mid\text{reports even})=\dfrac{\frac37\cdot\frac23}{\frac37\cdot\frac23+\frac47\cdot\frac13}=\dfrac{6/21}{10/21}=\dfrac{3}{5}$.</div>
+<div>Bayes' theorem: $P(E|R)=\dfrac{P(E)P(R|E)}{P(E)P(R|E)+P(O)P(R|O)}$.<br>Here $E$ = the number is even, $O$ = the number is odd, $R$ = he reports even.<br>In $S$ the even numbers are 2, 4, 6, so $P(E)=\dfrac37$ and $P(O)=\dfrac47$.<br>If the number is even, he reports even by telling the truth: $P(R|E)=\dfrac23$.<br>If the number is odd, he reports even by lying: $P(R|O)=1-\dfrac23=\dfrac13$.<br>$P(E|R)=\dfrac{\frac37\times\frac23}{\frac37\times\frac23+\frac47\times\frac13}=\dfrac{\frac{6}{21}}{\frac{6}{21}+\frac{4}{21}}$<br>$=\dfrac{6}{10}=\dfrac{3}{5}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -133,7 +133,7 @@
 <ol class="opts" type="A"><li>40</li><li>20</li><li>90</li><li>10</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 10</p>
-<div>$n(A\cup B)=50+60-20=90$, so $n(A'\cap B')=n(U)-n(A\cup B)=100-90=10$.</div>
+<div>De Morgan's law: $A'\cap B'=(A\cup B)'$. These are the elements that are in neither $A$ nor $B$.<br>So $n(A'\cap B')=n(U)-n(A\cup B)$.<br>Union formula: $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.<br>$n(A\cup B)=50+60-20=90$.<br>$n(A'\cap B')=100-90=10$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -142,7 +142,7 @@
 <ol class="opts" type="A"><li>$(-\infty,3]\cup[4,\infty)$</li><li>$(-\infty,3]\cup(4,\infty)$</li><li>$(-\infty,3]\cap[4,\infty)$</li><li>$(3,4)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $(-\infty,3]\cup[4,\infty)$</p>
-<div>We need $x^2-7x+12=(x-3)(x-4)\ge0$, true for $x\le3$ or $x\ge4$.</div>
+<div>Rule: a square root is real only when the quantity inside it is zero or positive.<br>So we need $x^2-7x+12\ge0$.<br>Factorise: $(x-3)(x-4)\ge0$.<br>The product is zero or positive when both factors have the same sign, or one of them is zero.<br>Both negative or zero: $x\le3$. Both positive or zero: $x\ge4$.<br>Between 3 and 4 the factors have opposite signs, so the product is negative and those values are left out.<br>Domain: $(-\infty,3]\cup[4,\infty)$. Both 3 and 4 are included because $\sqrt0=0$ is allowed.</div>
 </div></details>
 </article>
 <article class="q">
@@ -151,7 +151,7 @@
 <ol class="opts" type="A"><li>$x=n\pi\pm\dfrac{\pi}{4},\ n\in\mathbb{Z}$</li><li>$x=2n\pi\pm\dfrac{\pi}{4},\ n\in\mathbb{Z}$</li><li>$x=n\pi+(-1)^n\dfrac{\pi}{4},\ n\in\mathbb{Z}$</li><li>$x=(2n+1)\pi\pm\dfrac{\pi}{4},\ n\in\mathbb{Z}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $x=2n\pi\pm\dfrac{\pi}{4},\ n\in\mathbb{Z}$</p>
-<div>$\cos x=|\sin x|$ additionally requires $\cos x\ge0$; solving gives $x=2n\pi\pm\dfrac{\pi}{4}$, which alone keeps $\cos x$ non-negative.</div>
+<div>Fact: $|\sin x|$ is never negative, so the equation needs $\cos x\ge0$.<br>Square both sides: $\cos^2x=\sin^2x$, so $\tan^2x=1$ and $\tan x=\pm1$.<br>In one full turn this gives $x=\pm\dfrac{\pi}{4}$ and $x=\pm\dfrac{3\pi}{4}$.<br>At $x=\pm\dfrac{3\pi}{4}$, $\cos x$ is negative, so reject these.<br>At $x=\pm\dfrac{\pi}{4}$, $\cos x=\dfrac{1}{\sqrt2}=|\sin x|$, so these are correct.<br>$\cos x$ and $\sin x$ repeat after every $2\pi$, so add $2n\pi$: $x=2n\pi\pm\dfrac{\pi}{4},\ n\in\mathbb{Z}$.<br>The option $n\pi\pm\dfrac{\pi}{4}$ is wrong because odd $n$ makes $\cos x$ negative.</div>
 </div></details>
 </article>
 <article class="q">
@@ -160,7 +160,7 @@
 <ol class="opts" type="A"><li>2</li><li>3</li><li>4</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 4</p>
-<div>Combining over a common denominator, $\sqrt3\cos20^\circ-\sin20^\circ=2\sin40^\circ$ and $\sin20^\circ\cos20^\circ=\tfrac12\sin40^\circ$, giving the value 4.</div>
+<div>Use $\text{cosec}\,\theta=\dfrac{1}{\sin\theta}$ and $\sec\theta=\dfrac{1}{\cos\theta}$.<br>Expression $=\dfrac{\sqrt3}{\sin20^\circ}-\dfrac{1}{\cos20^\circ}=\dfrac{\sqrt3\cos20^\circ-\sin20^\circ}{\sin20^\circ\cos20^\circ}$.<br>Numerator: take out 2 to get $2\left(\dfrac{\sqrt3}{2}\cos20^\circ-\dfrac12\sin20^\circ\right)=2(\sin60^\circ\cos20^\circ-\cos60^\circ\sin20^\circ)$.<br>By $\sin(A-B)=\sin A\cos B-\cos A\sin B$, this is $2\sin40^\circ$.<br>Denominator: by $\sin2\theta=2\sin\theta\cos\theta$, $\sin20^\circ\cos20^\circ=\dfrac12\sin40^\circ$.<br>Value $=\dfrac{2\sin40^\circ}{\frac12\sin40^\circ}=4$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -169,7 +169,7 @@
 <ol class="opts" type="A"><li>2</li><li>3</li><li>4</li><li>5</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 4</p>
-<div>Checking $n=1,2,3$ fails; at $n=4$, $2^4=16<24=4!$, so the smallest such integer is 4.</div>
+<div>Here $n!$ (n factorial) means $1\times2\times3\times\cdots\times n$. Test $2^n\lt n!$ for $n=1,2,3,\dots$ in order.<br>$n=1$: $2^1=2$ and $1!=1$. $2\lt1$ is false.<br>$n=2$: $2^2=4$ and $2!=2$. $4\lt2$ is false.<br>$n=3$: $2^3=8$ and $3!=6$. $8\lt6$ is false.<br>$n=4$: $2^4=16$ and $4!=24$. $16\lt24$ is true.<br>So the smallest positive integer is 4.</div>
 </div></details>
 </article>
 <article class="q">
@@ -178,7 +178,7 @@
 <ol class="opts" type="A"><li>$(-1,4,3)$</li><li>$(0,-4,-7)$</li><li>$(1,2,-3)$</li><li>$(-3,5,2)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $(-1,4,3)$</p>
-<div>Using $t=-\dfrac{2(1)-3+4+3}{2^2+(-1)^2+1^2}=-1$, the foot is $(1,3,4)+t(2,-1,1)=(-1,4,3)$.</div>
+<div>Fact: the perpendicular to the plane $ax+by+cz+d=0$ is along its normal $(a,b,c)$. Here the normal is $(2,-1,1)$.<br>So any point on the perpendicular through $(1,3,4)$ is $(1+2t,\ 3-t,\ 4+t)$, where $t$ is a number to be found.<br>The foot lies on the plane $2x-y+z+3=0$, so put the point in:<br>$2(1+2t)-(3-t)+(4+t)+3=0$<br>$6+6t=0$, so $t=-1$.<br>Foot $=(1-2,\ 3+1,\ 4-1)=(-1,4,3)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -187,7 +187,7 @@
 <ol class="opts" type="A"><li>$\cos^{-1}\left(\dfrac{9}{\sqrt{364}}\right)$</li><li>$\sin^{-1}\left(\dfrac{9}{\sqrt{364}}\right)$</li><li>$\cos^{-1}\left(\dfrac{5}{2\sqrt{13}}\right)$</li><li>$\sin^{-1}\left(\dfrac{5}{2\sqrt{13}}\right)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\cos^{-1}\left(\dfrac{5}{2\sqrt{13}}\right)$</p>
-<div>$\sin\theta=\dfrac{|\vec a\cdot \vec n|}{|\vec a||\vec n|}=\dfrac{9}{\sqrt{156}}$; writing $\cos\theta=\sqrt{1-\sin^2\theta}$ simplifies to $\dfrac{5}{2\sqrt{13}}$, giving $\theta=\cos^{-1}\left(\dfrac{5}{2\sqrt{13}}\right)$.</div>
+<div>Formula for the angle $\theta$ between a line and a plane: $\sin\theta=\dfrac{|\vec b\cdot\vec n|}{|\vec b||\vec n|}$.<br>Here $\vec b$ is the direction of the line and $\vec n$ is the normal to the plane. It is $\sin$, not $\cos$, because the normal is at $90^\circ$ to the plane.<br>$\vec b=(2,-1,1)$ and $\vec n=(3,-4,-1)$.<br>$\vec b\cdot\vec n=6+4-1=9$.<br>$|\vec b|=\sqrt{4+1+1}=\sqrt6$ and $|\vec n|=\sqrt{9+16+1}=\sqrt{26}$.<br>$\sin\theta=\dfrac{9}{\sqrt{156}}$. This is not in the options, so change it to $\cos\theta$.<br>$\cos^2\theta=1-\dfrac{81}{156}=\dfrac{75}{156}=\dfrac{25}{52}$, so $\cos\theta=\dfrac{5}{\sqrt{52}}=\dfrac{5}{2\sqrt{13}}$.<br>$\theta=\cos^{-1}\left(\dfrac{5}{2\sqrt{13}}\right)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -196,7 +196,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2\sqrt3}{5}$</li><li>$\dfrac{2\sqrt5}{3}$</li><li>$\dfrac{\sqrt5}{3}$</li><li>$\dfrac{20}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{2\sqrt5}{3}$</p>
-<div>With a point on the line $(1,2,3)$ and direction $(2,1,2)$, the perpendicular distance is $\dfrac{|(0,0,-2)\times(2,1,2)|}{|(2,1,2)|}=\dfrac{2\sqrt5}{3}$.</div>
+<div>Formula for the distance of a point $P$ from a line: $d=\dfrac{|\vec{AP}\times\vec b|}{|\vec b|}$, where $A$ is a point on the line and $\vec b$ is the direction of the line.<br>From the equation of the line, $A=(1,2,3)$ and $\vec b=(2,1,2)$. Also $P=(1,2,1)$.<br>$\vec{AP}=(1-1,\ 2-2,\ 1-3)=(0,0,-2)$.<br>$\vec{AP}\times\vec b=\begin{vmatrix}\hat i&\hat j&\hat k\\0&0&-2\\2&1&2\end{vmatrix}=2\hat i-4\hat j$.<br>$|\vec{AP}\times\vec b|=\sqrt{4+16}=\sqrt{20}=2\sqrt5$.<br>$|\vec b|=\sqrt{4+1+4}=3$.<br>$d=\dfrac{2\sqrt5}{3}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -205,7 +205,7 @@
 <ol class="opts" type="A"><li>2 : 1 internally</li><li>3 : 2 externally</li><li>5 : 3 internally</li><li>5 : 3 externally</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 5 : 3 externally</p>
-<div>The ratio is $-z_1:z_2 = 5:-3$; the negative sign shows the division is external, i.e. $5:3$ externally.</div>
+<div>Section formula: the point dividing the join of $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ in the ratio $k:1$ has $z=\dfrac{kz_2+z_1}{k+1}$.<br>Every point of the XY-plane has $z=0$.<br>Here $z_1=-5$ and $z_2=-3$: $\dfrac{-3k-5}{k+1}=0$.<br>So $-3k=5$ and $k=-\dfrac53$.<br>A negative $k$ means the division is external (the point is outside the segment $AB$).<br>So the ratio is $5:3$ externally.<br>Check: both $z$ values are negative, so $A$ and $B$ are on the same side of the XY-plane and the division cannot be internal.</div>
 </div></details>
 </article>
 <article class="q">
@@ -215,7 +215,7 @@
 <ol class="opts" type="A"><li>$4x+5y\ge20,\ 3x+10y\le30,\ x\le6,\ x,y\ge0$</li><li>$4x+5y\ge20,\ 3x+10y\le30,\ x\ge6,\ x,y\ge0$</li><li>$4x+5y\le20,\ 3x+10y\le30,\ x\le6,\ x,y\ge0$</li><li>$4x+5y\le20,\ 3x+10y\le30,\ x\ge6,\ x,y\ge0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $4x+5y\ge20,\ 3x+10y\le30,\ x\le6,\ x,y\ge0$</p>
-<div>Testing an interior point of the shaded region, e.g. $(5.5,0.5)$, satisfies $4x+5y\ge20$, $3x+10y\le30$ and $x\le6$.</div>
+<div>Find the equation of each boundary line, then decide which side is shaded. Intercept form of a line: $\dfrac{x}{a}+\dfrac{y}{b}=1$, where $a$ and $b$ are the x and y intercepts.<br>Line through $(5,0)$ and $(0,4)$: $\dfrac{x}{5}+\dfrac{y}{4}=1$, so $4x+5y=20$.<br>Line through $(10,0)$ and $(0,3)$: $\dfrac{x}{10}+\dfrac{y}{3}=1$, so $3x+10y=30$.<br>Take a point inside the shaded region, such as $(5.5,0.5)$, and test it.<br>$4(5.5)+5(0.5)=24.5$, which is more than 20, so $4x+5y\ge20$.<br>$3(5.5)+10(0.5)=21.5$, which is less than 30, so $3x+10y\le30$.<br>The region is to the left of the line $x=6$, so $x\le6$. It is in the first quadrant, so $x,y\ge0$.<br>These are the inequations $4x+5y\ge20,\ 3x+10y\le30,\ x\le6,\ x,y\ge0$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -224,7 +224,7 @@
 <ol class="opts" type="A"><li>1</li><li>2</li><li>3</li><li>4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 1</p>
-<div>$y=(C_1e^{C_2}+C_3e^{C_4})e^x=Ke^x$ has only one essential arbitrary constant, so the order is 1.</div>
+<div>Fact: the order of the differential equation of a family of curves equals the number of independent (essential) arbitrary constants in it.<br>Use $e^{a+b}=e^a\cdot e^b$ to rewrite the equation:<br>$y=C_1e^{C_2}e^x+C_3e^{C_4}e^x=(C_1e^{C_2}+C_3e^{C_4})e^x$.<br>The whole bracket is one constant. Call it $K$, so $y=Ke^x$.<br>There is only one independent constant, so the order is 1.<br>Check: $\dfrac{dy}{dx}=Ke^x=y$, which is a first order equation.<br>The answer 4 is tempting because four constants are written, but they combine into one.</div>
 </div></details>
 </article>
 <article class="q">
@@ -233,7 +233,7 @@
 <ol class="opts" type="A"><li>4</li><li>8</li><li>16</li><li>64</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 64</p>
-<div>By the identity $|\vec a\times\vec b|^2+|\vec a\cdot\vec b|^2=|\vec a|^2|\vec b|^2$, the required value is $\sqrt{|\vec a|^2|\vec b|^2}=|\vec a||\vec b|=16\times4=64$.</div>
+<div>Let $\theta$ be the angle between the vectors. Then $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$ and $\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta$.<br>Square and add: $|\vec a\times\vec b|^2+|\vec a\cdot\vec b|^2=|\vec a|^2|\vec b|^2(\sin^2\theta+\cos^2\theta)$.<br>Since $\sin^2\theta+\cos^2\theta=1$, this equals $|\vec a|^2|\vec b|^2$ (Lagrange's identity).<br>Take the square root: $|\vec a||\vec b|=16\times4=64$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -242,7 +242,7 @@
 <ol class="opts" type="A"><li>4</li><li>3</li><li>2</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 4</p>
-<div>Projection $=|\vec a|\cos\dfrac{2\pi}{3}=-\dfrac{|\vec a|}{2}=-2$, so $|\vec a|=4$.</div>
+<div>Formula: the projection of $\vec a$ in the direction of $\vec b$ is $|\vec a|\cos\theta$, where $\theta$ is the angle between them.<br>Here $\theta=\dfrac{2\pi}{3}=120^\circ$ and $\cos120^\circ=-\dfrac12$.<br>Put in the values: $|\vec a|\times\left(-\dfrac12\right)=-2$.<br>So $|\vec a|=4$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -251,7 +251,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\hat i+\hat j+\hat k}{\sqrt3}$</li><li>$\dfrac{\hat i+\hat j-\hat k}{\sqrt3}$</li><li>$\dfrac{-\hat i+\hat j-\hat k}{\sqrt3}$</li><li>$\dfrac{-\hat i-\hat j-\hat k}{\sqrt3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{-\hat i+\hat j-\hat k}{\sqrt3}$</p>
-<div>The cross product of the two vectors is $(5,-5,5)$; normalising the opposite direction gives the unit vector $\dfrac{-\hat i+\hat j-\hat k}{\sqrt3}$.</div>
+<div>Fact: $\vec a\times\vec b$ is perpendicular to the plane containing $\vec a$ and $\vec b$. So the unit vectors perpendicular to the plane are $\pm\dfrac{\vec a\times\vec b}{|\vec a\times\vec b|}$.<br>$\vec a\times\vec b=\begin{vmatrix}\hat i&\hat j&\hat k\\1&2&1\\-2&1&3\end{vmatrix}$<br>$=\hat i(6-1)-\hat j(3+2)+\hat k(1+4)=5\hat i-5\hat j+5\hat k$.<br>Its magnitude is $\sqrt{25+25+25}=5\sqrt3$.<br>Unit vectors: $\pm\dfrac{5\hat i-5\hat j+5\hat k}{5\sqrt3}=\pm\dfrac{\hat i-\hat j+\hat k}{\sqrt3}$.<br>The minus sign gives the vector in the options: $\dfrac{-\hat i+\hat j-\hat k}{\sqrt3}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -260,7 +260,7 @@
 <ol class="opts" type="A"><li>0</li><li>$[\vec a,\vec b,\vec c]$</li><li>$2[\vec a,\vec b,\vec c]$</li><li>$3[\vec a,\vec b,\vec c]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $3[\vec a,\vec b,\vec c]$</p>
-<div>Expanding the scalar triple product using the coefficient matrix $\begin{pmatrix}1&2&-1\\1&-1&0\\1&-1&-1\end{pmatrix}$ gives determinant 3, so the result is $3[\vec a,\vec b,\vec c]$.</div>
+<div>Here $[\vec a,\vec b,\vec c]=\vec a\cdot(\vec b\times\vec c)$ is the scalar triple product.<br>Rule: if three vectors are written in terms of $\vec a,\vec b,\vec c$, their scalar triple product is (determinant of the coefficients) $\times[\vec a,\vec b,\vec c]$.<br>Write the coefficients of $\vec a,\vec b,\vec c$ in rows:<br>$\begin{vmatrix}1&2&-1\\1&-1&0\\1&-1&-1\end{vmatrix}$<br>Expand along the first row: $1(1-0)-2(-1-0)+(-1)(-1+1)$<br>$=1+2+0=3$.<br>So the value is $3[\vec a,\vec b,\vec c]$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -269,7 +269,7 @@
 <ol class="opts" type="A"><li>$3\pi$</li><li>0</li><li>$6\pi$</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $3\pi$</p>
-<div>Since $\cot^{-1}x+\cot^{-1}(-x)=\pi$, the integral equals $\int_0^3\pi\,dx=3\pi$.</div>
+<div>Property: $\displaystyle\int_{-a}^{a}f(x)\,dx=\int_0^a[f(x)+f(-x)]\,dx$.<br>Here $f(x)=\cot^{-1}x$ and $a=3$.<br>Inverse trigonometric identity: $\cot^{-1}(-x)=\pi-\cot^{-1}x$.<br>So $f(x)+f(-x)=\cot^{-1}x+\pi-\cot^{-1}x=\pi$.<br>Integral $=\displaystyle\int_0^3\pi\,dx=\pi\times3=3\pi$.<br>The answer 0 is tempting, but it needs an odd function, and $\cot^{-1}x$ is not odd.</div>
 </div></details>
 </article>
 <article class="q">
@@ -278,7 +278,7 @@
 <ol class="opts" type="A"><li>$2\log(\sqrt x+1)+C$</li><li>$\dfrac12\tan^{-1}\sqrt x+C$</li><li>$\tan^{-1}\sqrt x+C$</li><li>$2\tan^{-1}\sqrt x+C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $2\tan^{-1}\sqrt x+C$</p>
-<div>Substituting $t=\sqrt x$ gives $\int\dfrac{2}{1+t^2}\,dt=2\tan^{-1}\sqrt x+C$.</div>
+<div>Take out the common factor below: $\sqrt x+x\sqrt x=\sqrt x(1+x)$.<br>Substitute $t=\sqrt x$, so $x=t^2$ and $dx=2t\,dt$.<br>Integral $=\displaystyle\int\dfrac{2t\,dt}{t(1+t^2)}=2\int\dfrac{dt}{1+t^2}$.<br>Standard result: $\displaystyle\int\dfrac{dt}{1+t^2}=\tan^{-1}t+C$.<br>So the integral is $2\tan^{-1}t+C=2\tan^{-1}\sqrt x+C$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -287,7 +287,7 @@
 <ol class="opts" type="A"><li>$\dfrac{-1}{6},\dfrac{1}{3},\dfrac{-1}{2}$</li><li>$\dfrac{1}{6},\dfrac{1}{3},\dfrac{1}{5}$</li><li>$\dfrac{1}{6},\dfrac{-1}{3},\dfrac{1}{3}$</li><li>$\dfrac{-1}{6},\dfrac{-1}{3},\dfrac{1}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{-1}{6},\dfrac{-1}{3},\dfrac{1}{2}$</p>
-<div>By the cover-up rule, $A=\dfrac{-1}{6}$, $B=\dfrac{-1}{3}$, $C=\dfrac{1}{2}$.</div>
+<div>Use partial fractions: $\dfrac{2x-1}{(x-1)(x+2)(x-3)}=\dfrac{A}{x-1}+\dfrac{B}{x+2}+\dfrac{C}{x-3}$. Each part integrates to a log, such as $\displaystyle\int\dfrac{A}{x-1}dx=A\log|x-1|$.<br>Multiply by the full denominator: $2x-1=A(x+2)(x-3)+B(x-1)(x-3)+C(x-1)(x+2)$.<br>Now choose $x$ so that two of the terms become zero.<br>$x=1$: $1=A(3)(-2)$, so $A=-\dfrac16$.<br>$x=-2$: $-5=B(-3)(-5)=15B$, so $B=-\dfrac13$.<br>$x=3$: $5=C(2)(5)=10C$, so $C=\dfrac12$.<br>So $A,B,C$ are $\dfrac{-1}{6},\dfrac{-1}{3},\dfrac{1}{2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -296,7 +296,7 @@
 <ol class="opts" type="A"><li>$5-\sqrt2-\sqrt3$</li><li>$5+\sqrt2-\sqrt3$</li><li>$5-\sqrt2+\sqrt3$</li><li>$-5-\sqrt2-\sqrt3$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $5-\sqrt2-\sqrt3$</p>
-<div>Splitting at $x=1,\sqrt2,\sqrt3$ where $[x^2]$ jumps, the integral evaluates to $(\sqrt2-1)+2(\sqrt3-\sqrt2)+3(2-\sqrt3)=5-\sqrt2-\sqrt3$.</div>
+<div>$[x^2]$ is the greatest integer less than or equal to $x^2$. As $x$ goes from 0 to 2, $x^2$ goes from 0 to 4, so the value jumps when $x^2=1,2,3$, that is at $x=1,\sqrt2,\sqrt3$.<br>From 0 to 1, $[x^2]=0$.<br>From 1 to $\sqrt2$, $[x^2]=1$.<br>From $\sqrt2$ to $\sqrt3$, $[x^2]=2$.<br>From $\sqrt3$ to 2, $[x^2]=3$.<br>The integral of a constant is constant $\times$ length of the interval:<br>$0+1(\sqrt2-1)+2(\sqrt3-\sqrt2)+3(2-\sqrt3)$<br>$=\sqrt2-1+2\sqrt3-2\sqrt2+6-3\sqrt3=5-\sqrt2-\sqrt3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -305,7 +305,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{2}-1$</li><li>$\dfrac{\pi}{2}+1$</li><li>$\dfrac{\pi}{2}$</li><li>$\dfrac{1}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{\pi}{2}+1$</p>
-<div>Writing the integrand as $\dfrac{1+x}{\sqrt{1-x^2}}$, the antiderivative $\sin^{-1}x-\sqrt{1-x^2}$ evaluated from 0 to 1 gives $\dfrac{\pi}{2}+1$.</div>
+<div>Multiply above and below inside the root by $(1+x)$: $\sqrt{\dfrac{1+x}{1-x}}=\sqrt{\dfrac{(1+x)^2}{1-x^2}}=\dfrac{1+x}{\sqrt{1-x^2}}$.<br>Split it: $\dfrac{1}{\sqrt{1-x^2}}+\dfrac{x}{\sqrt{1-x^2}}$.<br>Standard result: $\displaystyle\int\dfrac{dx}{\sqrt{1-x^2}}=\sin^{-1}x$.<br>For the second part put $u=1-x^2$, $du=-2x\,dx$: $\displaystyle\int\dfrac{x\,dx}{\sqrt{1-x^2}}=-\sqrt{1-x^2}$.<br>So the integral is $\left[\sin^{-1}x-\sqrt{1-x^2}\right]_0^1$.<br>At $x=1$: $\dfrac{\pi}{2}-0$. At $x=0$: $0-1=-1$.<br>Value $=\dfrac{\pi}{2}-(-1)=\dfrac{\pi}{2}+1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -314,7 +314,7 @@
 <ol class="opts" type="A"><li>1</li><li>$\dfrac{-1+i\sqrt3}{2}$</li><li>$\dfrac{-1-i\sqrt3}{2}$</li><li>$-1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $-1$</p>
-<div>$\alpha+\beta=-1,\ \alpha\beta=1$, so $\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta=1-2=-1$.</div>
+<div>For $ax^2+bx+c=0$ with roots $\alpha$ and $\beta$: sum $\alpha+\beta=-\dfrac{b}{a}$ and product $\alpha\beta=\dfrac{c}{a}$.<br>Here $a=b=c=1$, so $\alpha+\beta=-1$ and $\alpha\beta=1$.<br>Identity: $\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta$.<br>$=(-1)^2-2(1)=1-2=-1$.<br>A sum of squares can be negative here because the roots are complex numbers.</div>
 </div></details>
 </article>
 <article class="q">
@@ -332,7 +332,7 @@
 <ol class="opts" type="A"><li>0</li><li>13</li><li>26</li><li>50</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 13</p>
-<div>Only the odd-power terms in $y^2$ survive the subtraction, giving the 13 terms corresponding to odd $k=1,3,\dots,25$.</div>
+<div>Binomial theorem: $(a+b)^n$ has the terms $^nC_k\,a^{n-k}b^k$ for $k=0,1,\dots,n$. In $(a-b)^n$ the terms with odd $k$ get a minus sign.<br>Here $a=x^2,\ b=y^2,\ n=25$.<br>On subtracting, the terms with even $k$ are the same in both expansions, so they cancel.<br>The terms with odd $k$ have opposite signs, so they double: $2\left[{}^{25}C_1a^{24}b+{}^{25}C_3a^{22}b^3+\cdots+{}^{25}C_{25}b^{25}\right]$.<br>The odd values $k=1,3,5,\dots,25$ number $\dfrac{25+1}{2}=13$.<br>So there are 13 terms.</div>
 </div></details>
 </article>
 <article class="q">
@@ -341,7 +341,7 @@
 <ol class="opts" type="A"><li>$3^5$</li><li>$3^9$</li><li>$3^{10}$</li><li>$3^{12}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $3^{10}$</p>
-<div>The product of the first five terms equals $(ar^2)^5=9^5=3^{10}$.</div>
+<div>In a G.P. with first term $a$ and common ratio $r$, the $n$th term is $ar^{n-1}$.<br>Third term: $ar^2=9$.<br>The first five terms are $a,\ ar,\ ar^2,\ ar^3,\ ar^4$.<br>Product $=a^5r^{0+1+2+3+4}=a^5r^{10}=(ar^2)^5$.<br>$=9^5=(3^2)^5=3^{10}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -350,7 +350,7 @@
 <ol class="opts" type="A"><li>$45^\circ$</li><li>$90^\circ$</li><li>$120^\circ$</li><li>$135^\circ$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $135^\circ$</p>
-<div>Equal intercepts give the line $x+y=a$, with slope $-1$, so the angle with the positive X-axis is $135^\circ$.</div>
+<div>Intercept form of a line: $\dfrac{x}{a}+\dfrac{y}{b}=1$, where $a$ and $b$ are the intercepts on the X and Y axes.<br>Equal intercepts mean $b=a$: $\dfrac{x}{a}+\dfrac{y}{a}=1$, so $x+y=a$.<br>Write it as $y=-x+a$. Comparing with $y=mx+c$, the slope is $m=-1$.<br>Slope $m=\tan\theta$, where $\theta$ is the angle with the positive direction of the X-axis.<br>$\tan\theta=-1$ with $0^\circ\le\theta\lt180^\circ$ gives $\theta=180^\circ-45^\circ=135^\circ$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -359,7 +359,7 @@
 <ol class="opts" type="A"><li>$-\dfrac{x^3\cos3x}{3}-\dfrac{x^2\sin3x}{3}+\dfrac{2x\cos3x}{9}-\dfrac{2\sin3x}{27}+C$</li><li>$\dfrac{x^3\cos3x}{3}+\dfrac{x^2\sin3x}{3}-\dfrac{2x\cos3x}{9}-\dfrac{2\sin3x}{27}+C$</li><li>$-\dfrac{x^3\cos3x}{3}+\dfrac{x^2\sin3x}{3}+\dfrac{2x\cos3x}{9}-\dfrac{2\sin3x}{27}+C$</li><li>$-\dfrac{x^3\cos3x}{3}+\dfrac{x^2\sin3x}{3}-\dfrac{2x\cos3x}{9}-\dfrac{2\sin3x}{27}+C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $-\dfrac{x^3\cos3x}{3}+\dfrac{x^2\sin3x}{3}+\dfrac{2x\cos3x}{9}-\dfrac{2\sin3x}{27}+C$</p>
-<div>Repeated integration by parts on $x^3\sin3x$ gives option (C); differentiating it recovers $x^3\sin3x$, confirming the result.</div>
+<div>Integration by parts: $\displaystyle\int u\,v\,dx=u\int v\,dx-\int\left(u'\int v\,dx\right)dx$. Take $u$ as the power of $x$ and use the rule three times.<br>Step 1: $\displaystyle\int x^3\sin3x\,dx=-\dfrac{x^3\cos3x}{3}+\int x^2\cos3x\,dx$.<br>Step 2: $\displaystyle\int x^2\cos3x\,dx=\dfrac{x^2\sin3x}{3}-\dfrac23\int x\sin3x\,dx$.<br>Step 3: $\displaystyle\int x\sin3x\,dx=-\dfrac{x\cos3x}{3}+\dfrac13\int\cos3x\,dx=-\dfrac{x\cos3x}{3}+\dfrac{\sin3x}{9}$.<br>Multiply step 3 by $-\dfrac23$: $\dfrac{2x\cos3x}{9}-\dfrac{2\sin3x}{27}$.<br>Put all the parts together: $-\dfrac{x^3\cos3x}{3}+\dfrac{x^2\sin3x}{3}+\dfrac{2x\cos3x}{9}-\dfrac{2\sin3x}{27}+C$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -368,7 +368,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{4}-\dfrac{3}{2}$</li><li>$\dfrac{3}{2}-\dfrac{\pi}{4}$</li><li>$\dfrac{2}{3}-\dfrac{\pi}{4}$</li><li>$\dfrac{\pi}{4}-\dfrac{2}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{\pi}{4}-\dfrac{2}{3}$</p>
-<div>For $0\le x\le1$ the circle lies above the parabola; the area between them is $\int_0^1\sqrt{1-(x-1)^2}\,dx-\int_0^1\sqrt x\,dx=\dfrac{\pi}{4}-\dfrac{2}{3}$.</div>
+<div>Area between two curves $=\displaystyle\int(\text{upper }y-\text{lower }y)\,dx$ between the points where they meet.<br>Circle: $x^2+y^2=2x$ is $(x-1)^2+y^2=1$, with centre $(1,0)$ and radius 1.<br>Meeting points: put $y^2=x$ in the circle: $x^2+x=2x$, so $x=0$ or $x=1$.<br>Between them the circle is above the parabola, so area $=\displaystyle\int_0^1\sqrt{1-(x-1)^2}\,dx-\int_0^1\sqrt x\,dx$.<br>The first integral is the area of a quarter of the circle: $\dfrac14\pi(1)^2=\dfrac{\pi}{4}$.<br>The second integral is $\left[\dfrac23x^{3/2}\right]_0^1=\dfrac23$.<br>Area $=\dfrac{\pi}{4}-\dfrac{2}{3}$ square units.</div>
 </div></details>
 </article>
 <article class="q">
@@ -377,7 +377,7 @@
 <ol class="opts" type="A"><li>$\sqrt2-1$ Sq. units</li><li>$\sqrt2$ Sq. units</li><li>$\sqrt2+1$ Sq. units</li><li>$2-\sqrt2$ Sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\sqrt2-1$ Sq. units</p>
-<div>The curves meet at $x=\pi/4$; the area is $\int_0^{\pi/4}(\cos x-\sin x)\,dx=[\sin x+\cos x]_0^{\pi/4}=\sqrt2-1$.</div>
+<div>Area between two curves $=\displaystyle\int(\text{upper }y-\text{lower }y)\,dx$.<br>The curves meet where $\sin x=\cos x$, that is $\tan x=1$, so $x=\dfrac{\pi}{4}$.<br>The Y-axis is $x=0$. From $x=0$ to $x=\dfrac{\pi}{4}$, $\cos x$ is above $\sin x$ (at $x=0$, $\cos0=1$ and $\sin0=0$).<br>Area $=\displaystyle\int_0^{\pi/4}(\cos x-\sin x)\,dx=\left[\sin x+\cos x\right]_0^{\pi/4}$<br>$=\left(\dfrac{1}{\sqrt2}+\dfrac{1}{\sqrt2}\right)-(0+1)$<br>$=\sqrt2-1$ sq. units.</div>
 </div></details>
 </article>
 <article class="q">
@@ -386,7 +386,7 @@
 <ol class="opts" type="A"><li>$e^{1/y}$</li><li>$-\dfrac{1}{y^2}$</li><li>$\dfrac{1}{x}$</li><li>$\dfrac{1}{y^2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{1}{y^2}$</p>
-<div>Writing as $\dfrac{dx}{dy}-\dfrac{2}{y}x=3y$ (linear in $x$), the integrating factor is $e^{\int -2/y\,dy}=y^{-2}$.</div>
+<div>A linear equation in $x$ has the form $\dfrac{dx}{dy}+Px=Q$, where $P$ and $Q$ depend only on $y$. Its integrating factor is $e^{\int P\,dy}$.<br>Divide the given equation by $y\,dy$: $\dfrac{dx}{dy}=\dfrac{2x+3y^2}{y}=\dfrac{2x}{y}+3y$.<br>Rearrange: $\dfrac{dx}{dy}-\dfrac{2}{y}x=3y$, so $P=-\dfrac{2}{y}$.<br>$\displaystyle\int P\,dy=-2\log y=\log y^{-2}$.<br>Integrating factor $=e^{\log y^{-2}}=y^{-2}=\dfrac{1}{y^2}$, using $e^{\log m}=m$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -395,7 +395,7 @@
 <ol class="opts" type="A"><li>$2\log x = y^2-1$</li><li>$2\log y = x^2+1$</li><li>$2\log y = x^2-1$</li><li>$2\log x = y^2+1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $2\log y = x^2-1$</p>
-<div>$\dfrac{dy}{y}=x\,dx\Rightarrow \ln y=\dfrac{x^2}{2}+C$; using $(1,1)$ gives $C=-\dfrac12$, i.e. $2\log y=x^2-1$.</div>
+<div>The slope of the tangent at $(x,y)$ is $\dfrac{dy}{dx}$. The product of the co-ordinates is $xy$.<br>So $\dfrac{dy}{dx}=xy$.<br>Separate the variables ($y$ on one side, $x$ on the other): $\dfrac{dy}{y}=x\,dx$.<br>Integrate both sides: $\log y=\dfrac{x^2}{2}+C$.<br>The curve passes through $(1,1)$: $\log1=\dfrac12+C$. Since $\log1=0$, $C=-\dfrac12$.<br>So $\log y=\dfrac{x^2}{2}-\dfrac12$.<br>Multiply by 2: $2\log y=x^2-1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -404,7 +404,7 @@
 <ol class="opts" type="A"><li>$\dfrac{4}{5}$</li><li>$\dfrac{3}{5}$</li><li>$\dfrac{3}{4}$</li><li>$\dfrac{9}{16}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{4}{5}$</p>
-<div>Here $a^2=25,\ b^2=9$, so $e=\sqrt{1-b^2/a^2}=\sqrt{16/25}=\dfrac45$.</div>
+<div>Standard ellipse: $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ with $a>b$. Its eccentricity is $e=\sqrt{1-\dfrac{b^2}{a^2}}$, where $a$ and $b$ are the semi-major and semi-minor axes.<br>Divide $9x^2+25y^2=225$ by 225: $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$.<br>So $a^2=25$ and $b^2=9$.<br>$e=\sqrt{1-\dfrac{9}{25}}=\sqrt{\dfrac{16}{25}}=\dfrac45$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -413,7 +413,7 @@
 <ol class="opts" type="A"><li>$\dfrac12$</li><li>$\dfrac14$</li><li>1</li><li>4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac14$</p>
-<div>$x=n^2$, and $\sum k^3=\dfrac{n^2(n+1)^2}{4}\sim \dfrac{n^4}{4}$, so the limit is $\dfrac{n^4/4}{n^4}=\dfrac14$.</div>
+<div>Formulas: $\displaystyle\sum_{r=1}^n r=\dfrac{n(n+1)}{2}$ and $1^3+2^3+\cdots+n^3=\left[\dfrac{n(n+1)}{2}\right]^2$.<br>Find $x$: $x=\displaystyle\sum_{r=1}^n(2r-1)=2\cdot\dfrac{n(n+1)}{2}-n=n^2$.<br>So $x^2=n^4$.<br>The expression is $\dfrac{n^2(n+1)^2}{4n^4}=\dfrac{(n+1)^2}{4n^2}=\dfrac14\left(1+\dfrac1n\right)^2$.<br>As $n\to\infty$, $\dfrac1n\to0$.<br>Limit $=\dfrac14(1+0)^2=\dfrac14$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -422,7 +422,7 @@
 <ol class="opts" type="A"><li>All continuous functions are not differentiable.</li><li>Some continuous functions are differentiable.</li><li>Some continuous functions are not differentiable.</li><li>All differentiable functions are continuous.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Some continuous functions are not differentiable.</p>
-<div>The negation of a universal statement "All P are Q" is "Some P are not Q".</div>
+<div>The negation of a statement is true exactly when the statement is false.<br>Rule: the negation of "All P are Q" is "Some P are not Q". One P that is not Q is enough to make "All P are Q" false.<br>Here P is "continuous functions" and Q is "differentiable".<br>So the negation is "Some continuous functions are not differentiable."<br>"All continuous functions are not differentiable" is tempting, but it says too much. The statement is false even if only one continuous function is not differentiable.</div>
 </div></details>
 </article>
 <article class="q">
@@ -431,7 +431,7 @@
 <ol class="opts" type="A"><li>251600</li><li>256100</li><li>266000</li><li>261600</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 251600</p>
-<div>$\sigma^2=\dfrac{\sum x^2}{n}-\bar x^2\Rightarrow \sum x^2=n(\sigma^2+\bar x^2)=100(16+2500)=251600$.</div>
+<div>Variance formula: $\sigma^2=\dfrac{\sum x^2}{n}-\bar x^2$, where $\sigma$ is the standard deviation, $\bar x$ is the mean and $n$ is the number of items.<br>Rearrange: $\sum x^2=n(\sigma^2+\bar x^2)$.<br>Here $n=100,\ \bar x=50,\ \sigma=4$.<br>$\sum x^2=100(4^2+50^2)=100(16+2500)$<br>$=100\times2516=251600$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -440,7 +440,7 @@
 <ol class="opts" type="A"><li>$\dfrac{8}{9}$</li><li>$\dfrac{4}{9}$</li><li>$\dfrac{3}{9}$</li><li>$\dfrac{5}{9}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{5}{9}$</p>
-<div>EQUATIONS has 5 vowels and 4 consonants among 9 letters; the required probability is $\dfrac{^5C_1\times{}^4C_1}{^9C_2}=\dfrac{20}{36}=\dfrac59$.</div>
+<div>Probability $=\dfrac{\text{favourable ways}}{\text{total ways}}$. The number of ways to choose $r$ things from $n$ is $^nC_r$.<br>EQUATIONS has 9 different letters: 5 vowels (E, U, A, I, O) and 4 consonants (Q, T, N, S).<br>Total ways to choose 2 letters: $^9C_2=\dfrac{9\times8}{2}=36$.<br>Favourable ways, 1 vowel and 1 consonant: $^5C_1\times{}^4C_1=5\times4=20$.<br>Probability $=\dfrac{20}{36}=\dfrac{5}{9}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -449,7 +449,7 @@
 <ol class="opts" type="A"><li>0</li><li>2</li><li>-10</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 6</p>
-<div>The constant term is the value of the determinant at $x=0$, which works out to 6.</div>
+<div>Fact: the expansion of the determinant is a polynomial in $x$. Its constant term is the value when $x=0$, because all terms containing $x$ become zero.<br>Put $x=0$: $\begin{vmatrix}1&-1&2\\-1&2&1\\-2&1&-1\end{vmatrix}$<br>Expand along the first row:<br>$1[(2)(-1)-(1)(1)]-(-1)[(-1)(-1)-(1)(-2)]+2[(-1)(1)-(2)(-2)]$<br>$=1(-3)+1(3)+2(3)$<br>$=-3+3+6=6$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -458,7 +458,7 @@
 <ol class="opts" type="A"><li>0</li><li>1</li><li>2</li><li>does not exist</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 2</p>
-<div>Away from integers, $[x]$ has zero derivative, so $f'(x)=1+\sin x$; at $x=\pi/2$, $f'=1+1=2$.</div>
+<div>$[x]$ is the greatest integer less than or equal to $x$. Between two integers it is constant, so its derivative there is 0.<br>$\dfrac{\pi}{2}\approx1.57$ lies between 1 and 2, so near this point $[x]=1$.<br>So near $x=\dfrac{\pi}{2}$, $f(x)=x-1-\cos x$.<br>Differentiate, using $\dfrac{d}{dx}(\cos x)=-\sin x$: $f'(x)=1+\sin x$.<br>$f'\left(\dfrac{\pi}{2}\right)=1+\sin\dfrac{\pi}{2}=1+1=2$.<br>"Does not exist" is tempting, but $[x]$ causes trouble only at integers, and $\dfrac{\pi}{2}$ is not an integer.</div>
 </div></details>
 </article>
 <article class="q">
@@ -487,7 +487,7 @@
 <ol class="opts" type="A"><li>2a</li><li>1</li><li>0</li><li>4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0</p>
-<div>Since $\sec^2\theta-\tan^2\theta=1$, $y=x-a$ is a straight line, so $\dfrac{d^2y}{dx^2}=0$.</div>
+<div>Identity: $\sec^2\theta-\tan^2\theta=1$. Use it to remove $\theta$.<br>Subtract the two equations: $x-y=a\sec^2\theta-a\tan^2\theta=a(\sec^2\theta-\tan^2\theta)=a$.<br>So $y=x-a$, where $a$ is a constant.<br>First derivative: $\dfrac{dy}{dx}=1$.<br>Second derivative: $\dfrac{d^2y}{dx^2}=\dfrac{d}{dx}(1)=0$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -496,7 +496,7 @@
 <ol class="opts" type="A"><li>$\begin{pmatrix}3&-1&1\\-15&6&-5\\5&-2&2\end{pmatrix}$</li><li>$\begin{pmatrix}3&-5&5\\-1&-6&-2\\1&-5&2\end{pmatrix}$</li><li>$\begin{pmatrix}3&-15&5\\-1&6&-2\\1&-5&2\end{pmatrix}$</li><li>$\begin{pmatrix}3&-15&5\\-1&6&-2\\1&-5&-2\end{pmatrix}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\begin{pmatrix}3&-15&5\\-1&6&-2\\1&-5&2\end{pmatrix}$</p>
-<div>$|A|=1$; computing the cofactors and taking the adjugate gives the inverse shown in option (C).</div>
+<div>Formula: $A^{-1}=\dfrac{1}{|A|}\,\text{adj}\,A$, where $\text{adj}\,A$ is the transpose of the matrix of cofactors.<br>$|A|=2(1\times3-1\times0)-5(0\times3-1\times(-1))+0=6-5=1$.<br>Cofactors of row 1: $3,\ -1,\ 1$.<br>Cofactors of row 2: $-15,\ 6,\ -5$.<br>Cofactors of row 3: $5,\ -2,\ 2$.<br>Write these rows as columns (transpose) to get $\text{adj}\,A$. Since $|A|=1$, this is also the inverse:<br>$A^{-1}=\begin{pmatrix}3&-15&5\\-1&6&-2\\1&-5&2\end{pmatrix}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -505,7 +505,7 @@
 <ol class="opts" type="A"><li>identity matrix</li><li>symmetric matrix</li><li>zero matrix</li><li>skew symmetric matrix</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> skew symmetric matrix</p>
-<div>$(PQ-QP)'=Q'P'-P'Q'=QP-PQ=-(PQ-QP)$, so it is skew-symmetric.</div>
+<div>Definitions: a matrix $M$ is symmetric if $M'=M$ and skew symmetric if $M'=-M$, where $M'$ is the transpose.<br>Rules: $(M-N)'=M'-N'$ and $(MN)'=N'M'$ (the order reverses).<br>Given: $P'=P$ and $Q'=Q$.<br>$(PQ-QP)'=(PQ)'-(QP)'=Q'P'-P'Q'$<br>$=QP-PQ=-(PQ-QP)$.<br>The transpose is the negative of the matrix, so $PQ-QP$ is a skew symmetric matrix.<br>It is the zero matrix only in the special case $PQ=QP$, which is not given.</div>
 </div></details>
 </article>
 <article class="q">
@@ -514,7 +514,7 @@
 <ol class="opts" type="A"><li>$\begin{pmatrix}1&3\\-1&1\\2&4\end{pmatrix}$</li><li>$\begin{pmatrix}1&-3\\-1&1\\2&4\end{pmatrix}$</li><li>$\begin{pmatrix}-1&-18\\4&-16\\-5&-7\end{pmatrix}$</li><li>$\begin{pmatrix}1&3\\-1&1\\2&-4\end{pmatrix}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\begin{pmatrix}1&3\\-1&1\\2&4\end{pmatrix}$</p>
-<div>Transposing the second equation and adding it to the first eliminates $A$, giving $6B'=\begin{pmatrix}6&-6&12\\18&6&24\end{pmatrix}$, so $B'=\begin{pmatrix}1&-1&2\\3&1&4\end{pmatrix}$ and hence $B$ as in option (A).</div>
+<div>Rules for the transpose: $(M-N)'=M'-N'$ and $(M')'=M$. Use them so that both equations contain $A$ and $B'$.<br>Transpose the second equation (rows become columns): $2B'-3A=\begin{pmatrix}-1&4&-5\\18&0&-7\end{pmatrix}$.<br>Add this to $3A+4B'=\begin{pmatrix}7&-10&17\\0&6&31\end{pmatrix}$. The $3A$ terms cancel:<br>$6B'=\begin{pmatrix}6&-6&12\\18&6&24\end{pmatrix}$.<br>Divide every element by 6: $B'=\begin{pmatrix}1&-1&2\\3&1&4\end{pmatrix}$.<br>Transpose again: $B=\begin{pmatrix}1&3\\-1&1\\2&4\end{pmatrix}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -523,7 +523,7 @@
 <ol class="opts" type="A"><li>50</li><li>-250</li><li>100</li><li>250</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> -250</p>
-<div>$|ABB'|=|A||B|^2=(-10)(5)^2=-250$.</div>
+<div>Rules for determinants of square matrices: $|MN|=|M||N|$ and $|B'|=|B|$ (the transpose has the same determinant).<br>So $|ABB'|=|A||B||B'|=|A||B|^2$.<br>$|A|=1\times2-3\times4=2-12=-10$.<br>$|B|=2\times2-(-1)\times1=4+1=5$.<br>$|ABB'|=(-10)\times5^2=-250$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -532,7 +532,7 @@
 <ol class="opts" type="A"><li>96</li><li>48</li><li>256</li><li>16</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 256</p>
-<div>For an $n\times n$ determinant $D$, the determinant of cofactors equals $D^{n-1}$; here $D^2=16^2=256$.</div>
+<div>Rule: if $D$ is a determinant of order $n$, the determinant formed by its cofactors is $D^{n-1}$.<br>Reason: $A(\text{adj}\,A)=|A|I$. Taking determinants, $|A||\text{adj}\,A|=|A|^n$, so $|\text{adj}\,A|=|A|^{n-1}$. The cofactor matrix is the transpose of $\text{adj}\,A$, so it has the same determinant.<br>Here $n=3$ and $D=16$.<br>Value $=16^{3-1}=16^2=256$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -541,7 +541,7 @@
 <ol class="opts" type="A"><li>gof(4) = 4</li><li>fog(-4) = 4</li><li>fog(2) = 2</li><li>gof(-2) = 2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> fog(-4) = 4</p>
-<div>$g(-4)$ is not defined since $g$'s domain is $[0,\infty)$, so fog(-4) does not exist; hence statement (B) is not true.</div>
+<div>Meaning: $fog(x)=f(g(x))$, so $g$ acts first. $gof(x)=g(f(x))$, so $f$ acts first.<br>The domain of $g(x)=\sqrt x$ is $[0,\infty)$, so $g$ cannot take a negative number.<br>$fog(-4)=f(g(-4))$ needs $g(-4)=\sqrt{-4}$, which is not a real number. So $fog(-4)$ is not defined, and "fog(-4) = 4" is not true.<br>The other statements are true:<br>$gof(4)=g(16)=\sqrt{16}=4$.<br>$fog(2)=f(\sqrt2)=(\sqrt2)^2=2$.<br>$gof(-2)=g(4)=\sqrt4=2$. Here $f$ acts first and makes the number positive.</div>
 </div></details>
 </article>
 <article class="q">
@@ -550,7 +550,7 @@
 <ol class="opts" type="A"><li>2</li><li>23</li><li>30</li><li>32</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 30</p>
-<div>$|A|=5,\ B=\{2,3\}$; the number of onto functions from a 5-element set to a 2-element set is $2^5-2=30$.</div>
+<div>An onto function uses every element of $B$ as an image at least once.<br>$A=\{1,2,3,4,5\}$ has 5 elements.<br>For $B$: $x^2-5x+6=(x-2)(x-3)=0$, so $B=\{2,3\}$ has 2 elements.<br>Total functions from $A$ to $B$: each of the 5 elements has 2 choices, so $2^5=32$.<br>Functions that are not onto: all elements go to 2, or all go to 3. That is 2 functions.<br>Onto functions $=32-2=30$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -559,7 +559,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{6}$</li><li>$\dfrac{5}{12}$</li><li>$\dfrac{2}{5}$</li><li>$\dfrac{125}{48}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{125}{48}$</p>
-<div>The identity element for $*$ is $e=\dfrac52$; the inverse of 3 under $*$ satisfies $3*b=\dfrac52$, giving $b=\dfrac{25}{12}=3^{-1}$. Then $2*x=\dfrac{4x}{5}=\dfrac{25}{12}$ gives $x=\dfrac{125}{48}$.</div>
+<div>Here $3^{-1}$ means the inverse of 3 under the operation $*$, not $\dfrac13$. The inverse $b$ of 3 satisfies $3*b=e$, where $e$ is the identity element ($a*e=a$).<br>Identity: $\dfrac{2ae}{5}=a$, so $e=\dfrac52$.<br>Inverse of 3: $\dfrac{2\times3\times b}{5}=\dfrac52$, so $6b=\dfrac{25}{2}$ and $b=\dfrac{25}{12}$. So $3^{-1}=\dfrac{25}{12}$.<br>Now $2*x=\dfrac{2\times2\times x}{5}=\dfrac{4x}{5}$.<br>$\dfrac{4x}{5}=\dfrac{25}{12}$, so $x=\dfrac{25}{12}\times\dfrac54=\dfrac{125}{48}$.<br>The option $\dfrac{5}{12}$ is tempting. It comes from wrongly taking $3^{-1}=\dfrac13$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -568,7 +568,7 @@
 <ol class="opts" type="A"><li>$-\dfrac34$</li><li>$\dfrac34$</li><li>$\dfrac35$</li><li>does not exist</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $-\dfrac34$</p>
-<div>Since $\cos^{-1}\frac34=\frac{\pi}{2}-\sin^{-1}\frac34$, the bracket equals $\sin^{-1}\frac34+\frac{\pi}{2}$, and $\cos\left(\theta+\frac{\pi}{2}\right)=-\sin\theta=-\dfrac34$.</div>
+<div>Identity: $\sin^{-1}x+\cos^{-1}x=\dfrac{\pi}{2}$ for $-1\le x\le1$.<br>Let $\theta=\sin^{-1}\dfrac34$, so $\sin\theta=\dfrac34$.<br>Split the bracket: $2\sin^{-1}\dfrac34+\cos^{-1}\dfrac34=\sin^{-1}\dfrac34+\left(\sin^{-1}\dfrac34+\cos^{-1}\dfrac34\right)=\theta+\dfrac{\pi}{2}$.<br>Use $\cos\left(\dfrac{\pi}{2}+\theta\right)=-\sin\theta$.<br>Value $=-\sin\theta=-\dfrac34$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -577,7 +577,7 @@
 <ol class="opts" type="A"><li>0 and $\pi$</li><li>$\dfrac{\pi}{2}$ and $2\pi$</li><li>0 and $2\pi$</li><li>$-\dfrac{\pi}{2}$ and $\dfrac{\pi}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{\pi}{2}$ and $2\pi$</p>
-<div>$2\tan^{-1}x+3\cot^{-1}x=\dfrac{3\pi}{2}-\tan^{-1}x$, whose range over all reals is $(\pi,2\pi)$; matching bounds gives $a+\pi/2=\pi\Rightarrow a=\pi/2$ and $b=2\pi$.</div>
+<div>Identity: $\tan^{-1}x+\cot^{-1}x=\dfrac{\pi}{2}$ for all real $x$. Also, $\cot^{-1}x$ lies between $0$ and $\pi$.<br>Split the expression: $2\tan^{-1}x+3\cot^{-1}x=2(\tan^{-1}x+\cot^{-1}x)+\cot^{-1}x$<br>$=2\times\dfrac{\pi}{2}+\cot^{-1}x=\pi+\cot^{-1}x$.<br>Since $0\lt\cot^{-1}x\lt\pi$, add $\pi$ to all parts: $\pi\lt\pi+\cot^{-1}x\lt2\pi$.<br>Compare with $a+\dfrac{\pi}{2}\lt2\tan^{-1}x+3\cot^{-1}x\lt b$:<br>$a+\dfrac{\pi}{2}=\pi$, so $a=\dfrac{\pi}{2}$, and $b=2\pi$.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/pyq">Attempt this paper as a timed test →</a></p>

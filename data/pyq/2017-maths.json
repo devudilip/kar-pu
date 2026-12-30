@@ -17,7 +17,7 @@
       ],
       "answer": 2,
       "chapter": "Sets",
-      "explanation": "Since $A \\subset B$, $A \\cup B = B$, so $n(A \\cup B) = n(B)$."
+      "explanation": "$A \\subset B$ means every element of A is also in B.<br>The union $A \\cup B$ collects all elements that are in A or in B.<br>A adds nothing new to B, so $A \\cup B = B$.<br>Hence $n(A \\cup B) = n(B)$, where $n$ means the number of elements.<br>The intersection holds only the common elements, so $A \\cap B = A$ and $n(A \\cap B) = n(A)$, not $n(B)$."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "$\\cos^2A-\\sin^2B=\\cos(A+B)\\cos(A-B)=\\cos60^\\circ\\cos30^\\circ=\\dfrac12\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{\\sqrt3}{4}$."
+      "explanation": "Identity: $\\cos^2A-\\sin^2B=\\cos(A+B)\\cos(A-B)$.<br>Here $A=45^\\circ$ and $B=15^\\circ$.<br>$A+B=60^\\circ$ and $A-B=30^\\circ$.<br>Value $=\\cos60^\\circ\\cos30^\\circ$<br>$=\\dfrac12\\times\\dfrac{\\sqrt3}{2}=\\dfrac{\\sqrt3}{4}$."
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 0,
       "chapter": "Sequences and Series",
-      "explanation": "This is an AP with first term 3 and common difference 2; sum $=\\dfrac n2[2(3)+(n-1)2]=n(n+2)$."
+      "explanation": "The terms increase by 2 each time, so this is an arithmetic progression (AP).<br>Sum of n terms of an AP: $S_n=\\dfrac n2[2a+(n-1)d]$, where $a$ is the first term and $d$ is the common difference.<br>Here $a=3$ and $d=2$.<br>$S_n=\\dfrac n2[6+2(n-1)]$<br>$=\\dfrac n2[2n+4]$<br>$=n(n+2)$.<br>Quick check: for $n=1$, $1\\times3=3$, which is the first term."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 2,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$\\dfrac{1+i}{1-i}=i$, and $i^m=1$ needs the least positive $m=4$."
+      "explanation": "To simplify a complex fraction, multiply top and bottom by the conjugate of the denominator. The conjugate of $1-i$ is $1+i$.<br>$\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{(1-i)(1+i)}=\\dfrac{1+2i+i^2}{1-i^2}$<br>Put $i^2=-1$: $\\dfrac{2i}{2}=i$.<br>So we need $i^m=1$.<br>Powers of $i$: $i^1=i,\\ i^2=-1,\\ i^3=-i,\\ i^4=1$.<br>The least positive value is $m=4$."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 0,
       "chapter": "Linear Inequalities",
-      "explanation": "$|x-2|\\le1$ gives $1\\le x\\le3$, i.e. $x\\in[1,3]$."
+      "explanation": "Rule: $|X|\\le a$ means $-a\\le X\\le a$, when $a$ is positive.<br>Here $X=x-2$ and $a=1$.<br>$-1\\le x-2\\le1$<br>Add 2 to every part: $1\\le x\\le3$.<br>The sign is $\\le$, so both end points are included and we use square brackets.<br>$x\\in[1,3]$."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "chapter": "Permutations and Combinations",
-      "explanation": "${}^nC_r={}^nC_s$ with $r\\ne s$ implies $n=r+s=12+8=20$."
+      "explanation": "${}^nC_r$ is the number of ways to choose $r$ things from $n$ things.<br>Choosing $r$ things is the same as leaving out $n-r$ things, so ${}^nC_r={}^nC_{n-r}$.<br>So if ${}^nC_r={}^nC_s$, then either $r=s$ or $r+s=n$.<br>Here $12\\ne8$, so $n=12+8=20$."
     },
     {
       "n": 7,
@@ -95,7 +95,7 @@
       ],
       "answer": 0,
       "chapter": "Binomial Theorem",
-      "explanation": "Only terms with odd powers of $a$ survive, giving $\\dfrac{47+1}{2}=24$ terms."
+      "explanation": "By the binomial theorem, $(x+a)^{47}$ has $47+1=48$ terms, with powers of $a$ from 0 to 47.<br>In $(x-a)^{47}$ the terms with even powers of $a$ have the same sign as in $(x+a)^{47}$. The terms with odd powers of $a$ have the opposite sign.<br>On subtracting, the even power terms cancel and the odd power terms double.<br>Odd powers left: $a^1, a^3, a^5, \\ldots, a^{47}$.<br>Number of these $=\\dfrac{47+1}{2}=24$."
     },
     {
       "n": 8,
@@ -108,7 +108,7 @@
       ],
       "answer": 0,
       "chapter": "Straight Lines",
-      "explanation": "Slope of the given line is 3, so the perpendicular slope is $-\\dfrac13$; the line through $(1,2)$ is $y-2=-\\dfrac13(x-1) \\Rightarrow x+3y-7=0$."
+      "explanation": "In $y=mx+c$, $m$ is the slope. So the slope of $y=3x-1$ is $3$.<br>For perpendicular lines, the product of slopes is $-1$: $m_1m_2=-1$.<br>So the required slope is $-\\dfrac13$.<br>Point slope form: $y-y_1=m(x-x_1)$, with $(x_1,y_1)=(1,2)$.<br>$y-2=-\\dfrac13(x-1)$<br>$3y-6=-x+1$<br>$x+3y-7=0$."
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "Here $a^2=36,b^2=16$, so $e=\\sqrt{1-\\frac{16}{36}}=\\dfrac{\\sqrt{20}}{6}=\\dfrac{2\\sqrt5}{6}$."
+      "explanation": "For the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ with $a>b$, the eccentricity is $e=\\sqrt{1-\\dfrac{b^2}{a^2}}$.<br>Here $a^2=36$ and $b^2=16$.<br>$e=\\sqrt{1-\\dfrac{16}{36}}=\\sqrt{\\dfrac{20}{36}}$<br>$=\\dfrac{\\sqrt{20}}{6}$<br>Since $\\sqrt{20}=\\sqrt{4\\times5}=2\\sqrt5$, $e=\\dfrac{2\\sqrt5}{6}$."
     },
     {
       "n": 10,
@@ -134,7 +134,7 @@
       ],
       "answer": 0,
       "chapter": "Introduction to Three Dimensional Geometry",
-      "explanation": "The distance of a point from the XY-plane equals $|z|=8$."
+      "explanation": "In a point $(x,y,z)$, the z-coordinate tells how far the point is above or below the XY-plane.<br>So the perpendicular distance from the XY-plane is $|z|$.<br>For $P(6,7,8)$, $z=8$.<br>Distance $=8$ units.<br>The values 6 and 7 are the distances from the YZ-plane and the XZ-plane."
     },
     {
       "n": 11,
@@ -147,7 +147,7 @@
       ],
       "answer": 0,
       "chapter": "Limits and Derivatives",
-      "explanation": "Using $1-\\cos k\\theta\\approx \\dfrac{k^2\\theta^2}{2}$, the limit is $\\dfrac{16}{36}=\\dfrac49$."
+      "explanation": "Identity: $1-\\cos2A=2\\sin^2A$.<br>So $1-\\cos4\\theta=2\\sin^22\\theta$ and $1-\\cos6\\theta=2\\sin^23\\theta$.<br>The limit becomes $\\displaystyle\\lim_{\\theta\\to0}\\dfrac{\\sin^22\\theta}{\\sin^23\\theta}$.<br>Standard limit: $\\dfrac{\\sin k\\theta}{k\\theta}\\to1$ as $\\theta\\to0$, so $\\sin2\\theta$ can be replaced by $2\\theta$ and $\\sin3\\theta$ by $3\\theta$.<br>Limit $=\\dfrac{(2\\theta)^2}{(3\\theta)^2}=\\dfrac49$.<br>Quick way: $\\dfrac{1-\\cos a\\theta}{1-\\cos b\\theta}\\to\\dfrac{a^2}{b^2}=\\dfrac{16}{36}=\\dfrac49$."
     },
     {
       "n": 12,
@@ -160,7 +160,7 @@
       ],
       "answer": 3,
       "chapter": "Old syllabus: Mathematical Reasoning",
-      "explanation": "The contrapositive of \"if p then q\" is \"if not q then not p\": \"If x is not odd, then x is not a prime number.\""
+      "explanation": "The contrapositive of \"if p then q\" is \"if not q then not p\". Both parts are negated and their order is swapped.<br>Here p is \"x is a prime number\" and q is \"x is odd\".<br>Not q: \"x is not odd\". Not p: \"x is not a prime number\".<br>Contrapositive: \"If x is not odd, then x is not a prime number.\"<br>The option \"If x is not a prime number, then x is not odd\" is the inverse. It negates both parts but does not swap them."
     },
     {
       "n": 13,
@@ -173,7 +173,7 @@
       ],
       "answer": 0,
       "chapter": "Statistics",
-      "explanation": "$CV=\\dfrac{\\sigma}{\\bar x}\\times100 \\Rightarrow 60=\\dfrac{24}{\\bar x}\\times100 \\Rightarrow \\bar x=40$."
+      "explanation": "Coefficient of variation: $CV=\\dfrac{\\sigma}{\\bar x}\\times100$, where $\\sigma$ is the standard deviation and $\\bar x$ is the arithmetic mean.<br>Here $CV=60$ and $\\sigma=24$.<br>$60=\\dfrac{24}{\\bar x}\\times100$<br>$\\bar x=\\dfrac{24\\times100}{60}=\\dfrac{2400}{60}$<br>$\\bar x=40$."
     },
     {
       "n": 14,
@@ -186,7 +186,7 @@
       ],
       "answer": 1,
       "chapter": "Relations and Functions",
-      "explanation": "For $x\\in[-3,3]$, $f(x)$ ranges from $0$ (at $x=\\pm3$) to $3$ (at $x=0$), giving $[0,3]$."
+      "explanation": "The range is the set of all values that $f(x)$ can take.<br>A square root needs $9-x^2\\ge0$, so $x$ lies in $[-3,3]$.<br>A square root is never negative, so $f(x)\\ge0$. The least value is $0$, at $x=\\pm3$.<br>$9-x^2$ is greatest when $x=0$, so the greatest value is $\\sqrt9=3$.<br>$f$ is continuous, so it takes every value from 0 to 3, with both ends included.<br>Range $=[0,3]$."
     },
     {
       "n": 15,
@@ -199,7 +199,7 @@
       ],
       "answer": 3,
       "chapter": "Relations and Functions",
-      "explanation": "$f(x)=x^4$ gives $f(1)=f(-1)$ (not one-one) and never takes negative values (not onto R)."
+      "explanation": "One-one means different inputs give different outputs. Onto means every number in the codomain (here R) is an output.<br>One-one check: $f(1)=1$ and $f(-1)=1$. Two inputs give the same output, so $f$ is not one-one.<br>Onto check: $x^4\\ge0$ for every real $x$, so a negative number such as $-1$ is never an output. So $f$ is not onto.<br>Hence $f$ is neither one-one nor onto."
     },
     {
       "n": 16,
@@ -212,7 +212,7 @@
       ],
       "answer": 3,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "By definition the range of $\\sec^{-1}x$ is $[0,\\pi]$ excluding $\\pi/2$."
+      "explanation": "$y=\\sec^{-1}x$ means $\\sec y=x$, where $y$ is taken from the principal value branch.<br>Since $\\sec y=\\dfrac{1}{\\cos y}$, we use the same branch as $\\cos^{-1}x$, which is $[0,\\pi]$.<br>But $\\cos\\dfrac\\pi2=0$, so $\\sec\\dfrac\\pi2$ is not defined. We must remove $\\dfrac\\pi2$.<br>Range $=[0,\\pi]-\\left\\{\\dfrac\\pi2\\right\\}$.<br>The option $[0,\\pi]$ is the range of $\\cos^{-1}x$."
     },
     {
       "n": 17,
@@ -225,7 +225,7 @@
       ],
       "answer": 1,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "$\\cot^{-1}x+\\cot^{-1}y=\\pi-(\\tan^{-1}x+\\tan^{-1}y)=\\pi-\\dfrac{4\\pi}{5}=\\dfrac{\\pi}{5}$."
+      "explanation": "Identity: $\\tan^{-1}x+\\cot^{-1}x=\\dfrac\\pi2$, so $\\cot^{-1}x=\\dfrac\\pi2-\\tan^{-1}x$.<br>In the same way, $\\cot^{-1}y=\\dfrac\\pi2-\\tan^{-1}y$.<br>Add them: $\\cot^{-1}x+\\cot^{-1}y=\\pi-(\\tan^{-1}x+\\tan^{-1}y)$<br>$=\\pi-\\dfrac{4\\pi}{5}$<br>$=\\dfrac\\pi5$."
     },
     {
       "n": 18,
@@ -238,7 +238,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "$f(g(x))=8(x^{1/3})^3=8x$."
+      "explanation": "$fog(x)$ means $f(g(x))$: first find $g(x)$, then put that result into $f$.<br>$g(x)=x^{1/3}$ and $f(x)=8x^3$.<br>$f(g(x))=8\\left(x^{1/3}\\right)^3$<br>Power rule: $(x^m)^n=x^{mn}$, so $\\left(x^{1/3}\\right)^3=x^1=x$.<br>$fog(x)=8x$."
     },
     {
       "n": 19,
@@ -265,7 +265,7 @@
       ],
       "answer": 1,
       "chapter": "Matrices",
-      "explanation": "$A=A^T$ and $A=-A^T$ together force $A=-A$, so every entry is 0, i.e. A is the zero matrix."
+      "explanation": "Symmetric means $A^T=A$. Skew symmetric means $A^T=-A$. Here $A^T$ is the transpose of A (rows and columns exchanged).<br>If both are true, then $A=-A$.<br>So $2A=0$, which gives $A=0$.<br>Every entry is 0, so A is a zero matrix.<br>A diagonal matrix is a tempting choice, but its diagonal entries can be non-zero. A skew symmetric matrix must have zeros on the diagonal."
     },
     {
       "n": 21,
@@ -291,7 +291,7 @@
       ],
       "answer": 2,
       "chapter": "Relations and Functions",
-      "explanation": "Since $a*b=\\dfrac{a}{b+1}\\ne \\dfrac{b}{a+1}=b*a$ in general, and $(a*b)*c\\ne a*(b*c)$ in general, the operation is neither commutative nor associative."
+      "explanation": "Commutative means $a*b=b*a$. Associative means $(a*b)*c=a*(b*c)$. One example that fails is enough to disprove each.<br>Commutative check: $1*2=\\dfrac{1}{2+1}=\\dfrac13$, but $2*1=\\dfrac{2}{1+1}=1$. Not equal, so not commutative.<br>Associative check with $a=b=c=1$: $1*1=\\dfrac12$.<br>$(1*1)*1=\\dfrac{1/2}{1+1}=\\dfrac14$<br>$1*(1*1)=\\dfrac{1}{\\frac12+1}=\\dfrac23$<br>Not equal, so not associative.<br>Hence $*$ is neither associative nor commutative."
     },
     {
       "n": 23,
@@ -304,7 +304,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "$3-x^2=3-8=-5\\Rightarrow x^2=8\\Rightarrow x=\\pm2\\sqrt2$."
+      "explanation": "Value of a $2\\times2$ determinant: $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$.<br>Left side: $3\\times1-x\\times x=3-x^2$.<br>Right side: $3\\times1-2\\times4=3-8=-5$.<br>So $3-x^2=-5$<br>$x^2=8$<br>$x=\\pm\\sqrt8=\\pm2\\sqrt2$."
     },
     {
       "n": 24,
@@ -317,7 +317,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "For an $n\\times n$ matrix, $|KA|=K^n|A|$; here $n=3$, so $|KA|=K^3|A|$."
+      "explanation": "$KA$ means every entry of A is multiplied by K.<br>In a determinant, a common factor can be taken out of one row at a time.<br>A $3\\times3$ matrix has 3 rows, and each row gives one factor K.<br>So $|KA|=K\\times K\\times K\\times|A|=K^3|A|$.<br>General rule: $|KA|=K^n|A|$ for a square matrix of order $n$. Here $n=3$."
     },
     {
       "n": 25,
@@ -330,7 +330,7 @@
       ],
       "answer": 0,
       "chapter": "Determinants",
-      "explanation": "Area $=\\dfrac12|K(0-2)+4(2-0)+0(0-0)|=\\dfrac12|8-2K|=4\\Rightarrow K=0$ or $K=8$."
+      "explanation": "Area of a triangle $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.<br>Take $(x_1,y_1)=(K,0)$, $(x_2,y_2)=(4,0)$, $(x_3,y_3)=(0,2)$.<br>Area $=\\dfrac12|K(0-2)+4(2-0)+0|=\\dfrac12|8-2K|$<br>Given area is 4: $|8-2K|=8$.<br>The modulus gives two cases:<br>$8-2K=8$ gives $K=0$.<br>$8-2K=-8$ gives $K=8$.<br>So $K=0$ or $8$."
     },
     {
       "n": 26,
@@ -343,7 +343,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "Expanding both determinants and using column operations to factor out $xyz$ shows $\\Delta_1=\\Delta$."
+      "explanation": "Rules used: multiplying a column by a number multiplies the determinant by that number, and a determinant does not change when rows and columns are exchanged (transpose).<br>In $\\Delta_1$, multiply column 1 by $x$, column 2 by $y$ and column 3 by $z$, and divide outside by $xyz$:<br>$\\Delta_1=\\dfrac{1}{xyz}\\begin{vmatrix}Ax&By&Cz\\\\x^2&y^2&z^2\\\\xyz&xyz&xyz\\end{vmatrix}$<br>Take the common factor $xyz$ out of row 3. It cancels with $\\dfrac{1}{xyz}$:<br>$\\Delta_1=\\begin{vmatrix}Ax&By&Cz\\\\x^2&y^2&z^2\\\\1&1&1\\end{vmatrix}$<br>Exchange rows and columns: this becomes $\\begin{vmatrix}Ax&x^2&1\\\\By&y^2&1\\\\Cz&z^2&1\\end{vmatrix}=\\Delta$.<br>So $\\Delta_1=\\Delta$."
     },
     {
       "n": 27,
@@ -356,7 +356,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Continuity requires $K(2)^2=3\\Rightarrow4K=3\\Rightarrow K=3/4$."
+      "explanation": "A function is continuous at $x=2$ when the left limit, the right limit and $f(2)$ are all equal.<br>For $x\\le2$, $f(x)=Kx^2$. So the left limit and $f(2)$ are both $K(2)^2=4K$.<br>For $x>2$, $f(x)=3$. So the right limit is 3.<br>Equate them: $4K=3$<br>$K=\\dfrac34$."
     },
     {
       "n": 28,
@@ -369,7 +369,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$f'(c)=2c=\\dfrac{f(4)-f(2)}{4-2}=\\dfrac{16-4}{2}=6\\Rightarrow c=3$."
+      "explanation": "Mean value theorem: if $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, there is a point $c$ in $(a,b)$ with $f'(c)=\\dfrac{f(b)-f(a)}{b-a}$.<br>Here $f(x)=x^2$, $a=2$, $b=4$, and $f'(x)=2x$.<br>$2c=\\dfrac{4^2-2^2}{4-2}=\\dfrac{16-4}{2}=6$<br>$c=3$, which lies between 2 and 4."
     },
     {
       "n": 29,
@@ -382,7 +382,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "$2y\\,dy/dx=1\\Rightarrow dy/dx=\\dfrac{1}{2y}=\\tan(\\pi/4)=1\\Rightarrow y=\\dfrac12,\\ x=y^2=\\dfrac14$."
+      "explanation": "The slope of the tangent is $\\dfrac{dy}{dx}=\\tan\\theta$, where $\\theta$ is the angle it makes with the X-axis.<br>Here the slope is $\\tan\\dfrac\\pi4=1$.<br>Differentiate $y^2=x$ with respect to $x$: $2y\\dfrac{dy}{dx}=1$, so $\\dfrac{dy}{dx}=\\dfrac{1}{2y}$.<br>Set this equal to 1: $\\dfrac{1}{2y}=1$, so $y=\\dfrac12$.<br>Then $x=y^2=\\dfrac14$.<br>The point is $\\left(\\dfrac14,\\dfrac12\\right)$."
     },
     {
       "n": 30,
@@ -395,7 +395,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "$f'(x)=2x+2>0$ when $x>-1$, so f is strictly increasing on $(-1,\\infty)$."
+      "explanation": "Rule: a function is strictly increasing on an open interval where its derivative $f'(x)$ is positive.<br>$f(x)=x^2+2x-5$, so $f'(x)=2x+2$.<br>Put $2x+2>0$<br>$2x>-2$<br>$x>-1$<br>So $f$ is strictly increasing on $(-1,\\infty)$.<br>At $x=-1$, $f'(x)=0$, so this test, which needs $f'(x)>0$, gives the open interval."
     },
     {
       "n": 31,
@@ -408,7 +408,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "$\\dfrac{dV}{dS}=\\dfrac{dV/dr}{dS/dr}=\\dfrac{4\\pi r^2}{8\\pi r}=\\dfrac r2=2\\ cm^3/cm^2$ at $r=4$."
+      "explanation": "For a sphere of radius $r$: volume $V=\\dfrac43\\pi r^3$ and surface area $S=4\\pi r^2$.<br>Differentiate each with respect to $r$: $\\dfrac{dV}{dr}=4\\pi r^2$ and $\\dfrac{dS}{dr}=8\\pi r$.<br>Rate of change of V with respect to S: $\\dfrac{dV}{dS}=\\dfrac{dV/dr}{dS/dr}$<br>$=\\dfrac{4\\pi r^2}{8\\pi r}=\\dfrac r2$<br>At $r=4$ cm: $\\dfrac42=2\\ cm^3/cm^2$."
     },
     {
       "n": 32,
@@ -421,7 +421,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$y=\\tan^{-1}\\left(\\tan\\left(\\dfrac\\pi4+x\\right)\\right)=\\dfrac\\pi4+x$, so $\\dfrac{dy}{dx}=1$."
+      "explanation": "Divide the top and bottom of the fraction by $\\cos x$:<br>$\\dfrac{\\sin x+\\cos x}{\\cos x-\\sin x}=\\dfrac{1+\\tan x}{1-\\tan x}$<br>Formula: $\\tan\\left(\\dfrac\\pi4+x\\right)=\\dfrac{1+\\tan x}{1-\\tan x}$, because $\\tan\\dfrac\\pi4=1$.<br>So $y=\\tan^{-1}\\left[\\tan\\left(\\dfrac\\pi4+x\\right)\\right]=\\dfrac\\pi4+x$.<br>The derivative of the constant $\\dfrac\\pi4$ is 0 and the derivative of $x$ is 1.<br>$\\dfrac{dy}{dx}=1$."
     },
     {
       "n": 33,
@@ -451,7 +451,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Both expressions equal $\\sin(2\\tan^{-1}t)$ and $\\tan(2\\tan^{-1}t)$ respectively, giving $x=y=2\\tan^{-1}t$, so $dy/dx=1$."
+      "explanation": "Put $t=\\tan\\theta$, so $\\theta=\\tan^{-1}t$.<br>Double angle formulas: $\\sin2\\theta=\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}$ and $\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}$.<br>So $\\sin x=\\sin2\\theta$, which gives $x=2\\theta$.<br>And $\\tan y=\\tan2\\theta$, which gives $y=2\\theta$.<br>Hence $y=x$, and $\\dfrac{dy}{dx}=1$."
     },
     {
       "n": 35,
@@ -464,7 +464,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Since $\\cos^{-1}(2x^2-1)=2\\cos^{-1}x$, its derivative with respect to $\\cos^{-1}x$ is simply 2."
+      "explanation": "Let $u=\\cos^{-1}(2x^2-1)$ and $v=\\cos^{-1}x$. We need $\\dfrac{du}{dv}$.<br>From $v=\\cos^{-1}x$, we get $x=\\cos v$.<br>Formula: $\\cos2v=2\\cos^2v-1$.<br>So $2x^2-1=2\\cos^2v-1=\\cos2v$.<br>Then $u=\\cos^{-1}(\\cos2v)=2v$.<br>Differentiate with respect to $v$: $\\dfrac{du}{dv}=2$."
     },
     {
       "n": 36,
@@ -477,7 +477,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$y'=\\dfrac{1}{x\\log x}$; differentiating again with the quotient rule gives $y''=\\dfrac{-(1+\\log x)}{(x\\log x)^2}$."
+      "explanation": "Chain rule: the derivative of $\\log u$ is $\\dfrac1u\\cdot\\dfrac{du}{dx}$.<br>With $u=\\log x$: $\\dfrac{dy}{dx}=\\dfrac{1}{\\log x}\\cdot\\dfrac1x=\\dfrac{1}{x\\log x}$.<br>Now use: the derivative of $\\dfrac1w$ is $-\\dfrac{1}{w^2}\\cdot\\dfrac{dw}{dx}$, with $w=x\\log x$.<br>By the product rule, $\\dfrac{dw}{dx}=1\\cdot\\log x+x\\cdot\\dfrac1x=\\log x+1$.<br>$\\dfrac{d^2y}{dx^2}=\\dfrac{-(1+\\log x)}{(x\\log x)^2}$."
     },
     {
       "n": 37,
@@ -490,7 +490,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "Writing the integrand as $e^x\\left[\\dfrac{1}{x+4}-\\dfrac{1}{(x+4)^2}\\right]$ matches $e^x[f(x)+f'(x)]$ with $f(x)=\\dfrac1{x+4}$, so the integral is $\\dfrac{e^x}{x+4}+C$."
+      "explanation": "Formula: $\\displaystyle\\int e^x[f(x)+f'(x)]\\,dx=e^xf(x)+C$, where $f'(x)$ is the derivative of $f(x)$.<br>Write $x+3=(x+4)-1$:<br>$\\dfrac{x+3}{(x+4)^2}=\\dfrac{x+4}{(x+4)^2}-\\dfrac{1}{(x+4)^2}=\\dfrac{1}{x+4}-\\dfrac{1}{(x+4)^2}$<br>Take $f(x)=\\dfrac{1}{x+4}$. Then $f'(x)=-\\dfrac{1}{(x+4)^2}$.<br>So the integrand is $e^x[f(x)+f'(x)]$.<br>Integral $=\\dfrac{e^x}{x+4}+C$."
     },
     {
       "n": 38,
@@ -503,7 +503,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "$\\cos2x-\\cos2\\theta=2(\\cos x-\\cos\\theta)(\\cos x+\\cos\\theta)$, so the integrand simplifies to $2(\\cos x+\\cos\\theta)$, giving $2(\\sin x+x\\cos\\theta)+C$."
+      "explanation": "Formula: $\\cos2A=2\\cos^2A-1$.<br>Numerator: $\\cos2x-\\cos2\\theta=(2\\cos^2x-1)-(2\\cos^2\\theta-1)$<br>$=2(\\cos^2x-\\cos^2\\theta)$<br>$=2(\\cos x-\\cos\\theta)(\\cos x+\\cos\\theta)$<br>Cancel $(\\cos x-\\cos\\theta)$ with the denominator. The integrand is $2(\\cos x+\\cos\\theta)$.<br>Here $\\theta$ is a constant, so $\\int\\cos\\theta\\,dx=x\\cos\\theta$. Also $\\int\\cos x\\,dx=\\sin x$.<br>Integral $=2(\\sin x+x\\cos\\theta)+C$."
     },
     {
       "n": 39,
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "Writing $x^2+2x+5=(x+1)^2+2^2$ and using the standard formula $\\int\\sqrt{u^2+a^2}\\,du$ gives $\\dfrac12(x+1)\\sqrt{x^2+2x+5}+2\\log|x+1+\\sqrt{x^2+2x+5}|+C$."
+      "explanation": "Formula: $\\displaystyle\\int\\sqrt{u^2+a^2}\\,du=\\dfrac u2\\sqrt{u^2+a^2}+\\dfrac{a^2}{2}\\log\\left|u+\\sqrt{u^2+a^2}\\right|+C$.<br>Complete the square: $x^2+2x+5=(x^2+2x+1)+4=(x+1)^2+2^2$.<br>So $u=x+1$, $a=2$ and $du=dx$.<br>Then $\\dfrac{a^2}{2}=\\dfrac42=2$, and $\\sqrt{u^2+a^2}=\\sqrt{x^2+2x+5}$.<br>Integral $=\\dfrac12(x+1)\\sqrt{x^2+2x+5}+2\\log\\left|x+1+\\sqrt{x^2+2x+5}\\right|+C$."
     },
     {
       "n": 40,
@@ -529,7 +529,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Using $\\int_0^a f(x)dx=\\int_0^a f(a-x)dx$ with $a=\\pi/2$, the integral equals its own complement, so it equals half of $\\pi/2$, i.e. $\\pi/4$."
+      "explanation": "Property: $\\displaystyle\\int_0^af(x)\\,dx=\\int_0^af(a-x)\\,dx$.<br>Let $I=\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\tan^7x}{\\cot^7x+\\tan^7x}\\,dx$.<br>Replace $x$ by $\\dfrac\\pi2-x$. Then $\\tan x$ becomes $\\cot x$ and $\\cot x$ becomes $\\tan x$:<br>$I=\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\cot^7x}{\\tan^7x+\\cot^7x}\\,dx$<br>Add the two forms. The numerators add up to the denominator:<br>$2I=\\displaystyle\\int_0^{\\pi/2}1\\,dx=\\dfrac\\pi2$<br>$I=\\dfrac\\pi4$."
     },
     {
       "n": 41,
@@ -542,7 +542,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "Splitting at $x=-2$: $\\int_{-5}^{-2}-(x+2)dx+\\int_{-2}^{5}(x+2)dx=4.5+24.5=29$."
+      "explanation": "$|x+2|$ is $x+2$ when $x\\ge-2$, and $-(x+2)$ when $x\\lt-2$. So split the integral at $x=-2$.<br>$I=\\displaystyle\\int_{-5}^{-2}-(x+2)\\,dx+\\int_{-2}^{5}(x+2)\\,dx$<br>Use $\\displaystyle\\int(x+2)\\,dx=\\dfrac{(x+2)^2}{2}$.<br>First part: $-\\left[\\dfrac{(x+2)^2}{2}\\right]_{-5}^{-2}=-\\left(0-\\dfrac92\\right)=4.5$<br>Second part: $\\left[\\dfrac{(x+2)^2}{2}\\right]_{-2}^{5}=\\dfrac{49}{2}-0=24.5$<br>$I=4.5+24.5=29$."
     },
     {
       "n": 42,
@@ -555,7 +555,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Since $f(x)+f(-x)=1$ here, the integral equals half the length of the interval, $\\dfrac12\\cdot\\pi=\\dfrac\\pi2$."
+      "explanation": "Property: $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=\\int_0^a[f(x)+f(-x)]\\,dx$.<br>Here $f(x)=\\dfrac{1}{e^{\\sin x}+1}$ and $a=\\dfrac\\pi2$.<br>Since $\\sin(-x)=-\\sin x$, $f(-x)=\\dfrac{1}{e^{-\\sin x}+1}$.<br>Multiply top and bottom by $e^{\\sin x}$: $f(-x)=\\dfrac{e^{\\sin x}}{1+e^{\\sin x}}$.<br>So $f(x)+f(-x)=\\dfrac{1+e^{\\sin x}}{1+e^{\\sin x}}=1$.<br>Integral $=\\displaystyle\\int_0^{\\pi/2}1\\,dx=\\dfrac\\pi2$."
     },
     {
       "n": 43,
@@ -568,7 +568,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "This is a standard result: $\\displaystyle\\int_0^{\\pi/2}\\dfrac{dx}{a^2\\sin^2x+b^2\\cos^2x}=\\dfrac{\\pi}{2ab}$."
+      "explanation": "Take $a$ and $b$ as positive. Divide the top and bottom by $\\cos^2x$, using $\\dfrac{1}{\\cos^2x}=\\sec^2x$:<br>$I=\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\sec^2x\\,dx}{a^2\\tan^2x+b^2}$<br>Put $u=a\\tan x$. Then $du=a\\sec^2x\\,dx$.<br>When $x=0$, $u=0$. When $x\\to\\dfrac\\pi2$, $u\\to\\infty$.<br>$I=\\dfrac1a\\displaystyle\\int_0^\\infty\\dfrac{du}{u^2+b^2}$<br>Formula: $\\displaystyle\\int\\dfrac{du}{u^2+b^2}=\\dfrac1b\\tan^{-1}\\dfrac ub$.<br>$I=\\dfrac{1}{ab}\\left[\\tan^{-1}\\dfrac ub\\right]_0^\\infty=\\dfrac{1}{ab}\\left(\\dfrac\\pi2-0\\right)=\\dfrac{\\pi}{2ab}$."
     },
     {
       "n": 44,
@@ -581,7 +581,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Integrals",
-      "explanation": "By symmetry, area $=2\\int_0^4(16-x^2)dx=2\\left[16x-\\dfrac{x^3}{3}\\right]_0^4=\\dfrac{256}{3}$ sq units."
+      "explanation": "Area between two curves $=\\displaystyle\\int(\\text{upper curve}-\\text{lower curve})\\,dx$.<br>The curves meet where $x^2=16$, so $x=-4$ and $x=4$.<br>Between these points the line $y=16$ is above the curve $y=x^2$.<br>The region is symmetric about the Y-axis, so find the right half and double it:<br>Area $=2\\displaystyle\\int_0^4(16-x^2)\\,dx=2\\left[16x-\\dfrac{x^3}{3}\\right]_0^4$<br>$=2\\left(64-\\dfrac{64}{3}\\right)=2\\times\\dfrac{128}{3}$<br>$=\\dfrac{256}{3}$ sq. units."
     },
     {
       "n": 45,
@@ -594,7 +594,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Integrals",
-      "explanation": "Area $=\\left|\\int_0^{\\pi/2}\\cos x\\,dx\\right|+\\left|\\int_{\\pi/2}^{\\pi}\\cos x\\,dx\\right|=1+1=2$ sq units."
+      "explanation": "Area between a curve and the X-axis is $\\displaystyle\\int|y|\\,dx$, because area is always positive.<br>$\\cos x$ is positive from $0$ to $\\dfrac\\pi2$ and negative from $\\dfrac\\pi2$ to $\\pi$. So find the two parts separately.<br>First part: $\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx=[\\sin x]_0^{\\pi/2}=1-0=1$<br>Second part: $\\displaystyle\\int_{\\pi/2}^{\\pi}\\cos x\\,dx=[\\sin x]_{\\pi/2}^{\\pi}=0-1=-1$, so its area is $1$.<br>Total area $=1+1=2$ sq. units.<br>If you integrate straight from 0 to $\\pi$ the parts cancel and give 0, which is not the area."
     },
     {
       "n": 46,
@@ -607,7 +607,7 @@
       ],
       "answer": 0,
       "chapter": "Differential Equations",
-      "explanation": "The highest order derivative $\\dfrac{d^2y}{dx^2}$ occurs to the power 1, so the degree is 1."
+      "explanation": "Order is the order of the highest derivative in the equation. Degree is the power of that highest derivative, when the equation is a polynomial in its derivatives.<br>Here the highest derivative is $\\dfrac{d^2y}{dx^2}$, so the order is 2.<br>There are no roots or fractional powers of derivatives, so the degree can be read directly.<br>$\\dfrac{d^2y}{dx^2}$ has power 1, so the degree is 1.<br>The power 4 that comes from expanding the left side belongs to $\\dfrac{dy}{dx}$, which is a lower derivative. It does not decide the degree."
     },
     {
       "n": 47,
@@ -620,7 +620,7 @@
       ],
       "answer": 0,
       "chapter": "Differential Equations",
-      "explanation": "Separating variables, $\\dfrac{dy}{1-y}=dx$; integrating gives $-\\log|1-y|=x+C$, i.e. $\\log\\left|\\dfrac{1}{1-y}\\right|=x+C$."
+      "explanation": "Use separation of variables: take all $y$ terms to one side and all $x$ terms to the other.<br>$\\dfrac{dy}{dx}=1-y$<br>$\\dfrac{dy}{1-y}=dx$<br>Integrate both sides. $\\displaystyle\\int\\dfrac{dy}{1-y}=-\\log|1-y|$, where the minus sign comes from the $-y$.<br>$-\\log|1-y|=x+C$<br>Since $-\\log m=\\log\\dfrac1m$, this is $\\log\\left|\\dfrac{1}{1-y}\\right|=x+C$."
     },
     {
       "n": 48,
@@ -633,7 +633,7 @@
       ],
       "answer": 0,
       "chapter": "Differential Equations",
-      "explanation": "Writing as $\\dfrac{dy}{dx}+\\dfrac2xy=x$, the integrating factor is $e^{\\int(2/x)dx}=e^{2\\log x}=x^2$."
+      "explanation": "Linear form: $\\dfrac{dy}{dx}+Py=Q$, where $P$ and $Q$ depend only on $x$. Its integrating factor is $e^{\\int P\\,dx}$.<br>Divide the given equation by $x$: $\\dfrac{dy}{dx}+\\dfrac2x\\,y=x$.<br>So $P=\\dfrac2x$.<br>$\\displaystyle\\int P\\,dx=2\\log|x|=\\log x^2$<br>Integrating factor $=e^{\\log x^2}=x^2$, because $e^{\\log m}=m$."
     },
     {
       "n": 49,
@@ -646,7 +646,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "$\\vec a\\cdot\\vec b=2+2\\lambda+3=0\\Rightarrow\\lambda=-\\dfrac52$."
+      "explanation": "Orthogonal means perpendicular. Two non-zero vectors are perpendicular when their dot product is zero: $\\vec a\\cdot\\vec b=0$.<br>The dot product is $a_1b_1+a_2b_2+a_3b_3$, the sum of products of matching components.<br>$\\vec a\\cdot\\vec b=(2)(1)+(\\lambda)(2)+(1)(3)$<br>$=2+2\\lambda+3=5+2\\lambda$<br>$5+2\\lambda=0$<br>$\\lambda=-\\dfrac52$."
     },
     {
       "n": 50,
@@ -659,7 +659,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "$|\\vec a+\\vec b+\\vec c|^2=0=3+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)$, giving the sum $=-\\dfrac32$."
+      "explanation": "Identity: $|\\vec a+\\vec b+\\vec c|^2=|\\vec a|^2+|\\vec b|^2+|\\vec c|^2+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)$.<br>Unit vectors have length 1, so $|\\vec a|^2=|\\vec b|^2=|\\vec c|^2=1$.<br>The sum of the vectors is $\\vec0$, so the left side is 0.<br>Let $S=\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a$.<br>$0=1+1+1+2S$<br>$S=-\\dfrac32$."
     },
     {
       "n": 51,
@@ -672,7 +672,7 @@
       ],
       "answer": 0,
       "chapter": "Vector Algebra",
-      "explanation": "$|\\sqrt3\\vec a-\\vec b|^2=3+1-2\\sqrt3\\cos\\theta=1\\Rightarrow\\cos\\theta=\\dfrac{\\sqrt3}{2}\\Rightarrow\\theta=30^\\circ$."
+      "explanation": "A unit vector has length 1, so $|\\sqrt3\\vec a-\\vec b|^2=1$.<br>Expand: $|\\sqrt3\\vec a-\\vec b|^2=3|\\vec a|^2-2\\sqrt3\\,\\vec a\\cdot\\vec b+|\\vec b|^2$.<br>Here $|\\vec a|=|\\vec b|=1$, and $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta=\\cos\\theta$, where $\\theta$ is the angle between them.<br>$3-2\\sqrt3\\cos\\theta+1=1$<br>$2\\sqrt3\\cos\\theta=3$<br>$\\cos\\theta=\\dfrac{3}{2\\sqrt3}=\\dfrac{\\sqrt3}{2}$<br>$\\theta=30^\\circ$."
     },
     {
       "n": 52,
@@ -685,7 +685,7 @@
       ],
       "answer": 3,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Reflection in the XY-plane keeps x and y unchanged and reverses the sign of z."
+      "explanation": "The XY-plane acts like a flat mirror, and $z$ is the height of the point above it.<br>The image is directly opposite the point, at the same distance on the other side of the mirror.<br>So $x$ and $y$ do not change, and $z$ changes sign.<br>Image of $(\\alpha,\\beta,\\gamma)$ is $(\\alpha,\\beta,-\\gamma)$.<br>The option $(\\alpha,\\beta,0)$ is the foot of the perpendicular on the plane, not the reflection."
     },
     {
       "n": 53,
@@ -698,7 +698,7 @@
       ],
       "answer": 2,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "The normal vector $(2,-3,6)$ has magnitude 7; the angle $\\theta$ the plane makes with the x-axis satisfies $\\sin\\theta=\\dfrac{|2|}{7}=\\dfrac27$, so $\\alpha=\\dfrac27$."
+      "explanation": "Angle $\\theta$ between a line and a plane: $\\sin\\theta=\\dfrac{|\\vec b\\cdot\\vec n|}{|\\vec b||\\vec n|}$, where $\\vec b$ is the direction of the line and $\\vec n$ is the normal to the plane.<br>For the X-axis, $\\vec b=(1,0,0)$ and $|\\vec b|=1$.<br>The coefficients of $x,y,z$ in the plane give $\\vec n=(2,-3,6)$.<br>$|\\vec n|=\\sqrt{4+9+36}=\\sqrt{49}=7$<br>$\\vec b\\cdot\\vec n=2$<br>$\\sin\\theta=\\dfrac27$, so $\\theta=\\sin^{-1}\\left(\\dfrac27\\right)$ and $\\alpha=\\dfrac27$."
     },
     {
       "n": 54,
@@ -711,7 +711,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Taking the vector from the line's point $(-3,4,-8)$ to the given point, $(1,0,3)$, and removing its component along the direction $(3,5,6)$, the perpendicular component has magnitude $\\sqrt{37/10}$."
+      "explanation": "From the equation, the line passes through $A(-3,4,-8)$ and has direction $\\vec b=(3,5,6)$. Let $P=(-2,4,-5)$.<br>$\\vec{AP}=(-2+3,\\ 4-4,\\ -5+8)=(1,0,3)$, so $|\\vec{AP}|^2=1+0+9=10$.<br>Length of $\\vec{AP}$ along the line (projection) $=\\dfrac{\\vec{AP}\\cdot\\vec b}{|\\vec b|}$.<br>$\\vec{AP}\\cdot\\vec b=3+0+18=21$ and $|\\vec b|^2=9+25+36=70$.<br>By Pythagoras, distance$^2=|\\vec{AP}|^2-(\\text{projection})^2$<br>$=10-\\dfrac{21^2}{70}=10-\\dfrac{441}{70}=10-6.3=3.7=\\dfrac{37}{10}$<br>Distance $=\\sqrt{\\dfrac{37}{10}}$."
     },
     {
       "n": 55,
@@ -724,7 +724,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "$P(\\text{at most 1 defective})=P(0)+P(1)=(0.9)^5+{}^5C_1(0.1)(0.9)^4=\\left(\\dfrac9{10}\\right)^5+\\dfrac12\\left(\\dfrac9{10}\\right)^4$."
+      "explanation": "The pens are replaced each time, so the draws are independent and we use the binomial distribution: $P(X=r)={}^nC_r\\,p^r q^{n-r}$.<br>Here $n=5$ draws, $p=\\dfrac{10}{100}=\\dfrac1{10}$ (defective) and $q=1-p=\\dfrac9{10}$ (good).<br>At most one defective means $X=0$ or $X=1$.<br>$P(X=0)=\\left(\\dfrac9{10}\\right)^5$<br>$P(X=1)={}^5C_1\\times\\dfrac1{10}\\times\\left(\\dfrac9{10}\\right)^4=\\dfrac12\\left(\\dfrac9{10}\\right)^4$<br>Total $=\\left(\\dfrac9{10}\\right)^5+\\dfrac12\\left(\\dfrac9{10}\\right)^4$."
     },
     {
       "n": 56,
@@ -737,7 +737,7 @@
       ],
       "answer": 1,
       "chapter": "Probability",
-      "explanation": "$A,B$ are independent $\\iff$ $A',B'$ are independent $\\iff$ $P(A'\\cap B')=P(A')P(B')=(1-P(A))(1-P(B))$."
+      "explanation": "Independent means one event does not affect the chance of the other: $P(A\\cap B)=P(A)P(B)$.<br>If A and B are independent, then their complements $A'$ (A does not happen) and $B'$ (B does not happen) are also independent. The reverse is also true.<br>So the condition can be written $P(A'\\cap B')=P(A')P(B')$.<br>Since $P(A')=1-P(A)$ and $P(B')=1-P(B)$, this is $P(A'\\cap B')=(1-P(A))(1-P(B))$.<br>Mutually exclusive is a tempting choice, but it means $P(A\\cap B)=0$. If A happens then B cannot happen, so such events (with non-zero probabilities) are not independent."
     },
     {
       "n": 57,
@@ -764,7 +764,7 @@
       "answer": 2,
       "img": "data/pyq/fig/2017-maths-q58.webp",
       "chapter": "Linear Programming",
-      "explanation": "The line through $(0,5)$ and $(4,0)$ is $5x+4y=20$; the shaded region lies on the outer side of this line, below $y=3$, left of $x=6$ and above the x-axis, i.e. $5x+4y\\ge20, x\\le6, y\\le3, x\\ge0, y\\ge0$."
+      "explanation": "Intercept form of a line: $\\dfrac xa+\\dfrac yb=1$, where $a$ and $b$ are the intercepts on the X and Y axes.<br>The slanted line passes through $(4,0)$ and $(0,5)$: $\\dfrac x4+\\dfrac y5=1$, so $5x+4y=20$.<br>Test the origin: $5(0)+4(0)=0$, which is less than 20. The shaded region is on the side away from the origin, so $5x+4y\\ge20$.<br>It is to the left of the vertical line through $(6,0)$, so $x\\le6$.<br>It is below the horizontal line through $(0,3)$, so $y\\le3$.<br>It is in the first quadrant, so $x\\ge0,\\ y\\ge0$.<br>Together: $5x+4y\\ge20,\\ x\\le6,\\ y\\le3,\\ x\\ge0,\\ y\\ge0$."
     },
     {
       "n": 59,
@@ -777,7 +777,7 @@
       ],
       "answer": 1,
       "chapter": "Linear Programming",
-      "explanation": "When two adjacent vertices give the same optimal value, every point on the segment joining them is also optimal."
+      "explanation": "In an LPP (linear programming problem) we find the maximum or minimum of a linear function $Z=ax+by$ over the feasible region.<br>Suppose two adjacent corner points P and Q both give the same optimal value M.<br>Z is linear, so along the line segment PQ it changes at a steady rate from its value at P to its value at Q.<br>Both end values are M, so Z stays equal to M all along PQ.<br>Hence every point on the segment joining the two points is an optimal solution, and there are infinitely many.<br>The midpoint is one such point, but it is not the only one."
     },
     {
       "n": 60,
@@ -790,7 +790,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "$[x]=0$ on $[0.2,1)$, $1$ on $[1,2)$, $2$ on $[2,3)$, $3$ on $[3,3.5)$: total $=0+1+2+1.5=4.5$."
+      "explanation": "$[x]$ is the greatest integer function. It gives the greatest integer less than or equal to $x$, for example $[2.7]=2$.<br>Its value changes at each integer, so split the integral at 1, 2 and 3. Each part is value times width.<br>From 0.2 to 1: $0\\times0.8=0$<br>From 1 to 2: $1\\times1=1$<br>From 2 to 3: $2\\times1=2$<br>From 3 to 3.5: $3\\times0.5=1.5$<br>Total $=0+1+2+1.5=4.5$."
     }
   ]
 }

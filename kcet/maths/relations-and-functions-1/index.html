@@ -125,7 +125,7 @@
 <ol class="opts" type="A"><li>$(7,9)$</li><li>$[7,9)$</li><li>$[7,9]$</li><li>$(7,9]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $[7,9)$</p>
-<div>We need $\dfrac{x-7}{9-x}\ge0$ with $x\neq9$. This holds for $7\le x<9$, i.e. the domain is $[7,9)$.</div>
+<div>Rule: the domain is the set of $x$ for which the function is defined. The quantity under a square root must be $\ge0$ and a denominator cannot be 0.<br>So we need $\dfrac{x-7}{9-x}\ge0$ and $x\neq9$.<br>If $x\lt7$: top is negative, bottom is positive, so the fraction is negative. Not allowed.<br>If $x=7$: the fraction is 0. Allowed.<br>If $7\lt x\lt9$: top and bottom are both positive. Allowed.<br>If $x\gt9$: top is positive, bottom is negative, so the fraction is negative. Not allowed.<br>The domain is $[7,9)$. The square bracket includes 7 and the round bracket leaves out 9.</div>
 </div></details>
 </article>
 <article class="q">
@@ -134,7 +134,7 @@
 <ol class="opts" type="A"><li>$(-\infty, 2] \cup [5, \infty)$</li><li>$(-\infty, 2) \cup (5, \infty)$</li><li>$(-\infty, 3) \cup [5, \infty)$</li><li>$(-\infty, 3] \cup (5, \infty)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(-\infty, 2) \cup (5, \infty)$</p>
-<div>Need (x-2)(x-5) > 0 (strictly, since it is under a square root in a denominator), giving x < 2 or x > 5.</div>
+<div>The domain is the set of all $x$ for which $f(x)$ is a real number.<br>A square root needs the inside to be $\geq 0$, and a denominator cannot be 0. Together: $(x-2)(x-5) \gt 0$.<br>A product is positive when both factors have the same sign.<br>Both positive: $x \gt 2$ and $x \gt 5$, so $x \gt 5$.<br>Both negative: $x \lt 2$ and $x \lt 5$, so $x \lt 2$.<br>At $x = 2$ and $x = 5$ the denominator is 0, so these points are left out (round brackets).<br>Domain $= (-\infty, 2) \cup (5, \infty)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -143,7 +143,7 @@
 <ol class="opts" type="A"><li>$x\in[3,4]$</li><li>$x\in[2,4)$</li><li>$x\in[2,3]$</li><li>$x\in(2,3]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $x\in[2,4)$</p>
-<div>$([x]-2)([x]-3)=0 \Rightarrow [x]=2$ or $[x]=3$, so $x\in[2,3)\cup[3,4)$, i.e. $x\in[2,4)$.</div>
+<div>$[x]$ is the greatest integer less than or equal to $x$. So $[x]=n$ means $n\le x\lt n+1$.<br>Treat $[x]$ as one unknown and factorise: $([x]-2)([x]-3)=0$.<br>So $[x]=2$ or $[x]=3$.<br>$[x]=2$ gives $2\le x\lt3$, which is $[2,3)$.<br>$[x]=3$ gives $3\le x\lt4$, which is $[3,4)$.<br>Join the two: $x\in[2,4)$. The value 4 is left out because $[4]=4$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -152,7 +152,7 @@
 <ol class="opts" type="A"><li>$(fog)(2) = 2$</li><li>$(gof)(4) = 4$</li><li>$(gof)(-2) = 2$</li><li>$(fog)(-4) = 4$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $(fog)(-4) = 4$</p>
-<div>$g$ has domain $[0,\infty)$, so $g(-4)$ is undefined; hence $(fog)(-4)$ cannot equal 4. The other three statements check out directly.</div>
+<div>$(fog)(x)$ means $f(g(x))$: apply $g$ first, then $f$. $(gof)(x)$ means $g(f(x))$: apply $f$ first, then $g$.<br>$(fog)(2) = f(\sqrt2) = (\sqrt2)^2 = 2$. True.<br>$(gof)(4) = g(16) = \sqrt{16} = 4$. True.<br>$(gof)(-2) = g(4) = \sqrt4 = 2$. True.<br>$(fog)(-4) = f(g(-4))$ needs $g(-4) = \sqrt{-4}$. But the domain of $g$ is $[0, \infty)$, so $g(-4)$ is not defined.<br>So $(fog)(-4) = 4$ is the statement that is not true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -161,7 +161,7 @@
 <ol class="opts" type="A"><li>$[-2, 0) \cap (0, 1)$</li><li>$[-2, 0)$</li><li>$[-2, 1)$</li><li>$[-2, 0) \cup (0, 1)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $[-2, 0) \cup (0, 1)$</p>
-<div>Need $x\ge-2$, $1-x>0\Rightarrow x<1$, and $\log_{10}(1-x)\ne0\Rightarrow x\ne0$, giving $[-2,0)\cup(0,1)$.</div>
+<div>The domain is the set of all $x$ for which every part of $f(x)$ is defined.<br>Square root: $x+2\ge0$, so $x\ge-2$<br>Logarithm: its input must be positive, so $1-x\gt0$, which gives $x\lt1$<br>Fraction: the bottom must not be zero. $\log_{10}(1-x)=0$ when $1-x=1$, so $x\ne0$<br>Together: $x$ goes from $-2$ (included) to $1$ (not included), leaving out $0$.<br>Domain $=[-2,0)\cup(0,1)$<br>The first option uses $\cap$ (common part), which would give an empty set.</div>
 </div></details>
 </article>
 </section>

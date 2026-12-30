@@ -40,7 +40,7 @@
 <ol class="opts" type="A"><li>{-3, 3, 4}</li><li>{2, 3, 4}</li><li>{3, 4, 5}</li><li>{2, 3, 5}</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> {-3, 3, 4}</p>
-<div>A = {-3, 3}, B = {2, 3, 4}, C = {2, 3}, so B - C = {4}; union with A gives {-3, 3, 4}.</div>
+<div>$B - C$ means the elements of B that are not in C. $\cup$ (union) means put all the elements together.<br>A: $x^2 = 9$ gives $x = \pm 3$, so $A = \{-3, 3\}$.<br>B: natural numbers from 2 up to 4 (5 is not included), so $B = \{2, 3, 4\}$.<br>C: prime numbers up to 4, so $C = \{2, 3\}$.<br>Remove 2 and 3 from B: $B - C = \{4\}$.<br>$(B - C) \cup A = \{4\} \cup \{-3, 3\} = \{-3, 3, 4\}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -49,7 +49,7 @@
 <ol class="opts" type="A"><li>Statement (I) is true, statement (II) is false</li><li>Statement (I) is false, statement (II) is true</li><li>Both statements (I) and (II) are true</li><li>Both statements (I) and (II) are false</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> Statement (I) is false, statement (II) is true</p>
-<div>Minimum of |A∪B| = max(3,6) = 6, so (I) is false; maximum of |A∩B| = min(3,6) = 3, so (II) is true.</div>
+<div>Formula: $n(A \cup B) = n(A) + n(B) - n(A \cap B)$, where $n$ means the number of elements.<br>Here $n(A) = 3$ and $n(B) = 6$.<br>The common part $A \cap B$ lies inside A, so it can have at most 3 elements. This happens when all of A is inside B. So Statement (II) is true.<br>The union is smallest when the common part is largest: $n(A \cup B) = 3 + 6 - 3 = 6$.<br>So the minimum of $n(A \cup B)$ is 6, not 3. Statement (I) is false.</div>
 </div></details>
 </article>
 <article class="q">
@@ -58,7 +58,7 @@
 <ol class="opts" type="A"><li>$(-\infty, 2] \cup [5, \infty)$</li><li>$(-\infty, 2) \cup (5, \infty)$</li><li>$(-\infty, 3) \cup [5, \infty)$</li><li>$(-\infty, 3] \cup (5, \infty)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $(-\infty, 2) \cup (5, \infty)$</p>
-<div>Need (x-2)(x-5) > 0 (strictly, since it is under a square root in a denominator), giving x < 2 or x > 5.</div>
+<div>The domain is the set of all $x$ for which $f(x)$ is a real number.<br>A square root needs the inside to be $\geq 0$, and a denominator cannot be 0. Together: $(x-2)(x-5) \gt 0$.<br>A product is positive when both factors have the same sign.<br>Both positive: $x \gt 2$ and $x \gt 5$, so $x \gt 5$.<br>Both negative: $x \lt 2$ and $x \lt 5$, so $x \lt 2$.<br>At $x = 2$ and $x = 5$ the denominator is 0, so these points are left out (round brackets).<br>Domain $= (-\infty, 2) \cup (5, \infty)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -67,7 +67,7 @@
 <ol class="opts" type="A"><li>f(0) = 0</li><li>$f\left(\dfrac{\pi}{2}\right) = 1$</li><li>$f\left(\dfrac{\pi}{4}\right) = 1 + \dfrac{1}{\sqrt{2}}$</li><li>$f(\pi) = -1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $f(\pi) = -1$</p>
-<div>$[\pi^2]=9,[-\pi^2]=-10$, so $f(x)=\sin 9x+\sin 10x$; $f(\pi)=\sin9\pi+\sin10\pi=0$, not $-1$, so option (4) is false.</div>
+<div>$[x]$ is the greatest integer less than or equal to $x$. Use $\pi^2 \approx 9.87$.<br>$[\pi^2] = 9$ and $[-\pi^2] = [-9.87] = -10$.<br>$f(x) = \sin 9x - \sin(-10x) = \sin 9x + \sin 10x$, because $\sin(-\theta) = -\sin\theta$.<br>$f(0) = 0 + 0 = 0$, true.<br>$f\left(\dfrac{\pi}{2}\right) = \sin\dfrac{9\pi}{2} + \sin 5\pi = 1 + 0 = 1$, true.<br>$f\left(\dfrac{\pi}{4}\right) = \sin\dfrac{9\pi}{4} + \sin\dfrac{5\pi}{2} = \dfrac{1}{\sqrt2} + 1$, true.<br>$f(\pi) = \sin 9\pi + \sin 10\pi = 0 + 0 = 0$, not $-1$. So $f(\pi) = -1$ is the statement that is not true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -76,7 +76,7 @@
 <ol class="opts" type="A"><li>$\cos 5\pi = \cos 4\pi$</li><li>$\sin 2\pi = \sin(-2\pi)$</li><li>$\sin 4\pi = \sin 6\pi$</li><li>$\tan 45^\circ = \tan(-315^\circ)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\cos 5\pi = \cos 4\pi$</p>
-<div>$\cos5\pi=-1$ while $\cos4\pi=1$, so they are not equal; all other options hold true.</div>
+<div>Facts: for an integer $n$, $\cos n\pi = 1$ if $n$ is even and $-1$ if $n$ is odd. Also $\sin n\pi = 0$ for every integer $n$.<br>$\cos 5\pi = -1$ but $\cos 4\pi = 1$. They are not equal, so this option is not correct.<br>$\sin 2\pi = 0 = \sin(-2\pi)$, correct.<br>$\sin 4\pi = 0 = \sin 6\pi$, correct.<br>$-315^\circ + 360^\circ = 45^\circ$, so $\tan(-315^\circ) = \tan 45^\circ$, correct.<br>The answer is $\cos 5\pi = \cos 4\pi$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -85,7 +85,7 @@
 <ol class="opts" type="A"><li>-1</li><li>1</li><li>0</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 1</p>
-<div>From $\cos x = \sin^2 x$, substitute: $\sin^2x+\sin^4x=\cos x+\cos^2x=1$.</div>
+<div>Identity: $\sin^2 x + \cos^2 x = 1$, so $1 - \cos^2 x = \sin^2 x$.<br>Given: $\cos x + \cos^2 x = 1$.<br>So $\cos x = 1 - \cos^2 x = \sin^2 x$.<br>Square both sides: $\cos^2 x = \sin^4 x$.<br>Put these in: $\sin^2 x + \sin^4 x = \cos x + \cos^2 x$.<br>This is the given expression, so its value is 1.</div>
 </div></details>
 </article>
 <article class="q">
@@ -94,7 +94,7 @@
 <ol class="opts" type="A"><li>10</li><li>3</li><li>8.5</li><li>4.03</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 3</p>
-<div>Mean = 10; sum of |deviations| = 6+3+2+1+0+2+3+7 = 24; mean deviation = 24/8 = 3.</div>
+<div>Mean deviation about the mean $= \dfrac{\sum |x_i - \bar x|}{n}$. Here $\bar x$ is the mean, $n$ is the number of values, and $|x_i - \bar x|$ is the distance of each value from the mean.<br>$\bar x = \dfrac{4+7+8+9+10+12+13+17}{8} = \dfrac{80}{8} = 10$.<br>Distances from 10: 6, 3, 2, 1, 0, 2, 3, 7.<br>Their sum $= 24$.<br>Mean deviation $= \dfrac{24}{8} = 3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -103,7 +103,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2}{3}$</li><li>$\dfrac{1}{3}$</li><li>$\dfrac{1}{6}$</li><li>$\dfrac{1}{12}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{2}{3}$</p>
-<div>$a+b=1/12$; total probability 1 gives $P(w_3)=1-(1/6+1/12+1/12)=2/3$.</div>
+<div>Rule: the probabilities of all outcomes of an experiment add up to 1.<br>From $12a + 12b - 1 = 0$: $12(a + b) = 1$, so $a + b = \dfrac{1}{12}$.<br>$P(w_1) + P(w_2) + P(w_3) + P(w_4) + P(w_5) = 1$<br>$\dfrac16 + a + P(w_3) + b + \dfrac{1}{12} = 1$<br>$P(w_3) = 1 - \left(\dfrac16 + \dfrac{1}{12} + \dfrac{1}{12}\right) = 1 - \dfrac{4}{12}$<br>$P(w_3) = \dfrac{8}{12} = \dfrac23$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -112,7 +112,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2}{3}$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{1}{3}$</li><li>$\dfrac{1}{6}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{1}{2}$</p>
-<div>P(1) = 2/6, P(3) = 1/6, mutually exclusive so P(1 or 3) = 3/6 = 1/2.</div>
+<div>Probability $= \dfrac{\text{number of favourable faces}}{\text{total number of faces}}$. The die has 6 faces.<br>Two faces show 1: $P(1) = \dfrac26$.<br>One face shows 3: $P(3) = \dfrac16$.<br>One roll cannot show both 1 and 3, so the events are mutually exclusive and we add the probabilities.<br>$P(1 \text{ or } 3) = \dfrac26 + \dfrac16 = \dfrac36 = \dfrac12$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -121,7 +121,7 @@
 <ol class="opts" type="A"><li>1</li><li>3</li><li>2</li><li>4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 2</p>
-<div>Either {a},{b,c} as separate classes, or the full set {a,b,c} as one class. Both are equivalence relations containing (b,c), giving 2.</div>
+<div>An equivalence relation is reflexive, symmetric and transitive. It splits the set into separate groups (classes), and elements in the same group are related to each other.<br>Since $(b, c)$ is in the relation, $b$ and $c$ must be in the same group. Only the place of $a$ can change.<br>Case 1: $a$ is alone. Groups: $\{a\}, \{b, c\}$. The relation is $\{(a,a), (b,b), (c,c), (b,c), (c,b)\}$.<br>Case 2: $a$ joins them. Group: $\{a, b, c\}$. The relation is $A \times A$, with all 9 pairs.<br>So there are 2 such equivalence relations.</div>
 </div></details>
 </article>
 <article class="q">
@@ -130,7 +130,7 @@
 <ol class="opts" type="A"><li>Statement (I) is true, statement (II) is false</li><li>Statement (I) is false, statement (II) is true</li><li>Both statements (I) and (II) are true</li><li>Both statements (I) and (II) are false</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> Statement (I) is true, statement (II) is false</p>
-<div>sinx and cosx are each monotonic on $[0,\pi/2]$ hence one-one, but $f+g=\sqrt2\sin(x+\pi/4)$ rises then falls on this interval, so it is not one-one.</div>
+<div>One-one means different inputs always give different outputs.<br>On $[0, \pi/2]$, $\sin x$ keeps increasing from 0 to 1 and $\cos x$ keeps decreasing from 1 to 0. No value repeats, so both are one-one. Statement (I) is true.<br>Now $(f+g)(x) = \sin x + \cos x$.<br>$(f+g)(0) = 0 + 1 = 1$.<br>$(f+g)\left(\dfrac{\pi}{2}\right) = 1 + 0 = 1$.<br>Two different inputs give the same output 1, so $f + g$ is not one-one. Statement (II) is false.</div>
 </div></details>
 </article>
 <article class="q">
@@ -139,7 +139,7 @@
 <ol class="opts" type="A"><li>1</li><li>5</li><li>15</li><li>10</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 15</p>
-<div>$\sec^2(\tan^{-1}2)=1+4=5$ and $\text{cosec}^2(\cot^{-1}3)=1+9=10$; sum = 15.</div>
+<div>Identities: $\sec^2\theta = 1 + \tan^2\theta$ and $\text{cosec}^2\theta = 1 + \cot^2\theta$.<br>Let $\alpha = \tan^{-1}2$, so $\tan\alpha = 2$.<br>$\sec^2\alpha = 1 + 2^2 = 5$.<br>Let $\beta = \cot^{-1}3$, so $\cot\beta = 3$.<br>$\text{cosec}^2\beta = 1 + 3^2 = 10$.<br>Sum $= 5 + 10 = 15$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -148,7 +148,7 @@
 <ol class="opts" type="A"><li>$0 \leq x \leq \dfrac{1}{\sqrt2}$</li><li>$-1 \leq x \leq 1$</li><li>$0 \leq x \leq 1$</li><li>$\dfrac{1}{\sqrt2} \leq x \leq 1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{1}{\sqrt2} \leq x \leq 1$</p>
-<div>The identity $2\cos^{-1}x=\sin^{-1}(2x\sqrt{1-x^2})$ requires $\cos^{-1}x\le \pi/4$, i.e. $\dfrac{1}{\sqrt2}\le x\le1$.</div>
+<div>Fact: the principal value of $\sin^{-1}$ always lies in $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$, and $\cos^{-1}x$ lies in $[0, \pi]$.<br>Put $x = \cos\theta$, so $\theta = \cos^{-1}x$.<br>For $\theta$ in $[0, \pi]$, $\sqrt{1-x^2} = \sin\theta$, so $2x\sqrt{1-x^2} = 2\cos\theta\sin\theta = \sin 2\theta$.<br>The right side is $\sin^{-1}(\sin 2\theta)$. It equals $2\theta$ only if $2\theta \leq \dfrac{\pi}{2}$.<br>So $0 \leq \theta \leq \dfrac{\pi}{4}$.<br>Cosine decreases on this interval, so $\cos\dfrac{\pi}{4} \leq x \leq \cos 0$.<br>This gives $\dfrac{1}{\sqrt2} \leq x \leq 1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -157,7 +157,7 @@
 <ol class="opts" type="A"><li>Statement (I) is true, Statement (II) is true</li><li>Statement (I) is true, Statement (II) is false</li><li>Both Statements (I) and (II) are false</li><li>Statement (I) is false, Statement (II) is true</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> Statement (I) is true, Statement (II) is true</p>
-<div>Both statements are standard definitions in linear programming and are true.</div>
+<div>A linear programming problem (LPP) asks for the maximum or minimum of a quantity under given conditions.<br>The objective function is the quantity $Z = ax + by$ to be maximised or minimised. It has only first powers of $x$ and $y$, so it is always linear. Statement (I) is true.<br>The conditions on the variables, such as $x + y \leq 40$, are linear inequalities or equations. They limit the values of $x$ and $y$, so they are called constraints. Statement (II) is true.<br>Both statements are true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -166,7 +166,7 @@
 <ol class="opts" type="A"><li>130</li><li>120</li><li>140</li><li>40</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 140</p>
-<div>Corner points (0,0),(40,0),(0,30),(20,20) give z = 0,120,120,140; maximum is 140.</div>
+<div>Corner point method: the maximum of $z$ in a bounded feasible region occurs at a corner point. So find the corners and test each one.<br>$x + y = 40$ meets the x axis at $(40, 0)$. $x + 2y = 60$ meets the y axis at $(0, 30)$.<br>Where the two lines meet: subtract to get $y = 20$, then $x = 20$. The point is $(20, 20)$.<br>The corners are $(0,0), (40,0), (20,20), (0,30)$.<br>At $(0,0)$: $z = 0$.<br>At $(40,0)$: $z = 3(40) = 120$.<br>At $(20,20)$: $z = 60 + 80 = 140$.<br>At $(0,30)$: $z = 4(30) = 120$.<br>The maximum value is 140.</div>
 </div></details>
 </article>
 <article class="q">
@@ -175,7 +175,7 @@
 <ol class="opts" type="A"><li>Statement (I) is true and statement (II) is false</li><li>Statement (I) is false and statement (II) is true</li><li>Both the statements are true</li><li>Both the statements are false</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Both the statements are true</p>
-<div>Both are standard true results in probability theory of independent and mutually exclusive events.</div>
+<div>E and F are independent when $P(E \cap F) = P(E)P(F)$. They are mutually exclusive when they cannot happen together, so $P(E \cap F) = 0$.<br>Statement (I): $P(E' \cap F') = 1 - P(E \cup F)$<br>$= 1 - P(E) - P(F) + P(E)P(F)$<br>$= [1 - P(E)][1 - P(F)] = P(E')P(F')$.<br>So $E'$ and $F'$ are independent. Statement (I) is true.<br>Statement (II): for mutually exclusive events $P(E \cap F) = 0$. But $P(E)P(F)$ is not 0 when both probabilities are non-zero. The two are not equal, so the events cannot be independent. Statement (II) is true.<br>Both statements are true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -184,7 +184,7 @@
 <ol class="opts" type="A"><li>$A \subset B$ but $A \neq B$</li><li>A = B</li><li>$A \cap B = \phi$</li><li>P(A) = P(B)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> P(A) = P(B)</p>
-<div>$P(A|B)=P(A\cap B)/P(B)$ and $P(B|A)=P(A\cap B)/P(A)$; equating gives $P(A)=P(B)$.</div>
+<div>Conditional probability: $P(A|B) = \dfrac{P(A \cap B)}{P(B)}$. This is the probability of A when B has already happened.<br>In the same way, $P(B|A) = \dfrac{P(A \cap B)}{P(A)}$.<br>Given that they are equal: $\dfrac{P(A \cap B)}{P(B)} = \dfrac{P(A \cap B)}{P(A)}$.<br>A and B are not mutually exclusive, so $P(A \cap B) \neq 0$ and we can cancel it.<br>This gives $P(A) = P(B)$.<br>The option $A = B$ is tempting, but two different events can have equal probabilities.</div>
 </div></details>
 </article>
 <article class="q">
@@ -193,7 +193,7 @@
 <ol class="opts" type="A"><li>$P(A|B) = \dfrac{P(B)}{P(A)}$</li><li>P(A|B) < P(A)</li><li>$P(A|B) \geq P(A)$</li><li>P(A) = P(B)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $P(A|B) \geq P(A)$</p>
-<div>$P(A|B)=P(A)/P(B)\ge P(A)$ since $P(B)\le 1$ and $A\subset B$.</div>
+<div>Conditional probability: $P(A|B) = \dfrac{P(A \cap B)}{P(B)}$. This is the probability of A when B has already happened.<br>$A \subset B$ means all of A is inside B, so $A \cap B = A$.<br>So $P(A|B) = \dfrac{P(A)}{P(B)}$.<br>A probability is never more than 1, so $0 \lt P(B) \leq 1$.<br>Dividing $P(A)$ by a number that is at most 1 cannot make it smaller.<br>So $P(A|B) \geq P(A)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -202,7 +202,7 @@
 <ol class="opts" type="A"><li>$\dfrac{7}{16}$</li><li>$\dfrac{5}{16}$</li><li>$\dfrac{3}{16}$</li><li>$\dfrac{9}{16}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{9}{16}$</p>
-<div>By Bayes' theorem, $P(B|\text{friend})=\dfrac{(3/5)(2/7)}{(2/5)(1/3)+(3/5)(2/7)}=\dfrac{18/105}{32/105}=\dfrac{9}{16}$.</div>
+<div>Bayes' theorem: $P(B|F) = \dfrac{P(B)P(F|B)}{P(A)P(F|A) + P(B)P(F|B)}$. Here A and B mean she visits that temple, and F means she meets her friend.<br>$P(A) = \dfrac25$. She visits only one temple, so $P(B) = 1 - \dfrac25 = \dfrac35$.<br>$P(F|A) = \dfrac13$ and $P(F|B) = \dfrac27$.<br>$P(A)P(F|A) = \dfrac25 \times \dfrac13 = \dfrac{2}{15} = \dfrac{14}{105}$.<br>$P(B)P(F|B) = \dfrac35 \times \dfrac27 = \dfrac{6}{35} = \dfrac{18}{105}$.<br>$P(B|F) = \dfrac{18}{14 + 18} = \dfrac{18}{32} = \dfrac{9}{16}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -211,7 +211,7 @@
 <ol class="opts" type="A"><li>$\overline{Z_1+Z_2}=\overline{Z_1}+\overline{Z_2}$</li><li>$|Z_1Z_2|=|Z_1|.|Z_2|$</li><li>$\overline{Z_1Z_2}=\overline{Z_1}.\overline{Z_2}$</li><li>$|Z_1+Z_2|\geq |Z_1|+|Z_2|$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $|Z_1+Z_2|\geq |Z_1|+|Z_2|$</p>
-<div>The triangle inequality gives |Z1+Z2| ≤ |Z1|+|Z2|, so the reverse inequality stated in option (4) is not generally true.</div>
+<div>Triangle inequality: $|Z_1 + Z_2| \leq |Z_1| + |Z_2|$. Here $|Z|$ (the modulus) is the distance of $Z$ from the origin. One side of a triangle cannot be longer than the other two sides together.<br>The last option has the sign the wrong way round, $\geq$ in place of $\leq$.<br>Check with $Z_1 = 1, Z_2 = -1$: $|Z_1 + Z_2| = 0$ but $|Z_1| + |Z_2| = 2$, and $0 \geq 2$ is false.<br>The other three are standard properties: the conjugate of a sum is the sum of the conjugates, the conjugate of a product is the product of the conjugates, and the modulus of a product is the product of the moduli.<br>So $|Z_1 + Z_2| \geq |Z_1| + |Z_2|$ is not true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -220,7 +220,7 @@
 <ol class="opts" type="A"><li>Statement (I) is true but statement (II) is false</li><li>Statement (I) is false but statement (II) is true</li><li>Both the statements are true</li><li>Both the statements are false</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> Statement (I) is true but statement (II) is false</p>
-<div>Solving gives x<3 and x≥2 (Statement I true), but the intersection is [2,3), not the open interval (2,3), so Statement II is false.</div>
+<div>Solve each inequality, then find the values that satisfy both.<br>First: $3x + 8 \lt 17$, so $3x \lt 9$ and $x \lt 3$.<br>Second: $2x + 8 \geq 12$, so $2x \geq 4$ and $x \geq 2$.<br>Statement (I) is true.<br>Common solution: $2 \leq x \lt 3$. Here 2 is included and 3 is not.<br>A square bracket includes the end point and a round bracket leaves it out, so the set is $[2, 3)$.<br>Statement (II) gives $(2, 3)$, which leaves out 2, so it is false.</div>
 </div></details>
 </article>
 <article class="q">
@@ -229,7 +229,7 @@
 <ol class="opts" type="A"><li>6</li><li>10</li><li>4</li><li>12</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 10</p>
-<div>Last digit 0: remaining 3 digits arranged in 3! = 6 ways; last digit 2: first digit ≠ 0 gives 2×2! = 4 ways; total 6+4 = 10.</div>
+<div>A number is even if its last digit is even. Here the last digit can be 0 or 2. The first digit cannot be 0, or the number would have only three digits.<br>Case 1, last digit 0: the digits 1, 2, 3 fill the other three places in $3! = 6$ ways.<br>Case 2, last digit 2: the digits 0, 1, 3 are left. The first digit can be 1 or 3, which is 2 ways.<br>The two digits left fill the middle places in $2! = 2$ ways. This gives $2 \times 2 = 4$ ways.<br>Total $= 6 + 4 = 10$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -238,7 +238,7 @@
 <ol class="opts" type="A"><li>15</li><li>20</li><li>28</li><li>30</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 20</p>
-<div>Number of diagonals $= \dfrac{n(n-3)}{2}=\dfrac{8\times5}{2}=20$.</div>
+<div>Formula: number of diagonals of a polygon with $n$ sides $= \dfrac{n(n-3)}{2}$.<br>Reason: from each corner you can draw a diagonal to every corner except itself and its 2 neighbours, so $n - 3$ diagonals. Each diagonal gets counted from both ends, so divide by 2.<br>An octagon has $n = 8$ sides.<br>Number of diagonals $= \dfrac{8(8-3)}{2} = \dfrac{8 \times 5}{2} = 20$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -247,7 +247,7 @@
 <ol class="opts" type="A"><li>8</li><li>6</li><li>7</li><li>9</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 7</p>
-<div>Number of terms = 3n+1 = 22, so n = 7.</div>
+<div>Fact: the expansion of $(a + b)^m$ has $m + 1$ terms, one more than the power.<br>Here the power is $m = 3n$, so the number of terms is $3n + 1$.<br>$3n + 1 = 22$<br>$3n = 21$<br>$n = 7$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -256,7 +256,7 @@
 <ol class="opts" type="A"><li>$z=\sqrt{xy}$</li><li>$y=\sqrt{xz}$</li><li>$x=\sqrt{yz}$</li><li>$y=\dfrac{x+z}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $y=\sqrt{xz}$</p>
-<div>$x=ar^3,y=ar^9,z=ar^{15}$; $xz=a^2r^{18}=y^2$, so $y=\sqrt{xz}$.</div>
+<div>The $n$th term of a G.P. is $a_n = ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio.<br>4th term: $x = ar^3$.<br>10th term: $y = ar^9$.<br>16th term: $z = ar^{15}$.<br>Multiply the first and last: $xz = a^2r^{18} = (ar^9)^2 = y^2$.<br>So $y = \sqrt{xz}$.<br>Quick way: 4, 10 and 16 are equally spaced, so $x, y, z$ are also in G.P. and the middle one is the geometric mean.</div>
 </div></details>
 </article>
 <article class="q">
@@ -265,7 +265,7 @@
 <ol class="opts" type="A"><li>I - A</li><li>A - I</li><li>I + A</li><li>-I - A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> I - A</p>
-<div>$(I-A)^2=I-2A+A^2=I-A$, which is idempotent, so $(I-A)^3=(I-A)(I-A)^2=(I-A)(I-A)=I-A$.</div>
+<div>Facts: $I$ is the identity matrix, so $I^2 = I$ and $IA = AI = A$. We are given $A^2 = A$.<br>First find the square: $(I - A)^2 = I - 2A + A^2$.<br>Put $A^2 = A$: $(I - A)^2 = I - 2A + A = I - A$.<br>Now the cube: $(I - A)^3 = (I - A)^2(I - A)$<br>$= (I - A)(I - A) = (I - A)^2$<br>$= I - A$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -274,7 +274,7 @@
 <ol class="opts" type="A"><li>3 × 4</li><li>3 × 3</li><li>4 × 3</li><li>4 × 4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 4 × 3</p>
-<div>For AB to be a square identity matrix with B being 3×4, A must be 4×3 so that AB is 4×4.</div>
+<div>Rule: if A has order $m \times n$ and B has order $n \times p$, then AB exists and has order $m \times p$. The columns of A must equal the rows of B.<br>B is $3 \times 4$, so A must have 3 columns. A is $m \times 3$.<br>Then AB has order $m \times 4$.<br>An identity matrix is always square, so $m = 4$.<br>The order of A is $4 \times 3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -292,7 +292,7 @@
 <ol class="opts" type="A"><li>32</li><li>1</li><li>$\dfrac{1}{32}$</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 32</p>
-<div>A is symmetric with $A^2=2A$, so $A^n=2^{n-1}A$; $A^6=32A=32A'$, giving k = 32.</div>
+<div>$A'$ is the transpose of A (rows and columns interchanged). Here $A' = A$, because A is symmetric.<br>$A^2 = \begin{bmatrix}1&1\\1&1\end{bmatrix}\begin{bmatrix}1&1\\1&1\end{bmatrix} = \begin{bmatrix}2&2\\2&2\end{bmatrix} = 2A$.<br>$A^3 = A^2 \cdot A = 2A^2 = 2(2A) = 4A$.<br>Each extra A multiplies by 2 again, so $A^n = 2^{n-1}A$.<br>$A^6 = 2^5A = 32A = 32A'$.<br>Compare with $A^6 = kA'$: $k = 32$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -301,7 +301,7 @@
 <ol class="opts" type="A"><li>$\pm 2$</li><li>$\pm 3$</li><li>-5</li><li>-4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\pm 3$</p>
-<div>$|A|^3=125 \Rightarrow |A|=5$; $k^2-4=5\Rightarrow k=\pm3$.</div>
+<div>Property: $|A^n| = |A|^n$, where $|A|$ is the determinant of A.<br>$|A^3| = |A|^3 = 125 = 5^3$, so $|A| = 5$.<br>For a $2 \times 2$ matrix, $\begin{vmatrix}a&b\\c&d\end{vmatrix} = ad - bc$.<br>$|A| = k \times k - 2 \times 2 = k^2 - 4$.<br>$k^2 - 4 = 5$, so $k^2 = 9$.<br>$k = \pm 3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -310,7 +310,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{7}(5I-A)$</li><li>$\dfrac{1}{7}(A-5I)$</li><li>7(5I - A)</li><li>$\dfrac{1}{5}(7I-A)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{1}{7}(5I-A)$</p>
-<div>Multiplying $A^2-5A+7I=0$ by $A^{-1}$: $A-5I+7A^{-1}=0 \Rightarrow A^{-1}=\dfrac{1}{7}(5I-A)$.</div>
+<div>Facts: $A^{-1}$ is the inverse of A, so $A A^{-1} = I$. Also $I A^{-1} = A^{-1}$.<br>Given: $A^2 - 5A + 7I = 0$.<br>Multiply every term by $A^{-1}$: $A^2A^{-1} - 5AA^{-1} + 7IA^{-1} = 0$.<br>This becomes $A - 5I + 7A^{-1} = 0$.<br>$7A^{-1} = 5I - A$<br>$A^{-1} = \dfrac17(5I - A)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -319,7 +319,7 @@
 <ol class="opts" type="A"><li>$\dfrac13$</li><li>3</li><li>27</li><li>9</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 9</p>
-<div>$\det(3A^{-1})=3^3\det(A^{-1})=27\times\dfrac13=9$.</div>
+<div>Two properties are needed, for a square matrix of order $n$.<br>$\det(kA) = k^n \det A$, because $k$ comes out once from each of the $n$ rows.<br>$\det(A^{-1}) = \dfrac{1}{\det A}$.<br>Here $n = 3$, $k = 3$ and $\det A = 3$.<br>$\det(3A^{-1}) = 3^3 \times \det(A^{-1})$<br>$= 27 \times \dfrac13 = 9$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -328,7 +328,7 @@
 <ol class="opts" type="A"><li>4</li><li>5</li><li>2</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 5</p>
-<div>For a $2\times2$ matrix, $|\text{adj}A|=|A|=2$; $|B|=\alpha-3=2\Rightarrow\alpha=5$.</div>
+<div>Property: $|\text{adj}\,A| = |A|^{n-1}$, where $n$ is the order of A.<br>B is a $2 \times 2$ matrix, so $n = 2$ and $|\text{adj}\,A| = |A|^1 = 2$.<br>B is the adjoint of A, so $|B| = 2$.<br>$|B| = 1 \times \alpha - 3 \times 1 = \alpha - 3$.<br>$\alpha - 3 = 2$, so $\alpha = 5$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -337,7 +337,7 @@
 <ol class="opts" type="A"><li>No solution</li><li>Infinitely many solutions</li><li>A unique solution</li><li>Only two solutions</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> Infinitely many solutions</p>
-<div>The second equation is exactly twice the first, so the two lines coincide, giving infinitely many solutions.</div>
+<div>For $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$, compare the ratios of the coefficients.<br>If $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} = \dfrac{c_1}{c_2}$, both equations are the same line and there are infinitely many solutions.<br>Here $\dfrac48 = \dfrac12$, $\dfrac{6}{12} = \dfrac12$ and $\dfrac{5}{10} = \dfrac12$.<br>All three ratios are equal. The second equation is 2 times the first.<br>Every point on the line satisfies both equations, so there are infinitely many solutions.<br>There would be no solution only if the third ratio were different from the first two.</div>
 </div></details>
 </article>
 <article class="q">
@@ -346,7 +346,7 @@
 <ol class="opts" type="A"><li>1</li><li>$\pm1$</li><li>-1</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> -1</p>
-<div>$\vec a\cdot\vec c=4$, $\vec b\cdot\vec c=4$; $(\vec a+\lambda\vec b)\cdot\vec c=0\Rightarrow4+4\lambda=0\Rightarrow\lambda=-1$.</div>
+<div>Rule: two vectors are perpendicular when their dot product is 0. To find a dot product, multiply matching components and add.<br>So $(\vec a + \lambda\vec b)\cdot\vec c = 0$, which means $\vec a\cdot\vec c + \lambda(\vec b\cdot\vec c) = 0$.<br>$\vec a\cdot\vec c = (1)(1) + (2)(1) + (1)(1) = 4$.<br>$\vec b\cdot\vec c = (1)(1) + (-1)(1) + (4)(1) = 4$.<br>$4 + 4\lambda = 0$<br>$\lambda = -1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -355,7 +355,7 @@
 <ol class="opts" type="A"><li>5</li><li>10</li><li>14</li><li>16</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 16</p>
-<div>$\cos\theta=\dfrac{12}{20}=0.6$, so $\sin\theta=0.8$; $|\vec a\times\vec b|=10\times2\times0.8=16$.</div>
+<div>Formulas: $\vec a\cdot\vec b = |\vec a||\vec b|\cos\theta$ and $|\vec a\times\vec b| = |\vec a||\vec b|\sin\theta$, where $\theta$ is the angle between the vectors.<br>$12 = 10 \times 2 \times \cos\theta$, so $\cos\theta = \dfrac{12}{20} = \dfrac35$.<br>$\sin\theta = \sqrt{1 - \cos^2\theta} = \sqrt{1 - \dfrac{9}{25}} = \dfrac45$.<br>$|\vec a\times\vec b| = 10 \times 2 \times \dfrac45 = 16$.<br>Quick way: $|\vec a\times\vec b|^2 = |\vec a|^2|\vec b|^2 - (\vec a\cdot\vec b)^2 = 400 - 144 = 256$, and $\sqrt{256} = 16$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -364,7 +364,7 @@
 <ol class="opts" type="A"><li>Statement (I) is true but Statement (II) is false</li><li>Statement (I) is false but Statement (II) is true</li><li>Both Statement (I) and Statement (II) are true</li><li>Both Statement (I) and Statement (II) are false</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> Statement (I) is true but Statement (II) is false</p>
-<div>$\vec a\times \vec b=\vec0$ actually means the vectors are parallel, not perpendicular, so Statement (II) is false while Statement (I) is true.</div>
+<div>Formulas: $\vec a\cdot\vec b = |\vec a||\vec b|\cos\theta$ and $|\vec a\times\vec b| = |\vec a||\vec b|\sin\theta$, where $\theta$ is the angle between the vectors.<br>Statement (I): if $|\vec a| = 0$ or $|\vec b| = 0$, the product $|\vec a||\vec b|\cos\theta$ is 0. So $\vec a\cdot\vec b = 0$, and the statement is true.<br>Statement (II): for non-zero vectors, $\vec a\times\vec b = \vec 0$ gives $\sin\theta = 0$, so $\theta = 0^\circ$ or $180^\circ$.<br>This means the vectors are parallel, not perpendicular. The statement is false.<br>For perpendicular vectors it is the dot product that is 0.</div>
 </div></details>
 </article>
 <article class="q">
@@ -373,7 +373,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{6}$</li><li>$\dfrac{\pi}{4}$</li><li>$\dfrac{\pi}{3}$</li><li>$\dfrac{\pi}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{\pi}{6}$</p>
-<div>$\cos^290+\cos^260+\cos^2\theta=1 \Rightarrow \cos^2\theta=3/4\Rightarrow\theta=\pi/6$.</div>
+<div>Rule: if a line makes angles $\alpha, \beta, \gamma$ with the x, y and z axes, then $\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1$.<br>Here the angles are $90^\circ, 60^\circ$ and $\theta$.<br>$\cos^2 90^\circ + \cos^2 60^\circ + \cos^2\theta = 1$<br>$0 + \dfrac14 + \cos^2\theta = 1$<br>$\cos^2\theta = \dfrac34$<br>$\theta$ is acute, so $\cos\theta$ is positive: $\cos\theta = \dfrac{\sqrt3}{2}$.<br>$\theta = 30^\circ = \dfrac{\pi}{6}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -382,7 +382,7 @@
 <ol class="opts" type="A"><li>$\dfrac{x}{3}=\dfrac{y-1}{4}=\dfrac{z-2}{-3}$</li><li>$\dfrac{x}{-3}=\dfrac{y-1}{4}=\dfrac{z-2}{3}$</li><li>$\dfrac{x}{3}=\dfrac{y-1}{4}=\dfrac{z-2}{3}$</li><li>$\dfrac{x}{3}=\dfrac{y-1}{-4}=\dfrac{z-2}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{x}{-3}=\dfrac{y-1}{4}=\dfrac{z-2}{3}$</p>
-<div>Direction ratios must satisfy 2d1+3d2-2d3=0; only (-3,4,3) among the options satisfies this.</div>
+<div>In $\dfrac{x-x_1}{a} = \dfrac{y-y_1}{b} = \dfrac{z-z_1}{c}$, the line passes through $(x_1, y_1, z_1)$ and $a, b, c$ are its direction ratios.<br>Two lines are perpendicular when $a_1a_2 + b_1b_2 + c_1c_2 = 0$.<br>The given line has direction ratios $2, 3, -2$. All four options pass through $(0, 1, 2)$, so test $2a + 3b - 2c = 0$ for each.<br>$(3, 4, -3)$: $6 + 12 + 6 = 24$, no.<br>$(-3, 4, 3)$: $-6 + 12 - 6 = 0$, yes.<br>$(3, 4, 3)$: $6 + 12 - 6 = 12$, no.<br>$(3, -4, 3)$: $6 - 12 - 6 = -12$, no.<br>So the line is $\dfrac{x}{-3} = \dfrac{y-1}{4} = \dfrac{z-2}{3}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -391,7 +391,7 @@
 <ol class="opts" type="A"><li>$\dfrac12$</li><li>$-\dfrac12$</li><li>-2</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $-\dfrac12$</p>
-<div>Given line has slope -1/6, so perpendicular slope is 6; line: y+3=6(x+1); setting y=0 gives x = -1/2.</div>
+<div>Rule: if two lines are perpendicular, the product of their slopes is $-1$. The slope is $m$ in $y = mx + c$.<br>$x + 6y = 5$ gives $y = -\dfrac16x + \dfrac56$, so its slope is $-\dfrac16$.<br>The slope of the required line is $m = 6$, since $-\dfrac16 \times 6 = -1$.<br>Point-slope form: $y - y_1 = m(x - x_1)$ with the point $(-1, -3)$.<br>$y + 3 = 6(x + 1)$<br>The x intercept is the value of $x$ where $y = 0$: $3 = 6(x + 1)$, so $x + 1 = \dfrac12$.<br>$x = -\dfrac12$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -400,7 +400,7 @@
 <ol class="opts" type="A"><li>$\dfrac23$ units</li><li>$\dfrac13$ units</li><li>$\dfrac{4}{\sqrt3}$ units</li><li>24 units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{4}{\sqrt3}$ units</p>
-<div>Writing as $x^2/12+y^2/4=1$, $a^2=12,b^2=4$; latus rectum $=2b^2/a=8/(2\sqrt3)=4/\sqrt3$.</div>
+<div>For the ellipse $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$ with $a \gt b$, the length of the latus rectum is $\dfrac{2b^2}{a}$. The latus rectum is the chord through a focus, perpendicular to the major axis.<br>Divide $x^2 + 3y^2 = 12$ by 12: $\dfrac{x^2}{12} + \dfrac{y^2}{4} = 1$.<br>So $a^2 = 12$, $a = 2\sqrt3$ and $b^2 = 4$.<br>Length $= \dfrac{2 \times 4}{2\sqrt3} = \dfrac{4}{\sqrt3}$ units.</div>
 </div></details>
 </article>
 <article class="q">
@@ -409,7 +409,7 @@
 <ol class="opts" type="A"><li>0</li><li>7</li><li>does not exist</li><li>$\dfrac12$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 7</p>
-<div>Put $t=\sqrt x\to1$: expression becomes $\dfrac{t^8-t}{t-1}=t(t^6+t^5+\cdots+1)\to 7$.</div>
+<div>Standard limit: $\displaystyle\lim_{t\to1}\dfrac{t^n - 1}{t - 1} = n$.<br>Putting $x = 1$ directly gives $\dfrac00$, so we change the form first.<br>Let $t = \sqrt x$. Then $x^4 = t^8$, and $t \to 1$ as $x \to 1$.<br>The expression becomes $\dfrac{t^8 - t}{t - 1} = t \cdot \dfrac{t^7 - 1}{t - 1}$.<br>As $t \to 1$, the first factor tends to 1 and the second tends to 7 (here $n = 7$).<br>Limit $= 1 \times 7 = 7$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -418,7 +418,7 @@
 <ol class="opts" type="A"><li>Only b is correct</li><li>Only a is correct</li><li>Both a and c are correct</li><li>Both b and d are correct</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Both a and c are correct</p>
-<div>Differentiating gives $dy/dx=-1/(1+\sin x)$ (a), and since $1+\sin x=2\cos^2(\pi/4-x/2)$, this equals $-\tfrac12\sec^2(\pi/4-x/2)$ (c) too.</div>
+<div>Quotient rule: $\dfrac{d}{dx}\left(\dfrac uv\right) = \dfrac{v u' - u v'}{v^2}$. Here $u = \cos x$ and $v = 1 + \sin x$.<br>$\dfrac{dy}{dx} = \dfrac{(1+\sin x)(-\sin x) - \cos x \cdot \cos x}{(1+\sin x)^2}$<br>$= \dfrac{-\sin x - (\sin^2 x + \cos^2 x)}{(1+\sin x)^2} = \dfrac{-(1 + \sin x)}{(1+\sin x)^2}$<br>$= \dfrac{-1}{1+\sin x}$. So (a) is correct.<br>Now use $1 + \cos\theta = 2\cos^2\dfrac{\theta}{2}$ with $\theta = \dfrac{\pi}{2} - x$: $1 + \sin x = 2\cos^2\left(\dfrac{\pi}{4} - \dfrac x2\right)$.<br>So $\dfrac{dy}{dx} = -\dfrac12\sec^2\left(\dfrac{\pi}{4} - \dfrac x2\right)$. So (c) is also correct.<br>(b) and (d) have the wrong sign. Both a and c are correct.</div>
 </div></details>
 </article>
 <article class="q">
@@ -427,7 +427,7 @@
 <ol class="opts" type="A"><li>a - i, b - ii, c - iv, d - iii</li><li>a - iv, b - iii, c - i, d - ii</li><li>a - ii, b - iv, c - iii, d - i</li><li>a - iii, b - ii, c - iv, d - i</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> a - ii, b - iv, c - iii, d - i</p>
-<div>$x|x|$ is differentiable on (-1,1); $\sqrt{|x|}$ fails to be differentiable at 0; $x+[x]$ still increases strictly despite its jump at 0; $|x-1|+|x+1|=2$ (constant) on (-1,1), which is continuous.</div>
+<div>Differentiable means the left and right derivatives are equal, so the graph has no break or sharp point.<br>(a) $x|x|$ is $x^2$ for $x \geq 0$ and $-x^2$ for $x \lt 0$. At 0 both derivatives are 0, so it is differentiable in $(-1,1)$: ii.<br>(b) $\sqrt{|x|}$ has a sharp point at $x = 0$, where its slope becomes infinite. It is not differentiable there: iv.<br>(c) $x + [x]$ is $x - 1$ on $(-1, 0)$ and $x$ on $[0, 1)$. It rises on both parts and jumps up at 0, so it is strictly increasing: iii.<br>(d) For $-1 \lt x \lt 1$, $|x-1| + |x+1| = (1 - x) + (x + 1) = 2$. A constant is continuous: i.<br>(a) and (d) each fit both i and ii, but in the options only one matching fits all four: a - ii, b - iv, c - iii, d - i.</div>
 </div></details>
 </article>
 <article class="q">
@@ -436,7 +436,7 @@
 <ol class="opts" type="A"><li>a = 1, b = 1</li><li>a = 3, b = 1</li><li>a = -3, b = 1</li><li>a = 3, b = -1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> a = -3, b = 1</p>
-<div>Continuity gives b = 1; equating one-sided derivatives 1+a = -2b = -2 gives a = -3.</div>
+<div>If $f$ is differentiable at $x = 0$, two things must hold: $f$ is continuous there (left limit = right limit), and the left and right derivatives are equal.<br>Continuity: the left limit is $e^0 + a(0) = 1$. The right value is $b(0-1)^2 = b$. So $b = 1$.<br>Left derivative: $\dfrac{d}{dx}(e^x + ax) = e^x + a$, which is $1 + a$ at $x = 0$.<br>Right derivative: $\dfrac{d}{dx}\,b(x-1)^2 = 2b(x-1)$, which is $-2b$ at $x = 0$.<br>Equate them: $1 + a = -2b = -2$.<br>$a = -3$ and $b = 1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -445,7 +445,7 @@
 <ol class="opts" type="A"><li>continuous at x = 0</li><li>not continuous at x = 0</li><li>differentiable at x = 0</li><li>differentiable at x = 0, but not continuous at x = 0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> not continuous at x = 0</p>
-<div>As x→0+ the limit is 1 and as x→0- it is -1, unequal, so f is not continuous at x = 0.</div>
+<div>A function is continuous at $x = 0$ only if the left limit, the right limit and $f(0)$ are all equal.<br>Left limit ($x \to 0^-$): $\dfrac1x \to -\infty$, so $e^{1/x} \to 0$.<br>$f(x) \to \dfrac{0 - 1}{0 + 1} = -1$.<br>Right limit ($x \to 0^+$): $\dfrac1x \to +\infty$, so $e^{1/x} \to \infty$. Divide top and bottom by $e^{1/x}$.<br>$f(x) = \dfrac{1 - e^{-1/x}}{1 + e^{-1/x}} \to \dfrac{1 - 0}{1 + 0} = 1$.<br>The two limits are different, so $f$ is not continuous at $x = 0$.<br>A function that is not continuous at a point cannot be differentiable there, so the other options are wrong.</div>
 </div></details>
 </article>
 <article class="q">
@@ -454,7 +454,7 @@
 <ol class="opts" type="A"><li>-1</li><li>$\dfrac{1}{\sqrt3}$</li><li>$-\sqrt3$</li><li>1</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 1</p>
-<div>$dy/dx=-\tan t$; at $t=3\pi/4$, $\tan t=-1$, so $dy/dx=1$.</div>
+<div>Parametric differentiation: when $x$ and $y$ both depend on $t$, $\dfrac{dy}{dx} = \dfrac{dy/dt}{dx/dt}$.<br>$\dfrac{dy}{dt} = 3a\sin^2 t\cos t$ (chain rule).<br>$\dfrac{dx}{dt} = 3a\cos^2 t(-\sin t) = -3a\cos^2 t\sin t$.<br>$\dfrac{dy}{dx} = \dfrac{3a\sin^2 t\cos t}{-3a\cos^2 t\sin t} = -\dfrac{\sin t}{\cos t} = -\tan t$.<br>At $t = \dfrac{3\pi}{4} = 135^\circ$, $\tan t = -1$.<br>$\dfrac{dy}{dx} = -(-1) = 1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -463,7 +463,7 @@
 <ol class="opts" type="A"><li>cos x</li><li>x cos x</li><li>$\dfrac{\cos x}{\log x}$</li><li>$\dfrac{\cos x}{x}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> x cos x</p>
-<div>$\dfrac{d(\sin x)}{d(\log x)}=\dfrac{\cos x}{1/x}=x\cos x$.</div>
+<div>Rule: the derivative of $u$ with respect to $v$ is $\dfrac{du}{dv} = \dfrac{du/dx}{dv/dx}$.<br>Let $u = \sin x$, so $\dfrac{du}{dx} = \cos x$.<br>Let $v = \log x$, so $\dfrac{dv}{dx} = \dfrac1x$.<br>$\dfrac{du}{dv} = \dfrac{\cos x}{1/x} = x\cos x$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -472,7 +472,7 @@
 <ol class="opts" type="A"><li>0</li><li>-1</li><li>1</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 0</p>
-<div>sin x has maximum value 1, so 1 - sin x has minimum value 0.</div>
+<div>Fact: for every $x$, $\sin x$ lies between $-1$ and $1$.<br>$1 - \sin x$ is smallest when we subtract the largest value of $\sin x$, which is 1.<br>Minimum value $= 1 - 1 = 0$. This happens at $x = \dfrac{\pi}{2}$.<br>The value 2 is the maximum, which comes when $\sin x = -1$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -481,7 +481,7 @@
 <ol class="opts" type="A"><li>always increases</li><li>always decreases</li><li>never increases</li><li>neither increases nor decreases</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> always increases</p>
-<div>$f'(x)=\sec^2x-1=\tan^2x\geq0$ for all x, so f is always (non-decreasing) increasing.</div>
+<div>Test: a function increases where its derivative $f'(x)$ is positive, and decreases where $f'(x)$ is negative.<br>$f(x) = \tan x - x$<br>$f'(x) = \sec^2 x - 1$<br>Identity: $\sec^2 x - 1 = \tan^2 x$.<br>So $f'(x) = \tan^2 x$, and a square is never negative.<br>It is 0 only at separate points such as $x = 0$, and positive everywhere else in the domain.<br>So $f(x)$ always increases.</div>
 </div></details>
 </article>
 <article class="q">
@@ -490,7 +490,7 @@
 <ol class="opts" type="A"><li>$\log\left|\dfrac{x-1}{x+2}\right|+c$</li><li>$\log\left|\dfrac{x-1}{x-2}\right|+c$</li><li>$\log\left|\dfrac{x+2}{x+1}\right|+c$</li><li>$\log\left|\dfrac{x+1}{x+2}\right|+c$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\log\left|\dfrac{x+1}{x+2}\right|+c$</p>
-<div>Partial fractions give $\dfrac{1}{x+1}-\dfrac{1}{x+2}$, integrating gives $\log|(x+1)/(x+2)|+c$.</div>
+<div>Method: partial fractions. Split the fraction into two simpler ones, then use $\displaystyle\int\dfrac{dx}{x+a} = \log|x+a| + c$.<br>Let $\dfrac{1}{(x+1)(x+2)} = \dfrac{A}{x+1} + \dfrac{B}{x+2}$.<br>Then $1 = A(x+2) + B(x+1)$.<br>Put $x = -1$: $A = 1$. Put $x = -2$: $B = -1$.<br>The integral is $\displaystyle\int\left(\dfrac{1}{x+1} - \dfrac{1}{x+2}\right)dx = \log|x+1| - \log|x+2| + c$.<br>Using $\log m - \log n = \log\dfrac mn$, the answer is $\log\left|\dfrac{x+1}{x+2}\right| + c$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -499,7 +499,7 @@
 <ol class="opts" type="A"><li>$-\pi/2$</li><li>$\pi$</li><li>$\pi/2$</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 0</p>
-<div>$\sin^5x\cos^4x$ is an odd function, and the interval $[-1,1]$ is symmetric about 0, so the integral is 0.</div>
+<div>Property: if $f$ is an odd function, meaning $f(-x) = -f(x)$, then $\displaystyle\int_{-a}^{a} f(x)\,dx = 0$. The parts on the two sides of 0 cancel.<br>Let $f(x) = \sin^5 x\cos^4 x$.<br>$\sin(-x) = -\sin x$, so $\sin^5(-x) = -\sin^5 x$ (odd power keeps the minus sign).<br>$\cos(-x) = \cos x$, so $\cos^4(-x) = \cos^4 x$.<br>$f(-x) = -\sin^5 x\cos^4 x = -f(x)$, so $f$ is odd.<br>The limits are $-1$ and $1$, so the integral is 0.</div>
 </div></details>
 </article>
 <article class="q">
@@ -508,7 +508,7 @@
 <ol class="opts" type="A"><li>8</li><li>4</li><li>2</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 8</p>
-<div>Using $1+\sin\theta=(\sin(\theta/2)+\cos(\theta/2))^2$ and integrating $|\sin(x/4)+\cos(x/4)|$ over $[0,2\pi]$ gives the value 8.</div>
+<div>Identities: $1 = \sin^2\theta + \cos^2\theta$ and $\sin 2\theta = 2\sin\theta\cos\theta$, so $1 + \sin 2\theta = (\sin\theta + \cos\theta)^2$.<br>Take $2\theta = \dfrac x2$, so $\theta = \dfrac x4$.<br>$\sqrt{1 + \sin\dfrac x2} = \sin\dfrac x4 + \cos\dfrac x4$. For $x$ from 0 to $2\pi$, $\dfrac x4$ goes from 0 to $\dfrac{\pi}{2}$, so both terms are $\geq 0$ and no minus sign is needed.<br>$I = \displaystyle\int_0^{2\pi}\left(\sin\dfrac x4 + \cos\dfrac x4\right)dx = \left[-4\cos\dfrac x4 + 4\sin\dfrac x4\right]_0^{2\pi}$<br>At $x = 2\pi$: $-4(0) + 4(1) = 4$.<br>At $x = 0$: $-4(1) + 4(0) = -4$.<br>$I = 4 - (-4) = 8$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -517,7 +517,7 @@
 <ol class="opts" type="A"><li>$\left(\dfrac{x^4+1}{x^4}\right)^{1/4}+c$</li><li>$(x^4+1)^{1/4}+c$</li><li>$-(x^4+1)^{1/4}+c$</li><li>$-\left(\dfrac{x^4+1}{x^4}\right)^{1/4}+c$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $-\left(\dfrac{x^4+1}{x^4}\right)^{1/4}+c$</p>
-<div>Writing the integrand as $x^{-5}(1+x^{-4})^{-3/4}$ and substituting $u=1+x^{-4}$ (so $du=-4x^{-5}dx$) yields $-\left(\dfrac{x^4+1}{x^4}\right)^{1/4}+c$.</div>
+<div>Method: substitution. Take $x^4$ out of the bracket so that the derivative of the inside appears outside.<br>$(x^4+1)^{3/4} = \left[x^4(1 + x^{-4})\right]^{3/4} = x^3(1 + x^{-4})^{3/4}$.<br>So $I = \displaystyle\int\dfrac{dx}{x^5(1+x^{-4})^{3/4}} = \int x^{-5}(1+x^{-4})^{-3/4}dx$.<br>Let $u = 1 + x^{-4}$. Then $du = -4x^{-5}dx$, so $x^{-5}dx = -\dfrac14du$.<br>$I = -\dfrac14\displaystyle\int u^{-3/4}du = -\dfrac14 \cdot \dfrac{u^{1/4}}{1/4} + c = -u^{1/4} + c$.<br>Since $u = 1 + \dfrac{1}{x^4} = \dfrac{x^4+1}{x^4}$, $I = -\left(\dfrac{x^4+1}{x^4}\right)^{1/4} + c$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -526,7 +526,7 @@
 <ol class="opts" type="A"><li>1</li><li>0</li><li>$\log_e2$</li><li>$\log_e\left(\dfrac12\right)$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 0</p>
-<div>Using $x\to1-x$, $I=\int_0^1\log\left(\dfrac{1-x}{x}\right)dx=-I$, so $I=0$.</div>
+<div>Property: $\displaystyle\int_0^a f(x)\,dx = \int_0^a f(a - x)\,dx$. Here $a = 1$, so $x$ can be replaced by $1 - x$.<br>$I = \displaystyle\int_0^1\log\left(\dfrac1x - 1\right)dx = \int_0^1\log\left(\dfrac{1-x}{x}\right)dx$<br>Replace $x$ by $1 - x$: $I = \displaystyle\int_0^1\log\left(\dfrac{x}{1-x}\right)dx$.<br>Since $\log\dfrac mn = -\log\dfrac nm$, this is $-\displaystyle\int_0^1\log\left(\dfrac{1-x}{x}\right)dx = -I$.<br>So $I = -I$, which gives $2I = 0$.<br>$I = 0$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -535,7 +535,7 @@
 <ol class="opts" type="A"><li>9 sq. units</li><li>$\dfrac13$ sq. units</li><li>6 sq. units</li><li>3 sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 6 sq. units</p>
-<div>Area $=\int_0^{3\pi}\sin(x/3)\,dx=[-3\cos(x/3)]_0^{3\pi}=3+3=6$ sq. units.</div>
+<div>Area between a curve and the x axis $= \displaystyle\int_a^b y\,dx$, when the curve is above the axis.<br>For $x$ from 0 to $3\pi$, $\dfrac x3$ goes from 0 to $\pi$, where sine is $\geq 0$. So the curve is above the axis.<br>$\displaystyle\int\sin\dfrac x3\,dx = -3\cos\dfrac x3$ (divide by the coefficient $\dfrac13$).<br>Area $= \left[-3\cos\dfrac x3\right]_0^{3\pi} = -3\cos\pi + 3\cos 0$<br>$= -3(-1) + 3(1) = 6$ sq. units.</div>
 </div></details>
 </article>
 <article class="q">
@@ -544,7 +544,7 @@
 <ol class="opts" type="A"><li>$\dfrac{32}{3}$ sq. units</li><li>$\dfrac{256}{3}$ sq. units</li><li>$\dfrac{64}{3}$ sq. units</li><li>$\dfrac{128}{3}$ sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{256}{3}$ sq. units</p>
-<div>Curves meet at $x=\pm4$; area $=\int_{-4}^{4}(16-x^2)\,dx=2\left[16x-\dfrac{x^3}{3}\right]_0^4=\dfrac{256}{3}$.</div>
+<div>Area between two curves $= \displaystyle\int_a^b(\text{upper} - \text{lower})\,dx$, where $a$ and $b$ are the x values at which they meet.<br>They meet when $x^2 = 16$, so $x = \pm4$.<br>Between these points the line $y = 16$ is above the curve $y = x^2$.<br>Area $= \displaystyle\int_{-4}^{4}(16 - x^2)\,dx = 2\int_0^4(16 - x^2)\,dx$, because the region is the same on both sides of the y axis.<br>$= 2\left[16x - \dfrac{x^3}{3}\right]_0^4 = 2\left(64 - \dfrac{64}{3}\right)$<br>$= 2 \times \dfrac{128}{3} = \dfrac{256}{3}$ sq. units.</div>
 </div></details>
 </article>
 <article class="q">
@@ -553,7 +553,7 @@
 <ol class="opts" type="A"><li>$y\sec x=\tan x+c$</li><li>$y\tan x=\sec x+c$</li><li>$\text{cosec}\,x=y\tan x+c$</li><li>$x\sec x=\tan y+c$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $y\sec x=\tan x+c$</p>
-<div>Integrating factor is sec x; multiplying and integrating gives y sec x = tan x + c.</div>
+<div>This is a linear differential equation $\dfrac{dy}{dx} + Py = Q$, where P and Q depend only on $x$.<br>Its solution is $y \times \text{I.F.} = \displaystyle\int Q \times \text{I.F.}\,dx + c$, where the integrating factor is $\text{I.F.} = e^{\int P\,dx}$.<br>Here $P = \tan x$ and $Q = \sec x$.<br>$\displaystyle\int\tan x\,dx = \log(\sec x)$, so $\text{I.F.} = e^{\log(\sec x)} = \sec x$.<br>$y\sec x = \displaystyle\int\sec x\cdot\sec x\,dx + c = \int\sec^2 x\,dx + c$<br>$y\sec x = \tan x + c$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -562,7 +562,7 @@
 <ol class="opts" type="A"><li>1</li><li>2</li><li>-1</li><li>0</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 0</p>
-<div>The order is 2 (highest derivative) and the degree is 2 (power of highest derivative term), so a - b = 0.</div>
+<div>Order is the order of the highest derivative in the equation. Degree is the power of that highest derivative, when the equation is a polynomial in the derivatives.<br>The highest derivative here is $\dfrac{d^2y}{dx^2}$, a second derivative, so the order is $a = 2$.<br>It appears as $\left(\dfrac{d^2y}{dx^2}\right)^2$, with power 2, so the degree is $b = 2$.<br>The power 3 is on $\dfrac{dy}{dx}$, which is not the highest derivative, so it does not decide the degree.<br>$a - b = 2 - 2 = 0$.</div>
 </div></details>
 </article>
 <article class="q">

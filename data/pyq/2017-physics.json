@@ -31,7 +31,7 @@
    ],
    "answer": 3,
    "chapter": "Motion in a Straight Line",
-   "explanation": "For constant retardation, stopping distance $s \\propto v^2$. Doubling velocity quadruples the distance: $4 \\times 40 = 160$ m."
+   "explanation": "Use the equation of motion $v^2 = u^2 - 2as$, where $u$ is the starting speed, $v$ the final speed, $a$ the retardation and $s$ the distance.<br>The car stops, so $v = 0$ and $s = \\dfrac{u^2}{2a}$.<br>The retardation $a$ is the same in both cases, so $s \\propto u^2$.<br>The speed is doubled, so $\\dfrac{s_2}{s_1} = \\left(\\dfrac{40}{20}\\right)^2 = 4$.<br>$s_2 = 4 \\times 40 = 160$ m."
   },
   {
    "n": 3,
@@ -44,7 +44,7 @@
    ],
    "answer": 2,
    "chapter": "Motion in a Plane",
-   "explanation": "In uniform circular motion, velocity is tangential and acceleration (centripetal) is radial, so they are always perpendicular (90°)."
+   "explanation": "In uniform circular motion the speed stays the same, but the direction of motion keeps changing.<br>The velocity at any point is along the tangent to the circle.<br>The acceleration is centripetal, which means it points along the radius towards the centre.<br>A tangent is always perpendicular to the radius at the point of contact.<br>So the angle between velocity and acceleration is 90°."
   },
   {
    "n": 4,
@@ -57,7 +57,7 @@
    ],
    "answer": 1,
    "chapter": "Motion in a Plane",
-   "explanation": "$\\vec A \\cdot \\vec B = 0 \\Rightarrow 2(-4) + 3(4) + 8\\alpha = 0 \\Rightarrow 4 + 8\\alpha = 0 \\Rightarrow \\alpha = -\\dfrac{1}{2}$."
+   "explanation": "Two vectors are perpendicular when their dot product is zero, because $\\vec A \\cdot \\vec B = AB\\cos 90° = 0$.<br>The dot product is $A_xB_x + A_yB_y + A_zB_z$: multiply the matching components and add.<br>$\\vec B$ is printed with $\\hat j$ first. In order, $\\vec B = -4\\hat i + 4\\hat j + \\alpha\\hat k$.<br>$\\vec A \\cdot \\vec B = 2(-4) + 3(4) + 8\\alpha = 0$<br>$-8 + 12 + 8\\alpha = 0$<br>$8\\alpha = -4$<br>$\\alpha = -\\dfrac{1}{2}$"
   },
   {
    "n": 5,
@@ -70,7 +70,7 @@
    ],
    "answer": 3,
    "chapter": "Laws of Motion",
-   "explanation": "In free fall the lift and body are both in a state of weightlessness (apparent weight = 0), so the spring balance reads zero."
+   "explanation": "A spring balance reads the tension $T$ in its spring, which is the apparent weight of the body.<br>For a lift moving down with acceleration $a$, Newton's second law gives $mg - T = ma$.<br>So $T = m(g - a)$, where $m$ is the mass of the body.<br>In free fall $a = g$.<br>$T = 50(g - g) = 0$<br>The body and the balance fall together, so the spring is not stretched. This is called weightlessness, and the reading is 0."
   },
   {
    "n": 6,
@@ -83,7 +83,7 @@
    ],
    "answer": 0,
    "chapter": "Work, Energy and Power",
-   "explanation": "Total height raised = 25 + 35 = 60 m. $P = \\dfrac{mgh}{t} = \\dfrac{6000 \\times 10 \\times 60}{1200} = 3000$ W = 3 kW."
+   "explanation": "Power is work done per unit time. The work done in lifting water is $mgh$, so $P = \\dfrac{mgh}{t}$, where $m$ is the mass, $h$ the height raised and $t$ the time.<br>Mass: $m = 6$ tonnes $= 6000$ kg<br>Height: $h = 25 + 35 = 60$ m (from the bottom of the well to the first floor)<br>Time: $t = 20 \\times 60 = 1200$ s<br>$P = \\dfrac{6000 \\times 10 \\times 60}{1200} = 3000$ W<br>$P = 3$ kW"
   },
   {
    "n": 7,
@@ -96,7 +96,7 @@
    ],
    "answer": 2,
    "chapter": "System of Particles and Rotational Motion",
-   "explanation": "The only external force on the system (in air) is gravity on each ball, so the acceleration of the centre of mass is always g, independent of masses, speeds or directions."
+   "explanation": "The acceleration of the centre of mass depends only on external forces: $a_{cm} = \\dfrac{\\text{total external force}}{\\text{total mass}}$.<br>In air (ignoring air resistance), the only external force on each ball is its weight, $m_1g$ and $m_2g$, both downward.<br>$a_{cm} = \\dfrac{m_1g + m_2g}{m_1 + m_2} = \\dfrac{(m_1 + m_2)g}{m_1 + m_2} = g$<br>The masses cancel. Speed and direction of motion do not appear in the formula at all.<br>So the acceleration of the centre of mass is equal to $g$."
   },
   {
    "n": 8,
@@ -109,7 +109,7 @@
    ],
    "answer": 3,
    "chapter": "Gravitation",
-   "explanation": "$g_d = g\\left(1 - \\dfrac{d}{R}\\right) = 9.8 \\left(1 - \\dfrac{1600}{6400}\\right) = 9.8 \\times 0.75 = 7.35$ ms$^{-2}$."
+   "explanation": "Acceleration due to gravity at a depth $d$ below the surface is $g_d = g\\left(1 - \\dfrac{d}{R}\\right)$, where $g = 9.8$ ms$^{-2}$ is the value at the surface and $R$ is the radius of the earth.<br>$\\dfrac{d}{R} = \\dfrac{1600}{6400} = \\dfrac{1}{4}$<br>$g_d = 9.8\\left(1 - \\dfrac{1}{4}\\right) = 9.8 \\times 0.75$<br>$g_d = 7.35$ ms$^{-2}$"
   },
   {
    "n": 9,
@@ -122,7 +122,7 @@
    ],
    "answer": 0,
    "chapter": "Mechanical Properties of Solids",
-   "explanation": "Young's modulus is defined as the ratio of tensile (longitudinal) stress to longitudinal strain, valid within the elastic limit."
+   "explanation": "Young's modulus tells us how strongly a solid resists a change in its length.<br>$Y = \\dfrac{\\text{tensile stress}}{\\text{longitudinal strain}} = \\dfrac{F/A}{\\Delta L/L}$, within the elastic limit.<br>Tensile stress is the stretching force $F$ per unit area $A$. Longitudinal strain is the change in length $\\Delta L$ divided by the original length $L$.<br>Shearing stress and shearing strain give the shear modulus, and hydraulic stress and hydraulic strain give the bulk modulus.<br>So the answer is tensile stress and longitudinal strain."
   },
   {
    "n": 10,
@@ -135,7 +135,7 @@
    ],
    "answer": 2,
    "chapter": "Mechanical Properties of Fluids",
-   "explanation": "A hydraulic lift uses Pascal's law: pressure applied at one point of an enclosed fluid is transmitted equally to all points, allowing a small force to lift a large load."
+   "explanation": "Pascal's law: a pressure applied to an enclosed fluid is transmitted equally to every part of the fluid.<br>A hydraulic lift has a small piston of area $A_1$ and a large piston of area $A_2$ joined by a liquid.<br>The pressure is the same at both, so $\\dfrac{F_1}{A_1} = \\dfrac{F_2}{A_2}$.<br>This gives $F_2 = F_1 \\times \\dfrac{A_2}{A_1}$, so a small force $F_1$ can lift a large load $F_2$.<br>Stokes' law is about viscous drag, Torricelli's law is about the speed of liquid leaving a hole, and Bernoulli's law is about flowing fluids."
   },
   {
    "n": 11,
@@ -148,7 +148,7 @@
    ],
    "answer": 1,
    "chapter": "Thermal Properties of Matter",
-   "explanation": "Specific heat capacity is heat required per unit mass per unit temperature rise, with SI unit J kg$^{-1}$ K$^{-1}$."
+   "explanation": "Specific heat capacity is the heat needed to raise the temperature of 1 kg of a substance by 1 K.<br>$c = \\dfrac{Q}{m\\,\\Delta T}$, where $Q$ is heat (J), $m$ is mass (kg) and $\\Delta T$ is the rise in temperature (K).<br>Unit of $c = \\dfrac{\\text{J}}{\\text{kg} \\times \\text{K}} =$ J kg$^{-1}$ K$^{-1}$.<br>Do not confuse it with J mol$^{-1}$ K$^{-1}$ (molar specific heat) or J K$^{-1}$ (heat capacity of the whole body)."
   },
   {
    "n": 12,
@@ -161,7 +161,7 @@
    ],
    "answer": 3,
    "chapter": "Thermodynamics",
-   "explanation": "Efficiency $\\eta = 1 - T_C/T_H$. Computing for each pair: 33.3%, 50%, 25%, 20%. The least efficiency (20%) is for 100 K, 80 K."
+   "explanation": "Efficiency of a Carnot engine: $\\eta = 1 - \\dfrac{T_2}{T_1} = \\dfrac{T_1 - T_2}{T_1}$, where $T_1$ is the source (hot) temperature and $T_2$ is the sink (cold) temperature, in kelvin.<br>60 K, 40 K: $\\eta = \\dfrac{20}{60} = 33.3\\%$<br>40 K, 20 K: $\\eta = \\dfrac{20}{40} = 50\\%$<br>80 K, 60 K: $\\eta = \\dfrac{20}{80} = 25\\%$<br>100 K, 80 K: $\\eta = \\dfrac{20}{100} = 20\\%$<br>The least is 20%, for 100 K, 80 K.<br>Quick way: the difference is 20 K in every pair, so the largest $T_1$ gives the least efficiency."
   },
   {
    "n": 13,
@@ -174,7 +174,7 @@
    ],
    "answer": 1,
    "chapter": "Kinetic Theory",
-   "explanation": "By the kinetic theory of gases, the mean translational kinetic energy per molecule is $\\dfrac{3}{2}k_BT$."
+   "explanation": "Law of equipartition of energy: each degree of freedom (independent way of moving) of a molecule has an average energy of $\\dfrac{1}{2}kT$, where $k$ is Boltzmann's constant and $T$ is the absolute temperature.<br>A molecule of an ideal gas can move along the x, y and z directions, so it has 3 translational degrees of freedom.<br>Mean energy $= 3 \\times \\dfrac{1}{2}kT = \\dfrac{3}{2}kT$<br>The option $\\dfrac{1}{2}kT$ is the energy for only one direction."
   },
   {
    "n": 14,
@@ -187,7 +187,7 @@
    ],
    "answer": 1,
    "chapter": "Oscillations",
-   "explanation": "$T_A = 2$ s, $T_B = 1.25$ s. Since $T \\propto \\sqrt{L}$, $\\dfrac{L_A}{L_B} = \\left(\\dfrac{T_A}{T_B}\\right)^2 = \\left(\\dfrac{2}{1.25}\\right)^2 = \\dfrac{64}{25}$."
+   "explanation": "Time period of a simple pendulum: $T = 2\\pi\\sqrt{\\dfrac{L}{g}}$, where $L$ is the length. So $T^2 \\propto L$.<br>Time period = total time ÷ number of oscillations.<br>$T_A = \\dfrac{20}{10} = 2$ s<br>$T_B = \\dfrac{10}{8} = \\dfrac{5}{4}$ s<br>$\\dfrac{T_A}{T_B} = 2 \\times \\dfrac{4}{5} = \\dfrac{8}{5}$<br>$\\dfrac{L_A}{L_B} = \\left(\\dfrac{T_A}{T_B}\\right)^2 = \\left(\\dfrac{8}{5}\\right)^2 = \\dfrac{64}{25}$<br>The option $\\dfrac{8}{5}$ is the ratio of time periods, not of lengths."
   },
   {
    "n": 15,
@@ -200,7 +200,7 @@
    ],
    "answer": 1,
    "chapter": "Waves",
-   "explanation": "Sound waves in a closed pipe are longitudinal, and superposition of incident and reflected waves forms stationary (standing) waves."
+   "explanation": "The wave in a pipe is a sound wave in air. In sound, the air particles vibrate along the direction of the wave, so it is longitudinal.<br>In a closed pipe, the wave is reflected back from the closed end.<br>The incident and reflected waves have the same frequency and move in opposite directions. When they overlap, they form a stationary wave, with a node at the closed end and an antinode at the open end.<br>So the waves are longitudinal and stationary."
   },
   {
    "n": 16,
@@ -213,7 +213,7 @@
    ],
    "answer": 1,
    "chapter": "Electric Charges and Fields",
-   "explanation": "Original force magnitude $\\propto 2\\times8=16$ (units of nC$^2$). After touching, each sphere gets $\\dfrac{2-8}{2}=-3$ nC, so new force $\\propto 3\\times3=9$. For equal force magnitude, $\\dfrac{9}{d'^2}=\\dfrac{16}{d^2} \\Rightarrow d' = \\dfrac{3d}{4}$."
+   "explanation": "Coulomb's law: $F = \\dfrac{kq_1q_2}{r^2}$, where $q_1$, $q_2$ are the sizes of the charges and $r$ is the distance between them.<br>Before touching: $F = \\dfrac{k(2)(8)}{d^2} = \\dfrac{16k}{d^2}$<br>On touching, the total charge is shared equally (taking the spheres as identical): each gets $\\dfrac{+2 - 8}{2} = -3$ nC.<br>After touching, at the new distance $d'$: $F' = \\dfrac{k(3)(3)}{d'^2} = \\dfrac{9k}{d'^2}$. Like charges repel.<br>Same magnitude of force: $\\dfrac{9}{d'^2} = \\dfrac{16}{d^2}$<br>Take the square root: $\\dfrac{3}{d'} = \\dfrac{4}{d}$<br>$d' = \\dfrac{3d}{4}$"
   },
   {
    "n": 17,
@@ -226,7 +226,7 @@
    ],
    "answer": 1,
    "chapter": "Electric Charges and Fields",
-   "explanation": "This charge system is equivalent to two dipoles of moment $2qx$ each along AC and BC, at 60° to each other. Their resultant has magnitude $2\\sqrt{3}\\,qx$."
+   "explanation": "An electric dipole is a pair of charges $+Q$ and $-Q$ a distance $a$ apart. Its moment is $p = Qa$, directed from the negative to the positive charge.<br>Split the charge $-4q$ at C into $-2q$ and $-2q$. Pair one with $+2q$ at A and the other with $+2q$ at B.<br>This gives two dipoles, each with $p = 2q \\times x = 2qx$, one along CA and one along CB.<br>The angle between CA and CB is 60°, the angle of the equilateral triangle.<br>Resultant of two vectors: $p_R = \\sqrt{p^2 + p^2 + 2p^2\\cos 60°}$<br>$p_R = \\sqrt{3p^2} = \\sqrt3\\,p$<br>$p_R = \\sqrt3 \\times 2qx = 2\\sqrt3\\,qx$"
   },
   {
    "n": 18,
@@ -239,7 +239,7 @@
    ],
    "answer": 1,
    "chapter": "Electric Charges and Fields",
-   "explanation": "Charge $Q = 4\\times10^{10}\\times1.6\\times10^{-19} = 6.4\\times10^{-9}$ C. At $r=0.2$ m (outside sphere), $E = \\dfrac{kQ}{r^2} = \\dfrac{9\\times10^9 \\times 6.4\\times10^{-9}}{0.04} = 1440$ NC$^{-1}$."
+   "explanation": "Charge on the sphere: $Q = ne$, where $n$ is the number of electrons removed and $e = 1.6\\times10^{-19}$ C.<br>$Q = 4\\times10^{10}\\times1.6\\times10^{-19} = 6.4\\times10^{-9}$ C<br>The radius of the sphere is 10 cm, so a point 20 cm from the centre is outside it. For outside points, the sphere acts like a point charge at its centre.<br>$E = \\dfrac{kQ}{r^2}$, with $k = 9\\times10^9$ N m$^2$ C$^{-2}$ and $r = 0.2$ m<br>$E = \\dfrac{9\\times10^9\\times6.4\\times10^{-9}}{(0.2)^2} = \\dfrac{57.6}{0.04}$<br>$E = 1440$ NC$^{-1}$"
   },
   {
    "n": 19,
@@ -252,7 +252,7 @@
    ],
    "answer": 0,
    "chapter": "Electrostatic Potential and Capacitance",
-   "explanation": "$W = kq_1q_2\\left(\\dfrac{1}{r_f}-\\dfrac{1}{r_i}\\right) = 9\\times10^9\\times3\\times10^{-9}\\times1\\times10^{-9}\\left(\\dfrac{1}{0.04}-\\dfrac{1}{0.05}\\right) = 1.35\\times10^{-7}$ J."
+   "explanation": "Potential energy of two charges: $U = \\dfrac{kq_1q_2}{r}$, where $k = 9\\times10^9$ N m$^2$ C$^{-2}$ and $r$ is the distance between them.<br>Work done = change in potential energy: $W = kq_1q_2\\left(\\dfrac{1}{r_2} - \\dfrac{1}{r_1}\\right)$<br>First distance $r_1 = 5$ cm $= 0.05$ m. New distance $r_2 = 5 - 1 = 4$ cm $= 0.04$ m.<br>$kq_1q_2 = 9\\times10^9\\times3\\times10^{-9}\\times1\\times10^{-9} = 27\\times10^{-9}$<br>$\\dfrac{1}{0.04} - \\dfrac{1}{0.05} = 25 - 20 = 5$<br>$W = 27\\times10^{-9}\\times5 = 135\\times10^{-9}$ J<br>$W = 1.35\\times10^{-7}$ J"
   },
   {
    "n": 20,
@@ -265,7 +265,7 @@
    ],
    "answer": 2,
    "chapter": "Electrostatic Potential and Capacitance",
-   "explanation": "$C_{eq} = \\dfrac{2\\times4}{2+4} = \\dfrac{4}{3}\\,\\mu$F. Charge $Q = C_{eq}V = \\dfrac{4}{3}\\times6 = 8\\,\\mu$C. Energy $= \\dfrac{1}{2}C_{eq}V^2 = \\dfrac{1}{2}\\times\\dfrac{4}{3}\\times36 = 24\\,\\mu$J."
+   "explanation": "For two capacitors in series, $C = \\dfrac{C_1C_2}{C_1 + C_2}$.<br>$C = \\dfrac{2\\times4}{2 + 4} = \\dfrac{8}{6} = \\dfrac{4}{3}$ μF<br>Charge: $Q = CV$, where $V$ is the potential difference.<br>$Q = \\dfrac{4}{3}\\times6 = 8$ μC<br>Energy stored: $U = \\dfrac{1}{2}CV^2$<br>$U = \\dfrac{1}{2}\\times\\dfrac{4}{3}\\times6^2 = 24$ μJ<br>So the answer is 8 μC and 24 μJ."
   },
   {
    "n": 21,
@@ -278,7 +278,7 @@
    ],
    "answer": 0,
    "chapter": "Electrostatic Potential and Capacitance",
-   "explanation": "Minimum capacitance is obtained connecting all in series: $\\dfrac{1}{C} = 1+\\dfrac{1}{2}+\\dfrac{1}{4}=\\dfrac{7}{4} \\Rightarrow C=\\dfrac{4}{7}$ pF."
+   "explanation": "Capacitors in parallel add up, so the total becomes larger. In series the total is smaller than the smallest capacitor. So the minimum value comes from joining all three in series.<br>Series formula: $\\dfrac{1}{C} = \\dfrac{1}{C_1} + \\dfrac{1}{C_2} + \\dfrac{1}{C_3}$<br>$\\dfrac{1}{C} = \\dfrac{1}{1} + \\dfrac{1}{2} + \\dfrac{1}{4} = \\dfrac{4 + 2 + 1}{4} = \\dfrac{7}{4}$<br>Turn it upside down: $C = \\dfrac{4}{7}$ pF<br>Take care: $\\dfrac{7}{4}$ is the value of $\\dfrac{1}{C}$, not of $C$."
   },
   {
    "n": 22,
@@ -291,7 +291,7 @@
    ],
    "answer": 0,
    "chapter": "Current Electricity",
-   "explanation": "Radius $= 5\\times10^{-5}$ m. Area $=\\pi r^2 = 3\\times(5\\times10^{-5})^2 = 7.5\\times10^{-9}$ m$^2$. $J = \\dfrac{I}{A} = \\dfrac{0.09}{7.5\\times10^{-9}} = 1.2\\times10^7$ Am$^{-2}$."
+   "explanation": "Current density is current per unit area of cross-section: $J = \\dfrac{I}{A}$, with $A = \\pi r^2$ for a round wire.<br>Radius is half the diameter: $r = 0.05$ mm $= 5\\times10^{-5}$ m<br>$A = 3\\times(5\\times10^{-5})^2 = 3\\times25\\times10^{-10} = 7.5\\times10^{-9}$ m$^2$<br>$I = 90$ mA $= 90\\times10^{-3}$ A<br>$J = \\dfrac{90\\times10^{-3}}{7.5\\times10^{-9}} = 12\\times10^6$<br>$J = 1.2\\times10^7$ Am$^{-2}$"
   },
   {
    "n": 23,
@@ -304,7 +304,7 @@
    ],
    "answer": 3,
    "chapter": "Current Electricity",
-   "explanation": "Since $R = \\dfrac{\\rho L}{A} \\propto \\dfrac{L}{d^2}$, resistance is maximised by making the wire as long and as thin as possible: doubling L and halving d gives the largest R among the options."
+   "explanation": "Resistance of a wire: $R = \\dfrac{\\rho L}{A}$, where $\\rho$ is the resistivity, $L$ the length and $A = \\dfrac{\\pi d^2}{4}$ the area of cross-section for diameter $d$.<br>$\\rho$ is the same for copper every time, so $R \\propto \\dfrac{L}{d^2}$.<br>Compare the options, taking $R$ for L and d as 1 unit:<br>2 L and d: $\\dfrac{2}{1} = 2$<br>L/2 and 2 d: $\\dfrac{1/2}{4} = \\dfrac{1}{8}$<br>2 L and d/2: $\\dfrac{2}{1/4} = 8$<br>The longest and thinnest wire, 2 L and d/2, has the maximum resistance."
   },
   {
    "n": 24,
@@ -332,7 +332,7 @@
    ],
    "answer": 1,
    "chapter": "Current Electricity",
-   "explanation": "By Kirchhoff's current law, total current entering the network equals total current leaving: $20+4 = 3+I \\Rightarrow I = 21$ A.",
+   "explanation": "Kirchhoff's current law (junction rule): charge does not collect anywhere in a circuit, so total current entering = total current leaving.<br>This is true for one junction and also for the whole loop taken together.<br>Currents entering the loop: 20 A and 4 A<br>Currents leaving the loop: 3 A and $I$<br>$20 + 4 = 3 + I$<br>$I = 24 - 3 = 21$ A<br>The 5 A flows inside the loop from one corner to another, so it is not counted.",
    "figure": true,
    "img": "data/pyq/fig/2017-physics-q25.webp"
   },
@@ -347,7 +347,7 @@
    ],
    "answer": 0,
    "chapter": "Current Electricity",
-   "explanation": "Points Q and R are joined by a plain wire, so they are at the same potential. The 3Ω and 6Ω resistors are therefore in parallel: $\\frac{3 \\times 6}{3 + 6} = 2\\,\\Omega$. This is in series with the 2Ω resistor, giving $2 + 2 = 4\\,\\Omega$. That branch is in parallel with the 4Ω resistor, so the external resistance is $\\frac{4 \\times 4}{4 + 4} = 2\\,\\Omega$. Adding the internal resistance, the battery current is $I = \\frac{4.5}{2 + 1} = 1.5$ A. It divides equally between the two 4Ω branches, so 0.75 A flows through the 2Ω resistor to O. The share through the 3Ω resistor is $0.75 \\times \\frac{6}{3 + 6} = 0.5$ A. Power $P = I^2R = (0.5)^2 \\times 3 = 0.75$ W.",
+   "explanation": "Q and R are joined by a plain wire, so they are at the same potential. This puts the 3 Ω and 6 Ω resistors in parallel between O and that wire.<br>Parallel formula: $R = \\dfrac{R_1R_2}{R_1 + R_2} = \\dfrac{3\\times6}{3 + 6} = 2\\,\\Omega$<br>This is in series with the 2 Ω resistor: $2 + 2 = 4\\,\\Omega$<br>This branch is in parallel with the other 4 Ω resistor: $\\dfrac{4\\times4}{4 + 4} = 2\\,\\Omega$<br>Battery current: $I = \\dfrac{E}{R + r} = \\dfrac{4.5}{2 + 1} = 1.5$ A, where $r$ is the internal resistance.<br>The two branches are both 4 Ω, so the current divides equally: 0.75 A goes through the 2 Ω resistor to O.<br>At O the current divides again, with the larger share in the smaller resistance. Current in 3 Ω $= 0.75\\times\\dfrac{6}{3 + 6} = 0.5$ A<br>Power: $P = I^2R = (0.5)^2\\times3 = 0.75$ W",
    "figure": true,
    "img": "data/pyq/fig/2017-physics-q26.webp"
   },
@@ -362,7 +362,7 @@
    ],
    "answer": 0,
    "chapter": "Current Electricity",
-   "explanation": "Heating the water raises the coil's (metallic) resistance, so the ratio of left to right resistance increases, which increases the balancing length: new length > l."
+   "explanation": "Balance condition of a metre bridge: $\\dfrac{R}{S} = \\dfrac{l}{100 - l}$, where $R$ is the resistance in the left gap, $S$ is the standard resistance in the right gap and $l$ is the balancing length in cm from the left end.<br>The coil is a metal. The resistance of a metal increases when its temperature increases.<br>Hotter water makes $R$ larger, while $S$ stays the same.<br>So $\\dfrac{l}{100 - l}$ must also become larger, which means the balancing length increases.<br>New balancing length > l."
   },
   {
    "n": 28,
@@ -375,7 +375,7 @@
    ],
    "answer": 0,
    "chapter": "Moving Charges and Magnetism",
-   "explanation": "$r = \\dfrac{\\sqrt{2mK}}{qB}$. For proton ($m,q$): $r\\propto1$; deuteron ($2m,q$): $r\\propto\\sqrt2$; alpha ($4m,2q$): $r\\propto \\sqrt4/2=1$. Ratio $=1:\\sqrt2:1$."
+   "explanation": "In a magnetic field $B$, a charged particle moves in a circle of radius $r = \\dfrac{mv}{qB}$, where $m$ is its mass, $v$ its speed and $q$ its charge.<br>Kinetic energy $K = \\dfrac{1}{2}mv^2$ gives $mv = \\sqrt{2mK}$, so $r = \\dfrac{\\sqrt{2mK}}{qB}$.<br>$K$ and $B$ are the same for all three, so $r \\propto \\dfrac{\\sqrt m}{q}$.<br>Proton (mass $m$, charge $q$): $\\dfrac{\\sqrt1}{1} = 1$<br>Deuteron (mass $2m$, charge $q$): $\\dfrac{\\sqrt2}{1} = \\sqrt2$<br>α-particle (mass $4m$, charge $2q$): $\\dfrac{\\sqrt4}{2} = 1$<br>Ratio of radii $= 1:\\sqrt2:1$"
   },
   {
    "n": 29,
@@ -388,7 +388,7 @@
    ],
    "answer": 0,
    "chapter": "Moving Charges and Magnetism",
-   "explanation": "Total resistance for full scale (30 div) $=3000\\,\\Omega$, current $=1$ mA. For 20 divisions, current $=\\dfrac{2}{3}$ mA, needing total resistance $=\\dfrac{3}{(2/3)\\text{mA}}=4500\\,\\Omega$. Extra resistance $=4500-3000=1500\\,\\Omega$."
+   "explanation": "The deflection of a galvanometer is proportional to the current through it. By Ohm's law, $I = \\dfrac{V}{R}$, where $R$ is the total resistance.<br>Total resistance at first: $50 + 2950 = 3000\\,\\Omega$<br>Current for 30 divisions: $I_1 = \\dfrac{3}{3000} = 1$ mA<br>Current for 20 divisions: $I_2 = \\dfrac{20}{30}\\times1 = \\dfrac{2}{3}$ mA<br>Total resistance now needed: $R_2 = \\dfrac{3}{\\frac{2}{3}\\times10^{-3}} = 4500\\,\\Omega$<br>Additional resistance $= 4500 - 3000 = 1500\\,\\Omega$"
   },
   {
    "n": 30,
@@ -401,7 +401,7 @@
    ],
    "answer": 0,
    "chapter": "Moving Charges and Magnetism",
-   "explanation": "$\\dfrac{B_{center}}{B_{axis}} = \\dfrac{(R^2+x^2)^{3/2}}{R^3} = 5\\sqrt5 = 5^{3/2}$, so $R^2+x^2 = 5R^2 \\Rightarrow x=2R=0.2$ m."
+   "explanation": "For a loop of radius $R$ carrying current $I$:<br>Field at the centre: $B_c = \\dfrac{\\mu_0I}{2R}$<br>Field on the axis at distance $x$ from the centre: $B_a = \\dfrac{\\mu_0IR^2}{2(R^2 + x^2)^{3/2}}$<br>Divide: $\\dfrac{B_c}{B_a} = \\dfrac{(R^2 + x^2)^{3/2}}{R^3} = \\left(\\dfrac{R^2 + x^2}{R^2}\\right)^{3/2}$<br>This ratio is given as $5\\sqrt5 = 5^{3/2}$.<br>The powers are equal, so $\\dfrac{R^2 + x^2}{R^2} = 5$<br>$x^2 = 4R^2$, so $x = 2R$<br>$x = 2\\times0.1 = 0.2$ m"
   },
   {
    "n": 31,
@@ -414,7 +414,7 @@
    ],
    "answer": 0,
    "chapter": "Moving Charges and Magnetism",
-   "explanation": "For equilibrium, $BIL = mg \\Rightarrow m = \\dfrac{0.5\\times2.5\\times0.5}{10} = 0.0625$ kg $= 62.5$ gm.",
+   "explanation": "Force on a straight wire carrying a current in a magnetic field: $F = BIL\\sin\\theta$, where $B$ is the field, $I$ the current, $L$ the length and $\\theta$ the angle between the wire and the field.<br>The wire is horizontal and the field is into the page, so $\\theta = 90°$ and $F = BIL$.<br>The wire stays in mid-air, so this upward force balances its weight: $BIL = mg$<br>$m = \\dfrac{BIL}{g} = \\dfrac{0.5\\times2.5\\times0.5}{10}$ (with $L = 50$ cm $= 0.5$ m)<br>$m = \\dfrac{0.625}{10} = 0.0625$ kg<br>$m = 62.5$ gm",
    "figure": true,
    "img": "data/pyq/fig/2017-physics-q31.webp"
   },
@@ -442,7 +442,7 @@
    ],
    "answer": 2,
    "chapter": "Magnetism and Matter",
-   "explanation": "$T = 2\\pi\\sqrt{\\dfrac{I}{mB}} = 2\\pi\\sqrt{\\dfrac{12\\times10^{-6}}{6\\times10^{-2}\\times2\\times10^{-2}}} = 2\\pi\\sqrt{0.01}=0.2\\pi \\approx 0.6$ s. Time for 20 oscillations $= 20\\times0.6=12$ s."
+   "explanation": "A magnetic dipole oscillating in a uniform magnetic field has time period $T = 2\\pi\\sqrt{\\dfrac{I}{mB}}$, where $I$ is the moment of inertia, $m$ the magnetic moment and $B$ the field.<br>$mB = 6\\times10^{-2}\\times2\\times10^{-2} = 12\\times10^{-4}$<br>$\\dfrac{I}{mB} = \\dfrac{12\\times10^{-6}}{12\\times10^{-4}} = 10^{-2}$<br>$\\sqrt{10^{-2}} = 0.1$<br>$T = 2\\times3\\times0.1 = 0.6$ s<br>Time for 20 oscillations $= 20\\times0.6 = 12$ s"
   },
   {
    "n": 34,
@@ -455,7 +455,7 @@
    ],
    "answer": 0,
    "chapter": "Magnetism and Matter",
-   "explanation": "Ferromagnetic materials have very large, positive magnetic susceptibility, i.e. $\\chi \\gg 1$."
+   "explanation": "Magnetic susceptibility $\\chi$ tells how strongly a material gets magnetised in a magnetising field: $\\chi = \\dfrac{M}{H}$, where $M$ is the magnetisation and $H$ is the magnetising field.<br>Ferromagnetic substances such as iron have regions called domains, in which the atomic magnets already point the same way. A small field lines up these domains, so $M$ becomes very large.<br>So $\\chi$ is positive and very large: $\\chi \\gg 1$.<br>For comparison, paramagnetic substances have a small positive $\\chi$ and diamagnetic substances have a small negative $\\chi$."
   },
   {
    "n": 35,
@@ -468,7 +468,7 @@
    ],
    "answer": 2,
    "chapter": "Electromagnetic Induction",
-   "explanation": "By Lenz's law, the induced eddy current in the coil opposes the magnet's motion, producing a retarding force, so the net downward acceleration is less than g.",
+   "explanation": "Lenz's law: an induced current always flows in a direction that opposes the change that produces it.<br>As the magnet falls towards the coil, the magnetic flux through the coil increases, so a current is induced in the copper coil.<br>This current makes the upper face of the coil a north pole, which repels the falling N pole. So there is an upward force $F$ on the magnet.<br>Net force downward: $mg - F = ma$<br>$a = g - \\dfrac{F}{m}$, which is less than $g$.<br>So the net acceleration is < g.",
    "figure": true,
    "img": "data/pyq/fig/2017-physics-q35.webp"
   },
@@ -483,7 +483,7 @@
    ],
    "answer": 1,
    "chapter": "Electromagnetic Induction",
-   "explanation": "Magnetic braking uses eddy currents induced in a conductor moving through a magnetic field, which oppose the motion and provide a braking force."
+   "explanation": "Eddy currents are loops of current induced in a piece of metal when the magnetic flux through it changes.<br>In magnetic braking, strong electromagnets fitted in the train above the rails are switched on. As the train moves, the magnetic flux through the rails changes, so eddy currents are induced in the rails.<br>By Lenz's law, these currents oppose the motion that produces them, so they slow the train down smoothly.<br>So the working is based on eddy current."
   },
   {
    "n": 37,
@@ -496,7 +496,7 @@
    ],
    "answer": 0,
    "chapter": "Electromagnetic Induction",
-   "explanation": "The vertical component of earth's field, $B_v = B\\sin30° = 2\\times10^{-4}$ T, drives the motional EMF: $\\varepsilon = B_vLv = 2\\times10^{-4}\\times20\\times400 = 1.6$ V."
+   "explanation": "The emf induced across a conductor moving in a magnetic field is $\\varepsilon = B_vLv$, where $L$ is its length, $v$ its speed and $B_v$ the field component perpendicular to both.<br>The wings are horizontal and the plane moves horizontally, so only the vertical component of the earth's field counts.<br>$B_v = B\\sin\\delta$, where $\\delta$ is the angle of dip.<br>$B_v = 4\\times10^{-4}\\times\\sin30° = 2\\times10^{-4}$ T<br>$\\varepsilon = 2\\times10^{-4}\\times20\\times400$<br>$\\varepsilon = 1.6$ V"
   },
   {
    "n": 38,
@@ -509,7 +509,7 @@
    ],
    "answer": 1,
    "chapter": "Electromagnetic Induction",
-   "explanation": "Inserting the iron core increases the coil's self-inductance, increasing its inductive reactance and hence the circuit impedance, so the current (and the bulb's brightness) decreases.",
+   "explanation": "A coil opposes alternating current. This opposition is its inductive reactance, $X_L = \\omega L$, where $\\omega$ is the angular frequency of the supply and $L$ is the self-inductance of the coil.<br>Iron is ferromagnetic, so putting an iron rod inside the coil increases $L$, and $X_L$ increases.<br>The impedance (total opposition) of the circuit is $Z = \\sqrt{R^2 + X_L^2}$, where $R$ is the resistance of the bulb. So $Z$ also increases.<br>The current $I = \\dfrac{V}{Z}$ becomes smaller.<br>The power in the bulb is $I^2R$, so the bulb glows less brightly.",
    "figure": true,
    "img": "data/pyq/fig/2017-physics-q38.webp"
   },
@@ -524,7 +524,7 @@
    ],
    "answer": 2,
    "chapter": "Alternating Current",
-   "explanation": "$I_{rms} = \\dfrac{P}{V} = \\dfrac{12}{48} = 0.25$ A. Peak current $=\\sqrt2\\,I_{rms} = 0.25\\sqrt2 = \\dfrac{1}{2\\sqrt2}$ A."
+   "explanation": "The measured voltage of an a.c. supply is the rms (effective) value. The power of the bulb is $P = V_{rms}I_{rms}$.<br>$I_{rms} = \\dfrac{P}{V_{rms}} = \\dfrac{12}{48} = \\dfrac{1}{4}$ A<br>The peak (maximum) current is $I_0 = \\sqrt2\\,I_{rms}$.<br>$I_0 = \\dfrac{\\sqrt2}{4} = \\dfrac{\\sqrt2}{2\\times\\sqrt2\\times\\sqrt2} = \\dfrac{1}{2\\sqrt2}$ A<br>The option $\\dfrac{1}{4}$ A is the rms current, not the peak current."
   },
   {
    "n": 40,
@@ -537,7 +537,7 @@
    ],
    "answer": 1,
    "chapter": "Alternating Current",
-   "explanation": "$\\tan\\phi = X_L/R = 1/\\sqrt3 \\Rightarrow \\phi = 30° = \\pi/6$ rad. Time lag $= \\phi/\\omega = \\dfrac{\\pi/6}{2\\pi\\times50} = \\dfrac{1}{600}$ s."
+   "explanation": "In a coil with resistance $R$ and inductive reactance $X_L$, the current lags behind the voltage by a phase angle $\\phi$, where $\\tan\\phi = \\dfrac{X_L}{R}$.<br>$\\tan\\phi = \\dfrac{1/\\sqrt3}{1} = \\dfrac{1}{\\sqrt3}$, so $\\phi = 30° = \\dfrac{\\pi}{6}$ rad<br>Time lag: $t = \\dfrac{\\phi}{\\omega}$, where $\\omega = 2\\pi f$ is the angular frequency.<br>$\\omega = 2\\pi\\times50 = 100\\pi$ rad s$^{-1}$<br>$t = \\dfrac{\\pi/6}{100\\pi} = \\dfrac{1}{600}$ s<br>Quick way: 360° takes one period, $\\dfrac{1}{50}$ s, so 30° takes $\\dfrac{1}{12}\\times\\dfrac{1}{50} = \\dfrac{1}{600}$ s."
   },
   {
    "n": 41,
@@ -550,7 +550,7 @@
    ],
    "answer": 2,
    "chapter": "Electromagnetic Waves",
-   "explanation": "In an electromagnetic wave, $\\vec E$, $\\vec B$ and the direction of propagation are mutually perpendicular, with propagation along $\\vec E \\times \\vec B$."
+   "explanation": "In an electromagnetic wave, $\\vec E$ and $\\vec B$ are perpendicular to each other, and both are perpendicular to the direction in which the wave travels.<br>The cross product $\\vec E \\times \\vec B$ is a vector perpendicular to both. Its direction, given by the right hand rule, is the direction of propagation.<br>Example: if $\\vec E$ is along $\\hat i$ and $\\vec B$ is along $\\hat j$, the wave travels along $\\hat i \\times \\hat j = \\hat k$.<br>$\\vec B \\times \\vec E$ points the opposite way, so it is wrong."
   },
   {
    "n": 42,
@@ -576,7 +576,7 @@
    ],
    "answer": 1,
    "chapter": "Ray Optics and Optical Instruments",
-   "explanation": "$f=-7.5$ cm, $u=-10$ cm. $\\dfrac{1}{v}=\\dfrac{1}{f}-\\dfrac{1}{u}=-\\dfrac{1}{7.5}+\\dfrac{1}{10}=-\\dfrac{1}{30}\\Rightarrow v=-30$ cm. Magnification $m=-v/u=-3$: image is magnified and inverted (real, since object is between C and F)."
+   "explanation": "Mirror formula: $\\dfrac{1}{v} + \\dfrac{1}{u} = \\dfrac{1}{f}$, where $u$ is the object distance, $v$ the image distance and $f$ the focal length.<br>For a concave mirror $f$ is negative: $f = -\\dfrac{R}{2} = -\\dfrac{15}{2} = -7.5$ cm. The object is in front, so $u = -10$ cm.<br>$\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = -\\dfrac{1}{7.5} + \\dfrac{1}{10} = \\dfrac{-4 + 3}{30} = -\\dfrac{1}{30}$<br>$v = -30$ cm<br>Magnification: $m = -\\dfrac{v}{u} = -\\dfrac{-30}{-10} = -3$<br>The size of $m$ is more than 1, so the image is magnified. The minus sign means it is inverted.<br>Quick way: the object is between F (7.5 cm) and C (15 cm), so the image is real, inverted and magnified."
   },
   {
    "n": 44,
@@ -589,7 +589,7 @@
    ],
    "answer": 2,
    "chapter": "Wave Optics",
-   "explanation": "By Rayleigh's scattering law, the intensity of scattered light is inversely proportional to the fourth power of the wavelength, $I \\propto 1/\\lambda^4$."
+   "explanation": "Rayleigh's law of scattering: when the scattering particles are much smaller than the wavelength, the amount of scattering is $I \\propto \\dfrac{1}{\\lambda^4}$, where $\\lambda$ is the wavelength of light.<br>So scattering is inversely proportional to the fourth power of the wavelength.<br>This is why the sky looks blue: blue light has a shorter wavelength than red, so it is scattered much more."
   },
   {
    "n": 45,
@@ -602,7 +602,7 @@
    ],
    "answer": 1,
    "chapter": "Wave Optics",
-   "explanation": "Fringe width $\\beta = \\dfrac{\\lambda D}{d}$. Blue light has a shorter wavelength than yellow, so the fringes become narrower."
+   "explanation": "The width of each fringe in Young's double-slit experiment is $\\beta = \\dfrac{\\lambda D}{d}$, where $\\lambda$ is the wavelength of light, $D$ the distance from the slits to the screen and $d$ the distance between the slits.<br>$D$ and $d$ are not changed, so $\\beta \\propto \\lambda$.<br>Blue light has a shorter wavelength than yellow light (in VIBGYOR, wavelength increases from violet to red).<br>A smaller $\\lambda$ gives a smaller $\\beta$, so the fringes become narrower."
   },
   {
    "n": 46,
@@ -615,7 +615,7 @@
    ],
    "answer": 0,
    "chapter": "Wave Optics",
-   "explanation": "On entering a denser medium, the speed of light decreases; since frequency stays constant, $\\lambda=v/f$ shows wavelength also decreases."
+   "explanation": "Speed of light in a medium: $v = \\dfrac{c}{n}$, where $c$ is the speed in air (nearly the same as in vacuum) and $n$ is the refractive index of the medium.<br>A denser medium has a larger $n$, so the speed $v$ decreases.<br>The frequency $f$ depends only on the source, so it does not change on refraction.<br>Wavelength: $\\lambda = \\dfrac{v}{f}$. With $f$ the same and $v$ smaller, $\\lambda$ also becomes smaller.<br>So both wavelength and speed decrease."
   },
   {
    "n": 47,
@@ -628,7 +628,7 @@
    ],
    "answer": 0,
    "chapter": "Wave Optics",
-   "explanation": "By Malus's law, $I=I_0\\cos^2\\theta$. Given $I=I_0/2$, $\\cos^2\\theta=1/2 \\Rightarrow \\theta=45°$."
+   "explanation": "Malus's law: $I = I_0\\cos^2\\theta$, where $I_0$ is the intensity of light coming from the first polariser, $I$ is the intensity after the second one and $\\theta$ is the angle between their pass axes.<br>Given $I = \\dfrac{I_0}{2}$:<br>$\\dfrac{I_0}{2} = I_0\\cos^2\\theta$<br>$\\cos^2\\theta = \\dfrac{1}{2}$<br>$\\cos\\theta = \\dfrac{1}{\\sqrt2}$<br>$\\theta = 45°$"
   },
   {
    "n": 48,
@@ -641,7 +641,7 @@
    ],
    "answer": 2,
    "chapter": "Dual Nature of Radiation and Matter",
-   "explanation": "Saturation photocurrent is proportional to the intensity of incident light; since the same stopping potential applies to both (same frequency), the graph directly shows I$_1$ < I$_2$.",
+   "explanation": "The saturation current is the flat, highest part of the curve, where every emitted electron reaches the collector.<br>More intense light means more photons per second, so more electrons are emitted per second. So saturation current is proportional to intensity.<br>In the graph, the curve for I$_2$ becomes flat at a higher current than the curve for I$_1$.<br>So I$_1$ < I$_2$.<br>Both curves start at the same stopping potential $-V_0$. This shows that the frequency of light is the same, because stopping potential depends on frequency and not on intensity.",
    "figure": true,
    "img": "data/pyq/fig/2017-physics-q48.webp"
   },
@@ -656,7 +656,7 @@
    ],
    "answer": 3,
    "chapter": "Dual Nature of Radiation and Matter",
-   "explanation": "Speed after falling height H is $v=\\sqrt{2gH}$. de Broglie wavelength $\\lambda = \\dfrac{h}{mv} \\propto \\dfrac{1}{\\sqrt H} = H^{-1/2}$."
+   "explanation": "de Broglie wavelength: $\\lambda = \\dfrac{h}{mv}$, where $h$ is Planck's constant, $m$ the mass and $v$ the speed of the particle.<br>Speed after falling from rest through a height $H$: $v^2 = 0 + 2gH$, so $v = \\sqrt{2gH}$.<br>Put this in: $\\lambda = \\dfrac{h}{m\\sqrt{2gH}}$<br>$h$, $m$ and $g$ are constants, so $\\lambda \\propto \\dfrac{1}{\\sqrt H}$.<br>So $\\lambda \\propto$ H$^{-1/2}$."
   },
   {
    "n": 50,
@@ -669,7 +669,7 @@
    ],
    "answer": 1,
    "chapter": "Atoms",
-   "explanation": "Rutherford's alpha-particle scattering experiment led to the discovery of the atomic nucleus."
+   "explanation": "Rutherford explained the alpha-particle scattering experiment, in which α-particles were fired at a thin gold foil.<br>Most of them went straight through, but a very few bounced back.<br>This showed that the positive charge and almost all the mass of the atom are packed in a tiny centre, which he called the nucleus.<br>J.J. Thomson discovered the electron, Bohr gave the model of fixed electron orbits, and Balmer gave the formula for the visible lines of hydrogen."
   },
   {
    "n": 51,
@@ -682,7 +682,7 @@
    ],
    "answer": 0,
    "chapter": "Atoms",
-   "explanation": "$E_n=-13.6/n^2$ eV. $E_2=-3.4$ eV, $E_4=-0.85$ eV. Energy required $=E_4-E_2=-0.85-(-3.4)=+2.55$ eV."
+   "explanation": "Energy of an electron in the $n$th orbit of hydrogen: $E_n = -\\dfrac{13.6}{n^2}$ eV, where $n$ is the orbit number.<br>$E_2 = -\\dfrac{13.6}{2^2} = -\\dfrac{13.6}{4} = -3.4$ eV<br>$E_4 = -\\dfrac{13.6}{4^2} = -\\dfrac{13.6}{16} = -0.85$ eV<br>Energy required = final energy − initial energy<br>$E_4 - E_2 = -0.85 - (-3.4) = +2.55$ eV<br>The plus sign means that energy must be supplied. The options $-3.4$ and $-0.85$ are the energies of the levels, not the difference."
   },
   {
    "n": 52,
@@ -695,7 +695,7 @@
    ],
    "answer": 1,
    "chapter": "Nuclei",
-   "explanation": "The moderator (e.g. heavy water, graphite) slows down fast neutrons to thermal speeds so they can efficiently cause further fission."
+   "explanation": "In a reactor, $^{235}$U nuclei undergo fission and release fast neutrons.<br>Slow (thermal) neutrons are much better at causing the next fission in $^{235}$U than fast ones.<br>A moderator, such as heavy water or graphite, has light nuclei. Neutrons lose energy when they collide with these nuclei, so their speed decreases.<br>The other jobs are done by other parts: control rods absorb neutrons and reduce their number, the reflector reduces the escape of neutrons, and the coolant removes heat."
   },
   {
    "n": 53,
@@ -708,7 +708,7 @@
    ],
    "answer": 0,
    "chapter": "Nuclei",
-   "explanation": "Mass number drops by 4 (one alpha emission), but atomic number is unchanged: an alpha emission alone would drop Z by 2, so two beta emissions (each raising Z by 1) are also needed. Hence 1 alpha and 2 beta particles."
+   "explanation": "An α-particle is $^4_2$He, so α-decay lowers the mass number A by 4 and the atomic number Z by 2.<br>A β-particle is an electron ($^{\\;\\,0}_{-1}e$), so β-decay leaves A the same and raises Z by 1.<br>Change in A: $238 - 234 = 4$, so the number of α-particles is $\\dfrac{4}{4} = 1$.<br>After 1 α, Z becomes $92 - 2 = 90$.<br>The final Z is 92, so it must rise by 2. This needs 2 β-particles.<br>So the particles emitted are 1 α and 2 β."
   },
   {
    "n": 54,
@@ -721,7 +721,7 @@
    ],
    "answer": 1,
    "chapter": "Nuclei",
-   "explanation": "Total binding energy $= 0.03 \\times 931 = 27.93$ MeV. Per nucleon (4 nucleons): $27.93/4 = 6.9825$ MeV."
+   "explanation": "Mass defect $\\Delta m$ is the mass that is missing when protons and neutrons join to form a nucleus. This mass appears as binding energy, $E = \\Delta m\\,c^2$.<br>A mass of 1 u is equal to 931 MeV of energy.<br>Total binding energy $= 0.03\\times931 = 27.93$ MeV<br>$^4_2$He has 4 nucleons (2 protons and 2 neutrons).<br>Binding energy per nucleon $= \\dfrac{27.93}{4} = 6.9825$ MeV<br>The option 27.93 is the total binding energy, not the value per nucleon."
   },
   {
    "n": 55,
@@ -734,7 +734,7 @@
    ],
    "answer": 3,
    "chapter": "Semiconductor Electronics",
-   "explanation": "Copper, Iron and Aluminium are conductors with no meaningful energy gap concept; Germanium is a semiconductor with a well-defined energy gap of about 0.7 eV, which is less than 3 eV."
+   "explanation": "The energy gap is the gap between the valence band and the conduction band of a solid. An electron must gain this much energy before it can conduct.<br>Insulators have a large gap, more than 3 eV. Semiconductors have a small gap, less than 3 eV.<br>In metals the two bands overlap (or the conduction band is partly filled), so there is no energy gap to speak of.<br>Copper, iron and aluminium are metals.<br>Germanium is a semiconductor with an energy gap of about 0.7 eV, which is less than 3 eV. So the answer is Germanium."
   },
   {
    "n": 56,
@@ -747,7 +747,7 @@
    ],
    "answer": 2,
    "chapter": "Semiconductor Electronics",
-   "explanation": "A Zener diode, operated in reverse breakdown, maintains a nearly constant voltage across it and is used as a voltage regulator."
+   "explanation": "A voltage regulator keeps the output voltage constant even when the input voltage or the load current changes.<br>A Zener diode is heavily doped and is made to work in reverse breakdown. In this region the current through it can change a lot, but the voltage across it stays almost constant (the Zener voltage).<br>So a load connected in parallel with it gets a steady voltage.<br>The others have different uses: a photodiode detects light, a LASER diode gives out light, and a solar cell changes light into electrical energy."
   },
   {
    "n": 57,
@@ -760,7 +760,7 @@
    ],
    "answer": 0,
    "chapter": "Semiconductor Electronics",
-   "explanation": "The emitter is moderately sized but heavily doped, so that it can supply a large number of majority charge carriers into the base."
+   "explanation": "A transistor has three parts, and each is made to suit its job.<br>Emitter: moderate size and heavily doped. Its job is to supply a large number of charge carriers to the base, and heavy doping (adding many impurity atoms) provides them.<br>Base: very thin and lightly doped, so that most carriers pass through it.<br>Collector: large size and moderately doped, to collect the carriers and give out heat.<br>So the option 'large size and moderately doped' describes the collector, not the emitter."
   },
   {
    "n": 58,
@@ -773,7 +773,7 @@
    ],
    "answer": 1,
    "chapter": "Semiconductor Electronics",
-   "explanation": "No steady current flows through the capacitor branch, so the same 0.2 mA passes through both resistors and the diode. Voltage drop across each 5 kΩ resistor $= 0.2\\text{mA}\\times5\\text{k}\\Omega = 1$ V. Total $V_A-V_B = 1 + 0.2 + 1 = 2.2$ V.",
+   "explanation": "The side branch with the capacitor is open at its other end, so no steady current flows in it. The same 0.2 mA passes through both resistors and the diode.<br>Ohm's law gives the voltage across a resistor: $V = IR$, where $I$ is the current and $R$ the resistance.<br>Each 5 kΩ resistor: $V = 0.2\\times10^{-3}\\times5\\times10^3 = 1$ V<br>Forward biased diode: 0.2 V (given)<br>In series the voltages add: $V_A - V_B = 1 + 0.2 + 1$<br>$V_A - V_B = 2.2$ V",
    "figure": true,
    "img": "data/pyq/fig/2017-physics-q58.webp"
   },
@@ -804,7 +804,7 @@
    ],
    "answer": 1,
    "chapter": "Old syllabus: Communication Systems",
-   "explanation": "A basic communication system flows: information source → transmitter → channel → receiver → user of information, i.e. sequence b, a, d, e, c."
+   "explanation": "Follow the message from start to finish:<br>(b) Information source: produces the message.<br>(a) Transmitter: changes the message into a signal fit for sending.<br>(d) Channel: the medium, such as a wire or space, that carries the signal.<br>(e) Receiver: gets the message back from the signal.<br>(c) User of information: the person who uses the message.<br>So the correct sequence is b, a, d, e and c."
   }
  ]
 }

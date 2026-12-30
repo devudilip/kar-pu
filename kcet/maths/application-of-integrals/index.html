@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$\dfrac{155}{3}$ sq. units</li><li>$\dfrac{93}{5}$ sq. units</li><li>93 sq. units</li><li>155 sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{93}{5}$ sq. units</p>
-<div>$x=y^{2/3}$, so Area $=\int_1^8 y^{2/3}dy=\left[\dfrac{3}{5}y^{5/3}\right]_1^8=\dfrac35(32-1)=\dfrac{93}{5}$ sq. units.</div>
+<div>Formula: the area between a curve and the y-axis from $y=c$ to $y=d$ is $\int_c^dx\,dy$.<br>From $y^2=x^3$, $x=y^{2/3}$.<br>Area $=\int_1^8y^{2/3}\,dy$.<br>Power rule: $\int y^{2/3}\,dy=\dfrac{y^{5/3}}{5/3}=\dfrac35y^{5/3}$.<br>Put in the limits: $8^{5/3}=(8^{1/3})^5=2^5=32$ and $1^{5/3}=1$.<br>Area $=\dfrac35(32-1)=\dfrac{93}{5}$ sq. units.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>9 sq. units</li><li>$\dfrac13$ sq. units</li><li>6 sq. units</li><li>3 sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 6 sq. units</p>
-<div>Area $=\int_0^{3\pi}\sin(x/3)\,dx=[-3\cos(x/3)]_0^{3\pi}=3+3=6$ sq. units.</div>
+<div>Area between a curve and the x axis $= \displaystyle\int_a^b y\,dx$, when the curve is above the axis.<br>For $x$ from 0 to $3\pi$, $\dfrac x3$ goes from 0 to $\pi$, where sine is $\geq 0$. So the curve is above the axis.<br>$\displaystyle\int\sin\dfrac x3\,dx = -3\cos\dfrac x3$ (divide by the coefficient $\dfrac13$).<br>Area $= \left[-3\cos\dfrac x3\right]_0^{3\pi} = -3\cos\pi + 3\cos 0$<br>$= -3(-1) + 3(1) = 6$ sq. units.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>$\log \dfrac{1}{2}$</li><li>0</li><li>$\log 2$</li><li>$-\log 2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\log 2$</p>
-<div>Area $= \int_0^{\pi/3}\tan x\,dx = [-\ln\cos x]_0^{\pi/3} = -\ln(1/2) = \ln 2$.</div>
+<div>Area between a curve above the x-axis and the x-axis is $\int_a^b y\,dx$.<br>The curve $y=\tan x$ meets the x-axis at $x=0$, so the limits are $0$ and $\frac{\pi}{3}$.<br>Standard integral: $\int\tan x\,dx=-\log|\cos x|+c$<br>Area $=\left[-\log\cos x\right]_0^{\pi/3}=-\log\cos\frac{\pi}{3}+\log\cos0$<br>$=-\log\frac12+\log1$<br>Since $\log1=0$ and $-\log\frac12=\log2$, the area is $\log2$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>$\dfrac{16}{3}$ sq. units</li><li>$\dfrac{4}{3}$ sq. units</li><li>$\dfrac{3}{4}$ sq. units</li><li>$\dfrac{8}{3}$ sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{4}{3}$ sq. units</p>
-<div>Curves meet at $x=0,2$; area $=\int_0^2(\sqrt{8x}-2x)\,dx = \dfrac{16}{3}-4=\dfrac{4}{3}$.</div>
+<div>Area between two curves $=\displaystyle\int_a^b(\text{upper}-\text{lower})\,dx$, where $a$ and $b$ are the $x$ values at which they meet.<br>Put $y=2x$ in $y^2=8x$: $4x^2=8x$, so $x=0$ or $x=2$.<br>Between them the parabola $y=\sqrt{8x}=2\sqrt2\,\sqrt x$ is above the line. For example, at $x=1$, $2\sqrt2>2$.<br>Area $=\displaystyle\int_0^2(2\sqrt2\,\sqrt x-2x)\,dx=\left[2\sqrt2\cdot\dfrac23x^{3/2}-x^2\right]_0^2$.<br>With $2^{3/2}=2\sqrt2$, the first part is $\dfrac{4\sqrt2}{3}\cdot2\sqrt2=\dfrac{16}{3}$.<br>Area $=\dfrac{16}{3}-4=\dfrac43$ sq. units.</div>
 </div></details>
 </article>
 </section>

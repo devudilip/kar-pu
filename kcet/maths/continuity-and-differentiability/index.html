@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\tan x}{3y^2-1}$</li><li>$\dfrac{\sec^2 x}{3y-1}$</li><li>$\dfrac{\tan x}{3y-1}$</li><li>$\dfrac{\sec^2 x}{3y^2-1}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{\sec^2 x}{3y^2-1}$</p>
-<div>Cubing, $y^3=\tan x+y$. Differentiating: $3y^2y'=\sec^2x+y'$, so $y'=\dfrac{\sec^2x}{3y^2-1}$.</div>
+<div>Cube both sides to remove the cube root: $y^3=\tan x+y$.<br>Now use implicit differentiation: differentiate both sides with respect to $x$, treating $y$ as a function of $x$.<br>Chain rule: $\dfrac{d}{dx}(y^3)=3y^2\dfrac{dy}{dx}$. Also $\dfrac{d}{dx}(\tan x)=\sec^2x$.<br>So $3y^2\dfrac{dy}{dx}=\sec^2x+\dfrac{dy}{dx}$.<br>Bring the $\dfrac{dy}{dx}$ terms together: $(3y^2-1)\dfrac{dy}{dx}=\sec^2x$.<br>$\dfrac{dy}{dx}=\dfrac{\sec^2x}{3y^2-1}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>Only b is correct</li><li>Only a is correct</li><li>Both a and c are correct</li><li>Both b and d are correct</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Both a and c are correct</p>
-<div>Differentiating gives $dy/dx=-1/(1+\sin x)$ (a), and since $1+\sin x=2\cos^2(\pi/4-x/2)$, this equals $-\tfrac12\sec^2(\pi/4-x/2)$ (c) too.</div>
+<div>Quotient rule: $\dfrac{d}{dx}\left(\dfrac uv\right) = \dfrac{v u' - u v'}{v^2}$. Here $u = \cos x$ and $v = 1 + \sin x$.<br>$\dfrac{dy}{dx} = \dfrac{(1+\sin x)(-\sin x) - \cos x \cdot \cos x}{(1+\sin x)^2}$<br>$= \dfrac{-\sin x - (\sin^2 x + \cos^2 x)}{(1+\sin x)^2} = \dfrac{-(1 + \sin x)}{(1+\sin x)^2}$<br>$= \dfrac{-1}{1+\sin x}$. So (a) is correct.<br>Now use $1 + \cos\theta = 2\cos^2\dfrac{\theta}{2}$ with $\theta = \dfrac{\pi}{2} - x$: $1 + \sin x = 2\cos^2\left(\dfrac{\pi}{4} - \dfrac x2\right)$.<br>So $\dfrac{dy}{dx} = -\dfrac12\sec^2\left(\dfrac{\pi}{4} - \dfrac x2\right)$. So (c) is also correct.<br>(b) and (d) have the wrong sign. Both a and c are correct.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>$-\dfrac{3}{4}$</li><li>$-\dfrac{1}{2}$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{1}{4}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{1}{4}$</p>
-<div>Put $x=2\cos\theta$; then $\dfrac{2+x}{2-x}=\cot^2\dfrac{\theta}{2}$, so $\cos^2\left(\cot^{-1}\sqrt{\cdot}\right)=\cos^2\dfrac{\theta}{2}=\dfrac12+\dfrac{x}{4}$. Differentiating gives $\dfrac14$.</div>
+<div>Use the half angle formulas $1+\cos\theta=2\cos^2\dfrac{\theta}{2}$ and $1-\cos\theta=2\sin^2\dfrac{\theta}{2}$.<br>Put $x=2\cos\theta$. Then $\dfrac{2+x}{2-x}=\dfrac{1+\cos\theta}{1-\cos\theta}=\cot^2\dfrac{\theta}{2}$.<br>So $\cot^{-1}\sqrt{\dfrac{2+x}{2-x}}=\cot^{-1}\left(\cot\dfrac{\theta}{2}\right)=\dfrac{\theta}{2}$.<br>The function becomes $\cos^2\dfrac{\theta}{2}=\dfrac{1+\cos\theta}{2}$.<br>Since $\cos\theta=\dfrac{x}{2}$, this equals $\dfrac12+\dfrac{x}{4}$.<br>Differentiating with respect to $x$ gives $0+\dfrac14=\dfrac14$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1-x^2}{1+x^2}$</li><li>$\dfrac{1}{2}$</li><li>1</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 1</p>
-<div>For $|x|<1$, both $u$ and $v$ equal $2\tan^{-1}x$, so $u=v$ and $\dfrac{du}{dv}=1$.</div>
+<div>Put $x = \tan\theta$, so $\theta = \tan^{-1}x$. Take $|x| \lt 1$, where both formulas below hold.<br>$\dfrac{2\tan\theta}{1+\tan^2\theta} = \sin2\theta$, so $u = \sin^{-1}(\sin2\theta) = 2\tan^{-1}x$<br>$\dfrac{2\tan\theta}{1-\tan^2\theta} = \tan2\theta$, so $v = \tan^{-1}(\tan2\theta) = 2\tan^{-1}x$<br>So $u = v$.<br>Differentiating $u = v$ with respect to $v$: $\dfrac{du}{dv} = 1$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>10</li><li>35</li><li>33</li><li>12</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 33</p>
-<div>By chain rule, d/dx[f(f(f(x)))] at x=1 = f'(1)·f'(1)·f'(1) = 27 (since f(1)=1 repeatedly). d/dx[(f(x))^2] at x=1 = 2f(1)f'(1) = 6. Total = 27+6 = 33.</div>
+<div>Chain rule: the derivative of $f(g(x))$ is $f'(g(x))\cdot g'(x)$. Differentiate the outer function first, then multiply by the derivative of the inner one.<br>First part: $\frac{d}{dx}f(f(f(x))) = f'(f(f(x)))\cdot f'(f(x))\cdot f'(x)$<br>At $x=1$, $f(1)=1$, so $f(f(1))=1$ also. Every bracket becomes $f'(1)$.<br>First part $= 3\times3\times3 = 27$<br>Second part: $\frac{d}{dx}(f(x))^2 = 2f(x)f'(x)$, which at $x=1$ is $2\times1\times3 = 6$<br>Total $= 27+6 = 33$</div>
 </div></details>
 </article>
 </section>

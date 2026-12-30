@@ -17,7 +17,7 @@
       ],
       "answer": 1,
       "chapter": "Conic Sections",
-      "explanation": "The circle has centre $(2,0)$. The radius to the midpoint $(1,0)$ is horizontal, so the chord bisected there is vertical ($x=1$), which is perpendicular to $y=1$."
+      "explanation": "Rule: the line from the centre of a circle to the midpoint of a chord is perpendicular to the chord.<br>Centre of $x^2+y^2+2gx+2fy+c=0$ is $(-g,-f)$. Here $2g=-4$ and $f=0$, so the centre is $(2,0)$.<br>The midpoint of the chord is $(1,0)$. The line joining $(2,0)$ and $(1,0)$ lies along the X-axis, so it is horizontal.<br>So the chord is vertical and passes through $(1,0)$. Its equation is $x=1$.<br>A vertical line is perpendicular to any horizontal line. Among the options, the horizontal line is $y=1$."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Properties of Triangles",
-      "explanation": "$\\tan(B+C)=\\dfrac{1/2+1/3}{1-1/6}=1$, so $B+C=\\pi/4$, $A=3\\pi/4$. Using $\\sin B=1/\\sqrt5$, $\\sin A=\\sqrt2/2$, the sine rule gives $b=a\\sin B/\\sin A=2\\sqrt2/\\sqrt5$."
+      "explanation": "Formulas: $\\tan(B+C)=\\dfrac{\\tan B+\\tan C}{1-\\tan B\\tan C}$ and the sine rule $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, where side $a$ is opposite angle $A$ and side $b$ is opposite angle $B$.<br>$\\tan(B+C)=\\dfrac{\\frac12+\\frac13}{1-\\frac16}=\\dfrac{5/6}{5/6}=1$, so $B+C=\\dfrac{\\pi}{4}$.<br>Angles of a triangle add to $\\pi$, so $A=\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}$ and $\\sin A=\\dfrac{1}{\\sqrt2}$.<br>$\\tan B=\\dfrac12$ means opposite side 1, adjacent side 2, hypotenuse $\\sqrt{1^2+2^2}=\\sqrt5$, so $\\sin B=\\dfrac{1}{\\sqrt5}$.<br>$b=\\dfrac{a\\sin B}{\\sin A}=2\\times\\dfrac{1}{\\sqrt5}\\times\\sqrt2=\\dfrac{2\\sqrt2}{\\sqrt5}$.<br>So $(A,b)=\\left(\\dfrac{3\\pi}{4},\\dfrac{2\\sqrt2}{\\sqrt5}\\right)$."
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 2,
       "chapter": "Conic Sections",
-      "explanation": "Intercepts are $A=(k/2,0)$, $B=(0,k/3)$; area $=k^2/12=12$ gives $k=12$, so $A=(6,0)$, $B=(0,4)$. Circle on $AB$ as diameter: $(x-6)x+(y-4)y=0$, i.e. $x^2+y^2-6x-4y=0$."
+      "explanation": "Formula: the circle with $(x_1,y_1)$ and $(x_2,y_2)$ as ends of a diameter is $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$.<br>Put $y=0$ in $2x+3y=k$: $x=\\dfrac{k}{2}$, so $A=\\left(\\dfrac{k}{2},0\\right)$.<br>Put $x=0$: $y=\\dfrac{k}{3}$, so $B=\\left(0,\\dfrac{k}{3}\\right)$.<br>Area of right triangle $OAB=\\dfrac12\\times\\dfrac{k}{2}\\times\\dfrac{k}{3}=\\dfrac{k^2}{12}=12$.<br>So $k^2=144$ and $k=12$ (as $k\\gt0$). Then $A=(6,0)$ and $B=(0,4)$.<br>Circle: $(x-6)(x-0)+(y-0)(y-4)=0$.<br>This gives $x^2+y^2-6x-4y=0$."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "The determinant equals $x-1$, so the curve is $y^2=x-1$. For midpoint $P(X,Y)$ of $(1,0)$ and $(x,y)$: $x=2X-1$, $y=2Y$, giving $4Y^2=2X-2$, i.e. $Y^2=(X-1)/2$, symmetric about the X-axis."
+      "explanation": "First expand the determinant using $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$.<br>$(x+1)(x+5)-(x+2)(x+3)=(x^2+6x+5)-(x^2+5x+6)=x-1$, so the curve is $y^2=x-1$.<br>Let $(x_1,y_1)$ be a point on the curve and $P(x,y)$ the midpoint of the line joining it to $(1,0)$.<br>Midpoint formula: $x=\\dfrac{x_1+1}{2}$ and $y=\\dfrac{y_1}{2}$, so $x_1=2x-1$ and $y_1=2y$.<br>Put these in $y_1^2=x_1-1$: $4y^2=2x-2$, so $y^2=\\dfrac{x-1}{2}$.<br>Only $y^2$ appears, so changing $y$ to $-y$ leaves the equation the same. The locus is symmetrical about the X-axis."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$f(x)=2$ for $x<2$ and $f(x)=2x-2$ for $x\\ge2$; both pieces agree at $x=2$ (value $2$), so $f$ is continuous everywhere, in particular at $x=0$ and $x=2$, but its derivative jumps from $0$ to $2$ at $x=2$."
+      "explanation": "Definition: $|x-2|=x-2$ when $x\\ge2$, and $|x-2|=-(x-2)=2-x$ when $x\\lt2$.<br>For $x\\lt2$: $f(x)=2-x+x=2$.<br>For $x\\ge2$: $f(x)=x-2+x=2x-2$.<br>A function is continuous at a point when the left limit, the right limit and the value are equal.<br>At $x=2$: left limit $=2$, right limit $=2(2)-2=2$ and $f(2)=2$, so it is continuous.<br>Near $x=0$, $f(x)=2$ is a constant, so it is continuous there too.<br>It is not differentiable at $x=2$, because the slope is $0$ on the left and $2$ on the right. So the answer is continuous at both $x=2$ and $x=0$."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "Sum of products in pairs $=-a^2=-1\\Rightarrow a^2=1$; product of roots $=-a^2b=-5\\Rightarrow b=5$. Checking, $x=5$ satisfies $x^2-3x-10=0$."
+      "explanation": "For $x^3+px^2+qx+r=0$ the roots satisfy: sum of roots $=-p$, sum of products of roots taken two at a time $=q$, product of roots $=-r$.<br>Here $p=-5$, and the roots are $a$, $-a$, $b$.<br>Sum of roots: $a+(-a)+b=5$, so $b=5$.<br>Now test $x=5$ in the options. In $x^2-3x-10$: $25-15-10=0$, so it fits.<br>The others give $25+25-30=20$, $25+15-20=20$ and $25-25+10=10$, which are not zero.<br>So $b$ is a root of $x^2-3x-10=0$."
     },
     {
       "n": 7,
@@ -95,7 +95,7 @@
       ],
       "answer": 1,
       "chapter": "Binomial Theorem",
-      "explanation": "$\\binom{15}{r}=\\binom{15}{r+3}$ requires $r+(r+3)=15$, so $r=6$."
+      "explanation": "In $(1+x)^n$ the coefficient of $x^r$ is $\\binom{n}{r}$ (the number of ways to choose $r$ things from $n$).<br>So we need $\\binom{15}{r}=\\binom{15}{r+3}$.<br>Rule: if $\\binom{n}{p}=\\binom{n}{q}$, then $p=q$ or $p+q=n$.<br>$r=r+3$ is not possible, so $r+(r+3)=15$.<br>$2r=12$, so $r=6$.<br>Check: $\\binom{15}{6}=\\binom{15}{9}$, because $6+9=15$."
     },
     {
       "n": 8,
@@ -108,7 +108,7 @@
       ],
       "answer": 2,
       "chapter": "Sequences and Series",
-      "explanation": "The $n^{th}$ term is $T_n=n^2-n+1$. Setting $n^2-n+1=9901$ gives $n^2-n-9900=0$, whose positive root is $n=100$."
+      "explanation": "Look at the differences between terms: $3-1=2$, $7-3=4$, $13-7=6$, $21-13=8$. They form the AP $2,4,6,8,\\ldots$<br>The $n^{th}$ term is the first term plus the first $(n-1)$ differences: $T_n=1+(2+4+\\ldots+2(n-1))$.<br>Since $1+2+\\ldots+(n-1)=\\dfrac{n(n-1)}{2}$, the bracket is $n(n-1)$. So $T_n=1+n(n-1)$.<br>Put $T_n=9901$: $n(n-1)=9900$.<br>$9900=100\\times99$, so $n=100$."
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
       ],
       "answer": 3,
       "chapter": "Old syllabus: Partial Fractions",
-      "explanation": "Putting $x=3/5$ gives $A=5/19$; putting $x=-2/3$ gives $B=3/19$; so $A:B=5:3$."
+      "explanation": "This is partial fractions: one fraction is split into two simpler ones with unknown constants $A$ and $B$.<br>Multiply both sides by $(3-5x)(2+3x)$: $1=A(2+3x)+B(3-5x)$.<br>Choose $x$ to make one bracket zero.<br>Put $x=\\dfrac35$: $1=A\\left(2+\\dfrac95\\right)=\\dfrac{19}{5}A$, so $A=\\dfrac{5}{19}$.<br>Put $x=-\\dfrac23$: $1=B\\left(3+\\dfrac{10}{3}\\right)=\\dfrac{19}{3}B$, so $B=\\dfrac{3}{19}$.<br>$A:B=\\dfrac{5}{19}:\\dfrac{3}{19}=5:3$."
     },
     {
       "n": 10,
@@ -134,7 +134,7 @@
       ],
       "answer": 2,
       "chapter": "Old syllabus: Mathematical Reasoning",
-      "explanation": "Since $p\\wedge\\sim q\\equiv\\sim(p\\to q)$, the statement $(p\\wedge\\sim q)\\leftrightarrow(p\\to q)$ is $X\\leftrightarrow\\sim X$, which is always false, not a tautology; the other three statements are genuinely true."
+      "explanation": "A tautology is a statement that is true for every truth value of its parts.<br>$p\\to q$ is false only when $p$ is true and $q$ is false. That is exactly when $p\\wedge\\sim q$ is true.<br>So $p\\wedge\\sim q$ is the negation of $p\\to q$, and the two always have opposite truth values.<br>$X\\leftrightarrow Y$ is true only when $X$ and $Y$ have the same truth value.<br>So $(p\\wedge\\sim q)\\leftrightarrow(p\\to q)$ is always false. It is a contradiction, not a tautology, so this statement is NOT true.<br>The other three are standard true results: $\\to$ distributes over $\\wedge$, the negation of $p\\leftrightarrow q$, and the chain rule of implication ($p\\to q$ and $q\\to r$ give $p\\to r$)."
     },
     {
       "n": 11,
@@ -147,7 +147,7 @@
       ],
       "answer": 3,
       "chapter": "Relations and Functions",
-      "explanation": "The smallest equivalence relation is the identity relation (each element related only to itself), which has exactly 6 ordered pairs."
+      "explanation": "An equivalence relation must be reflexive, symmetric and transitive.<br>Reflexive means every element is related to itself, so $(a,a)$ must be in $R$ for each element $a$.<br>With 6 elements, this needs at least 6 pairs: $(1,1),(2,2),\\ldots,(6,6)$.<br>These 6 pairs alone (the identity relation) are also symmetric and transitive, so no more pairs are needed.<br>The minimum number is 6. The number 36 $(=6\\times6)$ is the maximum, when every element is related to every other."
     },
     {
       "n": 12,
@@ -173,7 +173,7 @@
       ],
       "answer": 1,
       "chapter": "Straight Lines",
-      "explanation": "Unit vectors along $QP$ and $QR$ are $(-1,0)$ and $(1/2,\\sqrt3/2)$; their sum $(-1/2,\\sqrt3/2)$ gives the bisector direction, with slope $-\\sqrt3$, i.e. $\\sqrt3x+y=0$."
+      "explanation": "Rule: if two unit vectors (length 1) start at the vertex and point along the arms of an angle, their sum points along the bisector of the angle.<br>The vertex is $Q=(0,0)$.<br>Along $QP$: the vector is $(-1,0)$, which already has length 1.<br>Along $QR$: the vector is $(3,3\\sqrt3)$ with length $\\sqrt{9+27}=6$, so the unit vector is $\\left(\\dfrac12,\\dfrac{\\sqrt3}{2}\\right)$.<br>Sum $=\\left(-\\dfrac12,\\dfrac{\\sqrt3}{2}\\right)$, so the slope of the bisector is $\\dfrac{\\sqrt3/2}{-1/2}=-\\sqrt3$.<br>The line through the origin is $y=-\\sqrt3x$, that is $\\sqrt3x+y=0$.<br>Check with angles: $QP$ is at $180^\\circ$ and $QR$ at $60^\\circ$, so the bisector is at $120^\\circ$, and $\\tan120^\\circ=-\\sqrt3$."
     },
     {
       "n": 14,
@@ -186,7 +186,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Pair of Straight Lines",
-      "explanation": "Dividing by $x^2$, $bm^2+2hm+a=0$, so $bm=-h\\pm\\sqrt{h^2-ab}$, giving $(h+bm)^2=h^2-ab$."
+      "explanation": "$ax^2+2hxy+by^2=0$ is a pair of lines through the origin. A line of slope $m$ through the origin is $y=mx$.<br>Put $y=mx$ in the equation: $ax^2+2hmx^2+bm^2x^2=0$.<br>Divide by $x^2$: $bm^2+2hm+a=0$.<br>Multiply by $b$: $b^2m^2+2hbm+ab=0$.<br>Add $h^2$ to both sides to complete the square: $b^2m^2+2hbm+h^2=h^2-ab$.<br>The left side is $(h+bm)^2$, so $(h+bm)^2=h^2-ab$."
     },
     {
       "n": 15,
@@ -199,7 +199,7 @@
       ],
       "answer": 3,
       "chapter": "Trigonometric Functions",
-      "explanation": "Since $12^\\circ+102^\\circ+66^\\circ=180^\\circ$, the identity $\\cot A\\cot B+\\cot B\\cot C+\\cot C\\cot A=1$ (for $A+B+C=180^\\circ$) gives the value $1$."
+      "explanation": "Identity: if $A+B+C=180^\\circ$, then $\\cot A\\cot B+\\cot B\\cot C+\\cot C\\cot A=1$.<br>Why it holds: $A+B=180^\\circ-C$, so $\\cot(A+B)=-\\cot C$.<br>That is $\\dfrac{\\cot A\\cot B-1}{\\cot A+\\cot B}=-\\cot C$. Cross multiplying gives the identity.<br>Here $A=12^\\circ$, $B=102^\\circ$, $C=66^\\circ$, and $12^\\circ+102^\\circ+66^\\circ=180^\\circ$.<br>So the value is $1$."
     },
     {
       "n": 16,
@@ -212,7 +212,7 @@
       ],
       "answer": 0,
       "chapter": "Trigonometric Functions",
-      "explanation": "$\\tan\\theta+\\cot\\theta=\\dfrac{1}{\\sin\\theta\\cos\\theta}$, so the product is $\\dfrac{\\sin\\theta+\\cos\\theta}{\\sin\\theta\\cos\\theta}=\\sec\\theta+\\text{cosec}\\,\\theta$."
+      "explanation": "Use $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}$ and $\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}$.<br>$\\tan\\theta+\\cot\\theta=\\dfrac{\\sin^2\\theta+\\cos^2\\theta}{\\sin\\theta\\cos\\theta}=\\dfrac{1}{\\sin\\theta\\cos\\theta}$, since $\\sin^2\\theta+\\cos^2\\theta=1$.<br>The product is $\\dfrac{\\sin\\theta+\\cos\\theta}{\\sin\\theta\\cos\\theta}$.<br>Split it: $\\dfrac{\\sin\\theta}{\\sin\\theta\\cos\\theta}+\\dfrac{\\cos\\theta}{\\sin\\theta\\cos\\theta}=\\dfrac{1}{\\cos\\theta}+\\dfrac{1}{\\sin\\theta}$.<br>This equals $\\sec\\theta+\\text{cosec}\\,\\theta$."
     },
     {
       "n": 17,
@@ -225,7 +225,7 @@
       ],
       "answer": 2,
       "chapter": "Trigonometric Functions",
-      "explanation": "The smallest side is $\\sqrt{24}=2\\sqrt6$; using the cosine rule for the angle opposite it gives $\\cos C=\\sqrt3/2$, so $C=30^\\circ$ and $\\tan C=1/\\sqrt3$."
+      "explanation": "The smallest angle is opposite the smallest side. Cosine rule: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$, where $c$ is the side opposite angle $C$.<br>Sides: $a=6+\\sqrt{12}=6+2\\sqrt3\\approx9.5$, $b=\\sqrt{48}=4\\sqrt3\\approx6.9$, $c=\\sqrt{24}\\approx4.9$. The smallest is $c$.<br>$a^2=36+24\\sqrt3+12=48+24\\sqrt3$, $b^2=48$, $c^2=24$.<br>$a^2+b^2-c^2=72+24\\sqrt3=24\\sqrt3(\\sqrt3+1)$.<br>$2ab=2(6+2\\sqrt3)(4\\sqrt3)=48\\sqrt3+48=48(\\sqrt3+1)$.<br>$\\cos C=\\dfrac{24\\sqrt3}{48}=\\dfrac{\\sqrt3}{2}$, so $C=30^\\circ$.<br>$\\tan30^\\circ=\\dfrac{1}{\\sqrt3}$."
     },
     {
       "n": 18,
@@ -238,7 +238,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Graph Theory",
-      "explanation": "Sum of degrees $=2\\times\\text{edges}=48$; with each vertex of degree 3, the number of vertices is $48/3=16$."
+      "explanation": "The degree of a vertex is the number of edges meeting at it.<br>Rule: sum of the degrees of all vertices $=2\\times$ number of edges, because each edge has two ends and is counted twice.<br>Let there be $n$ vertices, each of degree 3. The sum of degrees is $3n$.<br>$3n=2\\times24=48$.<br>$n=\\dfrac{48}{3}=16$."
     },
     {
       "n": 19,
@@ -251,7 +251,7 @@
       ],
       "answer": 3,
       "chapter": "Limits and Derivatives",
-      "explanation": "As $n\\to\\infty$, $n\\sin(2\\pi/3n)\\to 2\\pi/3$ and $\\cos(2\\pi/3n)\\to1$, so the limit is $2\\pi/3$."
+      "explanation": "Standard limit: $\\dfrac{\\sin\\theta}{\\theta}\\to1$ as $\\theta\\to0$.<br>Let $\\theta=\\dfrac{2\\pi}{3n}$. As $n\\to\\infty$, $\\theta\\to0$. Also $n=\\dfrac{2\\pi}{3\\theta}$.<br>The expression becomes $\\dfrac{2\\pi}{3\\theta}\\sin\\theta\\cos\\theta=\\dfrac{2\\pi}{3}\\cdot\\dfrac{\\sin\\theta}{\\theta}\\cdot\\cos\\theta$.<br>As $\\theta\\to0$, $\\dfrac{\\sin\\theta}{\\theta}\\to1$ and $\\cos\\theta\\to1$.<br>Limit $=\\dfrac{2\\pi}{3}\\times1\\times1=\\dfrac{2\\pi}{3}$."
     },
     {
       "n": 20,
@@ -264,7 +264,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "The greatest integer function has jump discontinuities exactly at integers, so it is continuous everywhere else, i.e. at all nonintegral values of $x$."
+      "explanation": "$[x]$ is the greatest integer less than or equal to $x$. For example $[2.7]=2$ and $[3]=3$.<br>A function is continuous at a point when its left limit, right limit and value there are equal.<br>At an integer, say $x=3$: a little to the left $[x]=2$, but at 3 and a little to the right $[x]=3$. The graph jumps, so it is not continuous at any integer.<br>Between two integers, $[x]$ is a constant. For example it is 2 for all $x$ from 2 up to 3 (not including 3). So it is continuous there.<br>So $f$ is continuous for all nonintegral values of $x$."
     },
     {
       "n": 21,
@@ -277,7 +277,7 @@
       ],
       "answer": 3,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "With $\\theta=\\sin^{-1}x$, $\\cos2\\theta=1-2x^2=\\dfrac{a-b}{a+b}$, giving $x^2=\\dfrac{b}{a+b}$; since $2\\theta\\in[0,\\pi/2)$, $x$ is positive, so $x=\\sqrt{b/(a+b)}$."
+      "explanation": "Formula: $\\cos2\\theta=1-2\\sin^2\\theta$. Also $\\sec^{-1}t=\\cos^{-1}\\dfrac1t$.<br>Let $\\theta=\\sin^{-1}x$, so $\\sin\\theta=x$. The equation says $\\sec2\\theta=\\dfrac{a+b}{a-b}$.<br>So $\\cos2\\theta=\\dfrac{a-b}{a+b}$, that is $1-2x^2=\\dfrac{a-b}{a+b}$.<br>$2x^2=1-\\dfrac{a-b}{a+b}=\\dfrac{2b}{a+b}$, so $x^2=\\dfrac{b}{a+b}$.<br>Sign: $\\dfrac{a+b}{a-b}\\gt1$, so $\\sec^{-1}$ of it is a positive angle. Then $\\sin^{-1}x$ is positive and $x$ is positive.<br>$x=\\sqrt{\\dfrac{b}{a+b}}$."
     },
     {
       "n": 22,
@@ -304,7 +304,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "Dividing by $\\cos^2x$ gives $2\\tan^2x-3\\tan x+1=0$, i.e. $\\tan x=1/2$ or $1$; excluding $1/2$, $\\tan x=1$ gives $x=n\\pi+\\pi/4$."
+      "explanation": "Plan: divide by $\\cos^2x$ to get an equation in $\\tan x$, using $\\dfrac{1}{\\cos^2x}=\\sec^2x=1+\\tan^2x$.<br>$(1+\\tan^2x)+\\tan^2x=3\\tan x$.<br>$2\\tan^2x-3\\tan x+1=0$.<br>$(2\\tan x-1)(\\tan x-1)=0$, so $\\tan x=\\dfrac12$ or $\\tan x=1$.<br>The question rules out $\\tan x=\\dfrac12$, so $\\tan x=1=\\tan\\dfrac{\\pi}{4}$.<br>General solution of $\\tan x=\\tan\\alpha$ is $x=n\\pi+\\alpha$, because $\\tan$ repeats every $\\pi$.<br>So $x=n\\pi+\\dfrac{\\pi}{4}$, $n\\in Z$."
     },
     {
       "n": 24,
@@ -317,7 +317,7 @@
       ],
       "answer": 0,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "Since $(1-i)^2=-2i$ and $(1+i)/(1-i)=i$, the expression equals $-2i^{n+1}$; at $n=1$ this is $-2i^2=2$, a positive real number, so the least such $n$ is $1$."
+      "explanation": "Use $i^2=-1$. Two facts are needed.<br>$\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{(1-i)(1+i)}=\\dfrac{2i}{2}=i$, and $(1-i)^2=1-2i+i^2=-2i$.<br>Rewrite: $\\dfrac{(1+i)^n}{(1-i)^{n-2}}=\\left(\\dfrac{1+i}{1-i}\\right)^n(1-i)^2=i^n(-2i)=-2i^{n+1}$.<br>Try the smallest value, $n=1$: $-2i^2=-2(-1)=2$, which is positive.<br>So the least positive integer is $n=1$.<br>Direct check: for $n=1$ the expression is $(1+i)(1-i)=1-i^2=2$."
     },
     {
       "n": 25,
@@ -330,7 +330,7 @@
       ],
       "answer": 3,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$-1+i\\sqrt3=2\\,\\text{cis}(120^\\circ)$, so raising to the $2010$th power gives $2^{2010}\\text{cis}(2010\\times120^\\circ)=2^{2010}\\text{cis}(0^\\circ)=2^{2010}$, purely real."
+      "explanation": "De Moivre's theorem: $[r(\\cos\\theta+i\\sin\\theta)]^n=r^n(\\cos n\\theta+i\\sin n\\theta)$, where $r$ is the modulus and $\\theta$ is the argument.<br>For $-1+i\\sqrt3$: $r=\\sqrt{1+3}=2$, $\\cos\\theta=-\\dfrac12$, $\\sin\\theta=\\dfrac{\\sqrt3}{2}$, so $\\theta=120^\\circ$.<br>Power 2010: modulus $=2^{2010}$ and angle $=2010\\times120^\\circ$.<br>$2010\\times120^\\circ=670\\times360^\\circ$, a whole number of full turns, so the angle is the same as $0^\\circ$.<br>The value is $2^{2010}(\\cos0^\\circ+i\\sin0^\\circ)=2^{2010}$.<br>So $x=2^{2010}$ and $y=0$."
     },
     {
       "n": 26,
@@ -343,7 +343,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Number Theory (Congruences)",
-      "explanation": "$x$ must divide $385-21=364=2^2\\cdot7\\cdot13$ and $587-167=420=2^2\\cdot3\\cdot5\\cdot7$; their GCD is $28$."
+      "explanation": "Meaning: $a\\equiv b\\ (\\text{mod}\\ x)$ means $x$ divides the difference $a-b$ exactly.<br>First: $385-21=364$, so $x$ divides 364.<br>Second: $587-167=420$, so $x$ divides 420.<br>The greatest such $x$ is the greatest common divisor (GCD) of 364 and 420.<br>$364=2^2\\times7\\times13$ and $420=2^2\\times3\\times5\\times7$.<br>The common part is $2^2\\times7=28$, so $x=28$."
     },
     {
       "n": 27,
@@ -373,7 +373,7 @@
       ],
       "answer": 2,
       "chapter": "Old syllabus: Number Theory (Congruences)",
-      "explanation": "Powers of $2$ mod $5$ cycle with period $4$; since $2010\\equiv2\\pmod4$, $2^{2010}\\equiv2^2\\equiv4\\pmod5$. Then $3x\\equiv4\\pmod5$ gives $x=3$."
+      "explanation": "$a\\equiv b\\ (\\text{mod}\\ 5)$ means $a$ and $b$ leave the same remainder when divided by 5.<br>Remainders of powers of 2 on division by 5: $2^1\\to2$, $2^2\\to4$, $2^3\\to3$, $2^4\\to1$. Then the pattern repeats every 4 powers.<br>$2010=4\\times502+2$, so $2^{2010}$ has the same remainder as $2^2$, which is 4.<br>So we need $3x\\equiv4\\ (\\text{mod}\\ 5)$.<br>Try values: $x=1$ gives 3, $x=2$ gives $6\\to1$, $x=3$ gives $9\\to4$.<br>The least positive integer is $x=3$."
     },
     {
       "n": 29,
@@ -386,7 +386,7 @@
       ],
       "answer": 3,
       "chapter": "Matrices",
-      "explanation": "Since $A=BA$ and $AB=B$, $A^2=A(BA)=(AB)A=BA=A$, and similarly $B^2=B(AB)=(BA)B=AB=B$, so $A^2+B^2=A+B$."
+      "explanation": "Matrix multiplication is associative: $(XY)Z=X(YZ)$. We use this with the given $AB=B$ and $BA=A$.<br>$A^2=A\\cdot A=A(BA)$, replacing the second $A$ by $BA$.<br>$A(BA)=(AB)A=BA=A$. So $A^2=A$.<br>$B^2=B\\cdot B=B(AB)$, replacing the second $B$ by $AB$.<br>$B(AB)=(BA)B=AB=B$. So $B^2=B$.<br>Adding: $A^2+B^2=A+B$."
     },
     {
       "n": 30,
@@ -399,7 +399,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "$|2A|=2^3|A|=8\\times3=24$, so $|(2A)^{-1}|=1/24$."
+      "explanation": "Two rules for determinants: $|kA|=k^n|A|$ for an $n\\times n$ matrix, because $k$ comes out of each of the $n$ rows. Also $|M^{-1}|=\\dfrac{1}{|M|}$.<br>Here $n=3$, $k=2$ and $|A|=3$.<br>$|2A|=2^3\\times3=8\\times3=24$.<br>$|(2A)^{-1}|=\\dfrac{1}{|2A|}=\\dfrac{1}{24}$."
     },
     {
       "n": 31,
@@ -412,7 +412,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "By the Cayley-Hamilton theorem, $A$ satisfies $\\lambda^2-(\\text{trace})\\lambda+|A|=0$, i.e. $A^2-4A+I=0$, so $(x,y)=(-4,1)$."
+      "explanation": "Cayley-Hamilton theorem: every square matrix satisfies its own characteristic equation. For a $2\\times2$ matrix this is $A^2-(\\text{trace})A+|A|I=0$, where trace is the sum of the main diagonal entries.<br>Trace $=3+1=4$.<br>$|A|=3\\times1-2\\times1=1$.<br>So $A^2-4A+1\\cdot I=0$.<br>Compare with $A^2+xA+yI=0$: $x=-4$ and $y=1$.<br>So $(x,y)=(-4,1)$."
     },
     {
       "n": 32,
@@ -425,7 +425,7 @@
       ],
       "answer": 0,
       "chapter": "Determinants",
-      "explanation": "The constant term is the determinant's value at $x=0$: $\\begin{vmatrix}3&0&2\\\\0&1&-1\\\\2&0&1\\end{vmatrix}=3(1)-0+2(-2)=-1$."
+      "explanation": "The constant term of a polynomial is its value at $x=0$, because every term with $x$ becomes zero.<br>Put $x=0$ in the determinant: $\\begin{vmatrix}3&0&2\\\\0&1&-1\\\\2&0&1\\end{vmatrix}$.<br>Expand along the first row: $3(1\\times1-(-1)\\times0)-0+2(0\\times0-1\\times2)$.<br>$=3(1)+2(-2)=3-4=-1$.<br>The constant term is $-1$."
     },
     {
       "n": 33,
@@ -438,7 +438,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "Since $\\vec a,\\vec b,\\vec c$ are coplanar, every linear combination of them also lies in that plane, so the scalar triple product of any three such combinations is always $0$."
+      "explanation": "$[\\vec p\\ \\vec q\\ \\vec r]=\\vec p\\cdot(\\vec q\\times\\vec r)$ is the scalar triple product. Its size is the volume of the box (parallelepiped) with edges $\\vec p,\\vec q,\\vec r$.<br>If the three vectors are coplanar (in one plane), the box is flat, so the volume is $0$.<br>$\\vec a,\\vec b,\\vec c$ lie in one plane. Multiplying them by numbers and adding or subtracting keeps the result in that plane.<br>So $2\\vec a-\\vec b$, $3\\vec b-\\vec c$ and $4\\vec c-\\vec a$ are also coplanar.<br>Their scalar triple product is $0$."
     },
     {
       "n": 34,
@@ -451,7 +451,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "Using $\\cos^2150^\\circ+\\cos^260^\\circ+\\cos^2\\gamma=1$: $3/4+1/4+\\cos^2\\gamma=1$, so $\\cos\\gamma=0$, i.e. $\\gamma=90^\\circ$."
+      "explanation": "Rule for direction cosines: if a vector makes angles $\\alpha,\\beta,\\gamma$ with the X-, Y- and Z-axes, then $\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1$.<br>$\\cos150^\\circ=-\\dfrac{\\sqrt3}{2}$, so $\\cos^2150^\\circ=\\dfrac34$.<br>$\\cos60^\\circ=\\dfrac12$, so $\\cos^260^\\circ=\\dfrac14$.<br>$\\dfrac34+\\dfrac14+\\cos^2\\gamma=1$, so $\\cos^2\\gamma=0$.<br>$\\cos\\gamma=0$ gives $\\gamma=90^\\circ$."
     },
     {
       "n": 35,
@@ -464,7 +464,7 @@
       ],
       "answer": 0,
       "chapter": "Vector Algebra",
-      "explanation": "By symmetry the three unit vectors are mutually at $120^\\circ$, so each dot product equals $-1/2$; then $3(-1/2)+2(-1/2)+(-1/2)=-3$."
+      "explanation": "Facts: a unit vector has length 1, so $\\vec a\\cdot\\vec a=|\\vec a|^2=1$, and the same for $\\vec b$ and $\\vec c$.<br>From $\\vec a+\\vec b+\\vec c=\\vec0$, we get $\\vec a+\\vec b=-\\vec c$.<br>Take the dot product of each side with itself: $|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b=|\\vec c|^2$.<br>$1+1+2\\vec a\\cdot\\vec b=1$, so $\\vec a\\cdot\\vec b=-\\dfrac12$.<br>In the same way $\\vec b\\cdot\\vec c=-\\dfrac12$ and $\\vec c\\cdot\\vec a=-\\dfrac12$.<br>$3\\left(-\\dfrac12\\right)+2\\left(-\\dfrac12\\right)+\\left(-\\dfrac12\\right)=-\\dfrac62=-3$."
     },
     {
       "n": 36,
@@ -477,7 +477,7 @@
       ],
       "answer": 0,
       "chapter": "Vector Algebra",
-      "explanation": "The cyclic sum $i\\cdot(j\\times k)+j\\cdot(k\\times i)+k\\cdot(i\\times j)=1+1+1=3\\ne0$, so statement 1 is false; the other three cyclic sums correctly evaluate to $0$."
+      "explanation": "Facts: $i\\times j=k$, $j\\times k=i$, $k\\times i=j$. Also $i\\cdot i=1$, $i\\cdot j=0$ and $i\\times i=\\vec0$. The sign $\\sum$ means add the three terms got by moving $i\\to j\\to k\\to i$.<br>Statement 1: $i\\cdot(j\\times k)=i\\cdot i=1$. The other two terms are also 1, so the sum is $3$, not $0$. This is FALSE.<br>Statement 2: $i\\cdot(j+k)=0+0=0$ for each term, so the sum is $0$. True.<br>Statement 3: $i\\times(j+k)=k-j$, then $i-k$, then $j-i$. They add to $\\vec0$. True.<br>Statement 4: $i\\times(j\\times k)=i\\times i=\\vec0$ for each term. True.<br>So the false statement is $\\sum i\\cdot(j\\times k)=0$."
     },
     {
       "n": 37,
@@ -490,7 +490,7 @@
       ],
       "answer": 3,
       "chapter": "Old syllabus: Binary Operations",
-      "explanation": "Union is commutative and associative, and $\\emptyset$ acts as the identity; but no set other than $\\emptyset$ has an inverse under union, so the inverse law fails."
+      "explanation": "Check each law for union.<br>Commutative: $A\\cup B=B\\cup A$, so it holds.<br>Associative: $(A\\cup B)\\cup C=A\\cup(B\\cup C)$, so it holds.<br>Identity: $A\\cup\\emptyset=A$, so the empty set $\\emptyset$ is the identity and this law holds.<br>Inverse: for each $A$ we need a set $B$ with $A\\cup B=\\emptyset$. But $A\\cup B$ contains all elements of $A$, so it cannot be empty when $A$ is nonempty.<br>So the true statement is that the inverse law is not satisfied."
     },
     {
       "n": 38,
@@ -503,7 +503,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Binary Operations",
-      "explanation": "The identity element $e$ satisfies $ae/2010=a$, so $e=2010$; since $2010$ is itself the identity, it is its own inverse."
+      "explanation": "Definitions: the identity $e$ satisfies $a*e=a$ for every $a$. The inverse of $a$ is the element $b$ with $a*b=e$.<br>Find $e$: $\\dfrac{ae}{2010}=a$, so $e=2010$.<br>Find the inverse $b$ of 2010: $2010*b=e$ means $\\dfrac{2010\\,b}{2010}=2010$.<br>So $b=2010$.<br>This fits the general rule that the identity is always its own inverse."
     },
     {
       "n": 39,
@@ -516,7 +516,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$h''=f''g+2f'g'+fg''=f''g+fg''+2c$; dividing by $h=fg$ gives exactly the given expression, so it equals $h''(x)/h(x)$."
+      "explanation": "Product rule: $(fg)'=f'g+fg'$.<br>$h=fg$, so $h'=f'g+fg'$.<br>Differentiate again: $h''=(f''g+f'g')+(f'g'+fg'')=f''g+2f'g'+fg''$.<br>Given $f'g'=c$, so $h''=f''g+fg''+2c$.<br>Divide by $h=fg$: $\\dfrac{h''}{h}=\\dfrac{f''g}{fg}+\\dfrac{fg''}{fg}+\\dfrac{2c}{fg}=\\dfrac{f''}{f}+\\dfrac{g''}{g}+\\dfrac{2c}{fg}$.<br>This is the given expression, so it equals $\\dfrac{h''(x)}{h(x)}$."
     },
     {
       "n": 40,
@@ -529,7 +529,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\dfrac{d}{dx}(e^{ax}\\cos bx)=e^{ax}(a\\cos bx-b\\sin bx)$, which can be written as $\\sqrt{a^2+b^2}\\,e^{ax}\\cos(bx+\\tan^{-1}(b/a))$, so $r=\\sqrt{a^2+b^2}$."
+      "explanation": "Product rule: $(uv)'=u'v+uv'$, with $u=e^{ax}$ and $v=\\cos bx$.<br>Derivative $=ae^{ax}\\cos bx-be^{ax}\\sin bx=e^{ax}(a\\cos bx-b\\sin bx)$.<br>Expand the given form with $\\alpha=\\tan^{-1}\\dfrac ba$: $re^{ax}\\cos(bx+\\alpha)=e^{ax}(r\\cos\\alpha\\cos bx-r\\sin\\alpha\\sin bx)$.<br>Compare the two: $r\\cos\\alpha=a$ and $r\\sin\\alpha=b$.<br>Square and add: $r^2(\\cos^2\\alpha+\\sin^2\\alpha)=a^2+b^2$, so $r^2=a^2+b^2$.<br>$r=\\sqrt{a^2+b^2}$."
     },
     {
       "n": 41,
@@ -542,7 +542,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{3a\\sin^2\\theta\\cos\\theta}{-3a\\cos^2\\theta\\sin\\theta}=-\\tan\\theta=-\\sqrt[3]{y/x}$, using $\\sin\\theta=(y/a)^{1/3}$, $\\cos\\theta=(x/a)^{1/3}$."
+      "explanation": "Parametric rule: when $x$ and $y$ both depend on $\\theta$, $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$.<br>By the chain rule, $\\dfrac{dy}{d\\theta}=3a\\sin^2\\theta\\cos\\theta$ and $\\dfrac{dx}{d\\theta}=-3a\\cos^2\\theta\\sin\\theta$.<br>$\\dfrac{dy}{dx}=\\dfrac{3a\\sin^2\\theta\\cos\\theta}{-3a\\cos^2\\theta\\sin\\theta}=-\\dfrac{\\sin\\theta}{\\cos\\theta}=-\\tan\\theta$.<br>Now remove $\\theta$: $\\dfrac yx=\\dfrac{a\\sin^3\\theta}{a\\cos^3\\theta}=\\tan^3\\theta$, so $\\tan\\theta=\\sqrt[3]{\\dfrac yx}$.<br>$\\dfrac{dy}{dx}=-\\sqrt[3]{\\dfrac yx}$."
     },
     {
       "n": 42,
@@ -555,7 +555,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$\\dfrac{dy}{dx}=\\dfrac{1}{x\\sqrt{x^2-1}}$ and $\\dfrac{d^2y}{dx^2}=-\\dfrac{2x^2-1}{x^2(x^2-1)^{3/2}}$; their ratio simplifies to $\\dfrac{1-2x^2}{x(x^2-1)}$."
+      "explanation": "Formula: $\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{1}{1+u^2}\\cdot\\dfrac{du}{dx}$. Here $u=\\sqrt{x^2-1}$, so $1+u^2=x^2$ and $\\dfrac{du}{dx}=\\dfrac{x}{\\sqrt{x^2-1}}$.<br>$\\dfrac{dy}{dx}=\\dfrac{1}{x^2}\\cdot\\dfrac{x}{\\sqrt{x^2-1}}=\\dfrac{1}{x\\sqrt{x^2-1}}$.<br>The ratio $y'':y'$ is the derivative of $\\log y'$, so take logs: $\\log y'=-\\log x-\\dfrac12\\log(x^2-1)$.<br>Differentiate: $\\dfrac{y''}{y'}=-\\dfrac1x-\\dfrac12\\cdot\\dfrac{2x}{x^2-1}=-\\dfrac1x-\\dfrac{x}{x^2-1}$.<br>Common denominator: $\\dfrac{-(x^2-1)-x^2}{x(x^2-1)}=\\dfrac{1-2x^2}{x(x^2-1)}$."
     },
     {
       "n": 43,
@@ -568,7 +568,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "The tangent from the origin touches at $P=(e,1)$ (since the tangent line $y-\\ln x_0=(x-x_0)/x_0$ passes through the origin only when $x_0=e$); the normal there is $ex+y-(e^2+1)=0$, whose distance from the origin is $\\sqrt{e^2+1}$."
+      "explanation": "The slope of the tangent is $\\dfrac{dy}{dx}$. The normal is perpendicular to it, so its slope is $-1\\div\\dfrac{dy}{dx}$.<br>Let $P=(t,\\log t)$. For $y=\\log_e x$, $\\dfrac{dy}{dx}=\\dfrac1x$, so the tangent at $P$ has slope $\\dfrac1t$.<br>The tangent passes through the origin, so its slope is also $\\dfrac{\\log t}{t}$. Then $\\dfrac{\\log t}{t}=\\dfrac1t$, so $\\log t=1$ and $t=e$. So $P=(e,1)$.<br>The slope of the normal is $-e$: $y-1=-e(x-e)$, that is $ex+y-(e^2+1)=0$.<br>Distance from the origin to $Ax+By+C=0$ is $\\dfrac{|C|}{\\sqrt{A^2+B^2}}$.<br>Distance $=\\dfrac{e^2+1}{\\sqrt{e^2+1}}=\\sqrt{e^2+1}$."
     },
     {
       "n": 44,
@@ -581,7 +581,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "With $y'=x^4/y^3$, the subtangent is $y^4/x^4$ and the subnormal is $x^4/y^2$; using $y^4=(4/5)x^5$, the ratio (subtangent)$^3$/(subnormal)$^2$ simplifies to $(4/5)^4$."
+      "explanation": "Formulas: subtangent $=\\dfrac{y}{y'}$ and subnormal $=y\\,y'$, where $y'=\\dfrac{dy}{dx}$.<br>Differentiate $4x^5=5y^4$: $20x^4=20y^3y'$, so $y'=\\dfrac{x^4}{y^3}$.<br>Subtangent $=y\\cdot\\dfrac{y^3}{x^4}=\\dfrac{y^4}{x^4}$. Subnormal $=y\\cdot\\dfrac{x^4}{y^3}=\\dfrac{x^4}{y^2}$.<br>Ratio $=\\dfrac{(y^4/x^4)^3}{(x^4/y^2)^2}=\\dfrac{y^{12}}{x^{12}}\\times\\dfrac{y^4}{x^8}=\\dfrac{y^{16}}{x^{20}}=\\left(\\dfrac{y^4}{x^5}\\right)^4$.<br>From the curve, $\\dfrac{y^4}{x^5}=\\dfrac45$.<br>So the ratio is $\\left(\\dfrac45\\right)^4$."
     },
     {
       "n": 45,
@@ -594,7 +594,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Derivatives",
-      "explanation": "$f'(x)=\\dfrac{\\log x-1}{(\\log x)^2}\\ge0$ requires $\\log x\\ge1$, i.e. $x\\ge e$."
+      "explanation": "Rule: a function is increasing where its derivative is positive (it may be zero at a single point).<br>Quotient rule: $\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}$, with $u=x$ and $v=\\log x$.<br>$f'(x)=\\dfrac{1\\cdot\\log x-x\\cdot\\frac1x}{(\\log x)^2}=\\dfrac{\\log x-1}{(\\log x)^2}$.<br>The denominator is a square, so it is positive. The sign depends on $\\log x-1$.<br>$\\log x-1\\ge0$ gives $\\log x\\ge1$, so $x\\ge e$.<br>The set is $\\{x:x\\ge e\\}$."
     },
     {
       "n": 46,
@@ -607,7 +607,7 @@
       ],
       "answer": 3,
       "chapter": "Application of Derivatives",
-      "explanation": "With perimeter $2r+r\\theta=20$, area $A=10r-r^2$; maximizing gives $r=5$ and $A=25$ sq. cm."
+      "explanation": "For a sector of radius $r$ and angle $\\theta$ (in radians): arc length $l=r\\theta$, perimeter $=2r+l$ and area $A=\\dfrac12rl$.<br>The wire forms the perimeter: $2r+l=20$, so $l=20-2r$.<br>$A=\\dfrac12r(20-2r)=10r-r^2$.<br>For a maximum, $\\dfrac{dA}{dr}=0$: $10-2r=0$, so $r=5$ cm.<br>$\\dfrac{d^2A}{dr^2}=-2$, which is negative, so this is a maximum.<br>$A=10(5)-5^2=25$ sq. cm."
     },
     {
       "n": 47,
@@ -620,7 +620,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "For equal radii, the common chord is the perpendicular bisector of the segment joining the centres; its midpoint is $(3.5,4.5)$ and it has slope $-1$, giving $x+y-8=0$."
+      "explanation": "Rule: the common chord of two intersecting circles is perpendicular to the line joining the centres. When the radii are equal, it also passes through the midpoint of that line.<br>Midpoint of $(2,3)$ and $(5,6)$ is $\\left(\\dfrac72,\\dfrac92\\right)$.<br>Slope of the line of centres $=\\dfrac{6-3}{5-2}=1$.<br>Perpendicular slopes multiply to $-1$, so the slope of the chord is $-1$.<br>Equation: $y-\\dfrac92=-1\\left(x-\\dfrac72\\right)$.<br>$x+y=\\dfrac92+\\dfrac72=8$, so $x+y-8=0$."
     },
     {
       "n": 48,
@@ -633,7 +633,7 @@
       ],
       "answer": 2,
       "chapter": "Conic Sections",
-      "explanation": "Distance between centres $=5$; for external tangency the new radius is $5-1=4$, giving $(x-4)^2+(y-3)^2=16$, i.e. $x^2+y^2-8x-6y+9=0$."
+      "explanation": "Rule: two circles touch externally when the distance between their centres equals the sum of their radii, $d=r_1+r_2$.<br>$x^2+y^2=1$ has centre $(0,0)$ and radius $1$.<br>Distance from $(0,0)$ to $(4,3)$ is $\\sqrt{16+9}=5$.<br>So $5=1+r$, and the required radius is $r=4$.<br>Circle with centre $(4,3)$ and radius 4: $(x-4)^2+(y-3)^2=16$.<br>$x^2-8x+16+y^2-6y+9=16$, so $x^2+y^2-8x-6y+9=0$."
     },
     {
       "n": 49,
@@ -646,7 +646,7 @@
       ],
       "answer": 1,
       "chapter": "Conic Sections",
-      "explanation": "The circle through $(0,0),(1,0),(0,1)$ is $x^2+y^2-x-y=0$; substituting $(2k,3k)$ gives $13k^2-5k=0$, so $k=5/13$ (excluding $k=0$)."
+      "explanation": "Concyclic means all the points lie on one circle. Find the circle through three points, then put in the fourth.<br>General circle: $x^2+y^2+2gx+2fy+c=0$.<br>$(0,0)$ gives $c=0$.<br>$(1,0)$ gives $1+2g=0$, so $2g=-1$. $(0,1)$ gives $1+2f=0$, so $2f=-1$.<br>The circle is $x^2+y^2-x-y=0$.<br>Put in $(2k,3k)$: $4k^2+9k^2-2k-3k=0$, so $13k^2-5k=0$.<br>$k(13k-5)=0$. Since $k\\ne0$, $k=\\dfrac{5}{13}$."
     },
     {
       "n": 50,
@@ -659,7 +659,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "The locus of intersection of tangents at the ends of a focal chord is the directrix; for $x^2=-8y$ ($4a=8$), the directrix is $y=2$."
+      "explanation": "A focal chord is a chord that passes through the focus.<br>Property of a parabola: tangents at the two ends of a focal chord meet at right angles, and they meet on the directrix. So the locus is the directrix.<br>The parabola $x^2=-4ay$ opens downwards, with focus $(0,-a)$ and directrix $y=a$.<br>Compare $x^2=-8y$: $4a=8$, so $a=2$.<br>The directrix is $y=2$, and this is the locus. The line $y=-2$ is a tempting choice, but it passes through the focus $(0,-2)$."
     },
     {
       "n": 51,
@@ -672,7 +672,7 @@
       ],
       "answer": 2,
       "chapter": "Conic Sections",
-      "explanation": "The standard condition for $y=mx+c$ to be a normal to $y^2=4ax$ is $c=-2am-am^3$."
+      "explanation": "The normal at a point is the line through it perpendicular to the tangent.<br>Take the point $(at^2,2at)$ on $y^2=4ax$. Differentiating, $2yy'=4a$, so the tangent slope is $\\dfrac{2a}{y}=\\dfrac{2a}{2at}=\\dfrac1t$.<br>The slope of the normal is then $m=-t$, so $t=-m$.<br>The point becomes $(am^2,-2am)$.<br>This point lies on $y=mx+c$: $-2am=m(am^2)+c$.<br>So $c=-2am-am^3$.<br>Do not mix this up with $c=\\dfrac am$, which is the condition for a tangent."
     },
     {
       "n": 52,
@@ -685,7 +685,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "With $x=4\\cos\\theta$, $y=2\\sin\\theta$: $\\cos\\theta=1/2$ and $\\sin\\theta=\\sqrt3/2$, so $\\theta=\\pi/3$."
+      "explanation": "Any point on the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ can be written as $(a\\cos\\theta,b\\sin\\theta)$. The angle $\\theta$ is called the eccentric angle.<br>Here $a^2=16$ and $b^2=4$, so $a=4$ and $b=2$.<br>$4\\cos\\theta=2$ gives $\\cos\\theta=\\dfrac12$.<br>$2\\sin\\theta=\\sqrt3$ gives $\\sin\\theta=\\dfrac{\\sqrt3}{2}$.<br>Both are true for $\\theta=\\dfrac{\\pi}{3}$."
     },
     {
       "n": 53,
@@ -698,7 +698,7 @@
       ],
       "answer": 1,
       "chapter": "Conic Sections",
-      "explanation": "Here $a=b=2$, $e=\\sqrt2$; the focus is at $ae=2\\sqrt2$ and the nearer directrix at $a/e=\\sqrt2$, so the distance between them is $\\sqrt2$."
+      "explanation": "For the hyperbola $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$: eccentricity $e=\\sqrt{1+\\dfrac{b^2}{a^2}}$, foci $(\\pm ae,0)$ and directrices $x=\\pm\\dfrac ae$.<br>$x^2-y^2=4$ is $\\dfrac{x^2}{4}-\\dfrac{y^2}{4}=1$, so $a=b=2$ and $e=\\sqrt{1+1}=\\sqrt2$.<br>Focus: $ae=2\\sqrt2$, so it is $(2\\sqrt2,0)$.<br>Directrix nearer to it: $x=\\dfrac{2}{\\sqrt2}=\\sqrt2$.<br>Distance $=2\\sqrt2-\\sqrt2=\\sqrt2$."
     },
     {
       "n": 54,
@@ -711,7 +711,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Differentiating both sides gives $f'(x)/f(x)^2=(b^2-a^2)\\sin2x$; integrating, $-1/f(x)=-\\dfrac{(b^2-a^2)}{2}\\cos2x$, so $f(x)=\\dfrac{2}{(b^2-a^2)\\cos2x}$."
+      "explanation": "Differentiation undoes integration, so differentiate both sides. Use $\\dfrac{d}{dx}\\log f=\\dfrac{f'}{f}$.<br>$f(x)\\sin x\\cos x=\\dfrac{1}{2(b^2-a^2)}\\cdot\\dfrac{f'(x)}{f(x)}$.<br>Rearrange, using $2\\sin x\\cos x=\\sin2x$: $\\dfrac{f'(x)}{f(x)^2}=(b^2-a^2)\\sin2x$.<br>Integrate both sides: $-\\dfrac{1}{f(x)}=-\\dfrac{(b^2-a^2)\\cos2x}{2}$, taking the constant as zero to match the options.<br>So $\\dfrac{1}{f(x)}=\\dfrac{(b^2-a^2)\\cos2x}{2}$.<br>$f(x)=\\dfrac{2}{(b^2-a^2)\\cos2x}$."
     },
     {
       "n": 55,
@@ -724,7 +724,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Substituting $x=t^2$ turns the integral into $\\int\\dfrac{2}{t^2+1}dt=2\\tan^{-1}t+C=2\\tan^{-1}\\sqrt x+C$, so $(k,m)=(2,\\sqrt x)$."
+      "explanation": "Remove the square root by substitution, then use $\\displaystyle\\int\\dfrac{dt}{1+t^2}=\\tan^{-1}t+C$.<br>Let $\\sqrt x=t$. Then $x=t^2$ and $dx=2t\\,dt$.<br>$\\displaystyle\\int\\dfrac{\\sqrt x}{x(x+1)}dx=\\int\\dfrac{t}{t^2(t^2+1)}\\,2t\\,dt=\\int\\dfrac{2}{t^2+1}dt$.<br>$=2\\tan^{-1}t+C=2\\tan^{-1}\\sqrt x+C$.<br>Compare with $k\\tan^{-1}m$: $k=2$ and $m=\\sqrt x$, so $(k,m)=(2,\\sqrt x)$."
     },
     {
       "n": 56,
@@ -737,7 +737,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "With $t=\\sin x-\\cos x$, $3+\\sin2x=4-t^2$; the limits become $t=-1$ to $t=0$, giving $\\int\\dfrac{dt}{4-t^2}=\\dfrac{1}{4}\\log3$."
+      "explanation": "Substitute $t=\\sin x-\\cos x$, because $dt=(\\cos x+\\sin x)dx$ is the numerator.<br>Square $t$: $t^2=1-2\\sin x\\cos x=1-\\sin2x$, so $\\sin2x=1-t^2$ and $3+\\sin2x=4-t^2$.<br>Limits: $x=0$ gives $t=0-1=-1$, and $x=\\dfrac{\\pi}{4}$ gives $t=0$.<br>The integral is $\\displaystyle\\int_{-1}^0\\dfrac{dt}{2^2-t^2}$. Formula: $\\displaystyle\\int\\dfrac{dt}{a^2-t^2}=\\dfrac{1}{2a}\\log\\left|\\dfrac{a+t}{a-t}\\right|$, with $a=2$.<br>$=\\dfrac14\\left[\\log\\dfrac{2+t}{2-t}\\right]_{-1}^0=\\dfrac14\\left(\\log1-\\log\\dfrac13\\right)$.<br>Since $\\log1=0$ and $-\\log\\dfrac13=\\log3$, the value is $\\dfrac14\\log3$."
     },
     {
       "n": 57,
@@ -750,7 +750,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "Using the Beta function, $\\displaystyle\\int_0^1x(1-x)^{3/2}dx=B(2,5/2)=\\dfrac{\\Gamma(2)\\Gamma(5/2)}{\\Gamma(9/2)}=\\dfrac{4}{35}$."
+      "explanation": "Property: $\\displaystyle\\int_0^af(x)dx=\\int_0^af(a-x)dx$. Here $a=1$, so replace $x$ by $1-x$.<br>$\\displaystyle\\int_0^1x(1-x)^{3/2}dx=\\int_0^1(1-x)x^{3/2}dx$.<br>Multiply out: $\\displaystyle\\int_0^1\\left(x^{3/2}-x^{5/2}\\right)dx$.<br>Use $\\displaystyle\\int x^ndx=\\dfrac{x^{n+1}}{n+1}$: $\\left[\\dfrac25x^{5/2}-\\dfrac27x^{7/2}\\right]_0^1=\\dfrac25-\\dfrac27$.<br>$=\\dfrac{14-10}{35}=\\dfrac{4}{35}$."
     },
     {
       "n": 58,
@@ -763,7 +763,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Integrals",
-      "explanation": "For $x<0$: $\\int_{-2}^0(4-x^2)dx=16/3$. For $x\\ge0$: $\\int_0^4(4-x)dx=8$. Total area $=16/3+8=40/3$."
+      "explanation": "Area between two curves $=\\displaystyle\\int(\\text{upper}-\\text{lower})\\,dx$. The upper boundary here is the line $y=4$.<br>Find where the curve meets $y=4$. For $x\\lt0$: $x^2=4$ gives $x=-2$. For $x\\ge0$: $x=4$.<br>Left part: $\\displaystyle\\int_{-2}^0(4-x^2)dx=\\left[4x-\\dfrac{x^3}{3}\\right]_{-2}^0=0-\\left(-8+\\dfrac83\\right)=\\dfrac{16}{3}$.<br>Right part: $\\displaystyle\\int_0^4(4-x)dx=\\left[4x-\\dfrac{x^2}{2}\\right]_0^4=16-8=8$.<br>Total area $=\\dfrac{16}{3}+8=\\dfrac{40}{3}$."
     },
     {
       "n": 59,
@@ -776,7 +776,7 @@
       ],
       "answer": 2,
       "chapter": "Differential Equations",
-      "explanation": "$dp/dx=d^2y/dx^2$, so the order is 2; isolating and squaring the radical, $(y-xp')^2=a^2p^2+b^2$, makes the highest derivative appear squared, so the degree is also 2."
+      "explanation": "Order is the order of the highest derivative in the equation. Degree is the power of that highest derivative after the equation is cleared of roots and fractions in the derivatives.<br>Since $p=\\dfrac{dy}{dx}$, $\\dfrac{dp}{dx}=\\dfrac{d^2y}{dx^2}$. This is the highest derivative, so the order is 2.<br>Keep the root alone on one side: $y-x\\dfrac{d^2y}{dx^2}=\\sqrt{a^2p^2+b^2}$.<br>Square both sides: $\\left(y-x\\dfrac{d^2y}{dx^2}\\right)^2=a^2\\left(\\dfrac{dy}{dx}\\right)^2+b^2$.<br>On expanding, the highest power of $\\dfrac{d^2y}{dx^2}$ is 2, so the degree is 2.<br>Order and degree are 2, 2."
     },
     {
       "n": 60,
@@ -789,7 +789,7 @@
       ],
       "answer": 3,
       "chapter": "Differential Equations",
-      "explanation": "Solving the linear equation gives $y=C\\sqrt x-3$, i.e. $(y+3)^2=C^2x$, which represents a family of parabolas."
+      "explanation": "Method: separate the variables, so that all $y$ terms are on one side and all $x$ terms on the other.<br>$2x\\dfrac{dy}{dx}=y+3$, so $\\dfrac{dy}{y+3}=\\dfrac{dx}{2x}$.<br>Integrate both sides: $\\log(y+3)=\\dfrac12\\log x+\\log C$, where $C$ is a constant.<br>So $y+3=C\\sqrt x$.<br>Square both sides: $(y+3)^2=C^2x$.<br>This has the form $Y^2=4aX$, with $Y=y+3$ and $X=x$. That is a parabola with vertex $(0,-3)$, so the solutions are a family of parabolas."
     }
   ]
 }

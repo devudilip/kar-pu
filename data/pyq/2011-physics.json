@@ -17,7 +17,7 @@
       ],
       "answer": 0,
       "chapter": "Units and Measurements",
-      "explanation": "$CV^2 = (Q/V)V^2 = QV$, which is energy $= ML^2T^{-2}$; since $A$ does not appear, the formula is $M^1L^2T^{-2}A^0$."
+      "explanation": "Capacitance is charge per unit potential: $C = \\dfrac{Q}{V}$, so $Q = CV$.<br>Then $CV^2 = (CV)\\times V = QV$.<br>Charge $\\times$ potential is work or energy. (The energy stored in a capacitor is $\\dfrac{1}{2}CV^2$, and the number $\\dfrac{1}{2}$ has no dimensions.)<br>Energy = force $\\times$ distance $= [MLT^{-2}]\\times[L] = [ML^2T^{-2}]$.<br>Current $A$ does not appear, so its power is 0.<br>So the dimensional formula is $M^1L^2T^{-2}A^0$."
     },
     {
       "n": 2,
@@ -31,7 +31,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2011-physics-q2.webp",
       "chapter": "Motion in a Straight Line",
-      "explanation": "Velocity equals the slope of the displacement-time graph, so $v_1:v_2 = \\tan30^0:\\tan45^0 = (1/\\sqrt3):1 = 1:\\sqrt3$."
+      "explanation": "Velocity is the slope of the displacement-time graph.<br>Slope $= \\tan\\theta$, where $\\theta$ is the angle the line makes with the time axis.<br>First particle: $v_1 = \\tan30^\\circ = \\dfrac{1}{\\sqrt3}$.<br>Second particle: $v_2 = \\tan45^\\circ = 1$.<br>Ratio: $v_1:v_2 = \\dfrac{1}{\\sqrt3}:1 = 1:\\sqrt3$."
     },
     {
       "n": 3,
@@ -44,7 +44,7 @@
       ],
       "answer": 3,
       "chapter": "Laws of Motion",
-      "explanation": "Maximum friction from the floor on the combined 10 kg is $0.5\\times10\\times10 = 50$ N, greater than the applied 10 N, so the whole system stays at rest; since no force is applied directly on $A$, it needs no friction force to stay in equilibrium, so the friction between $A$ and $B$ is zero."
+      "explanation": "First check whether the blocks move at all.<br>Maximum static friction (limiting friction) $f_{max} = \\mu N$, where $\\mu$ is the coefficient of friction and $N$ is the normal force.<br>At the floor, $N$ is the weight of both blocks: $N = (2+8)\\times10 = 100$ N.<br>So $f_{max} = 0.5\\times100 = 50$ N.<br>The applied force is only 10 N, which is less than 50 N, so both blocks stay at rest.<br>Block $A$ is at rest and no horizontal push or pull acts on it. It needs no friction to stay at rest.<br>So the friction between $A$ and $B$ is zero. The value $\\mu N = 0.4\\times20 = 8$ N is only the maximum possible friction there, not the actual friction."
     },
     {
       "n": 4,
@@ -57,7 +57,7 @@
       ],
       "answer": 2,
       "chapter": "Motion in a Plane",
-      "explanation": "$v_x = 6$ ms$^{-1}$ and $v_y = dy/dt = 8-10t$, so at $t=0$, $v_y = 8$ ms$^{-1}$; the initial speed is $\\sqrt{6^2+8^2}=10$ ms$^{-1}$."
+      "explanation": "Velocity is the rate of change of position, so differentiate $x$ and $y$ with respect to time.<br>Horizontal velocity: $v_x = \\dfrac{dx}{dt} = 6$ $ms^{-1}$.<br>Vertical velocity: $v_y = \\dfrac{dy}{dt} = 8 - 10t$.<br>The body is projected at $t=0$, so $v_y = 8$ $ms^{-1}$.<br>The two parts are at right angles, so the speed is $v = \\sqrt{v_x^2+v_y^2}$.<br>$v = \\sqrt{6^2+8^2} = \\sqrt{100} = 10$ $ms^{-1}$."
     },
     {
       "n": 5,
@@ -70,7 +70,7 @@
       ],
       "answer": 0,
       "chapter": "Work, Energy and Power",
-      "explanation": "Initial KE $=490$ J gives $v^2=196$; at half KE, $v'^2=98$. Using $v'^2=v^2-2gh$: $98=196-19.6h \\Rightarrow h=5$ m."
+      "explanation": "Use conservation of energy: the kinetic energy lost equals the potential energy gained, $mgh$. Here $m$ is mass, $g$ is acceleration due to gravity and $h$ is height.<br>Initial kinetic energy = 490 J.<br>Half of it is left, so kinetic energy lost $= 490 - 245 = 245$ J.<br>So $mgh = 245$.<br>$5\\times9.8\\times h = 245$, which is $49h = 245$.<br>$h = \\dfrac{245}{49} = 5$ m."
     },
     {
       "n": 6,
@@ -83,7 +83,7 @@
       ],
       "answer": 3,
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "Total KE of a rolling solid sphere is $\\dfrac{1}{2}mv^2\\left(1+\\dfrac{2}{5}\\right)=\\dfrac{7}{10}mv^2$."
+      "explanation": "A rolling body moves forward and also spins, so it has two kinetic energies.<br>Total $KE = \\dfrac{1}{2}mv^2 + \\dfrac{1}{2}I\\omega^2$, where $I$ is the moment of inertia and $\\omega$ is the angular speed.<br>For a solid sphere of radius $r$, $I = \\dfrac{2}{5}mr^2$. For rolling without slipping, $\\omega = \\dfrac{v}{r}$.<br>Rotational part: $\\dfrac{1}{2}\\times\\dfrac{2}{5}mr^2\\times\\dfrac{v^2}{r^2} = \\dfrac{1}{5}mv^2$.<br>Total: $\\dfrac{1}{2}mv^2 + \\dfrac{1}{5}mv^2 = \\dfrac{7}{10}mv^2$.<br>The option $\\dfrac{1}{2}mv^2$ is wrong because it leaves out the spinning part."
     },
     {
       "n": 7,
@@ -96,7 +96,7 @@
       ],
       "answer": 2,
       "chapter": "Gravitation",
-      "explanation": "The orbital period $T=2\\pi\\sqrt{R^3/GM}$ depends only on the orbit radius $R$ and the planet's mass, not on the satellite's mass, so the ratio is $1:1$."
+      "explanation": "Gravity supplies the centripetal force on a satellite: $\\dfrac{GMm}{R^2} = \\dfrac{mv^2}{R}$.<br>Here $M$ is the mass of the planet, $m$ the mass of the satellite and $R$ the orbit radius.<br>The satellite mass $m$ cancels, so $v = \\sqrt{\\dfrac{GM}{R}}$.<br>Time period $T = \\dfrac{2\\pi R}{v} = 2\\pi\\sqrt{\\dfrac{R^3}{GM}}$.<br>$T$ depends only on $R$ and $M$. Both satellites have the same $R$ and the same planet.<br>So the periods are equal and the ratio is $1:1$."
     },
     {
       "n": 8,
@@ -109,7 +109,7 @@
       ],
       "answer": 0,
       "chapter": "Mechanical Properties of Solids",
-      "explanation": "Extension $\\Delta L = \\dfrac{FL}{\\pi r^2 Y} \\propto \\dfrac{L}{r^2}$; computing $L/r^2$ for each option gives the largest value for $L=100$ cm, $r=0.2$ mm."
+      "explanation": "Young's modulus $Y = \\dfrac{\\text{stress}}{\\text{strain}} = \\dfrac{F/\\pi r^2}{\\Delta L/L}$, where $F$ is the tension and $\\Delta L$ is the extension.<br>So $\\Delta L = \\dfrac{FL}{\\pi r^2Y}$.<br>$F$ and $Y$ are the same for all the wires, so $\\Delta L \\propto \\dfrac{L}{r^2}$.<br>Find $\\dfrac{L}{r^2}$ with $L$ in cm and $r$ in mm:<br>$\\dfrac{100}{0.04} = 2500$<br>$\\dfrac{200}{0.16} = 1250$<br>$\\dfrac{300}{0.36} \\approx 833$<br>$\\dfrac{400}{0.64} = 625$<br>The largest value is for $L=100$ cm, $r=0.2$ mm."
     },
     {
       "n": 9,
@@ -122,7 +122,7 @@
       ],
       "answer": 3,
       "chapter": "Motion in a Plane",
-      "explanation": "If resultant $R$ is perpendicular to force $P$, then $P+Q\\cos120^0=0 \\Rightarrow Q=2P$; using $R^2=P^2+Q^2+2PQ\\cos120^0=3P^2$, $P=R/\\sqrt3=10/\\sqrt3$ kg wt."
+      "explanation": "Let the forces be $P$ and $Q$ with $120^\\circ$ between them, and let the resultant $R = 10$ kg wt be perpendicular to $P$.<br>Since $R$ is perpendicular to $P$, the total component along $P$ is zero.<br>$P + Q\\cos120^\\circ = 0$. As $\\cos120^\\circ = -\\dfrac{1}{2}$, $P = \\dfrac{Q}{2}$, so $Q = 2P$.<br>The resultant is then the component of $Q$ perpendicular to $P$: $R = Q\\sin120^\\circ$.<br>$10 = 2P\\times\\dfrac{\\sqrt3}{2} = \\sqrt3P$.<br>$P = \\dfrac{10}{\\sqrt3}$ kg wt."
     },
     {
       "n": 10,
@@ -135,7 +135,7 @@
       ],
       "answer": 0,
       "chapter": "Mechanical Properties of Fluids",
-      "explanation": "Volume conservation gives $R=2r$ for 8 drops combining; terminal velocity $\\propto r^2$, so $v_{big}=10\\times2^2=40$ cm $s^{-1}$."
+      "explanation": "Terminal velocity is the steady speed of a drop falling through a fluid. By Stokes' law, $v = \\dfrac{2r^2(\\rho-\\sigma)g}{9\\eta}$, where $r$ is the drop radius, $\\rho$ and $\\sigma$ are the densities of water and air, and $\\eta$ is the viscosity of air.<br>Only $r$ changes here, so $v \\propto r^2$.<br>The total volume stays the same: $\\dfrac{4}{3}\\pi R^3 = 8\\times\\dfrac{4}{3}\\pi r^3$.<br>$R^3 = 8r^3$, so $R = 2r$.<br>The radius is 2 times, so the terminal velocity is $2^2 = 4$ times.<br>New velocity $= 4\\times10 = 40$ cm $s^{-1}$."
     },
     {
       "n": 11,
@@ -148,7 +148,7 @@
       ],
       "answer": 2,
       "chapter": "Mechanical Properties of Fluids",
-      "explanation": "Capillary rise $h = \\dfrac{2T\\cos\\theta}{r\\rho g}$ is inversely proportional to the tube radius, so the rise is greater in the tube of smaller diameter."
+      "explanation": "Capillary rise is $h = \\dfrac{2T\\cos\\theta}{r\\rho g}$.<br>Here $T$ is surface tension, $\\theta$ is the angle of contact, $r$ is the radius of the tube, $\\rho$ is the density of water and $g$ is acceleration due to gravity.<br>For water in both tubes, $T$, $\\theta$, $\\rho$ and $g$ are the same.<br>So $h \\propto \\dfrac{1}{r}$: a smaller radius gives a greater rise.<br>So the rise is greater in the tube of smaller diameter."
     },
     {
       "n": 12,
@@ -161,7 +161,7 @@
       ],
       "answer": 3,
       "chapter": "Kinetic Theory",
-      "explanation": "At constant pressure, $V/T$ is constant; $T_1=300$ K, doubling $V$ doubles $T$ to 600 K $=327^0C$; the increase in temperature is $327-27=300^0C$."
+      "explanation": "Charles's law: at constant pressure, $\\dfrac{V}{T}$ is constant, where $V$ is volume and $T$ is temperature in kelvin.<br>So $\\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2}$.<br>$T_1 = 27 + 273 = 300$ K.<br>The volume doubles, $V_2 = 2V_1$, so $T_2 = 2T_1 = 600$ K.<br>Increase in temperature $= 600 - 300 = 300$ K.<br>A change of 300 K is the same as a change of $300^\\circ C$.<br>$327^\\circ C$ is a tempting option, but it is the final temperature (600 K), not the increase."
     },
     {
       "n": 13,
@@ -174,7 +174,7 @@
       ],
       "answer": 0,
       "chapter": "Thermal Properties of Matter",
-      "explanation": "With $K_A=6k$, $K_B=3k$, $K_C=k$, for identical rods in series: $3/K_{eff}=1/K_A+1/K_B+1/K_C = 3/(2k)$, giving $K_{eff}=2k=\\dfrac{1}{3}K_A$."
+      "explanation": "Thermal resistance of a rod is $\\dfrac{L}{KA}$, where $L$ is length, $K$ is thermal conductivity and $A$ is the area of cross-section.<br>Rods placed end to end are in series, so their thermal resistances add.<br>The rods have the same $L$ and area, and the total length is $3L$: $\\dfrac{3}{K_{eff}} = \\dfrac{1}{K_A} + \\dfrac{1}{K_B} + \\dfrac{1}{K_C}$.<br>$K_B$ is half of $K_A$: $K_B = \\dfrac{K_A}{2}$.<br>$K_B$ is thrice $K_C$: $K_C = \\dfrac{K_B}{3} = \\dfrac{K_A}{6}$.<br>$\\dfrac{3}{K_{eff}} = \\dfrac{1}{K_A} + \\dfrac{2}{K_A} + \\dfrac{6}{K_A} = \\dfrac{9}{K_A}$.<br>$K_{eff} = \\dfrac{3K_A}{9} = \\dfrac{1}{3}K_A$."
     },
     {
       "n": 14,
@@ -187,7 +187,7 @@
       ],
       "answer": 0,
       "chapter": "Thermal Properties of Matter",
-      "explanation": "Heat required $Q=mc\\Delta T \\propto r^3$ (same material), so $Q_1/Q_2=(r_1/r_2)^3=(1.5)^3=27/8$."
+      "explanation": "Heat required is $Q = mc\\Delta T$, where $m$ is mass, $c$ is specific heat and $\\Delta T$ is the rise in temperature.<br>Both spheres are copper, so $c$ is the same, and $\\Delta T = 1$ K for both. So $Q \\propto m$.<br>Mass = density $\\times$ volume $= \\rho\\times\\dfrac{4}{3}\\pi r^3$, so $m \\propto r^3$.<br>$\\dfrac{Q_1}{Q_2} = \\left(\\dfrac{r_1}{r_2}\\right)^3 = (1.5)^3 = \\left(\\dfrac{3}{2}\\right)^3$.<br>$\\dfrac{Q_1}{Q_2} = \\dfrac{27}{8}$."
     },
     {
       "n": 15,
@@ -201,7 +201,7 @@
       "answer": 2,
       "img": "data/pyq/fig/2011-physics-q15.webp",
       "chapter": "Thermal Properties of Matter",
-      "explanation": "By Wien's displacement law $\\lambda_m T = \\text{constant}$, so $\\nu_m = c/\\lambda_m \\propto T$; the graph is a straight line through the origin, matching curve C."
+      "explanation": "Wien's displacement law: $\\lambda_mT = b$, where $\\lambda_m$ is the wavelength of maximum intensity, $T$ is the absolute temperature and $b$ is a constant.<br>Frequency and wavelength are related by $\\nu_m = \\dfrac{c}{\\lambda_m}$, where $c$ is the speed of light.<br>Put $\\lambda_m = \\dfrac{b}{T}$: $\\nu_m = \\dfrac{c}{b}T$.<br>So $\\nu_m \\propto T$. This is a straight line through the origin, which is graph C.<br>Graph A falls as $T$ increases. That is how $\\lambda_m$ behaves, not $\\nu_m$."
     },
     {
       "n": 16,
@@ -214,7 +214,7 @@
       ],
       "answer": 1,
       "chapter": "Oscillations",
-      "explanation": "$x=A\\sin(\\omega t)$; for $x=A/2$, $\\sin(\\omega t)=1/2 \\Rightarrow \\omega t=\\pi/6 \\Rightarrow t=T/12=6/12=0.5$ sec."
+      "explanation": "In simple harmonic motion starting from the mean position, $x = A\\sin\\omega t$.<br>Here $x$ is displacement, $A$ is amplitude and $\\omega = \\dfrac{2\\pi}{T}$ is the angular frequency, with $T = 6$ s.<br>Put $x = \\dfrac{A}{2}$: $\\sin\\omega t = \\dfrac{1}{2}$, so $\\omega t = \\dfrac{\\pi}{6}$.<br>$\\dfrac{2\\pi}{6}\\times t = \\dfrac{\\pi}{6}$.<br>$t = \\dfrac{1}{2}$ sec.<br>Quick way: the time from the mean position to half the amplitude is always $\\dfrac{T}{12}$, here $\\dfrac{6}{12} = \\dfrac{1}{2}$ sec."
     },
     {
       "n": 17,
@@ -227,7 +227,7 @@
       ],
       "answer": 1,
       "chapter": "Waves",
-      "explanation": "At $t=0$: $10\\sin\\alpha=5 \\Rightarrow \\alpha=\\pi/6$. Total phase at $t=7.5$: $\\dfrac{2\\pi}{45}(7.5)+\\alpha=\\pi/3+\\pi/6=\\pi/2$."
+      "explanation": "In $y = A\\sin(\\omega t + \\alpha)$, the whole angle $(\\omega t + \\alpha)$ is the total phase, and $\\alpha$ is the initial phase (the phase at $t=0$).<br>Find $\\alpha$ first. At $t=0$, $y = 5$: $5 = 10\\sin\\alpha$.<br>$\\sin\\alpha = \\dfrac{1}{2}$, so $\\alpha = \\dfrac{\\pi}{6}$.<br>At $t = 7.5$ s: $\\dfrac{2\\pi}{45}\\times7.5 = \\dfrac{15\\pi}{45} = \\dfrac{\\pi}{3}$.<br>Total phase $= \\dfrac{\\pi}{3} + \\dfrac{\\pi}{6} = \\dfrac{\\pi}{2}$."
     },
     {
       "n": 18,
@@ -240,7 +240,7 @@
       ],
       "answer": 2,
       "chapter": "Waves",
-      "explanation": "Let unknown frequency be $x<258$: beats with $A$ = $258-x$, beats with $B$ = $262-x = 2(258-x)$, solving gives $x=254$ Hz."
+      "explanation": "Beat frequency is the difference between the two frequencies sounded together.<br>Let the unknown frequency be $x$. All the options are below 258 Hz, so $x$ is less than both forks.<br>Beats with $A$: $258 - x$.<br>Beats with $B$: $262 - x$.<br>The beats with $B$ are double: $262 - x = 2(258 - x)$.<br>$262 - x = 516 - 2x$, so $x = 254$ Hz.<br>Check: $258 - 254 = 4$ beats and $262 - 254 = 8$ beats, which is double."
     },
     {
       "n": 19,
@@ -253,7 +253,7 @@
       ],
       "answer": 0,
       "chapter": "Waves",
-      "explanation": "$f \\propto \\dfrac{1}{Lr}\\sqrt{T}$ (since $\\mu\\propto r^2$); $f_2/f_1=(1/2)(2)\\sqrt{1/9}=1/3$, so $f_2=600/3=200$ Hz."
+      "explanation": "Fundamental frequency of a stretched wire: $f = \\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}}$, where $L$ is length, $T$ is tension and $\\mu$ is mass per unit length.<br>$\\mu = \\pi r^2\\rho$, where $r$ is radius and $\\rho$ is density. So $f \\propto \\dfrac{\\sqrt T}{Lr}$.<br>Length doubled: $f$ becomes $\\dfrac{1}{2}$ times.<br>Radius halved: $f$ becomes 2 times.<br>Tension $\\dfrac{1}{9}$: $f$ becomes $\\sqrt{\\dfrac{1}{9}} = \\dfrac{1}{3}$ times.<br>New frequency $= 600\\times\\dfrac{1}{2}\\times2\\times\\dfrac{1}{3} = 200$ Hz."
     },
     {
       "n": 20,
@@ -266,7 +266,7 @@
       ],
       "answer": 2,
       "chapter": "Old syllabus: Astronomy (stellar magnitudes)",
-      "explanation": "On the apparent magnitude scale, the faintest stars visible to the naked eye are classified as sixth magnitude stars."
+      "explanation": "The brightness of a star as seen from the Earth is given by a number called its apparent magnitude.<br>The scale runs in reverse: the bigger the number, the fainter the star.<br>Among stars seen with the naked eye, the brightest were called first magnitude stars and the faintest were called sixth magnitude stars.<br>Zero and second magnitude stars have smaller numbers, so they are brighter.<br>Dwarf is a name for a type of star based on its size, not on how faint it looks."
     },
     {
       "n": 21,
@@ -279,7 +279,7 @@
       ],
       "answer": 2,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "Refractive index $\\mu=\\lambda_{air}/\\lambda_{medium}=6000/4000=1.5$; critical angle $\\theta_c=Sin^{-1}(1/\\mu)=Sin^{-1}(2/3)$."
+      "explanation": "The refractive index of a medium is $\\mu = \\dfrac{\\lambda_{air}}{\\lambda_{medium}}$. The frequency does not change in the medium, so the wavelength falls in the same ratio as the speed.<br>$\\mu = \\dfrac{6000}{4000} = \\dfrac{3}{2}$.<br>The critical angle $\\theta_c$ is the angle of incidence in the denser medium for which the angle of refraction in air is $90^\\circ$. It is given by $\\sin\\theta_c = \\dfrac{1}{\\mu}$.<br>$\\sin\\theta_c = \\dfrac{2}{3}$.<br>$\\theta_c = Sin^{-1}\\left(\\dfrac{2}{3}\\right)$.<br>$Sin^{-1}\\left(\\dfrac{3}{2}\\right)$ is not possible, because a sine cannot be more than 1."
     },
     {
       "n": 22,
@@ -292,7 +292,7 @@
       ],
       "answer": 1,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "Speed in glass $=c/\\mu$; time $=\\dfrac{t\\mu}{c}=\\dfrac{4\\times10^{-3}\\times1.5}{3\\times10^8}=2\\times10^{-11}$ sec."
+      "explanation": "Refractive index $\\mu = \\dfrac{c}{v}$, where $c$ is the speed of light in free space and $v$ is its speed in glass.<br>$v = \\dfrac{c}{\\mu} = \\dfrac{3\\times10^8}{1.5} = 2\\times10^8$ $ms^{-1}$.<br>Thickness of the slab $= 4$ mm $= 4\\times10^{-3}$ m.<br>Time $= \\dfrac{\\text{distance}}{\\text{speed}} = \\dfrac{4\\times10^{-3}}{2\\times10^8}$.<br>Time $= 2\\times10^{-11}$ sec."
     },
     {
       "n": 23,
@@ -305,7 +305,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "For the ray to retrace its path it must strike the silvered surface normally, so the refraction angle inside is $r=A=30^0$; by Snell's law $\\sin i=\\mu\\sin30^0=\\sqrt2\\times0.5=0.707$, giving $i=45^0$."
+      "explanation": "A ray retraces its path when it hits a mirror normally (at $90^\\circ$ to the surface). So inside the prism the ray must meet the silvered face normally.<br>For a prism, $r_1 + r_2 = A$, where $r_1$ and $r_2$ are the angles the ray inside makes with the normals at the two faces, and $A$ is the refracting angle.<br>At the silvered face $r_2 = 0$, so $r_1 = A = 30^\\circ$.<br>Snell's law at the first face: $\\sin i = \\mu\\sin r_1$, where $i$ is the angle of incidence.<br>$\\sin i = 1.414\\times\\sin30^\\circ = 1.414\\times0.5 = 0.707$.<br>$\\sin45^\\circ = 0.707$, so $i = 45^\\circ$."
     },
     {
       "n": 24,
@@ -318,7 +318,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "From the first case (viewing through the flat face only), apparent depth $=t/\\mu=6/\\mu=4 \\Rightarrow \\mu=1.5$. Applying refraction at the curved surface for the second case with real depth 6 cm and apparent depth 17/4 cm gives $R\\approx34$ cm."
+      "explanation": "Case 1: curved face on the table. We look down through the flat face, so apparent depth $= \\dfrac{\\text{real depth}}{\\mu}$.<br>$4 = \\dfrac{6}{\\mu}$, so $\\mu = 1.5$.<br>Case 2: flat face on the table. We look through the curved face, so use refraction at a spherical surface: $\\dfrac{n_2}{v} - \\dfrac{n_1}{u} = \\dfrac{n_2-n_1}{R}$.<br>Light goes from glass ($n_1 = 1.5$) to air ($n_2 = 1$). Taking distances along the light as positive, $u = -6$ cm, $v = -\\dfrac{17}{4}$ cm and the radius is $-R$.<br>$-\\dfrac{4}{17} + \\dfrac{1.5}{6} = \\dfrac{1-1.5}{-R}$.<br>$\\dfrac{1}{4} - \\dfrac{4}{17} = \\dfrac{0.5}{R}$, so $\\dfrac{1}{68} = \\dfrac{0.5}{R}$.<br>$R = 0.5\\times68 = 34$ cm."
     },
     {
       "n": 25,
@@ -331,7 +331,7 @@
       ],
       "answer": 2,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "$P_1+P_2=9$ and $P=P_1+P_2-P_1P_2d$ gives $P_1P_2\\times0.2=9-5.4=3.6 \\Rightarrow P_1P_2=18$; solving $x+y=9, xy=18$ gives $x,y=3,6$."
+      "explanation": "Lenses in contact: $P = P_1 + P_2$, so $P_1 + P_2 = 9$.<br>Lenses separated by a distance $d$ (in metre): $P = P_1 + P_2 - dP_1P_2$.<br>Here $d = 20$ cm $= 0.2$ m and $P = \\dfrac{27}{5} = 5.4$ D.<br>$5.4 = 9 - 0.2P_1P_2$.<br>$0.2P_1P_2 = 3.6$, so $P_1P_2 = 18$.<br>Two numbers with sum 9 and product 18 are 3 and 6.<br>So the powers are 3 D and 6 D."
     },
     {
       "n": 26,
@@ -344,7 +344,7 @@
       ],
       "answer": 0,
       "chapter": "Wave Optics",
-      "explanation": "By definition, a wavefront is the locus of points in a medium vibrating in the same phase."
+      "explanation": "Phase tells which stage of its vibration a particle is at, such as at a crest or at a trough.<br>A wavefront is the surface joining all the points of the medium that are at the same stage of vibration at the same time.<br>So all points on a wavefront vibrate in the same phase. Example: a circular ripple crest on water.<br>Frequency and period are tempting, but they are the same for every point the wave reaches, so they cannot mark out one wavefront."
     },
     {
       "n": 27,
@@ -357,7 +357,7 @@
       ],
       "answer": 3,
       "chapter": "Wave Optics",
-      "explanation": "Resultant intensity $\\propto A_1^2+A_2^2+2A_1A_2\\cos\\phi = 9A^2+4A^2+2(3A)(2A)\\cos60^0 = 13A^2+6A^2=19A^2$."
+      "explanation": "When two waves of amplitudes $A_1$ and $A_2$ meet with phase difference $\\phi$, the resultant amplitude $A_R$ is given by $A_R^2 = A_1^2 + A_2^2 + 2A_1A_2\\cos\\phi$.<br>Intensity is proportional to the square of the amplitude, so $I \\propto A_R^2$.<br>Put $A_1 = 3A$, $A_2 = 2A$, $\\phi = 60^\\circ$:<br>$A_R^2 = 9A^2 + 4A^2 + 2(3A)(2A)\\times\\dfrac{1}{2}$.<br>$A_R^2 = 13A^2 + 6A^2 = 19A^2$.<br>So the intensity is proportional to $19A^2$."
     },
     {
       "n": 28,
@@ -370,7 +370,7 @@
       ],
       "answer": 0,
       "chapter": "Wave Optics",
-      "explanation": "A single slit $S$ is used to obtain spatial coherence from an extended incoherent source; it is unnecessary when the source is already collimated or spatially coherent, so all three statements a), b) and c) are correct (as per KEA key)."
+      "explanation": "To see steady fringes, the light reaching the two slits must be spatially coherent. This means the phase difference between the light at the two slits stays constant.<br>a) In an ordinary extended source, different points send out light independently. A narrow slit $S$ lets light from only a tiny part of the source through, so it acts like a single source. So $S$ is necessary. True.<br>b) A well collimated beam is a parallel beam, as if it came from one far away point. It reaches both slits with a fixed phase relation, so $S$ is not needed. True.<br>c) A spatially coherent source already has a fixed phase relation at the two slits, so $S$ is not needed. True.<br>So a), b) and c) are all correct (as per KEA key)."
     },
     {
       "n": 29,
@@ -383,7 +383,7 @@
       ],
       "answer": 0,
       "chapter": "Wave Optics",
-      "explanation": "First minima at $\\theta=\\lambda/a = (6\\times10^{-7})/(3\\times10^{-4}) = 2\\times10^{-3}$ rad."
+      "explanation": "For diffraction at a single slit, the minima are at $a\\sin\\theta = n\\lambda$, where $a$ is the slit width, $\\lambda$ is the wavelength and $n = 1, 2, 3...$<br>For the first minimum $n = 1$. The angle is small, so $\\sin\\theta \\approx \\theta$ in radian. So $\\theta = \\dfrac{\\lambda}{a}$.<br>$\\lambda = 6000$ Å $= 6\\times10^{-7}$ m.<br>$a = 0.3$ mm $= 3\\times10^{-4}$ m.<br>$\\theta = \\dfrac{6\\times10^{-7}}{3\\times10^{-4}} = 2\\times10^{-3}$ rad."
     },
     {
       "n": 30,
@@ -396,7 +396,7 @@
       ],
       "answer": 1,
       "chapter": "Wave Optics",
-      "explanation": "$\\sin C=3/5 \\Rightarrow \\mu=1/\\sin C=5/3$; Brewster's angle $\\theta_p=Tan^{-1}\\mu=Tan^{-1}(5/3)$."
+      "explanation": "Critical angle $C$ and refractive index $\\mu$ are related by $\\sin C = \\dfrac{1}{\\mu}$.<br>Given $\\sin C = \\dfrac{3}{5}$, so $\\mu = \\dfrac{5}{3}$.<br>The polarizing angle $\\theta_p$ is the angle of incidence at which the reflected light is completely plane polarized.<br>Brewster's law: $\\tan\\theta_p = \\mu$.<br>$\\tan\\theta_p = \\dfrac{5}{3}$, so $\\theta_p = Tan^{-1}\\left(\\dfrac{5}{3}\\right)$."
     },
     {
       "n": 31,
@@ -409,7 +409,7 @@
       ],
       "answer": 0,
       "chapter": "Electric Charges and Fields",
-      "explanation": "For the angle to remain unchanged, the ratio of electric force to effective weight must stay the same; since the electric force reduces by factor $K$ and the effective weight reduces due to buoyancy, balancing gives $K=\\dfrac{\\rho}{\\rho-\\sigma}$."
+      "explanation": "Each sphere is in balance under its weight $W$, the electric force $F$ and the string tension. This gives $\\tan\\dfrac{\\theta}{2} = \\dfrac{F}{W}$.<br>The angle is the same in the liquid, so $\\dfrac{F}{W}$ must be the same in air and in the liquid.<br>In air: $W = V\\rho g$, where $V$ is the volume of the sphere.<br>In the liquid, the electric force becomes $\\dfrac{F}{K}$.<br>The upthrust $V\\sigma g$ reduces the weight to $V(\\rho-\\sigma)g$.<br>So $\\dfrac{F}{V\\rho g} = \\dfrac{F}{K\\,V(\\rho-\\sigma)g}$.<br>Cancel the common terms: $\\rho = K(\\rho-\\sigma)$.<br>$K = \\dfrac{\\rho}{\\rho-\\sigma}$."
     },
     {
       "n": 32,
@@ -422,7 +422,7 @@
       ],
       "answer": 2,
       "chapter": "Electric Charges and Fields",
-      "explanation": "The dipole field makes angle $\\alpha$ with the radius vector where $\\tan\\alpha=\\tan\\theta/2$; requiring the resultant to be perpendicular to the axis means $\\theta+\\alpha=90^0$, which solves to $\\tan\\theta=\\sqrt2$, i.e. $\\theta=Tan^{-1}(\\sqrt2)$."
+      "explanation": "At a point at distance $r$ and angle $\\theta$ from the axis of a dipole of moment $p$, the field has two parts.<br>Along the line from the dipole to the point: $E_r = \\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{2p\\cos\\theta}{r^3}$.<br>Perpendicular to that line: $E_\\theta = \\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{p\\sin\\theta}{r^3}$.<br>If the total field makes angle $\\alpha$ with this line, $\\tan\\alpha = \\dfrac{E_\\theta}{E_r} = \\dfrac{\\tan\\theta}{2}$.<br>The total field makes angle $\\theta+\\alpha$ with the dipole axis. For it to be perpendicular, $\\theta+\\alpha = 90^\\circ$.<br>So $\\tan\\alpha = \\tan(90^\\circ-\\theta) = \\dfrac{1}{\\tan\\theta}$.<br>$\\dfrac{\\tan\\theta}{2} = \\dfrac{1}{\\tan\\theta}$, so $\\tan^2\\theta = 2$.<br>$\\theta = Tan^{-1}(\\sqrt2)$."
     },
     {
       "n": 33,
@@ -436,7 +436,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2011-physics-q33.webp",
       "chapter": "Current Electricity",
-      "explanation": "Parallel combination of $12\\,\\Omega$ and $4\\,\\Omega$ is $3\\,\\Omega$; total circuit resistance $=3+2+1=6\\,\\Omega$, total current $=12/6=2$ A, which splits inversely to resistance: $i_1$ (through $12\\,\\Omega$) $=2\\times4/16=0.5$ A, $i_2$ (through $4\\,\\Omega$) $=2\\times12/16=1.5$ A."
+      "explanation": "First find the total resistance.<br>$12\\,\\Omega$ and $4\\,\\Omega$ in parallel: $\\dfrac{R_1R_2}{R_1+R_2} = \\dfrac{12\\times4}{12+4} = 3\\,\\Omega$.<br>This is in series with $2\\,\\Omega$ and the internal resistance $1\\,\\Omega$: total $= 3+2+1 = 6\\,\\Omega$.<br>Ohm's law: total current $I = \\dfrac{V}{R} = \\dfrac{12}{6} = 2$ A.<br>Voltage across the parallel pair $= 2\\times3 = 6$ V. It is the same across both resistors.<br>$i_1 = \\dfrac{6}{12} = 0.5$ A and $i_2 = \\dfrac{6}{4} = 1.5$ A.<br>Check: $0.5 + 1.5 = 2$ A. The smaller resistor takes the larger current."
     },
     {
       "n": 34,
@@ -449,7 +449,7 @@
       ],
       "answer": 2,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Upper branch: $6\\mu F$ and $12\\mu F$ in series give $\\dfrac{6\\times12}{18}=4\\mu F$. In parallel with $4\\mu F$ this is $8\\mu F$, and in series with $2\\mu F$ it gives $\\dfrac{2\\times8}{10}=1.6\\mu F$. Lower branch: $2\\mu F$ and $2\\mu F$ in series give $1\\mu F$. In parallel with $1\\mu F$ this is $2\\mu F$, and in series with $8\\mu F$ it gives $\\dfrac{2\\times8}{10}=1.6\\mu F$. The two branches are in parallel, so the capacitance between $P$ and $B$ is $1.6+1.6=3.2\\mu F$. This is in series with $C$, so $\\dfrac{1}{C}=\\dfrac{1}{3}-\\dfrac{1}{3.2}=\\dfrac{0.2}{9.6}=\\dfrac{1}{48}$, which gives $C=48\\mu F$.",
+      "explanation": "Two capacitors in series: $C_s = \\dfrac{C_1C_2}{C_1+C_2}$. In parallel: $C_p = C_1 + C_2$.<br>Upper branch: $6\\mu F$ and $12\\mu F$ in series give $\\dfrac{6\\times12}{18} = 4\\mu F$.<br>In parallel with $4\\mu F$: $4+4 = 8\\mu F$. In series with $2\\mu F$: $\\dfrac{2\\times8}{10} = 1.6\\mu F$.<br>Lower branch: $2\\mu F$ and $2\\mu F$ in series give $\\dfrac{2\\times2}{4} = 1\\mu F$.<br>In parallel with $1\\mu F$: $1+1 = 2\\mu F$. In series with $8\\mu F$: $\\dfrac{2\\times8}{10} = 1.6\\mu F$.<br>The two branches are in parallel between $P$ and $B$: $1.6+1.6 = 3.2\\mu F$.<br>This is in series with $C$, and the total is $3\\mu F$: $\\dfrac{1}{3} = \\dfrac{1}{C} + \\dfrac{1}{3.2}$.<br>$\\dfrac{1}{C} = \\dfrac{1}{3} - \\dfrac{1}{3.2} = \\dfrac{0.2}{9.6} = \\dfrac{1}{48}$.<br>$C = 48\\mu F$.",
       "figure": true,
       "img": "data/pyq/fig/2011-physics-q34.webp"
     },
@@ -464,7 +464,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "$v_d=\\dfrac{I}{nAe}=\\dfrac{20}{10^{29}\\times10^{-6}\\times1.6\\times10^{-19}}=1.25\\times10^{-3}$ $ms^{-1}$."
+      "explanation": "Current and drift velocity are related by $I = nAev_d$.<br>Here $n$ is the number of free electrons per $m^3$, $A$ is the area of cross-section, $e$ is the charge of an electron and $v_d$ is the drift velocity (the average speed of electrons along the wire).<br>So $v_d = \\dfrac{I}{nAe}$.<br>$A = 1$ $mm^2 = 10^{-6}$ $m^2$.<br>$nAe = 10^{29}\\times10^{-6}\\times1.6\\times10^{-19} = 1.6\\times10^4$.<br>$v_d = \\dfrac{20}{1.6\\times10^4} = 12.5\\times10^{-4}$.<br>$v_d = 1.25\\times10^{-3}$ $ms^{-1}$."
     },
     {
       "n": 36,
@@ -477,7 +477,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "Green=5, Blue=6, Brown=multiplier $10^1$, Silver=$\\pm10\\%$ tolerance, giving $56\\times10=560\\,\\Omega\\pm10\\%$."
+      "explanation": "In a four band colour code, the first two bands are digits, the third is the multiplier (a power of 10) and the fourth is the tolerance (the possible error).<br>The digits are: black 0, brown 1, red 2, orange 3, yellow 4, green 5, blue 6, violet 7, grey 8, white 9.<br>Green = 5 and blue = 6, so the number is 56.<br>Brown = 1, so the multiplier is $10^1 = 10$.<br>Silver means a tolerance of $\\pm10\\%$ (gold means $\\pm5\\%$).<br>Resistance $= 56\\times10 = 560\\,\\Omega\\pm10\\%$."
     },
     {
       "n": 37,
@@ -491,7 +491,7 @@
       "answer": 0,
       "img": "data/pyq/fig/2011-physics-q37.webp",
       "chapter": "Current Electricity",
-      "explanation": "The slope of the V-I graph gives resistance; the steeper line ($T_1$) has higher resistance, and since resistance of a conductor increases with temperature, $T_1>T_2$."
+      "explanation": "Ohm's law: $V = IR$, so $R = \\dfrac{V}{I}$.<br>With $V$ on the vertical axis and $I$ on the horizontal axis, the slope of the line is the resistance $R$.<br>The line for $T_1$ is steeper, so the resistance at $T_1$ is greater than at $T_2$.<br>The resistance of a metal conductor increases with temperature, because its ions vibrate more and electrons collide with them more often.<br>Greater resistance means higher temperature, so $T_1>T_2$."
     },
     {
       "n": 38,
@@ -505,7 +505,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2011-physics-q38.webp",
       "chapter": "Current Electricity",
-      "explanation": "The bridge is balanced since $R/R=2R/2R$, so no current flows through $G$ (c true) and the resistance is independent of $G$ (a true); the equivalent resistance is then the parallel combination of the two arms $2R$ (top) and $4R$ (bottom): $\\dfrac{2R\\times4R}{2R+4R}=\\dfrac{4}{3}R$ (b true), so all three statements are true."
+      "explanation": "This is a Wheatstone bridge. It is balanced when the ratio of the two resistors in one arm equals the ratio in the other arm. Then the two middle junctions are at the same potential.<br>Here $\\dfrac{R}{R} = 1$ and $\\dfrac{2R}{2R} = 1$, so the bridge is balanced.<br>c) No potential difference across $G$ means no current through $G$. True.<br>a) As $G$ carries no current, its value does not affect the resistance between A and B. True.<br>b) Remove $G$. Top arm $= R+R = 2R$. Bottom arm $= 2R+2R = 4R$. These are in parallel: $\\dfrac{2R\\times4R}{2R+4R} = \\dfrac{8R^2}{6R} = \\dfrac{4}{3}R$. True.<br>So a), b) and c) are all true."
     },
     {
       "n": 39,
@@ -519,7 +519,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2011-physics-q39.webp",
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Field inside solenoid $B=\\mu_0nI=4\\pi\\times10^{-7}\\times10^3\\times2.5=\\pi\\times10^{-3}$ T; torque $\\tau=NiAB=10\\times(21/44)\\times10^{-6}\\times\\pi\\times10^{-3}\\approx1.5\\times10^{-8}$ N-m."
+      "explanation": "Field inside a long solenoid: $B = \\mu_0nI$, where $\\mu_0 = 4\\pi\\times10^{-7}$, $n$ is turns per metre and $I$ is the solenoid current.<br>$B = 4\\pi\\times10^{-7}\\times10^3\\times2.5 = \\pi\\times10^{-3}$ T.<br>Torque on a coil: $\\tau = NiAB\\sin\\theta$, where $N$ is the number of turns, $i$ is the coil current, $A$ is its area and $\\theta$ is the angle between the coil's axis and $B$.<br>The two axes are perpendicular, so $\\theta = 90^\\circ$ and $\\sin\\theta = 1$. Also $A = 1$ $mm^2 = 10^{-6}$ $m^2$.<br>$\\tau = 10\\times\\dfrac{21}{44}\\times10^{-6}\\times\\pi\\times10^{-3}$.<br>With $\\pi = \\dfrac{22}{7}$: $10\\times\\dfrac{21}{44}\\times\\dfrac{22}{7} = 15$.<br>$\\tau = 15\\times10^{-9} = 1.5\\times10^{-8}$ N-m."
     },
     {
       "n": 40,
@@ -532,7 +532,7 @@
       ],
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Equating magnetic force to centripetal force, $evB=mv^2/r$, gives $r=mv/(Be)$."
+      "explanation": "The magnetic force on a moving charge is $F = Bev\\sin\\theta$. The motion is perpendicular to $B$, so $\\sin90^\\circ = 1$ and $F = Bev$.<br>This force is always at right angles to the velocity, so the particle moves in a circle.<br>The force needed for circular motion (centripetal force) is $\\dfrac{mv^2}{r}$.<br>So $Bev = \\dfrac{mv^2}{r}$.<br>Cancel one $v$: $Be = \\dfrac{mv}{r}$.<br>$r = \\dfrac{mv}{Be}$."
     },
     {
       "n": 41,
@@ -546,7 +546,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2011-physics-q41.webp",
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "With velocity upward and $B$ into the page, the magnetic force $q\\vec v\\times\\vec B$ pushes positive charges (proton, $\\alpha$) to the left and the negative electron to the right, while the uncharged neutron goes straight; so the electron follows the track curving right, i.e. D."
+      "explanation": "The magnetic force on a charge $q$ is $\\vec F = q(\\vec v\\times\\vec B)$, where $\\vec v$ is its velocity and $\\vec B$ is the field.<br>The particles enter moving up and $\\vec B$ points into the page. By the right hand rule, $\\vec v\\times\\vec B$ points to the left.<br>Positive charges (proton and $\\alpha$-particle) are pushed to the left: tracks A and B.<br>The neutron has no charge, so no force acts on it and it goes straight: track C.<br>The electron is negative, so its force is opposite, to the right.<br>So the electron follows track D."
     },
     {
       "n": 42,
@@ -559,7 +559,7 @@
       ],
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Deflection halving means the shunt carries an equal share of current as the galvanometer, i.e. $\\dfrac{S}{G+S}=\\dfrac12 \\Rightarrow G=S=40\\,\\Omega$."
+      "explanation": "A shunt is a resistance $S$ joined in parallel with the galvanometer of resistance $G$. It takes part of the current.<br>The deflection is proportional to the current through the galvanometer.<br>Deflection becomes half, so half the current $I$ goes through the galvanometer and the other half goes through the shunt.<br>In parallel the voltages are equal: $\\dfrac{I}{2}\\times G = \\dfrac{I}{2}\\times S$.<br>So $G = S = 40\\,\\Omega$."
     },
     {
       "n": 43,
@@ -572,7 +572,7 @@
       ],
       "answer": 1,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "For a tangent galvanometer $I=K\\tan\\theta$, so $K=I/\\tan\\theta=(2/\\sqrt3)/\\sqrt3=2/3$ A."
+      "explanation": "For a tangent galvanometer, $I = K\\tan\\theta$, where $I$ is the current, $\\theta$ is the deflection and $K$ is the reduction factor.<br>So $K = \\dfrac{I}{\\tan\\theta}$.<br>$\\tan60^\\circ = \\sqrt3$.<br>$K = \\dfrac{2/\\sqrt3}{\\sqrt3} = \\dfrac{2}{\\sqrt3\\times\\sqrt3}$.<br>$K = \\left(\\dfrac{2}{3}\\right)$ A."
     },
     {
       "n": 44,
@@ -585,7 +585,7 @@
       ],
       "answer": 2,
       "chapter": "Alternating Current",
-      "explanation": "Average power $=V_{rms}I_{rms}\\cos\\phi=\\dfrac{150}{\\sqrt2}\\times\\dfrac{150}{\\sqrt2}\\times\\cos60^0=\\dfrac{150^2}{2}\\times0.5=5625$ W."
+      "explanation": "Average power in an AC circuit: $P = V_{rms}I_{rms}\\cos\\phi$, where $\\phi$ is the phase difference between voltage and current.<br>The rms value is the peak value divided by $\\sqrt2$, so $P = \\dfrac{V_0I_0}{2}\\cos\\phi$.<br>From the equations, peak voltage $V_0 = 150$ V, peak current $I_0 = 150$ A and $\\phi = \\dfrac{\\pi}{3} = 60^\\circ$.<br>$P = \\dfrac{150\\times150}{2}\\times\\cos60^\\circ$.<br>$P = 11250\\times\\dfrac{1}{2} = 5625$ W."
     },
     {
       "n": 45,
@@ -599,7 +599,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2011-physics-q45.webp",
       "chapter": "Alternating Current",
-      "explanation": "$\\omega=2\\pi f=100$ rad/s; $X_L=\\omega L=100\\,\\Omega$, $X_C=1/(\\omega C)=500\\,\\Omega$; $Z=\\sqrt{R^2+(X_L-X_C)^2}=\\sqrt{300^2+400^2}=500\\,\\Omega$."
+      "explanation": "Impedance is the total opposition to AC: $Z = \\sqrt{R^2+(X_L-X_C)^2}$, where $X_L = \\omega L$ is the inductive reactance and $X_C = \\dfrac{1}{\\omega C}$ is the capacitive reactance.<br>Angular frequency $\\omega = 2\\pi f = 2\\pi\\times\\dfrac{50}{\\pi} = 100$ rad/s.<br>$X_L = 100\\times1 = 100\\,\\Omega$.<br>$X_C = \\dfrac{1}{100\\times20\\times10^{-6}} = \\dfrac{1}{2\\times10^{-3}} = 500\\,\\Omega$.<br>$Z = \\sqrt{300^2+(100-500)^2} = \\sqrt{90000+160000}$.<br>$Z = \\sqrt{250000} = 500\\,\\Omega$."
     },
     {
       "n": 46,
@@ -612,7 +612,7 @@
       ],
       "answer": 1,
       "chapter": "Electromagnetic Induction",
-      "explanation": "The energy stored in an inductor is $U=\\dfrac{1}{2}LI^2$."
+      "explanation": "When the current in an inductor grows, a back emf opposes it: $e = L\\dfrac{di}{dt}$ (in size), where $L$ is the self inductance and $i$ is the current at that moment.<br>The source must do work against this emf. In a small time $dt$, work $dW = e\\,i\\,dt = Li\\,di$.<br>Add up the work as the current grows from 0 to $I$: $W = \\int_0^I Li\\,di = \\dfrac{1}{2}LI^2$.<br>This work is stored as energy in the magnetic field, so $U = \\dfrac{1}{2}LI^2$.<br>It is similar to kinetic energy $\\dfrac{1}{2}mv^2$, with $L$ in place of $m$ and $I$ in place of $v$."
     },
     {
       "n": 47,
@@ -625,7 +625,7 @@
       ],
       "answer": 2,
       "chapter": "Alternating Current",
-      "explanation": "A transformer transfers energy between coils through mutual induction."
+      "explanation": "Mutual induction means a changing current in one coil produces an emf in a second coil placed near it.<br>A transformer has two coils, the primary and the secondary, wound on the same iron core.<br>AC in the primary makes a changing magnetic flux in the core. This changing flux passes through the secondary and induces an emf in it.<br>So a transformer works on mutual induction.<br>Self induction is tempting, but there the emf is induced in the same coil whose current is changing. It does not explain how energy passes to the second coil."
     },
     {
       "n": 48,
@@ -638,7 +638,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Astronomy (flash spectrum)",
-      "explanation": "The flash spectrum, showing bright emission lines of the solar chromosphere, is observed for a brief moment during a total solar eclipse."
+      "explanation": "Normally the Sun shows dark lines (Fraunhofer lines), because gases in its outer layer, the chromosphere, absorb some colours from the bright light of the inner layer, the photosphere.<br>During a total solar eclipse the Moon covers the photosphere. For a few moments only the light from the chromosphere reaches us.<br>The hot gases there give out their own light, so bright lines flash up in place of the dark lines. This is the flash spectrum.<br>It is seen only when the photosphere is fully covered, so it confirms a total solar eclipse."
     },
     {
       "n": 49,
@@ -651,7 +651,7 @@
       ],
       "answer": 3,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "KE $=\\dfrac{hc}{\\lambda}-\\dfrac{hc}{\\lambda_0}=hc\\left(\\dfrac{\\lambda_0-\\lambda}{\\lambda\\lambda_0}\\right)$."
+      "explanation": "Einstein's photoelectric equation: $KE_{max} = E - W$, where $E$ is the energy of the photon and $W$ is the work function (the least energy needed to free an electron).<br>Photon energy: $E = \\dfrac{hc}{\\lambda}$, where $h$ is Planck's constant and $c$ is the speed of light.<br>At the threshold wavelength $\\lambda_0$ the photon can only free the electron, so $W = \\dfrac{hc}{\\lambda_0}$.<br>$KE = \\dfrac{hc}{\\lambda} - \\dfrac{hc}{\\lambda_0}$.<br>Take $hc$ common and use the common denominator $\\lambda\\lambda_0$:<br>$KE = hc\\left(\\dfrac{\\lambda_0-\\lambda}{\\lambda\\lambda_0}\\right)$."
     },
     {
       "n": 50,
@@ -664,7 +664,7 @@
       ],
       "answer": 2,
       "chapter": "Atoms",
-      "explanation": "Rutherford's scattering experiment established the existence of a small, positively charged, massive nucleus (central core) at the center of the atom."
+      "explanation": "Rutherford fired $\\alpha$-particles at a thin gold foil. Most went straight through, but a very few bounced back.<br>This can happen only if the positive charge and nearly all the mass of the atom are packed in a tiny central core, the nucleus. So the model accounts for the positively charged central core.<br>It could not explain the stability of atoms: an electron going round the nucleus should lose energy and spiral into it.<br>It could not explain the line spectra of atoms.<br>Stationary orbits were introduced later by Bohr."
     },
     {
       "n": 51,
@@ -677,7 +677,7 @@
       ],
       "answer": 0,
       "chapter": "Atoms",
-      "explanation": "$\\dfrac{1}{\\lambda}=R\\left(\\dfrac{1}{4}-\\dfrac{1}{16}\\right)=\\dfrac{3R}{16} \\Rightarrow \\lambda=\\dfrac{16}{3R}$."
+      "explanation": "Rydberg formula: $\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$, where $\\lambda$ is the wavelength absorbed or emitted, $R$ is Rydberg's constant, $n_1$ is the lower orbit and $n_2$ is the higher orbit.<br>Here $n_1 = 2$ and $n_2 = 4$.<br>$\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{4} - \\dfrac{1}{16}\\right)$.<br>$\\dfrac{1}{\\lambda} = R\\left(\\dfrac{4-1}{16}\\right) = \\dfrac{3R}{16}$.<br>Turn it over: $\\lambda = \\dfrac{16}{3R}$.<br>The option $\\dfrac{3R}{16}$ is $\\dfrac{1}{\\lambda}$, not $\\lambda$."
     },
     {
       "n": 52,
@@ -690,7 +690,7 @@
       ],
       "answer": 3,
       "chapter": "Nuclei",
-      "explanation": "In the CNO cycle of stellar nucleosynthesis, carbon acts as a catalyst that is regenerated at the end of the cycle."
+      "explanation": "A catalyst helps a reaction to take place but is not used up in it.<br>In some stars, hydrogen changes into helium through a set of steps called the carbon-nitrogen cycle (carbon cycle).<br>A carbon nucleus takes in protons one after another, passing through nitrogen and oxygen nuclei on the way.<br>In the last step a helium nucleus is released and the carbon nucleus is formed again.<br>Carbon starts the cycle and comes back unchanged at the end, so carbon is the catalyst.<br>Helium is the product. Nitrogen and oxygen are formed only in the middle steps."
     },
     {
       "n": 53,
@@ -703,7 +703,7 @@
       ],
       "answer": 1,
       "chapter": "Atoms",
-      "explanation": "Minimum (series-limit) wavelengths: $\\lambda_{Lyman}=1/R$, $\\lambda_{Balmer}=4/R$; ratio $=1/4=0.25$."
+      "explanation": "Rydberg formula: $\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$, where $R$ is Rydberg's constant, $n_1$ is the lower orbit and $n_2$ is the higher orbit.<br>The minimum wavelength needs the largest energy jump, so $n_2 = \\infty$ and $\\dfrac{1}{n_2^2} = 0$. Then $\\lambda_{min} = \\dfrac{n_1^2}{R}$.<br>Lyman series, $n_1 = 1$: $\\lambda_{min} = \\dfrac{1}{R}$.<br>Balmer series, $n_1 = 2$: $\\lambda_{min} = \\dfrac{4}{R}$.<br>Ratio $= \\dfrac{1/R}{4/R} = \\dfrac{1}{4} = 0.25$."
     },
     {
       "n": 54,
@@ -716,7 +716,7 @@
       ],
       "answer": 3,
       "chapter": "Nuclei",
-      "explanation": "$N/N_0=(1/2)^{t/T}$; for $t=T/2$, $N/N_0=(1/2)^{1/2}=1/\\sqrt2$."
+      "explanation": "Fraction of nuclei left undecayed: $\\dfrac{N}{N_0} = \\left(\\dfrac{1}{2}\\right)^{t/T}$.<br>Here $N_0$ is the initial number, $N$ is the number left after time $t$, and $T$ is the half-life (the time in which half the nuclei decay).<br>Half of a half-life means $t = \\dfrac{T}{2}$, so $\\dfrac{t}{T} = \\dfrac{1}{2}$.<br>$\\dfrac{N}{N_0} = \\left(\\dfrac{1}{2}\\right)^{1/2}$.<br>A power of $\\dfrac{1}{2}$ means square root, so $\\dfrac{N}{N_0} = \\dfrac{1}{\\sqrt2}$."
     },
     {
       "n": 55,
@@ -729,7 +729,7 @@
       ],
       "answer": 1,
       "chapter": "Nuclei",
-      "explanation": "By definition, 1 curie $=3.7\\times10^{10}$ disintegrations per second."
+      "explanation": "The activity of a radioactive sample is the number of nuclei that disintegrate per second.<br>Curie (Ci) is a unit of activity. It was based on the activity of 1 gram of radium.<br>1 curie $= 3.7\\times10^{10}$ disintegrations per second.<br>The other units are easy to mix up: 1 becquerel = 1 disintegration per second, and 1 rutherford $= 10^6$ disintegrations per second.<br>$3.7\\times10^7$ disintegrations per second is 1 millicurie."
     },
     {
       "n": 56,
@@ -774,7 +774,7 @@
       ],
       "answer": 1,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "$\\lambda=h/(mv)$, so at the same speed $\\lambda_e/\\lambda_p=m_p/m_e=1836$."
+      "explanation": "de Broglie wavelength: $\\lambda = \\dfrac{h}{mv}$, where $h$ is Planck's constant, $m$ is mass and $v$ is speed.<br>$h$ and $v$ are the same for both, so $\\lambda \\propto \\dfrac{1}{m}$. The lighter particle has the longer wavelength.<br>$\\dfrac{\\lambda_e}{\\lambda_p} = \\dfrac{h/(m_ev)}{h/(m_pv)} = \\dfrac{m_p}{m_e}$.<br>A proton is about 1836 times as heavy as an electron.<br>So $\\dfrac{\\lambda_e}{\\lambda_p} = 1836$."
     },
     {
       "n": 59,
@@ -788,7 +788,7 @@
       "answer": 2,
       "img": "data/pyq/fig/2011-physics-q59.webp",
       "chapter": "Semiconductor Electronics",
-      "explanation": "$Y=(A+B)\\cdot(A+C)$, which by Boolean algebra simplifies to $A+BC$."
+      "explanation": "An OR gate adds its inputs: the output for $A$ and $B$ is $A+B$. An AND gate multiplies its inputs: the output for $P$ and $Q$ is $P\\cdot Q$.<br>First OR gate (inputs $A$, $B$): output $= A+B$.<br>Second OR gate (inputs $A$, $C$): output $= A+C$.<br>These two outputs go into the AND gate.<br>So $Y = (A+B)\\cdot(A+C)$.<br>By Boolean algebra this can also be written as $A+B\\cdot C$, but that form is not among the options."
     },
     {
       "n": 60,
@@ -801,7 +801,7 @@
       ],
       "answer": 2,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "By Rayleigh's law, scattering intensity $\\propto 1/\\lambda^4$; $I_2=I_1(\\lambda_1/\\lambda_2)^4=8\\times(500/400)^4\\approx20$ units."
+      "explanation": "Rayleigh's law of scattering: the intensity of scattered light is $I \\propto \\dfrac{1}{\\lambda^4}$, where $\\lambda$ is the wavelength. A shorter wavelength is scattered more.<br>So $\\dfrac{I_2}{I_1} = \\left(\\dfrac{\\lambda_1}{\\lambda_2}\\right)^4$.<br>Here $I_1 = 8$ units, $\\lambda_1 = 500$ nm and $\\lambda_2 = 400$ nm.<br>$\\dfrac{I_2}{I_1} = \\left(\\dfrac{500}{400}\\right)^4 = (1.25)^4 \\approx 2.44$.<br>$I_2 = 8\\times2.44 \\approx 19.5$ units.<br>This is approximately 20 units."
     }
   ]
 }

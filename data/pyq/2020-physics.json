@@ -31,7 +31,7 @@
       ],
       "answer": 3,
       "chapter": "Magnetism and Matter",
-      "explanation": "At room temperature thermal agitation prevents complete alignment of domains, so in a permanent magnet the domains are only partially aligned."
+      "explanation": "A domain is a small region of a magnet in which all the atomic magnetic moments point the same way.<br>In a permanent magnet, most domains stay lined up along one direction even after the magnetising field is removed. This gives the net magnetism.<br>At room temperature, thermal motion disturbs this order, so the alignment is not complete.<br>So the domains are partially aligned.<br>Perfect alignment of all domains is saturation, which needs a strong external field and a very low temperature. The molecules do have a non-zero magnetic moment, so option (B) is also wrong."
     },
     {
       "n": 2,
@@ -45,7 +45,7 @@
       "answer": 2,
       "img": "data/pyq/fig/2020-physics-q2.webp",
       "chapter": "Electromagnetic Induction",
-      "explanation": "EMF $=Blv=0.04\\times2\\times5=0.4$ V, so current $=0.4/3=0.133$ A $=133$ mA."
+      "explanation": "Motional emf: a rod moving at right angles to a magnetic field has an emf $\\varepsilon=Blv$ across it.<br>Here $B$ = magnetic field, $l$ = length of the rod, $v$ = its speed.<br>$\\varepsilon=0.04\\times2\\times5=0.4$ V<br>Ohm's law: $I=\\dfrac{\\varepsilon}{R}$, where $R=3\\,\\Omega$ is the resistance of the rod.<br>$I=\\dfrac{0.4}{3}=0.133$ A $=133$ mA"
     },
     {
       "n": 3,
@@ -58,7 +58,7 @@
       ],
       "answer": 0,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "$B/m=\\dfrac{\\mu_0 I/2r}{I\\pi r^2}=\\dfrac{\\mu_0}{2\\pi r^3}=x$; doubling $r$ alone in the denominator (current cancels) makes the new ratio $x/8$."
+      "explanation": "Field at the centre of a circular coil: $B=\\dfrac{\\mu_0I}{2r}$, where $I$ = current and $r$ = radius.<br>Magnetic moment = current $\\times$ area: $m=I\\pi r^2$<br>Ratio: $x=\\dfrac{B}{m}=\\dfrac{\\mu_0I}{2r}\\times\\dfrac{1}{I\\pi r^2}=\\dfrac{\\mu_0}{2\\pi r^3}$<br>The current cancels, so doubling the current has no effect. The ratio depends only on $\\dfrac{1}{r^3}$.<br>When $r$ becomes $2r$, the ratio is divided by $2^3=8$.<br>New ratio $=\\dfrac{x}{8}$"
     },
     {
       "n": 4,
@@ -72,7 +72,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2020-physics-q4.webp",
       "chapter": "Alternating Current",
-      "explanation": "Peak applied voltage $=\\sqrt{(V_L-V_C)^2+V_R^2}=\\sqrt{80^2+60^2}=100$ V, so rms value $=100/\\sqrt2=70.7$ V."
+      "explanation": "In a series LCR circuit, the voltages across L and C are opposite in phase, so they subtract. The voltage across R is $90^\\circ$ out of phase with them, so we add by Pythagoras.<br>Peak applied voltage: $V_0=\\sqrt{V_R^2+(V_L-V_C)^2}$<br>$V_0=\\sqrt{60^2+(110-30)^2}=\\sqrt{3600+6400}=100$ V<br>The rms value of a sine voltage is the peak value divided by $\\sqrt2$.<br>$V_{rms}=\\dfrac{V_0}{\\sqrt2}=\\dfrac{100}{1.414}=70.7$ V<br>100 V is a tempting option, but it is the peak value, not the rms value."
     },
     {
       "n": 5,
@@ -85,7 +85,7 @@
       ],
       "answer": 2,
       "chapter": "Alternating Current",
-      "explanation": "$\\cos\\phi=R/Z=1/\\sqrt3 \\Rightarrow Z=\\sqrt3 R \\Rightarrow R^2+X_L^2=3R^2 \\Rightarrow R=X_L/\\sqrt2=\\sqrt2\\,\\Omega$."
+      "explanation": "Power factor: $\\cos\\phi=\\dfrac{R}{Z}$, where $R$ = resistance and $Z$ = impedance (total opposition to a.c.).<br>For an R-L circuit, $Z=\\sqrt{R^2+X_L^2}$, where $X_L$ = inductive reactance.<br>$\\dfrac{R}{Z}=\\dfrac{1}{\\sqrt3}$, so $Z=\\sqrt3\\,R$ and $Z^2=3R^2$<br>Put this in $Z^2=R^2+X_L^2$: $3R^2=R^2+X_L^2$<br>$2R^2=X_L^2$, so $R=\\dfrac{X_L}{\\sqrt2}$<br>$R=\\dfrac{2}{\\sqrt2}=\\sqrt2\\,\\Omega$"
     },
     {
       "n": 6,
@@ -99,7 +99,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2020-physics-q6.webp",
       "chapter": "Alternating Current",
-      "explanation": "$f=\\dfrac{1}{2\\pi\\sqrt{LC}}=\\dfrac{1}{2\\pi\\sqrt{0.5\\times10^{-3}\\times20\\times10^{-6}}}\\approx1592$ Hz."
+      "explanation": "Resonant frequency of an L-C circuit: $f=\\dfrac{1}{2\\pi\\sqrt{LC}}$, where $L$ = inductance in henry and $C$ = capacitance in farad.<br>$L=0.5$ mH $=0.5\\times10^{-3}$ H and $C=20\\,\\mu$F $=20\\times10^{-6}$ F<br>$LC=0.5\\times10^{-3}\\times20\\times10^{-6}=10^{-8}$<br>$\\sqrt{LC}=10^{-4}$ s<br>$f=\\dfrac{1}{2\\times3.14\\times10^{-4}}=\\dfrac{10^4}{6.28}\\approx1592$ Hz"
     },
     {
       "n": 7,
@@ -112,7 +112,7 @@
       ],
       "answer": 2,
       "chapter": "Electromagnetic Induction",
-      "explanation": "$|\\varepsilon|=L\\dfrac{dI}{dt}=0.2\\times\\dfrac{3}{0.5}=1.2$ V."
+      "explanation": "Self-induction: when the current in a coil changes, the average emf induced in it has magnitude $|\\varepsilon|=L\\dfrac{\\Delta I}{\\Delta t}$.<br>Here $L$ = inductance, $\\Delta I$ = change in current, $\\Delta t$ = time taken.<br>$\\Delta I=5-2=3$ A and $\\Delta t=0.5$ s<br>$|\\varepsilon|=0.2\\times\\dfrac{3}{0.5}=0.2\\times6=1.2$ V"
     },
     {
       "n": 8,
@@ -125,7 +125,7 @@
       ],
       "answer": 3,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "As the object approaches the focus, $v=\\dfrac{uf}{u-f}\\to\\infty$; the image recedes and its speed increases ever faster, i.e. it moves away with non-uniform acceleration."
+      "explanation": "Lens formula, using distances only, for a real image: $\\dfrac{1}{v}+\\dfrac{1}{u}=\\dfrac{1}{f}$, so $v=\\dfrac{uf}{u-f}$.<br>Here $u$ = object distance, $v$ = image distance, $f$ = focal length.<br>As the object comes closer to the focus, $u-f$ becomes smaller, so $v$ becomes larger. The image moves away from the lens.<br>Example with $f=10$ cm: $u=30,\\,20,\\,15$ cm gives $v=15,\\,20,\\,30$ cm, and $u=11$ cm gives $v=110$ cm.<br>Equal changes in $u$ do not give equal changes in $v$. The image moves faster and faster, and its speed does not rise at a steady rate.<br>So the image moves away from the lens with a non-uniform acceleration."
     },
     {
       "n": 9,
@@ -138,7 +138,7 @@
       ],
       "answer": 0,
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "$\\mu=\\dfrac{\\sin\\frac{A+D}{2}}{\\sin\\frac{A}{2}}=\\cot\\dfrac{A}{2}=\\dfrac{\\cos(A/2)}{\\sin(A/2)}$ gives $\\sin\\dfrac{A+D}{2}=\\sin(90^\\circ-A/2)$, so $D=180^\\circ-2A$."
+      "explanation": "Prism formula: $\\mu=\\dfrac{\\sin\\frac{A+D}{2}}{\\sin\\frac{A}{2}}$, where $\\mu$ = refractive index, $A$ = angle of the prism, $D$ = angle of minimum deviation.<br>Given $\\mu=\\cot\\dfrac{A}{2}=\\dfrac{\\cos\\frac{A}{2}}{\\sin\\frac{A}{2}}$<br>Equate the two. The $\\sin\\frac{A}{2}$ cancels: $\\sin\\dfrac{A+D}{2}=\\cos\\dfrac{A}{2}$<br>Use $\\cos\\theta=\\sin(90^\\circ-\\theta)$: $\\dfrac{A+D}{2}=90^\\circ-\\dfrac{A}{2}$<br>Multiply by 2: $A+D=180^\\circ-A$<br>$D=180^\\circ-2A$"
     },
     {
       "n": 10,
@@ -151,7 +151,7 @@
       ],
       "answer": 3,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "Power $=20\\times375=7500$ W; for perfect reflection, force (momentum/sec) $=\\dfrac{2P}{c}=\\dfrac{2\\times7500}{3\\times10^8}=5\\times10^{-5}$ kg ms$^{-1}$."
+      "explanation": "Light of energy $E$ carries momentum $p=\\dfrac{E}{c}$, where $c$ = speed of light.<br>A perfect reflector sends the light straight back, so the momentum changes from $+p$ to $-p$. The surface receives $2p$.<br>So momentum given per second $=\\dfrac{2P}{c}$, where $P$ = power falling on the surface.<br>Area $=25\\times15=375$ cm$^2$<br>$P$ = intensity $\\times$ area $=20\\times375=7500$ W<br>Momentum per second $=\\dfrac{2\\times7500}{3\\times10^8}=5\\times10^{-5}$ kg ms$^{-1}$"
     },
     {
       "n": 11,
@@ -164,7 +164,7 @@
       ],
       "answer": 3,
       "chapter": "Wave Optics",
-      "explanation": "After P$_1$: $128/2=64$ Wm$^{-2}$; after P$_2$ ($\\cos^2 45^\\circ$): $32$ Wm$^{-2}$; after P$_3$ ($\\cos^2 45^\\circ$): $16$ Wm$^{-2}$."
+      "explanation": "Two rules are needed.<br>Rule 1: a polaroid lets through half of unpolarised light.<br>Rule 2 (Malus' law): for polarised light, $I=I_0\\cos^2\\theta$, where $I_0$ = intensity falling on the polaroid and $\\theta$ = angle between the light's polarisation and the pass axis.<br>After P$_1$: $\\dfrac{128}{2}=64$ Wm$^{-2}$<br>After P$_2$: $64\\cos^245^\\circ=64\\times\\dfrac12=32$ Wm$^{-2}$<br>After P$_3$: $32\\cos^245^\\circ=32\\times\\dfrac12=16$ Wm$^{-2}$"
     },
     {
       "n": 12,
@@ -177,7 +177,7 @@
       ],
       "answer": 1,
       "chapter": "Wave Optics",
-      "explanation": "Resolving angle $\\theta=1'=2.91\\times10^{-4}$ rad; distance $=\\dfrac{\\text{separation}}{\\theta}=\\dfrac{3.14}{2.91\\times10^{-4}}\\approx10.8$ km."
+      "explanation": "The eye can see two objects as separate only if the angle between them at the eye is at least its resolving limit $\\theta$.<br>For a small angle in radians: $\\theta=\\dfrac{d}{D}$, where $d$ = separation of the poles and $D$ = distance from the eye.<br>1 minute $=\\dfrac{1}{60}$ degree, so $\\theta=\\dfrac{1}{60}\\times\\dfrac{3.14}{180}$ rad $=2.91\\times10^{-4}$ rad<br>$D=\\dfrac{d}{\\theta}=3.14\\times\\dfrac{60\\times180}{3.14}=10800$ m<br>$D=10.8$ km"
     },
     {
       "n": 13,
@@ -191,7 +191,7 @@
       "answer": 0,
       "img": "data/pyq/fig/2020-physics-q13.webp",
       "chapter": "Ray Optics and Optical Instruments",
-      "explanation": "For the concave lens, $u=+12$ cm (P is the virtual object), $f=-16$ cm: $\\dfrac{1}{v}=\\dfrac{1}{f}+\\dfrac{1}{u}=-\\dfrac{1}{16}+\\dfrac{1}{12}=\\dfrac{1}{48}$, so $v=48$ cm."
+      "explanation": "Lens formula: $\\dfrac{1}{v}-\\dfrac{1}{u}=\\dfrac{1}{f}$, where $u$ = object distance, $v$ = image distance, $f$ = focal length.<br>The rays were heading for P, which is beyond the lens. So P acts as a virtual object on the right side, and $u=+12$ cm.<br>For a concave lens, $f=-16$ cm.<br>$\\dfrac{1}{v}=\\dfrac{1}{f}+\\dfrac{1}{u}=-\\dfrac{1}{16}+\\dfrac{1}{12}$<br>$\\dfrac{1}{v}=\\dfrac{-3+4}{48}=\\dfrac{1}{48}$<br>$x=v=48$ cm. The concave lens spreads the rays a little, so they meet farther away than 12 cm."
     },
     {
       "n": 14,
@@ -204,7 +204,7 @@
       ],
       "answer": 2,
       "chapter": "Atoms",
-      "explanation": "In the ground state $2\\pi r_1=\\lambda$ (n=1), and $r_1=0.529$ Å, so $\\lambda=2\\pi(0.529)\\approx3.3$ Å."
+      "explanation": "de Broglie's explanation of Bohr's orbits: the circumference of an orbit holds a whole number of electron waves, $2\\pi r_n=n\\lambda$.<br>Here $r_n$ = radius of the orbit, $n$ = orbit number, $\\lambda$ = de Broglie wavelength.<br>In the ground state $n=1$, so $\\lambda=2\\pi r_1$.<br>The radius of the first orbit of hydrogen (Bohr radius) is $r_1=0.529$ Å.<br>$\\lambda=2\\times3.14\\times0.529\\approx3.3$ Å"
     },
     {
       "n": 15,
@@ -218,7 +218,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2020-physics-q15.webp",
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "Curves 1 and 2 have the same stopping potential, so the incident frequency is the same ($\\gamma_1=\\gamma_2$), but they saturate at different photocurrents, so their intensities differ ($I_1\\ne I_2$)."
+      "explanation": "Two facts about the photoelectric effect are needed.<br>Fact 1: the stopping potential depends on the frequency of the light, not on its intensity. For the same metal, the same stopping potential means the same frequency.<br>Fact 2: for light of the same frequency, the saturation current (the flat top part of the curve) increases with intensity.<br>Curves 1 and 2 have the same stopping potential, so $\\gamma_1=\\gamma_2$.<br>Curves 1 and 2 have different saturation currents, so $I_1\\ne I_2$.<br>Curve 3 has a larger stopping potential, so $\\gamma_3$ is different from $\\gamma_1$ and $\\gamma_2$. This rules out options (A) and (C)."
     },
     {
       "n": 16,
@@ -231,7 +231,7 @@
       ],
       "answer": 0,
       "chapter": "Wave Optics",
-      "explanation": "Shift $=\\dfrac{(\\mu-1)tD}{d}=\\dfrac{0.5\\times10^{-6}\\times1.2}{2.4\\times10^{-3}}=0.25\\times10^{-3}$ m $=0.25$ mm."
+      "explanation": "A thin sheet of thickness $t$ and refractive index $\\mu$ adds an extra optical path $(\\mu-1)t$ to one beam. The central fringe shifts by<br>$\\Delta y=\\dfrac{(\\mu-1)tD}{d}$, where $D$ = distance from slits to screen and $d$ = distance between the slits.<br>$(\\mu-1)t=(1.5-1)\\times1\\times10^{-6}=0.5\\times10^{-6}$ m<br>$\\dfrac{D}{d}=\\dfrac{1.2}{2.4\\times10^{-3}}=500$<br>$\\Delta y=0.5\\times10^{-6}\\times500=0.25\\times10^{-3}$ m $=0.25$ mm"
     },
     {
       "n": 17,
@@ -244,7 +244,7 @@
       ],
       "answer": 2,
       "chapter": "Atoms",
-      "explanation": "$L=\\dfrac{nh}{2\\pi}=\\dfrac{3h}{2\\pi}\\Rightarrow n=3$; K.E. $=\\dfrac{13.6}{n^2}=\\dfrac{13.6}{9}\\approx1.51$ eV."
+      "explanation": "Bohr's quantum condition: angular momentum $L=\\dfrac{nh}{2\\pi}$, where $n$ = orbit number.<br>Compare with the given $\\dfrac{3h}{2\\pi}$: $n=3$<br>Total energy in the $n$th orbit of hydrogen: $E_n=-\\dfrac{13.6}{n^2}$ eV<br>The kinetic energy has the same size but is positive: K.E. $=\\dfrac{13.6}{n^2}$ eV<br>K.E. $=\\dfrac{13.6}{3^2}=\\dfrac{13.6}{9}\\approx1.51$ eV"
     },
     {
       "n": 18,
@@ -275,7 +275,7 @@
       ],
       "answer": 3,
       "chapter": "Atoms",
-      "explanation": "Since $r\\propto n^2$ and $v\\propto 1/n$, $T=2\\pi r/v\\propto n^3$."
+      "explanation": "Time period = distance round the orbit $\\div$ speed: $T=\\dfrac{2\\pi r}{v}$, where $r$ = radius of the orbit and $v$ = speed of the electron.<br>From Bohr's model of hydrogen: $r\\propto n^2$ and $v\\propto\\dfrac{1}{n}$<br>$T\\propto\\dfrac{r}{v}\\propto\\dfrac{n^2}{1/n}$<br>$T\\propto n^3$"
     },
     {
       "n": 20,
@@ -288,7 +288,7 @@
       ],
       "answer": 3,
       "chapter": "Nuclei",
-      "explanation": "In $\\beta^-$ decay a neutron transforms into a proton, an electron and an antineutrino: $n\\to p+e^-+\\bar\\nu$."
+      "explanation": "In $\\beta^-$ decay, a neutron inside the nucleus changes into a proton. An electron and an antineutrino are created at that moment and leave the nucleus.<br>$n\\to p+e^-+\\bar\\nu$<br>So a neutron in the nucleus decays emitting an electron.<br>Option (C) is tempting, but there are no electrons stored inside a nucleus. The electron is made during the decay.<br>Option (B) is wrong because the electron does not come from the orbits of the atom. Option (A) is wrong because a proton decays in $\\beta^+$ decay, and it emits a positron."
     },
     {
       "n": 21,
@@ -301,7 +301,7 @@
       ],
       "answer": 3,
       "chapter": "Nuclei",
-      "explanation": "30 years = 2 half-lives, so the remaining fraction is $(1/2)^2=0.25$; the fraction decayed is $1-0.25=0.75$."
+      "explanation": "Half-life is the time in which half of the radioactive nuclei decay.<br>Fraction left after $n$ half-lives: $\\dfrac{N}{N_0}=\\left(\\dfrac12\\right)^n$, where $N_0$ = starting number and $N$ = number left.<br>$n=\\dfrac{\\text{total time}}{\\text{half-life}}=\\dfrac{30}{15}=2$<br>Fraction left $=\\left(\\dfrac12\\right)^2=0.25$<br>The question asks for the fraction that decays: $1-0.25=0.75$<br>0.25 is a tempting option, but it is the fraction that remains."
     },
     {
       "n": 22,
@@ -314,7 +314,7 @@
       ],
       "answer": 2,
       "chapter": "Nuclei",
-      "explanation": "The nuclear force has a range of only a few femtometres, so at 10 nm it is essentially zero while the Coulomb force still acts, giving $F_e\\gg F_n$."
+      "explanation": "The nuclear force is very strong, but it acts only over a very short distance, a few femtometres ($1$ fm $=10^{-15}$ m).<br>The electromagnetic (Coulomb) force falls as $\\dfrac{1}{r^2}$, so it still acts at large distances.<br>The separation is $10$ nm $=10^{-8}$ m $=10^7$ fm, which is far beyond the range of the nuclear force.<br>So $F_n$ is almost zero while $F_e$ is still present.<br>Therefore $F_e\\gg F_n$. The option $F_e\\ll F_n$ would be true only inside a nucleus, at about 1 to 2 fm."
     },
     {
       "n": 23,
@@ -328,7 +328,7 @@
       "answer": 2,
       "img": "data/pyq/fig/2020-physics-q23.webp",
       "chapter": "Semiconductor Electronics",
-      "explanation": "The bottom NAND gate has a 0 input, so its output is always 1, giving Q = 1; feeding Q = 1 back with the top gate's input of 1 gives NAND(1,1) = 0, so P = 0."
+      "explanation": "NAND gate rule: the output is 0 only when both inputs are 1. If any input is 0, the output is 1.<br>Start with the bottom gate, because one of its inputs is 0.<br>Bottom gate: one input is 0, so its output is 1 whatever the other input is. So Q = 1.<br>Top gate: its inputs are 1 (given) and Q = 1 (feedback). Both inputs are 1, so its output is 0. So P = 0.<br>Result: P = 0, Q = 1"
     },
     {
       "n": 24,
@@ -341,7 +341,7 @@
       ],
       "answer": 2,
       "chapter": "Semiconductor Electronics",
-      "explanation": "A hole is simply the vacancy left in the covalent bonding structure when a valence electron leaves, which behaves like a positive charge carrier."
+      "explanation": "In a semiconductor crystal, neighbouring atoms are held together by covalent bonds, which are shared pairs of electrons.<br>When an electron gains enough energy, it breaks free from its bond and leaves an empty place. This vacancy is called a hole.<br>A nearby bond electron can move into the vacancy, so the hole shifts from place to place and behaves like a positive charge $+e$.<br>So a hole is a vacancy created when an electron leaves a covalent bond.<br>It is not the anti-particle of the electron. That is the positron, which is a real particle."
     },
     {
       "n": 25,
@@ -355,7 +355,7 @@
       "answer": 0,
       "img": "data/pyq/fig/2020-physics-q25.webp",
       "chapter": "Semiconductor Electronics",
-      "explanation": "With an ideal diode and no discharge path, the capacitor charges up to the peak value of the AC supply, $V_0=220\\sqrt2$ V."
+      "explanation": "220 V is the rms value of the a.c. supply. The peak value is $V_0=\\sqrt2\\,V_{rms}$.<br>A diode lets current flow in one direction only.<br>In the half cycle when the diode conducts, the capacitor charges until its voltage equals the peak value $V_0$.<br>After that, the supply voltage falls below the capacitor voltage. The diode is reverse biased and the capacitor has no path to discharge, so it stays at $V_0$.<br>$V=V_0=220\\sqrt2$ V"
     },
     {
       "n": 26,
@@ -370,7 +370,7 @@
       "img": "data/pyq/fig/2020-physics-q26.webp",
       "imgOpts": true,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Taking the wires at x=$-d$ and x=$+d$ (both currents out of the page), the field contributions point in opposite senses inside the gap: B(x) = $\\frac{\\mu_0I}{2\\pi}\\left[\\frac{1}{x+d}-\\frac{1}{d-x}\\right]$ for $-d \\lt x \\lt d$, which is $+\\infty$ just inside the left wire, 0 at the midpoint (x=0), and $-\\infty$ just inside the right wire. Outside the pair, the two contributions add instead of cancelling: for $x<-d$ the sum is entirely negative (0 to $-\\infty$), and for $x>d$ it is entirely positive ($+\\infty$ to 0). This asymmetric (odd-symmetric about the midpoint) pattern matches option (C), not (B), which has the wrong sign outside the wires, or the graphs symmetric about the midpoint, (A) and (D)."
+      "explanation": "Field of a long straight wire: $B=\\dfrac{\\mu_0I}{2\\pi r}$, where $r$ = distance from the wire. It becomes very large close to the wire.<br>Right hand rule for a current coming out of the page: the field is upward (+) on the right of the wire and downward (−) on its left.<br>Left of both wires: both fields are downward, so $B$ is negative.<br>Right of both wires: both fields are upward, so $B$ is positive.<br>Between the wires: the left wire gives an upward field and the right wire gives a downward field. So $B$ is $+\\infty$ close to the left wire, zero at the midpoint (equal and opposite fields), and $-\\infty$ close to the right wire.<br>This matches option (C). Option (B) has the wrong signs outside the wires. Options (A) and (D) are symmetric about the midpoint, but the field must change sign there."
     },
     {
       "n": 27,
@@ -383,7 +383,7 @@
       ],
       "answer": 3,
       "chapter": "Motion in a Straight Line",
-      "explanation": "Her speed is $L/20$, the escalator's speed is $L/30$; combined speed $=L/20+L/30=L/12$, so time $=12$ s."
+      "explanation": "Speed = distance $\\div$ time. Let the length of the escalator be $L$.<br>Speed of the girl on the stationary escalator $=\\dfrac{L}{20}$<br>Speed of the escalator $=\\dfrac{L}{30}$<br>When she walks on the moving escalator, the two speeds are in the same direction, so they add.<br>Total speed $=\\dfrac{L}{20}+\\dfrac{L}{30}=\\dfrac{3L+2L}{60}=\\dfrac{L}{12}$<br>Time $=\\dfrac{L}{L/12}=12$ sec"
     },
     {
       "n": 28,
@@ -396,7 +396,7 @@
       ],
       "answer": 0,
       "chapter": "Motion in a Plane",
-      "explanation": "Velocity of rain relative to woman $=(12\\text{ east},\\,12\\text{ down})$, i.e. it appears to come from $45^\\circ$ on the west side of vertical, so she must tilt the umbrella $45^\\circ$ towards the West."
+      "explanation": "She must hold the umbrella against the rain as it appears to her. This is the relative velocity: $\\vec v_{rw}=\\vec v_{rain}-\\vec v_{woman}$.<br>Rain: 12 ms$^{-1}$ downward. Woman: 12 ms$^{-1}$ towards west.<br>Subtracting a west velocity is the same as adding an east velocity. So to her, the rain has 12 ms$^{-1}$ downward and 12 ms$^{-1}$ towards east.<br>Angle with the vertical: $\\tan\\theta=\\dfrac{12}{12}=1$, so $\\theta=45^\\circ$<br>Rain that moves towards east comes from the west side, which is in front of her.<br>So she should hold the umbrella at $45^\\circ$ to the vertical, towards West."
     },
     {
       "n": 29,
@@ -409,7 +409,7 @@
       ],
       "answer": 0,
       "chapter": "Units and Measurements",
-      "explanation": "$\\dfrac{\\Delta\\rho}{\\rho}\\times100=\\dfrac{\\Delta m}{m}\\times100+2\\dfrac{\\Delta r}{r}\\times100+\\dfrac{\\Delta L}{L}\\times100=1+2(1)+1=4\\%$."
+      "explanation": "Density of a cylindrical wire: $\\rho=\\dfrac{m}{\\pi r^2L}$, where $m$ = mass, $r$ = radius, $L$ = length.<br>For the maximum error, percentage errors add, and each is multiplied by its power. The radius has power 2.<br>$\\dfrac{\\Delta\\rho}{\\rho}=\\dfrac{\\Delta m}{m}+2\\dfrac{\\Delta r}{r}+\\dfrac{\\Delta L}{L}$<br>Mass: $\\dfrac{0.003}{0.3}\\times100=1\\%$<br>Radius: $\\dfrac{0.005}{0.5}\\times100=1\\%$<br>Length: $\\dfrac{0.06}{6}\\times100=1\\%$<br>Total $=1+2(1)+1=4\\%$"
     },
     {
       "n": 30,
@@ -422,7 +422,7 @@
       ],
       "answer": 2,
       "chapter": "Work, Energy and Power",
-      "explanation": "$v=at$ and $P=Fv=(ma)(at)=ma^2t$, so $P\\propto t$."
+      "explanation": "Power delivered by a force: $P=Fv$, where $F$ = force and $v$ = velocity.<br>Newton's second law: $F=ma$. The acceleration $a$ is constant, so $F$ is constant.<br>The body starts from rest, so $v=u+at=at$.<br>$P=(ma)(at)=ma^2t$<br>$m$ and $a$ are constants, so $P\\propto t$."
     },
     {
       "n": 31,
@@ -436,7 +436,7 @@
       "answer": 1,
       "img": "data/pyq/fig/2020-physics-q31.webp",
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "By the perpendicular axis theorem $I_z=I_x+I_y=0.5$ kg m$^2$; radius of gyration $k=\\sqrt{I_z/m}=\\sqrt{0.5/2}=0.5$ m $=50$ cm."
+      "explanation": "Perpendicular axis theorem, for a flat plate in the X-Y plane: $I_z=I_x+I_y$. Here $I_z$ is the moment of inertia about the axis through O perpendicular to the plate.<br>$I_z=0.2+0.3=0.5$ kg m$^2$<br>Radius of gyration $k$ is defined by $I=mk^2$, so $k=\\sqrt{\\dfrac{I_z}{m}}$, where $m$ = mass.<br>$k=\\sqrt{\\dfrac{0.5}{2}}=\\sqrt{0.25}=0.5$ m<br>$k=50$ cm"
     },
     {
       "n": 32,
@@ -449,7 +449,7 @@
       ],
       "answer": 1,
       "chapter": "Laws of Motion",
-      "explanation": "The string tension alone supplies the required centripetal force, so the net force towards the centre is just T (which equals $mv^2/l$)."
+      "explanation": "Look at the real forces on the particle.<br>Its weight acts downward and the normal force from the table acts upward. These two cancel. The table is smooth, so there is no friction.<br>The only force left is the tension $T$, which acts along the string towards the centre.<br>So the net force towards the centre is $T$.<br>$\\dfrac{mv^2}{l}$ is not an extra force. It is the value of the centripetal force needed for the circle, and the tension supplies it: $T=\\dfrac{mv^2}{l}$. So it must not be added to $T$ or subtracted from it."
     },
     {
       "n": 33,
@@ -462,7 +462,7 @@
       ],
       "answer": 3,
       "chapter": "Mechanical Properties of Solids",
-      "explanation": "A perfectly rigid body undergoes no strain for any stress, so $Y=\\text{stress/strain}\\to\\infty$."
+      "explanation": "Young's modulus: $Y=\\dfrac{\\text{stress}}{\\text{strain}}$. Stress is force per unit area, and strain is change in length divided by original length.<br>A perfectly rigid body does not change its length at all, however large the force is. So its strain is 0.<br>$Y=\\dfrac{\\text{stress}}{0}$, which is infinite.<br>So Young's modulus of a perfect rigid body is infinity."
     },
     {
       "n": 34,
@@ -475,7 +475,7 @@
       ],
       "answer": 1,
       "chapter": "System of Particles and Rotational Motion",
-      "explanation": "Average angular velocity $=(0+10)/2=5$ rad/s, so angle turned $=5\\times5=25$ rad."
+      "explanation": "For uniform angular acceleration: $\\theta=\\left(\\dfrac{\\omega_0+\\omega}{2}\\right)t$, where $\\theta$ = angle turned, $\\omega_0$ = starting angular velocity, $\\omega$ = final angular velocity, $t$ = time.<br>The wheel starts from rest, so $\\omega_0=0$. Also $\\omega=10$ rad/s and $t=5$ s.<br>$\\theta=\\left(\\dfrac{0+10}{2}\\right)\\times5=5\\times5$<br>$\\theta=25$ rad<br>The formula already gives the angle in radians, so no factor of $\\pi$ is needed."
     },
     {
       "n": 35,
@@ -488,7 +488,7 @@
       ],
       "answer": 1,
       "chapter": "Mechanical Properties of Fluids",
-      "explanation": "By flotation, the submerged fraction equals $\\rho_{ice}/\\rho_{water}=0.917/1=0.917$."
+      "explanation": "Law of flotation: a floating body displaces water whose weight equals its own weight.<br>Let $V$ = total volume of the iceberg, $V_s$ = volume under water, $\\rho_i$ = density of ice, $\\rho_w$ = density of water.<br>Weight of ice = weight of displaced water: $\\rho_iVg=\\rho_wV_sg$<br>$\\dfrac{V_s}{V}=\\dfrac{\\rho_i}{\\rho_w}$<br>Density of water is 1 g cm$^{-3}$, so $\\dfrac{V_s}{V}=\\dfrac{0.917}{1}=0.917$"
     },
     {
       "n": 36,
@@ -501,7 +501,7 @@
       ],
       "answer": 2,
       "chapter": "Gravitation",
-      "explanation": "For small heights/depths, $g_h=g(1-2h/R)$ and $g_d=g(1-d/R)$; equating gives $d=2h=20$ km."
+      "explanation": "Let $g$ = acceleration due to gravity at the surface and $R$ = radius of the earth (about 6400 km).<br>At a small height $h$: $g_h=g\\left(1-\\dfrac{2h}{R}\\right)$<br>At a depth $d$: $g_d=g\\left(1-\\dfrac{d}{R}\\right)$<br>The height formula can be used because 10 km is very small compared with $R$.<br>Both values equal $x$, so $1-\\dfrac{2h}{R}=1-\\dfrac{d}{R}$<br>$d=2h=2\\times10=20$ km"
     },
     {
       "n": 48,
@@ -514,7 +514,7 @@
       ],
       "answer": 3,
       "chapter": "Dual Nature of Radiation and Matter",
-      "explanation": "$eV=\\tfrac12mv^2 \\Rightarrow v=\\sqrt{2eV/m}=\\sqrt{2(1.6\\times10^{-19})(1200)/9.11\\times10^{-31}}\\approx2.1\\times10^7$ ms$^{-1}$."
+      "explanation": "Energy conservation: the work done by the electric field becomes kinetic energy of the electron.<br>$eV=\\dfrac12mv^2$, where $e=1.6\\times10^{-19}$ C is its charge, $V$ = anode potential, $m=9.1\\times10^{-31}$ kg is its mass, $v$ = its speed.<br>$v=\\sqrt{\\dfrac{2eV}{m}}$<br>$2eV=2\\times1.6\\times10^{-19}\\times1200=3.84\\times10^{-16}$ J<br>$v=\\sqrt{\\dfrac{3.84\\times10^{-16}}{9.1\\times10^{-31}}}=\\sqrt{4.2\\times10^{14}}$<br>$v\\approx2.1\\times10^7$ ms$^{-1}$"
     },
     {
       "n": 49,
@@ -527,7 +527,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "$R=\\rho L/A$ is largest when the current path (length) is the longest and the cross-section is smallest, i.e. when connected across the $1\\times\\tfrac12$ cm faces, making the 10 cm dimension the length."
+      "explanation": "Resistance: $R=\\dfrac{\\rho l}{A}$, where $\\rho$ = resistivity of the metal, $l$ = length along the current, $A$ = area of the face through which the current enters.<br>$R$ is maximum when $l$ is largest and $A$ is smallest.<br>Across the $1\\times\\frac12$ cm faces: $l=10$ cm, $A=\\frac12$ cm$^2$, so $\\dfrac{l}{A}=20$ cm$^{-1}$<br>Across the $10\\times\\frac12$ cm faces: $l=1$ cm, $A=5$ cm$^2$, so $\\dfrac{l}{A}=0.2$ cm$^{-1}$<br>Across the $10\\times1$ cm faces: $l=\\frac12$ cm, $A=10$ cm$^2$, so $\\dfrac{l}{A}=0.05$ cm$^{-1}$<br>So the resistance is maximum when the battery is connected across the $1$ cm $\\times\\frac12$ cm faces."
     },
     {
       "n": 50,
@@ -540,7 +540,7 @@
       ],
       "answer": 3,
       "chapter": "Current Electricity",
-      "explanation": "$V=E-Ir=12-80\\times0.02=10.4$ V."
+      "explanation": "Terminal voltage of a cell that is giving current: $V=E-Ir$.<br>Here $E$ = emf, $I$ = current, $r$ = internal resistance. The part $Ir$ is the voltage lost inside the battery.<br>$Ir=80\\times2\\times10^{-2}=1.6$ V<br>$V=12-1.6=10.4$ V"
     },
     {
       "n": 51,
@@ -553,7 +553,7 @@
       ],
       "answer": 1,
       "chapter": "Electrostatic Potential and Capacitance",
-      "explanation": "Charging a soap bubble adds an outward electrostatic pressure $\\sigma^2/2\\varepsilon_0$ on the surface, so to maintain equilibrium the bubble expands, i.e. its radius increases."
+      "explanation": "Like charges repel each other.<br>When a soap bubble is charged, the charge spreads over its surface. Every part of the surface is pushed outward by the rest of the charge.<br>This outward electrostatic pressure is $\\dfrac{\\sigma^2}{2\\varepsilon_0}$, where $\\sigma$ = charge per unit area and $\\varepsilon_0$ = permittivity of free space.<br>The extra outward push makes the bubble expand until the forces balance again. So its radius increases.<br>The pressure depends on $\\sigma^2$, so the radius increases for both positive and negative charge."
     },
     {
       "n": 52,
@@ -566,7 +566,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "$280\\,\\Omega=28\\times10^1$: Red(2)-Grey(8)-Brown($\\times10^1$), and $\\pm10\\%$ is Silver."
+      "explanation": "In a four band resistor, bands 1 and 2 give the first two digits, band 3 gives the power of 10, and band 4 gives the tolerance.<br>Digit code: Black 0, Brown 1, Red 2, Orange 3, Yellow 4, Green 5, Blue 6, Violet 7, Grey 8, White 9. Tolerance: Gold 5%, Silver 10%.<br>$0.28\\,\\text{k}\\Omega=280\\,\\Omega=28\\times10^1\\,\\Omega$<br>First digit 2 is Red. Second digit 8 is Grey. Multiplier $10^1$ is Brown. Tolerance $\\pm10\\%$ is Silver.<br>So the code is Red, Grey, Brown, Silver."
     },
     {
       "n": 53,
@@ -579,7 +579,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "For a cube of equal resistors R, the resistance between diagonally opposite corners is the standard result $\\dfrac{5}{6}R=\\dfrac{5}{6}\\,\\Omega$."
+      "explanation": "Let a current $I$ enter at corner A and leave at the opposite corner B. Each edge has $R=1\\,\\Omega$. Use symmetry to divide the current.<br>At A, three identical edges meet, so each carries $\\dfrac{I}{3}$.<br>At the next corner, each current divides equally into two edges, so each carries $\\dfrac{I}{6}$.<br>At B, three edges join again, so each carries $\\dfrac{I}{3}$.<br>Go from A to B along any three edges and add the voltage drops: $V=\\dfrac{I}{3}R+\\dfrac{I}{6}R+\\dfrac{I}{3}R=\\dfrac{5}{6}IR$<br>$R_{eq}=\\dfrac{V}{I}=\\dfrac{5}{6}R=\\dfrac{5}{6}\\,\\Omega$<br>Quick way: remember $\\dfrac56R$ for the main diagonal of a cube."
     },
     {
       "n": 54,
@@ -592,7 +592,7 @@
       ],
       "answer": 1,
       "chapter": "Current Electricity",
-      "explanation": "Potential gradient $=10/500=0.02$ V/cm; emf $=0.02\\times200=4$ V."
+      "explanation": "Potentiometer principle: along a uniform wire carrying a steady current, the potential drop is proportional to length. So $E=kl$, where $k$ = potential gradient (volt per cm) and $l$ = balancing length.<br>The battery has no internal resistance, so the full 10 V is across the 5 m wire.<br>$k=\\dfrac{10\\text{ V}}{500\\text{ cm}}=0.02$ V/cm<br>$E=0.02\\times200=4$ V"
     },
     {
       "n": 55,
@@ -606,7 +606,7 @@
       "answer": 3,
       "img": "data/pyq/fig/2020-physics-q55.webp",
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "The $\\tfrac34$ circular arc contributes $\\tfrac34\\left(\\dfrac{\\mu_0I}{2r}\\right)=\\dfrac{3\\mu_0I}{8r}$ and the lower straight semi-infinite wire, at distance r from O, contributes $\\dfrac{\\mu_0I}{4\\pi r}$. The upper straight wire lies on the line through O, so it contributes nothing. Both non-zero fields point into the page, so they add at O, giving option (D)."
+      "explanation": "Add the fields at O due to the three parts of the wire.<br>Arc: a full circle gives $\\dfrac{\\mu_0I}{2r}$ at its centre, so a $\\frac34$ circle gives $\\dfrac34\\times\\dfrac{\\mu_0I}{2r}=\\dfrac38\\dfrac{\\mu_0I}{r}$<br>Lower straight part: it is a long wire that starts at the point directly below O and goes to one side only. It gives half the field of an infinite wire: $\\dfrac12\\times\\dfrac{\\mu_0I}{2\\pi r}=\\dfrac{\\mu_0I}{4\\pi r}$<br>Upper straight part: its line passes through O, so it gives zero field at O.<br>Direction: by the right hand rule, the clockwise arc and the lower wire both give a field into the page, so the two fields add.<br>$B=\\dfrac38\\dfrac{\\mu_0I}{r}+\\dfrac{\\mu_0I}{4\\pi r}$, which is option (D)."
     },
     {
       "n": 56,
@@ -619,7 +619,7 @@
       ],
       "answer": 2,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Since $\\vec r$ here points from the origin (field point) to the source, the vector from source to field point is $-\\vec r$; the Biot-Savart law $\\dfrac{\\mu_0 i}{4\\pi}\\dfrac{d\\vec l\\times(-\\vec r)}{r^3}$ simplifies to $\\dfrac{\\mu_0i}{4\\pi}\\dfrac{\\vec r\\times d\\vec l}{r^3}$."
+      "explanation": "Biot-Savart law: $d\\vec B=\\dfrac{\\mu_0i}{4\\pi}\\dfrac{d\\vec l\\times\\vec R}{R^3}$, where $\\vec R$ is the vector from the current element to the point where the field is needed.<br>Here $\\vec r$ goes from the origin to the element. The field is needed at the origin, so $\\vec R=-\\vec r$.<br>$d\\vec B=\\dfrac{\\mu_0i}{4\\pi}\\dfrac{d\\vec l\\times(-\\vec r)}{r^3}$<br>Changing the order of a cross product changes its sign: $-(d\\vec l\\times\\vec r)=\\vec r\\times d\\vec l$<br>$d\\vec B=\\dfrac{\\mu_0i}{4\\pi}\\dfrac{\\vec r\\times d\\vec l}{r^3}$<br>Option (B) is tempting, but it takes $\\vec r$ from the element to the point, which is the opposite direction here."
     },
     {
       "n": 57,
@@ -633,7 +633,7 @@
       "answer": 0,
       "img": "data/pyq/fig/2020-physics-q57.webp",
       "chapter": "Current Electricity",
-      "explanation": "Slope $=I/V=1/R=A/(\\rho L)$; increasing the length L increases R and hence decreases the slope, so option (A) is correct (higher temperature or a higher-resistivity steel wire increases R and makes the slope less, and a larger area decreases R and makes the slope more, so B, C and D are wrong)."
+      "explanation": "The graph has $I$ on the vertical axis and $V$ on the horizontal axis, so slope $=\\dfrac{I}{V}=\\dfrac1R$ (Ohm's law).<br>Resistance of a wire: $R=\\dfrac{\\rho L}{A}$, where $\\rho$ = resistivity, $L$ = length, $A$ = area of cross-section.<br>So slope $=\\dfrac{A}{\\rho L}$<br>If $L$ is increased, the slope becomes less. Option (A) is correct.<br>(B) is wrong: at higher temperature the resistivity of copper increases, so the slope is less.<br>(C) is wrong: steel has a higher resistivity than copper, so the slope is less.<br>(D) is wrong: a larger area $A$ makes the slope more."
     },
     {
       "n": 58,
@@ -646,7 +646,7 @@
       ],
       "answer": 3,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Exit K.E. in a cyclotron $\\propto q^2/m$; taking proton as 1 unit, deuteron gives $\\tfrac{1^2}{2}=0.5$ and alpha gives $\\tfrac{2^2}{4}=1$, so the deuteron gains the minimum K.E."
+      "explanation": "In a cyclotron the magnetic force gives the circular motion: $qvB=\\dfrac{mv^2}{R}$, so $v=\\dfrac{qBR}{m}$.<br>Here $q$ = charge, $m$ = mass, $B$ = magnetic field, $R$ = radius at the exit.<br>K.E. $=\\dfrac12mv^2=\\dfrac{q^2B^2R^2}{2m}$<br>$B$ and $R$ are the same for all, so K.E. $\\propto\\dfrac{q^2}{m}$. Take the proton charge and mass as 1 unit.<br>Proton ($q=1,m=1$): $\\dfrac{1^2}{1}=1$<br>Deuteron ($q=1,m=2$): $\\dfrac{1^2}{2}=0.5$<br>$\\alpha$-particle ($q=2,m=4$): $\\dfrac{2^2}{4}=1$<br>The deuteron has the smallest value, so it gains the minimum K.E."
     },
     {
       "n": 59,
@@ -659,7 +659,7 @@
       ],
       "answer": 2,
       "chapter": "Magnetism and Matter",
-      "explanation": "By Curie's law $M\\propto B/T$: $M_2=8\\times\\dfrac{0.2}{0.6}\\times\\dfrac{4}{16}=\\dfrac{2}{3}$ Am$^{-1}$."
+      "explanation": "Curie's law for a paramagnetic material: $M=C\\dfrac{B}{T}$, where $M$ = magnetization, $B$ = external magnetic field, $T$ = temperature in kelvin, $C$ = a constant for the sample.<br>For the same sample: $\\dfrac{M_2}{M_1}=\\dfrac{B_2}{B_1}\\times\\dfrac{T_1}{T_2}$<br>$\\dfrac{M_2}{8}=\\dfrac{0.2}{0.6}\\times\\dfrac{4}{16}=\\dfrac13\\times\\dfrac14=\\dfrac{1}{12}$<br>$M_2=\\dfrac{8}{12}=\\dfrac23$ Am$^{-1}$"
     },
     {
       "n": 60,
@@ -674,7 +674,7 @@
       "img": "data/pyq/fig/2020-physics-q60.webp",
       "imgOpts": true,
       "chapter": "Moving Charges and Magnetism",
-      "explanation": "Inside the wire $B\\propto r$ (linear increase, by Ampere's law for enclosed current), and outside $B\\propto 1/r$; the field peaks at $r=R$, matching option (D)."
+      "explanation": "Ampere's law for a circle of radius $r$ around the axis: $B\\times2\\pi r=\\mu_0I_{enc}$, where $I_{enc}$ = current passing inside that circle.<br>Inside the wire ($r \\lt R$): the current is uniform, so $I_{enc}=I\\dfrac{\\pi r^2}{\\pi R^2}=\\dfrac{Ir^2}{R^2}$<br>$B=\\dfrac{\\mu_0Ir}{2\\pi R^2}$, so $B\\propto r$. This is a straight line from zero.<br>Outside the wire ($r \\gt R$): $I_{enc}=I$, so $B=\\dfrac{\\mu_0I}{2\\pi r}$ and $B\\propto\\dfrac1r$. This is a falling curve.<br>At the surface ($r=R$), $B$ is maximum.<br>So the graph rises as a straight line up to $r=R$ and then falls as a $\\dfrac1r$ curve, which is option (D)."
     }
   ]
 }

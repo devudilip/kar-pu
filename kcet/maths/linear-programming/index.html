@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$p=q$</li><li>$p=2q$</li><li>$q=2p$</li><li>$q=3p$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $q=3p$</p>
-<div>Equal $z$ at both points: $15p+15q=0\cdot p+20q \Rightarrow 15p=5q \Rightarrow q=3p$.</div>
+<div>Rule: the maximum occurs at two corner points only when $z=px+qy$ has the same value at both.<br>At $(15,15)$: $z=15p+15q$.<br>At $(0,20)$: $z=p(0)+q(20)=20q$.<br>Make them equal: $15p+15q=20q$.<br>So $15p=5q$, which gives $q=3p$.<br>Check with $p=1,q=3$: $z$ is $30, 20, 60, 60$ at $(0,10),(5,5),(15,15),(0,20)$. The maximum 60 is at both required points.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>Statement (I) is true, Statement (II) is true</li><li>Statement (I) is true, Statement (II) is false</li><li>Both Statements (I) and (II) are false</li><li>Statement (I) is false, Statement (II) is true</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> Statement (I) is true, Statement (II) is true</p>
-<div>Both statements are standard definitions in linear programming and are true.</div>
+<div>A linear programming problem (LPP) asks for the maximum or minimum of a quantity under given conditions.<br>The objective function is the quantity $Z = ax + by$ to be maximised or minimised. It has only first powers of $x$ and $y$, so it is always linear. Statement (I) is true.<br>The conditions on the variables, such as $x + y \leq 40$, are linear inequalities or equations. They limit the values of $x$ and $y$, so they are called constraints. Statement (II) is true.<br>Both statements are true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>Only (0, 2)</li><li>Only (3, 0)</li><li>The mid-point of the line segment joining the points (0, 2) and (3, 0)</li><li>Any point on the line segment joining the points (0, 2) and (3, 0)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> Any point on the line segment joining the points (0, 2) and (3, 0)</p>
-<div>$z(0,2)=12$ and $z(3,0)=12$ are equal, so the line $z=12$ is parallel to the edge joining these two corner points; the minimum is attained at every point of that segment.</div>
+<div>Corner point rule: the minimum of $z$ over the feasible region occurs at a corner point. If two adjacent corners give the same minimum, every point on the segment joining them also gives it.<br>Find $z=4x+6y$ at each corner:<br>$(0,2)$: $z=0+12=12$<br>$(3,0)$: $z=12+0=12$<br>$(6,0)$: $z=24$<br>$(6,8)$: $z=24+48=72$<br>$(0,5)$: $z=30$<br>The least value 12 occurs at both $(0,2)$ and $(3,0)$. So the minimum occurs at any point on the line segment joining them, not only at the ends or the mid-point.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>(2, 72), (40, 15), (15, 20)</li><li>(0, 23), (40, 15), (2, 72)</li><li>(2, 72), (15, 20), (0, 23)</li><li>(2, 72), (40, 15), (115, 0)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> (2, 72), (40, 15), (15, 20)</p>
-<div>Solving the calcium, iron and cholesterol constraints pairwise gives the feasible region's corner points as (2, 72), (40, 15) and (15, 20), the standard result for this diet LPP.</div>
+<div>Corner points are where two boundary lines meet and all the other conditions also hold. Let $x$ and $y$ be the number of packets of X and Y.<br>Calcium: $12x+3y\ge240$, or $4x+y\ge80$<br>Iron: $4x+20y\ge460$, or $x+5y\ge115$<br>Cholesterol: $6x+4y\le300$, or $3x+2y\le150$<br>Calcium and cholesterol lines: put $y=80-4x$ in $3x+2y=150$. Then $160-5x=150$, so the point is $(2,72)$<br>Iron and cholesterol lines: put $x=115-5y$ in $3x+2y=150$. Then $345-13y=150$, so the point is $(40,15)$<br>Calcium and iron lines: put $y=80-4x$ in $x+5y=115$. Then $400-19x=115$, so the point is $(15,20)$<br>Other options fail: $(0,23)$ gives only 69 units of calcium, and $(115,0)$ gives 690 units of cholesterol.<br>Corner points: $(2,72)$, $(40,15)$, $(15,20)$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>p = 2q</li><li>$p=\dfrac{q}{2}$</li><li>p = 3q</li><li>p = q</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $p=\dfrac{q}{2}$</p>
-<div>Equal minimum values at both points require $3p=p+q\Rightarrow 2p=q\Rightarrow p=q/2$.</div>
+<div>If the minimum of $z$ occurs at two corner points, then $z$ has the same value at both of them.<br>At $(3,0)$: $z=p(3)+q(0)=3p$.<br>At $(1,1)$: $z=p+q$.<br>Set them equal: $3p=p+q$, so $2p=q$.<br>Hence $p=\dfrac{q}{2}$.<br>Check the third corner: at $(0,3)$, $z=3q=6p$, which is more than $3p$. So the minimum is at the other two points.</div>
 </div></details>
 </article>
 </section>

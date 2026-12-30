@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>a - iii, b - i, c - ii, d - iv</li><li>a - iii, b - ii, c - iv, d - i</li><li>a - iii, b - i, c - iv, d - ii</li><li>a - iii, b - iv, c - i, d - ii</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> a - iii, b - i, c - iv, d - ii</p>
-<div>a is a rectangular matrix (iii), b ($A'=A$) is a symmetric matrix (i), c (equal diagonal entries) is a scalar matrix (iv), and d (both symmetric and skew-symmetric) must be the null matrix (ii): a-iii, b-i, c-iv, d-ii.</div>
+<div>Use the definition of each matrix ($A'$ is the transpose of $A$, with rows and columns interchanged).<br>a) Not square means the number of rows and columns are different. This is a rectangular matrix (iii).<br>b) $A'=A$ is the definition of a symmetric matrix (i).<br>c) A diagonal matrix with all diagonal elements equal is a scalar matrix (iv).<br>d) Symmetric means $A'=A$ and skew symmetric means $A'=-A$. Both together give $A=-A$, so $2A=O$ and $A=O$. This is the null matrix (ii).<br>Answer: a - iii, b - i, c - iv, d - ii.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>I - A</li><li>A - I</li><li>I + A</li><li>-I - A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> I - A</p>
-<div>$(I-A)^2=I-2A+A^2=I-A$, which is idempotent, so $(I-A)^3=(I-A)(I-A)^2=(I-A)(I-A)=I-A$.</div>
+<div>Facts: $I$ is the identity matrix, so $I^2 = I$ and $IA = AI = A$. We are given $A^2 = A$.<br>First find the square: $(I - A)^2 = I - 2A + A^2$.<br>Put $A^2 = A$: $(I - A)^2 = I - 2A + A = I - A$.<br>Now the cube: $(I - A)^3 = (I - A)^2(I - A)$<br>$= (I - A)(I - A) = (I - A)^2$<br>$= I - A$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>7A-I</li><li>7A</li><li>7A+I</li><li>I-7A</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 7A+I</p>
-<div>$(I+A)^3=I+3A+3A^2+A^3$. Since $A^2=A$ (and hence $A^3=A$), this equals $I+3A+3A+A=I+7A$.</div>
+<div>Use $(a+b)^3=a^3+3a^2b+3ab^2+b^3$. It works here because the identity matrix $I$ satisfies $IA=AI=A$.<br>$(I+A)^3=I+3A+3A^2+A^3$.<br>Given $A^2=A$.<br>Then $A^3=A^2\cdot A=A\cdot A=A^2=A$.<br>So $(I+A)^3=I+3A+3A+A=7A+I$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>x = -4, y = -3</li><li>x = 4, y = 3</li><li>x = -4, y = 3</li><li>x = 4, y = -3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> x = 4, y = 3</p>
-<div>$3x+y=15$ and $2x-y=5$. Adding: $5x=20 \Rightarrow x=4$, then $y=15-12=3$.</div>
+<div>Rule: two matrices are equal only when their matching entries are equal.<br>The left side is $\begin{bmatrix}3x+y\\2x-y\end{bmatrix}$.<br>First row: $3x + y = 15$<br>Second row: $2x - y = 5$<br>Add the two equations: $5x = 20$, so $x = 4$.<br>Put $x = 4$ in the first: $12 + y = 15$, so $y = 3$.<br>Answer: $x = 4, y = 3$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>$a^2I + a^{n-1}b\,A$</li><li>$a^nI + na^nb\,A$</li><li>$a^nI + n\cdot a^{n-1}b\cdot A$</li><li>$a^nI + b^nA$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $a^nI + n\cdot a^{n-1}b\cdot A$</p>
-<div>Since $A^2=0$, the binomial expansion of $(aI+bA)^n$ truncates after the linear term: $a^nI + na^{n-1}bA$.</div>
+<div>Find $A^2$ first. $A^2=\begin{bmatrix}0&1\\0&0\end{bmatrix}\begin{bmatrix}0&1\\0&0\end{bmatrix}=\begin{bmatrix}0&0\\0&0\end{bmatrix}$<br>So $A^2=0$, and every higher power $A^3,A^4,\dots$ is also 0.<br>The binomial theorem can be used here because $I$ and $A$ commute ($IA=AI=A$):<br>$(aI+bA)^n=(aI)^n+n(aI)^{n-1}(bA)+\text{terms with }A^2,A^3,\dots$<br>All the terms after the second are 0. Also $I^n=I$.<br>$(aI+bA)^n=a^nI+n\cdot a^{n-1}b\cdot A$</div>
 </div></details>
 </article>
 </section>

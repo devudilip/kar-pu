@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>Determinant is a square matrix.</li><li>Determinant is a number associated to a matrix.</li><li>Determinant is a unique number associated to a square matrix.</li><li>Determinant is not defined for a square matrix.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> Determinant is a unique number associated to a square matrix.</p>
-<div>A determinant is a unique real number associated with every square matrix.</div>
+<div>Definition: to every square matrix $A$ we can associate one unique number, called its determinant, written $|A|$ or $\det A$.<br>Example: for $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$, $|A|=1(4)-2(3)=-2$, which is a single number.<br>So a determinant is a number, not a matrix. This rules out the first option.<br>It exists only for square matrices. The second option says "a matrix" without saying square, so it is not fully correct.<br>The correct statement is that a determinant is a unique number associated to a square matrix.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>$\pm 2$</li><li>$\pm 3$</li><li>-5</li><li>-4</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\pm 3$</p>
-<div>$|A|^3=125 \Rightarrow |A|=5$; $k^2-4=5\Rightarrow k=\pm3$.</div>
+<div>Property: $|A^n| = |A|^n$, where $|A|$ is the determinant of A.<br>$|A^3| = |A|^3 = 125 = 5^3$, so $|A| = 5$.<br>For a $2 \times 2$ matrix, $\begin{vmatrix}a&b\\c&d\end{vmatrix} = ad - bc$.<br>$|A| = k \times k - 2 \times 2 = k^2 - 4$.<br>$k^2 - 4 = 5$, so $k^2 = 9$.<br>$k = \pm 3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>-1</li><li>0</li><li>3</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 0</p>
-<div>Expanding the determinant gives $f(x)=-x^2\cos x+x\sin x$, so $\dfrac{f(x)}{x^2}=-\cos x+\dfrac{\sin x}{x}\to -1+1=0$ as $x\to0$.</div>
+<div>Expand the determinant along the first row, with signs $+,-,+$.<br>First term: $\cos x\,(x\cdot x-2x\cdot x)=-x^2\cos x$.<br>Second term: $-x\,(2\sin x\cdot x-2x\cdot\sin x)=0$.<br>Third term: $1\,(2\sin x\cdot x-x\cdot\sin x)=x\sin x$.<br>So $f(x)=-x^2\cos x+x\sin x$.<br>Divide by $x^2$: $\dfrac{f(x)}{x^2}=-\cos x+\dfrac{\sin x}{x}$.<br>As $x\to0$, $\cos x\to1$ and the standard limit gives $\dfrac{\sin x}{x}\to1$. So the limit is $-1+1=0$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -156,7 +156,7 @@
 <ol class="opts" type="A"><li>-4</li><li>4</li><li>6</li><li>-6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 4</p>
-<div>$|A|=0 \Rightarrow (2-k)(3-k)-2=0 \Rightarrow k^2-5k+4=0 \Rightarrow k^2-5k=-4$. So $5k-k^2 = 4$.</div>
+<div>A singular matrix is one whose determinant is $0$.<br>For a $2\times2$ matrix, $\begin{vmatrix}a & b\\c & d\end{vmatrix} = ad - bc$.<br>$|A| = (2-k)(3-k) - 2 \times 1 = 0$<br>$6 - 5k + k^2 - 2 = 0$<br>$k^2 - 5k + 4 = 0$<br>Move the $k$ terms to the other side: $5k - k^2 = 4$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>$-2021$</li><li>$(2021)^2$</li><li>$-(2021)^2$</li><li>$4042$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $-(2021)^2$</p>
-<div>$|A_n| = (1-n)^2 - n^2 = 1-2n$. Summing n=1 to 2021: $2021 - 2\cdot\frac{2021\cdot2022}{2} = 2021 - 2021\cdot2022 = -(2021)^2$.</div>
+<div>For a $2\times2$ matrix with rows $(a, b)$ and $(c, d)$, the determinant is $ad-bc$.<br>$|A_n|=(1-n)^2-n^2=1-2n+n^2-n^2=1-2n$<br>Add these from $n=1$ to $n=2021$: sum $=2021-2(1+2+\dots+2021)$<br>Sum of the first $N$ natural numbers is $\frac{N(N+1)}{2}$, so $1+2+\dots+2021=\frac{2021\times2022}{2}$<br>Sum $=2021-2021\times2022=2021(1-2022)$<br>$=2021\times(-2021)=-(2021)^2$</div>
 </div></details>
 </article>
 </section>

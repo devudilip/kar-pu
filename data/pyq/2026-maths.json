@@ -17,7 +17,7 @@
       ],
       "answer": 0,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "Each term is $\\tan^{-1}(k+1)-\\tan^{-1}(k)$, so the sum telescopes to $\\tan^{-1}(n+1)-\\tan^{-1}(1)=\\tan^{-1}\\left(\\dfrac{n}{n+2}\\right)$."
+      "explanation": "Formula: $\\tan^{-1}a-\\tan^{-1}b=\\tan^{-1}\\left(\\dfrac{a-b}{1+ab}\\right)$ for positive $a,b$.<br>General term: put $a=k+1$, $b=k$. Then $a-b=1$, so $\\tan^{-1}\\left(\\dfrac{1}{1+k(k+1)}\\right)=\\tan^{-1}(k+1)-\\tan^{-1}k$.<br>Write the sum for $k=1$ to $n$: $(\\tan^{-1}2-\\tan^{-1}1)+(\\tan^{-1}3-\\tan^{-1}2)+\\cdots+(\\tan^{-1}(n+1)-\\tan^{-1}n)$.<br>The middle terms cancel in pairs. What is left is $\\tan^{-1}(n+1)-\\tan^{-1}1$.<br>Use the formula again: $\\tan^{-1}\\left(\\dfrac{(n+1)-1}{1+(n+1)\\cdot1}\\right)=\\tan^{-1}\\left(\\dfrac{n}{n+2}\\right)$."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 3,
       "chapter": "Linear Programming",
-      "explanation": "Equal $z$ at both points: $15p+15q=0\\cdot p+20q \\Rightarrow 15p=5q \\Rightarrow q=3p$."
+      "explanation": "Rule: the maximum occurs at two corner points only when $z=px+qy$ has the same value at both.<br>At $(15,15)$: $z=15p+15q$.<br>At $(0,20)$: $z=p(0)+q(20)=20q$.<br>Make them equal: $15p+15q=20q$.<br>So $15p=5q$, which gives $q=3p$.<br>Check with $p=1,q=3$: $z$ is $30, 20, 60, 60$ at $(0,10),(5,5),(15,15),(0,20)$. The maximum 60 is at both required points."
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 3,
       "chapter": "Linear Programming",
-      "explanation": "When the maximum occurs at two corner points, it occurs at every point of the line segment joining them, giving infinitely many optimal points."
+      "explanation": "Fact (LPP): if the objective function $Z=ax+by$ has the same maximum value at two corner points, it has that value at every point of the line segment joining them.<br>Reason: both corner points lie on the same line $ax+by=Z_{max}$, so the whole segment between them lies on that line too.<br>The feasible region is convex, so every point of this segment is also a feasible point.<br>A line segment has infinitely many points, so $Z_{max}$ occurs at infinitely many points, not only at the 2 corner points."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 3,
       "chapter": "Probability",
-      "explanation": "The only even prime is 2. P(2 on each die) $=\\dfrac{1}{6}\\times\\dfrac{1}{6}=\\dfrac{1}{36}$."
+      "explanation": "Fact: a prime number has exactly two factors, 1 and itself. The only even prime is 2.<br>So both dice must show 2.<br>For one die, $P(2)=\\dfrac{\\text{favourable outcomes}}{\\text{total outcomes}}=\\dfrac16$.<br>The two dice are independent (one does not affect the other), so multiply: $P(A\\cap B)=P(A)\\times P(B)$.<br>$P(2\\text{ on both})=\\dfrac16\\times\\dfrac16=\\dfrac{1}{36}$.<br>Quick check: only $(2,2)$ is favourable out of 36 outcomes."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 3,
       "chapter": "Probability",
-      "explanation": "P(neither) $=(1-\\tfrac14)(1-\\tfrac13)=\\tfrac34\\times\\tfrac23=\\tfrac12$."
+      "explanation": "Complement rule: $P(\\text{not }A)=1-P(A)$.<br>Man not alive after 20 years: $1-\\dfrac14=\\dfrac34$.<br>Wife not alive after 20 years: $1-\\dfrac13=\\dfrac23$.<br>The two events are taken as independent (one does not affect the other), so multiply the probabilities.<br>$P(\\text{neither})=\\dfrac34\\times\\dfrac23=\\dfrac{6}{12}=\\dfrac12$."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 3,
       "chapter": "Differential Equations",
-      "explanation": "Writing as $\\dfrac{dy}{dx}-\\dfrac{x}{1-x^2}y=\\dfrac{1}{1-x^2}$, I.F. $=e^{\\int -\\frac{x}{1-x^2}dx}=e^{\\frac12\\ln(1-x^2)}=\\sqrt{1-x^2}$."
+      "explanation": "Formula: for a linear equation $\\dfrac{dy}{dx}+Py=Q$ ($P,Q$ are functions of $x$), the integrating factor is I.F. $=e^{\\int P\\,dx}$.<br>Divide the given equation by $(1-x^2)$: $\\dfrac{dy}{dx}-\\dfrac{x}{1-x^2}y=\\dfrac{1}{1-x^2}$.<br>So $P=-\\dfrac{x}{1-x^2}$.<br>Put $t=1-x^2$, so $dt=-2x\\,dx$ and $-x\\,dx=\\dfrac{dt}{2}$.<br>$\\int P\\,dx=\\dfrac12\\int\\dfrac{dt}{t}=\\dfrac12\\log(1-x^2)=\\log\\sqrt{1-x^2}$.<br>I.F. $=e^{\\log\\sqrt{1-x^2}}=\\sqrt{1-x^2}$, because $e^{\\log m}=m$."
     },
     {
       "n": 7,
@@ -95,7 +95,7 @@
       ],
       "answer": 2,
       "chapter": "Probability",
-      "explanation": "$P(L)=\\tfrac14(0.24+0.09+0.17+0.22)=\\tfrac14(0.72)=0.18$. By Bayes' theorem, $P(A|L)=\\dfrac{\\tfrac14(0.24)}{0.18}=\\dfrac{0.06}{0.18}=\\dfrac13$."
+      "explanation": "We need $P(A|L)$, the probability that both parents are left handed when we know the child is left handed.<br>Bayes' theorem: $P(A|L)=\\dfrac{P(A)P(L|A)}{P(L)}$.<br>Total probability: $P(L)=P(A)P(L|A)+P(B)P(L|B)+P(C)P(L|C)+P(D)P(L|D)$.<br>$P(L)=\\dfrac14(0.24+0.09+0.17+0.22)=\\dfrac14(0.72)=0.18$.<br>$P(A)P(L|A)=\\dfrac14(0.24)=0.06$.<br>$P(A|L)=\\dfrac{0.06}{0.18}=\\dfrac13$.<br>Quick way: all four cases have equal probability $\\dfrac14$, so it cancels and the answer is $\\dfrac{24}{24+9+17+22}=\\dfrac{24}{72}=\\dfrac13$."
     },
     {
       "n": 8,
@@ -108,7 +108,7 @@
       ],
       "answer": 0,
       "chapter": "Trigonometric Functions",
-      "explanation": "Product of roots $=1 \\Rightarrow \\tan(\\alpha+\\beta)\\tan(\\alpha-\\beta)=1 \\Rightarrow (\\alpha+\\beta)+(\\alpha-\\beta)=90^\\circ \\Rightarrow \\alpha=45^\\circ$. Sum of roots $=4$ then gives $\\tan\\beta=1/\\sqrt3 \\Rightarrow \\beta=30^\\circ$."
+      "explanation": "Quadratic formula: the roots of $at^2+bt+c=0$ are $t=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.<br>Here $t=\\tan\\theta$, so $\\tan\\theta=\\dfrac{4\\pm\\sqrt{16-4}}{2}=2\\pm\\sqrt3$.<br>Standard values: $\\tan75^\\circ=2+\\sqrt3$ and $\\tan15^\\circ=2-\\sqrt3$.<br>The larger angle is $\\alpha+\\beta=75^\\circ$ and the smaller is $\\alpha-\\beta=15^\\circ$.<br>Add: $2\\alpha=90^\\circ$, so $\\alpha=45^\\circ$.<br>Subtract: $2\\beta=60^\\circ$, so $\\beta=30^\\circ$."
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
       ],
       "answer": 2,
       "chapter": "Permutations and Combinations",
-      "explanation": "Since $r\\cdot r!=(r+1)!-r!$, the sum telescopes: $\\sum_{r=1}^n \\left[(r+1)!-r!\\right]=(n+1)!-1$."
+      "explanation": "Fact: $(r+1)!=(r+1)\\cdot r!$, where $r!$ is the product of the numbers from 1 to $r$.<br>So $(r+1)!-r!=(r+1)r!-r!=r\\cdot r!$.<br>Replace each term by this difference: $\\sum_{r=1}^{n}r\\cdot r!=(2!-1!)+(3!-2!)+\\cdots+((n+1)!-n!)$.<br>The middle terms cancel in pairs. What is left is $(n+1)!-1!$.<br>Since $1!=1$, the sum is $(n+1)!-1$.<br>Check with $n=2$: $1\\cdot1!+2\\cdot2!=5$ and $3!-1=5$."
     },
     {
       "n": 10,
@@ -134,7 +134,7 @@
       ],
       "answer": 0,
       "chapter": "Linear Inequalities",
-      "explanation": "$3x-5<2x-4 \\Rightarrow x<1$."
+      "explanation": "Rule: the same number or term can be added to or subtracted from both sides of an inequality without changing its sign.<br>Given: $3x-5\\lt 2x-4$.<br>Subtract $2x$ from both sides: $x-5\\lt -4$.<br>Add 5 to both sides: $x\\lt 1$."
     },
     {
       "n": 11,
@@ -147,7 +147,7 @@
       ],
       "answer": 3,
       "chapter": "Permutations and Combinations",
-      "explanation": "Triangles $=\\,{}^{10}C_3=120\\neq100$ (Statement I false). Chords $=\\,{}^{10}C_2=45$ (Statement II true)."
+      "explanation": "Formula: the number of ways to choose $r$ things from $n$ is ${}^{n}C_r=\\dfrac{n!}{r!(n-r)!}$.<br>Points on a circle are never three in a line, so any 3 points make a triangle and any 2 points make a chord.<br>Triangles: ${}^{10}C_3=\\dfrac{10\\times9\\times8}{3\\times2\\times1}=120$. The statement says 100, so Statement I is false.<br>Chords: ${}^{10}C_2=\\dfrac{10\\times9}{2\\times1}=45$. Statement II is true."
     },
     {
       "n": 12,
@@ -160,7 +160,7 @@
       ],
       "answer": 1,
       "chapter": "Permutations and Combinations",
-      "explanation": "\"KCET 2025\" has 8 symbols (K,C,E,T,2,0,2,5) with the digit 2 repeated. Fixing K first and 5 last leaves 6 symbols (C,E,T,2,0,2) with one repeated pair, giving $\\dfrac{6!}{2!}=360$ arrangements."
+      "explanation": "Formula: the number of arrangements of $n$ things, when one of them is repeated $p$ times, is $\\dfrac{n!}{p!}$.<br>\"KCET 2025\" has 8 symbols: K, C, E, T, 2, 0, 2, 5.<br>K is fixed in the first place and 5 in the last place.<br>The 6 symbols left for the middle places are C, E, T, 2, 0, 2. The digit 2 comes twice.<br>Number of arrangements $=\\dfrac{6!}{2!}=\\dfrac{720}{2}=360$."
     },
     {
       "n": 13,
@@ -173,7 +173,7 @@
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "explanation": "The numerator is $(x+1)^3$ and the denominator is $(x+1)^4$, so the expression is $\\dfrac{1}{x+1}$. At $x=2$ it equals $\\dfrac{1}{3}$."
+      "explanation": "Binomial expansions: $(x+1)^3=x^3+3x^2+3x+1$ and $(x+1)^4=x^4+4x^3+6x^2+4x+1$.<br>So the numerator is $(x+1)^3$ and the denominator is $(x+1)^4$.<br>The expression becomes $\\dfrac{(x+1)^3}{(x+1)^4}=\\dfrac{1}{x+1}$.<br>At $x=2$: $\\dfrac{1}{2+1}=\\dfrac13$.<br>Check by direct substitution: $\\dfrac{8+12+6+1}{16+32+24+8+1}=\\dfrac{27}{81}=\\dfrac13$."
     },
     {
       "n": 14,
@@ -186,7 +186,7 @@
       ],
       "answer": 1,
       "chapter": "Sequences and Series",
-      "explanation": "With common ratio $r$, $4=\\sqrt2\\cdot r^3 \\Rightarrow r^3=2\\sqrt2 \\Rightarrow r=\\sqrt2$. The inserted terms are $\\sqrt2\\cdot\\sqrt2=2$ and $2\\cdot\\sqrt2=2\\sqrt2$."
+      "explanation": "Formula: the $n$th term of a G.P. is $a_n=ar^{n-1}$, where $a$ is the first term and $r$ is the common ratio.<br>With two numbers inserted there are 4 terms: $\\sqrt2,\\ \\_,\\ \\_,\\ 4$. So $a=\\sqrt2$ and $a_4=4$.<br>$\\sqrt2\\,r^3=4$, so $r^3=\\dfrac{4}{\\sqrt2}=2\\sqrt2=(\\sqrt2)^3$.<br>So $r=\\sqrt2$.<br>Second term: $\\sqrt2\\times\\sqrt2=2$.<br>Third term: $2\\times\\sqrt2=2\\sqrt2$.<br>The inserted numbers are $2,\\ 2\\sqrt2$."
     },
     {
       "n": 15,
@@ -199,7 +199,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "a is a rectangular matrix (iii), b ($A'=A$) is a symmetric matrix (i), c (equal diagonal entries) is a scalar matrix (iv), and d (both symmetric and skew-symmetric) must be the null matrix (ii): a-iii, b-i, c-iv, d-ii."
+      "explanation": "Use the definition of each matrix ($A'$ is the transpose of $A$, with rows and columns interchanged).<br>a) Not square means the number of rows and columns are different. This is a rectangular matrix (iii).<br>b) $A'=A$ is the definition of a symmetric matrix (i).<br>c) A diagonal matrix with all diagonal elements equal is a scalar matrix (iv).<br>d) Symmetric means $A'=A$ and skew symmetric means $A'=-A$. Both together give $A=-A$, so $2A=O$ and $A=O$. This is the null matrix (ii).<br>Answer: a - iii, b - i, c - iv, d - ii."
     },
     {
       "n": 16,
@@ -212,7 +212,7 @@
       ],
       "answer": 2,
       "chapter": "Matrices",
-      "explanation": "A non-singular matrix always has an inverse (Statement I true). For symmetric $A,B$: $(AB-BA)'=B'A'-A'B'=BA-AB=-(AB-BA)$, so it is skew symmetric (Statement II true)."
+      "explanation": "Statement I: a non-singular matrix has $|A|\\neq0$. Since $A^{-1}=\\dfrac{1}{|A|}\\text{adj }A$, the inverse exists when $|A|\\neq0$. So it is true.<br>Statement II: symmetric means $A'=A$ and $B'=B$. A matrix $M$ is skew symmetric if $M'=-M$.<br>Transpose rule: $(AB)'=B'A'$.<br>$(AB-BA)'=(AB)'-(BA)'=B'A'-A'B'$.<br>Put $A'=A$, $B'=B$: this is $BA-AB=-(AB-BA)$.<br>So $AB-BA$ is skew symmetric and Statement II is true.<br>Both statements are true."
     },
     {
       "n": 17,
@@ -225,7 +225,7 @@
       ],
       "answer": 1,
       "chapter": "Matrices",
-      "explanation": "By definition, a row matrix has exactly one row and one or more columns."
+      "explanation": "Definition: a row matrix is a matrix with exactly one row. Its order is $1\\times n$, where $n$ is the number of columns.<br>The number of columns can be 1 or more. Example: $[\\,2\\ \\ 5\\ \\ 7\\,]$ has 1 row and 3 columns.<br>So a row matrix has one row with one or more columns.<br>One column with one or more rows is a column matrix. One row and one column is only the special case $1\\times1$."
     },
     {
       "n": 18,
@@ -251,7 +251,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "A determinant is a unique real number associated with every square matrix."
+      "explanation": "Definition: to every square matrix $A$ we can associate one unique number, called its determinant, written $|A|$ or $\\det A$.<br>Example: for $A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$, $|A|=1(4)-2(3)=-2$, which is a single number.<br>So a determinant is a number, not a matrix. This rules out the first option.<br>It exists only for square matrices. The second option says \"a matrix\" without saying square, so it is not fully correct.<br>The correct statement is that a determinant is a unique number associated to a square matrix."
     },
     {
       "n": 20,
@@ -264,7 +264,7 @@
       ],
       "answer": 0,
       "chapter": "Determinants",
-      "explanation": "The correct identity is $A(\\text{adj }A)=(\\text{adj }A)A=|A|I$, so option (1), which has $AI$ in place of $|A|I$, is not correct. Options (2), (3) and (4) are true for invertible $A$ and $B$."
+      "explanation": "Theorem: for a square matrix $A$, $A(\\text{adj }A)=(\\text{adj }A)A=|A|I$. Here $\\text{adj }A$ is the adjoint, $|A|$ is the determinant and $I$ is the identity matrix.<br>Option (1) has $AI$ in place of $|A|I$. Since $AI=A$, a matrix, this is not the theorem. So option (1) is not correct.<br>Option (2) is the theorem itself.<br>Option (3) is the reversal rule for inverses: $(AB)^{-1}=B^{-1}A^{-1}$.<br>Option (4) is true because a matrix is invertible only when its determinant is not zero."
     },
     {
       "n": 21,
@@ -277,7 +277,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "In general $\\det(A+B)\\neq\\det A+\\det B$, while the other three identities always hold."
+      "explanation": "Properties of determinants for square matrices of order $n$:<br>$\\det(AB)=\\det(A)\\det(B)$ is true.<br>$\\det(kA)=k^n\\det(A)$ is true, because $k$ comes out once from each of the $n$ rows.<br>$\\det(A^{-1})=\\dfrac{1}{\\det(A)}$ is true, because $\\det(A)\\det(A^{-1})=\\det(I)=1$.<br>There is no such rule for a sum. Example: take $A=B=I$ of order 2. Then $\\det(A+B)=\\det(2I)=4$, but $\\det(A)+\\det(B)=1+1=2$.<br>So $\\det(A+B)=\\det(A)+\\det(B)$ is not correct."
     },
     {
       "n": 22,
@@ -290,7 +290,7 @@
       ],
       "answer": 2,
       "chapter": "Determinants",
-      "explanation": "Area $=\\tfrac12|3(2-1)+(-4)(1-8)+5(8-2)|=\\tfrac12|3+28+30|=\\tfrac{61}{2}=\\dfrac{P}{4}\\Rightarrow P=122$."
+      "explanation": "Formula: the area of a triangle with vertices $(x_1,y_1),(x_2,y_2),(x_3,y_3)$ is $\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.<br>Put in $(3,8),(-4,2),(5,1)$:<br>Area $=\\dfrac12|3(2-1)+(-4)(1-8)+5(8-2)|$<br>$=\\dfrac12|3+28+30|=\\dfrac{61}{2}$.<br>Given area $=\\dfrac P4$, so $\\dfrac P4=\\dfrac{61}{2}$.<br>$P=\\dfrac{61\\times4}{2}=122$."
     },
     {
       "n": 23,
@@ -303,7 +303,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "Determinant of coefficients $=1(3)-2(2)=-1\\neq0$, so the system has a unique solution."
+      "explanation": "Rule: write the system as $AX=B$, where $A$ is the matrix of coefficients. If $|A|\\neq0$, the system has a unique solution, $X=A^{-1}B$.<br>Here $A=\\begin{bmatrix}1&2\\\\2&3\\end{bmatrix}$.<br>$|A|=1(3)-2(2)=-1$, which is not zero.<br>So the system has a unique solution.<br>Check: from the first equation $x=3-2y$. Then $2(3-2y)+3y=3$ gives $y=3$ and $x=-3$, one solution only."
     },
     {
       "n": 24,
@@ -316,7 +316,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "$|\\vec a+\\vec b|=|\\vec a-\\vec b|\\Rightarrow \\vec a\\cdot\\vec b=0\\Rightarrow 2\\alpha+2\\beta-2=0\\Rightarrow \\alpha+\\beta=1$."
+      "explanation": "Formula: $|\\vec a\\pm\\vec b|^2=|\\vec a|^2+|\\vec b|^2\\pm2\\,\\vec a\\cdot\\vec b$.<br>Square both sides of $|\\vec a+\\vec b|=|\\vec a-\\vec b|$: $2\\,\\vec a\\cdot\\vec b=-2\\,\\vec a\\cdot\\vec b$.<br>So $4\\,\\vec a\\cdot\\vec b=0$, which means $\\vec a\\cdot\\vec b=0$ (the vectors are perpendicular).<br>Dot product: multiply matching components and add. $2(\\alpha)+2(\\beta)+(-1)(2)=0$.<br>$2\\alpha+2\\beta=2$.<br>$\\alpha+\\beta=1$."
     },
     {
       "n": 25,
@@ -329,7 +329,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "Let $\\vec c=(x,y,z)$. $\\vec a\\times\\vec c=(z-y,x-z,y-x)=(0,1,-1)$ gives $z=y,\\ x-z=1$. With $x+y+z=3$: $3y+1=3\\Rightarrow y=\\tfrac23$, so $x=\\tfrac53,z=\\tfrac23$, i.e. $\\vec c=\\tfrac53\\hat i+\\tfrac23\\hat j+\\tfrac23\\hat k$."
+      "explanation": "Let $\\vec c=x\\hat i+y\\hat j+z\\hat k$.<br>Cross product: $\\vec a\\times\\vec c=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&1&1\\\\x&y&z\\end{vmatrix}=(z-y)\\hat i+(x-z)\\hat j+(y-x)\\hat k$.<br>This equals $\\vec b=0\\hat i+\\hat j-\\hat k$. Compare components: $z-y=0$ and $x-z=1$.<br>So $z=y$ and $x=y+1$.<br>Dot product: $\\vec a\\cdot\\vec c=x+y+z=3$.<br>Put in $x$ and $z$: $(y+1)+y+y=3$, so $3y=2$ and $y=\\dfrac23$.<br>Then $z=\\dfrac23$, $x=\\dfrac53$, so $\\vec c=\\dfrac53\\hat i+\\dfrac23\\hat j+\\dfrac23\\hat k$."
     },
     {
       "n": 26,
@@ -342,7 +342,7 @@
       ],
       "answer": 1,
       "chapter": "Vector Algebra",
-      "explanation": "$\\vec a\\cdot\\vec b=2+2\\lambda+3=0\\Rightarrow \\lambda=-\\dfrac52$."
+      "explanation": "Rule: two non-zero vectors are orthogonal (at $90^\\circ$) when their dot product is zero, because $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$ and $\\cos90^\\circ=0$.<br>Dot product: multiply matching components and add.<br>$\\vec a\\cdot\\vec b=2(1)+\\lambda(2)+1(3)=5+2\\lambda$.<br>Set it to zero: $5+2\\lambda=0$.<br>$\\lambda=\\dfrac{-5}{2}$."
     },
     {
       "n": 27,
@@ -355,7 +355,7 @@
       ],
       "answer": 0,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Dot product $=a(b-c)+b(c-a)+c(a-b)=0$, so the lines are perpendicular, i.e. angle $=90^\\circ$."
+      "explanation": "Formula: for lines with direction ratios $a_1,b_1,c_1$ and $a_2,b_2,c_2$, $\\cos\\theta=\\dfrac{|a_1a_2+b_1b_2+c_1c_2|}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$.<br>Find the top part: $a(b-c)+b(c-a)+c(a-b)$.<br>Expand: $ab-ac+bc-ab+ac-bc=0$, since every term cancels.<br>So $\\cos\\theta=0$.<br>$\\theta=90^\\circ$."
     },
     {
       "n": 28,
@@ -368,7 +368,7 @@
       ],
       "answer": 1,
       "chapter": "Three Dimensional Geometry",
-      "explanation": "Direction ratios are $(1,2,2)$ and $(2,1,2)$. $\\cos\\theta=\\dfrac{1(2)+2(1)+2(2)}{3\\times3}=\\dfrac89$."
+      "explanation": "Formula: for lines with direction ratios $a_1,b_1,c_1$ and $a_2,b_2,c_2$, $\\cos\\theta=\\dfrac{|a_1a_2+b_1b_2+c_1c_2|}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$.<br>First line: the direction ratios are the coefficients of $k$ in $x,y,z$, that is $1,2,2$.<br>Second line: they are the denominators, that is $2,1,2$.<br>Top: $1(2)+2(1)+2(2)=8$.<br>Bottom: $\\sqrt{1+4+4}\\times\\sqrt{4+1+4}=3\\times3=9$.<br>$\\cos\\theta=\\dfrac89$, so $\\theta=\\cos^{-1}\\left(\\dfrac89\\right)$."
     },
     {
       "n": 29,
@@ -381,7 +381,7 @@
       ],
       "answer": 2,
       "chapter": "Straight Lines",
-      "explanation": "The point dividing $(-1,2)$ and $(3,6)$ in ratio 1:3 is $\\left(\\dfrac{3-3}{4},\\dfrac{6+6}{4}\\right)=(0,3)$. $L_2$ through $(3,-1)$ and $(0,3)$ has slope $-\\dfrac43$, giving $4x+3y-9=0$."
+      "explanation": "Here $L_2$ meets the join of $(-1,2)$ and $(3,6)$ at the point that divides it in the ratio $1:3$.<br>Section formula: the point dividing $(x_1,y_1)$ and $(x_2,y_2)$ internally in the ratio $m:n$ is $\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.<br>Point: $\\left(\\dfrac{1(3)+3(-1)}{4},\\dfrac{1(6)+3(2)}{4}\\right)=(0,3)$.<br>$L_2$ passes through $(3,-1)$ and $(0,3)$. Slope $=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{3-(-1)}{0-3}=-\\dfrac43$.<br>Line with slope $m$ and y-intercept $c$: $y=mx+c$, so $y=-\\dfrac43x+3$.<br>Multiply by 3: $3y=-4x+9$, so $4x+3y-9=0$."
     },
     {
       "n": 30,
@@ -394,7 +394,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "When $0\\le\\beta<\\alpha$ the plane cuts both nappes giving a hyperbola (Statement I true); when $\\beta=90^\\circ$ the plane is perpendicular to the axis, giving a circle, not an ellipse (Statement II false).",
+      "explanation": "$\\alpha$ is the semi-vertical angle of the cone and $\\beta$ is the angle between the cutting plane and the axis. The section depends on $\\beta$:<br>$\\beta=90^\\circ$: circle.<br>$\\alpha\\lt\\beta\\lt90^\\circ$: ellipse.<br>$\\beta=\\alpha$: parabola.<br>$0\\le\\beta\\lt\\alpha$: hyperbola, because the steep plane cuts both nappes (both halves) of the cone.<br>Statement I matches the hyperbola case, so it is true.<br>Statement II is false. At $\\beta=90^\\circ$ the plane is perpendicular to the axis, so the section is a circle, not an ellipse.",
       "figure": true
     },
     {
@@ -408,7 +408,7 @@
       ],
       "answer": 1,
       "chapter": "Introduction to Three Dimensional Geometry",
-      "explanation": "$\\vec{BA}=(-2,4-a,-6)$ and $\\vec{BC}=(6,-1-a,-2)$. With $\\angle B=90^\\circ$, $\\vec{BA}\\cdot\\vec{BC}=-12+(4-a)(-1-a)+12=(4-a)(-1-a)=0$, so $a=4$ or $a=-1$."
+      "explanation": "Rule: if $\\angle B=90^\\circ$, then $\\vec{BA}$ and $\\vec{BC}$ are perpendicular, so $\\vec{BA}\\cdot\\vec{BC}=0$.<br>$\\vec{BA}=A-B=(2-4,\\ 4-a,\\ 3-9)=(-2,\\ 4-a,\\ -6)$.<br>$\\vec{BC}=C-B=(10-4,\\ -1-a,\\ 7-9)=(6,\\ -1-a,\\ -2)$.<br>Dot product: $(-2)(6)+(4-a)(-1-a)+(-6)(-2)=0$.<br>$-12+(4-a)(-1-a)+12=0$, so $(4-a)(-1-a)=0$.<br>So $a=4$ or $a=-1$."
     },
     {
       "n": 32,
@@ -421,7 +421,7 @@
       ],
       "answer": 2,
       "chapter": "Limits and Derivatives",
-      "explanation": "For the limit to be finite the numerator must vanish at $x=3$: $9-3a-3b=0$, so $b=3-a$. Then $x^2-ax-3b=(x-3)(x+3-a)$, and the limit is $6-a=5$, giving $a=1$, $b=2$ and $a+b=3$."
+      "explanation": "Rule: the denominator $x-3$ becomes 0 at $x=3$. For the limit to be finite, the numerator must also be 0 at $x=3$.<br>$9-3a-3b=0$, so $a+b=3$. This is already what is asked.<br>Check that such $a,b$ exist: put $3b=9-3a$ in the numerator.<br>$x^2-ax-9+3a=(x^2-9)-a(x-3)=(x-3)(x+3-a)$.<br>Cancel $(x-3)$: the limit is $3+3-a=6-a$.<br>$6-a=5$ gives $a=1$, so $b=2$ and $a+b=3$."
     },
     {
       "n": 33,
@@ -447,7 +447,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Cubing, $y^3=\\tan x+y$. Differentiating: $3y^2y'=\\sec^2x+y'$, so $y'=\\dfrac{\\sec^2x}{3y^2-1}$."
+      "explanation": "Cube both sides to remove the cube root: $y^3=\\tan x+y$.<br>Now use implicit differentiation: differentiate both sides with respect to $x$, treating $y$ as a function of $x$.<br>Chain rule: $\\dfrac{d}{dx}(y^3)=3y^2\\dfrac{dy}{dx}$. Also $\\dfrac{d}{dx}(\\tan x)=\\sec^2x$.<br>So $3y^2\\dfrac{dy}{dx}=\\sec^2x+\\dfrac{dy}{dx}$.<br>Bring the $\\dfrac{dy}{dx}$ terms together: $(3y^2-1)\\dfrac{dy}{dx}=\\sec^2x$.<br>$\\dfrac{dy}{dx}=\\dfrac{\\sec^2x}{3y^2-1}$."
     },
     {
       "n": 35,
@@ -460,7 +460,7 @@
       ],
       "answer": 3,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$f(1)=3(1)-1=2$. The left limit $a+7=2$ gives $a=-5$, and the right limit $\\dfrac{1+3}{b}=2$ gives $b=2$."
+      "explanation": "Condition: $f$ is continuous at $x=1$ if left limit $=$ right limit $=f(1)$.<br>Value at 1 (use $3x-1$): $f(1)=3(1)-1=2$.<br>Left limit (use $ax+7$ for $x\\lt1$): $a(1)+7=2$, so $a=-5$.<br>Right limit (use $\\dfrac{x+3}{b}$ for $x\\gt1$): $\\dfrac{1+3}{b}=2$, so $\\dfrac4b=2$ and $b=2$.<br>So $a=-5,\\ b=2$."
     },
     {
       "n": 36,
@@ -473,7 +473,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Since $\\sec^{-1}(1/y)=\\cos^{-1}(y)$, we get $\\sec^{-1}\\left(\\frac{1}{2x^2-1}\\right)=\\cos^{-1}(2x^2-1)$, i.e. the two quantities are identical. So $u=v$, hence $\\dfrac{d^2u}{dv^2}=0$."
+      "explanation": "Fact: $\\sec^{-1}\\left(\\dfrac1t\\right)=\\cos^{-1}t$, because $\\sec\\theta=\\dfrac1t$ means $\\cos\\theta=t$.<br>Let $u=\\sec^{-1}\\left(\\dfrac{1}{2x^2-1}\\right)$ and $v=\\cos^{-1}(2x^2-1)$.<br>Put $t=2x^2-1$: $u=\\cos^{-1}(2x^2-1)=v$.<br>So $u=v$, and the first derivative of $u$ with respect to $v$ is $\\dfrac{du}{dv}=1$.<br>The derivative of the constant 1 is 0, so $\\dfrac{d^2u}{dv^2}=0$.<br>The option 1 is the first derivative. The question asks for the second."
     },
     {
       "n": 37,
@@ -486,7 +486,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "For $|x|\\le1$, $\\sin^{-1}\\left(\\dfrac{2x}{1+x^2}\\right)=2\\tan^{-1}x$, so $f'(x)=\\dfrac{2}{1+x^2}$ and $f'\\left(\\dfrac12\\right)=\\dfrac{2}{5/4}=\\dfrac{8}{5}$."
+      "explanation": "Formula: $\\sin2\\theta=\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}$.<br>Put $x=\\tan\\theta$, so $\\theta=\\tan^{-1}x$. Then $f(x)=\\sin^{-1}(\\sin2\\theta)=2\\theta=2\\tan^{-1}x$. This holds for $|x|\\le1$, and $x=\\dfrac12$ is in this range.<br>Since $\\dfrac{d}{dx}(\\tan^{-1}x)=\\dfrac{1}{1+x^2}$, we get $f'(x)=\\dfrac{2}{1+x^2}$.<br>At $x=\\dfrac12$: $1+x^2=1+\\dfrac14=\\dfrac54$.<br>$f'\\left(\\dfrac12\\right)=2\\times\\dfrac45=\\dfrac85$."
     },
     {
       "n": 38,
@@ -499,7 +499,7 @@
       ],
       "answer": 2,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Taking logs: $\\tfrac12\\ln x+\\tfrac13\\ln y=n\\ln(x+y)$. Differentiating and using $xy'=y$ (i.e. $y'=y/x$) simplifies the equation to $\\dfrac{5}{6x}=\\dfrac{n}{x}$, giving $n=\\dfrac56$."
+      "explanation": "Take logs, using $\\log(mn)=\\log m+\\log n$ and $\\log m^p=p\\log m$:<br>$\\dfrac12\\log x+\\dfrac13\\log y=n\\log(x+y)$.<br>Differentiate with respect to $x$: $\\dfrac{1}{2x}+\\dfrac{1}{3y}\\dfrac{dy}{dx}=\\dfrac{n}{x+y}\\left(1+\\dfrac{dy}{dx}\\right)$.<br>The given condition $x\\dfrac{dy}{dx}-y=0$ means $\\dfrac{dy}{dx}=\\dfrac yx$. Put this in.<br>Left side: $\\dfrac{1}{2x}+\\dfrac{1}{3x}=\\dfrac{5}{6x}$.<br>Right side: $\\dfrac{n}{x+y}\\cdot\\dfrac{x+y}{x}=\\dfrac nx$.<br>So $\\dfrac nx=\\dfrac{5}{6x}$, which gives $n=\\dfrac56$.<br>Quick way: $x^{1/2}y^{1/3}=(x+y)^n$ gives $\\dfrac{dy}{dx}=\\dfrac yx$ when $n$ is the sum of the powers, $\\dfrac12+\\dfrac13=\\dfrac56$."
     },
     {
       "n": 39,
@@ -512,7 +512,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Derivatives",
-      "explanation": "$\\dfrac{dy}{dx}=x^2=9\\Rightarrow x=\\pm3$. At $x=3$: $3y=27-3=24\\Rightarrow y=8$, giving the point $(3,8)$."
+      "explanation": "Rate of change: \"$y$ changes 9 times as fast as $x$\" means $\\dfrac{dy}{dt}=9\\dfrac{dx}{dt}$, where $t$ is time.<br>Differentiate $3y=x^3-3$ with respect to $t$: $3\\dfrac{dy}{dt}=3x^2\\dfrac{dx}{dt}$, so $\\dfrac{dy}{dt}=x^2\\dfrac{dx}{dt}$.<br>Compare the two: $x^2=9$, so $x=3$ or $x=-3$.<br>At $x=3$: $3y=27-3=24$, so $y=8$. The point is $(3,8)$.<br>At $x=-3$: $3y=-27-3=-30$, so $y=-10$. The point $(-3,-10)$ is not in the options.<br>So the answer is $(3,8)$."
     },
     {
       "n": 40,
@@ -525,7 +525,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "$f'(t)=-6t^2+6t=6t(1-t)=0\\Rightarrow t=0,1$. $f''(t)=-12t+6$; at $t=1$, $f''=-6<0$, so maximum occurs at $t=1$."
+      "explanation": "Second derivative test: at a maximum, $f'(t)=0$ and $f''(t)\\lt0$.<br>$f(t)=-2t^3+3t^2+5$, so $f'(t)=-6t^2+6t=6t(1-t)$.<br>$f'(t)=0$ gives $t=0$ or $t=1$.<br>$f''(t)=-12t+6$.<br>At $t=0$: $f''=6$, which is positive, so this is a minimum.<br>At $t=1$: $f''=-12+6=-6$, which is negative, so this is a maximum.<br>The maximum is at $t=1$ hour."
     },
     {
       "n": 41,
@@ -538,7 +538,7 @@
       ],
       "answer": 2,
       "chapter": "Differential Equations",
-      "explanation": "Differentiating the given relation, $xf(x)+\\tfrac12f'(x)=0\\Rightarrow \\dfrac{f'(x)}{f(x)}=-2x\\Rightarrow \\ln f(x)=-x^2+C\\Rightarrow f(x)=Ce^{-x^2}$."
+      "explanation": "Fact: differentiation undoes integration, so $\\dfrac{d}{dx}\\int xf(x)\\,dx=xf(x)$.<br>Differentiate the given equation: $xf(x)+\\dfrac12f'(x)=0$.<br>Rearrange: $\\dfrac{f'(x)}{f(x)}=-2x$.<br>Integrate both sides, using $\\int\\dfrac{f'(x)}{f(x)}dx=\\log f(x)$: $\\log f(x)=-x^2+c$.<br>So $f(x)=Ce^{-x^2}$, where $C=e^c$ is a constant.<br>Taking $C=1$ gives the option $e^{-x^2}$."
     },
     {
       "n": 42,
@@ -551,7 +551,7 @@
       ],
       "answer": 0,
       "chapter": "Integrals",
-      "explanation": "$f(x)=\\log\\left(\\frac{2+x}{2-x}\\right)$ is an odd function since $f(-x)=-f(x)$, so its integral over the symmetric interval $[-2,2]$ is zero."
+      "explanation": "Property: $\\int_{-a}^{a}f(x)dx=0$ if $f$ is an odd function, that is $f(-x)=-f(x)$.<br>Take $f(x)=\\log\\left(\\dfrac{2+x}{2-x}\\right)$.<br>Replace $x$ by $-x$: $f(-x)=\\log\\left(\\dfrac{2-x}{2+x}\\right)$.<br>Since $\\log\\dfrac1m=-\\log m$, this is $-\\log\\left(\\dfrac{2+x}{2-x}\\right)=-f(x)$. So $f$ is odd and the integral is 0.<br>Why not the others: $2x^3+2x+1$ has the extra term 1, so its integral is $\\int_{-2}^{2}1\\,dx=4$. $2x\\tan x$ is an even function, and $\\sin(2+x)$ is not odd."
     },
     {
       "n": 43,
@@ -564,7 +564,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "Substituting $u=x+6$, the limits become $a$ to $b$, giving $\\int_a^b f(u)du=\\int_a^b f(x)dx$."
+      "explanation": "Method: substitution. When the variable changes, the limits must change too.<br>Put $u=x+6$, so $du=dx$.<br>Lower limit: when $x=a-6$, $u=a-6+6=a$.<br>Upper limit: when $x=b-6$, $u=b-6+6=b$.<br>So the integral becomes $\\int_a^bf(u)\\,du$.<br>The name of the variable does not change a definite integral, so this equals $\\int_a^bf(x)\\,dx$."
     },
     {
       "n": 44,
@@ -577,7 +577,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "$\\int \\tan^n x\\sec^2x\\,dx=\\dfrac{\\tan^{n+1}x}{n+1}+C$ by the substitution $t=\\tan x$."
+      "explanation": "Split the denominator: $\\cos^{n+2}x=\\cos^nx\\cdot\\cos^2x$.<br>So $\\dfrac{\\sin^nx}{\\cos^{n+2}x}=\\dfrac{\\sin^nx}{\\cos^nx}\\cdot\\dfrac{1}{\\cos^2x}=\\tan^nx\\,\\sec^2x$.<br>Substitute $t=\\tan x$. Then $dt=\\sec^2x\\,dx$.<br>The integral becomes $\\int t^n\\,dt$.<br>Power rule: $\\int t^n\\,dt=\\dfrac{t^{n+1}}{n+1}+C$.<br>Put $t=\\tan x$ back: $\\dfrac{\\tan^{n+1}x}{n+1}+C$."
     },
     {
       "n": 45,
@@ -590,7 +590,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "$e^{-x\\log2}=2^{-x}$, so the integrand is $2^{-x}\\cdot2^x=1$, and $\\int 1\\,dx=x+C$."
+      "explanation": "Rules used: $p\\log m=\\log m^p$ and $e^{\\log m}=m$ (log is to base $e$).<br>$-x\\log2=\\log2^{-x}$, so $e^{-x\\log2}=e^{\\log2^{-x}}=2^{-x}$.<br>The integrand becomes $2^{-x}\\cdot2^x=2^0=1$.<br>$\\int1\\,dx=x+C$."
     },
     {
       "n": 46,
@@ -603,7 +603,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Integrals",
-      "explanation": "$x=y^{2/3}$, so Area $=\\int_1^8 y^{2/3}dy=\\left[\\dfrac{3}{5}y^{5/3}\\right]_1^8=\\dfrac35(32-1)=\\dfrac{93}{5}$ sq. units."
+      "explanation": "Formula: the area between a curve and the y-axis from $y=c$ to $y=d$ is $\\int_c^dx\\,dy$.<br>From $y^2=x^3$, $x=y^{2/3}$.<br>Area $=\\int_1^8y^{2/3}\\,dy$.<br>Power rule: $\\int y^{2/3}\\,dy=\\dfrac{y^{5/3}}{5/3}=\\dfrac35y^{5/3}$.<br>Put in the limits: $8^{5/3}=(8^{1/3})^5=2^5=32$ and $1^{5/3}=1$.<br>Area $=\\dfrac35(32-1)=\\dfrac{93}{5}$ sq. units."
     },
     {
       "n": 47,
@@ -616,7 +616,7 @@
       ],
       "answer": 3,
       "chapter": "Application of Integrals",
-      "explanation": "This is a circle of radius $\\sqrt3$, so its area is $\\pi(\\sqrt3)^2=3\\pi$ sq. units."
+      "explanation": "Remove $\\theta$ using the identity $\\cos^2\\theta+\\sin^2\\theta=1$.<br>$x^2+y^2=3\\cos^2\\theta+3\\sin^2\\theta=3$.<br>This is the circle $x^2+y^2=r^2$ with centre at the origin and $r^2=3$, so the radius is $r=\\sqrt3$.<br>Area of a circle $=\\pi r^2=\\pi(\\sqrt3)^2=3\\pi$ sq. units."
     },
     {
       "n": 48,
@@ -629,7 +629,7 @@
       ],
       "answer": 1,
       "chapter": "Differential Equations",
-      "explanation": "The order is 2 (from $y''$). Squaring to remove the radical makes $(y'')^4$ the highest power, so the degree is 4. Sum of squares $=2^2+4^2=4+16=20$."
+      "explanation": "Order: the order of the highest derivative in the equation. Degree: the power of that highest derivative, after the equation is made free of roots and fractional powers of derivatives.<br>The highest derivative is $y''$, so the order is 2.<br>Square both sides to remove the root: $\\left(2y'+(y'')^2\\right)^2=y''-3$.<br>Expand: $4(y')^2+4y'(y'')^2+(y'')^4=y''-3$.<br>The highest power of $y''$ is 4, so the degree is 4.<br>Sum of squares $=2^2+4^2=4+16=20$."
     },
     {
       "n": 49,
@@ -642,7 +642,7 @@
       ],
       "answer": 2,
       "chapter": "Sets",
-      "explanation": "Total subsets $=2^6=64$. Removing the empty set (1) and singletons (6) leaves $64-1-6=57$."
+      "explanation": "Formula: a set with $n$ elements has $2^n$ subsets.<br>Here $n=6$, so the total is $2^6=64$ subsets.<br>\"At least 2 elements\" means 2 or more. So remove the subsets with 0 or 1 element.<br>Subsets with 0 elements: 1 (the empty set).<br>Subsets with 1 element: 6 (one for each element).<br>Required number $=64-1-6=57$."
     },
     {
       "n": 50,
@@ -655,7 +655,7 @@
       ],
       "answer": 0,
       "chapter": "Sets",
-      "explanation": "The even numbers in $A$ are $\\{2,4,6,8,10\\}$ (5 elements), giving $2^5-1=31$ non-empty subsets."
+      "explanation": "Formula: a set with $n$ elements has $2^n$ subsets. One of them is the empty set, so there are $2^n-1$ non-empty subsets.<br>The subsets must contain only even numbers, so pick elements only from $\\{2,4,6,8,10\\}$.<br>This set has $n=5$ elements.<br>Number of non-empty subsets $=2^5-1=32-1=31$."
     },
     {
       "n": 51,
@@ -668,7 +668,7 @@
       ],
       "answer": 1,
       "chapter": "Relations and Functions",
-      "explanation": "We need $\\dfrac{x-7}{9-x}\\ge0$ with $x\\neq9$. This holds for $7\\le x<9$, i.e. the domain is $[7,9)$."
+      "explanation": "Rule: the domain is the set of $x$ for which the function is defined. The quantity under a square root must be $\\ge0$ and a denominator cannot be 0.<br>So we need $\\dfrac{x-7}{9-x}\\ge0$ and $x\\neq9$.<br>If $x\\lt7$: top is negative, bottom is positive, so the fraction is negative. Not allowed.<br>If $x=7$: the fraction is 0. Allowed.<br>If $7\\lt x\\lt9$: top and bottom are both positive. Allowed.<br>If $x\\gt9$: top is positive, bottom is negative, so the fraction is negative. Not allowed.<br>The domain is $[7,9)$. The square bracket includes 7 and the round bracket leaves out 9."
     },
     {
       "n": 52,
@@ -681,7 +681,7 @@
       ],
       "answer": 1,
       "chapter": "Relations and Functions",
-      "explanation": "Number of relations $=2^{n(A)\\cdot n(B)}=2^{2n(B)}=1024=2^{10}\\Rightarrow 2n(B)=10\\Rightarrow n(B)=5$."
+      "explanation": "Formula: the number of relations from $A$ to $B$ is $2^{n(A)\\times n(B)}$, where $n(A)$ and $n(B)$ are the numbers of elements.<br>Reason: a relation is any subset of $A\\times B$, and $A\\times B$ has $n(A)\\times n(B)$ elements.<br>Here $2^{2\\times n(B)}=1024$.<br>$1024=2^{10}$, so $2\\times n(B)=10$.<br>$n(B)=5$."
     },
     {
       "n": 53,
@@ -694,7 +694,7 @@
       ],
       "answer": 3,
       "chapter": "Probability",
-      "explanation": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\Rightarrow 0.6=P(A)+P(B)-0.2\\Rightarrow P(A)+P(B)=0.8$. So $P(\\bar A)+P(\\bar B)=2-0.8=1.2$."
+      "explanation": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$. Here $A\\cup B$ means at least one occurs and $A\\cap B$ means both occur.<br>Given: $P(A\\cup B)=0.6$ and $P(A\\cap B)=0.2$.<br>$0.6=P(A)+P(B)-0.2$, so $P(A)+P(B)=0.8$.<br>Complement rule: $P(\\bar A)=1-P(A)$ and $P(\\bar B)=1-P(B)$.<br>Add them: $P(\\bar A)+P(\\bar B)=2-[P(A)+P(B)]=2-0.8=1.2$.<br>This is a sum of two probabilities, not one probability, so it can be more than 1."
     },
     {
       "n": 54,
@@ -707,7 +707,7 @@
       ],
       "answer": 3,
       "chapter": "Trigonometric Functions",
-      "explanation": "$\\sin\\theta+\\cos\\theta=\\sqrt2\\sin(\\theta+\\pi/4)$ is maximum when $\\theta+\\pi/4=\\pi/2$, i.e. $x+\\pi/6+\\pi/4=\\pi/2\\Rightarrow x=\\pi/12$."
+      "explanation": "Let $\\theta=x+\\dfrac\\pi6$. We need the maximum of $\\sin\\theta+\\cos\\theta$.<br>Take out $\\sqrt2$: $\\sin\\theta+\\cos\\theta=\\sqrt2\\left(\\dfrac{1}{\\sqrt2}\\sin\\theta+\\dfrac{1}{\\sqrt2}\\cos\\theta\\right)$.<br>Since $\\cos\\dfrac\\pi4=\\sin\\dfrac\\pi4=\\dfrac{1}{\\sqrt2}$, the formula $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$ gives $\\sqrt2\\sin\\left(\\theta+\\dfrac\\pi4\\right)$.<br>The sine is greatest (equal to 1) when its angle is $\\dfrac\\pi2$.<br>So $x+\\dfrac\\pi6+\\dfrac\\pi4=\\dfrac\\pi2$.<br>$x=\\dfrac\\pi2-\\dfrac\\pi6-\\dfrac\\pi4=\\dfrac{6\\pi-2\\pi-3\\pi}{12}=\\dfrac{\\pi}{12}$."
     },
     {
       "n": 55,
@@ -720,7 +720,7 @@
       ],
       "answer": 0,
       "chapter": "Trigonometric Functions",
-      "explanation": "Let angles be $a-d,a,a+d$; sum gives $a=60^\\circ$. Greatest $=$ twice least: $a+d=2(a-d)\\Rightarrow d=20^\\circ$. The angles are $40^\\circ,60^\\circ,80^\\circ$; the third (middle) angle is $60^\\circ$, and $\\sin60^\\circ=\\dfrac{\\sqrt3}{2}$."
+      "explanation": "Angles in A.P. have a common difference $d$, so take them as $a-d,\\ a,\\ a+d$.<br>The angles of a triangle add up to $180^\\circ$: $3a=180^\\circ$, so $a=60^\\circ$.<br>Greatest is double the least: $a+d=2(a-d)$.<br>$a+d=2a-2d$, so $3d=a=60^\\circ$ and $d=20^\\circ$.<br>The angles are $40^\\circ,60^\\circ,80^\\circ$.<br>The greatest is $80^\\circ$ and the least is $40^\\circ$, so the third angle is $60^\\circ$.<br>$\\sin60^\\circ=\\dfrac{\\sqrt3}{2}$."
     },
     {
       "n": 56,
@@ -733,7 +733,7 @@
       ],
       "answer": 1,
       "chapter": "Statistics",
-      "explanation": "$\\sigma^2=\\dfrac{\\sum x^2}{n}-\\bar x^2 \\Rightarrow \\sum x^2=n(\\sigma^2+\\bar x^2)=100(16+2500)=251600$."
+      "explanation": "Formula: $\\sigma^2=\\dfrac{\\sum x^2}{n}-(\\bar x)^2$, where $\\sigma$ is the standard deviation, $\\bar x$ is the mean, $n$ is the number of items and $\\sum x^2$ is the sum of their squares.<br>Rearrange: $\\sum x^2=n\\left(\\sigma^2+\\bar x^2\\right)$.<br>Put in $n=100$, $\\sigma=4$, $\\bar x=50$: $\\sum x^2=100(4^2+50^2)$.<br>$=100(16+2500)=100\\times2516$.<br>$=251600$."
     },
     {
       "n": 57,
@@ -746,7 +746,7 @@
       ],
       "answer": 3,
       "chapter": "Probability",
-      "explanation": "$P(A\\cup B)=P(A)+P(B)=\\tfrac12+\\tfrac{3}{10}=\\tfrac{8}{10}$. P(neither) $=1-\\tfrac{8}{10}=\\tfrac15$."
+      "explanation": "Mutually exclusive means $A$ and $B$ cannot happen together, so $P(A\\cap B)=0$.<br>Addition rule for such events: $P(A\\cup B)=P(A)+P(B)$, where $A\\cup B$ means $A$ or $B$ occurs.<br>$P(A\\cup B)=\\dfrac12+\\dfrac{3}{10}=\\dfrac{5}{10}+\\dfrac{3}{10}=\\dfrac{8}{10}$.<br>\"Neither $A$ nor $B$\" is the complement of \"$A$ or $B$\", so subtract from 1.<br>$P(\\text{neither})=1-\\dfrac{8}{10}=\\dfrac{2}{10}=\\dfrac15$."
     },
     {
       "n": 58,
@@ -759,7 +759,7 @@
       ],
       "answer": 2,
       "chapter": "Relations and Functions",
-      "explanation": "Checking $(6,8)$: $a=6=b-2=8-2$ and $b=8>6$, so it satisfies both conditions."
+      "explanation": "A pair $(a,b)$ is in $R$ only if both conditions hold: $a=b-2$ and $b\\gt6$.<br>$(2,4)$: $4-2=2$ is right, but $b=4$ is not greater than 6. Not in $R$.<br>$(3,8)$: $b=8\\gt6$, but $8-2=6$, not 3. Not in $R$.<br>$(6,8)$: $b=8\\gt6$ and $8-2=6=a$. Both hold, so it is in $R$.<br>$(8,7)$: $b=7\\gt6$, but $7-2=5$, not 8. Not in $R$.<br>So $(6,8)\\in R$."
     },
     {
       "n": 59,
@@ -772,7 +772,7 @@
       ],
       "answer": 2,
       "chapter": "Relations and Functions",
-      "explanation": "$g$ is the inverse of $f$. From $y=(x+1)^2$ with $x\\ge1$, $x+1=\\sqrt y$ (positive root), so $x=\\sqrt y-1$, i.e. $g(x)=\\sqrt x-1$."
+      "explanation": "Fact: reflecting the graph of $f$ in the line $y=x$ interchanges $x$ and $y$. This gives the graph of the inverse function, so $g=f^{-1}$.<br>Let $y=(x+1)^2$ and solve for $x$.<br>Take the square root: $x+1=\\pm\\sqrt y$.<br>Since $x\\ge1$, $x+1$ is positive, so take the positive root: $x+1=\\sqrt y$.<br>$x=\\sqrt y-1$.<br>Interchange $x$ and $y$: $g(x)=\\sqrt x-1$."
     },
     {
       "n": 60,
@@ -785,7 +785,7 @@
       ],
       "answer": 0,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "$\\sin^{-1}x=\\dfrac\\pi2-\\sin^{-1}y=\\cos^{-1}y\\Rightarrow x=\\sqrt{1-y^2}\\Rightarrow x^2=1-y^2$."
+      "explanation": "Identity: $\\sin^{-1}y+\\cos^{-1}y=\\dfrac\\pi2$.<br>From the given equation, $\\sin^{-1}x=\\dfrac\\pi2-\\sin^{-1}y=\\cos^{-1}y$.<br>Let this common angle be $\\theta$. Then $\\sin\\theta=x$ and $\\cos\\theta=y$.<br>Use $\\sin^2\\theta+\\cos^2\\theta=1$: $x^2+y^2=1$.<br>So $x^2=1-y^2$."
     }
   ]
 }

@@ -129,7 +129,7 @@
 <ol class="opts" type="A"><li>$\overline{Z_1+Z_2}=\overline{Z_1}+\overline{Z_2}$</li><li>$|Z_1Z_2|=|Z_1|.|Z_2|$</li><li>$\overline{Z_1Z_2}=\overline{Z_1}.\overline{Z_2}$</li><li>$|Z_1+Z_2|\geq |Z_1|+|Z_2|$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $|Z_1+Z_2|\geq |Z_1|+|Z_2|$</p>
-<div>The triangle inequality gives |Z1+Z2| ≤ |Z1|+|Z2|, so the reverse inequality stated in option (4) is not generally true.</div>
+<div>Triangle inequality: $|Z_1 + Z_2| \leq |Z_1| + |Z_2|$. Here $|Z|$ (the modulus) is the distance of $Z$ from the origin. One side of a triangle cannot be longer than the other two sides together.<br>The last option has the sign the wrong way round, $\geq$ in place of $\leq$.<br>Check with $Z_1 = 1, Z_2 = -1$: $|Z_1 + Z_2| = 0$ but $|Z_1| + |Z_2| = 2$, and $0 \geq 2$ is false.<br>The other three are standard properties: the conjugate of a sum is the sum of the conjugates, the conjugate of a product is the product of the conjugates, and the modulus of a product is the product of the moduli.<br>So $|Z_1 + Z_2| \geq |Z_1| + |Z_2|$ is not true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -138,7 +138,7 @@
 <ol class="opts" type="A"><li>$(n+1)\dfrac{\pi}{2},n\in N$</li><li>$(2n+1)\dfrac{\pi}{2},n\in N$</li><li>$n\pi,n\in N$</li><li>$(2n-1)\dfrac{\pi}{2},n\in N$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $n\pi,n\in N$</p>
-<div>Rationalising, the imaginary part is proportional to $-3\sin\alpha$. For this to vanish, $\sin\alpha=0$, i.e. $\alpha=n\pi,n\in N$.</div>
+<div>A complex number is purely real when its imaginary part is 0.<br>Multiply top and bottom by the conjugate of the denominator, $1-2i\sin\alpha$.<br>Denominator: $(1+2i\sin\alpha)(1-2i\sin\alpha)=1+4\sin^2\alpha$.<br>Numerator: $(1-i\sin\alpha)(1-2i\sin\alpha)=1-3i\sin\alpha+2i^2\sin^2\alpha=(1-2\sin^2\alpha)-3i\sin\alpha$.<br>Imaginary part $=\dfrac{-3\sin\alpha}{1+4\sin^2\alpha}$. Put it equal to 0: $\sin\alpha=0$.<br>The sine is zero at multiples of $\pi$, so $\alpha=n\pi,\ n\in N$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -147,7 +147,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{\sqrt2}$</li><li>$\dfrac{4}{\sqrt2}$</li><li>$\dfrac{\sqrt2}{4}$</li><li>$\dfrac{2}{\sqrt2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{\sqrt2}{4}$</p>
-<div>$(1+i)^2=2i$, numerator $=2i(1+3i)=-6+2i$ with modulus $2\sqrt{10}$; denominator $=(2-6i)(2-2i)=-8-16i$ with modulus $8\sqrt5$. Ratio $=\dfrac{2\sqrt{10}}{8\sqrt5}=\dfrac{\sqrt2}{4}$.</div>
+<div>The modulus of $a+ib$ is $\sqrt{a^2+b^2}$. For products and quotients, the moduli multiply and divide: $|z_1z_2| = |z_1||z_2|$ and $\left|\dfrac{z_1}{z_2}\right| = \dfrac{|z_1|}{|z_2|}$.<br>$|1+i| = \sqrt2$, so $|(1+i)^2| = 2$<br>$|1+3i| = \sqrt{1+9} = \sqrt{10}$<br>$|2-6i| = \sqrt{4+36} = \sqrt{40} = 2\sqrt{10}$<br>$|2-2i| = \sqrt{4+4} = 2\sqrt2$<br>Modulus $= \dfrac{2\times\sqrt{10}}{2\sqrt{10}\times2\sqrt2} = \dfrac{1}{2\sqrt2}$<br>Multiply top and bottom by $\sqrt2$: $\dfrac{\sqrt2}{4}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -165,7 +165,7 @@
 <ol class="opts" type="A"><li>x = 4n + 1 ; n$\in$N</li><li>x = 2n + 1 ; n$\in$N</li><li>x = 2n ; n$\in$N</li><li>x = 4n ; n$\in$N</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> x = 4n ; n$\in$N</p>
-<div>(1+i)/(1-i) = i, and $i^x=1$ requires x to be a multiple of 4, so x = 4n, n$\in$N.</div>
+<div>First simplify the fraction. Multiply top and bottom by $1+i$, the conjugate of $1-i$. Remember $i^2=-1$.<br>$\dfrac{1+i}{1-i}=\dfrac{(1+i)^2}{(1-i)(1+i)}=\dfrac{1+2i+i^2}{1-i^2}=\dfrac{2i}{2}=i$<br>So the equation becomes $i^x=1$.<br>Powers of i repeat in a cycle of 4: $i^1=i$, $i^2=-1$, $i^3=-i$, $i^4=1$.<br>The value 1 comes only when the power is a multiple of 4.<br>So $x=4n$, $n\in N$.<br>$x=2n$ is wrong because $x=2$ gives $i^2=-1$.</div>
 </div></details>
 </article>
 </section>

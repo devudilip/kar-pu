@@ -40,7 +40,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2n-1}{7^n}$</li><li>$\dfrac{2n-1}{7^{n-1}}$</li><li>$\dfrac{2n+1}{7^{n-1}}$</li><li>$\dfrac{2n+1}{7^n}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{2n-1}{7^{n-1}}$</p>
-<div>The $n^{th}$ term is $\dfrac{2n-1}{7^{n-1}}$: check $n=1$ gives $1$, $n=2$ gives $3/7$, $n=3$ gives $5/49$, matching the series. The paper printed the fourth term as $\dfrac{1}{7^2}$, which is a misprint; the pattern gives $\dfrac{7}{7^3}$, as shown here.</div>
+<div>Look at the top and the bottom of each term separately.<br>Tops: $1, 3, 5, 7, \ldots$ form an A.P. with first term $a = 1$ and common difference $d = 2$.<br>$n^{th}$ term of an A.P. $= a + (n-1)d = 1 + 2(n-1) = 2n-1$<br>Bottoms: $1, 7, 7^2, 7^3, \ldots$ form a G.P. with first term $a = 1$ and common ratio $r = 7$.<br>$n^{th}$ term of a G.P. $= ar^{n-1} = 7^{n-1}$<br>So the $n^{th}$ term of the series is $\dfrac{2n-1}{7^{n-1}}$.<br>Check: $n=2$ gives $\dfrac{3}{7}$, which matches.<br>The paper printed the fourth term as $\dfrac{1}{7^2}$, which is a misprint; the pattern gives $\dfrac{7}{7^3}$, as shown here.</div>
 </div></details>
 </article>
 <article class="q">
@@ -49,7 +49,7 @@
 <ol class="opts" type="A"><li>are in A.P.</li><li>are not in A.P.</li><li>are not in G.P.</li><li>are in G.P.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> are in A.P.</p>
-<div>Testing $p,q,r$ in A.P. (e.g. $1,2,3$) makes the three given expressions have equal common difference, so the condition forces $p,q,r$ to be in A.P.</div>
+<div>Rule: if the same number is added to every term of an A.P., or every term is divided by the same non-zero number, the result is still an A.P.<br>The first term is $\dfrac{p}{q} + \dfrac{p}{r}$. Add $1$, written as $\dfrac{p}{p}$:<br>$\dfrac{p}{p} + \dfrac{p}{q} + \dfrac{p}{r} = p\left(\dfrac{1}{p}+\dfrac{1}{q}+\dfrac{1}{r}\right)$<br>Call the bracket $S$. Adding $1$ to the other two terms gives $qS$ and $rS$ in the same way.<br>So $pS, qS, rS$ are in A.P.<br>Divide each by $S$ (taking $S \neq 0$): $p, q, r$ are in A.P.</div>
 </div></details>
 </article>
 <article class="q">
@@ -58,7 +58,7 @@
 <ol class="opts" type="A"><li>$1$</li><li>$\dfrac{1}{3}$</li><li>$\dfrac{4}{3}$</li><li>$\dfrac{2}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{4}{3}$</p>
-<div>Slope of $3x+y=3$ is $-3$, so perpendicular slope is $1/3$. Line: $y-2=\dfrac{1}{3}(x-2)$, giving y-intercept $= 2-\dfrac{2}{3}=\dfrac{4}{3}$.</div>
+<div>Rule: if two lines are perpendicular, the product of their slopes is $-1$.<br>Write the given line as $y = -3x + 3$. Its slope is $-3$.<br>Slope of the required line: $m = \dfrac{-1}{-3} = \dfrac{1}{3}$<br>Point-slope form: $y - y_1 = m(x - x_1)$, with $(x_1, y_1) = (2, 2)$.<br>$y - 2 = \dfrac{1}{3}(x - 2)$<br>The y-intercept is the value of $y$ when $x = 0$:<br>$y = 2 - \dfrac{2}{3} = \dfrac{4}{3}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -67,7 +67,7 @@
 <ol class="opts" type="A"><li>$2x^2 - 3y^2 = 7$</li><li>$x^2 - y^2 = 32$</li><li>$y^2 - x^2 = 32$</li><li>$\dfrac{x^2}{4} - \dfrac{y^2}{9} = 1$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $x^2 - y^2 = 32$</p>
-<div>$2c=16 \Rightarrow c=8$; $e=\sqrt2 \Rightarrow a = c/e = 4\sqrt2 \Rightarrow a^2=32$; $b^2=c^2-a^2=32$. Equation: $x^2-y^2=32$.</div>
+<div>For the hyperbola $\dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = 1$, the distance between the foci is $2c$, the eccentricity is $e = \dfrac{c}{a}$, and $b^2 = c^2 - a^2$.<br>$2c = 16$, so $c = 8$.<br>$a = \dfrac{c}{e} = \dfrac{8}{\sqrt2} = 4\sqrt2$, so $a^2 = 32$.<br>$b^2 = 64 - 32 = 32$<br>Equation: $\dfrac{x^2}{32} - \dfrac{y^2}{32} = 1$, which is $x^2 - y^2 = 32$.<br>Option $y^2 - x^2 = 32$ has the same $c$ and $e$, but its foci are on the y-axis. The key uses the standard form with foci on the x-axis.</div>
 </div></details>
 </article>
 <article class="q">
@@ -76,7 +76,7 @@
 <ol class="opts" type="A"><li>2, 1</li><li>2, 2</li><li>1, 1</li><li>1, 2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 2, 2</p>
-<div>$\sin(2+x)-\sin(2-x) = 2\cos 2 \sin x$, so the limit $= 2\cos2 \cdot \lim \dfrac{\sin x}{x} = 2\cos2$. So $A=2, B=2$.</div>
+<div>Formula: $\sin C - \sin D = 2\cos\dfrac{C+D}{2}\sin\dfrac{C-D}{2}$<br>Here $C = 2+x$ and $D = 2-x$.<br>$\dfrac{C+D}{2} = 2$ and $\dfrac{C-D}{2} = x$<br>So $\sin(2+x) - \sin(2-x) = 2\cos 2 \sin x$.<br>Standard limit: $\displaystyle\lim_{x \to 0}\dfrac{\sin x}{x} = 1$<br>Required limit $= 2\cos 2 \times 1 = 2\cos 2$<br>Compare with $A\cos B$: $A = 2$ and $B = 2$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -85,7 +85,7 @@
 <ol class="opts" type="A"><li>12</li><li>10</li><li>8</li><li>14</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 12</p>
-<div>Middle term (r = n/2) has exponent of x equal to $2n-3r = n/2$. Setting $n/2 = 6$ gives $n=12$, and $\binom{12}{6}=924$ confirms it.</div>
+<div>General term of $(a+b)^n$: $T_{r+1} = \binom{n}{r}a^{n-r}b^r$.<br>Here $a = x^2$ and $b = \dfrac{1}{x} = x^{-1}$, so:<br>$T_{r+1} = \binom{n}{r}x^{2(n-r)}x^{-r} = \binom{n}{r}x^{2n-3r}$<br>When $n$ is even there are $n+1$ terms, and the middle one has $r = \dfrac{n}{2}$.<br>Power of $x$ in the middle term: $2n - \dfrac{3n}{2} = \dfrac{n}{2}$<br>The middle term is $924x^6$, so $\dfrac{n}{2} = 6$ and $n = 12$.<br>Check: $\binom{12}{6} = 924$, which matches.</div>
 </div></details>
 </article>
 <article class="q">
@@ -94,7 +94,7 @@
 <ol class="opts" type="A"><li>250000</li><li>50000</li><li>255000</li><li>252500</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 252500</p>
-<div>$\sum x_i^2 = n(\sigma^2+\bar x^2) = 100(25+2500) = 252500$.</div>
+<div>Variance formula: $\sigma^2 = \dfrac{\sum x_i^2}{n} - \bar{x}^2$<br>Here $\sigma$ is the standard deviation, $\bar{x}$ is the mean and $n$ is the number of observations.<br>Rearrange: $\sum x_i^2 = n(\sigma^2 + \bar{x}^2)$<br>Put $n = 100$, $\sigma = 5$, $\bar{x} = 50$:<br>$\sum x_i^2 = 100(25 + 2500) = 100 \times 2525$<br>$\sum x_i^2 = 252500$</div>
 </div></details>
 </article>
 <article class="q">
@@ -103,7 +103,7 @@
 <ol class="opts" type="A"><li>$(fog)(2) = 2$</li><li>$(gof)(4) = 4$</li><li>$(gof)(-2) = 2$</li><li>$(fog)(-4) = 4$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $(fog)(-4) = 4$</p>
-<div>$g$ has domain $[0,\infty)$, so $g(-4)$ is undefined; hence $(fog)(-4)$ cannot equal 4. The other three statements check out directly.</div>
+<div>$(fog)(x)$ means $f(g(x))$: apply $g$ first, then $f$. $(gof)(x)$ means $g(f(x))$: apply $f$ first, then $g$.<br>$(fog)(2) = f(\sqrt2) = (\sqrt2)^2 = 2$. True.<br>$(gof)(4) = g(16) = \sqrt{16} = 4$. True.<br>$(gof)(-2) = g(4) = \sqrt4 = 2$. True.<br>$(fog)(-4) = f(g(-4))$ needs $g(-4) = \sqrt{-4}$. But the domain of $g$ is $[0, \infty)$, so $g(-4)$ is not defined.<br>So $(fog)(-4) = 4$ is the statement that is not true.</div>
 </div></details>
 </article>
 <article class="q">
@@ -112,7 +112,7 @@
 <ol class="opts" type="A"><li>$\dfrac{3x^2}{x^4+2x^2-4}$</li><li>$\dfrac{3x^2-5}{9x^4-30x^2+26}$</li><li>$\dfrac{3x^2}{9x^4+30x^2-2}$</li><li>$\dfrac{3x^2-5}{9x^4-6x^2+26}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{3x^2-5}{9x^4-30x^2+26}$</p>
-<div>$gof(x) = \dfrac{f(x)}{f(x)^2+1} = \dfrac{3x^2-5}{(3x^2-5)^2+1} = \dfrac{3x^2-5}{9x^4-30x^2+26}$.</div>
+<div>$gof(x)$ means $g(f(x))$: put $f(x)$ in place of $x$ in $g$.<br>$g(x) = \dfrac{x}{x^2+1}$, so $g(f(x)) = \dfrac{f(x)}{[f(x)]^2 + 1}$<br>Put $f(x) = 3x^2 - 5$:<br>$gof(x) = \dfrac{3x^2-5}{(3x^2-5)^2+1}$<br>Expand with $(a-b)^2 = a^2 - 2ab + b^2$: $(3x^2-5)^2 = 9x^4 - 30x^2 + 25$<br>$gof(x) = \dfrac{3x^2-5}{9x^4-30x^2+26}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -121,7 +121,7 @@
 <ol class="opts" type="A"><li>{(1, 12), (3, 9), (5, 6), (7, 3), (9, 0)}</li><li>{(1, 12), (3, 9), (5, 6), (7, 3)}</li><li>{(2, 1), (9, 3), (6, 5), (3, 7)}</li><li>$\left\{\left(0, \dfrac{27}{2}\right), (1, 12), (3, 9), (5, 6), (7, 3)\right\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> {(1, 12), (3, 9), (5, 6), (7, 3)}</p>
-<div>Solving $3a+2b=27$ for $a,b \in N$ (positive integers) gives pairs $(1,12),(3,9),(5,6),(7,3)$. $a=9$ would force $b=0 \notin N$.</div>
+<div>$N$ is the set of natural numbers $1, 2, 3, \ldots$ It does not contain $0$ or fractions.<br>From $3a + 2b = 27$: $b = \dfrac{27-3a}{2}$<br>$b$ is a whole number only when $a$ is odd, so try odd values of $a$.<br>$a=1$: $b=12$<br>$a=3$: $b=9$<br>$a=5$: $b=6$<br>$a=7$: $b=3$<br>$a=9$: $b=0$, which is not in $N$, so this pair is left out.<br>$R = \{(1,12), (3,9), (5,6), (7,3)\}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -130,7 +130,7 @@
 <ol class="opts" type="A"><li>$x \in \left[\dfrac{-\pi}{2}, \dfrac{\pi}{2}\right]$</li><li>$x \in \left[\dfrac{-\pi}{4}, \dfrac{\pi}{4}\right]$</li><li>$x \in \left[0, \dfrac{\pi}{4}\right]$</li><li>$x \in \left[\dfrac{-\pi}{8}, \dfrac{\pi}{8}\right]$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $x \in \left[\dfrac{-\pi}{8}, \dfrac{\pi}{8}\right]$</p>
-<div>$g(f(x)) = (\sin2x+\cos2x)^2-1 = \sin4x$, which is one-one (invertible) on $\left[\dfrac{-\pi}{8},\dfrac{\pi}{8}\right]$ where $4x \in \left[\dfrac{-\pi}{2},\dfrac{\pi}{2}\right]$.</div>
+<div>A function is invertible on an interval if it is one-one there, which means no value is repeated.<br>$g(f(x)) = (\sin2x + \cos2x)^2 - 1$<br>$= \sin^22x + \cos^22x + 2\sin2x\cos2x - 1$<br>Use $\sin^2\theta + \cos^2\theta = 1$ and $2\sin\theta\cos\theta = \sin2\theta$ with $\theta = 2x$:<br>$g(f(x)) = 1 + \sin4x - 1 = \sin4x$<br>Sine is one-one when its angle lies in $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$.<br>So $-\dfrac{\pi}{2} \le 4x \le \dfrac{\pi}{2}$. Divide by 4: $x \in \left[\dfrac{-\pi}{8}, \dfrac{\pi}{8}\right]$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -139,7 +139,7 @@
 <ol class="opts" type="A"><li>If two lines are not parallel then they do not intersect in the same plane.</li><li>If two lines are not parallel then they intersect in the same plane.</li><li>If two lines are parallel then they do not intersect in the same plane.</li><li>If two lines are parallel then they intersect in the same plane.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> If two lines are not parallel then they intersect in the same plane.</p>
-<div>Contrapositive of "if p then q" is "if not q then not p": negating "parallel" and "do not intersect" and swapping gives "If two lines are not parallel then they intersect in the same plane."</div>
+<div>Rule: the contrapositive of "if p then q" is "if not q then not p". Swap the two parts and negate both.<br>p: two lines do not intersect in the same plane.<br>q: the two lines are parallel.<br>Not q: two lines are not parallel.<br>Not p: the two lines intersect in the same plane.<br>Contrapositive: "If two lines are not parallel then they intersect in the same plane."<br>The option "If two lines are parallel then they do not intersect in the same plane" is the converse (if q then p). It swaps the parts but does not negate them.</div>
 </div></details>
 </article>
 <article class="q">
@@ -148,7 +148,7 @@
 <ol class="opts" type="A"><li>$\pi - \dfrac{x}{3}$</li><li>$\dfrac{x}{2}$</li><li>$\pi - \dfrac{x}{2}$</li><li>$\dfrac{x}{2} - \pi$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\pi - \dfrac{x}{2}$</p>
-<div>Using $1\pm\sin x = (\cos(x/2)\pm\sin(x/2))^2$, the fraction simplifies to $-\cot(x/2)$, and $\cot^{-1}(-\cot(x/2)) = \pi - \dfrac{x}{2}$.</div>
+<div>Use $1 = \cos^2\dfrac{x}{2} + \sin^2\dfrac{x}{2}$ and $\sin x = 2\sin\dfrac{x}{2}\cos\dfrac{x}{2}$.<br>Then $1 \pm \sin x = \left(\cos\dfrac{x}{2} \pm \sin\dfrac{x}{2}\right)^2$.<br>For $x \in \left(0, \dfrac{\pi}{4}\right)$, $\cos\dfrac{x}{2} > \sin\dfrac{x}{2}$, so the square roots are:<br>$\sqrt{1-\sin x} = \cos\dfrac{x}{2} - \sin\dfrac{x}{2}$ and $\sqrt{1+\sin x} = \cos\dfrac{x}{2} + \sin\dfrac{x}{2}$<br>Numerator (sum) $= 2\cos\dfrac{x}{2}$<br>Denominator (difference) $= -2\sin\dfrac{x}{2}$<br>Fraction $= -\cot\dfrac{x}{2}$<br>Rule: $\cot^{-1}(-y) = \pi - \cot^{-1}y$<br>Value $= \pi - \cot^{-1}\left(\cot\dfrac{x}{2}\right) = \pi - \dfrac{x}{2}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -157,7 +157,7 @@
 <ol class="opts" type="A"><li>x = -4, y = -3</li><li>x = 4, y = 3</li><li>x = -4, y = 3</li><li>x = 4, y = -3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> x = 4, y = 3</p>
-<div>$3x+y=15$ and $2x-y=5$. Adding: $5x=20 \Rightarrow x=4$, then $y=15-12=3$.</div>
+<div>Rule: two matrices are equal only when their matching entries are equal.<br>The left side is $\begin{bmatrix}3x+y\\2x-y\end{bmatrix}$.<br>First row: $3x + y = 15$<br>Second row: $2x - y = 5$<br>Add the two equations: $5x = 20$, so $x = 4$.<br>Put $x = 4$ in the first: $12 + y = 15$, so $y = 3$.<br>Answer: $x = 4, y = 3$</div>
 </div></details>
 </article>
 <article class="q">
@@ -166,7 +166,7 @@
 <ol class="opts" type="A"><li>AB</li><li>A + B</li><li>2BA</li><li>2AB</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> A + B</p>
-<div>$A^2 = A(BA) = (AB)A = BA = A$, and similarly $B^2 = B(AB) = (BA)B = AB = B$. So $A^2+B^2 = A+B$.</div>
+<div>Matrix multiplication is associative: $(AB)A = A(BA)$. Use this with the given facts $AB = B$ and $BA = A$.<br>For $A^2$, replace the second $A$ by $BA$:<br>$A^2 = A(BA) = (AB)A = BA = A$<br>For $B^2$, replace the second $B$ by $AB$:<br>$B^2 = B(AB) = (BA)B = AB = B$<br>So $A^2 + B^2 = A + B$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -175,7 +175,7 @@
 <ol class="opts" type="A"><li>-4</li><li>4</li><li>6</li><li>-6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 4</p>
-<div>$|A|=0 \Rightarrow (2-k)(3-k)-2=0 \Rightarrow k^2-5k+4=0 \Rightarrow k^2-5k=-4$. So $5k-k^2 = 4$.</div>
+<div>A singular matrix is one whose determinant is $0$.<br>For a $2\times2$ matrix, $\begin{vmatrix}a & b\\c & d\end{vmatrix} = ad - bc$.<br>$|A| = (2-k)(3-k) - 2 \times 1 = 0$<br>$6 - 5k + k^2 - 2 = 0$<br>$k^2 - 5k + 4 = 0$<br>Move the $k$ terms to the other side: $5k - k^2 = 4$</div>
 </div></details>
 </article>
 <article class="q">
@@ -184,7 +184,7 @@
 <ol class="opts" type="A"><li>6</li><li>9</li><li>3</li><li>-9</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 3</p>
-<div>Area $= \dfrac{1}{2}\times \text{base}(6) \times |k| = 3|k| = 9 \Rightarrow k = 3$.</div>
+<div>Formula: area of a triangle $= \dfrac{1}{2} \times \text{base} \times \text{height}$<br>The points $(-3,0)$ and $(3,0)$ are on the x-axis, so the base is $3-(-3) = 6$.<br>The point $(0,k)$ is at a distance $|k|$ from the x-axis, so the height is $|k|$.<br>$\dfrac{1}{2} \times 6 \times |k| = 9$<br>$3|k| = 9$, so $|k| = 3$ and $k = 3$ or $-3$.<br>Only $3$ is among the options, so $k = 3$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -193,7 +193,7 @@
 <ol class="opts" type="A"><li>$\Delta_1 \neq \Delta$</li><li>$\Delta_1 = \Delta$</li><li>$\Delta_1 = -\Delta$</li><li>$\Delta_1 = 3\Delta$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\Delta_1 = -\Delta$</p>
-<div>Testing $a=1,b=2,c=3$ gives $\Delta=2$ and $\Delta_1=-2$, so $\Delta_1 = -\Delta$ (a standard determinant identity).</div>
+<div>Properties used: multiplying a column by a number multiplies the determinant by that number; swapping two rows changes its sign; a determinant equals its transpose (rows and columns interchanged).<br>Multiply the columns of $\Delta_1$ by $a, b, c$:<br>$abc\,\Delta_1 = \begin{vmatrix}a & b & c\\abc & abc & abc\\a^2 & b^2 & c^2\end{vmatrix}$<br>Take $abc$ out of row 2 and cancel it:<br>$\Delta_1 = \begin{vmatrix}a & b & c\\1 & 1 & 1\\a^2 & b^2 & c^2\end{vmatrix}$<br>Swap rows 1 and 2, which changes the sign:<br>$\Delta_1 = -\begin{vmatrix}1 & 1 & 1\\a & b & c\\a^2 & b^2 & c^2\end{vmatrix}$<br>This last determinant is the transpose of $\Delta$, so it equals $\Delta$.<br>So $\Delta_1 = -\Delta$.<br>Quick check: $a=1, b=2, c=3$ gives $\Delta = 2$ and $\Delta_1 = -2$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -202,7 +202,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2a}{1+a^2}$</li><li>0</li><li>$\dfrac{2a}{1-a^2}$</li><li>$\dfrac{a}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{2a}{1-a^2}$</p>
-<div>Both terms on the left equal $2\tan^{-1}a$, so LHS $=4\tan^{-1}a = 2\tan^{-1}x$, giving $\tan^{-1}x = 2\tan^{-1}a$ and $x = \dfrac{2a}{1-a^2}$.</div>
+<div>Formulas for a number $t$ in $(0,1)$:<br>$2\tan^{-1}t = \sin^{-1}\dfrac{2t}{1+t^2} = \cos^{-1}\dfrac{1-t^2}{1+t^2} = \tan^{-1}\dfrac{2t}{1-t^2}$<br>Left side $= 2\tan^{-1}a + 2\tan^{-1}a = 4\tan^{-1}a$<br>Right side $= 2\tan^{-1}x$<br>So $2\tan^{-1}x = 4\tan^{-1}a$, which gives $\tan^{-1}x = 2\tan^{-1}a$.<br>Use the formula again: $2\tan^{-1}a = \tan^{-1}\dfrac{2a}{1-a^2}$<br>So $x = \dfrac{2a}{1-a^2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -211,7 +211,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1-x^2}{1+x^2}$</li><li>$\dfrac{1}{2}$</li><li>1</li><li>2</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 1</p>
-<div>For $|x|<1$, both $u$ and $v$ equal $2\tan^{-1}x$, so $u=v$ and $\dfrac{du}{dv}=1$.</div>
+<div>Put $x = \tan\theta$, so $\theta = \tan^{-1}x$. Take $|x| \lt 1$, where both formulas below hold.<br>$\dfrac{2\tan\theta}{1+\tan^2\theta} = \sin2\theta$, so $u = \sin^{-1}(\sin2\theta) = 2\tan^{-1}x$<br>$\dfrac{2\tan\theta}{1-\tan^2\theta} = \tan2\theta$, so $v = \tan^{-1}(\tan2\theta) = 2\tan^{-1}x$<br>So $u = v$.<br>Differentiating $u = v$ with respect to $v$: $\dfrac{du}{dv} = 1$</div>
 </div></details>
 </article>
 <article class="q">
@@ -220,7 +220,7 @@
 <ol class="opts" type="A"><li>$\left\{x = (2n+1)\dfrac{\pi}{2}; n \in Z\right\}$</li><li>$\{x = n\pi; n \in Z\}$</li><li>$\left\{x = \dfrac{n\pi}{2}; n \in Z\right\}$</li><li>$\{x = 2n\pi; n \in Z\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\{x = n\pi; n \in Z\}$</p>
-<div>$\cot x = \cos x/\sin x$ is undefined wherever $\sin x = 0$, i.e. at $x = n\pi,\ n \in Z$.</div>
+<div>$\cot x = \dfrac{\cos x}{\sin x}$<br>A fraction is not defined where its denominator is $0$, and a function cannot be continuous at a point where it is not defined.<br>So $\cot x$ is discontinuous where $\sin x = 0$.<br>$\sin x = 0$ at $x = 0, \pm\pi, \pm2\pi, \ldots$, that is $x = n\pi$, $n \in Z$.<br>The option $(2n+1)\dfrac{\pi}{2}$ is where $\cos x = 0$. There $\cot x = 0$, so it is continuous. Those are the points where $\tan x$ is discontinuous.<br>Answer: $\{x = n\pi; n \in Z\}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -229,7 +229,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2}{5}$</li><li>$\dfrac{-5}{2}$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{5}{2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{-5}{2}$</p>
-<div>$f(f(x)) = \dfrac{x+2}{2x+5}$, which is discontinuous at $x=-5/2$ (also at $x=-2$, not listed).</div>
+<div>$f(f(x))$ means: put $f(x)$ in place of $x$ in $f$.<br>$f(f(x)) = \dfrac{1}{f(x)+2} = \dfrac{1}{\frac{1}{x+2}+2}$<br>Simplify the bottom: $\dfrac{1}{x+2} + 2 = \dfrac{1+2(x+2)}{x+2} = \dfrac{2x+5}{x+2}$<br>So $f(f(x)) = \dfrac{x+2}{2x+5}$.<br>A fraction is discontinuous where its denominator is $0$: $2x+5 = 0$, so $x = \dfrac{-5}{2}$.<br>The function is also discontinuous at $x = -2$, where the inner $f(x)$ is not defined, but that is not among the options.</div>
 </div></details>
 </article>
 <article class="q">
@@ -247,7 +247,7 @@
 <ol class="opts" type="A"><li>$n(n-1)2^n$</li><li>$(n-1)2^{n-1}$</li><li>$2^{n-1}$</li><li>$n(n-1)2^{n-2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $n(n-1)2^{n-2}$</p>
-<div>$f(x) = (1+x)^n$, so $f''(x) = n(n-1)(1+x)^{n-2}$, and $f''(1) = n(n-1)2^{n-2}$.</div>
+<div>Binomial theorem: $(1+x)^n = 1 + nx + \dfrac{n(n-1)}{2}x^2 + \dfrac{n(n-1)(n-2)}{6}x^3 + \cdots + x^n$<br>This is the given series, so $f(x) = (1+x)^n$.<br>Differentiate once: $f'(x) = n(1+x)^{n-1}$<br>Differentiate again: $f''(x) = n(n-1)(1+x)^{n-2}$<br>Put $x = 1$: $f''(1) = n(n-1)2^{n-2}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -256,7 +256,7 @@
 <ol class="opts" type="A"><li>$\cos^2\alpha/2 \cdot I$</li><li>$\cos^2\alpha/2 \cdot A^T$</li><li>$\sin^2\alpha/2 \cdot A$</li><li>$\cos^2\alpha/2 \cdot A$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\cos^2\alpha/2 \cdot A^T$</p>
-<div>$AA^T = \sec^2(\alpha/2) I$, so $A^{-1} = \cos^2(\alpha/2) A^T$; since $AB=I$, $B = A^{-1} = \cos^2(\alpha/2) A^T$.</div>
+<div>If $AB = I$ (the identity matrix), then $B = A^{-1}$, the inverse of $A$.<br>Formula: $A^{-1} = \dfrac{1}{|A|}\text{adj}A$. For $A = \begin{bmatrix}a & b\\c & d\end{bmatrix}$, $\text{adj}A = \begin{bmatrix}d & -b\\-c & a\end{bmatrix}$.<br>$|A| = 1 + \tan^2(\alpha/2) = \sec^2(\alpha/2)$<br>$\text{adj}A = \begin{bmatrix}1 & -\tan(\alpha/2)\\\tan(\alpha/2) & 1\end{bmatrix}$<br>This is $A$ with its rows and columns interchanged, so $\text{adj}A = A^T$.<br>$B = \dfrac{1}{\sec^2(\alpha/2)}A^T = \cos^2(\alpha/2) \cdot A^T$</div>
 </div></details>
 </article>
 <article class="q">
@@ -265,7 +265,7 @@
 <ol class="opts" type="A"><li>5.05 $\pi$ cm$^2$/sec</li><li>5.2 $\pi$ cm$^2$/sec</li><li>0.52 $\pi$ cm$^2$/sec</li><li>27.4 $\pi$ cm$^2$/sec</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 0.52 $\pi$ cm$^2$/sec</p>
-<div>$A=\pi r^2 \Rightarrow \dfrac{dA}{dt} = 2\pi r \dfrac{dr}{dt} = 2\pi(5.2)(0.05) = 0.52\pi$ cm$^2$/sec.</div>
+<div>Area of a circle: $A = \pi r^2$, where $r$ is the radius.<br>Differentiate with respect to time $t$ (chain rule): $\dfrac{dA}{dt} = 2\pi r\dfrac{dr}{dt}$<br>Here $r = 5.2$ cm and $\dfrac{dr}{dt} = 0.05$ cm/sec.<br>$\dfrac{dA}{dt} = 2\pi \times 5.2 \times 0.05$<br>$\dfrac{dA}{dt} = 0.52\pi$ cm$^2$/sec<br>The starting radius 5 cm is not used, because the rate is asked at $r = 5.2$ cm.</div>
 </div></details>
 </article>
 <article class="q">
@@ -274,7 +274,7 @@
 <ol class="opts" type="A"><li>12 m$^2$/sec.</li><li>3 m$^2$/sec.</li><li>18 m$^2$/sec.</li><li>10 m$^2$/sec.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 12 m$^2$/sec.</p>
-<div>$v = 2t^2-18 = 0 \Rightarrow t=3$ (rest). $a = 4t = 12$ m/sec$^2$.</div>
+<div>Velocity is $v = \dfrac{ds}{dt}$ and acceleration is $a = \dfrac{dv}{dt}$. At rest means $v = 0$.<br>$s = \dfrac{2t^3}{3} - 18t + \dfrac{5}{3}$<br>$v = 2t^2 - 18$<br>At rest: $2t^2 = 18$, so $t^2 = 9$ and $t = 3$ sec (time cannot be negative).<br>$a = 4t = 4 \times 3 = 12$<br>The acceleration is 12 m/sec$^2$. The options print this unit as m$^2$/sec.</div>
 </div></details>
 </article>
 <article class="q">
@@ -283,7 +283,7 @@
 <ol class="opts" type="A"><li>III or IV</li><li>I or III</li><li>II or III</li><li>II or IV</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> II or IV</p>
-<div>Differentiating and substituting $dx/dt = 4\,dy/dt$ gives $x+y=0$, i.e. $y=-x$; on the ellipse this occurs in quadrants II and IV.</div>
+<div>The abscissa is the x-coordinate and the ordinate is the y-coordinate. So $\dfrac{dx}{dt} = 4\dfrac{dy}{dt}$.<br>Differentiate $\dfrac{x^2}{16} + \dfrac{y^2}{4} = 1$ with respect to $t$:<br>$\dfrac{x}{8}\dfrac{dx}{dt} + \dfrac{y}{2}\dfrac{dy}{dt} = 0$<br>Put $\dfrac{dx}{dt} = 4\dfrac{dy}{dt}$:<br>$\dfrac{x}{2}\dfrac{dy}{dt} + \dfrac{y}{2}\dfrac{dy}{dt} = 0$<br>Cancel $\dfrac{1}{2}\dfrac{dy}{dt}$: $x + y = 0$, so $y = -x$.<br>So $x$ and $y$ have opposite signs. This happens in quadrant II ($x$ negative, $y$ positive) and quadrant IV ($x$ positive, $y$ negative).</div>
 </div></details>
 </article>
 <article class="q">
@@ -292,7 +292,7 @@
 <ol class="opts" type="A"><li>2 units</li><li>$\sqrt3$ units</li><li>$\sqrt5$ units</li><li>$\sqrt6$ units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\sqrt5$ units</p>
-<div>Minimizing $D^2=(x-3)^2+x^4$ gives $2x^3+x-3=0$ with root $x=1$, point $(1,3)$; distance $=\sqrt{(1-3)^2+(3-2)^2}=\sqrt5$.</div>
+<div>Distance formula: $D^2 = (x_2-x_1)^2 + (y_2-y_1)^2$. $D$ is least when $D^2$ is least.<br>A point on the curve is $(x, x^2+2)$ and the soldier is at $(3,2)$.<br>$D^2 = (x-3)^2 + (x^2+2-2)^2 = (x-3)^2 + x^4$<br>For a minimum the derivative is $0$: $2(x-3) + 4x^3 = 0$<br>$2x^3 + x - 3 = 0$<br>$x = 1$ fits: $2+1-3 = 0$. It is the only real root, since $2x^3+x-3 = (x-1)(2x^2+2x+3)$ and the quadratic has no real roots.<br>The second derivative $2 + 12x^2$ is positive, so this is a minimum.<br>$D^2 = (1-3)^2 + 1^4 = 5$<br>Nearest distance $= \sqrt5$ units</div>
 </div></details>
 </article>
 <article class="q">
@@ -301,7 +301,7 @@
 <ol class="opts" type="A"><li>4</li><li>5</li><li>3</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 3</p>
-<div>Using $\int_a^b f(x)dx = \int_a^b f(a+b-x)dx$ with $a+b=10$, adding the original and transformed integrals gives $2I = 6$, so $I=3$.</div>
+<div>Property: $\int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx$. Here $a+b = 2+8 = 10$.<br>$I = \displaystyle\int_2^8 \dfrac{5^{\sqrt{10-x}}}{5^{\sqrt x}+5^{\sqrt{10-x}}}\,dx$<br>Replace $x$ by $10-x$. Then $\sqrt x$ and $\sqrt{10-x}$ change places:<br>$I = \displaystyle\int_2^8 \dfrac{5^{\sqrt x}}{5^{\sqrt{10-x}}+5^{\sqrt x}}\,dx$<br>Add the two. The tops add up to the common bottom, so the fraction becomes $1$:<br>$2I = \displaystyle\int_2^8 1\,dx = 8 - 2 = 6$<br>$I = 3$<br>Quick way: for this type of integral, $I = \dfrac{b-a}{2}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -310,7 +310,7 @@
 <ol class="opts" type="A"><li>$2\sqrt{\sin x} + C$</li><li>$\sqrt{\sin x} + C$</li><li>$\dfrac{2}{\sqrt{\sin x}} + C$</li><li>$\dfrac{\sqrt{\sin x}}{2} + C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $2\sqrt{\sin x} + C$</p>
-<div>$\csc x-\sin x = \dfrac{\cos^2x}{\sin x}$, so $\sqrt{\csc x-\sin x} = \dfrac{\cos x}{\sqrt{\sin x}}$, and $\int \dfrac{\cos x}{\sqrt{\sin x}}dx = 2\sqrt{\sin x}+C$.</div>
+<div>Use $\csc x = \dfrac{1}{\sin x}$ and $1 - \sin^2x = \cos^2x$.<br>$\csc x - \sin x = \dfrac{1-\sin^2x}{\sin x} = \dfrac{\cos^2x}{\sin x}$<br>$\sqrt{\csc x - \sin x} = \dfrac{\cos x}{\sqrt{\sin x}}$ (taking $\cos x$ positive)<br>Put $t = \sin x$, so $dt = \cos x\,dx$:<br>$\displaystyle\int \dfrac{dt}{\sqrt t} = 2\sqrt t + C$<br>Put back $t = \sin x$: the integral is $2\sqrt{\sin x} + C$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -319,7 +319,7 @@
 <ol class="opts" type="A"><li>$x^2 - \dfrac{1}{x^2}$</li><li>$3x^2 + 3$</li><li>$1 - \dfrac{1}{x^2}$</li><li>$3x^2 + \dfrac{3}{x^4}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $3x^2 + 3$</p>
-<div>Since $x^3-1/x^3 = t^3+3t$ where $t=x-1/x$, we get $f(t)=t^3+3t$, so $f(x)=x^3+3x$ and $f'(x)=3x^2+3$.</div>
+<div>$fog(x)$ means $f(g(x))$. So write $x^3 - \dfrac{1}{x^3}$ in terms of $t = g(x) = x - \dfrac{1}{x}$.<br>Identity: $a^3 - b^3 = (a-b)^3 + 3ab(a-b)$<br>Put $a = x$ and $b = \dfrac{1}{x}$, so $ab = 1$:<br>$x^3 - \dfrac{1}{x^3} = t^3 + 3t$<br>So $f(t) = t^3 + 3t$, which means $f(x) = x^3 + 3x$.<br>Differentiate: $f'(x) = 3x^2 + 3$</div>
 </div></details>
 </article>
 <article class="q">
@@ -328,7 +328,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{6}\tan^{-1}\left(\dfrac{2\tan x}{3}\right) + C$</li><li>$\dfrac{1}{6}\tan^{-1}(2\tan x) + C$</li><li>$6\tan^{-1}\left(\dfrac{2\tan x}{3}\right) + C$</li><li>$\tan^{-1}\left(\dfrac{2\tan x}{3}\right) + C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> $\dfrac{1}{6}\tan^{-1}\left(\dfrac{2\tan x}{3}\right) + C$</p>
-<div>Dividing numerator and denominator by $\cos^2x$ gives $\int \dfrac{\sec^2x}{9+4\tan^2x}dx = \dfrac{1}{6}\tan^{-1}\left(\dfrac{2\tan x}{3}\right)+C$.</div>
+<div>Method: divide top and bottom by $\cos^2x$, then put $t = \tan x$.<br>Top: $\dfrac{1}{\cos^2x} = \sec^2x$<br>Bottom: $\sec^2x + 3\tan^2x + 8$<br>Use $\sec^2x = 1 + \tan^2x$: bottom $= 9 + 4\tan^2x$<br>With $t = \tan x$ and $dt = \sec^2x\,dx$, the integral is $\displaystyle\int \dfrac{dt}{9+4t^2} = \dfrac{1}{4}\int \dfrac{dt}{t^2+(3/2)^2}$<br>Formula: $\displaystyle\int \dfrac{dt}{t^2+a^2} = \dfrac{1}{a}\tan^{-1}\dfrac{t}{a} + C$, with $a = \dfrac{3}{2}$.<br>$= \dfrac{1}{4} \times \dfrac{2}{3}\tan^{-1}\dfrac{2t}{3} + C$<br>$= \dfrac{1}{6}\tan^{-1}\left(\dfrac{2\tan x}{3}\right) + C$</div>
 </div></details>
 </article>
 <article class="q">
@@ -337,7 +337,7 @@
 <ol class="opts" type="A"><li>4</li><li>0</li><li>1</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> 4</p>
-<div>Substituting $u=x+1$ (limits $-1$ to $1$): $x^3+3x^2+3x+3=(x+1)^3+2=u^3+2$, so integrand $=u^3+2+u\cos u$; the odd parts vanish over $[-1,1]$, leaving $\int_{-1}^1 2\,du = 4$.</div>
+<div>Property: if $f$ is odd, meaning $f(-u) = -f(u)$, then $\int_{-a}^{a} f(u)\,du = 0$.<br>Since $(x+1)^3 = x^3+3x^2+3x+1$, we get $x^3+3x^2+3x+3 = (x+1)^3 + 2$.<br>Put $u = x+1$, so $du = dx$. When $x=-2$, $u=-1$. When $x=0$, $u=1$.<br>$I = \displaystyle\int_{-1}^{1}(u^3 + 2 + u\cos u)\,du$<br>$u^3$ is odd. $u\cos u$ is also odd, because $\cos(-u) = \cos u$. Both integrate to $0$.<br>$I = \displaystyle\int_{-1}^{1}2\,du = 2 \times 2 = 4$</div>
 </div></details>
 </article>
 <article class="q">
@@ -346,7 +346,7 @@
 <ol class="opts" type="A"><li>$\pi/2$</li><li>$\pi/4$</li><li>$\pi^2/2$</li><li>$\pi^2/4$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\pi^2/4$</p>
-<div>$\dfrac{\tan x}{\sec x \csc x} = \sin^2x$; using $\int_0^a x f(x)dx=\dfrac{a}{2}\int_0^a f(x)dx$ (since $\sin^2(\pi-x)=\sin^2x$), $I=\dfrac{\pi}{2}\cdot\dfrac{\pi}{2}=\pi^2/4$.</div>
+<div>First simplify, using $\tan x = \dfrac{\sin x}{\cos x}$, $\dfrac{1}{\sec x} = \cos x$ and $\dfrac{1}{\csc x} = \sin x$:<br>$\dfrac{\tan x}{\sec x\csc x} = \dfrac{\sin x}{\cos x}\cdot\cos x\cdot\sin x = \sin^2x$<br>So $I = \displaystyle\int_0^{\pi} x\sin^2x\,dx$.<br>Property: $\int_0^a f(x)\,dx = \int_0^a f(a-x)\,dx$. Since $\sin(\pi-x) = \sin x$:<br>$I = \displaystyle\int_0^{\pi}(\pi-x)\sin^2x\,dx$<br>Add the two: $2I = \pi\displaystyle\int_0^{\pi}\sin^2x\,dx$<br>Use $\sin^2x = \dfrac{1-\cos2x}{2}$: $\displaystyle\int_0^{\pi}\sin^2x\,dx = \left[\dfrac{x}{2} - \dfrac{\sin2x}{4}\right]_0^{\pi} = \dfrac{\pi}{2}$<br>$2I = \dfrac{\pi^2}{2}$, so $I = \pi^2/4$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -355,7 +355,7 @@
 <ol class="opts" type="A"><li>$\dfrac{x-1}{2}\sqrt{5+2x+x^2} + 2\log\left|(x-1)+\sqrt{5+2x+x^2}\right| + C$</li><li>$\dfrac{x-1}{2}\sqrt{5-2x+x^2} + 2\log\left|(x+1)+\sqrt{x^2+2x+5}\right| + C$</li><li>$\dfrac{x-1}{2}\sqrt{5-2x+x^2} + 2\log\left|(x-1)+\sqrt{5-2x+x^2}\right| + C$</li><li>$\dfrac{x}{2}\sqrt{5-2x+x^2} + 4\log\left|(x+1)+\sqrt{x^2-2x+5}\right| + C$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{x-1}{2}\sqrt{5-2x+x^2} + 2\log\left|(x-1)+\sqrt{5-2x+x^2}\right| + C$</p>
-<div>With $x^2-2x+5=(x-1)^2+4$, the standard formula $\int\sqrt{t^2+a^2}dt$ gives $\dfrac{x-1}{2}\sqrt{5-2x+x^2}+2\log|(x-1)+\sqrt{5-2x+x^2}|+C$.</div>
+<div>Formula: $\displaystyle\int\sqrt{t^2+a^2}\,dt = \dfrac{t}{2}\sqrt{t^2+a^2} + \dfrac{a^2}{2}\log\left|t+\sqrt{t^2+a^2}\right| + C$<br>Complete the square: $x^2-2x+5 = (x^2-2x+1)+4 = (x-1)^2 + 2^2$<br>So $t = x-1$, $dt = dx$ and $a = 2$.<br>Then $\dfrac{a^2}{2} = \dfrac{4}{2} = 2$ and $\sqrt{t^2+a^2} = \sqrt{5-2x+x^2}$.<br>The integral is:<br>$\dfrac{x-1}{2}\sqrt{5-2x+x^2}$<br>$+\ 2\log\left|(x-1)+\sqrt{5-2x+x^2}\right| + C$</div>
 </div></details>
 </article>
 <article class="q">
@@ -373,7 +373,7 @@
 <ol class="opts" type="A"><li>(-1, 2)</li><li>(2, 2)</li><li>$(\sqrt3, 0)$</li><li>(3, 0)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> (2, 2)</p>
-<div>$x\dfrac{dy}{dx}=y \Rightarrow y=kx$; through $(1,1)$, $k=1$ so $y=x$, which passes through $(2,2)$.</div>
+<div>The slope of the tangent at $(x, y)$ is $\dfrac{dy}{dx}$.<br>Given: slope $\times$ x-coordinate $=$ y-coordinate, so $x\dfrac{dy}{dx} = y$.<br>Separate the variables: $\dfrac{dy}{y} = \dfrac{dx}{x}$<br>Integrate both sides: $\log y = \log x + \log k$, so $y = kx$, where $k$ is a constant.<br>The curve passes through $(1,1)$: $1 = k \times 1$, so $k = 1$.<br>The curve is $y = x$, so both coordinates must be equal.<br>Only $(2,2)$ fits.</div>
 </div></details>
 </article>
 <article class="q">
@@ -382,7 +382,7 @@
 <ol class="opts" type="A"><li>1</li><li>6</li><li>2</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> 6</p>
-<div>Cubing both sides to remove the cube root gives a polynomial equation in which the highest-order derivative $d^2y/dx^2$ appears with power 6, so the degree is 6.</div>
+<div>The degree is the power of the highest order derivative, after the equation is made free of roots and fractional powers of the derivatives.<br>The highest order derivative here is $\dfrac{d^2y}{dx^2}$.<br>There is a cube root on the right, so cube both sides:<br>$\left[1+\left(\dfrac{dy}{dx}\right)^2+\left(\dfrac{d^2y}{dx^2}\right)^2\right]^3 = \dfrac{d^2y}{dx^2}+1$<br>On the left, the highest power of $\dfrac{d^2y}{dx^2}$ comes from cubing its square: $2 \times 3 = 6$.<br>So the degree is 6.<br>The option 2 is tempting, but that is the order, and also the power before the cube root is removed.</div>
 </div></details>
 </article>
 <article class="q">
@@ -391,7 +391,7 @@
 <ol class="opts" type="A"><li>$\vec a$ and $\vec b$ are coincident.</li><li>$\vec a$ and $\vec b$ are perpendicular.</li><li>Inclined to each other at 60°.</li><li>$\vec a$ and $\vec b$ are parallel.</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\vec a$ and $\vec b$ are perpendicular.</p>
-<div>Squaring both sides gives $\vec a \cdot \vec b = 0$, so $\vec a$ and $\vec b$ are perpendicular.</div>
+<div>Formulas: $|\vec a+\vec b|^2 = |\vec a|^2+|\vec b|^2+2\vec a\cdot\vec b$ and $|\vec a-\vec b|^2 = |\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b$<br>The two lengths are equal, so their squares are equal:<br>$2\vec a\cdot\vec b = -2\vec a\cdot\vec b$<br>$4\vec a\cdot\vec b = 0$, so $\vec a\cdot\vec b = 0$<br>Since $\vec a\cdot\vec b = |\vec a||\vec b|\cos\theta$, for non-zero vectors $\cos\theta = 0$ and $\theta = 90°$.<br>So $\vec a$ and $\vec b$ are perpendicular.<br>Picture: $\vec a+\vec b$ and $\vec a-\vec b$ are the diagonals of a parallelogram. Equal diagonals mean it is a rectangle.</div>
 </div></details>
 </article>
 <article class="q">
@@ -400,7 +400,7 @@
 <ol class="opts" type="A"><li>$6\sqrt6$</li><li>$\sqrt6$</li><li>$\dfrac{\sqrt6}{6}$</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{\sqrt6}{6}$</p>
-<div>Component $= \dfrac{\hat i \cdot (\hat i+\hat j+2\hat k)}{|\hat i+\hat j+2\hat k|} = \dfrac{1}{\sqrt6} = \dfrac{\sqrt6}{6}$.</div>
+<div>Formula: the component (projection) of $\vec a$ in the direction of $\vec b$ is $\dfrac{\vec a\cdot\vec b}{|\vec b|}$.<br>Here $\vec a = \hat i$ and $\vec b = \hat i+\hat j+2\hat k$.<br>$\vec a\cdot\vec b = 1\times1 + 0\times1 + 0\times2 = 1$<br>$|\vec b| = \sqrt{1^2+1^2+2^2} = \sqrt6$<br>Component $= \dfrac{1}{\sqrt6}$<br>Multiply top and bottom by $\sqrt6$: $\dfrac{\sqrt6}{6}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -409,7 +409,7 @@
 <ol class="opts" type="A"><li>4 log 2 sq. units</li><li>3 log 2 sq. units</li><li>log 2 sq. units</li><li>2 log 2 sq. units</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> log 2 sq. units</p>
-<div>The curves meet at $x=\pi/4$; area $=\int_0^{\pi/4}\tan x\,dx+\int_{\pi/4}^{\pi/2}\cot x\,dx = \dfrac12\ln2+\dfrac12\ln2=\ln2$.</div>
+<div>The region lies above the X-axis and under both curves, so at each $x$ the lower curve is its top edge.<br>The curves meet where $\tan x = \cot x$, so $\tan^2x = 1$ and $x = \dfrac{\pi}{4}$.<br>From $0$ to $\dfrac{\pi}{4}$ the lower curve is $\tan x$. From $\dfrac{\pi}{4}$ to $\dfrac{\pi}{2}$ it is $\cot x$.<br>Formulas: $\int\tan x\,dx = \log|\sec x|$ and $\int\cot x\,dx = \log|\sin x|$<br>First part: $\log\sec\dfrac{\pi}{4} - \log\sec0 = \log\sqrt2 - 0 = \dfrac{1}{2}\log2$<br>Second part: $\log\sin\dfrac{\pi}{2} - \log\sin\dfrac{\pi}{4} = 0 - \log\dfrac{1}{\sqrt2} = \dfrac{1}{2}\log2$<br>Area $= \dfrac{1}{2}\log2 + \dfrac{1}{2}\log2 = \log2$ sq. units</div>
 </div></details>
 </article>
 <article class="q">
@@ -418,7 +418,7 @@
 <ol class="opts" type="A"><li>4</li><li>2</li><li>6</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 6</p>
-<div>With $\vec a = -2\vec b-3\vec c$: $\vec a\times\vec b=3(\vec b\times\vec c)$ and $\vec c\times\vec a=2(\vec b\times\vec c)$, so the sum $=6(\vec b\times\vec c)$, giving $\lambda=6$.</div>
+<div>Rules for the cross product: $\vec b\times\vec b = \vec 0$ and $\vec c\times\vec b = -(\vec b\times\vec c)$.<br>From the given equation, $\vec a = -2\vec b-3\vec c$.<br>$\vec a\times\vec b = -2(\vec b\times\vec b) - 3(\vec c\times\vec b) = 3(\vec b\times\vec c)$<br>$\vec c\times\vec a = -2(\vec c\times\vec b) - 3(\vec c\times\vec c) = 2(\vec b\times\vec c)$<br>Add all three products: $3(\vec b\times\vec c) + 1(\vec b\times\vec c) + 2(\vec b\times\vec c) = 6(\vec b\times\vec c)$<br>So $\lambda = 6$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -427,7 +427,7 @@
 <ol class="opts" type="A"><li>$\dfrac{\pi}{2}$</li><li>$\dfrac{\pi}{6}$</li><li>$\dfrac{\pi}{4}$</li><li>$\dfrac{\pi}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{\pi}{4}$</p>
-<div>$\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$ with $\alpha=\beta=\pi/3$ gives $\cos^2\gamma=1/2$, so $\gamma=\pi/4$.</div>
+<div>Rule for direction cosines: if a line makes angles $\alpha, \beta, \gamma$ with the X, Y and Z axes, then $\cos^2\alpha+\cos^2\beta+\cos^2\gamma = 1$.<br>Here $\alpha = \beta = \dfrac{\pi}{3}$ and $\cos\dfrac{\pi}{3} = \dfrac{1}{2}$.<br>$\dfrac{1}{4}+\dfrac{1}{4}+\cos^2\gamma = 1$<br>$\cos^2\gamma = \dfrac{1}{2}$<br>For an acute angle, $\cos\gamma = \dfrac{1}{\sqrt2}$.<br>So $\gamma = \dfrac{\pi}{4}$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -436,7 +436,7 @@
 <ol class="opts" type="A"><li>$\sqrt{33}$</li><li>$\sqrt{66}$</li><li>$\sqrt{53}$</li><li>$\sqrt{29}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\sqrt{53}$</p>
-<div>Using $d = \dfrac{|\vec{AP}\times\vec d|}{|\vec d|}$ with $\vec{AP}=(3,-3,8)$ and $\vec d=(2,3,4)$ gives $d=\sqrt{1537/29}=\sqrt{53}$.</div>
+<div>Method: find the foot of the perpendicular, then its distance from the point.<br>Put each part of the line equal to $t$. Any point on the line is $Q = (2t,\ 3t+2,\ 4t+3)$.<br>With $P = (3,-1,11)$: $\vec{PQ} = (2t-3,\ 3t+3,\ 4t-8)$<br>The direction of the line is $(2,3,4)$. If $PQ$ is perpendicular to the line, the dot product is $0$:<br>$2(2t-3)+3(3t+3)+4(4t-8) = 0$<br>$29t - 29 = 0$, so $t = 1$<br>$\vec{PQ} = (-1, 6, -4)$<br>Length $= \sqrt{1+36+16} = \sqrt{53}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -445,7 +445,7 @@
 <ol class="opts" type="A"><li>$6x - 3y + 2z - 7 = 0$</li><li>$3x - 2y + 6z - 27 = 0$</li><li>$7x - 9y - z - 5 = 0$</li><li>$2x - 3y + 4z - 27 = 0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $7x - 9y - z - 5 = 0$</p>
-<div>Normal $=(1,1,-2)\times(1,0,7)=(7,-9,-1)$; plane through $(2,1,0)$: $7x-9y-z-5=0$.</div>
+<div>Method: the normal to a plane is perpendicular to every vector in it, so take the cross product of two vectors in the plane.<br>Let $A(2,1,0)$, $B(3,2,-2)$, $C(3,1,7)$.<br>$\vec{AB} = (1,1,-2)$ and $\vec{AC} = (1,0,7)$<br>$\vec{AB}\times\vec{AC} = \begin{vmatrix}\hat i & \hat j & \hat k\\1 & 1 & -2\\1 & 0 & 7\end{vmatrix} = 7\hat i-9\hat j-\hat k$<br>Plane through $A$ with normal $(7,-9,-1)$:<br>$7(x-2)-9(y-1)-1(z-0) = 0$<br>$7x-9y-z-5 = 0$<br>Quick way: put the three points into the options. Only this one gives $0$ for all three.</div>
 </div></details>
 </article>
 <article class="q">
@@ -454,7 +454,7 @@
 <ol class="opts" type="A"><li>(2, 6, -4)</li><li>(-2, 6, -4)</li><li>(2, 6, 4)</li><li>(2, -6, -4)</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: A.</b> (2, 6, -4)</p>
-<div>Parametrize $x=-1+t, y=-3+3t, z=2-2t$; substituting into the plane gives $t=3$, so the point is $(2,6,-4)$.</div>
+<div>Method: write any point of the line using one number $t$, then make it satisfy the plane.<br>Put $x+1 = \dfrac{y+3}{3} = \dfrac{-z+2}{2} = t$.<br>$x = t-1$, $y = 3t-3$, $z = 2-2t$<br>Put these in $3x+4y+5z = 10$:<br>$3(t-1)+4(3t-3)+5(2-2t) = 10$<br>$5t-5 = 10$, so $t = 3$<br>$x = 2$, $y = 6$, $z = -4$<br>The point is $(2, 6, -4)$.</div>
 </div></details>
 </article>
 <article class="q">
@@ -463,7 +463,7 @@
 <ol class="opts" type="A"><li>$2x - y + 2z = 0$</li><li>$2x - y + 2z + 1 = 0$</li><li>$2x + y + 2z - 5 = 0$</li><li>$2x + y + 2z - 1 = 0$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $2x - y + 2z + 1 = 0$</p>
-<div>Normal direction $=(4-2,2-3,1-(-1))=(2,-1,2)$; plane through $(2,3,-1)$: $2x-y+2z+1=0$.</div>
+<div>The line from the given point to the foot of the perpendicular is normal (at right angles) to the plane.<br>Normal $= (4-2,\ 2-3,\ 1-(-1)) = (2,-1,2)$<br>Equation of a plane through $(x_1,y_1,z_1)$ with normal $(a,b,c)$: $a(x-x_1)+b(y-y_1)+c(z-z_1) = 0$<br>The foot $(2,3,-1)$ is on the plane:<br>$2(x-2)-1(y-3)+2(z+1) = 0$<br>$2x-4-y+3+2z+2 = 0$<br>$2x-y+2z+1 = 0$</div>
 </div></details>
 </article>
 <article class="q">
@@ -472,7 +472,7 @@
 <ol class="opts" type="A"><li>8</li><li>12</li><li>4</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> 3</p>
-<div>Using $|\vec a\times\vec b|^2+|\vec a\cdot\vec b|^2=|\vec a|^2|\vec b|^2$, we get $16|\vec b|^2=144 \Rightarrow |\vec b|=3$.</div>
+<div>Let $\theta$ be the angle between the vectors.<br>$|\vec a\times\vec b| = |\vec a||\vec b|\sin\theta$ and $\vec a\cdot\vec b = |\vec a||\vec b|\cos\theta$<br>Square and add, using $\sin^2\theta+\cos^2\theta = 1$:<br>$|\vec a\times\vec b|^2+|\vec a\cdot\vec b|^2 = |\vec a|^2|\vec b|^2$ (Lagrange's identity)<br>Put in the values: $144 = 4^2 \times |\vec b|^2$<br>$|\vec b|^2 = \dfrac{144}{16} = 9$<br>$|\vec b| = 3$</div>
 </div></details>
 </article>
 <article class="q">
@@ -481,7 +481,7 @@
 <ol class="opts" type="A"><li>$\dfrac{2}{3}$</li><li>$\dfrac{1}{6}$</li><li>$\dfrac{1}{2}$</li><li>$\dfrac{1}{3}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\dfrac{1}{3}$</p>
-<div>$P(A\cap B)=P(B/A)P(A)=\dfrac23\cdot\dfrac14=\dfrac16$; $P(B)=\dfrac{P(A\cap B)}{P(A/B)}=\dfrac{1/6}{1/2}=\dfrac13$.</div>
+<div>Conditional probability: $P(A/B)$ is the probability of $A$ when $B$ has happened.<br>$P(A/B) = \dfrac{P(A\cap B)}{P(B)}$ and $P(B/A) = \dfrac{P(A\cap B)}{P(A)}$<br>From the second: $P(A\cap B) = P(B/A)\times P(A) = \dfrac{2}{3}\times\dfrac{1}{4} = \dfrac{1}{6}$<br>From the first: $P(B) = \dfrac{P(A\cap B)}{P(A/B)} = \dfrac{1/6}{1/2}$<br>$P(B) = \dfrac{1}{6}\times2 = \dfrac{1}{3}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -490,7 +490,7 @@
 <ol class="opts" type="A"><li>8</li><li>5</li><li>10</li><li>6</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 10</p>
-<div>$P(\text{head}) = \dfrac{n\cdot1+(n+1)\cdot\frac12}{2n+1} = \dfrac{3n+1}{2(2n+1)} = \dfrac{31}{42}$, solving gives $n=10$.</div>
+<div>Total probability: P(head) = P(two-headed coin) $\times$ P(head on it) + P(fair coin) $\times$ P(head on it).<br>Two-headed coin: chosen with probability $\dfrac{n}{2n+1}$, and always shows a head (probability $1$).<br>Fair coin: chosen with probability $\dfrac{n+1}{2n+1}$, and shows a head with probability $\dfrac{1}{2}$.<br>P(head) $= \dfrac{n}{2n+1}+\dfrac{n+1}{2(2n+1)} = \dfrac{3n+1}{2(2n+1)}$<br>$\dfrac{3n+1}{2(2n+1)} = \dfrac{31}{42}$<br>Multiply both sides by $42(2n+1)$: $21(3n+1) = 31(2n+1)$<br>$63n+21 = 62n+31$<br>$n = 10$</div>
 </div></details>
 </article>
 <article class="q">
@@ -499,7 +499,7 @@
 <ol class="opts" type="A"><li>$\dfrac{5}{8}$</li><li>$\dfrac{7}{8}$</li><li>$\dfrac{1}{35}$</li><li>$\dfrac{1}{8}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{7}{8}$</p>
-<div>Total functions $=2^4=16$; onto functions $=2^4-2=14$ (excluding the 2 constant maps); probability $=14/16=7/8$.</div>
+<div>An onto function uses every element of $B$ as an image at least once.<br>Each of the 4 elements of $A$ can go to $a$ or $b$, so total functions $= 2^4 = 16$.<br>A function is not onto if all 4 elements go to $a$, or all 4 go to $b$. That is 2 functions.<br>Onto functions $= 16-2 = 14$<br>Probability $= \dfrac{14}{16} = \dfrac{7}{8}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -527,7 +527,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{e}$</li><li>0</li><li>1</li><li>3</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> 1</p>
-<div>The sum of logs equals $\log_{10}(\tan1°\tan2°\cdots\tan89°) = \log_{10}1 = 0$ (pairing $\tan\theta\cdot\tan(90°-\theta)=1$), so $e^0=1$.</div>
+<div>Rules used: $\log m+\log n = \log(mn)$ and $\tan(90°-\theta) = \cot\theta = \dfrac{1}{\tan\theta}$.<br>The power of $e$ is $\log_{10}(\tan1°\tan2°\tan3°\cdots\tan89°)$.<br>Pair the first with the last: $\tan1°\tan89° = \tan1°\cot1° = 1$<br>In the same way $\tan2°\tan88° = 1$, and so on for every pair.<br>The middle term left over is $\tan45° = 1$.<br>So the product is $1$ and the power is $\log_{10}1 = 0$.<br>Value $= e^0 = 1$<br>The option 0 is tempting, but 0 is only the power of $e$, not the final value.</div>
 </div></details>
 </article>
 <article class="q">
@@ -546,7 +546,7 @@
 <ol class="opts" type="A"><li>$\dfrac{1}{\sqrt2}$</li><li>$\dfrac{4}{\sqrt2}$</li><li>$\dfrac{\sqrt2}{4}$</li><li>$\dfrac{2}{\sqrt2}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: C.</b> $\dfrac{\sqrt2}{4}$</p>
-<div>$(1+i)^2=2i$, numerator $=2i(1+3i)=-6+2i$ with modulus $2\sqrt{10}$; denominator $=(2-6i)(2-2i)=-8-16i$ with modulus $8\sqrt5$. Ratio $=\dfrac{2\sqrt{10}}{8\sqrt5}=\dfrac{\sqrt2}{4}$.</div>
+<div>The modulus of $a+ib$ is $\sqrt{a^2+b^2}$. For products and quotients, the moduli multiply and divide: $|z_1z_2| = |z_1||z_2|$ and $\left|\dfrac{z_1}{z_2}\right| = \dfrac{|z_1|}{|z_2|}$.<br>$|1+i| = \sqrt2$, so $|(1+i)^2| = 2$<br>$|1+3i| = \sqrt{1+9} = \sqrt{10}$<br>$|2-6i| = \sqrt{4+36} = \sqrt{40} = 2\sqrt{10}$<br>$|2-2i| = \sqrt{4+4} = 2\sqrt2$<br>Modulus $= \dfrac{2\times\sqrt{10}}{2\sqrt{10}\times2\sqrt2} = \dfrac{1}{2\sqrt2}$<br>Multiply top and bottom by $\sqrt2$: $\dfrac{\sqrt2}{4}$</div>
 </div></details>
 </article>
 <article class="q">
@@ -555,7 +555,7 @@
 <ol class="opts" type="A"><li>$\dfrac{a}{x} < \dfrac{b}{x}$</li><li>$\dfrac{a}{x} > \dfrac{b}{x}$</li><li>$\dfrac{a}{x} \leq \dfrac{b}{x}$</li><li>$\dfrac{a}{x} \geq \dfrac{b}{x}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: B.</b> $\dfrac{a}{x} > \dfrac{b}{x}$</p>
-<div>Dividing $a\lt b$ by a negative number $x$ reverses the inequality: $a/x > b/x$.</div>
+<div>Rule: when both sides of an inequality are divided by a negative number, the inequality sign reverses.<br>Here $a \lt b$ and $x$ is negative.<br>Divide both sides by $x$: $\dfrac{a}{x} \gt \dfrac{b}{x}$<br>Check with numbers: $a = 2$, $b = 4$, $x = -2$ gives $\dfrac{a}{x} = -1$ and $\dfrac{b}{x} = -2$, and $-1 \gt -2$.<br>The sign $\geq$ is not needed, because $a$ and $b$ are not equal.</div>
 </div></details>
 </article>
 <article class="q">
@@ -564,7 +564,7 @@
 <ol class="opts" type="A"><li>$^6C_3 \times {}^4P_2$</li><li>$^6C_3 \times {}^4C_2$</li><li>$^6P_3 \times {}^4C_2$</li><li>$^6P_3 \times {}^4P_2$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $^6P_3 \times {}^4P_2$</p>
-<div>Women arrange in 3 of the 6 chairs: $^6P_3$ ways; men then arrange in 2 of the remaining 4 chairs (7-10): $^4P_2$ ways. Total $=\,{}^6P_3\times{}^4P_2$.</div>
+<div>The people are different, so who sits on which chair matters. This is a permutation: $^nP_r$ is the number of ways to choose and arrange $r$ things out of $n$.<br>3 women take 3 of the chairs 1 to 6: $^6P_3$ ways.<br>Chairs left $= 10-3 = 7$. The official key takes the men's choice as the 4 chairs numbered 7 to 10.<br>2 men take 2 of these 4 chairs: $^4P_2$ ways.<br>Both things happen, so multiply: $^6P_3\times{}^4P_2$.<br>$^6C_3$ and $^4C_2$ are tempting, but they only choose the chairs. They do not count who sits on which one.</div>
 </div></details>
 </article>
 <article class="q">
@@ -573,7 +573,7 @@
 <ol class="opts" type="A"><li>$\{x : x^2 - 9 = 0, x \in R\}$</li><li>$\{x : x^2 - 1 = 0, x \in R\}$</li><li>$\{x : x^2 = x + 2, x \in R\}$</li><li>$\{x : x^2 + 1 = 0, x \in R\}$</li></ol>
 <details><summary>Show answer and explanation</summary><div class="ans">
 <p><b>Answer: D.</b> $\{x : x^2 + 1 = 0, x \in R\}$</p>
-<div>$x^2+1=0$ has no real solutions, so this set is empty; the others each have real solutions ($\pm3$, $\pm1$, and $2,-1$ respectively).</div>
+<div>An empty set has no elements. So look for the equation that has no real solution.<br>$x^2-9 = 0$ gives $x = \pm3$. Not empty.<br>$x^2-1 = 0$ gives $x = \pm1$. Not empty.<br>$x^2 = x+2$ gives $(x-2)(x+1) = 0$, so $x = 2$ or $-1$. Not empty.<br>$x^2+1 = 0$ gives $x^2 = -1$. The square of a real number is never negative, so there is no real solution.<br>So $\{x : x^2+1 = 0, x \in R\}$ is the empty set.</div>
 </div></details>
 </article>
 <p><a class="btn" href="/#/pyq">Attempt this paper as a timed test →</a></p>

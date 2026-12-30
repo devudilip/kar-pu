@@ -17,7 +17,7 @@
       ],
       "answer": 3,
       "chapter": "Relations and Functions",
-      "explanation": "Division is not preserved under congruence in general (need $\\gcd(x,m)=1$), so $(a\\div x)\\equiv (b\\div x)\\pmod m$ can fail."
+      "explanation": "$a\\equiv b\\pmod m$ means that $m$ divides $a-b$.<br>Adding $x$, subtracting $x$ or multiplying by $x$ on both sides keeps the congruence true, so the first three options are correct.<br>Division is not always allowed. It is safe only when $x$ and $m$ have no common factor, that is $\\gcd(x,m)=1$.<br>Example: $8\\equiv 2\\pmod 6$ because $8-2=6$.<br>Divide both sides by $2$: we get $4$ and $1$. But $4-1=3$ is not divisible by $6$.<br>So $(a\\div x)\\equiv(b\\div x)\\pmod m$ is the incorrect statement."
     },
     {
       "n": 2,
@@ -30,7 +30,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "The inverse of a non-singular diagonal matrix is obtained by inverting each diagonal entry, which is again diagonal."
+      "explanation": "A diagonal matrix has zeros everywhere except on the main diagonal. Non-singular means its determinant is not $0$, so no diagonal entry is $0$.<br>The inverse $A^{-1}$ must satisfy $AA^{-1}=I$.<br>Take $A=\\begin{bmatrix}a&0\\\\0&b\\end{bmatrix}$. Then $A^{-1}=\\begin{bmatrix}1/a&0\\\\0&1/b\\end{bmatrix}$, since the product is $I$.<br>This is again a diagonal matrix.<br>It is a scalar matrix only when all the diagonal entries are equal, so \"scalar matrix\" is not true in general."
     },
     {
       "n": 3,
@@ -43,7 +43,7 @@
       ],
       "answer": 1,
       "chapter": "Determinants",
-      "explanation": "$e$ is the constant term, obtained by putting $x=0$: the determinant becomes $\\begin{vmatrix}0&-1&3\\\\1&0&-4\\\\-3&4&0\\end{vmatrix}=0$."
+      "explanation": "$e$ is the constant term of the polynomial. Putting $x=0$ removes every term with $x$, so $e$ is the value of the determinant at $x=0$.<br>$e=\\begin{vmatrix}0&-1&3\\\\1&0&-4\\\\-3&4&0\\end{vmatrix}$<br>Expand along the first row: $e=0-(-1)[(1)(0)-(-4)(-3)]+3[(1)(4)-(0)(-3)]$<br>$e=1(0-12)+3(4)=-12+12=0$<br>Quick way: this is a skew symmetric matrix of order $3$ (odd), and its determinant is always $0$."
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "$\\vec p,\\vec q,\\vec r$ form the reciprocal system, so $\\vec a\\cdot\\vec p=1,\\vec b\\cdot\\vec p=\\vec c\\cdot\\vec p=0$ (similarly for $\\vec q,\\vec r$). Each bracket reduces to $1$, giving a total of $3$."
+      "explanation": "The scalar triple product is $[\\vec a\\ \\vec b\\ \\vec c]=\\vec a\\cdot(\\vec b\\times\\vec c)$. It is $0$ if two of the vectors are the same.<br>$\\vec a\\cdot\\vec p=\\dfrac{\\vec a\\cdot(\\vec b\\times\\vec c)}{[\\vec a\\ \\vec b\\ \\vec c]}=1$<br>$\\vec b\\cdot\\vec p=\\dfrac{\\vec b\\cdot(\\vec b\\times\\vec c)}{[\\vec a\\ \\vec b\\ \\vec c]}=0$<br>So $(\\vec a+\\vec b)\\cdot\\vec p=1+0=1$.<br>In the same way $\\vec b\\cdot\\vec q=1$ and $\\vec c\\cdot\\vec q=0$, so $(\\vec b+\\vec c)\\cdot\\vec q=1$.<br>Also $\\vec c\\cdot\\vec r=1$ and $\\vec a\\cdot\\vec r=0$, so $(\\vec c+\\vec a)\\cdot\\vec r=1$.<br>Total $=1+1+1=3$."
     },
     {
       "n": 5,
@@ -69,7 +69,7 @@
       ],
       "answer": 2,
       "chapter": "Vector Algebra",
-      "explanation": "Using the identity $(\\vec a\\times\\vec b)^2+(\\vec a\\cdot\\vec b)^2=|\\vec a|^2|\\vec b|^2$, we get $16|\\vec b|^2=144$, so $|\\vec b|=3$."
+      "explanation": "Let $\\theta$ be the angle between $\\vec a$ and $\\vec b$.<br>$|\\vec a\\times\\vec b|=|\\vec a||\\vec b|\\sin\\theta$ and $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$.<br>Square and add, using $\\sin^2\\theta+\\cos^2\\theta=1$:<br>$(\\vec a\\times\\vec b)^2+(\\vec a\\cdot\\vec b)^2=|\\vec a|^2|\\vec b|^2$ (Lagrange's identity)<br>$144=4^2\\,|\\vec b|^2=16|\\vec b|^2$<br>$|\\vec b|^2=9$, so $|\\vec b|=3$."
     },
     {
       "n": 6,
@@ -82,7 +82,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Binary Operations",
-      "explanation": "$(N,\\cdot)$ is not a group since elements other than $1$ have no multiplicative inverse in $N$."
+      "explanation": "A set is a group under an operation if it is closed, the operation is associative, there is an identity element, and every element has an inverse in the set.<br>For $(N,\\cdot)$ the identity is $1$. The inverse of $2$ would be $\\dfrac12$, which is not in $N$. So $(N,\\cdot)$ is not a group, and this statement is false.<br>$(N,+)$ is closed and associative, which is all a semi-group needs.<br>$(Z,+)$ and the even integers under addition have identity $0$, and the inverse of $a$ is $-a$, so both are groups."
     },
     {
       "n": 7,
@@ -95,7 +95,7 @@
       ],
       "answer": 2,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "Writing $x=\\cos\\theta$, the identity $\\sin^{-1}(2\\sin\\theta\\cos\\theta)=2\\theta$ needs $2\\theta\\in[0,\\pi/2]$, i.e. $\\theta\\in[0,\\pi/4]$, which gives $x\\in[1/\\sqrt2,1]$."
+      "explanation": "The principal value of $\\sin^{-1}$ lies in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, and that of $\\cos^{-1}$ lies in $[0,\\pi]$.<br>Put $x=\\cos\\theta$, so $\\theta=\\cos^{-1}x$ and $\\sqrt{1-x^2}=\\sin\\theta$.<br>Right side $=\\sin^{-1}(2\\sin\\theta\\cos\\theta)=\\sin^{-1}(\\sin2\\theta)$.<br>This equals $2\\theta$ only if $2\\theta\\le\\dfrac{\\pi}{2}$. Since $\\theta\\ge0$, we need $0\\le\\theta\\le\\dfrac{\\pi}{4}$.<br>$\\cos\\theta$ decreases from $1$ to $\\dfrac{1}{\\sqrt2}$ as $\\theta$ goes from $0$ to $\\dfrac{\\pi}{4}$.<br>So $\\dfrac{1}{\\sqrt2}\\le x\\le1$."
     },
     {
       "n": 8,
@@ -108,7 +108,7 @@
       ],
       "answer": 2,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$\\alpha$ is a primitive 6th root of unity ($\\alpha^6=1$). Since $2011=6\\times335+1$, $\\alpha^{2011}=\\alpha$."
+      "explanation": "Use the identity $\\alpha^3+1=(\\alpha+1)(\\alpha^2-\\alpha+1)$.<br>Since $\\alpha^2-\\alpha+1=0$, we get $\\alpha^3+1=0$, so $\\alpha^3=-1$.<br>Squaring, $\\alpha^6=1$. So the powers of $\\alpha$ repeat after every $6$.<br>Divide the power by $6$: $2011=6\\times335+1$.<br>$\\alpha^{2011}=(\\alpha^6)^{335}\\cdot\\alpha=1\\cdot\\alpha=\\alpha$."
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "For $a\\cos\\alpha+b\\cos\\beta+c\\cos\\gamma=0$ and $a\\sin\\alpha+b\\sin\\beta+c\\sin\\gamma=0$ with $\\alpha+\\beta+\\gamma=\\pi$, we have $a^3\\sin3\\alpha+b^3\\sin3\\beta+c^3\\sin3\\gamma=3abc\\sin(\\alpha+\\beta+\\gamma)$. Here $a{=}1,b{=}2,c{=}3$, so the value is $3(1)(2)(3)\\sin\\pi=0$."
+      "explanation": "Fact used: if $p+q+r=0$, then $p^3+q^3+r^3=3pqr$.<br>Let $p=\\cos\\alpha+i\\sin\\alpha$, $q=2(\\cos\\beta+i\\sin\\beta)$, $r=3(\\cos\\gamma+i\\sin\\gamma)$.<br>The two given equations say that the real part and the imaginary part of $p+q+r$ are both $0$, so $p+q+r=0$.<br>By De Moivre's theorem, $(\\cos\\theta+i\\sin\\theta)^3=\\cos3\\theta+i\\sin3\\theta$. So the imaginary part of $p^3+q^3+r^3$ is $\\sin3\\alpha+8\\sin3\\beta+27\\sin3\\gamma$.<br>When such numbers are multiplied, the angles add: $3pqr=3(1)(2)(3)[\\cos(\\alpha+\\beta+\\gamma)+i\\sin(\\alpha+\\beta+\\gamma)]$.<br>Its imaginary part is $18\\sin(\\alpha+\\beta+\\gamma)=18\\sin\\pi=0$.<br>So the value is $0$."
     },
     {
       "n": 10,
@@ -134,7 +134,7 @@
       ],
       "answer": 1,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "$(x+iy)(1-2i)=\\overline{1+i}=1-i$, so $x+iy=\\dfrac{1-i}{1-2i}=\\dfrac{3}{5}+\\dfrac{1}{5}i$, giving $x=3/5,\\ y=1/5$."
+      "explanation": "The conjugate of $a+ib$ is $a-ib$. Taking the conjugate twice gives back the same number.<br>Given: the conjugate of $(x+iy)(1-2i)$ is $1+i$.<br>So $(x+iy)(1-2i)=$ conjugate of $(1+i)=1-i$.<br>Divide by $1-2i$: $x+iy=\\dfrac{1-i}{1-2i}$.<br>To check the options for $x$, multiply top and bottom by $1+2i$: $x+iy=\\dfrac{(1-i)(1+2i)}{1+4}=\\dfrac{3+i}{5}$.<br>So $x=\\dfrac35$, and the options $x=\\pm\\dfrac15$ are wrong."
     },
     {
       "n": 11,
@@ -147,7 +147,7 @@
       ],
       "answer": 2,
       "chapter": "Conic Sections",
-      "explanation": "The circle $(x-8)^2+y^2=64$ has centre $(8,0)$, radius $8$. Setting $\\dfrac{|24-k|}{5}=8$ gives $k=-16$ or $k=64$."
+      "explanation": "A line touches a circle when the perpendicular distance from the centre to the line equals the radius.<br>Distance of $(x_1,y_1)$ from $ax+by+c=0$ is $\\dfrac{|ax_1+by_1+c|}{\\sqrt{a^2+b^2}}$.<br>Circle: $x^2-16x+y^2=0$, so $(x-8)^2+y^2=64$. Centre $(8,0)$, radius $8$.<br>Line: $3x+4y-k=0$. Distance $=\\dfrac{|3(8)+4(0)-k|}{\\sqrt{3^2+4^2}}=\\dfrac{|24-k|}{5}$<br>$\\dfrac{|24-k|}{5}=8$, so $24-k=\\pm40$<br>$k=24-40=-16$ or $k=24+40=64$."
     },
     {
       "n": 12,
@@ -160,7 +160,7 @@
       ],
       "answer": 3,
       "chapter": "Conic Sections",
-      "explanation": "This locus is, by definition, the director circle of the ellipse."
+      "explanation": "The director circle is the path (locus) of the point from which the two tangents to the ellipse are at right angles.<br>For the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ its equation is $x^2+y^2=a^2+b^2$.<br>The auxiliary circle is different. It is the circle $x^2+y^2=a^2$, drawn on the major axis as diameter.<br>So the answer is the director circle."
     },
     {
       "n": 13,
@@ -173,7 +173,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Differentiating $y=e^{m\\sin^{-1}x}$ twice gives the standard differential equation $(1-x^2)y''-xy'-m^2y=0$, so $(1-x^2)y''-xy'=m^2y$."
+      "explanation": "Use $\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}$ and $\\dfrac{d}{dx}\\log_e y=\\dfrac{y'}{y}$.<br>Differentiate $m\\sin^{-1}x=\\log_e y$: $\\dfrac{m}{\\sqrt{1-x^2}}=\\dfrac{y'}{y}$<br>So $\\sqrt{1-x^2}\\,y'=my$.<br>Square both sides: $(1-x^2)(y')^2=m^2y^2$<br>Differentiate again: $(1-x^2)\\,2y'y''-2x(y')^2=2m^2yy'$<br>Divide by $2y'$: $(1-x^2)y''-xy'=m^2y$."
     },
     {
       "n": 14,
@@ -200,7 +200,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "Taking logs and differentiating, $y'=-\\dfrac{ny}{mx}$. Subtangent $=y/y'=-\\dfrac{mx}{n}$, whose magnitude is $\\dfrac{m}{n}|x_1|$."
+      "explanation": "The subtangent is the part of the x-axis between the foot of the ordinate and the point where the tangent cuts the x-axis. Its length is $\\left|\\dfrac{y}{y'}\\right|$, where $y'=\\dfrac{dy}{dx}$.<br>Take logs of $x^ny^m=a^{m+n}$: $n\\log x+m\\log y=(m+n)\\log a$<br>Differentiate (the right side is constant): $\\dfrac{n}{x}+\\dfrac{m}{y}y'=0$<br>$y'=-\\dfrac{ny}{mx}$<br>$\\dfrac{y}{y'}=y\\times\\left(-\\dfrac{mx}{ny}\\right)=-\\dfrac{mx}{n}$<br>A length is positive, so at $(x_1,y_1)$ it is $\\dfrac{m}{n}|x_1|$."
     },
     {
       "n": 16,
@@ -213,7 +213,7 @@
       ],
       "answer": 3,
       "chapter": "Application of Derivatives",
-      "explanation": "$v=22-22t=0$ at $t=1$, giving maximum height $s=11$. Since the ball returns to the start ($s=0$ at $t=0,2$), total distance $=2\\times11=22$ units."
+      "explanation": "Velocity is the rate of change of height: $v=\\dfrac{ds}{dt}$. At the highest point $v=0$.<br>$v=\\dfrac{d}{dt}(22t-11t^2)=22-22t$<br>$22-22t=0$ gives $t=1$.<br>Maximum height: $s=22(1)-11(1)^2=11$ units.<br>The ball goes up $11$ units and comes down $11$ units.<br>Total distance $=11+11=22$ units.<br>The option $11$ units counts only the upward journey."
     },
     {
       "n": 17,
@@ -226,7 +226,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "With $x+y=k$ fixed, minimising $x^3+(k-x)^3$ gives $x=y=k/2$, so the numbers are equal."
+      "explanation": "At a minimum of $S$, $\\dfrac{dS}{dx}=0$ and $\\dfrac{d^2S}{dx^2}$ is positive.<br>Let the numbers be $x$ and $y$ with $x+y=k$ (constant), so $y=k-x$.<br>Sum of cubes: $S=x^3+(k-x)^3$<br>$\\dfrac{dS}{dx}=3x^2-3(k-x)^2=0$<br>So $x^2=(k-x)^2$. Both numbers are positive, so $x=k-x$ and $x=\\dfrac k2$.<br>Then $y=k-\\dfrac k2=\\dfrac k2$.<br>$\\dfrac{d^2S}{dx^2}=6x+6(k-x)=6k$, which is positive, so this is a minimum.<br>The two numbers are equal."
     },
     {
       "n": 18,
@@ -239,7 +239,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "Using $\\int_a^b f(x)dx=\\int_a^b f(a+b-x)dx$ with $a+b=\\pi/2$, adding the integral to itself gives $2I=\\pi/6$, so $I=\\pi/12$."
+      "explanation": "Property used: $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$.<br>Here $a+b=\\dfrac{\\pi}{6}+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}$, so replace $x$ by $\\dfrac{\\pi}{2}-x$. This changes $\\sin x$ to $\\cos x$ and $\\cos x$ to $\\sin x$.<br>$I=\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\dfrac{\\sin^3x}{\\sin^3x+\\cos^3x}\\,dx$ and also $I=\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\dfrac{\\cos^3x}{\\cos^3x+\\sin^3x}\\,dx$<br>Add them: $2I=\\displaystyle\\int_{\\pi/6}^{\\pi/3}1\\,dx=\\dfrac{\\pi}{3}-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{6}$<br>$I=\\dfrac{\\pi}{12}$."
     },
     {
       "n": 19,
@@ -252,7 +252,7 @@
       ],
       "answer": 0,
       "chapter": "Limits and Derivatives",
-      "explanation": "$2^x-1\\sim x\\ln2$ and $1-\\cos x\\sim x^2/2$ as $x\\to0$, so the limit is $\\dfrac{x\\cdot x\\ln2}{x^2/2}=2\\ln2=2\\log2$."
+      "explanation": "Standard limits used: $\\displaystyle\\lim_{x\\to0}\\dfrac{a^x-1}{x}=\\log a$ and $\\displaystyle\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}=\\dfrac12$. Here $\\log$ is the natural log.<br>Take $x$ common in the numerator: $\\dfrac{x(2^x-1)}{1-\\cos x}$<br>Divide top and bottom by $x^2$: $\\dfrac{\\;\\dfrac{2^x-1}{x}\\;}{\\dfrac{1-\\cos x}{x^2}}$<br>As $x\\to0$, the top tends to $\\log2$ and the bottom tends to $\\dfrac12$.<br>Limit $=\\dfrac{\\log2}{1/2}=2\\log2$."
     },
     {
       "n": 20,
@@ -265,7 +265,7 @@
       ],
       "answer": 2,
       "chapter": "Integrals",
-      "explanation": "Solving gives $A=1, B=2$, so $\\sin^{-1}(A/B)=\\sin^{-1}(1/2)=\\pi/6$."
+      "explanation": "Partial fractions: multiply both sides by $(x-1)(x+3)$.<br>$3x+1=A(x+3)+B(x-1)$<br>Put $x=1$: $4=4A$, so $A=1$.<br>Put $x=-3$: $-8=-4B$, so $B=2$.<br>$\\sin^{-1}\\dfrac{A}{B}=\\sin^{-1}\\dfrac12$<br>Since $\\sin\\dfrac{\\pi}{6}=\\dfrac12$, the value is $\\dfrac{\\pi}{6}$."
     },
     {
       "n": 21,
@@ -278,7 +278,7 @@
       ],
       "answer": 3,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "Here $\\alpha+\\beta+\\gamma=0$, $\\alpha\\beta\\gamma=-2$. When the sum of the roots is zero, $\\alpha^3+\\beta^3+\\gamma^3=3\\alpha\\beta\\gamma=-6$."
+      "explanation": "For $x^3+px^2+qx+r=0$, the sum of the roots is $-p$ and the product of the roots is $-r$.<br>Here there is no $x^2$ term, so $p=0$, and $r=2$.<br>$\\alpha+\\beta+\\gamma=0$ and $\\alpha\\beta\\gamma=-2$<br>Identity: if $\\alpha+\\beta+\\gamma=0$, then $\\alpha^3+\\beta^3+\\gamma^3=3\\alpha\\beta\\gamma$.<br>So $\\alpha^3+\\beta^3+\\gamma^3=3(-2)=-6$."
     },
     {
       "n": 22,
@@ -291,7 +291,7 @@
       ],
       "answer": 2,
       "chapter": "Binomial Theorem",
-      "explanation": "Sum of all coefficients is $2^{10}$; removing ${}^{10}C_0$ and ${}^{10}C_{10}$ (each $=1$) leaves $2^{10}-2$."
+      "explanation": "Binomial theorem: $(1+x)^n={}^nC_0+{}^nC_1x+\\ldots+{}^nC_nx^n$.<br>Put $x=1$ and $n=10$: ${}^{10}C_0+{}^{10}C_1+\\ldots+{}^{10}C_{10}=2^{10}$<br>The given sum runs from ${}^{10}C_1$ to ${}^{10}C_9$, so the first and last terms are missing.<br>${}^{10}C_0=1$ and ${}^{10}C_{10}=1$<br>Given sum $=2^{10}-1-1=2^{10}-2$."
     },
     {
       "n": 23,
@@ -304,7 +304,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Mathematical Reasoning",
-      "explanation": "$p\\to \\sim q \\equiv \\sim p \\vee \\sim q$, by the standard equivalence for implication."
+      "explanation": "Rule: $p\\to r$ (if $p$ then $r$) is equivalent to $\\sim p\\vee r$ (not $p$, or $r$). Both are false only when $p$ is true and $r$ is false.<br>Here $r$ is $\\sim q$.<br>So $p\\to\\sim q\\equiv\\ \\sim p\\vee\\sim q$.<br>The option $\\sim q\\to\\sim p$ is tempting, but it is the contrapositive of $p\\to q$, not of $p\\to\\sim q$."
     },
     {
       "n": 24,
@@ -317,7 +317,7 @@
       ],
       "answer": 0,
       "chapter": "Relations and Functions",
-      "explanation": "$f$ is a bijection on $\\mathbb R$; solving $y=2x+3$ for $x$ gives $f^{-1}(x)=\\dfrac{x-3}{2}$."
+      "explanation": "$f^{-1}$ exists only when $f$ is one-one (injective) and onto (surjective).<br>One-one: if $2x_1+3=2x_2+3$, then $x_1=x_2$.<br>Onto: for any real $y$, the number $x=\\dfrac{y-3}{2}$ is real and $f(x)=y$.<br>So the inverse exists. To find it, solve $y=2x+3$ for $x$: $x=\\dfrac{y-3}{2}$.<br>Write $x$ in place of $y$: $f^{-1}(x)=\\dfrac{x-3}{2}$.<br>Note that $\\dfrac{1}{2x+3}$ is the reciprocal of $f(x)$, not its inverse."
     },
     {
       "n": 25,
@@ -330,7 +330,7 @@
       ],
       "answer": 1,
       "chapter": "Trigonometric Functions",
-      "explanation": "$\\cos40^\\circ=\\sin50^\\circ$ and $\\sin40^\\circ=\\cos50^\\circ$; using sum-to-product, the ratio simplifies to $\\dfrac{2\\sin60^\\circ\\cos10^\\circ}{2\\cos60^\\circ\\cos10^\\circ}=\\tan60^\\circ=\\sqrt3$."
+      "explanation": "Change to the same ratio using $\\cos\\theta=\\sin(90^\\circ-\\theta)$ and $\\sin\\theta=\\cos(90^\\circ-\\theta)$: $\\cos40^\\circ=\\sin50^\\circ$ and $\\sin40^\\circ=\\cos50^\\circ$.<br>Sum formulas: $\\sin C+\\sin D=2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$ and $\\cos C+\\cos D=2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$.<br>Numerator: $\\sin70^\\circ+\\sin50^\\circ=2\\sin60^\\circ\\cos10^\\circ$<br>Denominator: $\\cos70^\\circ+\\cos50^\\circ=2\\cos60^\\circ\\cos10^\\circ$<br>Ratio $=\\dfrac{\\sin60^\\circ}{\\cos60^\\circ}=\\tan60^\\circ=\\sqrt3$."
     },
     {
       "n": 26,
@@ -343,7 +343,7 @@
       ],
       "answer": 3,
       "chapter": "Straight Lines",
-      "explanation": "The centroid of a triangle equals the centroid of the triangle formed by its midpoints: $\\left(\\dfrac{11+2+2}{3},\\dfrac{9+1-1}{3}\\right)=(5,3)$."
+      "explanation": "The centroid of a triangle with vertices $(x_1,y_1),(x_2,y_2),(x_3,y_3)$ is $\\left(\\dfrac{x_1+x_2+x_3}{3},\\dfrac{y_1+y_2+y_3}{3}\\right)$.<br>Each midpoint is half the sum of two vertices, and each vertex is used in two midpoints. So the sum of the three midpoints equals the sum of the three vertices.<br>This means the midpoints give the same centroid as the vertices.<br>$x=\\dfrac{11+2+2}{3}=\\dfrac{15}{3}=5$<br>$y=\\dfrac{9+1+(-1)}{3}=\\dfrac{9}{3}=3$<br>Centroid $=(5,3)$."
     },
     {
       "n": 27,
@@ -356,7 +356,7 @@
       ],
       "answer": 2,
       "chapter": "Straight Lines",
-      "explanation": "Reflection of $(a,b)$ in the line $y=-x$ is $(-b,-a)$, so $(1,1)$ maps to $(-1,-1)$."
+      "explanation": "Rule: the reflection of $(a,b)$ in the line $y=-x$ is $(-b,-a)$. Swap the coordinates and change both signs.<br>Here $a=1$ and $b=1$, so the image is $(-1,-1)$.<br>Check: the midpoint of $(1,1)$ and $(-1,-1)$ is $(0,0)$, which lies on $y=-x$.<br>The line joining the two points has slope $1$, and $y=-x$ has slope $-1$. The product is $-1$, so they are perpendicular.<br>So the reflection is $(-1,-1)$."
     },
     {
       "n": 28,
@@ -369,7 +369,7 @@
       ],
       "answer": 1,
       "chapter": "Straight Lines",
-      "explanation": "Circles tangent to both axes have centres $(\\pm r,\\pm r)$. Imposing tangency to the line $x+y=1$ gives 2 valid circles with centre $(r,r)$ and 1 each with centres $(r,-r)$ and $(-r,r)$, totalling 4."
+      "explanation": "The line is $y=-x+1$, that is $x+y-1=0$.<br>A circle of radius $r$ that touches both axes has its centre at distance $r$ from each axis, so the centre is $(\\pm r,\\pm r)$. It touches the line if the distance from the centre to the line is also $r$.<br>Centre $(r,r)$: $\\dfrac{|2r-1|}{\\sqrt2}=r$ gives $r=\\dfrac{1}{2-\\sqrt2}$ or $r=\\dfrac{1}{2+\\sqrt2}$. This is 2 circles.<br>Centre $(r,-r)$: $\\dfrac{|-1|}{\\sqrt2}=r$ gives 1 circle. Centre $(-r,r)$ gives 1 circle in the same way.<br>Centre $(-r,-r)$: $\\dfrac{2r+1}{\\sqrt2}=r$ gives a negative $r$, so there is no circle.<br>Total $=2+1+1=4$.<br>Quick way: the three lines form a triangle, and any triangle has 1 incircle and 3 excircles, which is 4."
     },
     {
       "n": 29,
@@ -382,7 +382,7 @@
       ],
       "answer": 0,
       "chapter": "Continuity and Differentiability",
-      "explanation": "Differentiating $f(-x)=f(x)$ gives $-f'(-x)=f'(x)$, i.e. $f'(-x)=-f'(x)$, so $f'$ is odd."
+      "explanation": "An even function satisfies $f(-x)=f(x)$. An odd function satisfies $g(-x)=-g(x)$.<br>Differentiate $f(-x)=f(x)$. By the chain rule, the left side gives $f'(-x)\\times(-1)$.<br>So $-f'(-x)=f'(x)$, that is $f'(-x)=-f'(x)$.<br>This is the condition for an odd function, so $f'(x)$ is odd.<br>Example: $x^2$ is even and its derivative $2x$ is odd."
     },
     {
       "n": 30,
@@ -395,7 +395,7 @@
       ],
       "answer": 3,
       "chapter": "Application of Derivatives",
-      "explanation": "With perimeter $k=2r+r\\theta$ fixed, area $A=\\tfrac12 r(k-2r)$; maximising over $r$ gives $r=k/4$ and then $\\theta=2$ radians."
+      "explanation": "For a sector of radius $r$ and angle $\\theta$ (in radians), the arc length is $r\\theta$ and the area is $A=\\dfrac12r^2\\theta$.<br>Perimeter: $k=2r+r\\theta$ (constant), so $r\\theta=k-2r$.<br>Area: $A=\\dfrac12r(r\\theta)=\\dfrac12r(k-2r)=\\dfrac12(kr-2r^2)$<br>For maximum area, $\\dfrac{dA}{dr}=\\dfrac12(k-4r)=0$, so $k=4r$.<br>The second derivative is $-2$, which is negative, so this is a maximum.<br>Put $k=4r$ in $r\\theta=k-2r$: $r\\theta=2r$, so $\\theta=2$ radians, written $2^c$."
     },
     {
       "n": 31,
@@ -408,7 +408,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Number Theory",
-      "explanation": "Units digit of powers of 7 cycles as $7,9,3,1$ with period 4. Since $886\\equiv2\\pmod4$, the last digit equals the 2nd term of the cycle, which is $9$."
+      "explanation": "The last digits of powers of a number repeat in a cycle, so find the cycle for $7$.<br>$7^1=7$, $7^2=49$, $7^3=343$, $7^4=2401$<br>The last digits are $7,9,3,1$, and then they repeat after every $4$ powers.<br>Divide the power by $4$: $886=4\\times221+2$. The remainder is $2$.<br>So $7^{886}$ has the same last digit as $7^2=49$.<br>The last digit is $9$."
     },
     {
       "n": 32,
@@ -421,7 +421,7 @@
       ],
       "answer": 1,
       "chapter": "Old syllabus: Number Theory",
-      "explanation": "By the Euclidean algorithm, $\\gcd(24,92)=4=24(4)+92(-1)$, so $(m,n)=(4,-1)$."
+      "explanation": "Here $(24,92)$ means the greatest common divisor (GCD) of $24$ and $92$. It can always be written as $24m+92n$ with integers $m$ and $n$.<br>Euclid's division: $92=24\\times3+20$<br>$24=20\\times1+4$<br>$20=4\\times5+0$, so the GCD is $4$.<br>Now work backwards: $4=24-20$<br>$4=24-(92-24\\times3)=24(4)+92(-1)$<br>So $(m,n)=(4,-1)$. Check: $96-92=4$."
     },
     {
       "n": 33,
@@ -434,7 +434,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "Comparing with $\\lambda^3-(\\text{tr}A)\\lambda^2+\\ldots-|A|=0$ gives $|A|=-2$. For a $3\\times3$ matrix, $|\\operatorname{adj}A|=|A|^2=4$."
+      "explanation": "The characteristic equation is $|A-\\lambda I|=0$. For a $3\\times3$ matrix it can be written as $\\lambda^3-(\\text{trace})\\lambda^2+(\\ldots)\\lambda-|A|=0$. So the constant term is $-|A|$.<br>Here the constant term is $2$, so $-|A|=2$ and $|A|=-2$.<br>Formula: $|\\operatorname{adj}A|=|A|^{n-1}$, where $n$ is the order of the matrix.<br>With $n=3$: $|\\operatorname{adj}A|=|A|^2=(-2)^2=4$."
     },
     {
       "n": 34,
@@ -447,7 +447,7 @@
       ],
       "answer": 3,
       "chapter": "Vector Algebra",
-      "explanation": "Sum $=3\\hat i-2\\hat j$, magnitude $\\sqrt{13}$; difference $=-\\hat i+4\\hat j-2\\hat k$, magnitude $\\sqrt{21}$. Diagonals are $\\sqrt{21},\\sqrt{13}$."
+      "explanation": "If $\\vec a$ and $\\vec b$ are adjacent sides of a parallelogram, its diagonals are $\\vec a+\\vec b$ and $\\vec a-\\vec b$.<br>The length of $x\\hat i+y\\hat j+z\\hat k$ is $\\sqrt{x^2+y^2+z^2}$.<br>$\\vec a+\\vec b=(1+2)\\hat i+(1-3)\\hat j+(-1+1)\\hat k=3\\hat i-2\\hat j$<br>Length $=\\sqrt{9+4}=\\sqrt{13}$<br>$\\vec a-\\vec b=(1-2)\\hat i+(1+3)\\hat j+(-1-1)\\hat k=-\\hat i+4\\hat j-2\\hat k$<br>Length $=\\sqrt{1+16+4}=\\sqrt{21}$<br>The diagonals are $\\sqrt{21},\\sqrt{13}$."
     },
     {
       "n": 35,
@@ -460,7 +460,7 @@
       ],
       "answer": 1,
       "chapter": "Vector Algebra",
-      "explanation": "$[\\vec a\\times\\vec b\\ \\ \\vec b\\times\\vec c\\ \\ \\vec c\\times\\vec a]=[\\vec a\\ \\vec b\\ \\vec c]^2=4^2=16$."
+      "explanation": "The volume of the parallelopiped with edges $\\vec a,\\vec b,\\vec c$ is $|[\\vec a\\ \\vec b\\ \\vec c]|$, where $[\\vec a\\ \\vec b\\ \\vec c]=\\vec a\\cdot(\\vec b\\times\\vec c)$ is the scalar triple product.<br>So $[\\vec a\\ \\vec b\\ \\vec c]=\\pm4$.<br>Standard result: $[\\vec a\\times\\vec b\\ \\ \\vec b\\times\\vec c\\ \\ \\vec c\\times\\vec a]=[\\vec a\\ \\vec b\\ \\vec c]^2$.<br>Value $=(\\pm4)^2=16$."
     },
     {
       "n": 36,
@@ -473,7 +473,7 @@
       ],
       "answer": 3,
       "chapter": "Old syllabus: Binary Operations",
-      "explanation": "A subgroup must be closed under inverses, so exponents must range over $Z$, not $N$; also elements $4^n=2^{2n}$ lie in $G$. Hence $\\{4^n\\mid n\\in Z\\}$ is the subgroup."
+      "explanation": "A subgroup is a subset of $G$ that is itself a group under the same operation. It must contain the identity (here $1=2^0$) and the inverse of each of its elements.<br>$4^n=2^{2n}$, so every $4^n$ is in $G$.<br>With $n\\in Z$: $4^0=1$ is present, the inverse of $4^n$ is $4^{-n}$, which is present, and $4^m\\cdot4^n=4^{m+n}$ is present. So $\\{4^n\\mid n\\in Z\\}$ is a subgroup.<br>With $n\\in N$, the inverse of $4$, which is $4^{-1}$, is missing. So $\\{4^n\\mid n\\in N\\}$ is not a subgroup.<br>Numbers such as $3$ and $6$ are not powers of $2$, so the other two sets are not subsets of $G$."
     },
     {
       "n": 37,
@@ -486,7 +486,7 @@
       ],
       "answer": 0,
       "chapter": "Old syllabus: Binary Operations",
-      "explanation": "$4\\times3=12\\equiv5\\pmod7$, so $x=3$."
+      "explanation": "$a\\otimes_7b$ means: multiply $a$ and $b$, divide by $7$, and keep the remainder.<br>We need $x$ in $G$ such that $4x$ leaves remainder $5$ when divided by $7$.<br>$x=2$: $4\\times2=8$, remainder $1$<br>$x=3$: $4\\times3=12=7+5$, remainder $5$<br>$x=4$: $16=14+2$, remainder $2$<br>$x=5$: $20=14+6$, remainder $6$<br>So $x=3$."
     },
     {
       "n": 38,
@@ -499,7 +499,7 @@
       ],
       "answer": 2,
       "chapter": "Inverse Trigonometric Functions",
-      "explanation": "The domain of $\\sin^{-1}\\sqrt{x^2+x+1}$ requires $x(x+1)\\le0$, i.e. $x\\in[-1,0]$, while the square root in $\\tan^{-1}$ needs $x(x+1)\\ge0$; only $x=-1$ and $x=0$ satisfy both, and both check out in the original equation."
+      "explanation": "Check where both terms are defined. A square root needs a value $\\ge0$, and $\\sin^{-1}$ needs a value between $-1$ and $1$.<br>From $\\sqrt{x(x+1)}$: $x(x+1)\\ge0$.<br>From $\\sin^{-1}\\sqrt{x^2+x+1}$: $x^2+x+1\\le1$, so $x(x+1)\\le0$.<br>Both hold only when $x(x+1)=0$, so $x=0$ or $x=-1$.<br>Check: for both values, $x^2+x=0$, so the left side is $\\tan^{-1}0+\\sin^{-1}1=0+\\dfrac{\\pi}{2}=\\dfrac{\\pi}{2}$, which is true.<br>So there are two real solutions."
     },
     {
       "n": 39,
@@ -512,7 +512,7 @@
       ],
       "answer": 3,
       "chapter": "Trigonometric Functions",
-      "explanation": "$2\\sin x\\cos x=4\\cos x \\Rightarrow \\cos x(2\\sin x-4)=0$. Since $\\sin x=2$ is impossible, $\\cos x=0$, whose general solution is $x=2n\\pi\\pm\\pi/2$."
+      "explanation": "Use the double angle formula $\\sin2x=2\\sin x\\cos x$.<br>$2\\sin x\\cos x=4\\cos x$<br>Do not cancel $\\cos x$, because it may be $0$. Take it common: $2\\cos x(\\sin x-2)=0$<br>So $\\cos x=0$ or $\\sin x=2$.<br>$\\sin x=2$ is impossible, because $\\sin x$ is never more than $1$.<br>So $\\cos x=0=\\cos\\dfrac{\\pi}{2}$.<br>The general solution of $\\cos x=\\cos\\theta$ is $x=2n\\pi\\pm\\theta$, so $x=2n\\pi\\pm\\dfrac{\\pi}{2},\\ n\\in Z$."
     },
     {
       "n": 40,
@@ -525,7 +525,7 @@
       ],
       "answer": 1,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "This is a standard identity: whenever $|\\beta|=1$, $\\left|\\dfrac{\\beta-\\alpha}{1-\\bar\\alpha\\beta}\\right|=1$."
+      "explanation": "Facts used: $\\beta\\bar\\beta=|\\beta|^2$, $|z|=|\\bar z|$ and $|zw|=|z||w|$, where $\\bar z$ is the conjugate of $z$.<br>Since $|\\beta|=1$, $\\beta\\bar\\beta=1$. Use this in place of $1$ in the denominator.<br>$1-\\bar\\alpha\\beta=\\beta\\bar\\beta-\\bar\\alpha\\beta=\\beta(\\bar\\beta-\\bar\\alpha)$<br>Its modulus is $|\\beta|\\,|\\bar\\beta-\\bar\\alpha|=1\\times|\\beta-\\alpha|$, because $\\bar\\beta-\\bar\\alpha$ is the conjugate of $\\beta-\\alpha$.<br>So $\\left|\\dfrac{\\beta-\\alpha}{1-\\bar\\alpha\\beta}\\right|=\\dfrac{|\\beta-\\alpha|}{|\\beta-\\alpha|}=1$."
     },
     {
       "n": 41,
@@ -538,7 +538,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "Centre $(-2,-3)$, radius $\\sqrt5$. Setting the distance from the centre to $y+4=m(x+5)$ equal to $\\sqrt5$ gives $m=2$ or $m=-1/2$, giving the lines $2x-y+6=0$ and $x+2y+13=0$."
+      "explanation": "For the circle $x^2+y^2+2gx+2fy+c=0$, the centre is $(-g,-f)$ and the radius is $\\sqrt{g^2+f^2-c}$.<br>Here $g=2,f=3,c=8$: centre $(-2,-3)$, radius $\\sqrt{4+9-8}=\\sqrt5$.<br>A line through $(-5,-4)$ with slope $m$ is $y+4=m(x+5)$, or $mx-y+5m-4=0$.<br>It is a tangent if its distance from the centre equals the radius: $\\dfrac{|-2m+3+5m-4|}{\\sqrt{m^2+1}}=\\dfrac{|3m-1|}{\\sqrt{m^2+1}}=\\sqrt5$<br>Square: $9m^2-6m+1=5m^2+5$, so $2m^2-3m-2=0$, that is $(m-2)(2m+1)=0$.<br>$m=2$ gives $y+4=2(x+5)$, or $2x-y+6=0$.<br>$m=-\\dfrac12$ gives $2(y+4)=-(x+5)$, or $x+2y+13=0$."
     },
     {
       "n": 42,
@@ -564,7 +564,7 @@
       ],
       "answer": 0,
       "chapter": "Conic Sections",
-      "explanation": "For $y=mx+c$ tangent to $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$, the point of contact is $\\left(-\\dfrac{a^2m}{c},-\\dfrac{b^2}{c}\\right)$. With $a^2=4,b^2=3,m=1,c=-1$, this gives $(4,3)$."
+      "explanation": "The tangent to $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ at the point $(x_1,y_1)$ is $\\dfrac{xx_1}{a^2}-\\dfrac{yy_1}{b^2}=1$.<br>Here $a^2=4$ and $b^2=3$, so the tangent is $\\dfrac{x_1}{4}x-\\dfrac{y_1}{3}y=1$.<br>This must be the same line as $x-y=1$, so compare the coefficients.<br>$\\dfrac{x_1}{4}=1$ gives $x_1=4$.<br>$\\dfrac{y_1}{3}=1$ gives $y_1=3$.<br>The point of contact is $(4,3)$.<br>Check: $4-3=1$ and $\\dfrac{16}{4}-\\dfrac{9}{3}=4-3=1$."
     },
     {
       "n": 44,
@@ -591,7 +591,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "$[\\pi^2]=9$ and $[-\\pi^2]=-10$, so $f(x)=\\sin9x+\\cos10x$ (cosine is even), giving $f'(x)=9\\cos9x-10\\sin10x$."
+      "explanation": "$[\\,\\cdot\\,]$ gives the greatest integer that is not more than the number.<br>$\\pi^2\\approx9.87$, so $[\\pi^2]=9$.<br>$-\\pi^2\\approx-9.87$. The greatest integer not more than this is $-10$ (not $-9$), so $[-\\pi^2]=-10$.<br>$f(x)=\\sin9x+\\cos(-10x)=\\sin9x+\\cos10x$, because $\\cos(-\\theta)=\\cos\\theta$.<br>Use $\\dfrac{d}{dx}\\sin ax=a\\cos ax$ and $\\dfrac{d}{dx}\\cos ax=-a\\sin ax$.<br>$f'(x)=9\\cos9x-10\\sin10x$."
     },
     {
       "n": 46,
@@ -604,7 +604,7 @@
       ],
       "answer": 0,
       "chapter": "Application of Derivatives",
-      "explanation": "For $xy=c^2$, the tangent at $(x_1,y_1)$ meets the axes at $(2x_1,0)$ and $(0,2y_1)$, so area $=\\tfrac12(2x_1)(2y_1)=2x_1y_1=2(25)=50$."
+      "explanation": "The slope of the tangent is $\\dfrac{dy}{dx}$ at the point $(x_1,y_1)$, where $x_1y_1=25$.<br>Differentiate $xy=25$: $y+x\\dfrac{dy}{dx}=0$, so the slope is $-\\dfrac{y_1}{x_1}$.<br>Tangent: $y-y_1=-\\dfrac{y_1}{x_1}(x-x_1)$<br>Put $y=0$: $x=2x_1$, so A is $(2x_1,0)$.<br>Put $x=0$: $y=2y_1$, so B is $(0,2y_1)$.<br>Area of right triangle OAB $=\\dfrac12\\times OA\\times OB=\\dfrac12(2x_1)(2y_1)=2x_1y_1$<br>$=2\\times25=50$ sq. units."
     },
     {
       "n": 47,
@@ -617,7 +617,7 @@
       ],
       "answer": 2,
       "chapter": "Application of Derivatives",
-      "explanation": "Subtangent $=y/y'$ and subnormal $=yy'$; their product is $y^2$, the square of the ordinate, so the three are in G.P."
+      "explanation": "At a point on a curve with ordinate $y$ and slope $y'=\\dfrac{dy}{dx}$:<br>Length of subtangent $=\\left|\\dfrac{y}{y'}\\right|$<br>Length of subnormal $=|y\\,y'|$<br>Multiply them: $\\left|\\dfrac{y}{y'}\\right|\\times|y\\,y'|=y^2$, which is (ordinate)$^2$.<br>Three numbers $a,b,c$ are in G.P. when $b^2=ac$.<br>Here (ordinate)$^2$ = subtangent $\\times$ subnormal, so the three lengths are in G.P."
     },
     {
       "n": 48,
@@ -630,7 +630,7 @@
       ],
       "answer": 1,
       "chapter": "Application of Derivatives",
-      "explanation": "$f'(x)=e^{-x}(1-x)=0$ at $x=1$, giving the maximum value $f(1)=1/e$."
+      "explanation": "At a maximum, $f'(x)=0$ and $f'(x)$ changes from positive to negative.<br>Product rule on $f(x)=xe^{-x}$: $f'(x)=1\\cdot e^{-x}+x(-e^{-x})=e^{-x}(1-x)$<br>$e^{-x}$ is never $0$, so $1-x=0$ and $x=1$.<br>Before $x=1$, $f'(x)$ is positive. After $x=1$, it is negative. So $x=1$ gives the maximum.<br>Maximum value: $f(1)=1\\cdot e^{-1}=\\dfrac1e$."
     },
     {
       "n": 49,
@@ -643,7 +643,7 @@
       ],
       "answer": 3,
       "chapter": "Integrals",
-      "explanation": "$\\int_0^{11}[x]\\,dx=\\sum_{k=0}^{10}k=55$, since $[x]=k$ on $[k,k+1)$."
+      "explanation": "$[x]$ is the greatest integer not more than $x$. So $[x]=0$ from $0$ to $1$, $[x]=1$ from $1$ to $2$, and so on, up to $[x]=10$ from $10$ to $11$.<br>Split the integral into $11$ parts, each of width $1$. Each part has area = value $\\times$ width $=[x]\\times1$.<br>$\\displaystyle\\int_0^{11}[x]\\,dx=0+1+2+\\ldots+10$<br>Sum of the first $n$ natural numbers is $\\dfrac{n(n+1)}{2}$, with $n=10$.<br>$=\\dfrac{10\\times11}{2}=55$<br>The option $66$ wrongly includes $11$ as well."
     },
     {
       "n": 50,
@@ -656,7 +656,7 @@
       ],
       "answer": 1,
       "chapter": "Integrals",
-      "explanation": "Integrating by parts, $I_n=x(\\log x)^n-nI_{n-1}$, so $I_n+nI_{n-1}=x(\\log x)^n+c$."
+      "explanation": "Integration by parts: $\\int u\\,dv=uv-\\int v\\,du$.<br>In $I_n=\\int(\\log x)^n\\cdot1\\,dx$, take $u=(\\log x)^n$ and $dv=dx$.<br>Then $du=n(\\log x)^{n-1}\\cdot\\dfrac1x\\,dx$ and $v=x$.<br>$I_n=x(\\log x)^n-\\displaystyle\\int x\\cdot n(\\log x)^{n-1}\\cdot\\dfrac1x\\,dx$<br>The $x$ cancels: $I_n=x(\\log x)^n-n\\displaystyle\\int(\\log x)^{n-1}dx=x(\\log x)^n-nI_{n-1}$<br>So $I_n+nI_{n-1}=x(\\log x)^n+c$."
     },
     {
       "n": 51,
@@ -669,7 +669,7 @@
       ],
       "answer": 3,
       "chapter": "Differential Equations",
-      "explanation": "$dy/dx=\\log x$, so $y=x\\log x-x+C$. Using $x=1,y=0$ gives $C=1$, so $y=x(\\log x-1)+1$."
+      "explanation": "Take the natural log on both sides of $e^{dy/dx}=x$: $\\dfrac{dy}{dx}=\\log x$<br>Integrate: $y=\\int\\log x\\,dx$<br>By parts, with $u=\\log x$ and $dv=dx$: $\\int\\log x\\,dx=x\\log x-\\int x\\cdot\\dfrac1x\\,dx=x\\log x-x$<br>So $y=x\\log x-x+C$.<br>Put $x=1,\\ y=0$, with $\\log1=0$: $0=0-1+C$, so $C=1$.<br>$y=x\\log x-x+1=x(\\log x-1)+1$."
     },
     {
       "n": 52,
@@ -682,7 +682,7 @@
       ],
       "answer": 1,
       "chapter": "Continuity and Differentiability",
-      "explanation": "For the limit at $x=2$ to be finite, $(x-2)$ must divide the numerator, which forces $a=0$; then $f(x)=x$ near $x=2$, and the limit $2$ matches $f(2)$."
+      "explanation": "$f$ is continuous at $x=2$ if $\\displaystyle\\lim_{x\\to2}f(x)=f(2)=2$.<br>As $x\\to2$, the denominator $x-2$ tends to $0$. The limit can be finite only if the numerator also tends to $0$.<br>Put $x=2$ in the numerator: $4-2(a+2)+a=0$<br>$4-2a-4+a=0$, so $-a=0$ and $a=0$.<br>Check: with $a=0$, $f(x)=\\dfrac{x^2-2x}{x-2}=\\dfrac{x(x-2)}{x-2}=x$, and its limit at $x=2$ is $2=f(2)$.<br>So $a=0$."
     },
     {
       "n": 53,
@@ -695,7 +695,7 @@
       ],
       "answer": 3,
       "chapter": "Old syllabus: Logarithms",
-      "explanation": "Let $t=3^{x-1}$; the equation becomes $\\dfrac{t^2+7}{t+1}=4$, i.e. $t^2-4t+3=0$, giving $t=1$ or $t=3$, i.e. $x=1$ or $x=2$."
+      "explanation": "Log rules: $\\log_2M-\\log_2N=\\log_2\\dfrac MN$, and $\\log_2K=2$ means $K=2^2=4$.<br>So $\\dfrac{9^{x-1}+7}{3^{x-1}+1}=4$.<br>Let $t=3^{x-1}$. Then $9^{x-1}=(3^2)^{x-1}=t^2$.<br>$t^2+7=4(t+1)$, so $t^2-4t+3=0$<br>$(t-1)(t-3)=0$, so $t=1$ or $t=3$.<br>$3^{x-1}=1=3^0$ gives $x=1$.<br>$3^{x-1}=3=3^1$ gives $x=2$.<br>So $x=1,2$."
     },
     {
       "n": 54,
@@ -721,7 +721,7 @@
       ],
       "answer": 2,
       "chapter": "Sets",
-      "explanation": "An ordered pair lies in both $A\\times B$ and $B\\times A$ only if both coordinates are in $A\\cap B$, giving $|A\\cap B|^2=n^2$ such pairs."
+      "explanation": "$A\\times B$ is the set of ordered pairs $(x,y)$ with $x\\in A$ and $y\\in B$. In $B\\times A$, $x\\in B$ and $y\\in A$.<br>A pair $(x,y)$ in both sets needs $x$ in both $A$ and $B$, and $y$ in both $A$ and $B$.<br>So $(A\\times B)\\cap(B\\times A)=(A\\cap B)\\times(A\\cap B)$.<br>$A\\cap B$ has $n$ elements, so there are $n$ choices for $x$ and $n$ choices for $y$.<br>Number of common elements $=n\\times n=n^2$."
     },
     {
       "n": 56,
@@ -734,7 +734,7 @@
       ],
       "answer": 3,
       "chapter": "Binomial Theorem",
-      "explanation": "The 13th term has $r=12$: $T_{13}\\propto x^{2n-2r-r}=x^{2n-3r}$. Setting $2n-36=0$ gives $n=18$. Divisors of 18 are $1,2,3,6,9,18$, summing to $39$."
+      "explanation": "General term of $(a+b)^n$: $T_{r+1}={}^nC_r\\,a^{n-r}b^r$.<br>For the 13th term, $r+1=13$, so $r=12$.<br>$T_{13}={}^nC_{12}(x^2)^{n-12}\\left(\\dfrac2x\\right)^{12}={}^nC_{12}\\,2^{12}\\,x^{2(n-12)-12}$<br>The power of $x$ is $2n-24-12=2n-36$.<br>Independent of $x$ means this power is $0$: $2n=36$, so $n=18$.<br>Divisors of $18$: $1,2,3,6,9,18$<br>Sum $=1+2+3+6+9+18=39$."
     },
     {
       "n": 57,
@@ -747,7 +747,7 @@
       ],
       "answer": 2,
       "chapter": "Straight Lines",
-      "explanation": "With $m_1=nm_2$, $m_1+m_2=-2h/b$ and $m_1m_2=a/b$. Eliminating $m_2$ gives $4nh^2=(n+1)^2ab$."
+      "explanation": "For the pair of lines $ax^2+2hxy+by^2=0$ with slopes $m_1$ and $m_2$: $m_1+m_2=-\\dfrac{2h}{b}$ and $m_1m_2=\\dfrac ab$.<br>Let the slopes be $m$ and $nm$.<br>Sum: $m(1+n)=-\\dfrac{2h}{b}$, so $m=-\\dfrac{2h}{b(n+1)}$<br>Product: $nm^2=\\dfrac ab$<br>Put $m$ in the product: $n\\cdot\\dfrac{4h^2}{b^2(n+1)^2}=\\dfrac ab$<br>Multiply both sides by $b^2(n+1)^2$: $4nh^2=(n+1)^2ab$."
     },
     {
       "n": 58,
@@ -760,7 +760,7 @@
       ],
       "answer": 3,
       "chapter": "Determinants",
-      "explanation": "Expanding the determinant and dividing by $x^2$, $\\dfrac{f(x)}{x^2}=\\sin x\\left(x-\\dfrac1x\\right)-\\cos x\\,(x^2-2)-x\\tan x$. As $x\\to0$, using $\\sin x/x\\to1$ and $\\tan x\\to0$, the limit is $-1+2+0=1$."
+      "explanation": "Expand the determinant along the first row:<br>$f(x)=\\sin x(x^3-x)-\\cos x(x^4-2x^2)+\\tan x(x^3-2x^3)$<br>Divide each term by $x^2$:<br>$\\dfrac{f(x)}{x^2}=\\dfrac{\\sin x}{x}(x^2-1)-\\cos x(x^2-2)-x\\tan x$<br>As $x\\to0$, use $\\dfrac{\\sin x}{x}\\to1$, $\\cos x\\to1$ and $\\tan x\\to0$.<br>First term: $1\\times(0-1)=-1$<br>Second term: $-1\\times(0-2)=2$<br>Third term: $0$<br>Limit $=-1+2-0=1$."
     },
     {
       "n": 59,
@@ -773,7 +773,7 @@
       ],
       "answer": 1,
       "chapter": "Complex Numbers and Quadratic Equations",
-      "explanation": "Writing $z=x+iy$ and separating real and imaginary parts gives $y=0$ (with $x=0,-1$) or $x=1/2$ (with $y=\\pm\\sqrt3/2$), a total of 4 solutions."
+      "explanation": "Let $z=x+iy$ with $x,y$ real. Then $\\bar z=x-iy$ and $z^2=x^2-y^2+2ixy$.<br>$z^2+\\bar z=0$ gives $(x^2-y^2+x)+i(2xy-y)=0$.<br>A complex number is $0$ only if both its real and imaginary parts are $0$.<br>Imaginary part: $y(2x-1)=0$, so $y=0$ or $x=\\dfrac12$.<br>If $y=0$: $x^2+x=0$, so $x=0$ or $x=-1$. This gives 2 solutions.<br>If $x=\\dfrac12$: $y^2=\\dfrac14+\\dfrac12=\\dfrac34$, so $y=\\pm\\dfrac{\\sqrt3}{2}$. This gives 2 solutions.<br>Total $=4$ solutions."
     },
     {
       "n": 60,
@@ -786,7 +786,7 @@
       ],
       "answer": 3,
       "chapter": "Conic Sections",
-      "explanation": "Centre $(2,1)$, radius $5$. Distance from the point to the centre is $\\sqrt{8^2+6^2}=10$, so the least and greatest distances from the circle are $10-5=5$ and $10+5=15$."
+      "explanation": "For a point outside a circle, let $d$ be its distance from the centre and $r$ the radius. The least distance to the circle is $d-r$ and the greatest is $d+r$. Both are measured along the line through the centre.<br>For $x^2+y^2+2gx+2fy+c=0$, the centre is $(-g,-f)$ and $r=\\sqrt{g^2+f^2-c}$.<br>Here $g=-2,f=-1,c=-20$: centre $(2,1)$, $r=\\sqrt{4+1+20}=5$.<br>$d=\\sqrt{(10-2)^2+(7-1)^2}=\\sqrt{64+36}=10$, which is more than $5$, so the point is outside.<br>Least distance $=10-5=5$<br>Greatest distance $=10+5=15$<br>The answer is $5, 15$."
     }
   ]
 }
