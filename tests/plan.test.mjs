@@ -40,8 +40,8 @@ await t('120 days, 3 h/day: every chapter with questions gets at least one chapt
   for (const s of SUBJECTS) for (const c of syl[s.id]) if (c.count > 0) assert.ok(keys.has(s.id + '/' + c.slug), `missing chapter task for ${s.id}/${c.slug}`);
 });
 
-await t('revision phase is the last ~25% of days (max 21) with revise tasks and no chapter tasks', () => {
-  assert.equal(fresh.revisionDays, Math.min(21, Math.round(120 * 0.25)));
+await t('the last 30 days have no new chapters: revise tasks only', () => {
+  assert.equal(fresh.revisionDays, 30);
   assert.equal(fresh.learnDays + fresh.revisionDays, fresh.totalDays);
   const rev = fresh.days.slice(fresh.learnDays);
   assert.equal(rev.length, fresh.revisionDays);
@@ -53,6 +53,30 @@ await t('revision phase is the last ~25% of days (max 21) with revise tasks and 
 
 await t('revision phase includes previous-year paper (pyq) tasks', () => {
   assert.ok(fresh.days.slice(fresh.learnDays).some((d) => d.tasks.some((x) => x.type === 'pyq')), 'no pyq task in any revision day at 3 h/day');
+});
+
+await t('last month: named past papers newest first, own mistakes, most likely questions, a light last day', () => {
+  const rev = fresh.days.slice(fresh.learnDays); const all = rev.flatMap((d) => d.tasks);
+  const paperTasks = all.filter((x) => x.type === 'pyq' && x.file);
+  assert.ok(paperTasks.length >= 8, `only ${paperTasks.length} named papers in 30 days at 3 h/day`);
+  assert.equal(new Set(paperTasks.map((x) => x.file)).size, paperTasks.length, 'the same paper is given twice');
+  for (const s of SUBJECTS) { const mine = paperTasks.filter((x) => x.subject === s.id).map((x) => +x.file.slice(0, 4)); assert.ok(mine.length >= 2, `no papers for ${s.id}`); assert.deepEqual(mine, [...mine].sort((a, b) => b - a), `${s.id} papers are not newest first`); }
+  assert.ok(rev.filter((d) => d.tasks.some((x) => x.type === 'mistakes')).length >= 20, 'mistakes are not a near-daily task');
+  for (const s of SUBJECTS) assert.ok(all.some((x) => x.type === 'likely' && x.subject === s.id), `no most-likely task for ${s.id}`);
+  const last = rev[rev.length - 1].tasks.map((x) => x.type); assert.deepEqual(last, ['daily', 'examday']);
+  for (const d of rev) { assert.equal(new Set(d.tasks.map((x) => x.key)).size, d.tasks.length, `duplicate task key on ${d.date}`); assert.ok(dayHours(d) <= 3 + 1e-9, `over 3 h on ${d.date}`); }
+  assert.equal(fresh.v, 2);
+});
+
+await t('a short plan splits half and half; "revision only" makes every day a last-month day', async () => {
+  const half = await buildPlan(examIn(20), 2); assert.equal(half.learnDays, 10); assert.equal(half.revisionDays, 10);
+  const only = await buildPlan(examIn(20), 2, { finalOnly: true });
+  assert.equal(only.learnDays, 0); assert.equal(only.finalOnly, true);
+  assert.ok(!only.days.some((d) => d.tasks.some((x) => x.type === 'chapter')), 'a chapter task in a revision-only plan');
+  assert.ok(only.days.every((d) => d.tasks.length >= 2), 'an empty day');
+  const tiny = await buildPlan(examIn(20), 0.5, { finalOnly: true });
+  const kinds = new Set(tiny.days.flatMap((d) => d.tasks.map((x) => x.type))); for (const k of ['mistakes', 'likely']) assert.ok(kinds.has(k), `30-minute student never gets ${k}`);
+  for (const d of tiny.days) assert.ok(dayHours(d) <= 0.5 + 1e-9, `over 30 minutes on ${d.date}`);
 });
 
 await t('every 7th day has a mock', () => {

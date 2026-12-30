@@ -1,4 +1,5 @@
 import { syllabus, mySubjects } from '../data.js';
+import { boardSeason, niceDate, whenText } from '../boardexam.js';
 import { studyNext, whyLine, chapterStats } from '../next.js';
 import { store } from '../store.js';
 import { el, esc, fmtDate, toast, fmtTime } from '../ui.js';
@@ -27,7 +28,10 @@ export default async function home() {
   const due = Object.values(st.cards || {}).filter((k) => k.lvl > 0 && k.next <= Date.now()).length;
 
   const todayPlan = plan?.days.find((d) => d.date === today);
-  const chapterTask = todayPlan?.tasks.find((t) => t.type === 'chapter' || t.type === 'revise');
+  const chapterTask = todayPlan?.tasks.find((t) => ['chapter', 'revise', 'mistakes', 'likely', 'examday'].includes(t.type));
+  const STEP_SUB = { chapter: 'Read the notes, then practise the questions', revise: 'Revise: mistakes + flashcards', mistakes: 'A short test of the questions you got wrong', likely: 'Question types KCET repeats', examday: 'No new topics today' };
+  const inLastMonth = !!(plan?.v === 2 && todayPlan && plan.days.indexOf(todayPlan) >= plan.learnDays);
+  const oldPlanLate = !!(plan && !plan.v && plan.days.filter((d) => d.date >= today).length <= 30);
   const mockTask = todayPlan?.tasks.find((t) => t.type === 'mock' || t.type === 'pyq');
   const daysLeft = plan ? plan.days.filter((d) => d.date >= today).length : null;
   // Continue: an unfinished test beats a remembered chapter/deck
@@ -38,6 +42,7 @@ export default async function home() {
 
   // What to study next: the chapters where practice gains the most marks (js/next.js). Shown once there is something to go on.
   const nextUp = attempted >= 10 ? studyNext(mySubjects().flatMap((s) => (syl[s.id] || []).map((c) => ({ ...c, subject: s.id, subjectName: s.name }))), chapterStats(st.attempts), 3) : [];
+  const boardNow = boardSeason(mySubjects().map((s) => s.id), plan);
   const isNew = attempted === 0 && !plan && !cont;            // first visit: one sentence, one button
   const run = dailyDone ? null : store.dailyRun(today);        // Daily 10 started but not finished
   const afterFirstSet = attempted >= 10;                       // install and plan prompts wait until the student has practised
@@ -61,6 +66,7 @@ export default async function home() {
         <span><b>${esc(r.title)}</b> <span class="muted">· ${esc(r.subjectName)}</span><div class="muted" style="font-size:.9rem">${whyLine(r)}</div></span>
         <span class="pill ${r.kind === 'fix' ? 'bad' : ''}" style="white-space:nowrap">${r.kind === 'fix' ? 'Practise →' : 'Start →'}</span></a>`).join('')}
     </div>` : ''}
+    ${boardNow ? `<a class="card link" id="boardCard" href="#/board"><div class="kicker">2nd PUC board exam</div><b>${esc(mySubjects().find((s) => s.id === boardNow.next.subject)?.name || '')} paper ${whenText(boardNow.next.days)}</b> <span class="muted">· ${niceDate(boardNow.next.date)}</span><div class="muted" style="margin-top:2px">Board marks are half of your KCET rank. Dates and the questions asked most, with model answers →</div></a>` : ''}
     ${store.streakAtRisk() ? `<a class="card link" href="#/today" style="border-color:var(--bad);background:var(--bad-bg)"><b>🔥 Your ${streak}-day streak ends at midnight.</b> <span class="muted">Finish today's tasks →</span></a>` : ''}
     ${isSunday && ws.n && !reportSeen ? `<a class="card link" href="#/report" style="border-color:var(--accent);background:var(--trick-bg)"><div class="kicker">Sunday</div><div class="row spread" style="align-items:center"><span><b style="font-size:1.1rem">Your weekly report card is ready</b><div class="muted">${ws.n} questions this week · ${Math.round(100 * ws.c / Math.max(1, ws.n))}% correct</div></span><span class="btn small">Open →</span></div></a>` : ''}
     ${plan && daysLeft !== null && daysLeft <= 10 ? `<a class="card link" href="#/examday" style="border-color:var(--accent);background:var(--trick-bg)"><b>🎒 ${daysLeft} days to go.</b> <span class="muted">Open your last-week plan and exam-day checklist →</span></a>` : ''}
@@ -78,10 +84,11 @@ export default async function home() {
     </div>` : ''}
     ${afterFirstSet ? installBanner() : ''}`}
 
-    ${plan ? `    <div class="kicker" style="margin:14px 0 6px">Today's plan</div>
+    ${oldPlanLate ? `<a class="card link" href="#/plan?last=1" style="border-color:var(--accent);background:var(--trick-bg)"><b>${daysLeft} days to KCET. Switch to the last-month plan.</b> <span class="muted">No new chapters: past papers, your mistakes and most likely questions →</span></a>` : ''}
+    ${plan ? `    <div class="kicker" style="margin:14px 0 6px">Today's plan${inLastMonth ? ' · last month: no new chapters' : ''}</div>
     <div class="steps">
       <a class="step ${dailyDone ? 'done' : ''}" href="#/today"><span class="num">${dailyDone ? '✓' : '1'}</span><span><b>Daily 10</b><span class="muted">${dailyDone ? 'Done for today. Come back tomorrow to keep the streak.' : 'Ten questions. Takes 8 minutes and keeps your streak.'}</span></span><span class="go">Go →</span></a>
-      ${chapterTask ? `<a class="step ${chapterTask.done ? 'done' : ''}" href="${linkOf(chapterTask)}"><span class="num">${chapterTask.done ? '✓' : '2'}</span><span><b>${esc(planTaskName(chapterTask.title))}</b><span class="muted">${chapterTask.type === 'revise' ? 'Revise: mistakes + flashcards' : 'Read the notes, then practise the questions'} · ${fmtH(chapterTask.hours)}</span></span><span class="go">Open →</span></a>`
+      ${chapterTask ? `<a class="step ${chapterTask.done ? 'done' : ''}" href="${linkOf(chapterTask)}"><span class="num">${chapterTask.done ? '✓' : '2'}</span><span><b>${esc(planTaskName(chapterTask.title))}</b><span class="muted">${STEP_SUB[chapterTask.type]} · ${fmtH(chapterTask.hours)}</span></span><span class="go">Open →</span></a>`
                      : ''}
       ${mockTask ? `<a class="step ${mockTask.done ? 'done' : ''}" href="${linkOf(mockTask)}"><span class="num">${mockTask.done ? '✓' : '3'}</span><span><b>${esc(mockTask.title.split(' (')[0])}</b><span class="muted">Timed like the real exam · ${fmtH(mockTask.hours)}</span></span><span class="go">Start →</span></a>`
                   : (due ? `<a class="step" href="#/flashcards"><span class="num">3</span><span><b>Revise flashcards</b><span class="muted">${due} cards are due for review today.</span></span><span class="go">Revise →</span></a>` : '')}
@@ -134,7 +141,7 @@ export default async function home() {
   bindStreamControl(node, () => window.dispatchEvent(new HashChangeEvent('hashchange')));
   return node;
 }
-function linkOf(t) { return t.type === 'chapter' ? `#/chapter/${t.subject}/${t.slug}` : t.type === 'revise' ? `#/flashcards/${t.subject}/${t.slug}` : t.type === 'mock' ? '#/tests' : t.type === 'pyq' ? '#/pyq' : '#/today'; }
+function linkOf(t) { return t.type === 'chapter' ? `#/chapter/${t.subject}/${t.slug}` : t.type === 'revise' ? `#/flashcards/${t.subject}/${t.slug}` : t.type === 'mock' || t.type === 'mistakes' ? '#/tests' : t.type === 'pyq' ? (t.file ? `#/pyq/${t.file}` : '#/pyq') : t.type === 'likely' ? `#/likely/${t.subject}` : t.type === 'examday' ? '#/examday' : '#/today'; }
 
 function installBanner() {
   const standalone = window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;

@@ -168,7 +168,7 @@ export default async function exam() {
     for (const it of items) { const ok = it.chosen === it.correct || it.also.includes(it.chosen) || (it.grace && it.chosen !== null); if (it.chosen === null) skipped++; else if (ok) correct++; else wrong++; if (it.chosen !== null) store.recordAttempt(it.qid, ok); }
     const test = { id: 't' + Date.now(), title: state.cfg.title, date: Date.now(), cfg: state.cfg, total: qs.length, correct, wrong, skipped, timeTaken: Math.max(0, Math.round((Date.now() - state.start) / 1000) - pausedSec), pausedSec, items, pyq: state.cfg.pyq || null };
     store.saveTest(test);
-    if (state.cfg.pyq) store.completePlanTask('pyq'); else if (state.cfg.weighted) store.completePlanTask('mock');
+    if (state.cfg.pyq) store.completePlanTask('pyq'); else if (state.cfg.weighted) store.completePlanTask('mock'); else if (state.cfg.plan) store.completePlanTask(state.cfg.plan);
     clearExam();
     location.hash = '#/result/' + test.id;
   }

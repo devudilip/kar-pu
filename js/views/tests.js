@@ -65,7 +65,7 @@ export default async function tests([], query) {
   });
   node.querySelector('#wrongTest').addEventListener('click', () => {
     const ids = store.wrongQids(); if (!ids.length) return alert('No mistakes recorded yet. Practise some chapters first.');
-    launchExam({ title: 'Revision: my mistakes', ids, minutes: Math.max(5, Math.ceil(ids.length * 1.3)) });
+    launchExam({ title: 'Revision: my mistakes', ids, plan: 'mistakes', minutes: Math.max(5, Math.ceil(ids.length * 1.3)) });
   });
   node.querySelector('#bmTest').addEventListener('click', () => {
     const ids = store.get().bookmarks; if (!ids.length) return alert('No bookmarks yet. Save questions while practising.');

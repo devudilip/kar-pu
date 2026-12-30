@@ -1,18 +1,26 @@
-import { mySubjects, PFX, syllabus } from '../data.js';
+import { mySubjects, PFX, syllabus, pyqIndex } from '../data.js';
 import { store } from '../store.js';
 import { el, esc, fmtDate } from '../ui.js';
 
 const dkey = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 
-// Builds a day-by-day plan: learning phase (all chapters, weighted by KCET weight and weakness),
-// then a revision phase (weak chapters + mocks + PYQs). Weekly mock days throughout.
-export async function buildPlan(examDate, hoursPerDay) {
+// Builds a day-by-day plan: learning phase (all chapters, weighted by KCET weight and weakness), then the last
+// month (LAST_DAYS): no new chapters, only real past papers, the student's own mistakes, most likely questions and
+// weak chapters. Weekly mock days throughout. opts.finalOnly makes the whole plan a last-month plan.
+export const LAST_DAYS = 30;
+export async function buildPlan(examDate, hoursPerDay, opts = {}) {
   const syl = await syllabus();
   const start = new Date(); start.setHours(0, 0, 0, 0);
   const end = new Date(examDate + 'T00:00:00');
   const totalDays = Math.max(1, Math.round((end - start) / 86400000));
-  const revisionDays = Math.max(3, Math.min(21, Math.round(totalDays * 0.25)));
-  const learnDays = Math.max(1, totalDays - revisionDays);
+  // A long plan keeps its last 30 days for revision. A short one splits half and half, unless the student asks for revision only.
+  const revisionDays = opts.finalOnly ? totalDays : totalDays >= 2 * LAST_DAYS ? LAST_DAYS : Math.max(Math.min(3, totalDays), Math.round(totalDays / 2));
+  const learnDays = Math.max(0, totalDays - revisionDays);
+  // Real papers for the last month, newest first, one subject after another.
+  const papers = {}, paperAt = {};
+  try { for (const p of (await pyqIndex()).papers) (papers[p.subject] ||= []).push(p); } catch {}
+  for (const k of Object.keys(papers)) { papers[k].sort((a, b) => b.year - a.year); paperAt[k] = 0; }
+  for (const s of mySubjects()) paperAt[s.id] ||= 0;
 
   // Chapter demand: weight × (1 + weakness). Weakness from accuracy so far; untouched chapters = 1.
   const SUBJECTS = mySubjects();
@@ -42,7 +50,7 @@ export async function buildPlan(examDate, hoursPerDay) {
     const dailyH = Math.min(0.3, hoursPerDay);
     tasks.push({ key: 'daily', type: 'daily', title: 'Daily 10 + flashcards due', hours: dailyH }); budget = Math.round((budget - dailyH) * 10) / 10;
     const minChunk = hoursPerDay < 1 ? 0.2 : 0.5; // students with under an hour still get a short chapter slot
-    if (hoursPerDay >= 2 && (weekly || (isRevision && d % 2 === 1))) {
+    if (hoursPerDay >= 2 && weekly) {
       const s = SUBJECTS[si % SUBJECTS.length]; si++;
       tasks.push({ key: 'mock-' + s.id, type: 'mock', subject: s.id, title: `Full mock: ${s.name} (80 min) + review mistakes`, hours: 2 }); budget -= 2;
     }
@@ -58,20 +66,37 @@ export async function buildPlan(examDate, hoursPerDay) {
         tasks.push({ key: `ch-${q.subject}-${q.slug}`, type: 'chapter', subject: q.subject, slug: q.slug, title: `${q.title}: ${q.left > 0 ? 'notes + practice (part)' : 'finish practice'}`, hours: h });
       }
     } else {
+      // Last month: no new chapters. Real past papers, the student's own mistakes, most likely questions, weak chapters.
+      const r = d - learnDays; const hasMock = tasks.some((x) => x.type === 'mock');
+      const sub = SUBJECTS[r % SUBJECTS.length];
+      const add = (t, want) => { const h = Math.round(Math.min(want, budget) * 10) / 10; if (h < minChunk) return false; tasks.push({ ...t, hours: h }); budget = Math.round((budget - h) * 10) / 10; return true; };
+      const paper = () => { const list = papers[sub.id] || []; const p = list.length ? list[(paperAt[sub.id]++) % list.length] : null;
+        return p ? { key: `pyq-${p.file}`, type: 'pyq', subject: sub.id, file: p.file, title: `KCET ${p.year} ${sub.name} paper (80 min) + check your mistakes` } : { key: 'pyq', type: 'pyq', title: 'Previous year paper (timed) + review' }; };
+      const mistakes = { key: 'mistakes', type: 'mistakes', title: 'Retry my mistakes' };
+      const likely = { key: `likely-${sub.id}`, type: 'likely', subject: sub.id, title: `Most likely questions: ${sub.name}` };
       const weak = chapters.filter((c) => !c.done).sort((a, b) => b.demand - a.demand);
-      const nRev = budget < 3 ? 1 : 2;
-      const start = ((d - learnDays) * nRev) % Math.max(1, weak.length);
-      const pick = weak.slice(start, start + nRev);
-      for (const c of pick) if (budget >= minChunk) { const h = Math.round(Math.min(1, budget) * 10) / 10; tasks.push({ key: `rev-${c.subject}-${c.slug}`, type: 'revise', subject: c.subject, slug: c.slug, title: `Revise ${c.title}: mistakes + flashcards`, hours: h }); budget = Math.round((budget - h) * 10) / 10; }
-      if (budget >= 0.5) { tasks.push({ key: 'pyq', type: 'pyq', title: 'Previous year paper (timed) + review', hours: Math.round(Math.min(budget, 1.5) * 10) / 10 }); }
+      const rev = (k) => { const c = weak.length ? weak[(r * 2 + k) % weak.length] : null; return c ? { key: `rev-${c.subject}-${c.slug}`, type: 'revise', subject: c.subject, slug: c.slug, title: `Revise ${c.title}: mistakes + flashcards` } : null; };
+      if (d === totalDays - 1) { // the day before the exam
+        add({ key: 'examday', type: 'examday', title: 'Light day: formula sheets, exam-day checklist, sleep early' }, 1);
+      } else if (budget < 0.5) { // 15 to 30 minutes a day: one short task, a different kind each day
+        const one = [mistakes, likely, rev(0) || mistakes][r % 3]; add(one, budget);
+      } else {
+        if (!hasMock && r % 2 === 0 && budget >= 1.5) add(paper(), 2);
+        else if (!hasMock && hoursPerDay < 2 && r % 3 === 0) add({ key: 'pyq', type: 'pyq', title: 'Previous year paper: as many questions as your time allows' }, 1);
+        add(mistakes, 0.5);
+        add(likely, budget >= 1.5 ? 1 : 0.5);
+        for (const k of [0, 1]) { const t = rev(k); if (t && !tasks.some((x) => x.key === t.key)) add(t, 1); }
+      }
     }
     days.push({ date: dkey(date), tasks });
   }
-  return { examDate, hoursPerDay, created: Date.now(), totalDays, learnDays, revisionDays, days };
+  return { examDate, hoursPerDay, created: Date.now(), v: 2, finalOnly: !!opts.finalOnly, totalDays, learnDays, revisionDays, days };
 }
 
-export default async function planView() {
+export default async function planView(_parts, query = {}) {
   const plan = store.plan();
+  const daysTo = (iso) => Math.round((new Date(iso + 'T00:00:00') - new Date(new Date().setHours(0, 0, 0, 0))) / 86400000);
+  const startDate = plan?.examDate || defaultExam();
   const node = el(`<div>
     <h1>Study planner</h1>
     <div class="card" id="form">
@@ -80,6 +105,7 @@ export default async function planView() {
         <label class="field">KCET exam date <input type="date" id="date" value="${plan?.examDate || defaultExam()}"></label>
         ${examNote() ? `<div class="muted">${examNote()}</div>` : ''}
         <label class="row" style="gap:8px"><input type="checkbox" id="noDate" ${plan?.estimated && !useAnnounced(plan) ? 'checked' : ''}> ${laterExam().label}</label>
+        <label class="row" style="gap:8px"><input type="checkbox" id="lastOnly" ${plan?.finalOnly || query.last || daysTo(startDate) <= LAST_DAYS ? 'checked' : ''}> Revision only: no new chapters. Past papers, my mistakes and most likely questions. Best for the last month.</label>
         <label class="field">Time you can study each day <select id="hours">${hoursOptions(plan?.hoursPerDay || 1)}</select></label>
         <button class="btn block" id="gen">${plan ? 'Regenerate plan' : 'Build my plan'}</button>
       </div>
@@ -91,7 +117,7 @@ export default async function planView() {
     const p = store.plan(); if (!p) return;
     const today = store.today();
     const total = p.days.reduce((a, d) => a + d.tasks.length, 0), done = p.days.reduce((a, d) => a + d.tasks.filter((t) => t.done).length, 0);
-    out.innerHTML = `${useAnnounced(p) ? `<div class="card" style="border-color:var(--accent)"><b>KEA has announced the date: KCET ${KCET_EXAM.year} is on ${KCET_EXAM.label}.</b> <span class="muted">Your plan was made with a guessed date.</span><div style="margin-top:8px"><button class="btn" id="useReal">Update my plan to this date</button></div></div>` : p.estimated ? '<div class="card" style="border-color:var(--accent)"><b>Exam date is only an estimate.</b> <span class="muted">Set the real date above when KEA announces it and tap Regenerate.</span></div>' : ''}<div class="card"><div class="row spread"><b>${p.totalDays} days to exam</b><span class="pill">${p.learnDays} learning · ${p.revisionDays} revision</span></div><div class="muted">${done}/${total} tasks done · 🔥 ${store.streak()}-day streak (a day counts when all its tasks are done)</div><div class="progress" style="margin-top:6px"><span style="width:${100 * done / Math.max(1, total)}%"></span></div></div>
+    out.innerHTML = `${useAnnounced(p) ? `<div class="card" style="border-color:var(--accent)"><b>KEA has announced the date: KCET ${KCET_EXAM.year} is on ${KCET_EXAM.label}.</b> <span class="muted">Your plan was made with a guessed date.</span><div style="margin-top:8px"><button class="btn" id="useReal">Update my plan to this date</button></div></div>` : p.estimated ? '<div class="card" style="border-color:var(--accent)"><b>Exam date is only an estimate.</b> <span class="muted">Set the real date above when KEA announces it and tap Regenerate.</span></div>' : ''}${p.v === 2 && p.revisionDays ? `<div class="card" style="border-left:5px solid var(--accent)"><b>${p.finalOnly ? 'Revision only.' : `The last ${p.revisionDays} days are for revision.`}</b> <span class="muted">${p.finalOnly ? 'No new chapters' : 'No new chapters then'}: real past papers, your own mistakes, most likely questions and your weak chapters.</span></div>` : !p.v ? '<div class="card" style="border-color:var(--accent)"><b>The planner has a new last-month mode.</b> <span class="muted">Tap Regenerate plan above to get it: no new chapters in the last 30 days.</span></div>' : ''}<div class="card"><div class="row spread"><b>${p.totalDays} days to exam</b><span class="pill">${p.learnDays} learning · ${p.revisionDays} revision</span></div><div class="muted">${done}/${total} tasks done · 🔥 ${store.streak()}-day streak (a day counts when all its tasks are done)</div><div class="progress" style="margin-top:6px"><span style="width:${100 * done / Math.max(1, total)}%"></span></div></div>
       ${p.days.filter((d) => d.date >= today).slice(0, 28).map((d) => `<div class="card" ${d.date === today ? 'style="border-color:var(--primary-2)"' : ''}>
         <div class="row spread"><b>${d.date === today ? 'Today' : fmtDate(new Date(d.date + 'T00:00:00'))}</b><span class="muted">${d.tasks.reduce((a, t) => a + t.hours, 0).toFixed(1)} h</span></div>
         ${d.tasks.map((t) => `<label class="row" style="margin:6px 0;align-items:flex-start"><input type="checkbox" data-d="${d.date}" data-k="${t.key}" ${t.done ? 'checked' : ''}> <span>${taskLink(t)} <span class="muted">· ${fmtH(t.hours)}</span></span></label>`).join('')}
@@ -104,9 +130,11 @@ export default async function planView() {
     const est = node.querySelector('#noDate').checked;
     const date = est ? laterExam().date : node.querySelector('#date').value, hours = +node.querySelector('#hours').value;
     if (!date || new Date(date) <= new Date()) return alert('Pick a future exam date');
-    store.setPlan({ ...(await buildPlan(date, hours)), estimated: est }); render(); window.scrollTo(0, 300);
+    store.setPlan({ ...(await buildPlan(date, hours, { finalOnly: node.querySelector('#lastOnly').checked })), estimated: est }); render(); window.scrollTo(0, 300);
   });
+  node.querySelector('#date').addEventListener('change', (e) => { if (e.target.value) node.querySelector('#lastOnly').checked = daysTo(e.target.value) <= LAST_DAYS; });
   render();
+  if (query.last) setTimeout(() => node.querySelector('#form').scrollIntoView({ block: 'start' }), 50);
   return node;
 }
 export function fmtH(h) { return h < 1 ? `${Math.round(h * 60)} min` : `${h} h`; }
@@ -114,7 +142,10 @@ export function taskLink(t) {
   if (t.type === 'chapter') return `<a href="#/chapter/${t.subject}/${t.slug}">${esc(t.title)}</a>`;
   if (t.type === 'revise') return `<a href="#/flashcards/${t.subject}/${t.slug}">${esc(t.title)}</a>`;
   if (t.type === 'mock') return `<a href="#/tests">${esc(t.title)}</a>`;
-  if (t.type === 'pyq') return `<a href="#/pyq">${esc(t.title)}</a>`;
+  if (t.type === 'pyq') return `<a href="${t.file ? '#/pyq/' + t.file : '#/pyq'}">${esc(t.title)}</a>`;
+  if (t.type === 'mistakes') return `<a href="#/tests">${esc(t.title)}</a>`;
+  if (t.type === 'likely') return `<a href="#/likely/${t.subject}">${esc(t.title)}</a>`;
+  if (t.type === 'examday') return `<a href="#/examday">${esc(t.title)}</a>`;
   if (t.type === 'daily') return `<a href="#/today">${esc(t.title)}</a>`;
   return esc(t.title);
 }

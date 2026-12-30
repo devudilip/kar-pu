@@ -40,7 +40,7 @@ export default async function likelyView([subjectId], query = {}) {
     prog.innerHTML = `<div class="row spread"><b>${done} of ${total} practised</b><span class="muted">${Math.round((100 * done) / total)}%</span></div><div class="progress" style="margin-top:6px"><span style="width:${(100 * done) / total}%"></span></div>`;
   };
   refresh();
-  node.querySelectorAll('[data-done]').forEach((cb) => cb.addEventListener('change', () => { store.toggleLikely(cb.dataset.done); refresh(); if (hide.checked) cb.closest('[data-item]').classList.toggle('hidden', cb.checked); }));
+  node.querySelectorAll('[data-done]').forEach((cb) => cb.addEventListener('change', () => { store.toggleLikely(cb.dataset.done); if (cb.checked) store.completePlanTask('likely-' + subject.id); refresh(); if (hide.checked) cb.closest('[data-item]').classList.toggle('hidden', cb.checked); }));
   const hide = node.querySelector('#hideDone');
   hide.addEventListener('change', () => node.querySelectorAll('[data-item]').forEach((r) => r.classList.toggle('hidden', hide.checked && r.querySelector('input').checked)));
   return node;
