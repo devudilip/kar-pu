@@ -40,7 +40,7 @@
       ],
       "answer": 1,
       "difficulty": "easy",
-      "explanation": "100% → 50% → 25% remaining takes two half-lives.",
+      "explanation": "Formula for a first-order reaction: $t = \\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant. Putting $[A] = [A]_0/2$ gives the half-life $t_{1/2} = \\dfrac{0.693}{k}$. 75% completion means 25% is left, so $\\dfrac{[A]_0}{[A]} = \\dfrac{100}{25} = 4$. Then $t = \\dfrac{2.303}{k}\\log 4 = \\dfrac{2.303\\times0.602}{k} = \\dfrac{1.386}{k} = 2\\times\\dfrac{0.693}{k} = 2t_{1/2}$. Quick check without the formula: each half-life halves what is left, so 100% becomes 50%, then 25%. That is 2 half-lives.",
       "trick": "75% done = 25% left = $(1/2)^2$ → exactly 2 half-lives."
     },
     {
@@ -152,7 +152,7 @@
       ],
       "answer": 3,
       "difficulty": "easy",
-      "explanation": "0.8 → 0.4 → 0.2 is two half-lives = 40 min.",
+      "explanation": "Formula for a first-order reaction: $t = \\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant. Putting $[A] = [A]_0/2$ gives the half-life $t_{1/2} = \\dfrac{0.693}{k}$. First find $k$ from the half-life: $k = \\dfrac{0.693}{20} = 0.03465$ min$^{-1}$. Here $\\dfrac{[A]_0}{[A]} = \\dfrac{0.8}{0.2} = 4$. Then $t = \\dfrac{2.303}{0.03465}\\log 4 = \\dfrac{2.303\\times0.602}{0.03465} = \\dfrac{1.386}{0.03465} = 40$ min. Quick check without the formula: 0.8 M becomes 0.4 M, then 0.2 M. That is 2 half-lives, and $2\\times20 = 40$ min.",
       "trick": "Count halvings: 0.8→0.4→0.2 is 2 half-lives, multiply by $t_{1/2}$."
     },
     {
@@ -391,7 +391,7 @@
       ],
       "answer": 3,
       "difficulty": "medium",
-      "explanation": "For a first-order reaction, the half-life is independent of concentration, so each successive halving of concentration takes the same 20 minutes, whether from 100%→50% or 50%→25%.",
+      "explanation": "Formula for a first-order reaction: $t = \\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant. Putting $[A] = [A]_0/2$ gives the half-life $t_{1/2} = \\dfrac{0.693}{k}$. This half-life has no concentration term in it, so every halving takes the same time, whatever amount you start from. Going from 50% to 25% is one halving: $t = \\dfrac{2.303}{k}\\log\\dfrac{50}{25} = \\dfrac{2.303\\times0.301}{k} = \\dfrac{0.693}{k} = t_{1/2} = 20$ minutes. It is the same 20 minutes as going from 100% to 50%.",
       "trick": "First-order half-life is constant, independent of starting concentration."
     },
     {
@@ -545,7 +545,7 @@
       ],
       "answer": 2,
       "difficulty": "hard",
-      "explanation": "75% decayed means 25% $= (1/2)^2$ remains, i.e. 2 half-lives have elapsed in 30 min, so $t_{1/2} = 30/2 = 15$ min.",
+      "explanation": "Formula for a first-order reaction: $t = \\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant. Putting $[A] = [A]_0/2$ gives the half-life $t_{1/2} = \\dfrac{0.693}{k}$. Radioactive decay follows the same formula. 75% lost means 25% is left, so $\\dfrac{[A]_0}{[A]} = \\dfrac{100}{25} = 4$. Put $t = 30$ min: $30 = \\dfrac{2.303}{k}\\log 4 = \\dfrac{1.386}{k}$, so $k = \\dfrac{1.386}{30} = 0.0462$ min$^{-1}$. Then $t_{1/2} = \\dfrac{0.693}{0.0462} = 15$ min. Quick check without the formula: 100% becomes 50%, then 25%. That is 2 half-lives in 30 min, so one half-life is 15 min.",
       "trick": "25% remaining $=(1/2)^2$ → 2 half-lives elapsed; divide time by 2."
     },
     {
@@ -741,7 +741,7 @@
       ],
       "answer": 0,
       "difficulty": "medium",
-      "explanation": "In a first order reaction, rate $\\propto [A]$. The rate falls to $\\dfrac{0.01}{0.08} = \\dfrac18 = \\left(\\dfrac12\\right)^3$. So 3 half-lives take 30 min, and $t_{1/2} = 10$ min.",
+      "explanation": "Formula for a first-order reaction: $t = \\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant. Putting $[A] = [A]_0/2$ gives the half-life $t_{1/2} = \\dfrac{0.693}{k}$. In a first-order reaction the rate is proportional to $[A]$, so the rates can be used in place of the concentrations: $\\dfrac{[A]_0}{[A]} = \\dfrac{0.08}{0.01} = 8$. Put $t = 30$ min: $30 = \\dfrac{2.303}{k}\\log 8 = \\dfrac{2.303\\times0.903}{k} = \\dfrac{2.079}{k}$, so $k = 0.0693$ min$^{-1}$. Then $t_{1/2} = \\dfrac{0.693}{0.0693} = 10$ min. Quick check without the formula: $\\dfrac18 = \\left(\\dfrac12\\right)^3$, so 3 half-lives take 30 min and one half-life is 10 min.",
       "trick": "In first order, the rate also becomes half in every half-life."
     },
     {
@@ -811,7 +811,7 @@
       ],
       "answer": 3,
       "difficulty": "hard",
-      "explanation": "If the pressure of A falls by $x$, the total pressure $= 200 + x = 350$. So $x = 150$ and $p_A = 50$ mm Hg. This is $\\dfrac14$ of 200, so 2 half-lives have passed in 30 min. $t_{1/2} = 15$ min.",
+      "explanation": "First find the pressure of A that is left. If the pressure of A falls by $x$, then B and C each gain $x$, so the total pressure $= (200 - x) + x + x = 200 + x = 350$. So $x = 150$ and $p_A = 50$ mm Hg. Formula for a first-order reaction: $t = \\dfrac{2.303}{k}\\log\\dfrac{[A]_0}{[A]}$, where $[A]_0$ is the amount at the start, $[A]$ is the amount left after time $t$ and $k$ is the rate constant. Putting $[A] = [A]_0/2$ gives the half-life $t_{1/2} = \\dfrac{0.693}{k}$. For a gas at fixed volume and temperature, pressure can be used in place of concentration: $\\dfrac{[A]_0}{[A]} = \\dfrac{200}{50} = 4$. Put $t = 30$ min: $30 = \\dfrac{2.303}{k}\\log 4 = \\dfrac{1.386}{k}$, so $k = 0.0462$ min$^{-1}$. Then $t_{1/2} = \\dfrac{0.693}{0.0462} = 15$ min. Quick check without the formula: 200 becomes 100, then 50. That is 2 half-lives in 30 min.",
       "trick": "Find the pressure of the reactant left first. Never use total pressure in the first order formula."
     },
     {
