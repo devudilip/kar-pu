@@ -1,4 +1,5 @@
 import { syllabus, mySubjects } from '../data.js';
+import { applyNotice, APPLY } from '../apply.js';
 import { boardSeason, niceDate, whenText } from '../boardexam.js';
 import { studyNext, whyLine, chapterStats } from '../next.js';
 import { store } from '../store.js';
@@ -42,6 +43,7 @@ export default async function home() {
 
   // What to study next: the chapters where practice gains the most marks (js/next.js). Shown once there is something to go on.
   const nextUp = attempted >= 10 ? studyNext(mySubjects().flatMap((s) => (syl[s.id] || []).map((c) => ({ ...c, subject: s.id, subjectName: s.name }))), chapterStats(st.attempts), 3) : [];
+  const applyNow = applyNotice(new Date(), plan, st.settings); // temporary: stops by itself after the last date (js/apply.js)
   const boardNow = boardSeason(mySubjects().map((s) => s.id), plan);
   const isNew = attempted === 0 && !plan && !cont;            // first visit: one sentence, one button
   const run = dailyDone ? null : store.dailyRun(today);        // Daily 10 started but not finished
@@ -65,6 +67,17 @@ export default async function home() {
       ${nextUp.map((r, i) => `<a class="row spread" href="#/chapter/${r.subject}/${r.slug}${r.kind === 'fix' ? '?tab=practice' : ''}" style="align-items:center;gap:10px;padding:9px 0;${i ? 'border-top:1px solid var(--border);' : ''}text-decoration:none;color:inherit">
         <span><b>${esc(r.title)}</b> <span class="muted">· ${esc(r.subjectName)}</span><div class="muted" style="font-size:.9rem">${whyLine(r)}</div></span>
         <span class="pill ${r.kind === 'fix' ? 'bad' : ''}" style="white-space:nowrap">${r.kind === 'fix' ? 'Practise →' : 'Start →'}</span></a>`).join('')}
+    </div>` : ''}
+    ${applyNow ? `<div class="card" id="applyCard" style="border-color:${applyNow.urgent ? 'var(--bad, #b91c1c)' : 'var(--accent)'};background:var(--trick-bg)">
+      <b>${esc(applyNow.title)}</b><div class="muted" style="margin:2px 0 6px">${esc(applyNow.line)}</div>
+      <details><summary class="muted" style="cursor:pointer">What to keep ready</summary><ul style="margin:6px 0 0;padding-left:18px">
+        <li>Recent passport photo, your signature and left thumb impression, as image files on the phone.</li>
+        <li>SSLC marks card (for your name, date of birth and register number).</li>
+        <li>Caste and income certificate numbers, if you claim reservation.</li>
+        <li>Certificates for any quota you claim: rural, Kannada medium, Kalyana Karnataka and others.</li>
+        <li>A mobile number and email that will work until admission is over.</li>
+        <li class="muted">This list is from earlier years. Read the KEA bulletin for the exact list and the fee. Dates as reported in the news: check the KEA site.</li></ul></details>
+      <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:10px">${applyNow.state === 'open' ? `<a class="btn small" href="${APPLY.site}" target="_blank" rel="noopener">Open the KEA site</a><button class="btn small secondary" id="applied">I have applied</button>` : `<a class="btn small secondary" href="${APPLY.site}" target="_blank" rel="noopener">KEA site</a>`}</div>
     </div>` : ''}
     ${boardNow ? `<a class="card link" id="boardCard" href="#/board"><div class="kicker">2nd PUC board exam</div><b>${esc(mySubjects().find((s) => s.id === boardNow.next.subject)?.name || '')} paper ${whenText(boardNow.next.days)}</b> <span class="muted">· ${niceDate(boardNow.next.date)}</span><div class="muted" style="margin-top:2px">Board marks are half of your KCET rank. Dates and the questions asked most, with model answers →</div></a>` : ''}
     ${store.streakAtRisk() ? `<a class="card link" href="#/today" style="border-color:var(--bad);background:var(--bad-bg)"><b>🔥 Your ${streak}-day streak ends at midnight.</b> <span class="muted">Finish today's tasks →</span></a>` : ''}
@@ -139,6 +152,7 @@ export default async function home() {
     location.reload();
   });
   bindStreamControl(node, () => window.dispatchEvent(new HashChangeEvent('hashchange')));
+  node.querySelector('#applied')?.addEventListener('click', () => { store.setSetting(APPLY.key, true); node.querySelector('#applyCard').remove(); toast('Good. All the best.'); });
   return node;
 }
 function linkOf(t) { return t.type === 'chapter' ? `#/chapter/${t.subject}/${t.slug}` : t.type === 'revise' ? `#/flashcards/${t.subject}/${t.slug}` : t.type === 'mock' || t.type === 'mistakes' ? '#/tests' : t.type === 'pyq' ? (t.file ? `#/pyq/${t.file}` : '#/pyq') : t.type === 'likely' ? `#/likely/${t.subject}` : t.type === 'examday' ? '#/examday' : '#/today'; }
