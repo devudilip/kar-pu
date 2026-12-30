@@ -177,6 +177,58 @@
         "control rods",
         "coolant"
       ]
+    },
+    {
+      "id": "board-phy-nuclei-014",
+      "q": "Calculate the binding energy and the binding energy per nucleon of the calcium nucleus ${}^{40}_{20}$Ca in MeV. Given: mass of ${}^{40}_{20}$Ca atom $= 39.962590$ u, mass of hydrogen atom $= 1.007825$ u, mass of neutron $= 1.008665$ u, and 1 u $= 931.5$ MeV.",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "${}^{40}_{20}$Ca has $Z = 20$ protons and $A - Z = 20$ neutrons.\nMass defect: $\\Delta M = [Zm_H + (A - Z)m_n] - M$\nMass of 20 hydrogen atoms $= 20\\times1.007825 = 20.156500$ u.\nMass of 20 neutrons $= 20\\times1.008665 = 20.173300$ u.\nTotal $= 40.329800$ u.\n$\\Delta M = 40.329800 - 39.962590 = 0.367210$ u.\nBinding energy: $E_b = \\Delta M\\times931.5 = 0.367210\\times931.5 = 342.06$ MeV.\nBinding energy per nucleon: $\\dfrac{E_b}{A} = \\dfrac{342.06}{40} = 8.55$ MeV per nucleon.\n(The electron masses cancel because atomic masses are used on both sides.)",
+      "keywords": [
+        "$\\Delta M = Zm_H + (A - Z)m_n - M$",
+        "0.36721 u",
+        "$E_b = \\Delta M\\times931.5$ MeV",
+        "342.06 MeV",
+        "8.55 MeV per nucleon"
+      ]
+    },
+    {
+      "id": "board-phy-nuclei-015",
+      "q": "The fission of one nucleus of ${}^{235}_{92}$U releases 200 MeV of energy. Calculate (i) the number of nuclei in 2 g of ${}^{235}_{92}$U, (ii) the energy released in joule when all these nuclei undergo fission, and (iii) the average power produced if this takes place in one day. (Avogadro number $= 6.022\\times10^{23}$ mol$^{-1}$, 1 eV $= 1.6\\times10^{-19}$ J)",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "(i) 235 g of ${}^{235}_{92}$U contains $6.022\\times10^{23}$ nuclei.\nNumber of nuclei in 2 g: $N = \\dfrac{2}{235}\\times6.022\\times10^{23} = 5.125\\times10^{21}$.\n(ii) Energy per fission: $200$ MeV $= 200\\times10^{6}\\times1.6\\times10^{-19} = 3.2\\times10^{-11}$ J.\nTotal energy: $E = 5.125\\times10^{21}\\times3.2\\times10^{-11} = 1.64\\times10^{11}$ J.\n(iii) One day $= 24\\times60\\times60 = 86400$ s.\nAverage power: $P = \\dfrac{E}{t} = \\dfrac{1.64\\times10^{11}}{86400} = 1.9\\times10^{6}$ W $= 1.9$ MW.",
+      "keywords": [
+        "$N = \\dfrac{m}{M}N_A$",
+        "$5.125\\times10^{21}$ nuclei",
+        "$3.2\\times10^{-11}$ J per fission",
+        "$1.64\\times10^{11}$ J",
+        "$P = \\dfrac{E}{t} = 1.9$ MW"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-phy-nuclei-b01",
+      "q": "Nuclei that have the same mass number but different atomic numbers are called ______.",
+      "answer": "isobars"
+    },
+    {
+      "id": "board-phy-nuclei-b02",
+      "q": "The source of energy in the sun and other stars is nuclear ______.",
+      "answer": "fusion"
+    },
+    {
+      "id": "board-phy-nuclei-b03",
+      "q": "The energy equivalent of one atomic mass unit, in MeV, is about ______.",
+      "answer": "931.5"
+    },
+    {
+      "id": "board-phy-nuclei-b04",
+      "q": "Isotones are nuclides that contain the same number of ______.",
+      "answer": "neutrons"
     }
   ]
 }

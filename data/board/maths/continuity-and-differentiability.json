@@ -204,6 +204,70 @@
         "dy/dx = tan theta",
         "d2y/dx2 = sec^3 theta/(a theta)"
       ]
+    },
+    {
+      "id": "board-mat-continuity-and-differentiability-016",
+      "q": "Find the value of $k$ so that the function $f(x)=\\begin{cases}kx^2,&x\\le2\\\\3,&x>2\\end{cases}$ is continuous at $x=2$.",
+      "marks": 4,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "$f(2)=k(2)^2=4k$. LHL $=\\displaystyle\\lim_{x\\to2^-}kx^2=4k$. RHL $=\\displaystyle\\lim_{x\\to2^+}3=3$. For $f$ to be continuous at $x=2$, LHL $=$ RHL $=f(2)$. So $4k=3$, which gives $k=\\dfrac34$. Check: with $k=\\dfrac34$, LHL $=\\dfrac34\\times4=3$, RHL $=3$ and $f(2)=3$. All three are equal, so $f$ is continuous at $x=2$.",
+      "keywords": [
+        "LHL = 4k",
+        "RHL = 3",
+        "LHL = RHL = f(2)",
+        "k=3/4"
+      ]
+    },
+    {
+      "id": "board-mat-continuity-and-differentiability-017",
+      "q": "Find the value of $k$ so that the function $f(x)=\\begin{cases}\\dfrac{k\\cos x}{\\pi-2x},&x\\neq\\dfrac{\\pi}{2}\\\\3,&x=\\dfrac{\\pi}{2}\\end{cases}$ is continuous at $x=\\dfrac{\\pi}{2}$.",
+      "marks": 4,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "$f\\left(\\dfrac{\\pi}{2}\\right)=3$. LHL: put $x=\\dfrac{\\pi}{2}-h$, where $h>0$ and $h\\to0$. Then $\\cos x=\\sin h$ and $\\pi-2x=2h$. So LHL $=\\displaystyle\\lim_{h\\to0}\\dfrac{k\\sin h}{2h}=\\dfrac k2$, since $\\displaystyle\\lim_{h\\to0}\\dfrac{\\sin h}{h}=1$. RHL: put $x=\\dfrac{\\pi}{2}+h$, where $h>0$ and $h\\to0$. Then $\\cos x=-\\sin h$ and $\\pi-2x=-2h$. So RHL $=\\displaystyle\\lim_{h\\to0}\\dfrac{-k\\sin h}{-2h}=\\dfrac k2$. For continuity, LHL $=$ RHL $=f\\left(\\dfrac{\\pi}{2}\\right)$. So $\\dfrac k2=3$, which gives $k=6$.",
+      "keywords": [
+        "put x = pi/2 - h and pi/2 + h",
+        "limit of sin h / h = 1",
+        "LHL = RHL = k/2",
+        "k=6"
+      ]
+    },
+    {
+      "id": "board-mat-continuity-and-differentiability-018",
+      "q": "Find the value of $k$ so that the function $f(x)=\\begin{cases}kx+1,&x\\le\\pi\\\\\\cos x,&x>\\pi\\end{cases}$ is continuous at $x=\\pi$.",
+      "marks": 4,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "$f(\\pi)=k\\pi+1$. LHL $=\\displaystyle\\lim_{x\\to\\pi^-}(kx+1)=k\\pi+1$. RHL $=\\displaystyle\\lim_{x\\to\\pi^+}\\cos x=\\cos\\pi=-1$. For $f$ to be continuous at $x=\\pi$, LHL $=$ RHL $=f(\\pi)$. So $k\\pi+1=-1$, that is $k\\pi=-2$. Hence $k=-\\dfrac{2}{\\pi}$. Check: with this value, LHL $=-2+1=-1$, RHL $=-1$ and $f(\\pi)=-1$. All three are equal, so $f$ is continuous at $x=\\pi$.",
+      "keywords": [
+        "LHL = k pi + 1",
+        "RHL = cos pi = -1",
+        "LHL = RHL = f(pi)",
+        "k=-2/pi"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-mat-continuity-and-differentiability-b01",
+      "q": "If $f(x)=(2x+1)^3$, then the value of $f'(0)$ is ______.",
+      "answer": "$6$"
+    },
+    {
+      "id": "board-mat-continuity-and-differentiability-b02",
+      "q": "The number of points in the open interval $(0,5)$ at which the greatest integer function $f(x)=[x]$ is discontinuous is ______.",
+      "answer": "$4$"
+    },
+    {
+      "id": "board-mat-continuity-and-differentiability-b03",
+      "q": "The function $f(x)=|2x-10|$ is not differentiable at $x=$ ______.",
+      "answer": "$5$"
+    },
+    {
+      "id": "board-mat-continuity-and-differentiability-b04",
+      "q": "If $y=5\\cos x-3\\sin x$, then the value of $\\dfrac{d^2y}{dx^2}+y$ is ______.",
+      "answer": "$0$"
     }
   ]
 }

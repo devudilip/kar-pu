@@ -182,6 +182,57 @@
         "microwave, radio",
         "source and use"
       ]
+    },
+    {
+      "id": "board-phy-electromagnetic-waves-014",
+      "q": "The electric field of a plane electromagnetic wave in vacuum is $E_y = 90\\sin(200\\pi x - 6\\pi\\times10^{10}t)$ V m$^{-1}$, where x is in metre and t is in second. Find (i) the wavelength, (ii) the frequency, (iii) the speed of the wave, and (iv) the amplitude of the magnetic field. Write the expression for the magnetic field and name the type of wave.",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Compare with $E_y = E_0\\sin(kx - \\omega t)$: $E_0 = 90$ V m$^{-1}$, $k = 200\\pi$ rad m$^{-1}$, $\\omega = 6\\pi\\times10^{10}$ rad s$^{-1}$.\n(i) Wavelength: $\\lambda = \\dfrac{2\\pi}{k} = \\dfrac{2\\pi}{200\\pi} = 0.01$ m $= 1$ cm.\n(ii) Frequency: $\\nu = \\dfrac{\\omega}{2\\pi} = \\dfrac{6\\pi\\times10^{10}}{2\\pi} = 3\\times10^{10}$ Hz.\n(iii) Speed: $c = \\nu\\lambda = 3\\times10^{10}\\times0.01 = 3\\times10^{8}$ m s$^{-1}$.\n(iv) Magnetic field amplitude: $B_0 = \\dfrac{E_0}{c} = \\dfrac{90}{3\\times10^{8}} = 3\\times10^{-7}$ T.\nThe wave travels along $+x$ and the electric field is along y, so the magnetic field is along z:\n$B_z = 3\\times10^{-7}\\sin(200\\pi x - 6\\pi\\times10^{10}t)$ T.\nA wave of wavelength 1 cm is a microwave.",
+      "keywords": [
+        "$\\lambda = \\dfrac{2\\pi}{k} = 0.01$ m",
+        "$\\nu = \\dfrac{\\omega}{2\\pi} = 3\\times10^{10}$ Hz",
+        "$B_0 = \\dfrac{E_0}{c} = 3\\times10^{-7}$ T",
+        "magnetic field along z",
+        "microwave"
+      ]
+    },
+    {
+      "id": "board-phy-electromagnetic-waves-015",
+      "q": "A parallel plate capacitor has circular plates of radius 10 cm separated by 2 mm of air. It is being charged by a constant current of 0.2 A. Calculate (i) its capacitance, (ii) the rate of change of potential difference between the plates, and (iii) the displacement current between the plates. ($\\epsilon_0 = 8.85\\times10^{-12}$ C$^2$ N$^{-1}$ m$^{-2}$)",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Area of each plate: $A = \\pi r^2 = 3.142\\times(0.1)^2 = 3.142\\times10^{-2}$ m$^2$.\n(i) Capacitance: $C = \\dfrac{\\epsilon_0A}{d} = \\dfrac{8.85\\times10^{-12}\\times3.142\\times10^{-2}}{2\\times10^{-3}} = 1.39\\times10^{-10}$ F $= 139$ pF.\n(ii) Since $Q = CV$, the charging current is $I = C\\dfrac{dV}{dt}$.\n$\\dfrac{dV}{dt} = \\dfrac{I}{C} = \\dfrac{0.2}{1.39\\times10^{-10}} = 1.44\\times10^{9}$ V s$^{-1}$.\n(iii) Displacement current: $I_d = \\epsilon_0\\dfrac{d\\phi_E}{dt}$, where $\\phi_E = EA = \\dfrac{VA}{d}$.\n$I_d = \\dfrac{\\epsilon_0A}{d}\\dfrac{dV}{dt} = C\\dfrac{dV}{dt} = 0.2$ A.\nThe displacement current is equal to the charging (conduction) current.",
+      "keywords": [
+        "$C = \\dfrac{\\epsilon_0A}{d} = 139$ pF",
+        "$\\dfrac{dV}{dt} = \\dfrac{I}{C}$",
+        "$1.44\\times10^{9}$ V s$^{-1}$",
+        "$I_d = \\epsilon_0\\dfrac{d\\phi_E}{dt} = 0.2$ A"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-phy-electromagnetic-waves-b01",
+      "q": "Welders wear special glass goggles to protect their eyes from the large amount of ______ rays produced by welding arcs.",
+      "answer": "ultraviolet"
+    },
+    {
+      "id": "board-phy-electromagnetic-waves-b02",
+      "q": "Electromagnetic waves are ______ waves because their electric and magnetic fields are perpendicular to the direction of propagation.",
+      "answer": "transverse"
+    },
+    {
+      "id": "board-phy-electromagnetic-waves-b03",
+      "q": "The electromagnetic waves that are also called heat waves are ______ waves.",
+      "answer": "infrared"
+    },
+    {
+      "id": "board-phy-electromagnetic-waves-b04",
+      "q": "The electromagnetic waves with the shortest wavelength are ______ rays.",
+      "answer": "gamma"
     }
   ]
 }

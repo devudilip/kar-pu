@@ -170,7 +170,7 @@ export default async function chapterView([subject, slug], query) {
     boardBox.innerHTML = '<div class="loading"><div class="spin"></div>Loading…</div>';
     const b = await board(subject, slug);
     if (!b) { boardBox.innerHTML = '<div class="card empty">Board-exam questions for this chapter are coming soon.</div>'; return; }
-    const groups = [1, 2, 3, 5].map((m) => [m, b.questions.filter((q) => q.marks === m)]).filter(([, qs]) => qs.length);
+    const groups = [1, 2, 3, 4, 5, 6].map((m) => [m, b.questions.filter((q) => q.marks === m)]).filter(([, qs]) => qs.length);
     const freqPill = (f) => f === 'very often' ? '<span class="pill bad">asked very often</span>' : f === 'often' ? '<span class="pill warn">asked often</span>' : '<span class="pill">sometimes</span>';
     boardBox.innerHTML = `
       <div class="card" style="border-left:5px solid var(--math)"><div class="kicker">2nd PUC board exam · why it matters</div>
@@ -188,6 +188,8 @@ export default async function chapterView([subject, slug], query) {
           <div class="muted" style="font-size:.85rem">${q.type}${q.keywords?.length ? ' · examiner looks for: ' + q.keywords.map(esc).join(', ') : ''}</div>
           <details style="margin-top:8px"><summary class="btn small secondary" style="display:inline-flex">Show model answer</summary><div class="explain">${q.answer}</div></details>
         </div>`).join('')}`).join('')}
+      ${b.blanks?.length ? `<h2>Fill in the blanks <span class="muted" style="font-weight:400;font-size:.9rem">· ${b.blanks.length}</span></h2><div class="card">${b.blanks.map((q) => `<div style="margin:8px 0">${q.q}<details style="margin-top:4px"><summary class="muted" style="cursor:pointer">Show answer</summary><div class="explain">${q.answer}</div></details></div>`).join('')}</div>` : ''}
+      <div class="card"><b>Ready for a full paper?</b> <a href="#/board">Model papers in the board's pattern →</a></div>
       <p class="muted">Written in the Karnataka PU pattern by teachers with AI assistance, for practice only. Not official KEA or PU Board material. Found an error? Use the feedback form in Settings.</p>`;
     math(boardBox);
   }

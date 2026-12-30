@@ -194,6 +194,58 @@
         "output frequency equals input",
         "pulsating dc"
       ]
+    },
+    {
+      "id": "board-phy-semiconductor-electronics-015",
+      "q": "A pure silicon crystal has $5\\times10^{28}$ atoms m$^{-3}$. It is doped with phosphorus so that there is one phosphorus atom for every $10^{7}$ silicon atoms. The intrinsic carrier concentration is $n_i = 1.5\\times10^{16}$ m$^{-3}$. Calculate (i) the electron concentration and (ii) the hole concentration in the doped crystal. Is the crystal n-type or p-type? Assume that all the phosphorus atoms are ionised.",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "(i) Phosphorus is pentavalent, so each phosphorus atom donates one free electron.\nDonor concentration: $N_D = \\dfrac{5\\times10^{28}}{10^{7}} = 5\\times10^{21}$ m$^{-3}$.\nSince $N_D \\gg n_i$, the electron concentration is $n_e \\approx N_D = 5\\times10^{21}$ m$^{-3}$.\n(ii) In thermal equilibrium: $n_en_h = n_i^2$\n$n_h = \\dfrac{n_i^2}{n_e} = \\dfrac{(1.5\\times10^{16})^2}{5\\times10^{21}} = \\dfrac{2.25\\times10^{32}}{5\\times10^{21}} = 4.5\\times10^{10}$ m$^{-3}$.\nSince $n_e \\gg n_h$, electrons are the majority carriers and the crystal is n-type.",
+      "keywords": [
+        "$N_D = 5\\times10^{21}$ m$^{-3}$",
+        "$n_e \\approx N_D$",
+        "$n_en_h = n_i^2$",
+        "$n_h = 4.5\\times10^{10}$ m$^{-3}$",
+        "n-type"
+      ]
+    },
+    {
+      "id": "board-phy-semiconductor-electronics-016",
+      "q": "A silicon diode is connected in forward bias in series with a 530 $\\Omega$ resistor and a 6 V battery of negligible internal resistance. The voltage drop across the conducting diode is constant at 0.7 V. Calculate (i) the current in the circuit, (ii) the power dissipated in the resistor, and (iii) the power dissipated in the diode. What will be the current if the battery terminals are reversed? Treat the reverse current as negligible.",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "(i) Voltage across the resistor: $V_R = V - V_D = 6 - 0.7 = 5.3$ V.\nCurrent: $I = \\dfrac{V_R}{R} = \\dfrac{5.3}{530} = 0.01$ A $= 10$ mA.\n(ii) Power in the resistor: $P_R = I^2R = (0.01)^2\\times530 = 0.053$ W $= 53$ mW.\n(iii) Power in the diode: $P_D = V_DI = 0.7\\times0.01 = 0.007$ W $= 7$ mW.\n(Check: power from the battery $= 6\\times0.01 = 60$ mW $= 53 + 7$ mW.)\nIf the battery is reversed, the diode is reverse biased. It does not conduct, so the current is practically zero.",
+      "keywords": [
+        "$V_R = V - V_D = 5.3$ V",
+        "$I = 10$ mA",
+        "$P_R = I^2R = 53$ mW",
+        "$P_D = V_DI = 7$ mW",
+        "reverse bias, current almost zero"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-phy-semiconductor-electronics-b01",
+      "q": "The majority charge carriers in a p-type semiconductor are ______.",
+      "answer": "holes"
+    },
+    {
+      "id": "board-phy-semiconductor-electronics-b02",
+      "q": "A circuit that converts an alternating voltage into a direct voltage using diodes is called a ______.",
+      "answer": "rectifier"
+    },
+    {
+      "id": "board-phy-semiconductor-electronics-b03",
+      "q": "The deliberate addition of a small amount of a suitable impurity to a pure semiconductor is called ______.",
+      "answer": "doping"
+    },
+    {
+      "id": "board-phy-semiconductor-electronics-b04",
+      "q": "At a temperature of 0 K, an intrinsic semiconductor behaves like an ______.",
+      "answer": "insulator"
     }
   ]
 }

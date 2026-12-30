@@ -1,19 +1,289 @@
 {
-  "slug": "solutions", "subject": "chemistry",
+  "slug": "solutions",
+  "subject": "chemistry",
   "pattern": "Solutions is a high-scoring unit carrying about 7 marks in the Karnataka 2nd PUC board paper: typically one 1-mark definition, one 2-mark (Henry's law, ideal vs non-ideal, van't Hoff factor), one 3-mark numerical on colligative properties, and often a 5-mark derivation or numerical (depression of freezing point, elevation of boiling point, molar mass determination). Examiners expect the formula, substitution with units and the final answer, and for derivations the standard final result.",
   "questions": [
-    { "id": "board-che-solutions-001", "q": "Define molality of a solution. Mention its SI unit.", "marks": 1, "type": "definition", "frequency": "very often", "answer": "Molality (m) is the number of moles of solute dissolved per kilogram of the solvent. Molality = moles of solute / mass of solvent in kg. Its SI unit is mol kg$^{-1}$. Unlike molarity, molality does not change with temperature because it depends on masses, not volumes.", "keywords": ["moles of solute", "per kg of solvent", "mol kg-1", "independent of temperature"] },
-    { "id": "board-che-solutions-002", "q": "State Raoult's law for a solution containing a non-volatile solute.", "marks": 1, "type": "definition", "frequency": "very often", "answer": "Raoult's law states that for a solution containing a non-volatile solute, the relative lowering of the vapour pressure of the solvent is equal to the mole fraction of the solute. Mathematically, $(p_1^0 - p_1)/p_1^0 = x_2$, where $p_1^0$ is the vapour pressure of the pure solvent, $p_1$ that of the solution and $x_2$ the mole fraction of solute.", "keywords": ["relative lowering of vapour pressure", "mole fraction of solute", "non-volatile solute"] },
-    { "id": "board-che-solutions-003", "q": "What is an azeotrope? Give one example of a minimum boiling azeotrope.", "marks": 1, "type": "definition", "frequency": "often", "answer": "An azeotrope is a binary mixture of liquids that has the same composition in the liquid and vapour phase and boils at a constant temperature, so it cannot be separated by fractional distillation. Solutions showing large positive deviation form minimum boiling azeotropes, for example ethanol-water mixture containing about 95.4 percent ethanol by volume.", "keywords": ["same composition in liquid and vapour", "constant boiling mixture", "ethanol-water"] },
-    { "id": "board-che-solutions-004", "q": "State Henry's law. Mention two applications of Henry's law.", "marks": 2, "type": "definition", "frequency": "very often", "answer": "Henry's law: the partial pressure of a gas in the vapour phase is directly proportional to the mole fraction of the gas in the solution, $p = K_H\\,x$, where $K_H$ is Henry's law constant. Applications: (i) Soda water and soft drinks are bottled under high pressure to increase the solubility of CO$_2$. (ii) Scuba divers use air diluted with helium to avoid bends, because the solubility of nitrogen in blood rises at high pressure underwater. Also, anoxia at high altitude occurs due to low partial pressure of oxygen.", "keywords": ["partial pressure proportional to mole fraction", "K_H", "soda water", "bends in divers"] },
-    { "id": "board-che-solutions-005", "q": "Distinguish between ideal and non-ideal solutions (any two points).", "marks": 2, "type": "difference", "frequency": "very often", "answer": "Ideal solution: (i) obeys Raoult's law over the entire range of concentration; (ii) $\\Delta H_{mix} = 0$ and $\\Delta V_{mix} = 0$; interactions A-B are equal to A-A and B-B. Example: n-hexane and n-heptane. Non-ideal solution: (i) does not obey Raoult's law; shows positive or negative deviation; (ii) $\\Delta H_{mix} \\neq 0$ and $\\Delta V_{mix} \\neq 0$; A-B interactions differ from A-A and B-B. Example: ethanol and acetone (positive), chloroform and acetone (negative).", "keywords": ["obeys Raoult's law", "enthalpy of mixing zero", "volume change zero", "positive and negative deviation"] },
-    { "id": "board-che-solutions-006", "q": "Calculate the molarity of a solution containing 5.85 g of NaCl dissolved in 500 mL of solution. (Molar mass of NaCl = 58.5 g mol$^{-1}$)", "marks": 2, "type": "numerical", "frequency": "often", "answer": "Moles of NaCl = mass / molar mass = 5.85 / 58.5 = 0.1 mol. Volume of solution = 500 mL = 0.5 L. Molarity = moles of solute / volume of solution in litres = 0.1 / 0.5 = 0.2 mol L$^{-1}$. Therefore the molarity of the solution is 0.2 M.", "keywords": ["moles = mass/molar mass", "volume in litres", "0.2 M"] },
-    { "id": "board-che-solutions-007", "q": "What is van't Hoff factor? How is it related to the degree of dissociation of a solute that dissociates into two ions?", "marks": 2, "type": "definition", "frequency": "often", "answer": "van't Hoff factor (i) is the ratio of the observed (experimental) colligative property to the calculated (theoretical) colligative property assuming no association or dissociation. Equivalent forms: $i$ = normal molar mass / observed molar mass = total moles after dissociation or association / moles before. For a solute giving two ions, e.g. KCl, if $\\alpha$ is the degree of dissociation, $i = 1 + \\alpha$. For dissociation $i > 1$, for association $i < 1$.", "keywords": ["observed/calculated colligative property", "i = 1 + alpha", "dissociation i>1", "association i<1"] },
-    { "id": "board-che-solutions-008", "q": "Derive the relation between the relative lowering of vapour pressure and the molar mass of a non-volatile solute.", "marks": 3, "type": "derivation", "frequency": "often", "answer": "By Raoult's law, $(p_1^0 - p_1)/p_1^0 = x_2 = n_2/(n_1 + n_2)$, where 1 is the solvent and 2 the solute. For a dilute solution $n_2 \\ll n_1$, so $n_1 + n_2 \\approx n_1$. Then $(p_1^0 - p_1)/p_1^0 = n_2/n_1 = (w_2/M_2)/(w_1/M_1) = w_2 M_1/(M_2 w_1)$. Hence the molar mass of the solute is $M_2 = \\dfrac{w_2 M_1 p_1^0}{w_1 (p_1^0 - p_1)}$, where $w_1, w_2$ are the masses and $M_1, M_2$ the molar masses of solvent and solute.", "keywords": ["Raoult's law", "mole fraction of solute", "n2 << n1", "M2 = w2M1p0/w1(p0-p)"] },
-    { "id": "board-che-solutions-009", "q": "1.8 g of glucose (molar mass 180 g mol$^{-1}$) is dissolved in 100 g of water. Calculate the elevation in boiling point. ($K_b$ for water = 0.52 K kg mol$^{-1}$)", "marks": 3, "type": "numerical", "frequency": "often", "answer": "Moles of glucose = 1.8 / 180 = 0.01 mol. Mass of solvent = 100 g = 0.1 kg. Molality m = 0.01 / 0.1 = 0.1 mol kg$^{-1}$. Elevation in boiling point $\\Delta T_b = K_b \\times m = 0.52 \\times 0.1 = 0.052$ K. The boiling point of the solution rises by 0.052 K.", "keywords": ["molality", "delta Tb = Kb m", "0.052 K"] },
-    { "id": "board-che-solutions-010", "q": "Calculate the osmotic pressure at 300 K of a solution containing 0.6 g of urea (molar mass 60 g mol$^{-1}$) in 1 litre of solution. ($R = 0.0821$ L atm K$^{-1}$ mol$^{-1}$)", "marks": 3, "type": "numerical", "frequency": "sometimes", "answer": "Moles of urea n = 0.6 / 60 = 0.01 mol; V = 1 L. Concentration C = n/V = 0.01 mol L$^{-1}$. Osmotic pressure $\\pi = CRT = 0.01 \\times 0.0821 \\times 300 = 0.2463$ atm. Hence the osmotic pressure of the solution is approximately 0.246 atm.", "keywords": ["pi = CRT", "substitution", "0.246 atm"] },
-    { "id": "board-che-solutions-011", "q": "Why does a mixture of ethanol and water show positive deviation from Raoult's law? Give two characteristics of such solutions.", "marks": 3, "type": "reasoning", "frequency": "sometimes", "answer": "In ethanol-water, ethanol molecules are held together by hydrogen bonds. When water is added, these hydrogen bonds are broken and the new ethanol-water interactions are weaker than ethanol-ethanol and water-water interactions. Hence molecules escape more easily, the vapour pressure becomes higher than expected from Raoult's law, so the deviation is positive. Characteristics: (i) $\\Delta H_{mix}$ is positive (endothermic dissolution); (ii) $\\Delta V_{mix}$ is positive (volume increases). Such solutions form minimum boiling azeotropes.", "keywords": ["weaker A-B interactions", "vapour pressure higher", "delta H positive", "delta V positive"] },
-    { "id": "board-che-solutions-012", "q": "Derive the expression for the depression in freezing point and obtain the equation for the molar mass of a solute.", "marks": 5, "type": "derivation", "frequency": "very often", "answer": "The freezing point of a solution is lower than that of the pure solvent, because the vapour pressure of the solution is lower. For dilute solutions, the depression in freezing point is directly proportional to molality: $\\Delta T_f \\propto m$, so $\\Delta T_f = K_f\\, m$, where $K_f$ is the cryoscopic constant (K kg mol$^{-1}$). Molality $m = \\dfrac{w_2 \\times 1000}{M_2 \\times w_1}$ with $w_2$ g of solute (molar mass $M_2$) in $w_1$ g of solvent. Hence $\\Delta T_f = \\dfrac{K_f \\times w_2 \\times 1000}{M_2 \\times w_1}$. Rearranging, the molar mass of the solute is $M_2 = \\dfrac{1000\\, K_f\\, w_2}{\\Delta T_f\\, w_1}$.", "keywords": ["delta Tf proportional to molality", "cryoscopic constant Kf", "molality expression", "M2 = 1000 Kf w2/(delta Tf w1)"] },
-    { "id": "board-che-solutions-013", "q": "15 g of an unknown molecular material is dissolved in 450 g of water. The resulting solution freezes at 0.34 K lower than pure water. Calculate the molar mass of the material. ($K_f$ for water = 1.86 K kg mol$^{-1}$)", "marks": 5, "type": "numerical", "frequency": "often", "answer": "Given: $w_2 = 15$ g, $w_1 = 450$ g, $\\Delta T_f = 0.34$ K, $K_f = 1.86$ K kg mol$^{-1}$. Formula: $M_2 = \\dfrac{1000 \\times K_f \\times w_2}{\\Delta T_f \\times w_1}$. Substituting, $M_2 = \\dfrac{1000 \\times 1.86 \\times 15}{0.34 \\times 450} = \\dfrac{27900}{153} = 182.35$ g mol$^{-1}$. Therefore the molar mass of the unknown material is approximately 182.35 g mol$^{-1}$.", "keywords": ["formula M2", "substitution", "182.35 g/mol", "unit"] }
+    {
+      "id": "board-che-solutions-001",
+      "q": "Define molality of a solution. Mention its SI unit.",
+      "marks": 1,
+      "type": "definition",
+      "frequency": "very often",
+      "answer": "Molality (m) is the number of moles of solute dissolved per kilogram of the solvent. Molality = moles of solute / mass of solvent in kg. Its SI unit is mol kg$^{-1}$. Unlike molarity, molality does not change with temperature because it depends on masses, not volumes.",
+      "keywords": [
+        "moles of solute",
+        "per kg of solvent",
+        "mol kg-1",
+        "independent of temperature"
+      ]
+    },
+    {
+      "id": "board-che-solutions-002",
+      "q": "State Raoult's law for a solution containing a non-volatile solute.",
+      "marks": 1,
+      "type": "definition",
+      "frequency": "very often",
+      "answer": "Raoult's law states that for a solution containing a non-volatile solute, the relative lowering of the vapour pressure of the solvent is equal to the mole fraction of the solute. Mathematically, $(p_1^0 - p_1)/p_1^0 = x_2$, where $p_1^0$ is the vapour pressure of the pure solvent, $p_1$ that of the solution and $x_2$ the mole fraction of solute.",
+      "keywords": [
+        "relative lowering of vapour pressure",
+        "mole fraction of solute",
+        "non-volatile solute"
+      ]
+    },
+    {
+      "id": "board-che-solutions-003",
+      "q": "What is an azeotrope? Give one example of a minimum boiling azeotrope.",
+      "marks": 1,
+      "type": "definition",
+      "frequency": "often",
+      "answer": "An azeotrope is a binary mixture of liquids that has the same composition in the liquid and vapour phase and boils at a constant temperature, so it cannot be separated by fractional distillation. Solutions showing large positive deviation form minimum boiling azeotropes, for example ethanol-water mixture containing about 95.4 percent ethanol by volume.",
+      "keywords": [
+        "same composition in liquid and vapour",
+        "constant boiling mixture",
+        "ethanol-water"
+      ]
+    },
+    {
+      "id": "board-che-solutions-004",
+      "q": "State Henry's law. Mention two applications of Henry's law.",
+      "marks": 2,
+      "type": "definition",
+      "frequency": "very often",
+      "answer": "Henry's law: the partial pressure of a gas in the vapour phase is directly proportional to the mole fraction of the gas in the solution, $p = K_H\\,x$, where $K_H$ is Henry's law constant. Applications: (i) Soda water and soft drinks are bottled under high pressure to increase the solubility of CO$_2$. (ii) Scuba divers use air diluted with helium to avoid bends, because the solubility of nitrogen in blood rises at high pressure underwater. Also, anoxia at high altitude occurs due to low partial pressure of oxygen.",
+      "keywords": [
+        "partial pressure proportional to mole fraction",
+        "K_H",
+        "soda water",
+        "bends in divers"
+      ]
+    },
+    {
+      "id": "board-che-solutions-005",
+      "q": "Distinguish between ideal and non-ideal solutions (any two points).",
+      "marks": 2,
+      "type": "difference",
+      "frequency": "very often",
+      "answer": "Ideal solution: (i) obeys Raoult's law over the entire range of concentration; (ii) $\\Delta H_{mix} = 0$ and $\\Delta V_{mix} = 0$; interactions A-B are equal to A-A and B-B. Example: n-hexane and n-heptane. Non-ideal solution: (i) does not obey Raoult's law; shows positive or negative deviation; (ii) $\\Delta H_{mix} \\neq 0$ and $\\Delta V_{mix} \\neq 0$; A-B interactions differ from A-A and B-B. Example: ethanol and acetone (positive), chloroform and acetone (negative).",
+      "keywords": [
+        "obeys Raoult's law",
+        "enthalpy of mixing zero",
+        "volume change zero",
+        "positive and negative deviation"
+      ]
+    },
+    {
+      "id": "board-che-solutions-006",
+      "q": "Calculate the molarity of a solution containing 5.85 g of NaCl dissolved in 500 mL of solution. (Molar mass of NaCl = 58.5 g mol$^{-1}$)",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "Moles of NaCl = mass / molar mass = 5.85 / 58.5 = 0.1 mol. Volume of solution = 500 mL = 0.5 L. Molarity = moles of solute / volume of solution in litres = 0.1 / 0.5 = 0.2 mol L$^{-1}$. Therefore the molarity of the solution is 0.2 M.",
+      "keywords": [
+        "moles = mass/molar mass",
+        "volume in litres",
+        "0.2 M"
+      ]
+    },
+    {
+      "id": "board-che-solutions-007",
+      "q": "What is van't Hoff factor? How is it related to the degree of dissociation of a solute that dissociates into two ions?",
+      "marks": 2,
+      "type": "definition",
+      "frequency": "often",
+      "answer": "van't Hoff factor (i) is the ratio of the observed (experimental) colligative property to the calculated (theoretical) colligative property assuming no association or dissociation. Equivalent forms: $i$ = normal molar mass / observed molar mass = total moles after dissociation or association / moles before. For a solute giving two ions, e.g. KCl, if $\\alpha$ is the degree of dissociation, $i = 1 + \\alpha$. For dissociation $i > 1$, for association $i < 1$.",
+      "keywords": [
+        "observed/calculated colligative property",
+        "i = 1 + alpha",
+        "dissociation i>1",
+        "association i<1"
+      ]
+    },
+    {
+      "id": "board-che-solutions-008",
+      "q": "Derive the relation between the relative lowering of vapour pressure and the molar mass of a non-volatile solute.",
+      "marks": 3,
+      "type": "derivation",
+      "frequency": "often",
+      "answer": "By Raoult's law, $(p_1^0 - p_1)/p_1^0 = x_2 = n_2/(n_1 + n_2)$, where 1 is the solvent and 2 the solute. For a dilute solution $n_2 \\ll n_1$, so $n_1 + n_2 \\approx n_1$. Then $(p_1^0 - p_1)/p_1^0 = n_2/n_1 = (w_2/M_2)/(w_1/M_1) = w_2 M_1/(M_2 w_1)$. Hence the molar mass of the solute is $M_2 = \\dfrac{w_2 M_1 p_1^0}{w_1 (p_1^0 - p_1)}$, where $w_1, w_2$ are the masses and $M_1, M_2$ the molar masses of solvent and solute.",
+      "keywords": [
+        "Raoult's law",
+        "mole fraction of solute",
+        "n2 << n1",
+        "M2 = w2M1p0/w1(p0-p)"
+      ]
+    },
+    {
+      "id": "board-che-solutions-009",
+      "q": "1.8 g of glucose (molar mass 180 g mol$^{-1}$) is dissolved in 100 g of water. Calculate the elevation in boiling point. ($K_b$ for water = 0.52 K kg mol$^{-1}$)",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "Moles of glucose = 1.8 / 180 = 0.01 mol. Mass of solvent = 100 g = 0.1 kg. Molality m = 0.01 / 0.1 = 0.1 mol kg$^{-1}$. Elevation in boiling point $\\Delta T_b = K_b \\times m = 0.52 \\times 0.1 = 0.052$ K. The boiling point of the solution rises by 0.052 K.",
+      "keywords": [
+        "molality",
+        "delta Tb = Kb m",
+        "0.052 K"
+      ]
+    },
+    {
+      "id": "board-che-solutions-010",
+      "q": "Calculate the osmotic pressure at 300 K of a solution containing 0.6 g of urea (molar mass 60 g mol$^{-1}$) in 1 litre of solution. ($R = 0.0821$ L atm K$^{-1}$ mol$^{-1}$)",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Moles of urea n = 0.6 / 60 = 0.01 mol; V = 1 L. Concentration C = n/V = 0.01 mol L$^{-1}$. Osmotic pressure $\\pi = CRT = 0.01 \\times 0.0821 \\times 300 = 0.2463$ atm. Hence the osmotic pressure of the solution is approximately 0.246 atm.",
+      "keywords": [
+        "pi = CRT",
+        "substitution",
+        "0.246 atm"
+      ]
+    },
+    {
+      "id": "board-che-solutions-011",
+      "q": "Why does a mixture of ethanol and water show positive deviation from Raoult's law? Give two characteristics of such solutions.",
+      "marks": 3,
+      "type": "reasoning",
+      "frequency": "sometimes",
+      "answer": "In ethanol-water, ethanol molecules are held together by hydrogen bonds. When water is added, these hydrogen bonds are broken and the new ethanol-water interactions are weaker than ethanol-ethanol and water-water interactions. Hence molecules escape more easily, the vapour pressure becomes higher than expected from Raoult's law, so the deviation is positive. Characteristics: (i) $\\Delta H_{mix}$ is positive (endothermic dissolution); (ii) $\\Delta V_{mix}$ is positive (volume increases). Such solutions form minimum boiling azeotropes.",
+      "keywords": [
+        "weaker A-B interactions",
+        "vapour pressure higher",
+        "delta H positive",
+        "delta V positive"
+      ]
+    },
+    {
+      "id": "board-che-solutions-012",
+      "q": "Derive the expression for the depression in freezing point and obtain the equation for the molar mass of a solute.",
+      "marks": 5,
+      "type": "derivation",
+      "frequency": "very often",
+      "answer": "The freezing point of a solution is lower than that of the pure solvent, because the vapour pressure of the solution is lower. For dilute solutions, the depression in freezing point is directly proportional to molality: $\\Delta T_f \\propto m$, so $\\Delta T_f = K_f\\, m$, where $K_f$ is the cryoscopic constant (K kg mol$^{-1}$). Molality $m = \\dfrac{w_2 \\times 1000}{M_2 \\times w_1}$ with $w_2$ g of solute (molar mass $M_2$) in $w_1$ g of solvent. Hence $\\Delta T_f = \\dfrac{K_f \\times w_2 \\times 1000}{M_2 \\times w_1}$. Rearranging, the molar mass of the solute is $M_2 = \\dfrac{1000\\, K_f\\, w_2}{\\Delta T_f\\, w_1}$.",
+      "keywords": [
+        "delta Tf proportional to molality",
+        "cryoscopic constant Kf",
+        "molality expression",
+        "M2 = 1000 Kf w2/(delta Tf w1)"
+      ]
+    },
+    {
+      "id": "board-che-solutions-013",
+      "q": "15 g of an unknown molecular material is dissolved in 450 g of water. The resulting solution freezes at 0.34 K lower than pure water. Calculate the molar mass of the material. ($K_f$ for water = 1.86 K kg mol$^{-1}$)",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "Given: $w_2 = 15$ g, $w_1 = 450$ g, $\\Delta T_f = 0.34$ K, $K_f = 1.86$ K kg mol$^{-1}$. Formula: $M_2 = \\dfrac{1000 \\times K_f \\times w_2}{\\Delta T_f \\times w_1}$. Substituting, $M_2 = \\dfrac{1000 \\times 1.86 \\times 15}{0.34 \\times 450} = \\dfrac{27900}{153} = 182.35$ g mol$^{-1}$. Therefore the molar mass of the unknown material is approximately 182.35 g mol$^{-1}$.",
+      "keywords": [
+        "formula M2",
+        "substitution",
+        "182.35 g/mol",
+        "unit"
+      ]
+    },
+    {
+      "id": "board-che-solutions-014",
+      "q": "The vapour pressure of pure benzene at a certain temperature is 0.850 bar. When 0.5 g of a non-volatile, non-electrolyte solid is added to 39.0 g of benzene, the vapour pressure of the solution is 0.845 bar. Calculate the molar mass of the solid. (Molar mass of benzene = 78 g mol$^{-1}$)",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "Formula for a dilute solution: $\\dfrac{p_1^0 - p_1}{p_1^0} = \\dfrac{w_2 \\times M_1}{M_2 \\times w_1}$. Here $p_1^0 = 0.850$ bar, $p_1 = 0.845$ bar, $w_2 = 0.5$ g, $w_1 = 39.0$ g, $M_1 = 78$ g mol$^{-1}$. Substituting, $\\dfrac{0.850 - 0.845}{0.850} = \\dfrac{0.5 \\times 78}{M_2 \\times 39.0}$. So $M_2 = \\dfrac{0.5 \\times 78 \\times 0.850}{39.0 \\times 0.005} = 170$ g mol$^{-1}$. The molar mass of the solid is 170 g mol$^{-1}$.",
+      "keywords": [
+        "relative lowering formula",
+        "correct substitution",
+        "170 g mol$^{-1}$ with unit"
+      ]
+    },
+    {
+      "id": "board-che-solutions-015",
+      "q": "200 cm$^3$ of an aqueous solution of a protein contains 1.26 g of the protein. The osmotic pressure of the solution at 300 K is $2.57 \\times 10^{-3}$ bar. Calculate the molar mass of the protein. ($R = 0.083$ L bar K$^{-1}$ mol$^{-1}$)",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "Formula: $\\pi V = \\dfrac{w_2}{M_2}RT$, so $M_2 = \\dfrac{w_2RT}{\\pi V}$. Here $w_2 = 1.26$ g, $T = 300$ K, $\\pi = 2.57 \\times 10^{-3}$ bar, $V = 200$ cm$^3$ = 0.200 L. $M_2 = \\dfrac{1.26 \\times 0.083 \\times 300}{2.57 \\times 10^{-3} \\times 0.200} = \\dfrac{31.374}{5.14 \\times 10^{-4}} = 6.10 \\times 10^{4}$ g mol$^{-1}$. The molar mass of the protein is about 61,000 g mol$^{-1}$.",
+      "keywords": [
+        "$M_2 = w_2RT/\\pi V$",
+        "volume 0.200 L",
+        "substitution",
+        "$6.10 \\times 10^4$ g mol$^{-1}$"
+      ]
+    },
+    {
+      "id": "board-che-solutions-016",
+      "q": "The boiling point of benzene is 353.23 K. When 1.80 g of a non-volatile, non-electrolyte solute is dissolved in 90 g of benzene, the boiling point rises to 354.11 K. Calculate the molar mass of the solute. ($K_b$ for benzene = 2.53 K kg mol$^{-1}$)",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "often",
+      "answer": "Elevation in boiling point: $\\Delta T_b = 354.11 - 353.23 = 0.88$ K. Formula: $M_2 = \\dfrac{K_b \\times w_2 \\times 1000}{\\Delta T_b \\times w_1}$, with $w_1$ and $w_2$ in grams. $M_2 = \\dfrac{2.53 \\times 1.80 \\times 1000}{0.88 \\times 90} = \\dfrac{4554}{79.2} = 57.5$ g mol$^{-1}$. The molar mass of the solute is about 58 g mol$^{-1}$.",
+      "keywords": [
+        "$\\Delta T_b = 0.88$ K",
+        "formula for $M_2$",
+        "substitution",
+        "about 58 g mol$^{-1}$"
+      ]
+    },
+    {
+      "id": "board-che-solutions-017",
+      "q": "2 g of benzoic acid dissolved in 25 g of benzene shows a depression in freezing point of 1.62 K. Calculate the van't Hoff factor and the percentage association of benzoic acid if it forms a dimer in solution. ($K_f$ for benzene = 4.9 K kg mol$^{-1}$, molar mass of benzoic acid = 122 g mol$^{-1}$)",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Observed molar mass: $M_2 = \\dfrac{K_f \\times w_2 \\times 1000}{\\Delta T_f \\times w_1} = \\dfrac{4.9 \\times 2 \\times 1000}{1.62 \\times 25} = 242$ g mol$^{-1}$. van't Hoff factor: $i = \\dfrac{\\text{normal molar mass}}{\\text{observed molar mass}} = \\dfrac{122}{242} = 0.504$. For dimerisation, $2\\mathrm{A} \\rightleftharpoons \\mathrm{A_2}$. If $x$ is the degree of association, $i = 1 - \\dfrac{x}{2}$. So $x = 2(1 - 0.504) = 0.992$. Benzoic acid is 99.2 percent associated in benzene.",
+      "keywords": [
+        "observed molar mass 242 g mol$^{-1}$",
+        "$i = 0.504$",
+        "$i = 1 - x/2$",
+        "99.2 percent association"
+      ]
+    },
+    {
+      "id": "board-che-solutions-018",
+      "q": "Define osmotic pressure. Give two reasons why the osmotic pressure method is preferred over other colligative properties for finding the molar mass of proteins and polymers.",
+      "marks": 3,
+      "type": "reasoning",
+      "frequency": "often",
+      "answer": "Osmotic pressure is the extra pressure that must be applied on the solution side to just stop the flow of solvent into the solution through a semipermeable membrane. The method is preferred for macromolecules because: (i) The measurement is made around room temperature. Biomolecules are generally not stable at higher temperatures. (ii) Molarity of the solution is used instead of molality, and the magnitude of osmotic pressure is large even for very dilute solutions. Polymers have poor solubility and high molar mass, so the other colligative properties are too small to be measured accurately.",
+      "keywords": [
+        "pressure that just stops osmosis",
+        "semipermeable membrane",
+        "measured at room temperature",
+        "large value even for dilute solutions"
+      ]
+    },
+    {
+      "id": "board-che-solutions-019",
+      "q": "What is meant by negative deviation from Raoult's law? Explain why a mixture of chloroform and acetone shows this deviation. Give the signs of $\\Delta_{mix}H$ and $\\Delta_{mix}V$.",
+      "marks": 3,
+      "type": "reasoning",
+      "frequency": "often",
+      "answer": "A solution shows negative deviation when its vapour pressure is lower than the value predicted by Raoult's law. This happens when the attractions between A and B molecules are stronger than the A-A and B-B attractions. In a mixture of chloroform and acetone, the hydrogen atom of chloroform forms a hydrogen bond with the oxygen atom of acetone. This new attraction lowers the escaping tendency of the molecules of both components, so the vapour pressure falls. For such solutions $\\Delta_{mix}H$ is negative (heat is evolved) and $\\Delta_{mix}V$ is negative (volume decreases).",
+      "keywords": [
+        "vapour pressure lower than predicted",
+        "A-B attraction stronger",
+        "hydrogen bond between chloroform and acetone",
+        "$\\Delta_{mix}H$ and $\\Delta_{mix}V$ negative"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-che-solutions-b01",
+      "q": "Two solutions having the same osmotic pressure at a given temperature are called ______ solutions.",
+      "answer": "isotonic"
+    },
+    {
+      "id": "board-che-solutions-b02",
+      "q": "The van't Hoff factor for $\\mathrm{K_2SO_4}$, assuming complete dissociation in water, is ______.",
+      "answer": "3"
+    },
+    {
+      "id": "board-che-solutions-b03",
+      "q": "The desalination of sea water, by applying a pressure larger than the osmotic pressure on the solution side, is based on ______.",
+      "answer": "reverse osmosis"
+    },
+    {
+      "id": "board-che-solutions-b04",
+      "q": "Properties of dilute solutions that depend only on the number of solute particles and not on their nature are called ______ properties.",
+      "answer": "colligative"
+    }
   ]
 }

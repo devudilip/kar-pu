@@ -131,6 +131,8 @@ node tools/validate.mjs
 ## Board-exam content
 `node tools/validate-board.mjs` checks data/board/<subject>/<slug>.json (2nd PUC chapters only) and reports missing chapters.
 
+`node tools/build-board-papers.mjs` rebuilds the board model papers (`data/board/papers/<subject>.json`, three per subject, shown at `#/board/<subject>/paper/<n>`) from the board question bank and the easy practice MCQs. Run it after any edit to `data/board/` or to a 2nd PUC practice question; `tests/board-papers.test.mjs` fails if the paper files are out of date. The parts, counts and marks in its `PATTERN` follow the KSEAB 2026-27 model question papers; check them against the new model papers each year.
+
 ## Most likely questions page
 `node tools/predict-backtest.mjs --predict <nextYear>` then `node tools/build-likely.mjs <nextYear>` regenerates data/likely/<subject>.json from the labelled past papers (research/prediction). Re-run after adding a new year's papers and labelling them.
 

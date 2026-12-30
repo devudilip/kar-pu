@@ -190,6 +190,57 @@
         "X=A^{-1}B",
         "x=1, y=2, z=3"
       ]
+    },
+    {
+      "id": "board-mat-determinants-015",
+      "q": "If $A=\\begin{bmatrix}2&3\\\\1&2\\end{bmatrix}$, show that $A$ satisfies the equation $A^2-4A+I=O$ and hence find $A^{-1}$.",
+      "marks": 4,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "$A^2=\\begin{bmatrix}2&3\\\\1&2\\end{bmatrix}\\begin{bmatrix}2&3\\\\1&2\\end{bmatrix}=\\begin{bmatrix}4+3&6+6\\\\2+2&3+4\\end{bmatrix}=\\begin{bmatrix}7&12\\\\4&7\\end{bmatrix}$. $4A=\\begin{bmatrix}8&12\\\\4&8\\end{bmatrix}$. So $A^2-4A+I=\\begin{bmatrix}7-8+1&12-12+0\\\\4-4+0&7-8+1\\end{bmatrix}=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}=O$. Now $|A|=4-3=1\\neq0$, so $A^{-1}$ exists. Multiply $A^2-4A+I=O$ by $A^{-1}$: $A-4I+A^{-1}=O$. So $A^{-1}=4I-A=\\begin{bmatrix}4&0\\\\0&4\\end{bmatrix}-\\begin{bmatrix}2&3\\\\1&2\\end{bmatrix}=\\begin{bmatrix}2&-3\\\\-1&2\\end{bmatrix}$. Check: $AA^{-1}=\\begin{bmatrix}4-3&-6+6\\\\2-2&-3+4\\end{bmatrix}=I$.",
+      "keywords": [
+        "A^2 computed",
+        "A^2-4A+I=O",
+        "multiply by A^{-1}",
+        "A^{-1}=4I-A"
+      ]
+    },
+    {
+      "id": "board-mat-determinants-016",
+      "q": "Solve the following system of equations by the matrix method: $2x+5y=1$, $3x+2y=7$.",
+      "marks": 4,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "Write the system as $AX=B$, where $A=\\begin{bmatrix}2&5\\\\3&2\\end{bmatrix}$, $X=\\begin{bmatrix}x\\\\y\\end{bmatrix}$ and $B=\\begin{bmatrix}1\\\\7\\end{bmatrix}$. $|A|=4-15=-11\\neq0$, so $A^{-1}$ exists and the solution is unique. $\\operatorname{adj}A=\\begin{bmatrix}2&-5\\\\-3&2\\end{bmatrix}$, so $A^{-1}=-\\dfrac{1}{11}\\begin{bmatrix}2&-5\\\\-3&2\\end{bmatrix}$. $X=A^{-1}B=-\\dfrac{1}{11}\\begin{bmatrix}2-35\\\\-3+14\\end{bmatrix}=-\\dfrac{1}{11}\\begin{bmatrix}-33\\\\11\\end{bmatrix}=\\begin{bmatrix}3\\\\-1\\end{bmatrix}$. Hence $x=3$, $y=-1$. Check: $2(3)+5(-1)=1$ and $3(3)+2(-1)=7$.",
+      "keywords": [
+        "AX=B",
+        "|A|=-11",
+        "adj A",
+        "X=A^{-1}B",
+        "x=3, y=-1"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-mat-determinants-b01",
+      "q": "If $A$ is a square matrix of order $3$ and $|A|=5$, then the value of $|2A|$ is ______.",
+      "answer": "$40$"
+    },
+    {
+      "id": "board-mat-determinants-b02",
+      "q": "The value of the determinant $\\begin{vmatrix}4&3\\\\2&5\\end{vmatrix}$ is ______.",
+      "answer": "$14$"
+    },
+    {
+      "id": "board-mat-determinants-b03",
+      "q": "If the matrix $\\begin{bmatrix}x&4\\\\3&6\\end{bmatrix}$ is singular, then the value of $x$ is ______.",
+      "answer": "$2$"
+    },
+    {
+      "id": "board-mat-determinants-b04",
+      "q": "If $A$ and $B$ are square matrices of the same order with $|A|=3$ and $|B|=-5$, then the value of $|AB|$ is ______.",
+      "answer": "$-15$"
     }
   ]
 }

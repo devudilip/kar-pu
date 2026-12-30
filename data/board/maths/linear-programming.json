@@ -165,6 +165,73 @@
         "half-plane check",
         "minimum 7"
       ]
+    },
+    {
+      "id": "board-mat-linear-programming-013",
+      "q": "Solve the following linear programming problem graphically: minimise and maximise $Z=3x+9y$ subject to $x+3y\\le60$, $x+y\\ge10$, $x\\le y$, $x\\ge0$, $y\\ge0$.",
+      "marks": 6,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "Draw the lines $x+3y=60$ through $(60,0)$ and $(0,20)$, $x+y=10$ through $(10,0)$ and $(0,10)$, and $x=y$ through $(0,0)$ and $(15,15)$. The feasible region lies on or below $x+3y=60$, on or above $x+y=10$, on or above $x=y$, and in the first quadrant. It is bounded. Corner points: $x=y$ and $x+y=10$ meet at $(5,5)$. $x=y$ and $x+3y=60$ meet at $(15,15)$. The y-axis meets the other two lines at $(0,10)$ and $(0,20)$. Values of $Z=3x+9y$: at $(0,10)$, $Z=90$. At $(5,5)$, $Z=60$. At $(15,15)$, $Z=180$. At $(0,20)$, $Z=180$. The minimum value of $Z$ is $60$ at $(5,5)$. The maximum value of $Z$ is $180$. It occurs at $(15,15)$ and $(0,20)$, and so at every point of the line segment joining them.",
+      "keywords": [
+        "lines drawn",
+        "bounded feasible region",
+        "corner points (0,10), (5,5), (15,15), (0,20)",
+        "minimum 60 at (5,5)",
+        "maximum 180 on a segment"
+      ]
+    },
+    {
+      "id": "board-mat-linear-programming-014",
+      "q": "Solve the following linear programming problem graphically: maximise $Z=3x+2y$ subject to $x+2y\\le10$, $3x+y\\le15$, $x\\ge0$, $y\\ge0$.",
+      "marks": 6,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "Draw the line $x+2y=10$ through $(10,0)$ and $(0,5)$, and the line $3x+y=15$ through $(5,0)$ and $(0,15)$. The origin satisfies both inequalities, so the feasible region is on the origin side of both lines in the first quadrant. It is bounded. To find where the lines meet, put $y=15-3x$ in $x+2y=10$: $x+30-6x=10$, so $x=4$ and $y=3$. The corner points are $(0,0)$, $(5,0)$, $(4,3)$ and $(0,5)$. Values of $Z=3x+2y$: at $(0,0)$, $Z=0$. At $(5,0)$, $Z=15$. At $(4,3)$, $Z=12+6=18$. At $(0,5)$, $Z=10$. Hence the maximum value of $Z$ is $18$ at $(4,3)$.",
+      "keywords": [
+        "lines drawn",
+        "feasible region",
+        "intersection (4,3)",
+        "Z at corner points",
+        "maximum 18"
+      ]
+    },
+    {
+      "id": "board-mat-linear-programming-015",
+      "q": "Solve the following linear programming problem graphically: minimise and maximise $Z=5x+10y$ subject to $x+2y\\le120$, $x+y\\ge60$, $x-2y\\ge0$, $x\\ge0$, $y\\ge0$.",
+      "marks": 6,
+      "type": "numerical",
+      "frequency": "very often",
+      "answer": "Draw the lines $x+2y=120$ through $(120,0)$ and $(0,60)$, $x+y=60$ through $(60,0)$ and $(0,60)$, and $x-2y=0$ through $(0,0)$ and $(60,30)$. The feasible region lies on or below $x+2y=120$, on or above $x+y=60$, on or below $x=2y$, and in the first quadrant. It is bounded. Corner points: $x=2y$ and $x+y=60$ give $3y=60$, so the point is $(40,20)$. $x=2y$ and $x+2y=120$ give $4y=120$, so the point is $(60,30)$. The x-axis meets the other two lines at $(60,0)$ and $(120,0)$. Values of $Z=5x+10y$: at $(60,0)$, $Z=300$. At $(120,0)$, $Z=600$. At $(60,30)$, $Z=300+300=600$. At $(40,20)$, $Z=200+200=400$. The minimum value of $Z$ is $300$ at $(60,0)$. The maximum value of $Z$ is $600$. It occurs at $(120,0)$ and $(60,30)$, and so at every point of the line segment joining them.",
+      "keywords": [
+        "lines drawn",
+        "bounded feasible region",
+        "corner points (60,0), (120,0), (60,30), (40,20)",
+        "minimum 300 at (60,0)",
+        "maximum 600 on a segment"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-mat-linear-programming-b01",
+      "q": "If the corner points of a bounded feasible region are $(0,0)$, $(4,0)$ and $(0,3)$, then the maximum value of $Z=2x+5y$ is ______.",
+      "answer": "$15$"
+    },
+    {
+      "id": "board-mat-linear-programming-b02",
+      "q": "The x-coordinate of the corner point where the lines $x+y=7$ and $x-y=3$ meet is ______.",
+      "answer": "$5$"
+    },
+    {
+      "id": "board-mat-linear-programming-b03",
+      "q": "If the corner points of a bounded feasible region are $(4,0)$, $(2,1)$ and $(0,5)$, then the minimum value of $Z=3x+2y$ is ______.",
+      "answer": "$8$"
+    },
+    {
+      "id": "board-mat-linear-programming-b04",
+      "q": "The number of corner points of the feasible region given by $x+y\\le6$, $x\\ge0$, $y\\ge0$ is ______.",
+      "answer": "$3$"
     }
   ]
 }

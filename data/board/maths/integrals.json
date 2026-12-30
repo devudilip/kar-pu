@@ -196,6 +196,73 @@
         "t=cos x with limits",
         "pi^2/4"
       ]
+    },
+    {
+      "id": "board-mat-integrals-016",
+      "q": "Prove that $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$ and hence evaluate $\\displaystyle\\int_0^{\\pi/4}\\log(1+\\tan x)\\,dx$.",
+      "marks": 6,
+      "type": "derivation",
+      "frequency": "very often",
+      "answer": "Proof: In $\\displaystyle\\int_0^a f(x)\\,dx$ put $x=a-t$, so $dx=-dt$. When $x=0$, $t=a$. When $x=a$, $t=0$. So $\\displaystyle\\int_0^a f(x)\\,dx=-\\int_a^0 f(a-t)\\,dt=\\int_0^a f(a-t)\\,dt=\\int_0^a f(a-x)\\,dx$. Hence proved. Evaluation: Let $I=\\displaystyle\\int_0^{\\pi/4}\\log(1+\\tan x)\\,dx$. By the property, $I=\\displaystyle\\int_0^{\\pi/4}\\log\\left[1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right]dx$. Now $1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=1+\\dfrac{1-\\tan x}{1+\\tan x}=\\dfrac{2}{1+\\tan x}$. So $I=\\displaystyle\\int_0^{\\pi/4}\\left[\\log2-\\log(1+\\tan x)\\right]dx=\\dfrac{\\pi}{4}\\log2-I$. Then $2I=\\dfrac{\\pi}{4}\\log2$. Hence $I=\\dfrac{\\pi}{8}\\log2$.",
+      "keywords": [
+        "substitution x=a-t",
+        "change of limits",
+        "tan(pi/4 - x) formula",
+        "2I=(pi/4) log 2",
+        "I=(pi/8) log 2"
+      ]
+    },
+    {
+      "id": "board-mat-integrals-017",
+      "q": "Prove that $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=\\begin{cases}2\\displaystyle\\int_0^a f(x)\\,dx,&\\text{if } f \\text{ is even}\\\\0,&\\text{if } f \\text{ is odd}\\end{cases}$ and hence evaluate $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}(x^3+x\\cos x+1)\\,dx$.",
+      "marks": 6,
+      "type": "derivation",
+      "frequency": "very often",
+      "answer": "Proof: $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=\\int_{-a}^{0}f(x)\\,dx+\\int_0^a f(x)\\,dx$. In the first integral on the right put $x=-t$, so $dx=-dt$. When $x=-a$, $t=a$. When $x=0$, $t=0$. So $\\displaystyle\\int_{-a}^{0}f(x)\\,dx=-\\int_a^0 f(-t)\\,dt=\\int_0^a f(-x)\\,dx$. Hence $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=\\int_0^a f(-x)\\,dx+\\int_0^a f(x)\\,dx$. If $f$ is even, $f(-x)=f(x)$, so the value is $2\\displaystyle\\int_0^a f(x)\\,dx$. If $f$ is odd, $f(-x)=-f(x)$, so the value is $0$. Hence proved. Evaluation: Let $g(x)=x^3+x\\cos x$. Then $g(-x)=-x^3-x\\cos x=-g(x)$, so $g$ is odd and $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}g(x)\\,dx=0$. The constant function $1$ is even, so $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}1\\,dx=2\\int_0^{\\pi/2}1\\,dx=2\\cdot\\dfrac{\\pi}{2}=\\pi$. Hence the given integral $=0+\\pi=\\pi$.",
+      "keywords": [
+        "split at 0",
+        "substitution x=-t",
+        "even: f(-x)=f(x)",
+        "odd: f(-x)=-f(x)",
+        "value pi"
+      ]
+    },
+    {
+      "id": "board-mat-integrals-018",
+      "q": "Prove that $\\displaystyle\\int_a^b f(x)\\,dx=\\int_a^c f(x)\\,dx+\\int_c^b f(x)\\,dx$, where $a\\lt c\\lt b$, and hence evaluate $\\displaystyle\\int_{-5}^{5}|x+2|\\,dx$.",
+      "marks": 6,
+      "type": "derivation",
+      "frequency": "often",
+      "answer": "Proof: Let $F$ be an antiderivative of $f$. By the second fundamental theorem of calculus, $\\displaystyle\\int_a^b f(x)\\,dx=F(b)-F(a)$. Also $\\displaystyle\\int_a^c f(x)\\,dx=F(c)-F(a)$ and $\\displaystyle\\int_c^b f(x)\\,dx=F(b)-F(c)$. Adding the last two, $\\displaystyle\\int_a^c f(x)\\,dx+\\int_c^b f(x)\\,dx=F(b)-F(a)=\\int_a^b f(x)\\,dx$. Hence proved. Evaluation: $|x+2|=-(x+2)$ when $x\\le-2$ and $|x+2|=x+2$ when $x\\ge-2$. So $\\displaystyle\\int_{-5}^{5}|x+2|\\,dx=-\\int_{-5}^{-2}(x+2)\\,dx+\\int_{-2}^{5}(x+2)\\,dx$. First part: $-\\left[\\dfrac{(x+2)^2}{2}\\right]_{-5}^{-2}=-\\left(0-\\dfrac92\\right)=\\dfrac92$. Second part: $\\left[\\dfrac{(x+2)^2}{2}\\right]_{-2}^{5}=\\dfrac{49}{2}-0=\\dfrac{49}{2}$. Hence the integral $=\\dfrac92+\\dfrac{49}{2}=\\dfrac{58}{2}=29$.",
+      "keywords": [
+        "antiderivative F",
+        "F(b)-F(a)",
+        "split at x=-2",
+        "9/2 + 49/2",
+        "29"
+      ]
+    }
+  ],
+  "blanks": [
+    {
+      "id": "board-mat-integrals-b01",
+      "q": "The value of $\\displaystyle\\int_0^2 3x^2\\,dx$ is ______.",
+      "answer": "$8$"
+    },
+    {
+      "id": "board-mat-integrals-b02",
+      "q": "The value of $\\displaystyle\\int_{-2}^{2}x^5\\,dx$ is ______.",
+      "answer": "$0$"
+    },
+    {
+      "id": "board-mat-integrals-b03",
+      "q": "The value of $\\displaystyle\\int_0^{\\pi/4}\\sec^2x\\,dx$ is ______.",
+      "answer": "$1$"
+    },
+    {
+      "id": "board-mat-integrals-b04",
+      "q": "The value of $\\displaystyle\\int_0^{\\pi}\\sin x\\,dx$ is ______.",
+      "answer": "$2$"
     }
   ]
 }
