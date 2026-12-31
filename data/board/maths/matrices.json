@@ -226,6 +226,45 @@
         "March 2025 Exam 1",
         "2025 Exam 3"
       ]
+    },
+    {
+      "id": "board-mat-matrices-016",
+      "q": "If $A = \\begin{bmatrix} 0 & 6 & 7 \\\\ -6 & 0 & 8 \\\\ 7 & -8 & 0 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 2 \\\\ 1 & 2 & 0 \\end{bmatrix}$ and $C = \\begin{bmatrix} 2 \\\\ -2 \\\\ 3 \\end{bmatrix}$, then calculate $AC$, $BC$ and $(A + B)C$. Also verify that $(A + B)C = AC + BC$.",
+      "marks": 5,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Step 1: Add the matching elements of $A$ and $B$.\n$A + B = \\begin{bmatrix} 0+0 & 6+1 & 7+1 \\\\ -6+1 & 0+0 & 8+2 \\\\ 7+1 & -8+2 & 0+0 \\end{bmatrix} = \\begin{bmatrix} 0 & 7 & 8 \\\\ -5 & 0 & 10 \\\\ 8 & -6 & 0 \\end{bmatrix}$\nStep 2: Multiply each row of $A + B$ with the column $C$.\n$(A + B)C = \\begin{bmatrix} 0 - 14 + 24 \\\\ -10 + 0 + 30 \\\\ 16 + 12 + 0 \\end{bmatrix} = \\begin{bmatrix} 10 \\\\ 20 \\\\ 28 \\end{bmatrix}$\nStep 3: Multiply each row of $A$ with the column $C$.\n$AC = \\begin{bmatrix} 0 - 12 + 21 \\\\ -12 + 0 + 24 \\\\ 14 + 16 + 0 \\end{bmatrix} = \\begin{bmatrix} 9 \\\\ 12 \\\\ 30 \\end{bmatrix}$\nStep 4: Multiply each row of $B$ with the column $C$.\n$BC = \\begin{bmatrix} 0 - 2 + 3 \\\\ 2 + 0 + 6 \\\\ 2 - 4 + 0 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 8 \\\\ -2 \\end{bmatrix}$\nStep 5: Add $AC$ and $BC$.\n$AC + BC = \\begin{bmatrix} 9 + 1 \\\\ 12 + 8 \\\\ 30 - 2 \\end{bmatrix} = \\begin{bmatrix} 10 \\\\ 20 \\\\ 28 \\end{bmatrix}$\nThe results of Step 2 and Step 5 are equal.\nHence $(A + B)C = AC + BC$ is verified.",
+      "keywords": [
+        "$A + B$",
+        "$(A + B)C$",
+        "$AC$",
+        "$BC$",
+        "$AC + BC$",
+        "row by column multiplication",
+        "$(A + B)C = AC + BC$ verified"
+      ],
+      "asked": [
+        "2025 Exam 2",
+        "2025 Exam 3"
+      ]
+    },
+    {
+      "id": "board-mat-matrices-017",
+      "q": "If $A = \\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha \\\\ \\sin\\alpha & \\cos\\alpha \\end{bmatrix}$, $I = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$ and $A + A' = I$, find the value of $\\alpha$.",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Change rows into columns to get the transpose: $A' = \\begin{bmatrix} \\cos\\alpha & \\sin\\alpha \\\\ -\\sin\\alpha & \\cos\\alpha \\end{bmatrix}$\nAdd the two matrices. The $\\sin\\alpha$ terms cancel: $A + A' = \\begin{bmatrix} 2\\cos\\alpha & 0 \\\\ 0 & 2\\cos\\alpha \\end{bmatrix}$\nGiven $A + A' = I$, so $\\begin{bmatrix} 2\\cos\\alpha & 0 \\\\ 0 & 2\\cos\\alpha \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\nCompare the matching elements: $2\\cos\\alpha = 1$\nSo $\\cos\\alpha = \\dfrac{1}{2}$\nTherefore $\\alpha = \\dfrac{\\pi}{3}$",
+      "keywords": [
+        "transpose of A",
+        "A + A' = I",
+        "equality of matrices",
+        "2 cos alpha = 1",
+        "alpha = pi/3"
+      ],
+      "asked": [
+        "2025 Exam 3"
+      ]
     }
   ],
   "blanks": [

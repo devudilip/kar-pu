@@ -172,6 +172,25 @@
         "dot product",
         "Cartesian form"
       ]
+    },
+    {
+      "id": "board-mat-three-d-geometry-013",
+      "q": "Find the distance between the lines $\\vec{r} = \\hat{i} + 2\\hat{j} - 4\\hat{k} + \\lambda(2\\hat{i} + 3\\hat{j} + 6\\hat{k})$ and $\\vec{r} = 3\\hat{i} + 3\\hat{j} - 5\\hat{k} + \\mu(2\\hat{i} + 3\\hat{j} + 6\\hat{k})$.",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Both lines have the same direction vector $\\vec{b} = 2\\hat{i} + 3\\hat{j} + 6\\hat{k}$, so they are parallel.\nHere $\\vec{a_1} = \\hat{i} + 2\\hat{j} - 4\\hat{k}$ and $\\vec{a_2} = 3\\hat{i} + 3\\hat{j} - 5\\hat{k}$.\nFormula: $d = \\dfrac{|(\\vec{a_2} - \\vec{a_1}) \\times \\vec{b}|}{|\\vec{b}|}$.\n$\\vec{a_2} - \\vec{a_1} = 2\\hat{i} + \\hat{j} - \\hat{k}$.\n$|\\vec{b}| = \\sqrt{2^2 + 3^2 + 6^2} = \\sqrt{49} = 7$.\n$(\\vec{a_2} - \\vec{a_1}) \\times \\vec{b} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 2 & 1 & -1 \\\\ 2 & 3 & 6 \\end{vmatrix}$\n$= \\hat{i}(6 + 3) - \\hat{j}(12 + 2) + \\hat{k}(6 - 2) = 9\\hat{i} - 14\\hat{j} + 4\\hat{k}$.\nIts magnitude is $\\sqrt{9^2 + (-14)^2 + 4^2} = \\sqrt{81 + 196 + 16} = \\sqrt{293}$.\nDistance $d = \\dfrac{\\sqrt{293}}{7}$ units.",
+      "keywords": [
+        "parallel lines",
+        "a2 - a1 = 2i + j - k",
+        "|b| = 7",
+        "cross product 9i - 14j + 4k",
+        "distance formula for parallel lines",
+        "root 293 / 7 units"
+      ],
+      "asked": [
+        "2026 Exam 2"
+      ]
     }
   ],
   "blanks": [

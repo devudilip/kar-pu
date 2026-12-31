@@ -172,6 +172,43 @@
         "determinant",
         "volume = 7"
       ]
+    },
+    {
+      "id": "board-mat-vector-algebra-013",
+      "q": "Find the projection of the vector $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 2\\hat{k}$ on the vector $\\vec{b} = \\hat{i} + 2\\hat{j} + \\hat{k}$.",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Formula: projection of $\\vec{a}$ on $\\vec{b} = \\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$\nDot product: $\\vec{a}\\cdot\\vec{b} = (2)(1) + (3)(2) + (2)(1) = 2 + 6 + 2 = 10$\nMagnitude of $\\vec{b}$: $|\\vec{b}| = \\sqrt{1^2 + 2^2 + 1^2} = \\sqrt{6}$\nProjection of $\\vec{a}$ on $\\vec{b} = \\dfrac{10}{\\sqrt{6}}$\nThis can also be written as $\\dfrac{5\\sqrt{6}}{3}$",
+      "keywords": [
+        "projection formula",
+        "dot product a.b = 10",
+        "magnitude of b = root 6",
+        "divide by |b|",
+        "10/root 6"
+      ],
+      "asked": [
+        "March 2026 Exam 1"
+      ]
+    },
+    {
+      "id": "board-mat-vector-algebra-014",
+      "q": "Show that the position vector of the point P, which divides the line joining the points A and B having position vectors $\\vec{a}$ and $\\vec{b}$ internally in the ratio $m:n$, is $\\dfrac{m\\vec{b}+n\\vec{a}}{m+n}$.",
+      "marks": 3,
+      "type": "derivation",
+      "frequency": "sometimes",
+      "answer": "Diagram: Draw triangle OAB with O as the origin. Mark a point P on the side AB, between A and B. Join OP. Draw arrows for $\\overrightarrow{OA}$, $\\overrightarrow{OB}$ and $\\overrightarrow{OP}$ and label them $\\vec{a}$, $\\vec{b}$ and $\\vec{r}$. Write $m$ on the part AP and $n$ on the part PB.\nLet $\\overrightarrow{OA} = \\vec{a}$, $\\overrightarrow{OB} = \\vec{b}$ and $\\overrightarrow{OP} = \\vec{r}$.\nP divides AB internally in the ratio $m:n$, so $\\dfrac{AP}{PB} = \\dfrac{m}{n}$.\n$\\overrightarrow{AP}$ and $\\overrightarrow{PB}$ have the same direction, so $m\\,\\overrightarrow{PB} = n\\,\\overrightarrow{AP}$.\nFrom the triangles OPB and OAP, $\\overrightarrow{PB} = \\overrightarrow{OB} - \\overrightarrow{OP} = \\vec{b} - \\vec{r}$ and $\\overrightarrow{AP} = \\overrightarrow{OP} - \\overrightarrow{OA} = \\vec{r} - \\vec{a}$.\nSubstitute: $m(\\vec{b} - \\vec{r}) = n(\\vec{r} - \\vec{a})$.\n$m\\vec{b} - m\\vec{r} = n\\vec{r} - n\\vec{a}$.\n$m\\vec{b} + n\\vec{a} = (m + n)\\vec{r}$.\nSo $\\overrightarrow{OP} = \\vec{r} = \\dfrac{m\\vec{b} + n\\vec{a}}{m + n}$. Hence proved.",
+      "keywords": [
+        "triangle OAB with P on AB",
+        "AP/PB = m/n",
+        "m PB = n AP",
+        "PB = b - r",
+        "AP = r - a",
+        "r = (mb + na)/(m + n)"
+      ],
+      "asked": [
+        "2026 Exam 2"
+      ]
     }
   ],
   "blanks": [

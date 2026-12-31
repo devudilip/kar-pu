@@ -257,6 +257,114 @@
         "9/2 + 49/2",
         "29"
       ]
+    },
+    {
+      "id": "board-mat-integrals-019",
+      "q": "Find $\\displaystyle\\int \\dfrac{1}{x + x\\log x}\\,dx$.",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Let $I = \\displaystyle\\int \\dfrac{1}{x + x\\log x}\\,dx$\nTake $x$ common in the denominator: $I = \\displaystyle\\int \\dfrac{1}{x(1 + \\log x)}\\,dx$\nPut $1 + \\log x = t$\nDifferentiate: $\\dfrac{1}{x}\\,dx = dt$\nSubstitute: $I = \\displaystyle\\int \\dfrac{1}{t}\\,dt = \\log|t| + c$\nPut back $t = 1 + \\log x$: $I = \\log|1 + \\log x| + c$",
+      "keywords": [
+        "take x common",
+        "put 1 + log x = t",
+        "(1/x) dx = dt",
+        "integral of 1/t is log|t|",
+        "log|1 + log x| + c"
+      ],
+      "asked": [
+        "March 2026 Exam 1"
+      ]
+    },
+    {
+      "id": "board-mat-integrals-020",
+      "q": "Find $\\displaystyle\\int \\dfrac{\\sin(\\tan^{-1}x)}{1+x^2}\\,dx$.",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Let $I = \\displaystyle\\int \\dfrac{\\sin(\\tan^{-1}x)}{1+x^2}\\,dx$.\nPut $\\tan^{-1}x = t$.\nDifferentiate both sides: $\\dfrac{1}{1+x^2}\\,dx = dt$.\nSo $I = \\displaystyle\\int \\sin t\\,dt = -\\cos t + C$.\nPut back $t = \\tan^{-1}x$.\n$\\displaystyle\\int \\dfrac{\\sin(\\tan^{-1}x)}{1+x^2}\\,dx = -\\cos(\\tan^{-1}x) + C$, where $C$ is the constant of integration.",
+      "keywords": [
+        "substitution tan inverse x = t",
+        "dx/(1+x^2) = dt",
+        "integral of sin t is -cos t",
+        "-cos(tan inverse x) + C",
+        "constant of integration"
+      ],
+      "asked": [
+        "2026 Exam 2"
+      ]
+    },
+    {
+      "id": "board-mat-integrals-021",
+      "q": "Find $\\int \\cot x \\cdot \\log(\\sin x)\\,dx$.",
+      "marks": 2,
+      "type": "short-answer",
+      "frequency": "sometimes",
+      "answer": "Let $I = \\int \\cot x \\cdot \\log(\\sin x)\\,dx$.\nPut $\\log(\\sin x) = t$.\nDifferentiate both sides: $\\dfrac{1}{\\sin x}\\cdot \\cos x\\,dx = dt$, so $\\cot x\\,dx = dt$.\nSubstitute in the integral: $I = \\int t\\,dt$.\nIntegrate: $I = \\dfrac{t^2}{2} + C$.\nPut back $t = \\log(\\sin x)$: $I = \\dfrac{[\\log(\\sin x)]^2}{2} + C$.",
+      "keywords": [
+        "put log(sin x) = t",
+        "cot x dx = dt",
+        "integral of t dt",
+        "t squared by 2",
+        "constant of integration C"
+      ],
+      "asked": [
+        "March 2025 Exam 1"
+      ]
+    },
+    {
+      "id": "board-mat-integrals-022",
+      "q": "Find the integral of $\\dfrac{1}{x^2+a^2}$ with respect to $x$.",
+      "marks": 3,
+      "type": "derivation",
+      "frequency": "sometimes",
+      "answer": "Let $I = \\int \\dfrac{dx}{x^2+a^2}$, where $a \\neq 0$.\nPut $x = a\\tan\\theta$. Then $\\theta = \\tan^{-1}\\left(\\dfrac{x}{a}\\right)$ and $dx = a\\sec^2\\theta\\,d\\theta$.\nSubstitute: $I = \\int \\dfrac{a\\sec^2\\theta\\,d\\theta}{a^2\\tan^2\\theta + a^2} = \\int \\dfrac{a\\sec^2\\theta\\,d\\theta}{a^2(\\tan^2\\theta + 1)}$.\nUse $1 + \\tan^2\\theta = \\sec^2\\theta$: $I = \\int \\dfrac{a\\sec^2\\theta\\,d\\theta}{a^2\\sec^2\\theta}$.\nCancel $a\\sec^2\\theta$: $I = \\dfrac{1}{a}\\int 1\\,d\\theta = \\dfrac{1}{a}\\,\\theta + C$.\nPut back $\\theta = \\tan^{-1}\\left(\\dfrac{x}{a}\\right)$.\nSo $\\int \\dfrac{dx}{x^2+a^2} = \\dfrac{1}{a}\\tan^{-1}\\left(\\dfrac{x}{a}\\right) + C$.",
+      "keywords": [
+        "x = a tan theta",
+        "dx = a sec^2 theta d theta",
+        "1 + tan^2 theta = sec^2 theta",
+        "(1/a) theta + C",
+        "(1/a) tan inverse (x/a) + C"
+      ],
+      "asked": [
+        "March 2025 Exam 1"
+      ]
+    },
+    {
+      "id": "board-mat-integrals-023",
+      "q": "Evaluate $\\displaystyle\\int \\dfrac{x^3 - x^2 + x - 1}{x - 1}\\,dx$.",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Factorise the numerator by taking terms in pairs: $x^3 - x^2 + x - 1 = x^2(x - 1) + 1(x - 1) = (x - 1)(x^2 + 1)$\nCancel the common factor $(x - 1)$, where $x \\neq 1$: $\\dfrac{x^3 - x^2 + x - 1}{x - 1} = x^2 + 1$\nSo $\\displaystyle\\int \\dfrac{x^3 - x^2 + x - 1}{x - 1}\\,dx = \\int (x^2 + 1)\\,dx$\nIntegrate each term: $\\displaystyle\\int x^2\\,dx = \\dfrac{x^3}{3}$ and $\\displaystyle\\int 1\\,dx = x$\nAnswer: $\\dfrac{x^3}{3} + x + C$, where $C$ is the constant of integration.",
+      "keywords": [
+        "factorise numerator",
+        "cancel $(x - 1)$",
+        "$\\int (x^2 + 1)\\,dx$",
+        "$\\dfrac{x^3}{3} + x + C$",
+        "constant of integration"
+      ],
+      "asked": [
+        "2025 Exam 2"
+      ]
+    },
+    {
+      "id": "board-mat-integrals-024",
+      "q": "Evaluate: $\\displaystyle\\int \\dfrac{x^3 \\tan^{-1}(x^4)}{1 + x^8}\\,dx$",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Let $I = \\displaystyle\\int \\dfrac{x^3 \\tan^{-1}(x^4)}{1 + x^8}\\,dx$\nPut $\\tan^{-1}(x^4) = t$\nDifferentiate, using $(x^4)^2 = x^8$: $\\dfrac{1}{1 + x^8} \\cdot 4x^3\\,dx = dt$\nSo $\\dfrac{x^3}{1 + x^8}\\,dx = \\dfrac{dt}{4}$\nSubstitute: $I = \\dfrac{1}{4}\\displaystyle\\int t\\,dt$\nIntegrate: $I = \\dfrac{1}{4} \\cdot \\dfrac{t^2}{2} + C = \\dfrac{t^2}{8} + C$\nPut back $t = \\tan^{-1}(x^4)$: $I = \\dfrac{\\left(\\tan^{-1}(x^4)\\right)^2}{8} + C$",
+      "keywords": [
+        "substitution",
+        "put tan inverse x^4 = t",
+        "4x^3/(1 + x^8) dx = dt",
+        "t^2/8",
+        "constant of integration C"
+      ],
+      "asked": [
+        "2025 Exam 3"
+      ]
     }
   ],
   "blanks": [

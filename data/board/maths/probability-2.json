@@ -172,6 +172,43 @@
         "number of arrangements",
         "final formula"
       ]
+    },
+    {
+      "id": "board-mat-probability-2-013",
+      "q": "Two balls are drawn at random with replacement from a box containing 10 black and 8 red balls. Find the probability that the first ball is black and the second ball is red.",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Total number of balls $= 10 + 8 = 18$.\nLet $E$ be the event that the first ball is black, and $F$ the event that the second ball is red.\n$P(E) = \\dfrac{10}{18} = \\dfrac{5}{9}$.\nThe first ball is put back, so the box again has 18 balls with 8 red.\n$P(F|E) = \\dfrac{8}{18} = \\dfrac{4}{9}$.\n$P(E \\cap F) = P(E) \\times P(F|E) = \\dfrac{5}{9} \\times \\dfrac{4}{9} = \\dfrac{20}{81}$.\nThe required probability is $\\dfrac{20}{81}$.",
+      "keywords": [
+        "with replacement",
+        "P(E) = 5/9",
+        "P(F|E) = 4/9",
+        "multiplication rule",
+        "20/81"
+      ],
+      "asked": [
+        "2026 Exam 2"
+      ]
+    },
+    {
+      "id": "board-mat-probability-2-014",
+      "q": "An unbiased die is thrown twice. Let A be the event 'odd number on the first throw' and B be the event 'odd number on the second throw'. Check the independence of the events A and B.",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Total number of outcomes when a die is thrown twice: $n(S) = 6 \\times 6 = 36$\nA: the first throw is 1, 3 or 5 and the second throw is any number, so $n(A) = 3 \\times 6 = 18$\n$P(A) = \\dfrac{18}{36} = \\dfrac{1}{2}$\nB: the first throw is any number and the second throw is 1, 3 or 5, so $n(B) = 6 \\times 3 = 18$\n$P(B) = \\dfrac{18}{36} = \\dfrac{1}{2}$\n$A \\cap B$: both throws are odd, so $n(A \\cap B) = 3 \\times 3 = 9$\n$P(A \\cap B) = \\dfrac{9}{36} = \\dfrac{1}{4}$\nNow $P(A) \\cdot P(B) = \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{4}$\nSo $P(A \\cap B) = P(A) \\cdot P(B)$\nTherefore A and B are independent events.",
+      "keywords": [
+        "n(S) = 36",
+        "P(A) = 1/2",
+        "P(B) = 1/2",
+        "P(A and B) = 9/36 = 1/4",
+        "P(A and B) = P(A) P(B)",
+        "independent events"
+      ],
+      "asked": [
+        "2025 Exam 3"
+      ]
     }
   ],
   "blanks": [

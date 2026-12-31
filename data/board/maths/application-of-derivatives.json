@@ -217,6 +217,44 @@
         "second derivative positive",
         "lengths of both pieces"
       ]
+    },
+    {
+      "id": "board-mat-application-of-derivatives-016",
+      "q": "Find two numbers whose sum is 24 and whose product is as large as possible.",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Let the two numbers be $x$ and $y$.\nGiven $x + y = 24$, so $y = 24 - x$.\nProduct: $f(x) = xy = x(24 - x) = 24x - x^2$.\nDifferentiate: $f'(x) = 24 - 2x$.\nDifferentiate again: $f''(x) = -2$.\nFor a maximum, $f'(x) = 0$, so $24 - 2x = 0$ and $x = 12$.\nAt $x = 12$, $f''(12) = -2 < 0$, so the product is maximum at $x = 12$.\nThen $y = 24 - 12 = 12$.\nThe two numbers are 12 and 12 (their product is 144).",
+      "keywords": [
+        "x + y = 24",
+        "f(x) = x(24 - x)",
+        "f'(x) = 24 - 2x",
+        "f''(x) = -2 < 0",
+        "maximum",
+        "x = 12 and y = 12"
+      ],
+      "asked": [
+        "2026 Exam 2"
+      ]
+    },
+    {
+      "id": "board-mat-application-of-derivatives-017",
+      "q": "A man of height 2 metres walks at a uniform speed of 5 km/hr away from a lamp post which is 6 metres high. Find the rate at which the length of his shadow increases.",
+      "marks": 3,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Diagram: Draw a right angled triangle $ABE$ with the right angle at $B$. $AB$ is the vertical lamp post, marked 6 m. $BE$ is the ground. $AE$ is the light ray from the lamp to the tip of the shadow $E$.\nDiagram: Between $B$ and $E$ draw a vertical line $CD$ for the man, marked 2 m, with his head $C$ on $AE$ and his feet $D$ on $BE$. Mark $BD = x$ and $DE = y$.\nLet $x$ be the distance of the man from the lamp post and $y$ be the length of his shadow at time $t$.\nGiven: $\\dfrac{dx}{dt} = 5$ km/hr. To find: $\\dfrac{dy}{dt}$.\nTriangles $ABE$ and $CDE$ are similar, so $\\dfrac{AB}{CD} = \\dfrac{BE}{DE}$\n$\\dfrac{6}{2} = \\dfrac{x + y}{y}$\n$3y = x + y$, so $2y = x$\nDifferentiate both sides with respect to $t$: $2\\dfrac{dy}{dt} = \\dfrac{dx}{dt}$\n$\\dfrac{dy}{dt} = \\dfrac{1}{2} \\times 5 = \\dfrac{5}{2}$ km/hr\nAnswer: The length of his shadow increases at the rate of $\\dfrac{5}{2}$ km/hr, that is 2.5 km/hr.",
+      "keywords": [
+        "figure with lamp post and man",
+        "similar triangles",
+        "$\\dfrac{6}{2} = \\dfrac{x + y}{y}$",
+        "$2y = x$",
+        "differentiate with respect to $t$",
+        "$\\dfrac{5}{2}$ km/hr"
+      ],
+      "asked": [
+        "2025 Exam 2"
+      ]
     }
   ],
   "blanks": [

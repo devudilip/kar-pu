@@ -246,6 +246,43 @@
         "$\\tau_{max} = mB$",
         "0.628 N m"
       ]
+    },
+    {
+      "id": "board-phy-moving-charges-and-magnetism-017",
+      "q": "A thin long straight wire carries a current of 5 A. Calculate the magnitude of the magnetic field at a distance of 0.25 m from the wire. (Given $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{H\\,m^{-1}}$)",
+      "marks": 2,
+      "type": "numerical",
+      "frequency": "sometimes",
+      "answer": "Given: $I = 5\\ \\mathrm{A}$, $r = 0.25\\ \\mathrm{m}$\nFormula for the magnetic field due to a long straight wire: $B = \\dfrac{\\mu_0 I}{2\\pi r}$\nSubstitution: $B = \\dfrac{4\\pi \\times 10^{-7} \\times 5}{2\\pi \\times 0.25}$\nCalculation: $B = \\dfrac{2 \\times 10^{-7} \\times 5}{0.25} = \\dfrac{10 \\times 10^{-7}}{0.25}$\nAnswer: $B = 4 \\times 10^{-6}\\ \\mathrm{T}$",
+      "keywords": [
+        "long straight wire",
+        "$B = \\dfrac{\\mu_0 I}{2\\pi r}$",
+        "substitution",
+        "$4 \\times 10^{-6}\\ \\mathrm{T}$"
+      ],
+      "asked": [
+        "March 2026 Exam 1"
+      ]
+    },
+    {
+      "id": "board-phy-moving-charges-and-magnetism-018",
+      "q": "Derive an expression for the magnetic field at a point on the axis of a circular current loop.",
+      "marks": 5,
+      "type": "derivation",
+      "frequency": "sometimes",
+      "answer": "Diagram: Draw a circular loop with centre O and radius $R$, and put an arrow on it for the current $I$. Draw the axis through O as the X-axis and mark a point P on it at distance $x$ from O. Mark a small element $d\\vec{l}$ at the top of the loop and join it to P by the line $\\vec{r}$. Mark the angle $\\theta$ between $r$ and $R$. At P draw $d\\vec{B}$ perpendicular to $\\vec{r}$, and show its components $dB_x = dB\\cos\\theta$ along the axis and $dB_{\\perp}$ perpendicular to the axis.\nLet $I$ be the current in the loop, $R$ its radius and $x$ the distance OP. From the figure, $r^2 = x^2 + R^2$.\nBy Biot-Savart law, the field at P due to the element is $dB = \\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,|d\\vec{l}\\times\\vec{r}|}{r^3}$\nThe element $d\\vec{l}$ is perpendicular to $\\vec{r}$, so $|d\\vec{l}\\times\\vec{r}| = r\\,dl\\,\\sin 90^\\circ = r\\,dl$\nSo $dB = \\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl}{r^2}$ ... (1)\n$d\\vec{B}$ has two components: $dB_x$ along the axis and $dB_{\\perp}$ perpendicular to the axis.\nWhen we add over the whole loop, the perpendicular components cancel out. Only the components along the axis remain: $dB_x = dB\\cos\\theta$ ... (2)\nFrom (1) and (2), $dB_x = \\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl}{r^2}\\cos\\theta$\nFrom the figure, $\\cos\\theta = \\dfrac{R}{r}$, so $dB_x = \\dfrac{\\mu_0 I\\,dl}{4\\pi}\\dfrac{R}{r^3}$\nThe field due to the whole loop is $B = \\sum dB_x = \\dfrac{\\mu_0 I R}{4\\pi r^3}\\sum dl$\nThe sum of all elements is the circumference of the loop: $\\sum dl = 2\\pi R$\nAlso $r^3 = (x^2 + R^2)^{3/2}$\nSo $B = \\dfrac{\\mu_0}{4\\pi}\\dfrac{2\\pi I R^2}{(x^2+R^2)^{3/2}}$\n$B = \\dfrac{\\mu_0 I R^2}{2(x^2+R^2)^{3/2}}$, directed along the axis of the loop.",
+      "keywords": [
+        "labelled diagram with current and field",
+        "Biot-Savart law",
+        "perpendicular components cancel",
+        "dB cos theta along axis",
+        "cos theta = R/r",
+        "sum of dl = 2 pi R",
+        "final expression for B"
+      ],
+      "asked": [
+        "2025 Exam 3"
+      ]
     }
   ],
   "blanks": [
