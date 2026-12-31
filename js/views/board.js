@@ -2,6 +2,10 @@ import { mySubjects, syllabus, board, boardPapers as loadPapers, boardBlueprint 
 import { el, esc, math, questionHtml } from '../ui.js';
 import { BOARD_EXAM, boardPapers, niceDate, whenText, daysTo } from '../boardexam.js';
 
+const OFFICIAL = { physics: '33_PHYSICS', chemistry: '34_CHEMISTRY', maths: '35_MATHEMATICS', biology: '36_BIOLOGY' };
+// KSEAB model question papers for the 2027 exam; refresh the folder name every year
+const officialPaper = (subject, k) => `https://dpue-exam.karnataka.gov.in/kseabdpueqpue/2027MQP/${OFFICIAL[subject]}_MQP_${k}.pdf`;
+
 const WARN = `<div class="card" style="border-left:5px solid var(--warn-text, #b45309)"><div class="kicker">Please read before you use this</div>
   <ul style="margin:6px 0 0;padding-left:18px">
     <li><b>For practice only.</b> These are not official board questions or answers. They may contain mistakes.</li>
@@ -11,7 +15,7 @@ const WARN = `<div class="card" style="border-left:5px solid var(--warn-text, #b
 
 // #/board            the board exam page: dates, and board questions chapter by chapter
 // #/board/<subject>  the questions marked "asked very often" for one subject, biggest marks first
-// #/board/<subject>/paper/<n>  a full model paper in the board's pattern
+// #/board/<subject>/paper/<n>  a full practice paper in the board's pattern (ours; the official KSEAB model papers are linked, not copied)
 // #/board/<subject>/blueprint  which chapter and topic each question of the paper comes from
 export default async function boardView([subjectId, what, n]) {
   const subs = mySubjects(); const syl = await syllabus();
@@ -40,7 +44,8 @@ export default async function boardView([subjectId, what, n]) {
       </ol></div>
     ${subs.map((s) => { const chs = (syl[s.id] || []).filter((c) => c.puc === 2); const p = papers.find((x) => x.subject === s.id); return chs.length ? `
       <h2>${esc(s.name)} ${p ? `<span class="muted" style="font-weight:400;font-size:.9rem">· ${niceDate(p.date)}</span>` : ''}</h2>
-      <div class="card"><b>Model papers: ${esc(s.name)}</b><div class="muted" style="margin:2px 0 8px">Full ${BOARD_EXAM.marks[s.id]}-mark papers in the board's pattern, with answers. Keep 3 hours and write on paper.</div><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3].map((k) => `<a class="btn small" href="#/board/${s.id}/paper/${k}">Paper ${k}</a>`).join('')}</div></div>
+      <div class="card"><b>Practice papers: ${esc(s.name)}</b><div class="muted" style="margin:2px 0 8px">Full ${BOARD_EXAM.marks[s.id]}-mark papers in the board's pattern, with answers. Made by us for practice. Keep 3 hours and write on paper.</div><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3].map((k) => `<a class="btn small" href="#/board/${s.id}/paper/${k}">Paper ${k}</a>`).join('')}</div>
+        <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border)"><b>Official KSEAB model papers</b><div class="muted" style="margin:2px 0 8px">The board's own model question papers for ${BOARD_EXAM.year} (PDF, questions only, opens the board's site, needs internet).</div><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3, 4].map((k) => `<a class="btn small secondary" href="${officialPaper(s.id, k)}" target="_blank" rel="noopener">Official ${k}</a>`).join('')}</div></div></div>
       <a class="card link" href="#/board/${s.id}/blueprint"><b>Paper blueprint: ${esc(s.name)}</b><div class="muted">Which chapter and topic each question number comes from, and the marks each chapter carries.</div></a>
       <a class="card link" href="#/board/${s.id}" style="border-color:var(--primary-2)"><b>Asked very often: ${esc(s.name)}</b><div class="muted">The questions that come most in the board paper, from every chapter, with model answers.</div></a>
       <div class="card" style="padding:4px 14px">${chs.map((c, i) => `<a class="row spread" href="#/chapter/${s.id}/${c.slug}?tab=board" style="padding:10px 0;${i ? 'border-top:1px solid var(--border);' : ''}text-decoration:none;color:inherit"><span>${esc(c.title)}</span><span class="muted">→</span></a>`).join('')}</div>` : ''; }).join('')}
@@ -88,7 +93,7 @@ async function modelPaper(subject, n, chapters) {
   if (!document.head.querySelector('link[href="css/sheet.css"]')) { const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = 'css/sheet.css'; document.head.appendChild(link); }
   if (!document.getElementById('paperCss')) { const st = document.createElement('style'); st.id = 'paperCss'; st.textContent = PAPER_CSS; document.head.appendChild(st); }
   const data = await loadPapers(subject.id); const paper = data?.papers.find((p) => p.n === n);
-  if (!paper) return el(`<div><a href="#/board" class="muted">← Board exam</a><h1>Model paper</h1><div class="card empty">Could not load this paper. Connect to the internet once and open it again.</div></div>`);
+  if (!paper) return el(`<div><a href="#/board" class="muted">← Board exam</a><h1>Practice paper</h1><div class="card empty">Could not load this paper. Connect to the internet once and open it again.</div></div>`);
   const title = (slug) => chapters.find((c) => c.slug === slug)?.title || '';
   const L = 'abcd'; let no = 0;
   const ans = (inner, q) => `<details><summary class="muted" style="cursor:pointer">Answer</summary><div class="explain">${inner}${q.keywords?.length ? `<div class="muted" style="font-size:.85rem;margin-top:6px">Examiner looks for: ${q.keywords.map(esc).join(', ')}</div>` : ''}<div class="muted" style="font-size:.8rem;margin-top:4px">${esc(title(q.chapter))}</div></div></details>`;
@@ -97,7 +102,7 @@ async function modelPaper(subject, n, chapters) {
   const item = (q, s) => { no++; return `<div class="pq"><b>${no}.</b> ${body(q, s.kind)}${q.or ? `<div class="orline">OR</div><div style="margin-left:22px">${body(q.or, 'written')}</div>` : ''}</div>`; };
   const node = el(`<div class="paper">
     <a href="#/board" class="muted no-print">← Board exam</a>
-    <h1 style="margin-bottom:4px">${esc(subject.name)}: model paper ${n}</h1>
+    <h1 style="margin-bottom:4px">${esc(subject.name)}: practice paper ${n}</h1>
     <div class="row spread" style="font-weight:600;flex-wrap:wrap;gap:6px"><span>Time: 3 hours</span><span>Maximum marks: ${data.marks}</span><span>Questions: ${paper.questions}</span></div>
     <div class="card no-print" style="margin-top:10px"><b>How to use this paper</b>
       <ol style="margin:6px 0 8px;padding-left:20px"><li>Keep 3 hours free. Write the answers on paper, like the real exam.</li><li>Do not open the answers until you finish.</li><li>Then open each answer and give yourself marks for the points you wrote.</li></ol>
@@ -110,7 +115,7 @@ async function modelPaper(subject, n, chapters) {
       ${s.items.map((q) => item(q, s)).join('')}`).join('')}`).join('')}
     </div>
     <p class="muted" style="font-size:.85rem;text-align:center">Practice paper from KCET Prep (pu.sirigannada.in). Not an official board paper.</p>
-    <p class="muted no-print">Found a mistake? Use the feedback form in Settings and mention "${esc(subject.name)} model paper ${n}" with the question number.</p>
+    <p class="muted no-print">Found a mistake? Use the feedback form in Settings and mention "${esc(subject.name)} practice paper ${n}" with the question number.</p>
   </div>`);
   node.querySelector('#print').addEventListener('click', () => window.print());
   const all = node.querySelector('#showAll'); let open = false;
@@ -154,7 +159,7 @@ async function blueprint(subject, chapters) {
     <h1 style="margin-bottom:4px">Paper blueprint: ${esc(subject.name)}</h1>
     <p class="muted" style="margin:0 0 10px">2nd PUC board exam · ${papers?.marks || BOARD_EXAM.marks[subject.id]} marks · 3 hours</p>
     <div class="card" style="border-left:5px solid var(--warn-text, #b45309)"><b>This is a guide, not a promise.</b> <span class="muted">The question numbers below come from one paper: the ${esc(bp.source)}. The real paper keeps the same parts and marks, but it can take a question from a different chapter. The topic lists come from our own question bank and may have mistakes. Do not skip a chapter because of this page.</span></div>
-    <div class="row no-print" style="gap:8px;flex-wrap:wrap;margin:10px 0"><button class="btn small" id="print">Print this page</button>${[1, 2, 3].map((k) => `<a class="btn small secondary" href="#/board/${subject.id}/paper/${k}">Model paper ${k}</a>`).join('')}</div>
+    <div class="row no-print" style="gap:8px;flex-wrap:wrap;margin:10px 0"><button class="btn small" id="print">Print this page</button>${[1, 2, 3].map((k) => `<a class="btn small secondary" href="#/board/${subject.id}/paper/${k}">Practice paper ${k}</a>`).join('')}</div>
     <h2>The paper at a glance</h2>
     <div class="card scroll"><table><tr><th class="n">Part</th><th>Questions</th><th class="n">You answer</th><th class="n">Marks</th></tr>
       ${runs.map((r) => { const ans = r.pat ? r.pat.answer : r.qs.length; return `<tr><td class="n">${esc(r.part)}</td><td>${kind(r)}<div class="muted" style="font-size:.85rem">Q${r.qs[0].n}${r.qs.length > 1 ? ` to Q${r.qs.at(-1).n}` : ''}</div></td><td class="n">${ans === r.qs.length ? (ans === 1 ? '1' : `all ${ans}`) : `any ${ans} of ${r.qs.length}`}</td><td class="n">${ans * r.marks}</td></tr>`; }).join('')}

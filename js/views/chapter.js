@@ -189,7 +189,7 @@ export default async function chapterView([subject, slug], query) {
           <details style="margin-top:8px"><summary class="btn small secondary" style="display:inline-flex">Show model answer</summary><div class="explain">${q.answer}</div></details>
         </div>`).join('')}`).join('')}
       ${b.blanks?.length ? `<h2>Fill in the blanks <span class="muted" style="font-weight:400;font-size:.9rem">· ${b.blanks.length}</span></h2><div class="card">${b.blanks.map((q) => `<div style="margin:8px 0">${q.q}<details style="margin-top:4px"><summary class="muted" style="cursor:pointer">Show answer</summary><div class="explain">${q.answer}</div></details></div>`).join('')}</div>` : ''}
-      <div class="card"><b>Ready for a full paper?</b> <a href="#/board">Model papers in the board's pattern →</a></div>
+      <div class="card"><b>Ready for a full paper?</b> <a href="#/board">Practice papers in the board's pattern →</a></div>
       <p class="muted">Written in the Karnataka PU pattern by teachers with AI assistance, for practice only. Not official KEA or PU Board material. Found an error? Use the feedback form in Settings.</p>`;
     math(boardBox);
   }
