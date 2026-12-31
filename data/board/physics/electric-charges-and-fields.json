@@ -15,6 +15,10 @@
         "product of charges",
         "inverse square of distance",
         "along line joining"
+      ],
+      "asked": [
+        "2025 Exam 2",
+        "2025 Exam 3"
       ]
     },
     {
@@ -56,6 +60,12 @@
         "never intersect",
         "tangent gives direction",
         "density gives strength"
+      ],
+      "asked": [
+        "March 2026 Exam 1",
+        "March 2025 Exam 1",
+        "2025 Exam 2",
+        "2025 Exam 3"
       ]
     },
     {
@@ -70,6 +80,9 @@
         "closed surface",
         "net charge enclosed",
         "1/epsilon_0"
+      ],
+      "asked": [
+        "2026 Exam 2"
       ]
     },
     {
@@ -133,13 +146,17 @@
       "marks": 3,
       "type": "derivation",
       "frequency": "very often",
-      "answer": "A dipole of charges +q and -q, separation 2a, makes angle $\\theta$ with a uniform field $\\vec{E}$. Force on +q is $qE$ along $\\vec{E}$; force on -q is $qE$ opposite. Net force is zero but the two equal, opposite, non-collinear forces form a couple. Torque = force $\\times$ perpendicular distance $= qE \\times 2a\\sin\\theta = (q\\,2a)E\\sin\\theta$. Hence $\\tau = pE\\sin\\theta$, or in vector form $\\vec{\\tau} = \\vec{p}\\times\\vec{E}$. It is maximum ($pE$) when $\\theta = 90^\\circ$ and zero when $\\theta = 0^\\circ$ or $180^\\circ$.",
+      "answer": "Diagram (1 mark): draw parallel lines for the uniform field $\\vec{E}$. Draw a slanting dipole with $-q$ and $+q$ at its ends, length $2a$, making angle $\\theta$ with $\\vec{E}$. Show force $qE$ along $\\vec{E}$ on $+q$ and force $qE$ opposite to $\\vec{E}$ on $-q$. Mark the perpendicular distance between the forces as $2a\\sin\\theta$.\nForce on $+q$ is $qE$ along the field. Force on $-q$ is $qE$ opposite to the field.\nThe net force is zero, but the two forces act along different lines, so they form a couple that turns the dipole.\nTorque = one force $\\times$ perpendicular distance between the forces.\n$\\tau = qE \\times 2a\\sin\\theta = (q\\times 2a)E\\sin\\theta$\nSince dipole moment $p = q\\times 2a$, $\\tau = pE\\sin\\theta$.\nIn vector form: $\\vec{\\tau} = \\vec{p}\\times\\vec{E}$.",
       "keywords": [
-        "net force zero",
-        "couple",
-        "arm 2a sin theta",
-        "tau = pE sin theta",
-        "vector product"
+        "labelled diagram of dipole in field",
+        "force qE on each charge",
+        "perpendicular distance 2a sin theta",
+        "torque = force x perpendicular distance",
+        "p = 2aq",
+        "tau = pE sin theta"
+      ],
+      "asked": [
+        "2026 Exam 2"
       ]
     },
     {
@@ -162,12 +179,17 @@
       "marks": 3,
       "type": "derivation",
       "frequency": "very often",
-      "answer": "Let the wire have linear charge density $\\lambda$. Choose a coaxial cylindrical Gaussian surface of radius r and length l. By symmetry E is radial and constant on the curved surface; flux through the two end caps is zero. Flux $= E\\times 2\\pi r l$. Charge enclosed $= \\lambda l$. Gauss's law: $E\\,2\\pi r l = \\frac{\\lambda l}{\\epsilon_0}$. Hence $E = \\frac{\\lambda}{2\\pi\\epsilon_0 r}$, directed radially outward for positive $\\lambda$.",
+      "answer": "Diagram: draw a long straight wire with + signs along it. Around it draw a dotted cylinder of radius $r$ and length $l$ with the wire as its axis. Mark a point P on the curved surface and an arrow for $\\vec{E}$ pointing away from the wire.\nLet the wire have charge per unit length $\\lambda$. The dotted cylinder is the Gaussian surface.\n$\\vec{E}$ points radially outward and has the same size everywhere on the curved surface. No flux passes through the two flat ends, because $\\vec{E}$ is parallel to them.\nTotal flux: $\\phi = E \\times 2\\pi r l$ ... (1)\nGauss's law: $\\phi = \\dfrac{q}{\\epsilon_0}$. The charge inside the cylinder is $q = \\lambda l$, so $\\phi = \\dfrac{\\lambda l}{\\epsilon_0}$ ... (2)\nFrom (1) and (2): $E \\times 2\\pi r l = \\dfrac{\\lambda l}{\\epsilon_0}$\n$E = \\dfrac{\\lambda}{2\\pi\\epsilon_0 r}$\nThe field is directed away from the wire if $\\lambda$ is positive and towards it if $\\lambda$ is negative.",
       "keywords": [
-        "cylindrical Gaussian surface",
-        "radial symmetry",
-        "end flux zero",
-        "E = lambda/(2 pi eps0 r)"
+        "diagram of cylindrical Gaussian surface",
+        "flux $= E \\times 2\\pi r l$",
+        "Gauss's law $\\phi = q/\\epsilon_0$",
+        "enclosed charge $\\lambda l$",
+        "$E = \\lambda/(2\\pi\\epsilon_0 r)$"
+      ],
+      "asked": [
+        "March 2026 Exam 1",
+        "2026 Exam 2"
       ]
     },
     {
@@ -191,13 +213,17 @@
       "marks": 5,
       "type": "derivation",
       "frequency": "often",
-      "answer": "Let the shell have radius R and total charge q (surface density $\\sigma$). (i) Outside, r > R: take a concentric spherical Gaussian surface of radius r. E is radial and constant over it, so flux $= E\\,4\\pi r^2$. Enclosed charge $= q$. Hence $E\\,4\\pi r^2 = \\frac{q}{\\epsilon_0}$, giving $E = \\frac{1}{4\\pi\\epsilon_0}\\frac{q}{r^2}$, i.e. the shell acts as a point charge at its centre. On the surface (r = R), $E = \\frac{\\sigma}{\\epsilon_0}$. (ii) Inside, r < R: the concentric Gaussian sphere encloses no charge, so $E\\,4\\pi r^2 = 0$ and $E = 0$. The field inside a uniformly charged shell is zero.",
+      "answer": "Figure: draw the shell as a circle with centre O and radius $R$. Mark a point P outside it at distance $r$ from O. Draw a dotted circle of radius $r$ through P and label it Gaussian surface.\nLet $q$ be the total charge on the shell and $\\sigma$ its surface charge density.\n(i) Point outside the shell ($r > R$):\nTake a sphere of radius $r$ with centre O as the Gaussian surface. By symmetry, $E$ has the same value at every point on it and points along the radius.\nFlux through a small area $dS$: $d\\phi = E\\,dS\\cos\\theta$. Here $\\theta = 0^\\circ$, so $d\\phi = E\\,dS$.\nTotal flux: $\\phi = E\\times4\\pi r^2$ ... (1)\nBy Gauss's law: $\\phi = \\dfrac{q}{\\epsilon_0}$ ... (2)\nFrom (1) and (2): $E\\times4\\pi r^2 = \\dfrac{q}{\\epsilon_0}$\n$E = \\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{q}{r^2}$\nSo the shell acts as if all its charge were at its centre.\n(ii) Point inside the shell ($r < R$):\nDraw a Gaussian sphere of radius $r$ inside the shell. All the charge is on the shell, so the charge enclosed is zero.\n$E\\times4\\pi r^2 = 0$, so $E = 0$.\nThe electric field inside a uniformly charged shell is zero.",
       "keywords": [
-        "concentric spherical surface",
-        "outside acts as point charge",
-        "E = q/(4 pi eps0 r^2)",
-        "enclosed charge zero inside",
-        "E = 0 inside"
+        "labelled figure with Gaussian sphere",
+        "$d\\phi = E\\,dS$ as $\\theta = 0$",
+        "$\\phi = E\\times4\\pi r^2$",
+        "Gauss's law $\\phi = q/\\epsilon_0$",
+        "$E = \\frac{1}{4\\pi\\epsilon_0}\\frac{q}{r^2}$",
+        "inside $E = 0$"
+      ],
+      "asked": [
+        "2025 Exam 2"
       ]
     },
     {

@@ -15,6 +15,11 @@
         "power",
         "order 2",
         "degree 3"
+      ],
+      "asked": [
+        "March 2026 Exam 1",
+        "2026 Exam 2",
+        "2025 Exam 3"
       ]
     },
     {
@@ -28,6 +33,9 @@
         "P=1/x",
         "e to integral P dx",
         "x"
+      ],
+      "asked": [
+        "2025 Exam 3"
       ]
     },
     {
@@ -80,6 +88,9 @@
         "differentiate twice",
         "substitute",
         "y''+y=0"
+      ],
+      "asked": [
+        "March 2025 Exam 1"
       ]
     },
     {
@@ -116,12 +127,17 @@
       "marks": 3,
       "type": "numerical",
       "frequency": "often",
-      "answer": "Divide by $x$: $\\frac{dy}{dx}+\\frac1xy=\\log x$. $P=\\frac1x$, IF $=x$. $xy=\\int x\\log x\\,dx=\\frac{x^2}{2}\\log x-\\frac{x^2}{4}+C$. Hence $y=\\frac x2\\log x-\\frac x4+\\frac Cx$.",
+      "answer": "Divide both sides by $x$: $\\dfrac{dy}{dx}+\\dfrac1x\\,y=\\log x$.\nThis is linear, with $P=\\dfrac1x$ and $Q=\\log x$.\nIntegrating factor: IF $=e^{\\int P\\,dx}=e^{\\log x}=x$.\nThe solution is $y\\times\\text{IF}=\\int Q\\times\\text{IF}\\,dx+C$, so $xy=\\int x\\log x\\,dx+C$.\nIntegrate by parts, taking $\\log x$ as the first function: $xy=\\log x\\cdot\\dfrac{x^2}{2}-\\int\\dfrac1x\\cdot\\dfrac{x^2}{2}\\,dx+C=\\dfrac{x^2}{2}\\log x-\\int\\dfrac x2\\,dx+C$.\nSo $xy=\\dfrac{x^2}{2}\\log x-\\dfrac{x^2}{4}+C$.\nHence $y=\\dfrac x2\\log x-\\dfrac x4+\\dfrac Cx$.",
       "keywords": [
-        "standard form",
-        "IF = x",
+        "linear form with P = 1/x, Q = log x",
+        "integrating factor x",
+        "y × IF = ∫ Q × IF dx + C",
         "integration by parts",
-        "solution"
+        "constant C"
+      ],
+      "asked": [
+        "March 2026 Exam 1",
+        "2025 Exam 2"
       ]
     },
     {

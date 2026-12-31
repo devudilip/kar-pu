@@ -19,6 +19,7 @@ for (const s of ['physics', 'chemistry', 'maths', 'biology']) for (const c of sy
     if (!['very often', 'often', 'sometimes'].includes(q.frequency)) bad.push('frequency');
     if (!Array.isArray(q.keywords) || !q.keywords.length) bad.push('keywords');
     if (ids.has(q.id)) bad.push('dup id'); ids.add(q.id);
+    if (q.asked && !(Array.isArray(q.asked) && q.asked.length && q.asked.every((x) => /^(March )?20\d\d Exam [123]$/.test(x)))) bad.push('asked');
     if (((q.q + q.answer).match(/\$/g) || []).length % 2) bad.push('odd $');
     if (/\\,\^/.test(q.q + q.answer)) bad.push('\\,^');
     if (bad.length) { console.log(`${s}/${c.slug} ${q.id}: ${bad.join(', ')}`); problems++; }
@@ -29,6 +30,7 @@ for (const s of ['physics', 'chemistry', 'maths', 'biology']) for (const c of sy
     if (!q.answer || q.answer.length > 40) bad.push('answer');
     else if (q.answer.length > 3 && q.q.toLowerCase().includes(q.answer.toLowerCase())) bad.push('answer is in the sentence');
     if (ids.has(q.id)) bad.push('dup id'); ids.add(q.id);
+    if (q.asked && !(Array.isArray(q.asked) && q.asked.length && q.asked.every((x) => /^(March )?20\d\d Exam [123]$/.test(x)))) bad.push('asked');
     if (((q.q + q.answer).match(/\$/g) || []).length % 2) bad.push('odd $');
     if (bad.length) { console.log(`${s}/${c.slug} ${q.id}: ${bad.join(', ')}`); problems++; }
   }

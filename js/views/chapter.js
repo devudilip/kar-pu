@@ -2,7 +2,7 @@ import { SUBJECTS, chapter, shuffle, seededRandom, seededShuffle, concepts, boar
 import { store, emit } from '../store.js';
 import { launchExam } from './tests.js';
 import { renderChapterPyq } from './chapter-pyq.js';
-import { el, esc, math, toast, optionButton, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks, quiz, clarityButtons, bindClarity, questionHtml } from '../ui.js';
+import { el, esc, math, toast, optionButton, LETTERS, bar, reasonChips, bindReasonChips, reportLink, bindReportLinks, quiz, clarityButtons, bindClarity, questionHtml, askedHtml } from '../ui.js';
 
 export default async function chapterView([subject, slug], query) {
   const ch = await chapter(subject, slug);
@@ -185,6 +185,7 @@ export default async function chapterView([subject, slug], query) {
       ${groups.map(([m, qs]) => `<h2>${m}-mark questions <span class="muted" style="font-weight:400;font-size:.9rem">· ${qs.length}</span></h2>
         ${qs.map((q, i) => `<div class="card">
           <div class="row spread" style="align-items:flex-start">${questionHtml(q, 'margin-bottom:6px')}${freqPill(q.frequency)}</div>
+          ${askedHtml(q)}
           <div class="muted" style="font-size:.85rem">${q.type}${q.keywords?.length ? ' · examiner looks for: ' + q.keywords.map(esc).join(', ') : ''}</div>
           <details style="margin-top:8px"><summary class="btn small secondary" style="display:inline-flex">Show model answer</summary><div class="explain">${q.answer}</div></details>
         </div>`).join('')}`).join('')}

@@ -1,5 +1,5 @@
 import { mySubjects, syllabus, board, boardPapers as loadPapers, boardBlueprint } from '../data.js';
-import { el, esc, math, questionHtml } from '../ui.js';
+import { el, esc, math, questionHtml, askedHtml } from '../ui.js';
 import { BOARD_EXAM, boardPapers, niceDate, whenText, daysTo } from '../boardexam.js';
 
 // Everything below is on the board's own site (KSEAB II PUC Student Corner). We link to it and copy nothing.
@@ -91,7 +91,7 @@ async function mostAsked(subject, chapters) {
   const node = el(`<div><a href="#/board" class="muted">← Board exam</a><h1>Asked very often: ${esc(subject.name)}</h1><div id="out" class="boardq"><div class="loading"><div class="spin"></div>Loading…</div></div></div>`);
   const out = node.querySelector('#out');
   const files = await Promise.all(chapters.map(async (c) => ({ c, b: await board(subject.id, c.slug) })));
-  const got = files.filter((f) => f.b); const all = got.flatMap(({ c, b }) => b.questions.filter((q) => q.frequency === 'very often').map((q) => ({ ...q, chapter: c })));
+  const got = files.filter((f) => f.b); const all = got.flatMap(({ c, b }) => b.questions.filter((q) => q.frequency === 'very often' || q.asked?.length).map((q) => ({ ...q, chapter: c })));
   if (!all.length) { out.innerHTML = '<div class="card empty">Could not load the questions. Connect to the internet once and open this page again.</div>'; return node; }
   const groups = [6, 5, 4, 3, 2, 1].map((m) => [m, all.filter((q) => q.marks === m)]).filter(([, qs]) => qs.length);
   out.innerHTML = `
@@ -102,6 +102,7 @@ async function mostAsked(subject, chapters) {
       ${qs.map((q) => `<div class="card">
         <div class="muted" style="font-size:.85rem;margin-bottom:4px"><a href="#/chapter/${subject.id}/${q.chapter.slug}?tab=board">${esc(q.chapter.title)}</a></div>
         ${questionHtml(q, 'margin-bottom:6px')}
+        ${askedHtml(q)}
         <div class="muted" style="font-size:.85rem">${esc(q.type || '')}${q.keywords?.length ? ' · examiner looks for: ' + q.keywords.map(esc).join(', ') : ''}</div>
         <details style="margin-top:8px"><summary class="btn small secondary" style="display:inline-flex">Show model answer</summary><div class="explain">${q.answer}</div></details>
       </div>`).join('')}`).join('')}
@@ -182,9 +183,10 @@ async function blueprint(subject, chapters) {
   if (pattern.length && pattern.reduce((a, x) => a + x.print, 0) === bp.official.length) { let i = 0; for (const pat of pattern) { const qs = bp.official.slice(i, i + pat.print); i += pat.print; runs.push({ part: qs[0].part, marks: qs[0].marks, qs, pat }); } }
   else for (const q of bp.official) { const last = runs.at(-1); if (last && last.part === q.part && last.marks === q.marks) last.qs.push(q); else runs.push({ part: q.part, marks: q.marks, qs: [q] }); }
   // Marks printed in the model paper for each chapter (choice questions included)
-  const byCh = {}; for (const q of bp.official) byCh[q.chapter] = (byCh[q.chapter] || 0) + q.marks;
-  const rows = chapters.map((c) => ({ c, m: byCh[c.slug] || 0, n: bp.official.filter((q) => q.chapter === c.slug).length })).sort((a, b) => b.m - a.m);
-  const top = Math.max(1, ...rows.map((r) => r.m)); const printed = bp.official.reduce((a, q) => a + q.marks, 0);
+  const altOf = (q) => q.alt ? q.alt.split(':')[0].trim() : null;
+  const byCh = {}; for (const q of bp.official) for (const ch of [q.chapter, altOf(q)]) if (ch) byCh[ch] = (byCh[ch] || 0) + q.marks;
+  const rows = chapters.map((c) => ({ c, m: bp.marks?.[c.slug] ?? byCh[c.slug] ?? 0, n: bp.official.filter((q) => q.chapter === c.slug || altOf(q) === c.slug).length })).sort((a, b) => b.m - a.m);
+  const top = Math.max(1, ...rows.map((r) => r.m)); const printed = rows.reduce((a, r) => a + r.m, 0);
   const kind = (r) => r.pat?.kind === 'mcq' ? 'Multiple choice' : r.pat?.kind === 'blank' ? 'Fill in the blanks' : r.pat?.kind === 'or' ? `${r.marks}-mark question with a choice` : `${r.marks}-mark questions`;
   const node = el(`<div class="bp">
     <a href="#/board" class="muted no-print">← Board exam</a>
@@ -198,13 +200,13 @@ async function blueprint(subject, chapters) {
       <tr><td></td><td><b>Total</b></td><td></td><td class="n"><b>${runs.reduce((a, r) => a + (r.pat ? r.pat.answer : r.qs.length) * r.marks, 0)}</b></td></tr>
     </table></div>
     <h2>Marks from each chapter</h2>
-    <div class="card"><div class="muted" style="margin-bottom:8px">Marks printed for each chapter in the official model paper, choice questions included (${printed} marks printed for a ${papers?.marks || ''}-mark paper).</div>
+    <div class="card"><div class="muted" style="margin-bottom:8px">From the board's official 2026-27 blueprint. These are the marks printed for each chapter, choice questions included: ${printed} marks are printed and you answer ${papers?.marks || ''}. The official model paper follows the same marks.</div>
       <table>${rows.map((r) => `<tr><td>${link(r.c.slug)}<div class="bar" style="width:${Math.round(r.m / top * 100)}%;margin-top:4px"></div></td><td class="n"><b>${r.m}</b> marks<div class="muted" style="font-size:.8rem">${r.n} question${r.n === 1 ? '' : 's'}</div></td></tr>`).join('')}</table></div>
     ${runs.map((r, i) => { const chs = chapters.map((c) => ({ c, t: bp.topics?.[c.slug]?.[r.marks] || [] })).filter((x) => x.t.length); const written = !['mcq', 'blank'].includes(r.pat?.kind); return `
     <h2>Part ${esc(r.part)}: ${kind(r)}${r.pat ? ` <span class="muted" style="font-weight:400;font-size:.9rem">· answer ${r.pat.answer === r.qs.length ? 'all' : `any ${r.pat.answer} of ${r.qs.length}`}</span>` : ''}</h2>
     <div class="card scroll"><div class="kicker">In the official model paper</div>
       <table style="margin-top:6px"><tr><th class="n">Q</th><th>Chapter</th><th>What was asked</th></tr>
-      ${r.qs.map((q) => `<tr><td class="n">${q.n}</td><td>${link(q.chapter)}</td><td>${q.topic}${q.alt ? `<div class="muted" style="font-size:.85rem">OR ${q.alt}</div>` : ''}</td></tr>`).join('')}</table></div>
+      ${r.qs.map((q) => `<tr><td class="n">${q.n}</td><td>${link(q.chapter)}</td><td>${q.topic}${q.alt ? `<div class="muted" style="font-size:.85rem">OR ${esc(title(altOf(q)))}: ${q.alt.slice(q.alt.indexOf(':') + 1).trim()}</div>` : ''}</td></tr>`).join('')}</table></div>
     ${written && chs.length && !runs.slice(i + 1).some((x) => x.marks === r.marks && x.part === r.part) ? `<div class="card"><div class="kicker">${r.marks}-mark topics to prepare, chapter by chapter</div>
       ${chs.map((x) => `<details><summary>${esc(x.c.title)}</summary><ul>${x.t.map((t) => `<li>${t}</li>`).join('')}</ul><a class="muted" style="font-size:.85rem" href="#/chapter/${subject.id}/${x.c.slug}?tab=board">Open these questions with model answers →</a></details>`).join('')}</div>` : ''}`; }).join('')}
     ${bp.notes?.length ? `<h2>Good to know</h2><div class="card"><ul style="margin:0;padding-left:20px">${bp.notes.map((x) => `<li>${x}</li>`).join('')}</ul></div>` : ''}

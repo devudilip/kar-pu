@@ -112,3 +112,9 @@ export function bindClarity(root) {
     if (+b.dataset.v === -1) toast('Thanks. Tell us what was unclear via "Report a mistake".');
   })));
 }
+
+// Board questions that came in a real board exam: which exams, and that our answer was compared with the board's scheme of evaluation.
+export function askedHtml(q) {
+  if (!q.asked?.length) return '';
+  return `<div style="font-size:.85rem;margin:4px 0"><span class="pill ok">Came in the board exam</span> <span class="muted">${q.asked.map(esc).join(', ')}: this or a very close question. Our answer was compared with the board's own answer.</span></div>`;
+}

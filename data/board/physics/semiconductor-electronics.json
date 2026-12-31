@@ -52,6 +52,10 @@
         "pure vs doped",
         "$n_e=n_h$ vs unequal",
         "conductivity"
+      ],
+      "asked": [
+        "2026 Exam 2",
+        "2025 Exam 2"
       ]
     },
     {
@@ -65,6 +69,9 @@
         "pentavalent vs trivalent",
         "majority carriers",
         "donor / acceptor"
+      ],
+      "asked": [
+        "March 2026 Exam 1"
       ]
     },
     {
@@ -120,6 +127,10 @@
         "small gap about 1 eV",
         "large gap greater than 3 eV",
         "examples"
+      ],
+      "asked": [
+        "2025 Exam 2",
+        "2025 Exam 3"
       ]
     },
     {
@@ -171,13 +182,18 @@
       "marks": 5,
       "type": "diagram",
       "frequency": "very often",
-      "answer": "Circuit: the secondary of a centre-tapped transformer has its two ends connected to the p-ends of diodes $D_1$ and $D_2$, whose n-ends are joined together to give the output across a load resistance $R_L$; the centre tap is the other terminal of the load.\nWorking: during the positive half-cycle of the input, end A of the secondary is positive; $D_1$ is forward biased and conducts while $D_2$ is reverse biased. Current flows through $R_L$ in a fixed direction. During the negative half-cycle, end B is positive; $D_2$ conducts and $D_1$ is off, and the current again flows through $R_L$ in the same direction.\nHence the output across $R_L$ is a pulsating dc consisting of both half-cycles (output frequency is twice the input frequency). A capacitor filter smooths it. Efficiency is about 81.2 per cent.",
+      "answer": "A rectifier changes ac into dc. A full wave rectifier uses both halves of the ac input.\nCircuit diagram: draw a transformer with a centre-tapped secondary. Join end A to the p-side of diode $D_1$ and end B to the p-side of diode $D_2$. Join the n-sides of both diodes at X. Connect the load resistance $R_L$ from X to the centre tap Y. The output is taken across $R_L$.\nPositive half-cycle: A is positive and B is negative. $D_1$ is forward biased and conducts. $D_2$ is reverse biased and does not conduct. Current flows through $R_L$ from X to Y.\nNegative half-cycle: A is negative and B is positive. $D_2$ is forward biased and conducts. $D_1$ is reverse biased and does not conduct. Current again flows through $R_L$ from X to Y.\nInput waveforms: draw a sine wave for the voltage at A. Below it draw the voltage at B as a sine wave that is opposite in phase, so B is negative when A is positive.\nOutput waveform: below these, draw the voltage across $R_L$ as a row of positive humps, one for every half-cycle, with no gaps. Mark the humps in order as due to $D_1$, $D_2$, $D_1$, $D_2$.\nResult: the output is always in one direction, so it is a pulsating dc. Its frequency is twice the input frequency.",
       "keywords": [
-        "centre-tapped transformer",
-        "two diodes",
-        "positive half-cycle conduction",
-        "negative half-cycle conduction",
-        "output frequency $2f$"
+        "centre-tapped transformer with two diodes",
+        "D1 conducts in positive half-cycle",
+        "D2 conducts in negative half-cycle",
+        "same current direction through load",
+        "input waveforms at A and B opposite in phase",
+        "output humps for both half-cycles"
+      ],
+      "asked": [
+        "March 2025 Exam 1",
+        "2025 Exam 3"
       ]
     },
     {
@@ -186,13 +202,18 @@
       "marks": 5,
       "type": "diagram",
       "frequency": "often",
-      "answer": "Circuit: the secondary of a transformer is connected in series with a single p-n junction diode and a load resistance $R_L$; the output is taken across $R_L$.\nWorking: during the positive half-cycle the diode is forward biased, it conducts and a current flows through $R_L$, so an output voltage appears. During the negative half-cycle the diode is reverse biased and does not conduct, so the output is zero.\nThe output is therefore a series of positive half-cycle pulses (a pulsating dc) with the negative half-cycles missing. The output frequency is the same as the input frequency, $f_{out} = f_{in}$. The rectification efficiency is only about 40.6 per cent, and a capacitor filter is used to smooth the output.",
+      "answer": "A half-wave rectifier is a circuit that changes only one half of each ac cycle into dc.\nCircuit diagram: draw a transformer with the ac source across its primary. Join end A of the secondary to the p-side of a diode, the n-side of the diode to the load resistance $R_L$, and the other end of $R_L$ back to end B of the secondary. The output is taken across $R_L$.\nPositive half-cycle: A is positive and B is negative. The diode is forward biased and conducts. Current flows through $R_L$, so an output voltage appears.\nNegative half-cycle: A is negative and B is positive. The diode is reverse biased and does not conduct. The output is zero.\nWaveforms: draw the input as a full sine wave against time. Below it, on the same time scale, draw the output with only the positive humps and a flat zero line in place of each negative half.\nThe output is a pulsating dc that flows in one direction only.\nThe output frequency is the same as the input frequency, $f_{out} = f_{in}$. For a 50 Hz input the output is also 50 Hz.",
       "keywords": [
-        "diode in series with load",
-        "forward bias in positive half",
-        "reverse bias in negative half",
-        "output frequency equals input",
-        "pulsating dc"
+        "rectifies only one half cycle of ac",
+        "circuit with transformer, diode and $R_L$",
+        "forward biased, conducts in positive half-cycle",
+        "reverse biased, no output in negative half-cycle",
+        "input and output waveforms",
+        "output frequency equals input frequency"
+      ],
+      "asked": [
+        "March 2026 Exam 1",
+        "2026 Exam 2"
       ]
     },
     {
@@ -208,6 +229,9 @@
         "$n_en_h = n_i^2$",
         "$n_h = 4.5\\times10^{10}$ m$^{-3}$",
         "n-type"
+      ],
+      "asked": [
+        "March 2025 Exam 1"
       ]
     },
     {
