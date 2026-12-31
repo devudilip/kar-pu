@@ -112,7 +112,7 @@ export default async function home() {
     <div class="row spread" style="align-items:center;flex-wrap:wrap"><h2 id="subjects">Subjects</h2>${streamControlHtml()}</div>
     <div id="subjectList">${subjectCards(syl, st)}</div>
 
-    <details class="more"><summary class="btn secondary block" style="margin-top:10px">More: past papers, tests, plan, rank ▾</summary>
+    <details class="more" open><summary class="btn secondary block" style="margin-top:10px">More: past papers, tests, plan, rank</summary>
     <div class="grid two" style="margin-top:10px">
       <a class="card link" href="#/pyq"><b>📚 Past papers</b><div class="muted">The real KCET papers, 2009 to 2026, timed, with answers.</div></a>
       <a class="card link" href="#/tests"><b>📝 Practice tests</b><div class="muted">Full 60-question practice papers made by us, in the exam pattern.</div></a>
