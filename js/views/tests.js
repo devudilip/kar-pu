@@ -26,7 +26,8 @@ export default async function tests([], query) {
   const node = el(`<div>
     <h1>Tests</h1>
     <div class="card">
-      <h2 style="margin-top:0">Full KCET mock</h2>
+      <h2 style="margin-top:0">KCET practice paper (mock)</h2>
+      <p class="muted"><b>Made by us, not a real KCET paper.</b> The real KCET papers from 2009 to 2026 are under <a href="#/pyq">Past papers</a>.</p>
       <p class="muted">Exact exam pattern: ${KCET.questionsPerSubject} questions, ${KCET.minutesPerSubject} minutes, one subject per paper, no negative marking. Questions are drawn from every chapter in proportion to KCET weightage.</p>
       <div class="row">${mySubjects().map((s) => `<button class="btn" data-full="${s.id}">${s.name}</button>`).join('')}</div>
     </div>

@@ -1,5 +1,5 @@
 /* KCET Prep service worker: offline-first for app shell, network-first for data with cache fallback. */
-const VERSION = 'kcet-v62';
+const VERSION = 'kcet-v63';
 const SHELL = [
   './', './manifest.webmanifest', './css/style.css',
   './js/app.js', './js/analytics.js', './js/router.js', './js/store.js', './js/reminder.js', './js/data.js', './js/ui.js', './js/match.js', './js/next.js', './js/boardexam.js', './js/apply.js', './js/views/board.js', './js/classtest.js', './js/views/classtest.js',

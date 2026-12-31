@@ -2,9 +2,33 @@ import { mySubjects, syllabus, board, boardPapers as loadPapers, boardBlueprint 
 import { el, esc, math, questionHtml } from '../ui.js';
 import { BOARD_EXAM, boardPapers, niceDate, whenText, daysTo } from '../boardexam.js';
 
-const OFFICIAL = { physics: '33_PHYSICS', chemistry: '34_CHEMISTRY', maths: '35_MATHEMATICS', biology: '36_BIOLOGY' };
-// KSEAB model question papers for the 2027 exam; refresh the folder name every year
-const officialPaper = (subject, k) => `https://dpue-exam.karnataka.gov.in/kseabdpueqpue/2027MQP/${OFFICIAL[subject]}_MQP_${k}.pdf`;
+// Everything below is on the board's own site (KSEAB II PUC Student Corner). We link to it and copy nothing.
+// Refresh every year: the folder names carry the exam year.
+const KSEAB = 'https://dpue-exam.karnataka.gov.in/kseabdpueqpue/';
+const OFF = {
+  physics: { code: '33', name: 'PHYSICS', qb: 'qp2026/33_PHYSICS_QB_KM_2025_26.pdf', q25: ['QP/33(NS)%20-%20PHYSICS.pdf', '24042025%20to%2006052025QPPDF/33%20Physics%2004-2025.pdf', 'exam3June2025QPPDF/33%20Physics.pdf'], e3: '2025%20E3%2033%20PHYSICS%20SOV%20REVISED.pdf' },
+  chemistry: { code: '34', name: 'CHEMISTRY', qb: 'qp2026/34_CHEMISTRY_QB_05112025.pdf', q25: ['QP/34(NS)%20-%20CHEMISTRY.pdf', '24042025%20to%2006052025QPPDF/34%20Chemistry%2004-2025.pdf', 'exam3June2025QPPDF/34%20Chemistry.pdf'], e3: '2025%20E3%2034%20CHEMISTRY%20SOV%20156225.pdf' },
+  maths: { code: '35', name: 'MATHEMATICS', qb: 'qp2026/35_MATHEMATICS_QB_2025_26.pdf', q25: ['QP/35(NS)%20-%20MATHEMATICS.pdf', '24042025%20to%2006052025QPPDF/35%20Mathematics%2004-2025.pdf', 'exam3June2025QPPDF/35%20Mathematics.pdf'], e3: '2025%20E3%2035%20MATHEMATICS%20%20SOV%201606225.pdf' },
+  biology: { code: '36', name: 'BIOLOGY', qb: 'qp2026/36_BIOLOGY_QB_2025_26.pdf', q25: ['QP/36(NS)%20-%20BIOLOGY.pdf', '24042025%20to%2006052025QPPDF/36%20Biology%2004-2025.pdf', 'exam3June2025QPPDF/36%20Biology.pdf'], e3: '2025%20E3%2036%20BIOLOGY%20SOV%20156225.pdf' },
+};
+const D25 = 'https://dpue-exam.karnataka.gov.in/';
+export function officialLinks(subject) {
+  const o = OFF[subject]; if (!o) return null;
+  return {
+    exams: [
+      { name: 'March 2026, Exam 1', paper: `${KSEAB}QPMA2027/${o.code}_QP_EX1_2027.pdf`, answers: `${KSEAB}QPMA2027/${o.code}_MP_EX1_2027.pdf` },
+      { name: '2026, Exam 2', paper: `${KSEAB}QPMA2027/${o.code}_QP_EX2_2027.pdf`, answers: `${KSEAB}QPMA2027/${o.code}_MP_EX2_2027.pdf` },
+      { name: 'March 2025, Exam 1', paper: `${D25}ModelQp2025/${o.q25[0]}`, answers: `${D25}sovdpue2025exam1/sov2025exam-1/${o.code}.pdf` },
+      { name: '2025, Exam 2', paper: `${D25}ModelQp2025/${o.q25[1]}`, answers: `${D25}sovdpue2025exam2/2025%20II%20PU%20EAXM%20-2/${o.code}.pdf` },
+      { name: '2025, Exam 3', paper: `${D25}ModelQp2025/${o.q25[2]}`, answers: `${D25}sovdpue2025exam3/EXM3SOV2025/${o.e3}` },
+    ],
+    model: [1, 2, 3, 4].map((k) => `${KSEAB}2027MQP/${o.code}_${o.name}_MQP_${k}.pdf`),
+    blueprint: `${KSEAB}2027BP/${o.code}_${o.name}_BP.pdf`,
+    bank: `${KSEAB}${o.qb}`,
+    centum: `${KSEAB}CentumAnswerPaper2027`,
+    corner: `${KSEAB}StudentCorner2026`,
+  };
+}
 
 const WARN = `<div class="card" style="border-left:5px solid var(--warn-text, #b45309)"><div class="kicker">Please read before you use this</div>
   <ul style="margin:6px 0 0;padding-left:18px">
@@ -16,11 +40,13 @@ const WARN = `<div class="card" style="border-left:5px solid var(--warn-text, #b
 // #/board            the board exam page: dates, and board questions chapter by chapter
 // #/board/<subject>  the questions marked "asked very often" for one subject, biggest marks first
 // #/board/<subject>/paper/<n>  a full practice paper in the board's pattern (ours; the official KSEAB model papers are linked, not copied)
+// #/board/<subject>/official   links to the board's own papers, answers, blueprint and question bank
 // #/board/<subject>/blueprint  which chapter and topic each question of the paper comes from
 export default async function boardView([subjectId, what, n]) {
   const subs = mySubjects(); const syl = await syllabus();
   const subject = subs.find((s) => s.id === subjectId);
   if (subject && what === 'blueprint') return blueprint(subject, (syl[subject.id] || []).filter((c) => c.puc === 2));
+  if (subject && what === 'official') return official(subject);
   if (subject && what === 'paper') return modelPaper(subject, +n || 1, syl[subject.id] || []);
   if (subject) return mostAsked(subject, (syl[subject.id] || []).filter((c) => c.puc === 2));
   const papers = boardPapers(subs.map((s) => s.id)); const name = (id) => subs.find((s) => s.id === id)?.name || id;
@@ -35,6 +61,12 @@ export default async function boardView([subjectId, what, n]) {
       <p class="muted" style="margin:6px 0 0;font-size:.85rem">Exam 2 (to improve marks): ${subs.filter((s) => BOARD_EXAM.exam2[s.id]).map((s) => `${esc(s.name)} ${niceDate(BOARD_EXAM.exam2[s.id]).replace(/^\w+,? /, '')}`).join(', ')}. Source: ${BOARD_EXAM.source}. Check your hall ticket and <a href="https://kseab.karnataka.gov.in/" target="_blank" rel="noopener">kseab.karnataka.gov.in</a> for any change.</p>
     </div>
     <div class="card"><b>Why the board exam matters for KCET</b><div class="muted" style="margin-top:4px">Your KCET rank is 50% board marks and 50% CET marks in your subjects. A good board paper lifts your rank as much as a good CET paper.</div></div>
+    <div class="card"><b>What is on this page</b>
+      <ul style="margin:6px 0 0;padding-left:18px">
+        <li><b>From the board</b> means the paper or answer was made by KSEAB, the board that runs your exam. It is official. It opens on the board's website and needs internet.</li>
+        <li><b>Practice papers</b>, the <b>paper blueprint</b>, <b>asked very often</b> and the chapter questions are <b>made by us</b> (KCET Prep) to give you more practice. They are not official and may have mistakes.</li>
+        <li>If the two ever differ, follow the board.</li>
+      </ul></div>
     <div class="card"><b>How to use the days you have</b>
       <ol style="margin:6px 0 0;padding-left:20px">
         <li>Start with "Asked very often" for the paper that comes first.</li>
@@ -44,8 +76,8 @@ export default async function boardView([subjectId, what, n]) {
       </ol></div>
     ${subs.map((s) => { const chs = (syl[s.id] || []).filter((c) => c.puc === 2); const p = papers.find((x) => x.subject === s.id); return chs.length ? `
       <h2>${esc(s.name)} ${p ? `<span class="muted" style="font-weight:400;font-size:.9rem">· ${niceDate(p.date)}</span>` : ''}</h2>
-      <div class="card"><b>Practice papers: ${esc(s.name)}</b><div class="muted" style="margin:2px 0 8px">Full ${BOARD_EXAM.marks[s.id]}-mark papers in the board's pattern, with answers. Made by us for practice. Keep 3 hours and write on paper.</div><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3].map((k) => `<a class="btn small" href="#/board/${s.id}/paper/${k}">Paper ${k}</a>`).join('')}</div>
-        <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border)"><b>Official KSEAB model papers</b><div class="muted" style="margin:2px 0 8px">The board's own model question papers for ${BOARD_EXAM.year} (PDF, questions only, opens the board's site, needs internet).</div><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3, 4].map((k) => `<a class="btn small secondary" href="${officialPaper(s.id, k)}" target="_blank" rel="noopener">Official ${k}</a>`).join('')}</div></div></div>
+      <div class="card"><b>Practice papers: ${esc(s.name)}</b><div class="muted" style="margin:2px 0 8px">Full ${BOARD_EXAM.marks[s.id]}-mark papers in the board's pattern, with answers. Made by us for practice. Keep 3 hours and write on paper.</div><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3].map((k) => `<a class="btn small" href="#/board/${s.id}/paper/${k}">Paper ${k}</a>`).join('')}</div></div>
+      <a class="card link" href="#/board/${s.id}/official" style="border-color:var(--ok, #2f7d4f)"><b>From the board: ${esc(s.name)} exam papers and answers</b><div class="muted">The real 2026 and 2025 board papers with the board's own answers, the board's model papers, blueprint and question bank.</div></a>
       <a class="card link" href="#/board/${s.id}/blueprint"><b>Paper blueprint: ${esc(s.name)}</b><div class="muted">Which chapter and topic each question number comes from, and the marks each chapter carries.</div></a>
       <a class="card link" href="#/board/${s.id}" style="border-color:var(--primary-2)"><b>Asked very often: ${esc(s.name)}</b><div class="muted">The questions that come most in the board paper, from every chapter, with model answers.</div></a>
       <div class="card" style="padding:4px 14px">${chs.map((c, i) => `<a class="row spread" href="#/chapter/${s.id}/${c.slug}?tab=board" style="padding:10px 0;${i ? 'border-top:1px solid var(--border);' : ''}text-decoration:none;color:inherit"><span>${esc(c.title)}</span><span class="muted">→</span></a>`).join('')}</div>` : ''; }).join('')}
@@ -108,7 +140,7 @@ async function modelPaper(subject, n, chapters) {
       <ol style="margin:6px 0 8px;padding-left:20px"><li>Keep 3 hours free. Write the answers on paper, like the real exam.</li><li>Do not open the answers until you finish.</li><li>Then open each answer and give yourself marks for the points you wrote.</li></ol>
       <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn small" id="print">Print the paper</button><button class="btn small secondary" id="showAll">Show all answers</button>${[1, 2, 3].filter((k) => k !== n && data.papers.some((p) => p.n === k)).map((k) => `<a class="btn small secondary" href="#/board/${subject.id}/paper/${k}">Paper ${k}</a>`).join('')}</div>
       <div class="muted" style="margin-top:8px;font-size:.85rem">Printing with the answers closed prints only the questions. Tap "Show all answers" first to print the answers too.</div></div>
-    <div class="card no-print" style="border-left:5px solid var(--warn-text, #b45309)"><b>For practice only.</b> <span class="muted">This is not an official board paper. The parts, the number of questions and the marks follow the ${esc(data.pattern)}. The questions and model answers are ours and may contain mistakes. The real paper may ask different chapters in each part. Follow your textbook and teacher first.</span></div>
+    <div class="card no-print" style="border-left:5px solid var(--warn-text, #b45309)"><b>Made by us, for practice only.</b> <span class="muted">This is not an official board paper. For the real papers and the board's own answers, open <a href="#/board/${subject.id}/official">From the board</a>. The parts, the number of questions and the marks follow the ${esc(data.pattern)}. The questions and model answers are ours and may contain mistakes. The real paper may ask different chapters in each part. Follow your textbook and teacher first.</span></div>
     <div class="card"><b>General instructions</b><ol style="margin:6px 0 0;padding-left:20px">${[...INSTRUCTIONS.all, ...(INSTRUCTIONS[subject.id] || [])].map((x) => `<li>${x}</li>`).join('')}</ol>
     ${paper.parts.map((p) => `<div class="parthead">PART ${esc(p.part.toUpperCase())}</div>${p.sections.map((s) => `
       ${s.head ? `<div class="sechead"><span>${s.roman}. ${esc(s.head)}${s.kind === 'blank' ? `<br><span style="font-weight:400">(${s.words.join(', ')})</span>` : ''}</span><span style="white-space:nowrap">${s.kind === 'or' ? `${s.each} marks` : `${s.answer} × ${s.each} = ${s.answer * s.each}`}</span></div>` : `<div class="sechead"><span></span><span>${s.each} marks</span></div>`}
@@ -158,7 +190,7 @@ async function blueprint(subject, chapters) {
     <a href="#/board" class="muted no-print">← Board exam</a>
     <h1 style="margin-bottom:4px">Paper blueprint: ${esc(subject.name)}</h1>
     <p class="muted" style="margin:0 0 10px">2nd PUC board exam · ${papers?.marks || BOARD_EXAM.marks[subject.id]} marks · 3 hours</p>
-    <div class="card" style="border-left:5px solid var(--warn-text, #b45309)"><b>This is a guide, not a promise.</b> <span class="muted">The question numbers below come from one paper: the ${esc(bp.source)}. The real paper keeps the same parts and marks, but it can take a question from a different chapter. The topic lists come from our own question bank and may have mistakes. Do not skip a chapter because of this page.</span></div>
+    <div class="card" style="border-left:5px solid var(--warn-text, #b45309)"><b>Made by us as a study guide.</b> <span class="muted">The marks for each chapter follow the board's official 2026-27 blueprint (<a href="${officialLinks(subject.id)?.blueprint}" target="_blank" rel="noopener">open the board's blueprint</a>). The question-by-question list comes from one paper, the ${esc(bp.source)}: the real paper keeps the same parts and chapter marks, but a question number can come from a different chapter and will ask a different topic. The topic lists come from our own question bank and may have mistakes. Do not skip a chapter because of this page.</span></div>
     <div class="row no-print" style="gap:8px;flex-wrap:wrap;margin:10px 0"><button class="btn small" id="print">Print this page</button>${[1, 2, 3].map((k) => `<a class="btn small secondary" href="#/board/${subject.id}/paper/${k}">Practice paper ${k}</a>`).join('')}</div>
     <h2>The paper at a glance</h2>
     <div class="card scroll"><table><tr><th class="n">Part</th><th>Questions</th><th class="n">You answer</th><th class="n">Marks</th></tr>
@@ -181,4 +213,42 @@ async function blueprint(subject, chapters) {
   node.querySelector('#print').addEventListener('click', () => { node.querySelectorAll('details').forEach((d) => { d.open = true; }); window.print(); });
   math(node);
   return node;
+}
+
+function official(subject) {
+  const o = officialLinks(subject.id);
+  if (!o) return el(`<div><a href="#/board" class="muted">← Board exam</a><h1>From the board</h1><div class="card empty">No official links for this subject yet.</div></div>`);
+  const a = (href, text, cls = 'secondary') => `<a class="btn small ${cls}" href="${href}" target="_blank" rel="noopener">${text}</a>`;
+  return el(`<div>
+    <a href="#/board" class="muted">← Board exam</a>
+    <h1 style="margin-bottom:4px">From the board: ${esc(subject.name)}</h1>
+    <p class="muted" style="margin:0 0 10px">Official papers and answers from KSEAB, the board that runs the 2nd PUC exam.</p>
+    <div class="card" style="border-left:5px solid var(--ok, #2f7d4f)"><b>These are official.</b> <span class="muted">Every button on this page opens a PDF on the board's own website. We did not write or change anything in them. They need internet, and some files are large. Some papers have Kannada first and English after it, so scroll down.</span></div>
+
+    <h2>1. Real exam papers with the board's answers</h2>
+    <div class="card"><div class="muted" style="margin-bottom:8px"><b>Question paper</b> is the paper students wrote in the exam hall. <b>Board's answers</b> is the "scheme of evaluation": the answer and the marks for each step that examiners used to give marks. This is the best way to learn what to write.</div>
+      ${o.exams.map((e, i) => `<div class="row spread" style="padding:8px 0;gap:8px;flex-wrap:wrap;${i ? 'border-top:1px solid var(--border)' : ''}"><b>${e.name}</b><span class="row" style="gap:6px">${a(e.paper, 'Question paper')}${a(e.answers, "Board's answers", '')}</span></div>`).join('')}
+      <div class="muted" style="margin-top:8px;font-size:.85rem">How to use: write the paper in 3 hours without looking. Then open the board's answers and give yourself marks step by step.</div></div>
+
+    <h2>2. The board's model papers for ${BOARD_EXAM.year}</h2>
+    <div class="card"><div class="muted" style="margin-bottom:8px">Sample papers the board made to show this year's pattern. They are not past exam papers, and they have questions only, no answers.</div>
+      <div class="row" style="gap:6px;flex-wrap:wrap">${o.model.map((u, i) => a(u, `Model paper ${i + 1}`)).join('')}</div></div>
+
+    <h2>3. The board's blueprint</h2>
+    <div class="card"><div class="muted" style="margin-bottom:8px">One page from the board that says how many marks and how many questions of each kind come from each chapter this year.</div>
+      <div class="row" style="gap:6px;flex-wrap:wrap">${a(o.blueprint, "Board's blueprint")}<a class="btn small secondary" href="#/board/${subject.id}/blueprint">Our easy guide to it</a></div></div>
+
+    <h2>4. The board's question bank</h2>
+    <div class="card"><div class="muted" style="margin-bottom:8px">A long list of questions for every chapter, made by the board. Exam questions are close to these. Questions only.</div>
+      ${a(o.bank, "Board's question bank")}</div>
+
+    <h2>5. Answer papers that scored 100</h2>
+    <div class="card"><div class="muted" style="margin-bottom:8px">Scanned answer booklets of students who got full marks in 2026. See how they write steps, draw diagrams and use the page. Pick your subject from the board's list.</div>
+      ${a(o.centum, '100-mark answer papers')}</div>
+
+    <h2>Made by us, for more practice</h2>
+    <div class="card"><div class="muted" style="margin-bottom:8px">These are not official. We made them so you have more to practise after the board's papers.</div>
+      <div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3].map((k) => `<a class="btn small secondary" href="#/board/${subject.id}/paper/${k}">Practice paper ${k}</a>`).join('')}<a class="btn small secondary" href="#/board/${subject.id}">Asked very often</a></div></div>
+    <p class="muted" style="font-size:.85rem">All official files are from the board's <a href="${o.corner}" target="_blank" rel="noopener">II PUC Student Corner</a>. If a button does not open, look there. Tell us through the feedback form in Settings.</p>
+  </div>`);
 }

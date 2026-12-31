@@ -131,6 +131,8 @@ node tools/validate.mjs
 ## Board-exam content
 `node tools/validate-board.mjs` checks data/board/<subject>/<slug>.json (2nd PUC chapters only) and reports missing chapters.
 
+`#/board/<subject>/official` only links to the board's own files (exam papers, schemes of evaluation, model papers, blueprint, question bank) on dpue-exam.karnataka.gov.in; nothing is copied. The links live in `OFF` and `officialLinks()` in `js/views/board.js` and carry the exam year in their folder names, so refresh them every year from the board's II PUC Student Corner and check that each one opens.
+
 The board paper blueprint (`#/board/<subject>/blueprint`) reads `data/board/blueprint/<subject>.json`: each question of the official KSEAB model paper 1 mapped by hand to a chapter and topic, plus topic lists per chapter and marks from our bank. It is edited by hand; `tests/blueprint.test.mjs` checks it against the syllabus and the model paper pattern. Redo it when KSEAB publishes a new model paper.
 
 `node tools/build-board-papers.mjs` rebuilds the board model papers (`data/board/papers/<subject>.json`, three per subject, shown at `#/board/<subject>/paper/<n>`) from the board question bank and the easy practice MCQs. Run it after any edit to `data/board/` or to a 2nd PUC practice question; `tests/board-papers.test.mjs` fails if the paper files are out of date. The parts, counts and marks in its `PATTERN` follow the KSEAB 2026-27 model question papers; check them against the new model papers each year.

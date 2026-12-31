@@ -114,8 +114,8 @@ export default async function home() {
 
     <details class="more"><summary class="btn secondary block" style="margin-top:10px">More: past papers, tests, plan, rank ▾</summary>
     <div class="grid two" style="margin-top:10px">
-      <a class="card link" href="#/pyq"><b>📚 Past papers</b><div class="muted">KCET 2009 to 2026, timed, with answers.</div></a>
-      <a class="card link" href="#/tests"><b>📝 Mock tests</b><div class="muted">Full 60-question papers, exam pattern.</div></a>
+      <a class="card link" href="#/pyq"><b>📚 Past papers</b><div class="muted">The real KCET papers, 2009 to 2026, timed, with answers.</div></a>
+      <a class="card link" href="#/tests"><b>📝 Practice tests</b><div class="muted">Full 60-question practice papers made by us, in the exam pattern.</div></a>
       <a class="card link" href="#/speed"><b>⏱ Speed training</b><div class="muted">60-second drills. Learn to skip and return.</div></a>
       <a class="card link" href="#/rank"><b>🎯 Rank calculator</b><div class="muted">Board marks + CET marks → rank estimate.</div></a>
       <a class="card link" href="#/plan"><b>📆 My study plan</b><div class="muted">${plan ? `${daysLeft} days left · edit plan` : 'Day-by-day schedule to your exam.'}</div></a>
